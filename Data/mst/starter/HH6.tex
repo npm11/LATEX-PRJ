@@ -1,0 +1,1075 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{HÌNH HỌC 6}
+	{CẤP ĐỘ 0}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+
+
+
+
+\begin{center}
+	{\bf KHÔI PHỤC TƯ DUY HÌNH HỌC CƠ BẢN}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2714-TN]
+
+\begin{enumerate}
+	\item Đặc điểm học sinh 
+	\begin{itemize}
+		\item Học sinh không nhận biết được các yếu tố cơ bản của hình học.
+		\item Học sinh không biết vẽ các hình cơ bản: điểm, điểm nằm giữa, trung điểm, đoạn thẳng, đường thẳng, đường cong, hình tam giác, hình tròn, góc, hình chữ nhật, hình bình hành, hình thoi.
+	\end{itemize}
+	\item Mục tiêu
+	\begin{itemize}
+		\item Nhận diện hình học không gian và phẳng.
+		\item Hiểu và dùng đúng dụng cụ học hình học.
+		\item Hình dung và mô tả được các yếu tố cơ bản.
+	\end{itemize}
+\end{enumerate}
+\subsubsection{Nhận biết điểm, đoạn thẳng, tia và đường thẳng}
+\begin{ex}
+	Hãy điền tên các hình vào cột tương ứng
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{6cm}|>{\raggedright\arraybackslash}m{8cm}|>{\centering\arraybackslash}m{1.5cm}|}
+		\hline
+		Hình & Tên & Đúng \\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0,0) coordinate (O);
+			\fill (O) circle (2pt) node[above] {$O$};
+		\end{tikzpicture}
+		&  & $\square$ \\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0,0) coordinate (A)
+			+(0:3) coordinate (B)
+			+(30:3) coordinate (C)
+			+(90:2.5) coordinate (D)
+			;
+			\foreach \x/\g in {A/-90,B/180,C/90,D/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}& \begin{itemize}
+		\item Các điểm \hrulefill
+		\end{itemize}&$\square$\\ 
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0,0) coordinate (A)
+			+(0:3) coordinate (B)
+			+(0:2) coordinate (C)
+			+(50:2.5) coordinate (D)
+			;
+			\foreach \x/\g in {A/-90,B/-90,C/90,D/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}&\begin{itemize}
+		\item Các điểm \hrulefill
+		\item Ba điểm thẳng hàng là \hrulefill
+		\item Ba điểm không thẳng hàng là  
+		\item[] \hrulefill
+		\end{itemize}&$\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path
+			(0,0) coordinate (A)
+			+(0:4) coordinate (B)
+			;
+			\foreach \x/\g in {A/90,B/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			\draw (A)--(B);
+		\end{tikzpicture}
+		&  & $\square$ \\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0,0) coordinate (M)
+			+(0:3) coordinate (N)
+			+(90:2) coordinate (P)
+			+(50:2.5) coordinate (Q)
+			+(30:3) coordinate (E)
+			+(-30:1.5) coordinate (F)
+			;
+			\draw (M)--(P) (Q)--(N);
+			\foreach \x/\g in {M/-90,N/180,P/0,Q/0,E/-90,F/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture} &\begin{itemize}
+		\item Các điểm là \hrulefill
+		\item Các đoạn thẳng là \hrulefill
+		\end{itemize}& $\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0,0) coordinate (A)
+			++(85:3) coordinate (B)
+			++(-75:1.5) coordinate (C)
+			++(50:2.5) coordinate (D)
+			++(-70:3) coordinate (E)
+			++(80:3) coordinate (F)
+			;
+			\draw (A)--(B)--(C)--(D)--(E)--(F);
+			\foreach \x/\g in {A/-90,B/180,C/0,D/0,E/-90,F/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}& \begin{itemize}
+		\item Các đoạn thẳng là \hrulefill
+		\item[] \hrulefill
+		\end{itemize}&$\square$\\
+		\hline
+		\begin{tikzpicture}[line cap=round,line join=round,x=1mm,y=1mm]
+			% a ruler
+			\def\l{50} %Chiều dài thước kẻ mm
+			\pgfmathsetmacro \a{\l/10}
+			\pgfmathsetmacro \b{\l/5}
+			
+			\fill[gray!20] (0,-2) rectangle (\l,0);
+			\foreach \i in {0,...,\l} 
+			\draw (\i,0)--+(0,-2);
+			\foreach \i in {0,...,\b} 
+			\draw (5*\i,0)--+(0,-4);
+			\foreach \i in {0,...,\a}
+			\draw (10*\i,0)--++(0,-6) node[below]{\i};
+			\draw (0,-12) node[align=left,below]{cm};
+			\draw[thick,rounded corners] (-5,-20) rectangle (\l+5,0);
+			% a pink pencil
+		\end{tikzpicture}
+		&\begin{itemize}
+			\item Dụng cụ đo trong hình là \hrulefill
+		\end{itemize}&$\square$\\
+		\hline
+		\begin{tikzpicture}[line cap=round,line join=round,x=1mm,y=1mm]
+			% a ruler
+			\def\l{50} %Chiều dài thước kẻ mm
+			\pgfmathsetmacro \a{\l/10}
+			\pgfmathsetmacro \b{\l/5}
+			
+			\fill[gray!20] (0,-2) rectangle (\l,0);
+			\foreach \i in {0,...,\l} 
+			\draw (\i,0)--+(0,-2);
+			\foreach \i in {0,...,\b} 
+			\draw (5*\i,0)--+(0,-4);
+			\foreach \i in {0,...,\a}
+			\draw (10*\i,0)--++(0,-6) node[below]{\i};
+			\draw (0,-12) node[align=left,below]{cm};
+			\draw[thick,rounded corners] (-5,-20) rectangle (\l+5,0);
+			% a pink pencil
+			\path (0,3) coordinate (A)
+			(40,3) coordinate (B)
+			;
+			\draw (A)--(B);
+			\foreach \x/\g in {A/90,B/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			
+		\end{tikzpicture}
+		
+		&\begin{itemize}
+			\item Độ dài đoạn thẳng \rule{1 cm}{.5pt} có độ dài là \hrulefill
+		\end{itemize}&$\square$\\
+		\hline
+		\begin{tikzpicture}[line cap=round,line join=round,x=1mm,y=1mm]
+			% a ruler
+			\def\l{50} %Chiều dài thước kẻ mm
+			\pgfmathsetmacro \a{\l/10}
+			\pgfmathsetmacro \b{\l/5}
+			
+			\fill[gray!20] (0,-2) rectangle (\l,0);
+			\foreach \i in {0,...,\l} 
+			\draw (\i,0)--+(0,-2);
+			\foreach \i in {0,...,\b} 
+			\draw (5*\i,0)--+(0,-4);
+			\foreach \i in {0,...,\a}
+			\draw (10*\i,0)--++(0,-6) node[below]{\i};
+			\draw (0,-12) node[align=left,below]{cm};
+			\draw[thick,rounded corners] (-5,-20) rectangle (\l+5,0);
+			% a pink pencil
+			\path (10,3) coordinate (C)
+			(40,3) coordinate (D)
+			;
+			\draw (C)--(D);
+			\foreach \x/\g in {C/90,D/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			
+		\end{tikzpicture}
+		&\begin{itemize}
+			\item Độ dài đoạn thẳng \rule{1 cm}{.5pt} có độ dài là \hrulefill
+		\end{itemize}&$\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path
+			(0,0) coordinate (C)
+			+(30:2) coordinate (A)
+			+(30:4) coordinate (B)
+			+(0:4) coordinate (D)
+			;
+			\draw (C)--(D) (A)--(B);
+			\foreach \x/\g in {A/90,B/90,C/90,D/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			
+		\end{tikzpicture}
+		& \begin{itemize}
+			\item Sử dụng thước kẻ
+			\begin{itemize}
+				\item Đoạn thẳng $AB$ dài \hrulefill
+				\item Đoạn thẳng $CD$ dài \hrulefill 
+			\end{itemize}
+		\end{itemize}& $\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path
+			(0,0) coordinate (A)
+			+(0:3) coordinate (B)
+			;
+			\foreach \x/\g in {A/90,B/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			\draw[shorten <= -0.5cm, shorten >= -0.5cm] (A)--(B);
+			
+			
+		\end{tikzpicture}
+		&  & $\square$ \\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path
+			(0,0) coordinate (A)
+			+(0:3) coordinate (B)
+			(A)--(B) node[midway,above] {$d$}
+			;
+			%\foreach \x/\g in {A/90,B/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			\draw[shorten <= -0.5cm, shorten >= -0.5cm] (A)--(B);
+		\end{tikzpicture}
+		&  & $\square$ \\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\path
+			(0,0) coordinate (C)
+			+(30:2) coordinate (A)
+			+(30:4) coordinate (B)
+			+(0:4) coordinate (D)
+			
+			;
+			
+			\draw[shorten <= -0.5cm, shorten >= -0.5cm] (A)--(B);
+			\draw[shorten <= -0.5cm, shorten >= -0.5cm] (C)--(D);
+			\draw (0,1) to[out = 30, in = 150] node[midway,right] {$x$} (1,3);
+			\draw (3,3) to[bend left = 30] node[midway,above right] {$y$} (5,1);
+			
+			
+			\foreach \x/\g in {A/90,B/90,C/90,D/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			
+		\end{tikzpicture}
+		&\begin{itemize}
+			\item Đường $x$; $y$ là đường \hrulefill
+			\item Đường $AB$; $CD$ là đường \hrulefill
+			\item[] \hrulefill
+		\end{itemize}&$\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			($(B)!(A)!(C)$) coordinate (H)
+			($(A)!.5!(H)$) coordinate (M)
+			
+			;
+			\draw (A)--(B)--(C)--cycle
+			(A)--(H)
+			;
+			\foreach \x/\g in {B/180,C/0,A/90,H/-90,M/0}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+		& \begin{itemize}
+			\item Ba điểm thẳng hàng là \hrulefill
+		\end{itemize} &  $\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0:0) coordinate (A)
+			++(0:1) coordinate (B)
+			++(0:2) coordinate (C)
+			;
+			\draw (A)--(C);
+			\foreach \x/\g in {A/90,B/90,C/90}
+			\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}& \begin{itemize}
+		\item $A$, $B$, $C$ là ba điểm \hrulefill
+		\item Điểm \rule{1cm}{.5pt} là điểm ở giữa hai điểm \rule{1cm}{.5 pt} và \rule{1cm}{.5 pt}
+		\end{itemize}&  $\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0:0) coordinate (A)
+			++(0:2) coordinate (M)
+			++(0:2) coordinate (B)
+			(A)--(M) node[above,midway] {$2$ cm}
+			(B)--(M) node[above,midway] {$2$ cm}
+			;
+			\draw (A)--(B);
+			\foreach \x/\g in {A/90,B/90,M/90}
+			\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}& \begin{itemize}
+		\item Điểm \rule{1cm}{.5pt} là điểm ở giữa hai điểm \rule{1cm}{.5 pt} và \rule{1cm}{.5 pt}
+		\item Điểm \rule{1cm}{.5pt} là \rule{3cm}{.5pt} của đoạn thẳng \rule{1cm}{.5pt}
+		\end{itemize}&  $\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\draw[gray!50,xstep = .5, ystep = .5] (-.5,-2) grid +(5,4);
+			
+			\path (0:0) coordinate (A)
+			+(1.5,1.5) coordinate (B)
+			+(4,0) coordinate (C)
+			+(1.5,-1.5) coordinate (D)
+			($(D)!.5!(B)$) coordinate (M)
+			($(A)!.5!(C)$) coordinate (N)
+			
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			(A)--(C) (B)--(D)
+			;
+			\foreach \x/\g in {A/180,B/90,M/135,N/90,C/0,D/-90}
+			\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}& \begin{itemize}
+		\item Điểm \rule{1cm}{.5pt} là trung điểm của đoạn thẳng $AC$.
+		\item Điểm \rule{1cm}{.5pt} là trung điểm của đoạn thẳng $BD$.
+		\end{itemize}&  $\square$\\
+		\hline
+		\begin{tikzpicture}[scale=.7, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0:0) coordinate (M)
+			++(60:3) coordinate (N)
+			++(0:3) coordinate (P)
+			++(-45:2) coordinate (Q)
+			;
+			\draw (M)--(N)--(P)--(Q);
+			\foreach \x/\g in {M/180,N/90,P/90,Q/0}
+			\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}&\begin{itemize}
+		\item Đường $MNPQ$ là \hrulefill 
+		\end{itemize}&$\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0:0) coordinate (A)
+			++(90:2) coordinate (B)
+			++(0:3) coordinate (C)
+			++(-30:2) coordinate (D)
+			(A)--(B) node[midway,right] {$2$ cm}
+			(B)--(C) node[midway,above] {$3$ cm}
+			(C)--(D) node[above right,midway] {$2$ cm}
+			;
+			
+			\draw (A)--(B)--(C)--(D);
+			\foreach \x/\g in {A/180,B/90,C/90,D/0}
+			\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}&\begin{itemize}
+		\item Đường $ABCD$ là đường \hrulefill
+		\item[] \hrulefill
+		\item Đường $ABCD$ dài \hrulefill
+		\end{itemize}&$\square$\\
+		\hline
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0:0) coordinate (A)
+			++(90:1) coordinate (B)
+			++(0:2) coordinate (C)
+			++(-90:3) coordinate (D)
+			++(180:3) coordinate (E)
+			;
+			
+			\draw (A)--(B)--(C)--(D)--(E);
+			\foreach \x/\g in {A/180,B/90,C/90,D/0,E/180}
+			\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}&\begin{itemize}
+		\item Sử dụng thước kẻ đo
+		\begin{itemize}
+			\item Đoạn thẳng $AB$ dài \hrulefill
+			\item Đoạn thẳng $BC$ dài \hrulefill
+			\item Đoạn thẳng $CD$ dài \hrulefill
+			\item Đoạn thẳng $DE$ dài \hrulefill
+		\end{itemize}
+		\end{itemize}&$\square$\\
+		\hline
+	\end{longtable} 
+	\end{center}
+	
+	
+	
+	
+\end{ex}
+
+
+\begin{ex}
+	Hãy vẽ hình theo mô tả vào cột tương ứng
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{6cm}|@{}c@{}|>{\centering\arraybackslash}m{1.5cm}|}
+			\hline
+			Mô tả & Hình vẽ & Đúng \\
+			\hline
+			\begin{itemize}
+				\item Vẽ điểm $A$
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ ba điểm $M$, $N$, $P$ thẳng hàng.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ ba điểm $A$, $B$, $C$ không thẳng hàng.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ đoạn thẳng $CD$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ đường thẳng $d$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ đường thẳng $EF$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ đoạn thẳng $MN$ có độ dài bằng $3$ cm.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ một đường cong bất kì, tên đường cong là $z$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Cho hai điểm $A$ và $B$ phân biệt. Hãy vẽ một điểm $M$ nằm giữa hai điểm $A$ và $B$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,5);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Cho hai điểm $M$ và $N$ phân biệt. Hãy vẽ đoạn thẳng $MN$. 
+				\item Xác định điểm $P$ là trung điểm của $M$ và $N$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,7);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ đoạn thẳng $AB$ dài $5$\,cm.
+				\item Vẽ điểm $M$ nằm giữa hai điểm $A$ và $B$ và cách điểm $A$ một khoảng $2$\,cm.
+				\item Vẽ điểm $N$ là trung điểm của đoạn thẳng $AB$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,9);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ một đường gấp khúc bất kì $ABCD$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Vẽ đường gấp khúc $MNPQ$, biết $MN=2$\,cm, $NP=3$\,cm, $PQ=2$\,cm.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,5);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item 
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item 
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item 
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item 
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item 
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item 
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item 
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item 
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,3);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+		\end{longtable} 
+	\end{center}
+
+\end{ex}
+
+
+
+
+\subsubsection{Nhận biết góc, số đo góc}
+
+\begin{ex}
+	Hãy điền tên các hình vào cột tương ứng
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{6cm}|>{\centering\arraybackslash}m{8cm}|>{\centering\arraybackslash}m{1.5cm}|}
+			\hline
+			Hình & Tên & Đúng \\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (O)
+				+(0:4) coordinate (A)
+				+(60:3) coordinate (B)
+				;
+				\draw (A)--(O)--(B)
+				;
+				\foreach \x/\g in {B/180,O/-90,A/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Góc đỉnh \rule{1 cm}{.5pt}; cạnh \hrulefill
+			\end{itemize}
+			& $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=.4, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+				\draw (6,0) arc [radius=6, start angle=0, end angle=180] -- (-6,-0.5) -- (6,-0.5) -- cycle;
+				\foreach \i in {0,10,...,180}{
+					\draw[red] (\i:5.2) -- (\i:6);
+					\node[red, rotate=-90+\i] at (\i:5) {\i};
+					\node[rotate=90-\i] at (180-\i:4.5) {\i};
+					\draw (\i:1) -- (\i:3);
+				}
+				\foreach \i in {0,1,...,180}{
+					\ifthenelse{\intcalcMod{\i}{10}=0}{
+					}{
+						\ifthenelse{\intcalcMod{\i}{10}=5}{
+							\draw[blue] (\i:5.4) -- (\i:6);
+						}{
+							\draw (\i:5.6) -- (\i:6);
+						}
+					}
+				}
+				\draw[->, line width=1] (0,0) -- (4,0);
+				\draw[->, line width=1] (0,0) -- (0,4);
+				\draw[->, line width=1] (0,0) -- (-4,0);
+				\filldraw[fill=white] (0,0) circle [radius=0.2] node {+};
+			\end{tikzpicture} 
+			& \begin{itemize}
+				\item Thước \hrulefill
+			\end{itemize}&$\square$\\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=.4, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+				\draw (6,0) arc [radius=6, start angle=0, end angle=180] -- (-6,-0.5) -- (6,-0.5) -- cycle;
+				\foreach \i in {0,10,...,180}{
+					\draw[red] (\i:5.2) -- (\i:6);
+					\node[red, rotate=-90+\i] at (\i:5) {\i};
+					\node[rotate=90-\i] at (180-\i:4.5) {\i};
+					\draw (\i:1) -- (\i:3);
+				}
+				\foreach \i in {0,1,...,180}{
+					\ifthenelse{\intcalcMod{\i}{10}=0}{
+					}{
+						\ifthenelse{\intcalcMod{\i}{10}=5}{
+							\draw[blue] (\i:5.4) -- (\i:6);
+						}{
+							\draw (\i:5.6) -- (\i:6);
+						}
+					}
+				}
+				\draw[->, line width=1] (0,0) -- (4,0);
+				\draw[->, line width=1] (0,0) -- (0,4);
+				\draw[->, line width=1] (0,0) -- (-4,0);
+				\filldraw[fill=white] (0,0) circle [radius=0.2] node {+};
+				\path
+				(0,0) coordinate (O) node[below= 5mm] {\huge $O$}
+				(0:7) coordinate (B) node[above] {\huge $B$}
+				(30:7) coordinate (A) node[above] {\huge $A$}
+				;
+				\fill[opacity=.5] (O) circle (4pt);
+				\draw[ultra thick,opacity=.5,cyan] (B)--(O)--(A);
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Số đo góc đỉnh \rule{2cm}{.5pt}; cạnh \rule{2cm}{.5pt} là \hrulefill
+			\end{itemize} &$\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=.4, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+				\draw (6,0) arc [radius=6, start angle=0, end angle=180] -- (-6,-0.5) -- (6,-0.5) -- cycle;
+				\foreach \i in {0,10,...,180}{
+					\draw[red] (\i:5.2) -- (\i:6);
+					\node[red, rotate=-90+\i] at (\i:5) {\i};
+					\node[rotate=90-\i] at (180-\i:4.5) {\i};
+					\draw (\i:1) -- (\i:3);
+				}
+				\foreach \i in {0,1,...,180}{
+					\ifthenelse{\intcalcMod{\i}{10}=0}{
+					}{
+						\ifthenelse{\intcalcMod{\i}{10}=5}{
+							\draw[blue] (\i:5.4) -- (\i:6);
+						}{
+							\draw (\i:5.6) -- (\i:6);
+						}
+					}
+				}
+				\draw[->, line width=1] (0,0) -- (4,0);
+				\draw[->, line width=1] (0,0) -- (0,4);
+				\draw[->, line width=1] (0,0) -- (-4,0);
+				\filldraw[fill=white] (0,0) circle [radius=0.2] node {+};
+				\path
+				(0,0) coordinate (O) node[below= 5mm] {\huge $O$}
+				(0:7) coordinate (B) node[above] {\huge $B$}
+				(90:7) coordinate (A) node[above] {\huge $A$}
+				;
+				\fill[opacity=.5] (O) circle (4pt);
+				\draw[ultra thick,opacity=.5,cyan] (B)--(O)--(A);
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Số đo góc đỉnh \rule{2cm}{.5pt}; cạnh \rule{2cm}{.5pt} là \hrulefill
+			\end{itemize} & $\square$\\
+			\hline
+			\begin{tikzpicture}[scale=.4, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+				\draw (6,0) arc [radius=6, start angle=0, end angle=180] -- (-6,-0.5) -- (6,-0.5) -- cycle;
+				\foreach \i in {0,10,...,180}{
+					\draw[red] (\i:5.2) -- (\i:6);
+					\node[red, rotate=-90+\i] at (\i:5) {\i};
+					\node[rotate=90-\i] at (180-\i:4.5) {\i};
+					\draw (\i:1) -- (\i:3);
+				}
+				\foreach \i in {0,1,...,180}{
+					\ifthenelse{\intcalcMod{\i}{10}=0}{
+					}{
+						\ifthenelse{\intcalcMod{\i}{10}=5}{
+							\draw[blue] (\i:5.4) -- (\i:6);
+						}{
+							\draw (\i:5.6) -- (\i:6);
+						}
+					}
+				}
+				\draw[->, line width=1] (0,0) -- (4,0);
+				\draw[->, line width=1] (0,0) -- (0,4);
+				\draw[->, line width=1] (0,0) -- (-4,0);
+				\filldraw[fill=white] (0,0) circle [radius=0.2] node {+};
+				\path
+				(0,0) coordinate (O) node[below= 5mm] {\huge $O$}
+				(0:7) coordinate (B) node[above] {\huge $B$}
+				(120:7) coordinate (A) node[above] {\huge $A$}
+				;
+				\fill[opacity=.5] (O) circle (4pt);
+				\draw[ultra thick,opacity=.5,cyan] (B)--(O)--(A);
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Số đo góc đỉnh \rule{2cm}{.5pt}; cạnh \rule{2cm}{.5pt} là \hrulefill
+			\end{itemize} & $\square$\\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=.4, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+				\draw (6,0) arc [radius=6, start angle=0, end angle=180] -- (-6,-0.5) -- (6,-0.5) -- cycle;
+				\foreach \i in {0,10,...,180}{
+					\draw[red] (\i:5.2) -- (\i:6);
+					\node[red, rotate=-90+\i] at (\i:5) {\i};
+					\node[rotate=90-\i] at (180-\i:4.5) {\i};
+					\draw (\i:1) -- (\i:3);
+				}
+				\foreach \i in {0,1,...,180}{
+					\ifthenelse{\intcalcMod{\i}{10}=0}{
+					}{
+						\ifthenelse{\intcalcMod{\i}{10}=5}{
+							\draw[blue] (\i:5.4) -- (\i:6);
+						}{
+							\draw (\i:5.6) -- (\i:6);
+						}
+					}
+				}
+				\draw[->, line width=1] (0,0) -- (4,0);
+				\draw[->, line width=1] (0,0) -- (0,4);
+				\draw[->, line width=1] (0,0) -- (-4,0);
+				\filldraw[fill=white] (0,0) circle [radius=0.2] node {+};
+				\path
+				(0,0) coordinate (O) node[below= 5mm] {\huge $O$}
+				(0:7) coordinate (B) node[above] {\huge $B$}
+				(180:7) coordinate (A) node[above] {\huge $A$}
+				;
+				\fill[opacity=.5] (O) circle (4pt);
+				\draw[ultra thick,opacity=.5,cyan] (B)--(O)--(A);
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Số đo góc đỉnh \rule{2cm}{.5pt}; cạnh \rule{2cm}{.5pt} là \hrulefill
+			\end{itemize} &$\square$ \\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (N)
+				+(0:4) coordinate (M)
+				+(45:3) coordinate (P)
+				;
+				\draw (M)--(N)--(P)
+				pic[draw, thin, angle radius = 12pt, "$45^\circ$", angle eccentricity = 1.8]{ angle = M--N--P}
+				;
+				\foreach \x/\g in {P/90,N/-90,M/-90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+			&\begin{itemize}
+				\item Số đo góc đỉnh \rule{2cm}{.5pt}; cạnh \rule{2cm}{.5pt} là \hrulefill
+			\end{itemize} &$\square$\\
+			
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (E)
+				+(0:4) coordinate (G)
+				+(90:3) coordinate (F)
+				;
+				\draw (G)--(E)--(F)
+				pic[draw, thin, angle radius = 12pt, "$90^\circ$", angle eccentricity = 1.5]{right angle = G--E--F}
+				;
+				\foreach \x/\g in {G/90,E/-90,F/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+			&\begin{itemize}
+				\item Số đo góc đỉnh \rule{2cm}{.5pt}; cạnh \rule{2cm}{.5pt} là \hrulefill
+			\end{itemize} &$\square$\\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (I)
+				+(0:3) coordinate (E)
+				+(129:3) coordinate (K)
+				;
+				\draw (E)--(I)--(K)
+				pic[draw, thin, angle radius = 12pt, "$129^\circ$", angle eccentricity = 1.6]{angle = E--I--K}
+				;
+				\foreach \x/\g in {E/90,I/-90,K/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+			&\begin{itemize}
+				\item Số đo góc đỉnh \rule{2cm}{.5pt}; cạnh \rule{2cm}{.5pt} là \hrulefill
+			\end{itemize} &$\square$\\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (F)
+				+(0:2.5) coordinate (C)
+				+(180:2.5) coordinate (H)
+				;
+				\draw (C)--(F)--(H)
+				pic[draw, thin, angle radius = 12pt, "$180^\circ$", angle eccentricity = 1.6]{angle = C--F--H}
+				;
+				\foreach \x/\g in {C/-90,F/-90,H/-90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{$\x$};
+				\foreach \x/\g in {F/-90}
+				\fill (\x) circle (2pt)
+				+(\g:3mm) node{};
+				
+			\end{tikzpicture}
+			&\begin{itemize}
+				\item Số đo góc đỉnh \rule{2cm}{.5pt}; cạnh \rule{2cm}{.5pt} là \hrulefill
+			\end{itemize} &$\square$\\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (O)
+				+(0:4) coordinate (A)
+				+(60:3) coordinate (B)
+				;
+				\draw (A)--(O)--(B)
+				;
+				\foreach \x/\g in {B/180,O/-90,A/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{};
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Đây là góc \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (O)
+				+(0:4) coordinate (A)
+				+(90:3) coordinate (B)
+				;
+				\draw (A)--(O)--(B)
+				pic[draw, angle radius = 6pt]{right angle = A--O--B}
+				;
+				\foreach \x/\g in {B/180,O/-90,A/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{};
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Đây là góc \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (O)
+				+(0:4) coordinate (A)
+				+(120:3) coordinate (B)
+				;
+				\draw (A)--(O)--(B)
+				;
+				\foreach \x/\g in {B/180,O/-90,A/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{};
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Đây là góc \hrulefill
+			\end{itemize}  & $\square$ \\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (O)
+				+(0:2) coordinate (A)
+				+(180:2) coordinate (B)
+				;
+				\draw (A)--(O)--(B)
+				;
+				\foreach \x/\g in {O/-90}
+				\fill (\x) circle (2pt)
+				+(\g:3mm) node{};
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Đây là góc \hrulefill
+			\end{itemize}  & $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=.3, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+				\path 
+				(0,0) coordinate (A)
+				+(90:1mm) coordinate (1)
+				++(0:8.8) coordinate (B)
+				+(120:1) coordinate (2)
+				(intersection of A--1 and B--2) coordinate (C)
+				
+				;
+				\draw (A)--(B)--(C)--cycle
+				
+				;
+				
+				%Vẽ gạch trên Ox
+				\foreach \x in {.6,.7,...,8}
+				\draw[thin] (\x,3mm)--(\x,0pt);
+				\foreach \x in {.5,1.5,...,7.5}
+				\draw[thin] (\x,5mm)--(\x,0pt);
+				\foreach \x/\l in {1/1,2/2,3/3,4/4,5/5,6/6,7/7,8/8}
+				\draw[thin] (\x,0mm)--(\x,6mm) node[above] {\large $\l$};
+				
+				%Vẽ gạch trên Oy
+				\foreach \y in {.6,.7,...,13}
+				\draw[thin] (4mm,\y)--(0,\y);
+				\foreach \y in {.5,1.5,...,12.5}
+				\draw[thin] (5mm,\y)--(0,\y);
+				\foreach \y/\l in {1/1,2/2,3/3,4/4,5/5,6/6,7/7,8/8,9/9,10/10,11/11,12/12,13/13}
+				\draw[thin] (0mm,\y)--(6mm,\y) node[right] {\large $\l$};
+				
+				\foreach \i in {1,2,...,4}
+				\draw[thin]  
+				(0,\i mm)-|(\i mm,0);
+			\end{tikzpicture}& \begin{itemize}
+			\item Đây là thước \hrulefill
+			\end{itemize} &$\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=.4, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+				\path 
+				(0,0) coordinate (A)
+				+(90:1mm) coordinate (1)
+				++(0:8.2) coordinate (B)
+				+(135:1) coordinate (2)
+				(intersection of A--1 and B--2) coordinate (C)
+				
+				;
+				\draw (A)--(B)--(C)--cycle
+				
+				;
+				
+				%Vẽ gạch trên Ox
+				\foreach \x in {.6,.7,...,7}
+				\draw[thin] (\x,3mm)--(\x,0pt);
+				\foreach \x in {.5,1.5,...,6.5}
+				\draw[thin] (\x,5mm)--(\x,0pt);
+				\foreach \x/\l in {1/1,2/2,3/3,4/4,5/5,6/6,7/7}
+				\draw[thin] (\x,0mm)--(\x,6mm) node[above] {$\l$};
+				
+				
+				
+				%Vẽ gạch trên Oy
+				\foreach \y in {.6,.7,...,7}
+				\draw[thin] (4mm,\y)--(0,\y);
+				\foreach \y in {.5,1.5,...,6.5}
+				\draw[thin] (5mm,\y)--(0,\y);
+				\foreach \y/\l in {1/1,2/2,3/3,4/4,5/5,6/6,7/7}
+				\draw[thin] (0mm,\y)--(6mm,\y) node[right] {$\l$};
+				
+				\foreach \i in {1,2,...,4}
+				\draw[thin]  
+				(0,\i mm)-|(\i mm,0);
+			\end{tikzpicture}& \begin{itemize}
+			\item Đây là thước \hrulefill
+			\end{itemize} &$\square$\\
+			\hline
+		\end{longtable} 
+	\end{center}
+	
+\end{ex}
+
+\subsubsection{Nhận diện hình phẳng}
+\begin{ex}
+	Hãy viết tên các hình vào cột tương ứng
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{6cm}|>{\raggedright\arraybackslash}m{8cm}|>{\centering\arraybackslash}m{1.5cm}|}
+			\hline
+			Hình & Tên & Đúng \\
+			\hline
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)
+				;
+				\draw (A)--(B)--(C)--cycle
+				;
+				\foreach \x/\g in {B/180,C/0,A/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{};
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(120:3) coordinate (A)
+				;
+				\draw (A)--(B)--(C)--cycle
+				;
+				\foreach \x/\g in {B/180,C/0,A/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{};
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(90:3) coordinate (A)
+				;
+				\draw (A)--(B)--(C)--cycle
+				;
+				\draw[thin] pic[draw, angle radius = 6pt]{right angle = C--B--A};
+				\foreach \x/\g in {B/180,C/0,A/90}
+				\fill (\x) circle (0pt)
+				+(\g:3mm) node{};
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path 
+				(0,0) coordinate (D)
+				+(5,0) coordinate (C)
+				+(1,3) coordinate (A)
+				+(3,2.5) coordinate (B)
+				;
+				\draw (A)--(B)--(C)--(D)--cycle
+				;
+			\end{tikzpicture}& \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=2mm]
+				\path 
+				(0:0) coordinate (D)
+				+(0:5) coordinate (C)
+				+(70:3) coordinate (A)
+				($(A)+(0:3)$) coordinate (B)
+				;
+				\draw (A)--(B)--(C)--(D)--cycle
+				;
+			\end{tikzpicture} & \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\canh{4}
+				\path 
+				(0:0) coordinate (A)
+				++(0:\canh) coordinate (B)
+				++(-90:\canh) coordinate (C)
+				($(A)+(C)-(B)$) coordinate (D)
+				;
+				\draw (A)--(B)--(C)--(D)--cycle
+				;
+			\end{tikzpicture}
+			& \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path 
+				(0:0) coordinate (D)
+				+(0:4) coordinate (C)
+				+(65:3) coordinate (A)
+				($(A)+(C)-(D)$) coordinate (B)
+				;
+				\draw 
+				(A)--(B)--(C)--(D)--cycle
+				;
+			\end{tikzpicture}& \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline\vspace*{10pt}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path 
+				(0:0) coordinate (D)
+				+(0:5) coordinate (C)
+				+(90:3) coordinate (A)
+				($(A)+(C)-(D)$) coordinate (B)
+				;
+				\draw 
+				(A)--(B)--(C)--(D)--cycle
+				;
+			\end{tikzpicture}& \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline
+			\vspace*{10pt}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\goc{50}
+				\def\canh{3}
+				\path 
+				(0:0) coordinate (A)
+				[shift = (\goc/2:\canh)] coordinate (B)
+				[shift = (-\goc/2:\canh)] coordinate (C)
+				($(A)+(C)-(B)$) coordinate (D)
+				;
+				\draw 
+				(A)--(B)--(C)--(D)--cycle
+				;
+			\end{tikzpicture} & \begin{itemize}
+				\item Hình \hrulefill
+			\end{itemize} & $\square$ \\
+			\hline
+		\end{longtable} 
+	\end{center}
+	
+\end{ex}
+
+
+
+

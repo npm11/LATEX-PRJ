@@ -1,0 +1,1775 @@
+\begin{name}{BÀI TẬP VÍ DỤ}
+	{SỰ ĐỒNG BIẾN VÀ NGHỊCH BIẾN CỦA HÀM SỐ}
+	{1.3.3.1}
+	{\namhoc}
+\end{name}
+
+
+
+
+\begin{dang}{Xét tính đơn điệu của hàm số cho bởi công thức}
+	\textit{Bước 1.} Tìm tập xác định $\mathscr{D}$ của hàm số.\\
+	\textit{Bước 2.} Tính đạo hàm $f'(x)$ của hàm số. Tìm các điểm $x_1$; $x_2$;\ldots; $x_n$ thuộc $\mathscr{D}$ mà tại đó đạo hàm $f'(x)$ bằng $0$ hoặc không tồn tại.\\
+	\textit{Bước 3.} Sắp xếp các điểm $x_1$; $x_2$;\ldots; $x_n$ theo thứ tự tăng dần, xét dấu $f'(x)$ và lập bảng biến thiên.\\
+	\textit{Bước 4.} Nêu kết luận về các khoảng đồng biến, nghịch biến của hàm số.
+\end{dang}
+
+
+\begin{vd}%%[Cánh Diều, Mức 2]%[BG12new-4in1, Trần Hoà]%[[2D1H1-1]
+	Tìm khoảng đồng biến, nghịch biến của hàm số $y=-2x^2+4x+3$.
+	\loigiai{
+		Hàm số đã cho có tập xác định là $\mathbb{R}$.\\
+		Ta có: $y'=-4x+4$;\\
+		$y'=0\Leftrightarrow -4x+4=0\Leftrightarrow x=1$.\\
+		Ta có bảng xét dấu $y'$ như sau:
+		\begin{center}
+			\begin{tikzpicture}[font=\footnotesize,thick,>=stealth]
+				\tikzset{double style/.append style={double distance=1.5pt}}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6, $y'$ /0.6}
+				{$-\infty$,$1$,$+\infty$}
+				\tkzTabLine{ ,+,$0$,-, }
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số đồng biến trên khoảng $(-\infty;1)$; nghịch biến trên khoảng $(1;+\infty)$.
+	}
+\end{vd}
+\begin{vd}%%[Cánh Diều, Mức 2]%[BG12new-4in1, Trần Hoà]%[[2D1H1-1]
+	Tìm các khoảng đơn điệu của hàm số $y=x^3-3x^2-9x+1$.
+	\loigiai{
+		Hàm số đã cho có tập xác định là $\mathbb{R}$.\\
+		Ta có: $y'=3x^2-6x-9$;\\
+		$y'=0\Leftrightarrow 3x^2-6x-9=0\Leftrightarrow x=-1$ hoặc $x=3$.\\
+		Bảng biến thiên của hàm số như sau:
+		\begin{center}
+			\begin{tikzpicture}[font=\footnotesize,>=stealth]
+				\tikzset{double style/.append style={double distance=1.5pt}}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6,$y'$ /0.6,$y$ /2}
+				{$-\infty$,$-1$,$3$,$+\infty$}
+				\tkzTabLine{ ,+,z,-,z,+, }
+				\tkzTabVar{-/$-\infty$,+/$6$,-/$-26$,+/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số đồng biến trên mỗi khoảng $(-\infty;-1)$ và $(3;+\infty)$; nghịch biến trên khoảng $(-1;3)$.
+	}
+\end{vd}
+\begin{vd}%%[Mức 2]%[BG12new-4in1, Trần Hoà]%[[2D1H1-1]
+	Tìm các khoảng đơn điệu của hàm số $y=-\dfrac{1}{3}x^3+x^2-x+5$.
+	\loigiai{
+		Hàm số đã cho có tập xác định là $\mathbb{R}$.\\
+		Ta có: $y'=-x^2+2x-1=(x-1)^2$;\\
+		$y'\leq 0,\forall x\in \mathbb{R}$ và $y'=0\Leftrightarrow x=1$.\\
+		Bảng biến thiên của hàm số như sau:
+		\begin{center}
+			\begin{tikzpicture}[font=\footnotesize,>=stealth]
+				\tikzset{double style/.append style={double distance=1.5pt}}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6,$y'$ /0.6,$y$ /2}
+				{$-\infty$,$+\infty$}
+				\tkzTabLine{ ,-, }
+				\tkzTabVar{+/$+\infty$,-/$-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số nghịch biến trên $\mathbb{R}$.
+	}
+\end{vd}
+\begin{vd}%%[Mức 2]%[BG12new-4in1, Trần Hoà]%[[2D1H1-1]
+	Tìm các khoảng đơn điệu của hàm số $y=\dfrac{x^2+4}{x}$.
+	\loigiai{
+		Hàm số đã cho có tập xác định là $\mathbb{R}\setminus\{0\}$.\\
+		Ta có: $y'=\dfrac{x^2-4}{x^2}$ với $x\neq 0$;\\
+		$y'= 0\Leftrightarrow x^2-4=0\Leftrightarrow x=-2$ hoặc $x=2$.\\
+		Bảng biến thiên của hàm số như sau:
+		\begin{center}
+			\begin{tikzpicture}[font=\footnotesize,>=stealth]
+				\tikzset{double style/.append style={double distance=1.5pt}}
+				\tkzTabInit[nocadre=false,lgt=1,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6,$y'$ /0.6,$y$ /2}
+				{$-\infty$,$-2$,$0$,$2$,$+\infty$}
+				\tkzTabLine{,+,$0$,-,d,-,$0$,+,}
+				\tkzTabVar{-/$-\infty$,+/$-4$,-D+/$-\infty$/$+\infty$,-/$4$,+/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số đồng biến trên mỗi khoảng $(-\infty;-2)$ và $(2;+\infty)$; nghịch biến trên mỗi khoảng $(-2;0)$ và $(0;2)$.
+	}
+\end{vd}
+\begin{vd}%%[Mức 2]%[BG12new-4in1, Trần Hoà]%[[2D1H1-1]
+	Tìm các khoảng đơn điệu của hàm số $y=-x^4+4x^2-3$.
+	\loigiai{
+		Tập xác định của hàm số $y=-x^4+4x^2-3$ là $ \mathscr{D}=\mathbb{R}$.\\
+		Ta có $y'=-4x^3+8x$.
+		Cho 	{\allowdisplaybreaks
+			\begin{eqnarray*}
+				y'=0 &\Leftrightarrow& -4x^3+8x=0 \Leftrightarrow 4x(-x^2+2)=0\\
+				&\Leftrightarrow&
+				\hoac{&x=0\\&-x^2+2=0}\Leftrightarrow \hoac{&x=0\\&x=\pm\sqrt{2}.}
+			\end{eqnarray*}
+			Bảng biến thiên
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[lgt=1,espcl=3]
+					{$x$/0.7,$y'$/0.7,$y$/2}
+					{$-\infty$,$-\sqrt{2}$,$0$,$\sqrt{2}$,$+\infty$}
+					\tkzTabLine{,+,0,-,0,+,0,-,}
+					\tkzTabVar{-/$-\infty$,+/ $1$/,-/$-3$,+/$1$,-/$-\infty$}
+				\end{tikzpicture}
+			\end{center}
+			Vậy hàm số đồng biến trên mỗi khoảng $(-\infty;-\sqrt{2})$ và $(0;\sqrt{2})$,\\
+			\indent{ } hàm số nghịch biến trên mỗi khoảng $(-\sqrt{2};0)$ và $(\sqrt{2};+\infty)$.	}	
+	}
+\end{vd}
+\begin{vd}%%[Mức 2]%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Tìm các khoảng đồng biến, nghịch biến của hàm số $y=\sqrt{x^2-1}$.
+	\loigiai{
+		Tập xác định: $\mathscr{D}=(-\infty;-1]\cup [1;+\infty)$.\\
+		Đạo hàm: $y'=\dfrac{x}{\sqrt{x^2-1}}$ với $x\in (-\infty;-1)\cup (1;+\infty)$.\\
+		Cho $y'=0\Leftrightarrow x=0 \notin \mathscr{D}$
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1,espcl=3]
+				{$x$/0.7,$y'$/0.7,$y$/2}
+				{$-\infty$,$-1$,$1$,$+\infty$}
+				\tkzTabLine{,-,d,h,d,+,}
+				\tkzTabVar{+/$+\infty$,-H/$0$,-/$0$,+/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số nghịch biến trên khoảng $(-\infty;-1)$ và đồng biến trên khoảng $(1;+\infty)$.
+	}
+\end{vd}
+\begin{vd}%%[Mức 2]%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Tìm các khoảng đồng biến, nghịch biến của hàm số $y=\ln\left(x+\sqrt{9+x^2}\right)$.
+	\loigiai{Ta có $x+\sqrt{9+x^2}> x+|x|\ge 0,~\forall x\in\mathbb{R}$.
+		Tập xác định: $\mathscr{D}=\mathbb{R}$.\\
+		Đạo hàm: $y'=\dfrac{1}{x+\sqrt{9+x^2}}\cdot\left(1+\dfrac{x}{\sqrt{9+x^2}}\right)=\dfrac{1}{\sqrt{9+x^2}}>0,~\forall x\in\mathbb{R}$.\\
+		Vậy hàm số nghịch biến trên khoảng $(-\infty;+\infty)$ 
+	}
+\end{vd}
+\begin{vd}%%[CTST, Mức 2]%[TeX hóa SGK CTST 12]%[Phạm Tiến Long]%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Chứng minh rằng hàm số $g(x)=\dfrac{x}{x-1}$ nghịch biến trên khoảng $(1;+\infty)$.
+	\loigiai{
+		Hàm số xác định trên $(1;+\infty)$.\\
+		Ta có $g'(x)=-\dfrac{1}{(x-1)^2}<0$ với mọi $x\in(1;+\infty)$.\\
+		Vậy $g(x)$ nghịch biến trên khoảng $(1 ;+\infty)$.
+	}
+\end{vd}
+\begin{vd}%%[CTST, Mức 2]%[TeX hóa SGK CTST 12]%[Phạm Tiến Long]%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	Chứng minh rằng hàm số $f(x)=3x-\sin x$ đồng biến trên $\mathbb{R}$.
+	\loigiai{
+		Tập xác định $\mathscr{D}=\mathbb{R}$.\\
+		Ta có $f'(x)=3-\cos x$.\\
+		Vì $-1\le \cos x\le 1$ nên $3-\cos x>0$, $\forall x\in \mathbb{R}$.\\
+		Suy ra $f'(x)>0$,  $\forall x\in \mathbb{R}$.\\
+		Vậy hàm số $f(x)=3x-\sin x$ đồng biến trên $\mathbb{R}$.
+	}
+\end{vd}
+\begin{vd}%%[Mức 3]%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $y=f(x)=\dfrac{x-1}{x-4}$. Mỗi  khẳng định sau đúng hay sai?
+	\choiceTF
+	{$y'=\dfrac{-2}{(x-4)^2}$}
+	{Hàm số nghịch biến trên $(-\infty;4)\cup (4;+\infty)$}
+	{\True Tiếp tuyến của đồ thị hàm số tại giao điểm của đồ thị với trục hoành là $x+3y-1=0$}
+	{\True Hàm số $y=f(\sin x)$ đồng biến trên khoảng $\left(\dfrac{\pi}{2};\pi\right)$ }
+	\loigiai{
+		
+		\begin{itemchoice}
+			\itemch Sai. Ta có $y'=\dfrac{1\cdot (x-4)-1\cdot (x-1)}{(x-4)^2}=\dfrac{-3}{(x-4)^2}$.
+			\itemch Sai. Do $y'=\dfrac{-3}{(x-4)^2}<0\,\forall x\neq 4$ nên hàm số nghịch biến trên các khoảng $(-\infty; 4)$ và $(4;+\infty)$.
+			\itemch Đúng. Đồ thị cắt trục hoành tại $A(1;0)$. Ta có  $y'(1)=-\dfrac{1}{3}$.\\
+			Phương trình tiếp tuyến là $y=-\dfrac{1}{3}(x-1)\Leftrightarrow x+3y-1=0$.
+			\itemch Đúng. Vì $y=f(\sin x)=\dfrac{\sin x-1}{\sin x-4}$ do đó $y'=\dfrac{-3\cos x}{(\sin x-4)^2}$.\\
+			Khi $\dfrac{\pi}{2}<x<\pi$ thì $\cos x<0\Rightarrow y'>0$, đo đó hàm số đồng biến trên khoảng $\left(\dfrac{\pi}{2};\pi\right)$.
+		\end{itemchoice}
+	}	
+\end{vd}
+\begin{vd}%%[Mức 3]%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $y=x\mathrm{e}^x$. Mỗi khẳng định sau đúng hay sai?
+	\choiceTF
+	{$y'=\mathrm{e}^x$}
+	{\True Hàm số đồng biến trên khoảng $(-1;+\infty)$}
+	{$y+y'=y''$}
+	{\True $y\left(2^{2023}\right)<y\left(2^{2024} \right)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Ta có $y'=x'\cdot \mathrm{e}^x+(\mathrm{e}^x)'\cdot x=\mathrm{e}^x+x\mathrm{e}^x=(1+x)\mathrm{e}^x$.
+			\itemch Đúng. $y'=(1+x)\mathrm{e}^x$. Có $y'>0\Leftrightarrow (1+x)\mathrm{e}^x>0\Leftrightarrow 1+x>0\Leftrightarrow x>-1$.\\
+			Vậy hàm số đồng biến trên khoảng $(-1;+\infty)$.
+			\itemch Sai. Ta có $y''=(1+x)'\cdot\mathrm{e}^x+\left(\mathrm{e}^x\right)'\cdot (1+x)=\mathrm{e}^x +(1+x)\mathrm{e}^x=(2+x)\mathrm{e}^x$.\\
+			Lại có $y+y'=x\mathrm{e}^x+(1+x)\mathrm{e}^x=(1+2x)\mathrm{e}^x$. Suy ra $y+y'\neq y''$.
+			\itemch Đúng. Vì hàm số đồng biến trên khoảng $(-1;+\infty)$ và $-1<2^{2023}<2^{2024}$ nên $y\left(2^{2023}\right)<y\left(2^{2024} \right)$.
+		\end{itemchoice}
+	}	
+\end{vd}
+\Opensolutionfile{ans}[ans/ans-SA-Bai1-Dang1-VD]
+\begin{vd}%%[Mức 3]%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $y=f(x)$ có đạo hàm $f'(x)=(1-x)x$. Hỏi khoảng nghịch biến của hàm số $y=f(3-2x)$ có độ dài lớn nhất bằng bao nhiêu?
+	\par\shortans{$0{,}5$}
+	\loigiai{
+		Ta có $f'(x)=0\Rightarrow\hoac{&x=1\\&x=0.}$\\
+		Bảng xét dấu
+		\begin{center}
+			\begin{tikzpicture}\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6,$f'$ /0.6}
+				{$-\infty$,$0$,$1$,$+\infty$}
+				\tkzTabLine{,-,$0$,+,$0$,-,}
+			\end{tikzpicture}
+		\end{center}
+		Ta có $y=f(3-2x)\Rightarrow y'=-2f'(3-2x)$.\\
+		Từ bảng bảng xét dấu $y'=f'(x)$, ta có hàm số $y=f(3-2x)$ nghịch biến khi\\ $y'=-2f'(3-2x)<0\Leftrightarrow f'(3-2x)>0\Leftrightarrow 0<3-2x<1\Leftrightarrow \dfrac{3}{2}>x>1$.\\
+		Vậy hàm số nghịch biến trên khoảng $\left(1;\dfrac{3}{2}\right)$.\\ Do đó khoảng nghịch biến có độ dài lớn nhất là $\dfrac{3}{2}-1=0{,}5$.
+		
+	}
+\end{vd}
+\Closesolutionfile{ans}
+\newpage
+\begin{center}
+%	\vspace*{18pt}
+	{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Tìm các khoảng đơn điệu của hàm số $y=-x^3+6x^2-9x+4$.
+	\loigiai{
+		Hàm số $y=-x^3+6x^2-9x+4$ có tập xác định $\mathscr{D}=\mathbb{R}$.\\
+		Ta có $y'=-3x^2+12x-9$. Cho 
+		{\allowdisplaybreaks
+			\begin{eqnarray*}
+				y'&=&0 \Leftrightarrow -3x^2+12x-9=0\\
+				&\Leftrightarrow&
+				\hoac{&x=1\\&x=3.}
+		\end{eqnarray*}}	
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1,espcl=3]
+				{$x$/0.7,$y'$/0.7,$y$/2}
+				{$-\infty$,$1$,$3$,$+\infty$}
+				\tkzTabLine{,-,0,+,0,-,}
+				\tkzTabVar{+/$+\infty$,-/ $0$/,+/$4$,-/$-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số nghịch biến trên mỗi khoảng $(-\infty;1)$, $(3;+\infty)$ và đồng biến trên khoảng $(1;3)$.	
+	}
+\end{bt}	
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Tìm các khoảng đơn điệu của hàm số $y=x^4-6x^2+8x+1$.
+	\loigiai{
+		Hàm số $y=x^4-6x^2+8x+1$ có tập xác định $\mathscr{D}=\mathbb{R}$.\\
+		Ta có $y'=4x^3-12x+8=0=4(x-1)^2(x+2)$.
+		{\allowdisplaybreaks
+			\begin{eqnarray*}
+				y'=0 &\Leftrightarrow& 4(x-1)^2(x+2)=0\\ 
+				&\Leftrightarrow&
+				\hoac{&x=-2\\&x=1.}
+		\end{eqnarray*}}			
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1,espcl=3]
+				{$x$/0.7,$y'$/0.7,$y$/2}
+				{$-\infty$,$-2$,$1$,$+\infty$}
+				\tkzTabLine{,-,0,+,0,+,}
+				\tkzTabVar{+/$+\infty$,-/ $-23$/,R,+/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số nghịch biến trên khoảng $(-\infty;-2)$ và đồng biến trên khoảng $(-2;+\infty)$.
+	}
+\end{bt}
+
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Tìm các khoảng đơn điệu của hàm số $y=\dfrac{3-2x}{x+7}$.
+	\loigiai{
+		Hàm số $y=\dfrac{3-2x}{x+7}=\dfrac{-2x+3}{x+7}$ có tập xác định $ \mathscr{D}=\mathbb{R}\setminus \{-7\}$.\\
+		Ta có $y'=\dfrac{-17}{(x+7)^2}<0,\forall x \neq -7$.\\
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1,espcl=4]
+				{$x$/0.7,$y'$/0.7,$y$/2}
+				{$-\infty$,$-7$,$+\infty$}
+				\tkzTabLine{,-,d,-,}
+				\tkzTabVar{+/$-2$,-D+/$-\infty$/$+\infty$,-/$-2$}
+			\end{tikzpicture}
+		\end{center}
+		Hàm số đã cho nghịch biến trên mỗi khoảng $(-\infty;-7)$ và $(-7;+\infty)$.
+	}
+\end{bt}
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Tìm các khoảng đơn điệu của hàm số $y=\dfrac{x^2-x+1}{x-1}$.
+	\loigiai{
+		Hàm số $y=\dfrac{x^2-x+1}{x-1}$ có tập xác định $\mathscr{D}=\mathbb{R}\setminus \{1\}$.\\
+		Ta có $y'=\dfrac{x^2-2x}{(x-1)^2},\forall x\in \mathscr{D}$.
+		{\allowdisplaybreaks
+			\begin{eqnarray*}
+				y'=0 &\Leftrightarrow& \dfrac{x^2-2x}{(x-1)^2}=0 \Leftrightarrow x^2-2x=0\\
+				& \Leftrightarrow&
+				\hoac{&x=0\\&x=-2.}
+		\end{eqnarray*}}			
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1,espcl=3]
+				{$x$/0.7,$y'$/0.7,$y$/2}
+				{$-\infty$,$0$,$1$,$2$,$+\infty$}
+				\tkzTabLine{,+,$0$,-,d,-,$0$,+,}
+				\tkzTabVar{-/$-\infty$,+/$-1$,-D+/$-\infty$/$+\infty$,-/$3$,+/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Hàm số đồng biến biến trên mỗi khoảng $(-\infty;0)$ và $(2;+\infty)$\\
+		Hàm số nghịch biến trên mỗi khoảng $(0;1)$ và $(1;2)$.
+	}
+\end{bt}
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Tìm các khoảng đồng biến, nghịch biến của hàm số $y=x+\sqrt{16-x^2}$.
+	\loigiai{
+		Tập xác định: $\mathscr{D}=[-4;4]$.\\
+		Đạo hàm: $y'=1-\dfrac{x}{\sqrt{16-x^2}}=\dfrac{\sqrt{16-x^2}-x}{\sqrt{16-x^2}}$ với $x\in (-4;4)$
+		{\allowdisplaybreaks
+			\begin{eqnarray*}
+				y'=0
+				&\Leftrightarrow&
+				\heva{&\sqrt{16-x^2}=x\\&x>0}\\
+				&\Leftrightarrow&
+				\heva{&x>0\\&x^2=8}
+				\Leftrightarrow
+				x=2\sqrt{2}.
+		\end{eqnarray*}}	
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1,espcl=3]
+				{$x$/0.7,$y'$/0.7,$y$/2}
+				{$-\infty$,$-4$,$2\sqrt{2}$,$4$,$+\infty$}
+				\tkzTabLine{,h,d,+,$0$,-,d,h,}
+				\tkzTabVar{+H/,-/$-4$,+/$4\sqrt{2}$,-H/$4$,}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số đồng biến trên khoảng $(-4;2\sqrt{2})$ và nghịch biến trên khoảng $(2\sqrt{2};4)$.
+	}
+\end{bt}
+\newpage
+\begin{center}
+	%	\vspace*{18pt}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+%\subsubsection{Bài tập chọn đáp án đúng}
+\setcounter{ex}{0}
+\Opensolutionfile{ans}[ans/ans-Bai1-Dang1]
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Cho hàm số $y=-x^3+3x^2-3x+2$. Khẳng định nào sau đây là khẳng định đúng?
+	\choice
+	{Hàm số đồng biến trên $\mathbb{R}$}
+	{\True Hàm số nghịch biến trên $\mathbb{R}$}
+	{Hàm số đồng biến trên khoảng $(-\infty;1)$ và nghịch biến trên khoảng $(1;+\infty)$}
+	{Hàm số nghịch biến trên khoảng $(-\infty;1)$ và đồng biến trên khoảng $(1;+\infty)$}
+	\loigiai{
+		Tập xác định: $\mathscr{D}=\mathbb{R}$.\\
+		Ta có $y'=-3x^2+6x-3=-3(x-1)^2\le 0,\forall x\in\mathbb{R}$. Vậy hàm số đã cho nghịch biến trên $\mathbb{R}$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Các khoảng đồng biến của hàm số $y=x^4-8x^2-4$ là
+	\choice
+	{$(-\infty;-2)$ và $(0;2)$}
+	{$(-2;0)$ và $(0;+\infty)$}
+	{\True $(-2;0)$ và $(2;+\infty)$}
+	{$(-\infty;-2)$ và $(2;+\infty)$}
+	\loigiai{Ta có tập xác định của hàm số là $\mathscr{D}=\mathbb{R}$ và $y'=4x^3-16x$ nên $y'=0\Leftrightarrow \hoac{&x=0\\&x=-2\\&x=2.}$\\
+		Khi đó $y'\ge 0\Leftrightarrow 4x^3-16x\ge 0\Leftrightarrow \hoac{&x\ge 0\\&-2\le x\le 0.}$\\
+		Vậy hàm số đồng biến trên các khoảng $(-2;0)$ và $(2;+\infty)$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Cho hàm số $y=\dfrac{3-x}{x+1}$. Mệnh đề nào sau đây đúng?
+	\choice
+	{\True Hàm số nghịch biến trên khoảng $(-\infty;-1)$}
+	{Hàm số nghịch biến trên $\mathbb{R}$}
+	{Hàm số đồng biến trên khoảng $(-\infty;-1)$}
+	{Hàm số đồng biến trên $\mathbb{R}$}
+	\loigiai{
+		Tập xác định của hàm số là $\mathscr D =\mathbb{R} \setminus \{-1\}$. Ta có $y'=-\dfrac{4}{(x+1)^2}<0,~\forall x \neq -1$.\\ Do đó, hàm số đã cho nghịch biến trên mỗi khoảng $(-\infty;-1)$, $(-1;+\infty)$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Cho hàm số $y=x+\dfrac{1}{x}$. Mệnh đề nào sau đây đúng?
+	\choice
+	{Hàm số nghịch biến trên khoảng $(-\infty;-1)$}
+	{Hàm số nghịch biến trên khoảng $(-1;1)$}
+	{Hàm số đồng biến trên khoảng $(-1;+\infty)$}
+	{\True Hàm số nghịch biến trên khoảng $(-1;0)$}
+	\loigiai{
+		Tập xác định của hàm số là $\mathscr D =\mathbb{R} \setminus \{0\}$. Ta có $y'=1-\dfrac{1}{x^2}=\dfrac{x^2-1}{x^2},~\forall x \neq 0$.\\
+		Cho $y'=0\Leftrightarrow x=\pm 1$.\\
+		Bảng xét dấu
+		
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1,espcl=3]
+				{$x$/0.7,$y'$/0.7,$y$/2}
+				{$-\infty$,$-1$,$0$,$1$,$+\infty$}
+				\tkzTabLine{,+,$0$,-,d,-,$0$,+,}
+				\tkzTabVar{-/,+/,-D+/,-/,+/}
+			\end{tikzpicture}
+		\end{center}
+		Dựa bào bảng xét dấu, mệnh đề đúng là hàm số nghịch biến trên khoảng $(-1;0)$
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Cho hàm số $y=x-\ln x$. Mệnh đề nào sau đây đúng?
+	\choice
+	{Hàm số đồng biến trên khoảng $(0;+\infty)$}
+	{Hàm số đồng biến trên $\mathbb{R}$}
+	{\True Hàm số đồng biến trên khoảng $(1;+\infty)$}
+	{Hàm số nghịch biến trên khoảng $(-\infty;1)$}
+	\loigiai{
+		Tập xác định của hàm số là $\mathscr D =(0;+\infty)$. Ta có $y'=1-\dfrac{1}{x}=\dfrac{x-1}{x},~\forall x > 0$.\\
+		Ta có $y'>0\Leftrightarrow \dfrac{x-1}{x}>0\Leftrightarrow x>1$ (do $x>0$).\\
+		Vậy hàm số đồng biến trên khoảng $(1;+\infty)$.
+	}
+\end{ex}
+
+
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Hàm số nào sau đây đồng biến trên $ \mathbb{R} $?
+	\choice
+	{\True $ y=x^3+x $}
+	{$ y=\dfrac{x-1}{x+2} $}
+	{$ y=x^4+x^2+1 $}
+	{ $ y=x^3+3x^2+1 $}
+	\loigiai{\begin{itemize}
+			\item Xét hàm số $ y=x^3+x $.\\
+			Ta có $ y'=3x^2+1> 0, \forall x\in \mathbb{R} $.\\
+			Suy ra hàm số $ y=x^3+x $ đồng biến trên $ \mathbb{R} $.
+			\item  $ y=\dfrac{x-1}{x+2} $ không xác định tại $ x=-2 $ nên không thể đồng biến trên $ \mathbb{R} $.
+			\item Xét hàm số $ y=x^4+x^2+1 $,\\Ta có $ y'=4x^3+2x $.\\
+			$ y'=0 \Rightarrow x=0 $, $ y' $ đổi dấu qua điểm $ x=0 $ nên hàm số không đồng biến trên $ \mathbb{R} $.
+			\item Xét hàm số $ y=x^3+3x^2+1 $.\\Ta có $ y'=3x^2+6x $.\\
+			Cho $ y'=0 \Rightarrow\hoac{&x=0\\&x=-2}$, suy ra không đồng biến trên $ \mathbb{R} $.
+		\end{itemize}
+		
+		
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Cho hàm số $y=f(x)=\sqrt{3x-x^2}$. Hàm số đồng biến trên khoảng nào?
+	\choice
+	{\True $\left(0;\dfrac{3}{2}\right) $}
+	{$(0;3)$}
+	{$\left(\dfrac{3}{2};3\right) $}
+	{$\left(-\infty ;\dfrac{3}{2}\right) $}
+	\loigiai{
+		Tập xác định: $\mathscr D=[0;3]$.\\
+		Ta có $f'(x)=\dfrac{-2x+3}{2\sqrt{3x-x^2}}$ với mọi $x\in (0;3)$.\\
+		Hàm số đã cho đồng biến $\Leftrightarrow f'(x)>0\Leftrightarrow -2x+3>0\Leftrightarrow x<\dfrac{3}{2}$.\\
+		Vậy hàm số đã cho đồng biến trên khoảng $\left(0;\dfrac{3}{2}\right) $.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Hàm số nào sau đây đồng biến trên $\mathbb{R}$?
+	\choice
+	{ \True $y = 2x - \cos 2x - 5$}
+	{  $y = \dfrac{2x - 1}{x + 1}$}
+	{  $y = x^2 - 2x$}
+	{  $y = \sqrt{x}$}
+	\loigiai{Ta có
+		\begin{itemize}
+			\item Hàm số $y = 2x - \cos 2x - 5$, $y' = 2 + 2 \sin 2x \ge 0, \,\forall x \in \mathbb{R}$ suy ra $y$ đồng biến trên $\mathbb{R}$.
+			\item Hàm số $ y = \dfrac{2x - 1}{x + 1}$  có tập xác định là $\mathbb{R}\setminus \left\{ - 1\right\}$ nên hàm số không đồng biến trên $\mathbb{R}$.
+			\item Hàm số $y = x^2 - 2x$ là hàm số bậc hai nên không đồng biến trên $\mathbb{R}$.
+			\item Hàm số $y = \sqrt{x}$ có tập xác định là $[0; + \infty)$ nên không đồng biến trên $\mathbb{R}$.
+		\end{itemize}
+		Vậy hàm số đồng biến trên $\mathbb{R}$ là $y = 2x - \cos 2x - 5$.}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Cho hàm số $y=f(x)$ có  $f'(x)=(x+1)^2(x-1)^3(2-x), \forall x\in \mathbb{R}$. Hàm số $y=f(x)$ đồng biến trên khoảng nào dưới đây?
+	\choice
+	{\True $(1;2)$}
+	{$(-\infty;-1)$}
+	{$(-1;1)$}
+	{$(2;+\infty)$}
+	\loigiai
+	{
+		Dựa vào bảng xét dấu của $f'(x)$:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1.2,espcl=1.2]
+				{$x$ /1, $f'(x)$ /1}
+				{$-\infty$, $-1$,$1$, $2$, $+\infty$}
+				\tkzTabLine{ ,-,z,-,z,+,z,-, }
+			\end{tikzpicture}
+		\end{center}
+		ta suy ra hàm số $y=f(x)$ đồng biến trên $(1;2)$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Cho hàm số $y=f(x)$ có đạo hàm $f'(x)=x^2(x^2-1),\,\forall x\in \mathbb{R}$. Hàm số $y=2f(-x)$ đồng biến trên khoảng
+	\choice
+	{$\left(2;+\infty\right)$}
+	{$\left(-\infty;-1\right)$}
+	{$(0;2)$}
+	{\True $\left(-1;1\right)$}
+	\loigiai{
+		Hàm số $y=g(x)=2f(-x)$ có đạo hàm $y'=-2f'(-x)=-2x^2(x^2-1)$. Suy ra
+		$$y'=0\Leftrightarrow -2x^2(x^2-1)=0\Leftrightarrow \hoac{&x=0\\&x=\pm 1.}$$
+		Bảng biến thiên của hàm số $y=g(x)=2f(-x)$ là
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\tkzTabInit[nocadre=false,lgt=1.5,espcl=1.5,deltacl=0.6]
+				{$x$/.7,$g'(x)$/.7,$g(x)$/1.5}
+				{$-\infty$,$-1$,$0$,$1$,$+\infty$}
+				\tkzTabLine{,-,z,+,z,+,z,-,} 
+				\tkzTabVar{+/,-/,R,+/,-/}
+			\end{tikzpicture}
+		\end{center}
+		Vậy suy ra hàm số $y=g(x)=2f(-x)$ đồng biến trên khoảng $\left(-1;1\right)$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+%
+\newpage
+%\subsubsection{Bài tập đúng sai}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+	\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{ex}{0}
+\Opensolutionfile{ansbook}[Ansbook/2111-TF]
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $y=\ln (1+x)$. Xét tính đúng sai của mỗi mệnh đề sau
+	\choiceTF
+	{Hàm số có tập xác định là $\mathbb{R}$}
+	{\True Hàm số đồng biến trên tập xác định}
+	{\True Tiếp tuyến của đồ thị vuông góc với đường phân giác góc phần tư thứ hai cắt hai trục toạ độ tại hai điểm phân biệt}
+	{$\dfrac{1}{y'(0)}+\dfrac{1}{y'(1)}+\dfrac{1}{y'(2)}+\ldots+\dfrac{1}{y'(2024)}=2025\cdot 2026$}
+	\loigiai{
+		
+		\begin{itemchoice}
+			\itemch Sai. Tập xác định $\mathscr{D}=(-1;+\infty)$.
+			\itemch Đúng. Ta có $y'=\dfrac{(1+x)'}{(1+x)}=\dfrac{1}{1+x}>0,\,\forall x\in (-1;+\infty)$ nên hàm số đồng biến trên tập xác định.
+			\itemch Đúng. Đường phân giác góc phần tư thứ hai có phương trình $y=-x$.\\
+			Gọi $k$ là hệ số góc của tiếp tuyến cần tìm, ta có $k=1$.\\
+			Hoành độ tiếp điểm là nghiệm phương trình $y'=0\Leftrightarrow \dfrac{1}{1+x}=1\Rightarrow x=0\Rightarrow A(0;1)$.\\
+			Phương trình tiếp tuyến là $y=1(x-0)+1\Leftrightarrow y=x+1$.\\
+			Đường thẳng cắt hai trục toạ độ tại hai điểm phân biệt.
+			\itemch Sai. Ta có
+			{\allowdisplaybreaks
+				\begin{eqnarray*}
+					&&\dfrac{1}{y'(0)}+\dfrac{1}{y'(1)}+\dfrac{1}{y'(2)}+\ldots+\dfrac{1}{y'(2024)}\\
+					&=&
+					1+2+3+\ldots +2025=\dfrac{2025\cdot 2026}{2}.
+			\end{eqnarray*}}	
+			
+		\end{itemchoice}
+	}	
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $y=x+\sqrt{4-x^2}$. Xét tính đúng sai của mỗi mệnh đề sau
+	\choiceTF
+	{\True Hàm số có tập xác định là $\mathscr{D}=[-2;2]$}
+	{$y'=1+\dfrac{x}{\sqrt{4-x^2}}$}
+	{Khoảng đồng biến trên khoảng $(-2;2)$}
+	{Phương trình $x+\sqrt{4-x^2}=3$ có hai nghiệm phân biệt}
+	\loigiai{
+		
+		\begin{itemchoice}
+			\itemch Đúng. Điều kiện: $4-x^2\ge 0\Leftrightarrow -2\le x\le 2 $. Tập xác định $\mathscr{D}=[-2;2]$.
+			\itemch Sai. Ta có $y'=1+\dfrac{(4-x^2)'}{2\sqrt{4-x^2}}=1-\dfrac{x}{\sqrt{4-x^2}}$.
+			\itemch Sai. Ta có $y'=0\Leftrightarrow \dfrac{x}{\sqrt{4-x^2}}=1\Leftrightarrow x=\sqrt{4-x^2}\Leftrightarrow\heva{&x\ge 0\\&x=\pm \sqrt{2}}\Leftrightarrow x=\sqrt{2}.$\\
+			Bảng xét dấu
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1,espcl=2.5,deltacl=0.6]%[nocadre=true\fasle(không\có) kẻ viền bảng ,
+					%lgt=1,espcl=2]:Độ rộng cột thứ nhât, các cột tiếp theo
+					{$x$ /.7,$y'$ /.7,$y$ /2}{$-2$,$\sqrt{2}$,$2$}
+					%số dòng của x(1), y'(1), y(2), các giá trị điền ở dòng
+					\tkzTabLine{,+,$0$,-,}%điền dấu, giá trị y'
+					\tkzTabVar{-/ $0$ ,+/$2\sqrt{2}$,-/$0$} %-/ là giá trị ở dưới thấp
+				\end{tikzpicture}
+			\end{center}
+			Hàm số đồng biến trên khoảng $(-2;\sqrt{2})$ và nghịch biến trên khoảng $(\sqrt{2};2)$. 
+			\itemch Sai. Từ bảng biến thiên ta thấy đường thẳng $y=3$ không cắt đồ thị nên phương trình vô nghiệm. 		
+		\end{itemchoice}
+	}	
+\end{ex}
+
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $y=\dfrac{-x^2+x-1}{x-1}$. 
+	Xét tính đúng sai của mỗi mệnh đề sau
+	\choiceTF
+	{Hàm số có tập xác định là $\mathscr{D}=\mathbb{R}$}
+	{\True $y'=\dfrac{-x^2+2x}{(x-1)^2}$}
+	{Hàm số đồng biến trên khoảng $(2;3)$}
+	{$f(-5^{2023})<f(5^{2024})$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Tập xác định của hàm số là $\mathscr{D}=\mathbb{R}\setminus \{1\}$
+			\itemch Đúng.  $y'=-1+\dfrac{1}{(x-1)^2}=\dfrac{-x^2+2x}{(x-1)^2}$.  
+			\itemch Đúng. Cho $y'=0\Leftrightarrow \hoac{&x=0\\&x=2.}$\\
+			Bảng biến thiên
+			\begin{center}
+				\begin{tikzpicture}
+					\tikzset{double style/.append style = {draw=\tkzTabDefaultWritingColor,double=\tkzTabDefaultBackgroundColor,double distance=2.5pt}}
+					\tkzTabInit[nocadre=false,lgt=0.8,espcl=3]
+					{$x$ /0.6,$y'$ /0.6,$y$ /2}
+					{$-\infty$,$0$,$1$,$2$,$+\infty$}
+					\tkzTabLine{,-,$0$,+,d,+,$0$,-,}
+					\tkzTabVar{+/$+\infty$,-/$1$,+D-/$+\infty$/$-\infty$,+/$-3$,-/$-\infty$}
+				\end{tikzpicture}
+			\end{center}
+			Hàm số nghịch biến trênn khoảng $(2;+\infty)$ do đó nghịch biến trên khoảng $(2;3)$.
+			\itemch Sai. Vì $-5^{2023}<0$ nên $f(-5^{-2023)}>1$ và $5^{2024}>2$ nên $f(5^{2024})<-3$, do đó ta có $f(-5^{-2023})>f(5^{2024})$
+		\end{itemchoice}
+		
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $f(x)=x-\mathrm{e}^x$. Xét tính đúng sai của mỗi mệnh đề sau
+	\choiceTF
+	{Tập xác định $\mathscr D=(0;+\infty)$}
+	{\True $f'(x)=1-\mathrm{e}^x$}
+	{Hàm số đồng biến trên khoảng $(0;+\infty)$}
+	{\True Với hai số $a>b>1$ thì $f(\ln a)<f(\ln b)$}
+	\loigiai
+	{\begin{itemchoice}
+			\itemch Hàm số có tập xác định  $\mathscr D=\mathbb{R}$.\\
+			\itemch Ta có $f'(x)=1-\mathrm{e}^x$.
+			\itemch Cho $f'(x)=0\Leftrightarrow 1-\mathrm{e}^x=0\Leftrightarrow \mathrm{e}^x=1\Leftrightarrow x=0$.\\
+			Bảng biến thiên
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]%[nocadre=true\fasle(không\có) kẻ viền bảng ,
+					%lgt=1,espcl=2]:Độ rộng cột thứ nhât, các cột tiếp theo
+					{$x$ /.7,$f'(x)$ /.7,$f(x)$ /2}{$-\infty$,$0$,$+\infty$}
+					%số dòng của x(1), y'(1), y(2), các giá trị điền ở dòng
+					\tkzTabLine{,+,$0$,-,}%điền dấu, giá trị y'
+					\tkzTabVar{-/$-\infty$ ,+/$-1$,-/$-\infty$} %-/ là giá trị ở dưới thấp
+				\end{tikzpicture}
+			\end{center}
+			Từ bảng biến thiên, suy ra hàm số nghịch biến trên khoảng $(0;+\infty)$.
+			\itemch Vì $a>b>1$ nên $\ln a >\ln b>0$, mà hàm số $f'(x)$ nghịch biến trên khoảng $(0;+\infty)$ do đó $f(\ln a)<f(\ln b)$.
+		\end{itemchoice}
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $f(x)=x^3-3x$. Xét tính đúng sai của mỗi mệnh đề sau
+	\choiceTF
+	{\True Phương trình $f'(x)=0$ có hai nghiệm đối nhau}
+	{Hàm số đồng biến trên khoảng $(0;+\infty)$}
+	{\True Với hai số $0<a<b<\dfrac{\pi}{2}$ thì $f(\sin a)<f(\sin b)$}
+	{Bất phương trình $\cos^3x-3\cos x\ge -2$ có đúng $10$ nghiệm $x\in [-10\pi;10\pi]$}
+	\loigiai
+	{\begin{itemchoice}
+			\itemch Hàm số có tập xác định  $\mathscr D=\mathbb{R}$.\\
+			Ta có $f'(x)=3x^2-3$; cho $f'(x)=0\Leftrightarrow x=\pm 1$.
+			\itemch Bảng biến thiên\\
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]%[nocadre=true\fasle(không\có) kẻ viền bảng ,
+					%lgt=1,espcl=2]:Độ rộng cột thứ nhât, các cột tiếp theo
+					{$x$ /.7,$f'(x)$ /.7,$f(x)$/2}{$-\infty$,$-1$,$1$,$+\infty$}
+					%số dòng của x(1), y'(1), y(2), các giá trị điền ở dòng
+					\tkzTabLine{,+,$0$,-,$0$,+,}%điền dấu, giá trị y'
+					\tkzTabVar{-/$-\infty$,+/$2$,-/$-2$,+/$+\infty$} %-/ là giá trị ở dưới thấp
+				\end{tikzpicture}
+			\end{center}
+			Từ bảng biến thiên, ta thấy hàm số đồng biến trên các khoảng $(-\infty;-1)$ va $(1;+\infty)$, nên mệnh đề: Hàm số đồng biến trên khoảng $(0;+\infty)$ là sai.
+			\itemch Vì $0<a<b<\dfrac{\pi}{2}$ nên $0< \sin a <\sin b <1$, mặt khác hàm số $f(x)$ nghịch biến trên khoảng $(-1;1)$ do đó $f(\sin a)>f(\sin b)$.
+			\itemch Do hàm số $f(x)$ nghịch biến trên khoảng $(-1;1)$ và $-1\le \cos x\le 1$ nên ta có\\
+			$\cos^3 x-3\cos x\le -2\Leftrightarrow f(\cos x)\le f(1)\Leftrightarrow \cos x\ge 1\Leftrightarrow \cos x=1\Leftrightarrow x=k2\pi$, với $k\in\mathbb{Z}$.\\
+			Ta có $-10\pi\le k2\pi\le 10\pi\Leftrightarrow -5\le k\le 5$. Vì $k$ nguyên nên $k\in \{-5;-4;\ldots; 5\}$
+			Vậy phương bất phương trình có $11$ nghiệm $x\in [-10\pi;10\pi]$.
+		\end{itemchoice}
+	}
+\end{ex}
+\Closesolutionfile{ansbook}
+\newpage
+\begin{center}
+	%	\vspace*{18pt}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-SA-Bai1-Dang1]
+\setcounter{ex}{0}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Cho hàm số $f(x)=\dfrac{x^3}{3}-\dfrac{x^2}{2}-6x+\dfrac{3}{4}$. Số giá trị $x$ nguyên thuộc khoảng nghịch biến là
+	\par\shortans[]{$4$}
+	\loigiai
+	{
+		Ta có $f'(x)=x^2-x-6$. Cho $f'(x)=0\Leftrightarrow x^2-x-6=0\Leftrightarrow\hoac{&x=3\\&x=-2.}$\\
+		Ta có bảng xét dấu của $f'(x)$ như sau
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /.6,$f'(x)$/0.6}{$-\infty$,$-2$,$3$,$+\infty$}
+				\tkzTabLine{,+,$0$,-,$0$,+,}
+			\end{tikzpicture}
+		\end{center} 
+		Vậy hàm số $f(x)$ nghịch biến trên $(-2;3)$.\\
+		Suy ra các giá trị $x$ nguyên là $\{-1;0;1;2\}$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-1]
+	Hàm số $y=x^4+4x^2+3$. Có bao nhiêu giá trị $x$ nguyên thuộc khoảng đồng biến của hàm số và $x\in [-10;10]$?
+	\par\shortans[]{$-9$}
+	\loigiai{
+		Ta có $y'=4x^3+8x=4x(x^2+2)$; $y'=0 \Leftrightarrow x=0$.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1,espcl=2.5]
+				{$x$ /0.6,$y'$ /0.6,$y$ /1.7}
+				{$-\infty$,$0$,$+\infty$}
+				\tkzTabLine{,-,$0$,+,}
+				\tkzTabVar{+/$+\infty$, -/$3$,+/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Suy ra hàm số đồng biến trên khoảng $(0;+\infty )$.\\
+		Kết hợp với điều kiện $x$ nguyên thuộc đoạn $[-10;10]$, ta có $x\in\{1;2;\ldots;10\}$.
+	}
+\end{ex}
+
+
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $y=\dfrac{-x^2+2x-1}{x+2}$. Tổng tất cả các giá trị $x$ nguyên âm thuộc các khoảng  đồng biến của hàm số bằng bao nhiêu?
+	\par\shortans[]{$-8$}
+	\loigiai{
+		Hàm số đã cho xác định trên $\mathscr{D}=\mathbb{R}\setminus \{-2\}$.\\
+		Ta có $y'=\dfrac{-x^2-4x+5}{(x+2)^2},\forall x\in \mathscr{D}$.\\
+		Cho 
+		$y'=0 \Leftrightarrow \dfrac{-x^2-4x+5}{(x+2)^2}=0 \Leftrightarrow -x^2-4x+5=0 \Leftrightarrow 
+		\hoac{&x=-5\\&x=1.}$\\
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1,espcl=3]
+				{$x$/0.7,$y'$/0.7,$y$/2}
+				{$-\infty$,$-5$,$-2$,$1$,$+\infty$}
+				\tkzTabLine{,-,$0$,+,d,+,$0$,-,}
+				\tkzTabVar{+/$+\infty$,-/$12$,+D-/$+\infty$/$-\infty$,+/$0$,-/$-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Hàm số nghịch biến trên mỗi khoảng $(-\infty;-5)$ và $(1;+\infty)$\\
+		Hàm số đồng biến trên mỗi khoảng $(-5;-2)$ và $(-2;1)$.\\
+		Vậy các giá trị $x$ nguyên âm thuộc khoảng đồng biến là $\{-4;-3;-1;0\}$.\\
+		Tổng các giá trị là $-8$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-1]
+	Cho hàm số $y=x\sqrt{3-x}$. Khoảng nghịch biến   của hàm số bằng có độ dài lớn nhất bao nhiêu?
+	\par\shortans[]{$1$}
+	\loigiai{
+		Tập xác định $\mathscr{D}=(-\infty;3]$.\\
+		Ta có $y'=\sqrt{3-x}-\dfrac{x}{2\sqrt{3-x}}$. Cho $y'=0\Leftrightarrow 2(3-x)=x\Leftrightarrow x=2$.
+		\begin{center}
+			\begin{tikzpicture}\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6,$y'$ /0.6,$y$ /2}
+				{$-\infty$,$2$,$3$}
+				\tkzTabLine{,+,$0$,-,d,}
+				\tkzTabVar{-/$-\infty$,+/$2$,-/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, hàm số đồng biến trên khoảng $(-\infty;2)$ và nghịch biến trên khoảng $(2;3)$.\\
+		Vậy độ dài khoảng nghịch biến là $3-2=1$.
+	}
+\end{ex}
+\begin{ex}%%[2D1C1-1]
+	Cho hàm số $y= f(x)$ có đạo hàm $f'(x)=(x-1)(x-2)$. 
+	Biết hàm số $y = f(x-x^2)$ nghịch biến trên khoảng có dạng $\left(\dfrac{a}{b};+\infty\right)$ với $\dfrac{a}{b}$ là tối giản và $b>0$. Giá trị của biểu thức $a^2+b^2$ bằng bao nhiêu?
+	\par\shortans[]{$5$}
+	\loigiai{
+		Đặt $y = g(x) = f(x-x^2) \Rightarrow g'(x) = f'(x-x^2) \cdot (x-x^2)' = (1-2x)f'(x-x^2)$.\\
+		Khi đó
+		\allowdisplaybreaks
+		\begin{eqnarray*}
+			g'(x) = 0
+			&\Leftrightarrow& \hoac{&1-2x=0\\&f'(x-x^2) =0 }\\
+			&\Leftrightarrow&  \hoac{& 1-2x=0\\ & x-x^2 =1\\& x-x^2 =2}\\
+			&\Leftrightarrow&  x = \dfrac{1}{2}.
+		\end{eqnarray*}
+		Với $x< \dfrac{1}{2}$ thì $\heva{&1-2x>0\\& f'\left[ - \left( x- \dfrac{1}{2}\right)^2 + \dfrac{1}{4}  \right] >0  } $ nên $g'(x)>0$.\\
+		Với $x> \dfrac{1}{2}$ thì $\heva{&1-2x<0\\& f'\left[ - \left( x- \dfrac{1}{2}\right)^2 + \dfrac{1}{4}  \right] >0  } $ nên $g'(x)<0$.\\
+		Hay hàm số $g(x) = f(x-x^2)$ nghịch biến trên khoảng $\left( \dfrac{1}{2}; + \infty \right) $.\\
+		Suy ra $a=1$, $b=2$ nên $a^2+b^2=5$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+\newpage
+\setcounter{ex}{0}
+\setcounter{bt}{0}
+\setcounter{vd}{0}
+\setcounter{subsubsection}{0}
+\begin{dang}{Xét tính đơn điệu dựa vào bảng biến thiên, đồ thị}
+	\begin{itemize}
+		\item Nếu trên khoảng $(a;b)$ đồ thị \lq\lq đi lên\rq\rq\, từ trái qua phải thì hàm số đồng biến trên khoảng $(a;b)$.
+		\item Nếu trên khoảng $(a;b)$ đồ thị \lq\lq đi xuống\rq\rq\, từ trái qua phải thì hàm số nghịch biến trên khoảng $(a;b)$.
+	\end{itemize}
+\end{dang}
+
+\begin{vd}%[Mức 1]%[BG12new-4in1, Trần Hoà]%[[2D1N1-2]
+	Cho hàm số $y=f(x)$ liên tục trên $\mathbb{R}$,  có đồ thị như hình dưới đây. Tìm khoảng đồng biến, khoảng nghịch biến của hàm số?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\a{-1} \def\b{0} \def\c{3} \def\d{1} % Hệ số
+			\def\xt{-3} \def\xp{3} \def\yt{4} \def\yd{-2} % x_trái, x_phải, y_trên, y_dưới (giới hạn)
+			\draw[->] (\xt,0)--(\xp,0) node [below]{$x$};
+			\draw[->] (0,\yd)--(0,\yt) node [left]{$y$};
+			\node at (0,0) [above right]{$O$};
+			\node at (-1,0) [above]{$-1$};
+			\node at (1,0) [below]{$1$};
+			\node at (0,1) [left]{$1$};
+			\node at (0,3) [left]{$3$};
+			\node at (0,-1) [right]{$-1$};
+			\draw[dashed] (-1,0)--(-1,-1)--(0,-1);
+			\draw[dashed] (1,0)--(1,3)--(0,3);
+			\clip (\xt-0.1,\yd+0.1) rectangle (\xp-0.1,\yt-0.1);
+			\draw[smooth,samples=300] plot(\x,{\a*(\x)^3+\b*(\x)^2+\c*(\x)+\d});
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Từ đồ thị hàm số ta thấy hàm số đồng biến trên khoảng $(-1;1)$, nghịch biến trên các khoảng $(-\infty;-1)$ và $(1;+\infty)$.}
+\end{vd}
+\begin{vd}%[Mức 1]%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình dưới đây
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=3]
+			{$x$ /0.7,$y'$ /0.7,$y$ /2}
+			{$-\infty$,$-\tfrac{1}{2}$,$3$,$+\infty$}
+			\tkzTabLine{,+,d,+,$0$,-,}
+			\tkzTabVar{-/$-\infty$,+D-/$+\infty$/$-\infty$,+/$4$,-/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Tìm các khoảng đồng biến, nghịch biến của hàm số?
+	\loigiai
+	{Dựa vào bảng biến thiên, ta thấy hàm số đồng biến trên các khoảng $\left(-\infty;-\dfrac{1}{2}\right)$ và $\left(-\dfrac{1}{2};3\right)$; hàm số nghịch biến trên khoảng $(3;+\infty)$.
+	}
+\end{vd}
+\begin{vd}%[Mức 1]%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như sau.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth]
+			\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]{$x$/.7 ,$y'$/.7,$y$/2}
+			{$-\infty$ , $-3$ , $4$ , $+\infty$}
+			\tkzTabLine{ , - , $0$ , + , $0$ , - , }
+			\tkzTabVar{+/$+\infty$ , -/$-1$ , +/$2$ , -/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Tìm các khoảng đồng biến, nghịch biến của hàm số.
+	\loigiai{Dựa vào bảng biến thiên ta có:\\
+		Hàm số đồng biến trên khoảng $(-3;4)$.\\
+		Hàm số nghịch biến trên các khoảng $(-\infty;-3)$ và $(4;+\infty)$.}	
+\end{vd}
+\begin{vd}%[Mức 2]%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình dưới đây
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6] %phần bắt buộc
+			{$x$ /0.6,$y’$ /0.6,$y$ /2}
+			{$-\infty$,$0$,$2$,$4$,$+\infty$}
+			\tkzTabLine{ ,+,$0$,-,d,-,$0$,+, }
+			\tkzTabVar{-/$-\infty$,+/$-2$,-D+/$-\infty$/$+\infty$,-/$6$,+/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Tìm các khoảng đồng biến, nghịch biến của hàm số.
+	\loigiai{Dựa vào bảng biến thiên ta có:\\
+		Hàm số đồng biến trên các khoảng $(-\infty;0)$ và $(4;+\infty)$.\\
+		Hàm số nghịch biến trên các khoảng $(0;2)$ và $(2;+4)$.}	
+\end{vd}
+\begin{vd}%[Mức 2]%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	Tìm khoảng đồng biến nghịch biến của hàm số $y=\dfrac{-x^2+3x-3}{2(x-1)}$ 
+	có đồ thị như hình vẽ dưới đây
+	\begin{center}
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\a{-1} \def\b{3} \def\c{-3} \def\d{2} \def\e{-2} % Hệ số
+			\def\xt{-3} \def\xp{5} \def\yt{4.5} \def\yd{-3.5} % x_trái, x_phải, y_trên, y_dưới (giới hạn)
+			\draw[->] (\xt,0)--(\xp,0) node [below]{$x$};
+			\draw[->] (0,\yd)--(0,\yt) node [left]{$y$};
+			\fill (0,0) circle (1.5pt) node[above left]{$O$}; \fill (1,0) circle (1.5pt) node[above left]{$1$}; \fill (2,0) circle (1.5pt) node[above]{$2$}; \fill (0,-0.5) circle (1.5pt) node[left]{$-\dfrac{1}{2}$}; \fill (0,1.5) circle (1.5pt) node[above left]{$\dfrac{3}{2}$};
+			\fill (2,-0.5) circle (1.5pt);
+			\clip (\xt-0.1,\yd+0.1) rectangle (\xp-0.1,\yt-0.1);
+			\draw[smooth,samples=300,domain=\xt:(-\e/\d-0.1)] plot(\x,{(\a*(\x)^2+\b*(\x)+\c)/(\d*(\x)+\e)});
+			\draw[smooth,samples=300,domain=(-\e/\d+0.1:\xp)] plot(\x,{(\a*(\x)^2+\b*(\x)+\c)/(\d*(\x)+\e)});
+			\draw[dashed] (-\e/\d,\yd)--(-\e/\d,\yt);
+			\draw[dashed] (\xt,{(\a/\d)*(\xt)+\b/\d-(\a*\e)/(\d)^2})--(\xp,{(\a/\d)*(\xp)+\b/\d-(\a*\e)/(\d)^2});
+			\draw[dashed] (0,-0.5)--(2,-0.5)--(2,0);
+		\end{tikzpicture}
+	\end{center}
+\end{vd}
+\begin{vd}%[Mức 2]%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	\immini
+	{
+		Đường cong trong hình bên là đồ thị của hàm số $y=\dfrac{ax+b}{cx+d}$, với $a$, $b$, $c$, $d$ là các số thực. Tìm các khoảng đồng biến, nghịch biến của hàm số.	
+	}
+	{
+		\begin{tikzpicture}[scale=0.8,>=stealth, font=\footnotesize, line join=round, line cap=round]
+			\def\a{2} \def\b{1} \def\c{2} \def\d{-1} % Hệ số
+			\def\xmin{-3} \def\xmax{4}
+			\def\ymin{-2.3} \def\ymax{4}
+			\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+			\node at (0,0) [above left]{$O$};
+			\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+			\draw[smooth,samples=300,domain=\xmin:(-\d/\c-0.1)] plot(\x,{(\a*(\x)+\b)/(\c*(\x)+\d)});
+			\draw[smooth,samples=300,domain=(-\d/\c+0.1:\xmax)] plot(\x,{(\a*(\x)+\b)/(\c*(\x)+\d)});
+			\draw[dashed] (-\d/\c,\ymin)--(-\d/\c,\ymax);
+			\draw[dashed] (\xmin,\a/\c)--(\xmax,\a/\c);
+			\node at (0.7,-0.2){2};
+			\node at (-0.2,1.2){3};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Nhận thấy hàm số nghịch biến trên từng khoảng $(-\infty; 2)$ và $(2;+\infty)$.
+	}
+	
+\end{vd}
+\begin{vd}%[Kết nối, mức 2]%[TeX hóa SGK CTST 12]%[Nguyễn Tiến]%[BG12new-4in1, Trần Hoà]%[2D1V1-2]%[BG12new-4in1, Trần Hoà]%[2D1H2-2]
+	\immini{
+		Đạo hàm $f'(x)$ của hàm số $y=f(x)$ trên khoảng $(-2;5)$ có đồ thị như hình vẽ bên. Xét tính đơn điệu của hàm số $y=f(x)$ trên khoảng $(-2;5)$.
+	}{
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\a{0.125} \def\b{-0.625} \def\c{0.25} \def\d{1} % Hệ số
+			\def\xt{-3} \def\xp{6} \def\yt{2.5} \def\yd{-3} % x_trái, x_phải, y_trên, y_dưới (giới hạn)
+			\draw[->] (\xt,0)--(\xp,0) node [below]{$x$};
+			\draw[->] (0,\yd)--(0,\yt) node [left]{$y$};
+			\node at (0,0) [below right]{$O$};
+			\clip (\xt+0.1,\yd-1) rectangle (\xp-0.1,\yt-0.1);
+			\draw[smooth,samples=300,domain=-2:5] plot(\x,{\a*(\x)^3+\b*(\x)^2+\c*(\x)+\d}) node [below left]{$y=f'(x)$};
+			\draw[dashed] (-2,0) node [below left]{$-2$} -- (-2,-3);
+			\draw[dashed] (5,0) node [below]{$5$} -- (5,2.25);
+			\fill (-1,0) circle (1.5pt) node[below right]{$-1$};
+			\fill (2,0) circle (1.5pt) node[below left]{$2$};
+			\fill (4,0) circle (1.5pt) node[below right]{$4$};
+			%\node at (1.5,-3.5){\textit{Hình 12}};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị ta thấy $f'(x)=0 \Leftrightarrow \hoac{& x=-1\\& x=2\\& x=4.}$\\
+		Ta có bảng biến thiên như sau
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6,$f'(x)$ /0.6,$f(x)$ /2}
+				{$-2$,$-1$,$2$,$4$,$5$}
+				\tkzTabLine{,-,$0$,+,$0$,-,$0$,+,}
+				\tkzTabVar{+/,-/,+/,-/,+/}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số đồng biến trên $(-1;2)$ và $(4;5)$, nghịch biến trên $(-2;-1)$ và $(2;4)$.
+	}
+\end{vd}
+\begin{vd}%[Mức 3]%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	Cho hàm số $f(x)$, có bảng xét dấu $f'(x)$ như sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2,deltacl=0.6]
+			{$x$ /0.6,$f'(x)$ /0.6}
+			{$-\infty$,$-3$,$-1$,$1$,$+\infty$}
+			\tkzTabLine{,-,$0$,+,$0$,-,$0$,+,}
+		\end{tikzpicture}
+	\end{center}
+	Xét tính đúng sai của các mệnh đề sau
+	\choiceTF
+	{\True Phương trình $f'(x)=0$ có ba nghiệm}
+	{Hàm số $f(x)$ đồng biến trên khoảng $(0;2)$}
+	{Hàm số $f(3-2x)$ có đạo hàm là $y'=f'(3-2x)$}
+	{\True Hàm số $y=f(3-2x)$ đồng biến trên khoảng $(3;+\infty)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Từ bảng biến thiên ta thấy. $f'(x)=0$ có ba nghiệm $x=-3$, $x=-1$, $x=1$.
+			\itemch Sai. Hàm số nghịch biến trên khoảng $(0;1)$ và đồng biến trên khoảng $(1;2)$.
+			\itemch Sai. Hàm số $f(3-2x)$ có đạo hàm là $y'=-2f'(3-2x)$.
+			\itemch Đúng. Ta có $y'=-2f'(3-2x)$.\\
+			$y'=0\Leftrightarrow f'(3-2x)=0\Leftrightarrow \hoac{& 3-2x=-3 \\ & 3-2x=-1\\& 3-2x=1}\Leftrightarrow \hoac{& x=3 \\ & x=2\\& x=1.}$\\
+			$y'>0\Leftrightarrow f'(3-2x)<0\Leftrightarrow\hoac{& 3-2x<-3 \\ & -1<3-2x<1}\Leftrightarrow\hoac{& x>3 \\ & 1<x<2.}$\\
+			$y'<0\Leftrightarrow f'(3-2x)>0\Leftrightarrow\hoac{& -3<3-2x<-1 \\ & 3-2x>1}\Leftrightarrow\hoac{& 2<x<3 \\ & x<1.}$\\
+			Bảng xét dấu 
+			\begin{center}
+				\begin{tikzpicture}\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.6]
+					{$x$ /0.6,$y'$ /0.6}
+					{$-\infty$,$1$,$2$,$3$,$+\infty$}
+					\tkzTabLine{,-,$0$,+,$0$,-,$0$,+}
+				\end{tikzpicture}
+			\end{center}
+			Từ bảng xét dấu suy ra hàm số $y=f(3-2x)$ đồng biến trên khoảng $(1;2)$ và $(3;+\infty)$.
+	\end{itemchoice}}%<MyLT1>
+\end{vd}
+\begin{vd}%[Mức 3]%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	\immini
+	{
+		Cho hàm số $y=f(x)$ xác định, liên tục trên $\mathbb{R}$ và có đồ thị của hàm số $y=f'(x)$ là đường cong như hình vẽ bên. Xét tính đúng sai của các mệnh đề sau
+		\choiceTF
+		{\True Phương trình $f'(x)=0$ có ba nghiệm}
+		{Hàm số $f(x)$ đồng biến trên khoảng $(-\infty;-3)$}
+		{\True Hàm số $f(x-1)$ đồng biến trên khoảng $(-2;-1)$}
+		{Khoảng nghịch biến của hàm số $y=f(1-\ln x)$ chứa $34$ số nguyên}
+	}
+	{
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\draw[->] (-3.75,0)--(1.5,0) node[below]{$x$};
+			\draw[->] (0,-2.25)--(0,1.5) node[right]{$y$};
+			\path (-3,0) node [below,xshift=-10pt]{$-3$} (-2,0) node [below,xshift=-6pt]{$-2$}  (0,0) node [above right]{$O$};
+			\draw[smooth,samples=100] plot[domain=-3.27:0.62] (\x,{-3/5*(\x)^2*(\x+2)*(\x+3)});
+			\draw[fill=black] (-3,0) circle (1.25pt) (-2,0) circle (1.25pt) (0,0) circle (1.25pt);
+		\end{tikzpicture}
+	}
+	\loigiai
+	{\begin{itemchoice}
+			\itemch Đồ thị của hàm số $y=f'(x)$  cắt trục hoành tại $3$ điểm nên phương trình $f'(x)=0$ có ba nghiệm.
+			\itemch Từ đồ thị hàm số $y=f'(x)$, ta có bảng xét dấu của đạo hàm $f'(x)$ như sau
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1.5,espcl=2.5,deltacl=0.6]
+					{$x$ /0.6,$f'(x)$ /0.6}
+					{$-\infty$, $-3$,$-2$,$0$, $+\infty$}
+					\tkzTabLine{,-,0,+,0,-,0,-,} 
+				\end{tikzpicture}
+			\end{center}
+			Vậy hàm số $y=f(x)$ đồng biến trên $(-3;-2)$; nghịch biến trên từng khoảng $(-\infty;-3)$ và $(-2;+\infty)$.
+			\itemch Ta có $y=f(x-1)\Rightarrow y'=f'(x-1)$.\\
+			Để $f'(x-1)>0\Leftrightarrow -3<x-1<-2\Leftrightarrow -2<x<-1$.\\
+			Vậy hàm số $y=f(x-1)$ đồng biến trên khoảng $(-2;-1)$.
+			\itemch Ta có $y=f(1-\ln x)\Rightarrow y'=-\dfrac{1}{x}\cdot f'(1-\ln x)$ với $x>0$. Ta có\\
+			{\allowdisplaybreaks
+				\begin{eqnarray*}
+					-\dfrac{1}{x}\cdot f'(1-\ln x)<0
+					&\Leftrightarrow&
+					f'(1-\ln x)>0\Leftrightarrow -3< 1-\ln x<-2\\
+					&\Leftrightarrow&
+					3<\ln x<4\Leftrightarrow \mathrm{e}^3 <x< \mathrm{e}^4,~ (\mathrm{e}^3\approx 20{,}1;~ \mathrm{e}^4\approx 54{,}6 )
+			\end{eqnarray*}}	
+			Suy ra hàm số nghịch biến trên khoảng $\mathrm{e}^3 <x< \mathrm{e}^4$, trong khoảng này chứa $33$ số nguyên.
+		\end{itemchoice}
+	}
+\end{vd}
+\begin{vd}%[Mức 3]%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	\immini
+	{
+		Cho hàm số $y=f(x)$ có đồ thị $y=f'(x)$ như hình bên. Biết hàm số $g(x)=\left(\dfrac{1}{\mathrm{e}}\right)^{f(5-2x)}$ nghịch biến trên khoảng  có dạng $\left(-\dfrac{a}{b};c\right)$, $a$, $b$, $c$ là các số nguyên dương. Tổng $a+b+c$ bằng bao nhiêu?
+	}
+	{
+		\vspace{-0.5cm}
+		\begin{tikzpicture}[scale=0.9, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\draw[->] (-1.5,0)--(5,0) node[below]{$x$};
+			\draw[->] (0,-0.5)--(0,4) node[right]{$y$};
+			\path (-1,0) node [above right]{$-1$} (1,0) node [below]{$1$}  (0,0) node [below,xshift=-6pt]{$O$}
+			(2,0) node [below]{$2$} (4,0) node [below]{$4$};
+			\draw[smooth,samples=100] plot[domain=-1.03:4.5] (\x,{1/11*(\x+1)*(\x-1)*(\x-2)*(\x-4)^2});
+			\draw[fill=black] (0,0) circle(1pt) (-1,0) circle (1.25pt) (1,0) circle (1.25pt)(2,0) circle (1.25pt) (4,0) circle (1.25pt);
+		\end{tikzpicture}
+		\par\shortans[]{$7$}
+	}
+	\loigiai
+	{
+		Ta có $g'(x)=-2f'(1-2x)\left(\dfrac{1}{\mathrm{e}}\right)^{f(5-2x)}\cdot \ln\dfrac{1}{\mathrm{e}}= 2f'(5-2x)\left(\dfrac{1}{\mathrm{e}}\right)^{f(5-2x)}$.\\
+		Khi đó
+		\[g'(x)<0\Leftrightarrow f'(5-2x)<0\Leftrightarrow\hoac{&5-2x<-1\\&1<5-2x<2}\Leftrightarrow \hoac{&x>3\\&-\dfrac{3}{2}<x<2.}\]
+		Do đó hàm số $g$ nghịch biến trên từng khoảng $\left(-\dfrac{3}{2};2\right)$ và $(3;+\infty)$.\\
+		Suy ra $a=3$, $b=2$, $c=2$. Vậy $a+b+c=7$.
+	}
+\end{vd}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\textit{Thí sinh trình bày lời giải chi tiết.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{bt}{0}
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình vẽ.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tkzTabInit[nocadre=false,lgt=1,espcl=3,deltacl=0.5]
+			{$x$/.7 ,$y'$/.7,$y$/2}
+			{$-\infty$ , $1$ , $2$ , $+\infty$}
+			\tkzTabLine{ , + , $0$ , - , d , + , }
+			\tkzTabVar{-/$-\infty$ , +/$3$ , -/$0$ , +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Tìm các khoảng đồng biến, nghịch biến của hàm số?
+	\loigiai{
+		Từ bảng biến thiên ta thấy\\
+		Hàm số đồng biến trên các khoảng $(-\inf; 1)$ và $(2;+\infty$.\\
+		Hàm số nghịch biến trên khoảng $(1;2)$.
+	}
+\end{bt}
+
+\begin{bt}%[SGK-CD]%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	Cho hai hàm số $y=f(x)$ xác định trên $\mathbb{R}$ có đồ thị như hình dưới đây. Tìm các khoảng đồng biến, nghịch biến hàm số.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\draw[gray!50,thin,opacity=.5] (-3,-2) grid (4,4);
+			\draw[->] (-2.9,0)--(4.1,0) node[below] {$x$};
+			\draw[->] (0,-2.1)--(0,4.1) node[left] {$y$};
+			\draw (0,0) node [below left] {$O$};
+			\foreach \x/\nx in {-1/-1,1/1,2/2}
+			\draw[thin] (\x,1pt)--(\x,-1pt) node [below] {$\nx$};
+			\foreach \y/\ny in {1/1,2/2}
+			\draw[thin] (1pt,\y)--(-1pt,\y) node [left] {$\ny$};
+			\begin{scope}
+				\clip (-2.8,-2) rectangle (4,4);
+				\draw[samples=200,domain=-2.5:-0.32,smooth,variable=\x] plot (\x,{-1.4*(\x)^2-2.92*(\x)-0.51});
+				\draw[samples=200,domain=-0.32:0.68,smooth,variable=\x] plot (\x,{2.9*(\x)^2+0.05*(\x)});
+				\draw[samples=200,domain=0.68:1.44,smooth,variable=\x] plot (\x,{-5.06*(\x)^2+10.44*(\x)-3.38});
+				\draw[samples=200,domain=1.44:3.5,smooth,variable=\x] plot (\x,{4.34*(\x)^2-16.99*(\x)+16.64});
+			\end{scope}
+			\draw (3.4,2) node{$y=f(x)$};
+			\draw (0,-4) node{\text{\textit{Hình }} $6a$};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Quan sát đồ thị, ta thấy hàm số $y=f(x)$ đồng biến trên các khoảng $(-\infty;-1)$, $(0;1)$, $(2;+\infty)$; nghịch biến trên các khoảng $(-1;0)$, $(1;2)$. 
+	}
+\end{bt}
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình vẽ dưới đây. Tìm khoảng đồng biến, nghịch biến của hàm số.
+	\begin{center}
+		\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,scale=1]
+			\tikzset{double style/.append style={double distance=1.5pt}}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+			{$x$ /0.6,$y'$ /0.6,$y$ /2}
+			{$-\infty$,$0$,$1$,$+\infty$}
+			\tkzTabLine{,-,d,+,$0$,-,}
+			\tkzTabVar{+/$+\infty$,-D-/$-1$/$-\infty$,+/$2$,-/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Nhìn vào bảng biến thiên của hàm số ta thấy\\
+		Hàm số nghịch biến trên các khoảng $(-\infty;0)$ và $(1;+\infty)$.\\
+		Hàm số đồng biến trên khoảng 	$(0;1)$.
+	}
+\end{bt}
+
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	\immini{Cho hàm số $y=f(x)$ xác định trên $\mathbb{R}$ có đồ thị của hàm số $f'(x)$ như hình vẽ. Tìm khoảng đồng biến, nghịch biến của hàm số $y=f(x)$?
+	}{
+		\begin{tikzpicture}
+			[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\draw[->] (-1,0)--(0,0) node[below left]{$O$}--(3,0) node[below]{$x$};
+			\draw[->] (0,-2) --(0,2) node[right]{$y$};
+			\foreach \x in {1,2}{
+				\draw[fill] (\x,0) node[below]{$\x$} circle (1pt);
+			}
+			
+			\draw [domain=.1:2.5, samples=100] %
+			plot (\x, {((\x)-2)*((\x)-1)^2});
+			%\draw [dashed] (-1,0)--(-1,4) --(0,4);%(2,0)--(2,-2)--(0,-2)--(-1,-2)--(-1,0);
+			\draw[fill] (0,0) circle (1pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị hàm số $f'(x)$ ta thấy $f'(x)>0\Leftrightarrow x>2$.\\
+		Vậy hàm số $y=f(x)$ đồng biến trên $(2;+\infty)$.
+	}
+\end{bt}
+
+\begin{bt}%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình vẽ.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, line join=round, line cap=round, >=stealth]
+			\tkzTabInit[nocadre=false,lgt=1.3,espcl=2.5,deltacl=0.6]
+			{$x$/0.6,$f'(x)$/0.6,$f(x)$/2.5}
+			{$-\infty$,$-2$,$0$,$2$,$+\infty$}
+			\tkzTabLine{,+,0,-,0,+,0,-,}
+			\tkzTabVar{-/$-\infty$,+/$3$,-/$-1$,+/$3$,-/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Tìm khoảng đồng biến của hàm số $y=f(x^2-2)$?
+	
+	\loigiai{
+		Ta có $y'=f'(x^2-2)\cdot 2x$;
+		\[y'=0\Leftrightarrow\hoac{&x=0\\&f'(x^2-2)=0}\Leftrightarrow \hoac{&x=0\\&x^2-2=-2\\&x^2-2=0\\&x^2-2=2}\Leftrightarrow \hoac{&x=0\\&x=\pm\sqrt{2}\\&x=\pm 2.}\]
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}[scale=1, line join=round, line cap=round, >=stealth]
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2,deltacl=0.6]
+				{$x$/0.6,$y'$/0.6,$y$/2.5}
+				{$-\infty$,$-2$,$-\sqrt{2}$,$0$,$\sqrt{2}$,$2$,$+\infty$}
+				\tkzTabLine{,+,0,-,0,+,0,-,0,+,0,-,}
+				\tkzTabVar{-/$-\infty$,+/$3$,-/$-1$,+/$3$,-/$-1$,+/$3$,-/$-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Ta thấy hàm số đồng biến trên các khoảng $(-\infty;-2)$, $(-\sqrt{2};0)$ và $(\sqrt{2};2)$.
+	}%<MyLT1>
+\end{bt}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{ex}{0}
+\Opensolutionfile{ans}[ans/ans-Bai1-Dang2]
+
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như sau.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth]
+			\tkzTabInit[nocadre=false,lgt=1,espcl=2,deltacl=0.5]{$x$/.7 ,$y'$/.7,$y$/2}
+			{$-\infty$ , $-3$ , $4$ , $+\infty$}
+			\tkzTabLine{ , - , $0$ , + , $0$ , - , }
+			\tkzTabVar{+/$+\infty$ , -/$-1$ , +/$2$ , -/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Mệnh đề nào dưới đây \textbf{sai}?
+	\choice
+	{Hàm số $y=f(x)$ nghịch biến trên khoảng $(-\infty;-4)$}
+	{Hàm số $y=f(x)$ đồng biến trên khoảng $(-2;2)$}
+	{\True Hàm số $y=f(x)$ đồng biến trên khoảng $(-4;1)$}
+	{Hàm số $y=f(x)$ nghịch biến trên khoảng $(5;+\infty)$}
+	\loigiai{
+		Hàm số đồng biến trên khoảng $(-3;4)$.\\
+		Hàm số nghịch biến trên các khoảng $(-\infty;-3)$ và $(4;+\infty)$.\\
+		Do đó hàm số $y=f(x)$ đồng biến trên khoảng $(-4;1)$ là sai.
+	}
+\end{ex}
+
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình bên dưới
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]{$x$/0.6,$y’$ /0.6,$y$ /2}{$-\infty$, $0$,$1$,$+\infty$}
+			\tkzTabLine{,-,d,-,$0$,+,}
+			\tkzTabVar{+/$+\infty$,-D+/$-\infty$/$+\infty$,-/$-2$,+/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây là \textbf{sai}?
+	\choice
+	{Hàm số nghịch biến trên khoảng $(-\infty;-1)$}
+	{Hàm số nghịch biến trên khoảng $(0;1)$}
+	{Hàm số đồng biến trên khoảng $(2;+\infty)$}
+	{\True Hàm số đồng biến trên khoảng $(-2;+\infty)$}
+	\loigiai{
+		Từ bảng biến thiên suy ra hàm số đồng biến trên khoảng $(-2;+\infty)$ là sai.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	Cho hàm số có bàng biến thiên như hình dưới đây
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1,espcl=2]
+			{$x$/0.7,$y'$/0.7,$y$/2}
+			{$-\infty$,$-2$,$0$,$2$,$+\infty$}
+			\tkzTabLine{,+,$0$,-,d,-,$0$,+,}
+			\tkzTabVar{-/,+/,-D+/,-/,+/}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây là đúng
+	\choice
+	{Hàm số nghịch biến trên khoảng $(-\infty;-2)$}
+	{Hàm số nghịch biến trên khoảng $(-2;2)$}
+	{Hàm số đồng biến trên khoảng $(-2;+\infty)$}
+	{\True Hàm số nghịch biến trên khoảng $(-2;0)$}
+	\loigiai{
+		Dựa bào bảng xét dấu, mệnh đề đúng là hàm số nghịch biến trên khoảng $(-2;0)$
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	\immini{Cho hàm số $y=f(x)$ có đồ thị như hình bên.
+		Hàm số đã cho đồng biến trên khoảng nào trong các khoảng dưới đây?
+		\choice
+		{$(0;2)$}
+		{\True$(1;+\infty)$}
+		{ $(-\infty;1)$}
+		{$(-2;1)$}}
+	{ 
+		\begin{tikzpicture}[scale=0.7,>=stealth, line join=round, line cap = round]
+			\def\xmin{-3}\def\xmax{3}\def\ymin{-3.5}\def\ymax{2.5}
+			\draw[->] (\xmin,0)--(\xmax,0) node[below] { $x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node[left] {$y$};
+			\draw (0,0) node [below right] {$O$};
+			\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+			\draw[smooth,samples=200,domain=\xmin:\xmax] plot (\x,{(\x)^3-3*(\x)-1});
+			\foreach \x in {-1,2}{\draw (\x,0) node[below]{$\x$} circle (1pt);}%Các điểm nằm trên trục
+			\foreach \x in {-2,1}{\draw (\x,0) node[above]{$\x$} circle (1pt);}%Các điểm nằm trên trục
+			\foreach \x in {1,-3}{\draw (0,\x) node[above left]{$\x$} circle (1pt);}
+			\draw[dashed] (-2,0)--(-2,-3)--(0,-3) (1,0)--(1,-3)--(0,-3) (2,0)--(2,1)--(0,1) (-1,0)--(-1,1)--(0,1);
+			%\draw[fill=black] (0,-3) circle(1pt);
+			\fill (0,0) circle(1pt) (0,-3) circle(1pt) (1,-3) circle(1pt) (2,1)circle(1pt) (-1,1)circle(1pt) (1,0)circle(1pt) (2,0)circle(1pt) (-1,0)circle(1pt) (0,1)circle(1pt) (-2,0)circle(1pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Dựa vào đồ thị, nhận thấy hàm số đồng biến trên khoảng $(1;+\infty)$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	\immini{Cho hàm số $y=f(x)$ có đồ thị như hình vẽ bên. Hàm số đã cho nghịch biến trên khoảng
+		\choice
+		{$(-3;-1)$}
+		{\True $(2;3)$}
+		{$(-2;0)$}
+		{$(0;2)$}}
+	{\begin{tikzpicture}[>=stealth,scale=0.6]
+			\draw[->](-4,0)--(4,0)node[below]{$x$};
+			\draw[->](0,-4)--(0,4)node[above right]{$y$};
+			\draw[smooth, samples=100, domain=-3:1]plot(\x,{-(\x)^2-2*\x});
+			\draw[smooth, samples=100, domain=1:3]plot(\x,{-6*(\x)^2+24*\x-21});
+			\draw[dashed](-3,0)--(-3,-3)--(3,-3);
+			\draw[dashed](1,0)--(1,-3);
+			\draw[dashed](2,0)--(2,3)--(0,3);
+			\draw[dashed](-1,0)--(-1,1)--(0,1);
+			\fill (0,0)node[above right]{\footnotesize{$O$}}circle(1.2pt) (-3,0)node[above]{\footnotesize{$-3$}}circle(1.2pt) (1,0)node[above]{\footnotesize{$1$}}circle(1.2pt) (-1,0)node[below]{\footnotesize{$-1$}}circle(1.2pt) (2,0)node[below]{\footnotesize{$2$}}circle(1.2pt) (3,0)node[above]{\footnotesize{$3$}}circle(1.2pt) (0,-3)node[above left]{\footnotesize{$-3$}}circle(1.2pt) (0,1)node[above right]{\footnotesize{$1$}}circle(1.2pt) (0,3)node[left]{\footnotesize{$3$}}circle(1.2pt);
+	\end{tikzpicture}}
+	\loigiai{Dựa vào đồ thị ta có hàm số nghịch biến trên $(2;3)$.}%<MyLT1>
+\end{ex}
+
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	\immini{Cho hàm số $y=f(x)$ xác định, liên tục trên $\mathbb{R}$ và có đạo hàm $f'(x)$. Biết rằng $f'(x)$ có đồ thị như hình vẽ bên. Mệnh đề nào sau đây đúng?
+		\choice
+		{\True Hàm số $y=f(x)$ nghịch biến trên khoảng $\left(0; + \infty\right)$}
+		{Hàm số $y=f(x)$ nghịch biến trên khoảng $(- 3;-2)$}
+		{Hàm số $y=f(x)$ đồng biến trên khoảng $\left(- \infty; 3\right)$}
+		{Hàm số $y=f(x)$ đồng biến trên khoảng $(- 2; 0)$}}{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\draw[->] (-4.1,0)--(2.1,0) node[below left] {$x$};
+			\draw[->] (0,-2.6)--(0,2.6) node[below left] {$y$};
+			\draw[fill=black] (0,0) circle (1pt) node[above left] {$O$};
+			\foreach \x in {-3,-2}
+			\draw[thin] (\x,1pt)--(\x,-1pt) node [below left] {$\x$};
+			\begin{scope}
+				\clip (-4,-2.6) rectangle (2,2.6);
+				\draw[samples=200,domain=-4:2,smooth,variable=\x] plot (\x,{(-(\x)-3)*((\x)+2)*((\x)^2)});
+			\end{scope}
+	\end{tikzpicture}}
+	\loigiai{
+		Từ đồ thị của hàm số, ta nhận thấy
+		Với $\forall x\in \left(- 3; - 2\right)$, $f'(x)>0$ nên hàm số đồng biến. 
+		Với $\forall x\in \left(- \infty; - 3\right)$ và $(- 2; 0)$ và $\left(0; + \infty\right)$, $f'(x)<0$ nên hàm số nghịch biến. 
+		Vậy hàm số nghịch biến trên $\left(0; + \infty\right)$.}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	\immini{
+		Cho hàm số $y=f(x)$ có đạo hàm $f'(x)$ xác định, liên tục trên $\mathbb{R}$ và có đồ thị hàm số $y=f'(x)$ như hình vẽ. Mệnh đề nào sau đây là mệnh đề \textbf{sai}?
+		\choice
+		{Hàm số nghịch biến trên khoảng $(0;1)$}
+		{\True Hàm số đồng biến trên khoảng $(1;2)$}
+		{Hàm số đồng biến trên khoảng $(-2;-1)$}
+		{Hàm số nghịch biến trên khoảng $(-1;2)$}
+	}{
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\a{0.25} \def\b{0.5} \def\c{-1.25} \def\d{-1.5} % Hệ số
+			\def\xt{-4} \def\xp{3} \def\yt{2.5} \def\yd{-2.5} % x_trái, x_phải, y_trên, y_dưới (giới hạn)
+			\draw[->] (\xt,0)--(\xp,0) node [below]{$x$};
+			\draw[->] (0,\yd)--(0,\yt) node [left]{$y$};
+			\node at (0,0) [below left]{$O$};
+			\clip (\xt+0.1,\yd+0.1) rectangle (\xp-0.1,\yt-0.1);
+			\draw[smooth,samples=300,domain=\xt:\xp] plot(\x,{\a*(\x)^3+\b*(\x)^2+\c*(\x)+\d});
+			\node at (2.4,1.7) [left]{$y=f'(x)$};
+			\fill (-3,0) circle (1.5pt) node[above left]{$-3$}; \fill (-2,0) circle (1.5pt) node[below]{$-2$}; \fill (-1,0) circle (1.5pt) node[above right]{$-1$}; \fill (1,0) circle (1.5pt) node[above]{$1$}; \fill (2,0) circle (1.5pt) node[below right]{$2$};
+			\draw[dashed] (-2,0)--(-2,1) (1,0)--(1,-2);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, ta có $f'(x)=0 \Leftrightarrow x=-3 \vee x=-1 \vee x=2$.\\
+		Bảng biến thiên của hàm số $y=f(x)$
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6,$f'(x)$ /0.6,$f(x)$ /2}
+				{$-\infty$,$-3$,$-1$,$2$,$+\infty$}
+				\tkzTabLine{,-,$0$,+,$0$,-,$0$,+,}
+				\tkzTabVar{+/,-/,+/,-/,+/}
+			\end{tikzpicture}
+		\end{center}
+		Do đó hàm số đồng biến trên khoảng $(-3;-1)$, $(2;+\infty)$ và nghịch biến trên khoảng $(-\infty;-3)$, $(-1;2)$.\\
+		Vậy mệnh đề \textbf{sai} là \lq\lq Hàm số đồng biến trên khoảng $(1;2)$\rq\rq.
+	}%<MyLT1>
+\end{ex}
+
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	Cho hàm số $f(x)$ có bảng xét dấu đạo hàm như hình bên dưới.
+	\begin{center}
+		\begin{tikzpicture}[scale = 0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tkzTabInit[nocadre=false,lgt=1.6, espcl=2.2, deltacl=0.6]{$x$ /0.9, $f'(x)$ /0.9}{$-\infty$, $-3$, $-2$, $0$, $1$, $3$, $+\infty$}
+			\tkzTabLine{,-,0,+,0,-,0,-,0,+,0,-,}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số $y = f(1 - 2x)$ đồng biến trên khoảng
+	\choice
+	{$\left(-\dfrac{1}{2};1\right)$}
+	{$\left(-2;-\dfrac{1}{2}\right)$}
+	{$\left(\dfrac{3}{2};3\right)$}
+	{\True $\left(0;\dfrac{3}{2}\right)$}
+	\loigiai{
+		Ta có $y' = \left[f\left(1-2x\right)\right]'=-2\cdot f'(1 - 2x)$.\\
+		Xét $y' \ge 0 \Leftrightarrow -2\cdot f'(1 - 2x) \ge 0 \Leftrightarrow f'(1 - 2x) \le 0\Leftrightarrow \hoac{&1-2x \le -3\\&-2 \le 1 - 2x \le 1\\& 1 - 2x \ge 3}\Leftrightarrow\hoac{& x\ge 2\\& 0 < x < \dfrac{3}{2}\\&x \le -1.} $ \\
+		Vậy hàm số đồng biến trên khoảng $\left(0;\dfrac{3}{2}\right)$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	Cho hàm số $y=f(x)$ có đạo hàm $f'(x)$ xác định, liên tục trên $\mathbb{R}$ và có bảng xét dấu $f'(x)$ như sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.6]{$x$/0.6,$f'(x)$/0.6}
+			{$-\infty$, $-1$, $2$, $+\infty$}
+			\tkzTabLine {,-,0,+,0,-,}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số $g(x)=f\left(x^2-2\right)$ nghịch biến trên khoảng nào dưới đây?
+	\choice
+	{$(1;2)$}
+	{$(-\infty;-1)$}
+	{$(-1;0)$}
+	{\True $(0;1)$}
+	\loigiai
+	{Ta có $g'(x)=2xf'(x^2-2)$ và $$g'(x)=0\Leftrightarrow 2xf'\left(x^2-2\right)\Leftrightarrow \hoac{& x=0 \\ & x^2-2=-1\\ & x^2-2=2}\Leftrightarrow\hoac{& x=0 \\ & x=\pm 1\\ & x=\pm 2.}$$
+		Từ bảng xét dấu $f'(x)$ suy ra $$f'\left(x^2-2\right)>0\Leftrightarrow -1<x^2-2<2\Leftrightarrow 1<x^2<4\Leftrightarrow\hoac{& -2<x<-1 \\ & 1<x<2.}$$
+		Từ đó ta có bảng xét dấu $g'(x)$ như sau
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=2.2, espcl=2.0, deltacl=0.6]{$x$/0.6,$2x$/0.6,$f'\left(x^2-2\right)$/0.6,$g'(x)$/0.6}
+				{$-\infty$,$-2$, $-1$, $0$, $1$, $2$, $+\infty$}
+				\tkzTabLine {,-,|,-,|,-,0,+,|,+,|,+,}
+				\tkzTabLine {,-,0,+,0,-,|,-,0,+,0,-,}
+				\tkzTabLine {,+,0,-,0,+,0,-,0,+,0,-,}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số $g(x)=f\left(x^2-2\right)$ nghịch biến trên khoảng $(0;1)$.
+	}%<MyLT2>
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	Cho hàm số $f(x)$ có bảng xét dấu đạo hàm như hình bên dưới.
+	\begin{center}
+		\begin{tikzpicture}[scale = 0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tkzTabInit[nocadre=false,lgt=1.6, espcl=2.2, deltacl=0.6]{$x$ /0.9, $f'(x)$ /0.9}{$-\infty$, $-3$, $-2$, $0$, $1$, $3$, $+\infty$}
+			\tkzTabLine{,-,0,+,0,-,0,-,0,+,0,-,}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số $y = f(3^x)$ đồng biến trên khoảng
+	\choice
+	{$(-3;-2)$}
+	{$(1;3)$}
+	{$\left(-\dfrac{2}{3};-1\right)$}
+	{\True $(0;1)$}
+	\loigiai{
+		Ta có $y' = \left[f\left(3^x\right)\right]'=3^x\ln 3\cdot f'(3^x)$.\\
+		Xét $y' > 0 \Leftrightarrow 3^x\ln 3\cdot f'(3^x) > 0 \Leftrightarrow\hoac{&-3<x<-2\\&1<3^x<3}\Leftrightarrow 0<x<1$. \\
+		Vậy hàm số đồng biến trên khoảng $(0;1)$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+	\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{ex}{0}
+\Opensolutionfile{ansbook}[Ansbook/ans-TF-Bai1-Dang2]
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1N1-2]
+	Cho hàm số $y=f(x)$ xác định và liên tục trên khoảng $\left(-\infty;+\infty\right)$, có bảng biến thiên như hình sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]{$x$ /0.6,$y’$ /0.6,$y$ /2}{$-\infty$,$-1$,$1$,$+\infty$}
+			\tkzTabLine{,+,z,-,z,+,}
+			\tkzTabVar{-/$-\infty$,+/$2$,-/$-1$,+/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Xét tính đúng sai của mỗi khẳng định sau	
+	\choiceTF
+	{\True Hàm số đồng biến trên khoảng $\left(-\infty;-3\right)$}
+	{Hàm số nghịch biến trên khoảng $\left(1;+\infty\right)$}
+	{Hàm số đồng biến trên khoảng $\left(-1;+\infty\right)$}
+	{Hàm số nghịch biến trên khoảng $\left(-\infty;1\right)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Mệnh đề: \lq\lq Hàm số đồng biến trên khoảng $(-\infty;-3)$\rq\rq\ đúng.
+			\itemch  Mệnh đề: \lq\lq Hàm số nghịch biến trên khoảng $\left(1;+\infty\right)$\rq\rq\ sai.
+			\itemch Mệnh đề: \lq\lq Hàm số đồng biến trên khoảng $\left(-1;+\infty\right)$\rq\rq\ sai.
+			\itemch Mệnh đề: \lq\lq Hàm số nghịch biến trên khoảng $\left(-\infty;1\right)$\rq\rq\ sai.
+		\end{itemchoice}
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	\immini{Cho hàm số $y=ax^3+bx^2+cx+d$ $(a,b,c,d\in \mathbb{R})$ có đồ thị như hình bên. 
+		Mỗi khẳng định sau đúng hay sai?
+		\choiceTF
+		{\True $d=-1$}
+		{$a<0$}
+		{\True Hàm số đồng biến trên khoảng $(1;2)$}
+		{$y'(2)<0$}
+	}{\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tikzset{label style/.style={font=\footnotesize}}
+			\draw[->] (-2.6,0)--(2.6,0) node[below] {$x$};
+			\draw[->] (0,-4.1)--(0,2.1) node[below left] {$y$};
+			\draw (0,0) node [below right] {$O$};
+			\foreach \x in {-2,1}
+			\draw[] (\x,1pt)--(\x,-1pt) node [above] {$\x$};
+			\foreach \x in {-1,2}
+			\draw[] (\x,1pt)--(\x,-1pt) node [below] {$\x$};
+			\foreach \y in {-3,1}
+			\draw[thin] (1pt,\y)--(-1pt,\y) node [above left=-0.1] {$\y$};
+			\foreach \y in {-1}
+			\draw[thin] (1pt,\y)--(-1pt,\y) node [left=-0.1] {$\y$};
+			\draw[dashed,thin](-2,0)--(-2,-3)--(0,-3);
+			\draw[dashed,thin](-1,0)--(-1,1)--(0,1);
+			\draw[dashed,thin](1,0)--(1,-3)--(0,-3);
+			\draw[dashed,thin](2,0)--(2,1)--(0,1);
+			\begin{scope}
+				\clip (-2.5,-4) rectangle (2.5,2);
+				\draw[samples=200,domain=-2.2:2.2,smooth,variable=\x] plot (\x,{(\x)^3-3*(\x)-1});
+			\end{scope}
+	\end{tikzpicture}}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Đồ thị hàm số cắt trục tung tại $-1$ nên $d=-1$.
+			\itemch Sai. Dựa vào đồ thị, ta thấy $\lim\limits_{x\to +\infty}y=+\infty$ nên $a>0$.
+			\itemch Đúng. Trên khoảng $(1;2)$, đồ thị đi lên nên hàm số đồng biến trên khoảng đó.
+			\itemch Sai. $x=-2$ thuộc khoảng đồng biến của hàm số nên $y'(-2)>0$.
+		\end{itemchoice}
+	}	
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị $f'(x)$ là parabol như hình vẽ bên. Xét tính đúng sai của mỗi khẳng định sau
+		\choiceTF
+		{\True $f'(-1)=0$}
+		{Hàm số đồng biến trên $(1;+\infty)$}
+		{\True Hàm số nghịch biến trên khoảng $(-1;3)$}
+		{Hàm số nghịch biến trên $(-\infty; -1)$}
+	}{
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round,>=stealth]
+			\def\a{1} \def\b{1} \def\c{1} \def\d{-1} % Hệ số
+			\def\xmin{-2} \def\xmax{4}
+			\def\ymin{-4.3} \def\ymax{2}			
+			\draw[->] (\xmin,0)--(\xmax,0) node [above]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node [right]{$y$};
+			\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+			\draw[smooth,samples=300,domain=-1.5:3.5] plot(\x,{(\x)^2-2*(\x)-3});
+			\draw[dashed] (1,0)--(1,-4)
+			(-1,0) circle (1pt)node[below left]{$-1$}
+			(3,0) circle (1pt)node[below right]{$3$}
+			(1,0) circle (1pt)node[above]{$1$}
+			(0,0) circle (1pt)node[below left]{$O$}
+			;
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Dựa vào đồ thị suy ra\\
+		$\bullet~ f'(x)=0\Leftrightarrow \hoac{&x=-1\\&x=3.}$\\
+		$\bullet~ f'(x) > 0\Leftrightarrow \hoac{&x <-1 \\ &x >3.}$\\
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1,espcl=2.5,deltacl=0.6]%[nocadre=true\fasle(không\có) kẻ viền bảng ,
+				%lgt=1,espcl=2]:Độ rộng cột thứ nhât, các cột tiếp theo
+				{$x$ /.7,$y'$ /.7,$y$ /2}{$-\infty$,$-1$,$3$,$+\infty$}
+				%số dòng của x(1), y'(1), y(2), các giá trị điền ở dòng
+				\tkzTabLine{,+,$0$,-,$0$,+}%điền dấu, giá trị y'
+				\tkzTabVar{-/ ,+/,-/,+/} %-/ là giá trị ở dưới thấp
+			\end{tikzpicture}
+		\end{center}
+		Hàm số đồng biến trên các khoảng $(-\infty;-1)$ và $(3;+\infty)$.\\
+		Hàm số nghịch biến trên khoảng $(-1;3)$.
+		
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	Cho hàm số $f(x)$ có bảng xét dấu $f'(x)$ như sau
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]{$x$ /0.6,$f’(x)$ /0.6}{$-\infty$,$-3$,$-1$,$1$,$+\infty$}
+			\tkzTabLine{,-,$0$,+,$0$,-,$0$,+}
+		\end{tikzpicture}
+	\end{center}
+	Xét tính đúng sai của mỗi khẳng định sau
+	\choiceTF
+	{\True Phương trình $f'(x)=0$ có ba nghiệm}
+	{Hàm số $f(x)$ đồng biến trên khoảng   $(-2;0)$}
+	{Hàm số $f(3-2x)$ có đạo hàm là $y'=f'(3-2x)$}
+	{\True Hàm số $f(3-2x)$ nghịch biến trên khoảng $(2;3)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Dựa vào bảng xét dấu, ta thấy $f'(x)=0$ có ba nghiệm $x=-3$, $x=\pm 1$.
+			\itemch Sai. Trên khoảng $(-2;-1)$ hàm số đồng biến, trên khoảng $(-1;0)$ hàm số nghịch biến.
+			\itemch Sai. Ta có $y'=\left[f(3-2x)\right]'=(3-2x)'\cdot f'(3-2x)=-2f'(3-2x)$.
+			\itemch Đúng. Ta có 
+			{\allowdisplaybreaks
+				\begin{eqnarray*}
+					-2f'(3-2x)<0&\Leftrightarrow& -3f'(3-2x)<0\Leftrightarrow f'(3-2x)>0\\
+					&\Leftrightarrow&
+					\hoac{&-3<3-2x<-1\\&3-2x>1}\Leftrightarrow\hoac{&-6<-2x<-4\\&-2x>-2}\Leftrightarrow\hoac{&2<x<3\\&x<1.}
+			\end{eqnarray*}}Do vậy, trong các khoảng đã cho thì hàm số nghịch biến trên khoảng $(2;3)$.
+		\end{itemchoice}
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	\immini{
+		Cho hàm số $ y=f(x) $. Hàm số $ y=f'(x) $ có đồ thị như hình vẽ bên. Xét tính đúng sai của mỗi khẳng định sau
+		\choiceTF
+		{\True Phương trình $f'(x)=0$ có ba nghiệm}
+		{\True Hệ số góc của tiếp tuyến của đồ hàm số $y=f(x)$ tại $x=0$ có giá trị dương}
+		{Hàm số $y=g(x)=f(x^2)$ có đạo hàm $y'=f'(2x)$}
+		{\True Hàm số $y=g(x)=f(x^2)$  nghịch biến trên khoảng $(-1;0)$}
+	}{
+		\begin{tikzpicture}[>=stealth,x=1cm,y=1cm,scale=0.7]
+			\def\a{1} % Hệ số a phải khác 0
+			\def\b{-4}
+			\def\c{-1}
+			\def\d{4}
+			\draw[->] (-2,0) -- (5,0)node[below]{ $x$};
+			\draw[->] (0,-2) -- (0,2) node[left] { $y$};
+			\draw (0,0)node[below left]{ $O$};
+			\clip (-2,-2)rectangle(5,2);
+			\draw[samples=150,smooth,domain=-5:5] plot(\x,{(1/8)*(\a*(\x)^3+(\b)*(\x)^2+(\c)*\x+(\d))});
+			\fill[black] (-1,0)node[above left]{$-1$} circle (1.5pt); % Nhãn điểm ở hướng 30 độ, bán kính 6pt của điểm A
+			\fill[black] (1,0)node[above right]{$1$} circle (1.5pt); % Nhãn điểm ở hướng 30 độ, bán kính 6pt của điểm A
+			\fill[black] (4,0)node[above left]{$4$} circle (1.5pt); % Nhãn điểm ở hướng 30 độ, bán kính 6pt của điểm A
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Từ đồ thị ta thấy, phương trình $f'(x)=0$ có ba nghiệm $x=\pm 1$, $x=4$.
+			\itemch Đúng. Từ đồ thị ta thấy $f'(0)>0$ nên hệ số góc của tiếp tuyến tại $x=0$ là $k=f'(0)>0$.
+			\itemch Sai. Ta có $ y'=g'(x)=\left[f\left(x^2\right)\right]'=2xf'\left(x^2\right) $.
+			\itemch Đúng. Hàm số nghịch biến khi và chỉ khi
+			\[y'<0 \Leftrightarrow \hoac{\heva{&x>0\\&f'(x^2)<0}\\\heva{&x<0\\&f'(x^2)>0}} \Leftrightarrow \hoac{&\heva{&x>0\\&\hoac{&x^2<-1\\&1<x^2<4}}\\&\heva{&x<0\\&\hoac{&-1<x^2<1\\&x^2>4}}} \Leftrightarrow \hoac{&1<x<2\\&x<-2\\&-1<x<0.}\]
+			Vậy hàm số $ y=f(x^2) $ nghịch biến trên khoảng $(-1;0)$.
+		\end{itemchoice}
+	}%<MyLT2>
+\end{ex}
+\Closesolutionfile{ans}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+	\textit{Thí sinh trả lời ngắn.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-SA-Bai1-Dang2]
+\setcounter{ex}{0}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	Cho hàm số $y=f(x)$ có bảng xét dấu đạo hàm $f'(x)$ như sau
+	\begin{center}
+		\begin{tikzpicture}[scale=1]
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+			{$x$/0.6, $f'(x)$/0.6}
+			{$-\infty$, $-2$, $-1$, $2$, $4$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,0,-,0,+,}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số $g(x)=f(x-1)+2024$ nghịch biến trên khoảng có độ dài lớn nhất là bao nhiêu?
+	\par\shortans[]{$1$}
+	\loigiai
+	{
+		Ta có $g'(x)=f'(x-1)$. \\
+		Từ bảng xét dấu của $f'(x)$ ta có bảng xét dấu của $f'(x-1)$ như sau
+		\begin{center}
+			\begin{tikzpicture}[scale=1]
+				\tkzTabInit[nocadre=false,lgt=2,espcl=2.5,deltacl=0.6]
+				{$x$/0.6, $f'(x-1)$/0.6}
+				{$-\infty$, $-1$, $0$, $3$, $5$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,0,-,0,+,}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng xét dấu ta có $g'(x)<0$ với $x\in(-1;0)$. \\
+		Vậy $g(x)$ nghịch biến trên $(-1;0)$, nên khoảng nghịch biến có độ dài lớn nhất là $1$.
+	}
+\end{ex}
+
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1H1-2]
+	\immini{Cho hàm số $f(x)$ có đạo hàm trên $\mathbb{R}$ là hàm số $f'(x)$. Biết đồ thị của hàm số $f'(x)$ được cho như hình vẽ. Khoảng đồng biến của hàm số chứa bao nhiêu giá trị $x$ nguyên thuộc khoảng $(-2024;-2)$.
+		\par\shortans[]{$2020$}}
+	{
+		\begin{tikzpicture}[font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\begin{scope}[scale=0.5]
+				\draw[->](-4,0)--(3,0)node[below]{$x$};
+				\draw[->](0,-2)--(0,5)node[right]{$y$};
+				\clip (-4,-2)rectangle(3,5);
+				\draw[domain=-4:3,samples=100]plot (\x,{0.25*(\x+3)*(\x+2)*(\x-1)^2});
+				\draw[fill=black](-3,0)circle(1pt)node[below left]{$-3$}(-2,0)circle(1pt)node[below right]{$-2$}(1,0)circle(1pt)node[below]{$1$}(0,0)circle(1pt)node[below left]{$O$};
+			\end{scope}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Ta có $f'(x)<0\Leftrightarrow x\in(-3;-2)$ nên hàm số nghịch biến trên $(-3;-2)$.\\
+		Suy ra hàm số đồng biến trên khoảng $(-2024;-3)$.\\ Vậy có $2020$ giá trị nguyên. 
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	Cho hàm số $y=f(x)$ có đạo hàm $f'(x)$ xác định, liên tục trên $\mathbb{R}$ và có bảng xét dấu $f'(x)$ như sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.6]{$x$/0.6,$f'(x)$/0.6}
+			{$-\infty$, $-1$, $2$, $+\infty$}
+			\tkzTabLine {,-,0,+,0,-,}
+		\end{tikzpicture}
+	\end{center}
+	Tổng các giá trị $x$ nguyên  thuộc các khoảng đồng biến của hàm $g(x)=f\left(x^2-2\right)$ số bằng bao nhiêu?
+	\par\shortans[]{$0$}
+	\loigiai
+	{Ta có $g'(x)=2xf'(x^2-2)$ và $$g'(x)=0\Leftrightarrow 2xf'\left(x^2-2\right)\Leftrightarrow \hoac{& x=0 \\ & x^2-2=-1\\ & x^2-2=2}\Leftrightarrow\hoac{& x=0 \\ & x=\pm 1\\ & x=\pm 2.}$$
+		Từ bảng xét dấu $f'(x)$ suy ra $$f'\left(x^2-2\right)>0\Leftrightarrow -1<x^2-2<2\Leftrightarrow 1<x^2<4\Leftrightarrow\hoac{& -2<x<-1 \\ & 1<x<2.}$$
+		Vậy trong các khoảng đồng biến, không chứa giá trị $x$ nguyên nào.
+	}%<MyLT2>
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1V1-2]
+	\immini{
+		Cho hàm số $y=f(x)$, hàm số $y=f' (x) = x^3 + a x^2 + b x + c$ $\left(a, b, c\in \mathbb{R} \right)$ có đồ thị như hình vẽ. Biết hàm số hàm số $g(x)=f \left( f'(x) \right)$ nghịch biến trên khoảng có dạng $(-\infty; m)$.
+		Tổng ba số nguyên âm đầu tiên thuộc khoảng nghịch biến của hàm số bằng bao nhiêu?
+		\par\shortans[]{$-9$}
+	}{
+		\begin{tikzpicture}[scale=1.0, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{-2}\def\xmax{2}\def\ymin{-2}\def\ymax{1}
+			\draw[->] (\xmin-0.2,0)--(\xmax+0.2,0) node[below] {\footnotesize $x$};
+			\draw[->] (0,\ymin-0.2)--(0,\ymax+0.2) node[right] {\footnotesize $y$};
+			\draw (0,0) node [below left] {\footnotesize $O$};
+			\draw (-1,0) node [below left] {$-1$};
+			\draw (1,0) node [below] {$1$};
+			\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+			\draw[thick,smooth,samples=200,domain=\xmin:\xmax] plot (\x,{1*((\x)^3)+0*((\x)^2)+-1*(\x)+0});
+	\end{tikzpicture}}
+	\loigiai{
+		Ta có $f'(-1)=f'(0)=f'(1)=0\Leftrightarrow \heva{& c=0 \\ & a-b=1 \\ & a+b=-1 } \Leftrightarrow \heva{& a=0 \\ & b=-1 \\ & c=0 } \Rightarrow f'(x)=x^3-x$. \\
+		Ta có $g (x) = f (x^3 -x)$, $g' (x) = (3 x^2 -1) \cdot f' (x^3 - x)$. 
+		\[
+		g' (x) =0 \Leftrightarrow \hoac{& 3 x^2 -1 =0 \\ & f' (x^3 -x) =0} \Leftrightarrow \hoac{& x = \pm \dfrac{\sqrt{3}}{3} \\ & x^3 - x =-1 \\ & x^3 - x =0 \\ & x^3 - x =1} \Leftrightarrow \hoac{& x = \pm \dfrac{\sqrt{3}}{3} \\ & x = x_1 \approx -1,32 \\ & x = x_2 \approx 1,32 \\ & x = 0 \\ & x = \pm 1.}
+		\]
+		Bảng xét dấu 
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=2.5,espcl=1.5,deltacl=0.6]
+				{$x$/1.5,$3 x^2 -1$/0.7,$f ' (x^3 -x)$ /0.7 ,$g' (x)$/1.3}{$-\infty$, $x_1$, $-1$, $-\dfrac{1}{\sqrt{3}}$, $0$, $\dfrac{1}{\sqrt{3}}$, $1$, $x_2$, $+\infty$}
+				\tkzTabLine{ ,+,t,+,t,+,z,-, t, -, z, +, t, +, t, +,  }
+				\tkzTabLine{ ,-,z,+,z,-,t,-, z, +, t, +, z, -, z, +, }
+				\tkzTabLine{ ,-,z,+,z,-,z,+, z, -, z, +, z, -, z, +, }
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào BBT ta thấy $g(x)=f\left( f'(x) \right)$ nghịch biến trên $(-\infty ;x_1)$.\\
+		Vậy ba số nguyên âm đầu tiên là $\{-2;-3;-4\}$.\\
+		Tổng ba số là $-9$.
+	}
+\end{ex}
+\begin{ex}%[BG12new-4in1, Trần Hoà]%[2D1C1-2]
+	\immini{
+		Cho hàm số $f(x)$ có đồ thị như hình vẽ bên. Xét $x\in \left(0;\dfrac{\pi}{2}\right)$, biết hàm số $f(\sin x)$ nghịch biến trên khoảng $(a;b)$. Khi đó giá trị lớn nhất của $|a-b|$ bằng bao  nhiêu? (kết quả làm tròn đến hàng phần phần trăm).
+		\par\shortans[]{$0{,}52$}
+	}{
+		\begin{tikzpicture}[>=stealth,font=\footnotesize,yscale=1.2, xscale=1.5]
+			\draw[->] (-0.5,0) -- (1.3,0) node[below] {$x$};
+			\draw[->] (0,-1.2) -- (0,1) node[left] {$y$};
+			\filldraw (0,0) node[above left=-0.1] {$O$} circle (1pt);
+			\draw[smooth,samples=100,domain=-0.4:0.9] plot(\x,{(16/3)*(\x)^3-4*(\x)^2}) node[right]{$f(x)$};
+			\filldraw (0.5,0) node[above] {$\frac{1}{2}$} circle (1pt);
+			\draw[dashed] (0.5,0) -- (0.5,-0.33);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị của hàm số $f(x)$, suy ra
+		\[f'(x)<0\Leftrightarrow 0<x<\dfrac{1}{2};\qquad f'(x)>0\Leftrightarrow\hoac{&x<0\\ &x>\dfrac{1}{2}.}\]
+		Đặt $g(x)=f(\sin x)$, ta có $g'(x)=\cos x\cdot f'(\sin x)$. Xét trên khoảng $(0;\pi)$:
+		\[g'(x)<0\Leftrightarrow\hoac{&\cos x>0\ \text{và}\ f'(\sin x)<0\\ &\cos x<0\ \text{và}\ f'(\sin x)>0}\Leftrightarrow \hoac{&0<x< \dfrac{\pi}{2}\ \text{và}\ f'(\sin x)<0\qquad \qquad\ (1)\\ &\dfrac{\pi}{2}<x<\pi\ \text{và}\ f'(\sin x)>0.\qquad \qquad (2)}\]
+		Ta có
+		{\allowdisplaybreaks
+			\begin{align*}
+				&(1)\Leftrightarrow \heva{&0<x<\dfrac{\pi}{2}\\ &0<\sin x<\dfrac{1}{2}}\Leftrightarrow 0<x<\dfrac{\pi}{6}.\\
+				&(2)\Leftrightarrow \heva{&\dfrac{\pi}{2}<x<\pi\\ &\hoac{&\sin x<0\\ &\sin x>\dfrac{1}{2}}}\Leftrightarrow \dfrac{\pi}{2}<x<\dfrac{5\pi}{6}.
+		\end{align*}}
+		Vậy hàm số nghịch biến trên khoảng $\left(0;\dfrac{\pi}{6}\right)$. Suy ra $a=0$, $b=\dfrac{\pi}{6}$. Vậy $a+b\approx 0{,}52$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+

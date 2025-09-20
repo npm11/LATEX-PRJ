@@ -1,0 +1,179 @@
+
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÀM SỐ VÀ ĐỒ THỊ BẬC NHẤT}
+	{\chuyende}
+	{1.1.3.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Khái niệm hàm số}
+\begin{itemize}
+	\item Hàm số bậc nhất là hàm số được cho bởi công thức $y=ax+b$ (hoặc $ax+by+c=0$) trong đó $a$, $b$, $c$ là các hệ số với $a\ne 0$.
+	\item Điều kiện đế hàm số: $y=ax+b$ là hàm số bậc nhất $\Leftrightarrow a\ne 0$.
+\end{itemize}
+\subsubsection{Tính chất}
+\begin{itemize}
+	\item Hàm số bậc nhất $y=a x+b$ xác định với mọi $x$ thuộc $R$ và có tính chất sau
+	\begin{itemize}
+		\item Đồng biến trên $\mathbb{R}\Leftrightarrow a>0$.
+		\item Nghịch biến trên $\mathbb{R}\Leftrightarrow a<0$.
+	\end{itemize}
+\end{itemize}
+
+\subsubsection{Đồ thị hàm số bậc nhất}
+\begin{listEX}[1]
+	\item Đồ thị của hàm số $y=ax$ có $\heva{&a\ne 0\\&b=0}$ là một đường thẳng (xiên) đi qua hai điểm $O (0;0)$ và $M(1;a)$.
+	\item Đồ thị của hàm số $y=ax+b$ có $\heva{&a\ne 0\\&b\ne 0}$ là một đường thẳng (xiên) đi qua hai điểm $A(0;b)$ và $B\left(-\dfrac{b}{a};0\right)$.
+\end{listEX}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+		%Gán số liệu.
+		\def\xmin{-2};\def\ymin{-2};\def\xmax{2};\def\ymax{2};
+		%Gán tọa độ.
+		\coordinate (O) at (0,0);
+		\coordinate (M) at (1,1);
+		%Trục Oxy.
+		\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+		\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+		\fill (O) node[below right]{$O$} circle(1pt);
+		\fill (M) node[below right]{$M$} circle(1pt);
+		
+		\path ($(current bounding box.south)+(0,-.5)$) node {Đồ thị hàm số $y=x$};
+		
+		
+		%Giới hạn đồ thị.
+		\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+		\foreach \x in {-1,1}{
+			\fill (\x,0) node[below]{$\x$} circle(1pt);
+		}
+		\foreach \y in {-1,1}{
+			\fill (0,\y) node[left]{$\y$} circle(1pt);
+		}
+		
+		%Vẽ đồ thị.
+		\draw[thick,samples=100,mauchuong] plot[domain=-2:2](\x,{\x});
+		\draw[thin,dashed,mauchuong] (0,1)-|(1,0);
+	\end{tikzpicture}\hspace*{2cm}
+	\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+		%Gán số liệu.
+		\def\xmin{-3};\def\ymin{-2};\def\xmax{1};\def\ymax{2};
+		%Gán tọa độ.
+		\coordinate (O) at (0,0);
+		\coordinate (A) at (-1,0);
+		\coordinate (B) at (0,1);
+		%Trục Oxy.
+		\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+		\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+		\fill (O) node[below left]{$O$} circle(1pt);
+		\fill (A) node[above]{$A$} circle(1pt);
+		\fill (B) node[right]{$B$} circle(1pt);
+		\path ($(current bounding box.south)+(0,-.5)$) node {Đồ thị hàm số $y=x+1$};
+		
+		%Giới hạn đồ thị.
+		\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+		\foreach \x in {-2,-1}{
+			\fill (\x,0) node[below]{$\x$} circle(1pt);
+		}
+		\foreach \y in {-1,1}{
+			\fill (0,\y) node[left]{$\y$} circle(1pt);
+		}
+		%Vẽ đồ thị.
+		\draw[thick,samples=100,mauchuong] plot[domain=-3:1](\x,{\x+1});
+	\end{tikzpicture}
+\end{center}
+\subsubsection{Vị trí tương đối của hai đường thẳng}
+\begin{itemize}
+	\item Cho hai đường thẳng $(d): y=ax+b$ và $(d'): y=a' x+b'\left(aa'\ne 0\right)$
+	\begin{listEX}[2]
+		\item $(d) \parallel (d') \Leftrightarrow \heva{&a=a'\\&b\ne b'.}$
+		\item $(d)\cap (d')\Leftrightarrow a\ne a'$.
+		\item $(d)\equiv(d')\Leftrightarrow\heva{&a=a'\\&b=b'.}$
+		\item $(d)\perp(d')\Leftrightarrow aa {}'=-1$.
+	\end{listEX}
+\end{itemize}
+\subsubsection{Hệ số góc của đường thẳng $y=ax+b$}
+\begin{itemize}
+	\item Đường thẳng $y=ax+b$ có hai hệ số là $a$ và $b$ trong đó hệ số $a$ được gọi là hệ số góc của đường thẳng.
+	\item Gọi $\alpha$ là góc tạo bởi đường thẳng $y=ax+b\, (a\ne 0)$ với tia $Ox$. Ta xác định góc này như sau
+	\begin{listEX}[1]
+		\item Xác định giao điểm $A$ của đường thẳng với tia $Ox$
+		\item Góc $\alpha$ là góc tạo bởi tia $Ax$, và phần phía trên của đường thẳng.
+	\end{listEX}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+			%Gán số liệu.
+			\def\xmin{-3};\def\ymin{-2};\def\xmax{1};\def\ymax{2};
+			%Gán tọa độ.
+			\coordinate (O) at (0,0);
+			\coordinate (A) at (-1,0);
+			\coordinate (B) at (0,1);
+			%Trục Oxy.
+			\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+			\fill (O) node[below left]{$O$} circle(1pt);
+			\fill (A) node[above]{$A$} circle(1pt);
+			\fill (B) node[right]{$B$} circle(1pt);
+			\path ($(current bounding box.south)+(0,-.5)$) node {$90^\circ>\alpha > 0^\circ$};
+			
+			%Giới hạn đồ thị.
+			\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+			\foreach \x in {-2,-1}{
+				\fill (\x,0) node[below]{} circle(1pt);
+			}
+			\foreach \y in {-1,1}{
+				\fill (0,\y) node[left]{} circle(1pt);
+			}
+			\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = O--A--B};
+			
+			%Vẽ đồ thị.
+			\draw[thick,samples=100,mauchuong] plot[domain=-1:2](\x,{\x+1});
+			\draw[thin,samples=100,dashed,mauchuong] plot[domain=-3:-1](\x,{\x+1});
+		\end{tikzpicture}\hspace*{2cm}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+			%Gán số liệu.
+			\def\xmin{-1};\def\ymin{-2};\def\xmax{3};\def\ymax{2};
+			%Gán tọa độ.
+			\coordinate (O) at (0,0);
+			\coordinate (A) at (1,0);
+			\coordinate (B) at (0,1);
+			\coordinate (C) at (2,0);
+			%Trục Oxy.
+			\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+			\fill (O) node[below left]{$O$} circle(1pt);
+			\fill (A) node[below]{$A$} circle(1pt);
+			\fill (B) node[right]{$B$} circle(1pt);
+			\path ($(current bounding box.south)+(0,-.5)$) node {$180^\circ>\alpha > 90^\circ$};
+			
+			%Giới hạn đồ thị.
+			\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+			\foreach \x in {1,2}{
+				\fill (\x,0) node[below]{} circle(1pt);
+			}
+			\foreach \y in {-1,1}{
+				\fill (0,\y) node[left]{} circle(1pt);
+			}
+			\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = C--A--B};
+			
+			%Vẽ đồ thị.
+			\draw[thick,samples=100,mauchuong] plot[domain=-1:1](\x,{-\x+1});
+			\draw[thin,samples=100,dashed,mauchuong] plot[domain=1:3](\x,{-\x+1});
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\item Mối liên hệ giữa $a$ và $\alpha$ là $\tan\alpha=a$.
+	\item Vậy nếu biết hệ số góc $a$ ta có thể suy ra số đo của góc $\alpha$ và ngược lại. Do đó $a$ gọi là hệ sổ góc của đường thẳng (hệ sổ cho biết góc $\alpha$).
+	\begin{itemize}
+		\item $a>0\Leftrightarrow 0^\circ<a<90^\circ$.
+		\item $a<0 \Leftrightarrow 90^\circ<a<180^\circ$
+	\end{itemize}
+	\item Các đường thẳng có cùng hệ số góc thì tạo với trục $Ox$ các góc bằng nhau.
+\end{itemize}
+
+\end{tomtat}

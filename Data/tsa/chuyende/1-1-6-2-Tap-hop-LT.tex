@@ -1,0 +1,367 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{TẬP HỢP}
+	{\chuyende}
+	{1.1.6.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Tập hợp}
+	\begin{itemize}
+		\item Tập hợp (còn gọi là tập) là một khái niệm cơ bản của toán học, không định nghĩa.\\
+		Giả sử đã cho tập hợp $A$
+		\begin{itemize}
+			\item Nếu $a$ là một phần tử của tập hợp $A$, ta viết $a\in A$ (đọc là $a$ thuộc $A$).
+			\item Nếu $a$ không phải là một phần tử của tập hợp $A$, ta viết $a\notin A$ (đọc là $a$ không thuộc $A$).
+		\end{itemize}
+		\item Có thể mô tả một tập hợp bằng một trong hai cách sau:
+		\begin{itemize}
+			\item \textbf{Cách 1}. Liệt kê các phần tử của tập hợp.
+			\item \textbf{Cách 2}. Chỉ ra tính chất đặc trưng cho các phần tử của tập hợp.
+			\begin{vd}
+				Cho tập hợp $B$ gồm các số tự nhiên có một chữ số và chia hết cho $3$. Ta có thể biểu diễn tập $B$ như sau
+				\begin{itemize}
+					\item Liệt kê các phần tử: $B=\{0 ; 3 ; 6 ; 9\}$;
+					\item Tính chất đặc trưng: $B=\{x \in\mathbb{N} \mid 0 \le x \le 9~\text{và}~x\,\vdots\,3\}$.
+				\end{itemize}
+			\end{vd}
+		\end{itemize}
+	\end{itemize}
+	\begin{luuy}\vspace*{6pt}
+		\begin{itemize}
+			\item Số phần tử của tập hợp $S$ được kí hiệu là $n(S)$.
+			\begin{vd}
+				Với một tập hợp $A$ có số phần tử là $7$, ta viết $n(A)=7$.
+			\end{vd}
+			\item Tập hợp không chứa phần tử nào được gọi là tập rỗng, kí hiệu là $\varnothing$.
+			\item Tập hợp có thể không chứa phần tử nào, chứa một phần tử, chứa vô số phần tử.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Tập hợp con}
+	\begin{itemize}
+		\item Nếu mọi phần tử của tập hợp $A$ đều là phần tử của tập hợp $B$ thì ta nói $A$ là một tập hợp con (tập con) của $B$ và viết là $A \subset B$ (đọc là $A$ chứa trong $B$ hoặc $A$ là tập con của $B$).
+	\end{itemize}
+	\begin{luuy}\vspace*{6pt}
+		\immini{
+			\begin{itemize}
+				\item Từ định nghĩa trên, $A$ là tập con của $B$ nếu mệnh đề sau đúng: $\forall x$, $x \in A \Rightarrow x \in B$.
+				\item Quy ước tập rỗng là tập con của mọi tập hợp.
+				\item Thay cho $A \subset B$, ta còn viết $B \supset A$ (đọc là $B$ chứa $A$).
+				\item Kí hiệu $A \not\subset B$ để chỉ $A$ không là tập con của $B$.
+				\item $A\subset A$ với mọi tập hợp $A$;
+				\item Nếu $A\subset B$ và $B\subset C$ thì $A\subset C$.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1,draw=mauchuong,fill=mauchuong]
+				\path (1.3,1)coordinate[label=center:$$](M) (1.5,.7)coordinate[label=center:$$](N) (1.6,.5)coordinate[label=center:$$](P) (1.7,.3)coordinate[label=center:$$](Q)
+				(1.5,-1.5)coordinate (H);
+				\draw (1.5,.7) circle (2.5 and 1.5);
+				\draw (1.6,.5) circle (2 and 1);
+				\draw (1.7,.3) circle (1.5 and .5);
+				\coordinate[label=center:$C$] (C)at(0.2,1.5);
+				\coordinate[label=center:$B$] (B)at(1,1.2);
+				\coordinate[label=center:$A$] (A)at(2,.5);
+			\end{tikzpicture}
+		}
+	\end{luuy}
+	\begin{itemize}
+		\item Người ta thường minh hoạ một tập hợp bằng một hình phẳng được bao quanh bởi một đường kín, gọi là biểu đồ Ven (Hình $a$).
+		\item Minh hoạ $A$ là một tập con của $B$ như (Hình $b$).
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\draw (1,1) circle (2.5 and 1);
+			\coordinate[label=center:$X$] (X)at(-.5,1.3);
+			\coordinate[label=center: Hình $a$] (X)at(1,-.5);
+		\end{tikzpicture}
+		\hspace*{1cm}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.6]
+			\coordinate[label=center:$$] (I)at(.4,1);
+			\coordinate[label=center:$$] (M)at(1,1);
+			\draw (.4,1) circle (4 and 2);
+			\coordinate[label=center:$B$] (X)at(-2,1.5);
+			\draw (1,1) circle (2.3 and 1);
+			\coordinate[label=center:$A$] (X)at(1,.5);
+			\coordinate[label=center: Hình $b$] (X)at(1,-1.5);
+			\fill[gray,opacity=.4] (M) ellipse (2.3 cm and 1 cm)--cycle;
+		\end{tikzpicture}
+	\end{center}
+	\vspace{-12pt}
+	\subsubsection{Hai tập hợp bằng nhau}
+	\begin{itemize}
+		\item Hai tập hợp $A$ và $B$ được gọi là hai tập hợp bằng nhau nếu mỗi phần tử của $A$ cũng là phần tử của tập hợp $B$ và ngược lại. Kí hiệu là $A=B$.
+	\end{itemize}
+	
+	\begin{luuy}\vspace*{6pt}
+		\begin{itemize}
+			\item Nếu $A \subset B$ và $B \subset A$ thì $A=B$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Giao của hai tập hợp}
+	\immini{
+		\begin{itemize}
+			\item Tập hợp gồm các phần tử thuộc cả hai tập hợp $A$ và $B$ gọi là giao của hai tập hợp $A$ và $B$, kí hiệu là $A \cap B$.
+		\end{itemize}
+		$$A \cap B=\{x \mid x \in A ~\text{\color{black}và}~x \in B\}.$$\vspace*{-12pt}
+		\begin{center}
+			\fbox{$x\in A\cap B \Leftrightarrow \heva{&x\in A\\&x\in B.}$}
+		\end{center}
+		}
+	{\begin{tikzpicture}[line join = round, line cap = round, scale=0.85] 
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (2,0);
+			\def\goc{45}
+			\def\x{1.55}		\def\y{1.75}
+			\draw[rotate=-\goc] (A) node[left]{$A$} ellipse (\x cm and \y cm);
+			\draw[rotate=-\goc] (B) node[right]{$B$} ellipse (\x cm and \y cm);
+			\begin{scope}
+				\clip[rotate=-\goc] (A) ellipse (\x cm and \y cm);
+				\draw[rotate=-\goc] [pattern = north east lines,pattern color=gray] (B) ellipse (\x cm and \y cm);
+			\end{scope}
+			\node at ($(A)!.5!(B)$)[rounded corners=3mm,fill=white]{\scriptsize $A \cap B$};
+		\end{tikzpicture}
+	}
+	\begin{itemize}
+		\item Tập hợp $A \cap B$ được minh họa bởi hình gạch chéo trong hình.
+	\end{itemize}
+	\subsubsection{Hợp của hai tập hợp}
+	\immini {
+		\begin{itemize}
+			\item Tập hợp gồm các phần tử thuộc tập hợp $A$ hoặc thuộc tập hợp $B$ gọi là hợp của hai tập hợp $A$ và $B$. Kí hiệu là $A \cup B$.
+		\end{itemize}
+		$$A \cup B=\{x \mid x \in A \text { hoặc } x \in B\}.$$\vspace*{-12pt}
+		\begin{center}
+			\fbox{$x\in A\cup B \Leftrightarrow \hoac{&x\in A\\&x\in B.}$}
+		\end{center}
+		
+	}
+	{\begin{tikzpicture}[line join = round, line cap = round, scale=0.85] 
+			\coordinate (A) at (0,0); 
+			\coordinate (B) at (2,0); 
+			\def\goc{45} 
+			\def\x{1.25}		\def\y{1.75} 
+			\draw[rotate=-\goc, pattern = north east lines,pattern color=gray] (A) node[circle,left, fill=white]{$S$} ellipse (\x cm and \y cm); 
+			\draw[rotate=-\goc, pattern = north east lines,pattern color=gray] (B) node[circle,right, fill=white]{$T$} ellipse (\x cm and \y cm); 
+			\node at ($(A)!.5!(B)$)[rounded corners=3mm,yshift=-1.5cm]{\scriptsize $S \cup T$};
+		\end{tikzpicture} 
+	}
+	\begin{itemize}
+		\item Tập hợp $A \cup B$ được minh họa bởi hình gạch chéo trong hình.
+	\end{itemize}
+	\subsubsection{Phần bù - Hiệu của hai tập hợp}
+	\textbf{\textit{Phần bù:}}\\
+		\immini{
+			\begin{itemize}
+				\item Cho $A \subset B$. Tập hợp tất cả các phần tử của $B$ mà không phải là phần tử của $A$ được gọi là phần bù của $A$ trong $B$, kí hiệu $\mathrm{C}_B A$.
+			\end{itemize}
+			
+		}
+		{
+			\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1,draw=mauchuong,fill=mauchuong]
+				\def\tapA{
+					(45:3) to[bend right = 90] (0:0) to[bend right = 90] (45:3)
+				}
+				\def\tapB{
+					(45:2.5) to[bend right = 90] (45:1) to[bend right = 90] (45:2.5)
+				}
+				\draw[pattern = north east lines] \tapA;
+				\draw[fill = white] \tapB;
+				\path (current bounding box.south) node{$\mathrm{C}_{B}A$};
+				\path 
+				(.3,.3) node[circle,fill=white] {$B$}
+				(1.4,1.4) node {$A$}
+				;
+			\end{tikzpicture}
+			\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1,draw=mauchuong,fill=mauchuong]
+				\def\tapA{
+					(45:3) to[bend right = 90] (0:0) to[bend right = 90] (45:3)
+				}
+				\def\tapB{
+					(45:2.5) to[bend right = 90] (45:1) to[bend right = 90] (45:2.5)
+				}
+				\draw[pattern = north east lines] \tapA;
+				\draw[fill = white] \tapB;
+				\path (current bounding box.south) node{$\mathrm{C}_{\mathbb{R}} I=\mathbb{Q}$};
+				\path 
+				(.3,.3) node[circle,fill=white] {$\mathbb{R}$}
+				(1.4,1.4) node {$I$}
+				;
+			\end{tikzpicture}
+			
+		}
+		\begin{vd}
+			\begin{itemize}
+				\item Tập hợp những số thực không phải là số vô tỉ chính là tập hợp $\mathbb{Q}$ các số hữu tỉ.
+				\item Như vậy, tập hợp $\mathbb{Q}$ các số hữu tỉ là phần bù của tập hợp $I$ các số vô tỉ trong tập hợp $\mathbb{R}$.
+				\item Hay $\mathrm{C}_{\mathbb{R}} I=\mathbb{Q}$.
+			\end{itemize}
+		\end{vd}
+		\textbf{\textit{Hiệu của hai tập hợp:}}\\
+		\immini{
+			\begin{itemize}
+				\item Hiệu của hai tập hợp $A$ và $B$ là tập hợp gồm các phần tử thuộc $A$ nhưng không thuộc $B$, kí hiệu là $A \backslash B$.
+			\end{itemize}
+			\[A \backslash B=\{x \mid x \in A \text{ và } x \notin B\}.\]\vspace*{-12pt}
+			\begin{center}
+				\fbox{$x\in A \backslash B=\heva{&x \in A\\&x \notin B.}$}
+			\end{center}}
+		{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.8]
+				\draw (0.5,0) ellipse (1.5 and 1 );
+				\draw (2.5,0) ellipse (1.5 and 1 );
+				\fill[pattern = north east lines] (0.5,0) ellipse (1.5 and 1 );
+				\fill[fill=white,draw] (2.5,0) ellipse (1.5 and 1 );
+				\path 
+				(0,-.2) coordinate (A) node[fill=white,circle] {$A$} (2,-.2)coordinate (B) node[fill=white,circle] {$B$}
+				(1.7,1.5)coordinate[label=center:$A\backslash B$](C) ;
+		\end{tikzpicture}}
+		\begin{luuy}\vspace*{6pt}
+			\begin{itemize}
+				\item Nếu $B \subset A$ thì $A \backslash B=\mathrm{C}_A B$.
+			\end{itemize}
+		\end{luuy}
+	\subsubsection{Các tập hợp số}
+	\begin{itemize}
+		\item \textbf{\textit{Mối quan hệ giữa các tập hợp số}}\\
+		\immini{
+			\begin{itemize}
+				\item Tập hợp các số tự nhiên $\mathbb{N}=\{0 ; 1 ; 2 ; 3 ; 4 ; \ldots\}$.
+				\item Tập hợp các số nguyên $\mathbb{Z}$ gồm các số tự nhiên và các số nguyên âm:
+				$\mathbb{Z}=\{\ldots ;-3 ;-2 ;-1 ; 0 ; 1 ; 2 ; 3 ; \ldots\}$.
+				\item Tập hợp các số hữu tỉ $\mathbb{Q}$ gồm các số viết được dưới dạng phân số $\dfrac{a}{b}$, với $a$, $b \in \mathbb{Z}$, $b \neq 0$. Số hữu tỉ còn được biểu diễn dưới dạng số thập phân hữu hạn hoặc vô hạn tuần hoàn.
+				
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.7]
+				\path (1.3,1)coordinate[label=center:$$](M) (1.5,.7)coordinate[label=center:$$](N) (1.6,.5)coordinate[label=center:$$](P) (1.7,.3)coordinate[label=center:$$](Q)
+				(1.5,-1.5)coordinate (H);
+				\draw (1.3,1) circle (3.5 and 2);
+				\draw (1.5,.7) circle (2.5 and 1.5);
+				\draw (1.6,.5) circle (2 and 1);
+				\draw (1.7,.3) circle (1.5 and .5);
+				\coordinate[label=center:$\mathbb{R}$] (X)at(-1,2);
+				\coordinate[label=center:$\mathbb{Q}$] (Q)at(0.2,1.5);
+				\coordinate[label=center:$\mathbb{Z}$] (Z)at(1,1.2);
+				\coordinate[label=center:$\mathbb{N}$] (N)at(2,.5);
+			\end{tikzpicture}
+		}
+		\begin{itemize}
+			\item Tập hợp các số thực $\mathbb{R}$ gồm các số hữu tỉ và các số vô tỉ. Số vô tỉ là các số thập phân vô hạn không tuần hoàn.
+			\item Mối quan hệ giữa các tập hợp số:  $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$.
+		\end{itemize}
+		\item \textbf{\textit{Các tập con thường dùng của $\mathbb{R}$}}\\
+		\begin{itemize}
+			\item Khoảng\\
+			\immini {$(a ; b)=\{x \in \mathbb{R} \mid a<x<b\}$} {\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					(2,-0.1)coordinate[label=below:$a$](a) 
+					(4,-0.1)coordinate[label=below:$b$](b)
+					(2,0)coordinate[label=center:$($](()
+					(4,0)coordinate[label=center:$)$](s);
+			\end{tikzpicture}}
+			\immini {$(a ;+\infty)=\{x \in \mathbb{R} \mid x>a\}$}
+			{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					%\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					(2,-0.1)coordinate[label=below:$a$](a) 
+					%(4,0)coordinate[label=below:$a$](b)
+					(2,0)coordinate[label=center:$($](()
+					%(4,0)coordinate[label=center:$)$](s)
+					;
+			\end{tikzpicture}}
+			\immini {$(-\infty ; b)=\left\{x \in \mathbb{R} \mid x<b\right\}$}
+			{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					%\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					%(2,0)coordinate[label=below:$a$](a) 
+					(4,-0.1)coordinate[label=below:$b$](b)
+					%(2,0)coordinate[label=center:$($](()
+					(4,0)coordinate[label=center:$)$](s)
+					;
+			\end{tikzpicture}}
+			\immini {$(-\infty ;+\infty)$}
+			{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					%\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					%\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					(3,-0.1)coordinate[label=below:$O$](a) 
+					%(4,0)coordinate[label=below:$a$](b)
+					(3,0)coordinate[label=center:$|$](()
+					%(4,0)coordinate[label=center:$)$](s)
+					;
+			\end{tikzpicture}}
+			\item Đoạn\\
+			\immini {$[a ; b]=\{x \in \mathbb{R} \mid a \leq x \leq b\}$}
+			{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					(2,-0.1)coordinate[label=below:$a$](a) 
+					(4,-0.1)coordinate[label=below:$b$](b)
+					(2,0)coordinate[label=center:$[$]()
+					(4,0)coordinate[label=center:$\mathrm{]}$](s);
+			\end{tikzpicture}}
+			\item Nửa khoảng\\
+			\immini {$[a ; b)=\{x \in \mathbb{R} \mid a \leq x<b\}$}
+			{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					(2,-0.1)coordinate[label=below:$a$](a) 
+					(4,-0.1)coordinate[label=below:$b$](b)
+					(2,0)coordinate[label=center:$[$]()
+					(4,0)coordinate[label=center:$\mathrm{)}$](s);
+			\end{tikzpicture}}
+			\immini {$(a ; b]=\{x \in \mathbb{R} \mid a<x \leq b\}$}
+			{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					(2,-0.1)coordinate[label=below:$a$](a) 
+					(4,-0.1)coordinate[label=below:$b$](b)
+					(2,0)coordinate[label=center:$($]()
+					(4,0)coordinate[label=center:$\mathrm{]}$](s);
+			\end{tikzpicture}}
+			\immini {$[a ;+\infty)=\{x \in \mathbb{R} \mid x \geq a\}$}
+			{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					%\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					(2,-0.1)coordinate[label=below:$a$](a) 
+					%(4,0)coordinate[label=below:$a$](b)
+					(2,0)coordinate[label=center:$[$](()
+					%(4,0)coordinate[label=center:$)$](s)
+					;
+			\end{tikzpicture}}
+			\immini {$(-\infty ; b]=\{x \in \mathbb{R} \mid x \leq b\}$}
+			{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+					\draw[->] (0,0)--(6,0);
+					%\path[pattern=north east lines,pattern color=gray] (0,-3pt)rectangle(2,3pt);
+					\path[pattern=north east lines,pattern color=gray] (6,-3pt)rectangle(4,3pt);
+					\path 
+					%(2,0)coordinate[label=below:$a$](a) 
+					(4,-0.1)coordinate[label=below:$b$](b)
+					%(2,0)coordinate[label=center:$($](()
+					(4,0)coordinate[label=center:$\mathrm{]}$](s)
+					;
+			\end{tikzpicture}}
+		\end{itemize}
+	\end{itemize}
+\end{tomtat}

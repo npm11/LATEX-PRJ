@@ -1,0 +1,56 @@
+%%---------------Dạng toán
+%\newcounter{dang}\setcounter{dang}{0}
+%\renewcommand{\thedang}{\arabic{dang}}
+%%%%%---Dạng 1
+%\newtcolorbox{dang}[1]{
+	%	fonttitle=\fontfamily{qag}\bfseries,%fontupper=\itshape,
+	%	colbacktitle=\maudang!5,coltitle=mauchinh,
+	%	colframe=\maudang,colback=\maudang!0,
+	%	sharp corners, breakable, halign title=center,
+	%	before skip=3mm,after skip=3mm,
+	%	left=2mm,right=2mm,top=2mm,bottom=2mm,
+	%	boxrule=1pt,
+	%	arc=3mm,
+	%	title={\faFolderOpen\ \fmmfamily Dạng~\stepcounter{dang}\thedang.\ #1}
+	%	\addcontentsline{toc}{subsection}{\it\sffamily \faFolderOpen\ Dạng~\thedang.#1}
+	%}
+
+%
+%
+\setcounter{dang}{0}
+\renewcommand{\thedang}{\arabic{dang}}
+%---Dạng 2
+\renewtcolorbox{dang}[1]{
+	fonttitle=\fontfamily{qag},%\bfseries,%fontupper=\itshape,
+	opacityframe=.5,
+	colbacktitle=mauchuong!5,coltitle=mauchuong,
+	colframe=mauchuong,colback=mauchuong!0,opacityfill=0.1, breakable, halign title=center,
+	before skip=3mm,after skip=3mm,
+	left=2mm,right=2mm,top=2mm,bottom=2mm,
+	boxrule=1pt,fontupper=\fontsize{14}{20},
+	arc=3mm,
+	title={\faPagelines\ \fontsize{14}{20} \fontfamily{cmr}\selectfont \textit{Dạng~\stepcounter{dang}\thedang}.\ 
+		\fontsize{14}{20}
+		\fontfamily{cmr}\selectfont \textit{#1}}
+	%Thêm vào mục lục
+	\addcontentsline{toc}{subsection}{\it\sffamily \faPagelines\ Dạng~\thedang.#1}
+}
+
+
+%
+%\newcounter{dang}\setcounter{dang}{0}
+%\renewcommand{\thedang}{\arabic{dang}}
+%%---Dạng 3
+%\newtcolorbox{dang}[1]{
+	%	fonttitle=\fontfamily{qag},%\bfseries,%fontupper=\itshape,
+	%	opacityframe=.5,
+	%	colbacktitle=\maudang!5,coltitle=mauchinh,
+	%	colframe=\maudang,colback=\maudang!0,opacityfill=0.1, breakable, halign title=center,
+	%	before skip=3mm,after skip=3mm,
+	%	left=2mm,right=2mm,top=2mm,bottom=2mm,
+	%	boxrule=1pt,
+	%	arc=3mm,
+	%	title={\faPagelines\ \huge\fmmfamily Problem~\stepcounter{dang}\thedang.\ \large\fontfamily{cmr}\selectfont \textit{#1}}
+	%	%Thêm vào mục lục
+	%	\addcontentsline{toc}{subsection}{\it\sffamily \faPagelines\ Problem~\thedang.#1}
+	%}

@@ -1,0 +1,337 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{TỔNG HỢP LỰC - PHÂN TÍCH LỰC - CÂN BẰNG LỰC}
+	{2.2.2.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+
+\subsubsection{Ôn tập về khái niệm lực}
+\begin{itemize}
+	\item Lực là đại lượng vectơ đặc trung cho sự tương tác của vật này lên vật khác; kết quả là truyền gia tốc cho vật hoặc làm vật bị biến dạng.
+	\item Ký hiệu: $\overrightarrow{F}$; đơn vị đo lực: N (niutơn).
+	\item Giá của lực là đường thẳng chứa vectơ lực.
+	\item Biểu diễn vectơ lực: Biểu diễn bằng $1$ đoạn thẳng có chiều (vectơ); có hướng là hướng của lực tác dụng; có chiều dài tỉ lệ thuận với độ lớn của lực.
+\end{itemize}
+
+
+
+\subsubsection{Tổng hợp lực}
+	\begin{center}
+		\includegraphics[width=5cm]{image/tsa/2.2.2.1.01.png}\hspace*{1 cm}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 2cm, rotate = 0] (1) at (0,0) {Tàu lớn};
+			
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (2) at (5,2) {Tàu kéo 1};
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (3) at (5,-2) {Tàu kéo 2};
+			
+			\path
+			($(1.0)!.5!(2.180)$) coordinate (F1)
+			($(1.0)!.5!(3.180)$) coordinate (F2)
+			;
+			\draw
+			(1.0)--(2.180)
+			(1.0)--(3.180)
+			;
+			\draw[thick,orange,-stealth] (1.0)--(F1) node[above left] {$\overrightarrow{F}_1$};
+			\draw[thick,orange,-stealth] (1.0)--(F2) node[below left] {$\overrightarrow{F}_2$};
+		\end{tikzpicture}
+	\end{center}
+\begin{itemize}
+	\item \textbf{Định nghĩa:} Tổng hợp lực là phép thay thế các lực tác dụng đồng thời vào cùng một vật bằng một lực có tác dụng giống hệt như các lực ấy
+	\item Lực thay thế được gọi là hợp lực, các lực được thay thế gọi là các lực thành phần
+	\[\overrightarrow{F}=\overrightarrow{F}_1+\overrightarrow{F}_2+\ldots\]
+\end{itemize}
+\begin{enumerate}
+	\item Hai lực cùng phương, cùng chiều
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (1) at (0,0) {};
+			\draw[thick,orange,-stealth] (1.10)--++(1,0) node[above ] {$\overrightarrow{F}_1$};
+			\draw[thick,orange,-stealth] (1.-10)--++(2,0) node[below] {$\overrightarrow{F}_2$};
+			\draw[thick,cyan,-stealth] (1.0)--++(3,0) node[below] {$\overrightarrow{F}$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Hai lực cùng phương, cùng chiều thì làm tăng tác dụng lên vật đó.
+		\item Hợp lực của hai lực cùng phương, cùng chiều là lực cùng phương, cùng chiều với hai lực thành phần, có độ lớn:
+		\[F=F_1+F_2.\]
+	\end{itemize}
+	\item Hai lực cùng phương, ngược chiều
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (1) at (0,0) {};
+			\draw[thick,orange,-stealth] (1.180)--++(-1,0) node[above ] {$\overrightarrow{F}_1$};
+			\draw[thick,orange,-stealth] (1.0)--++(3,0) node[below] {$\overrightarrow{F}_2$};
+			\draw[ultra thick,cyan,-stealth] (1.0)--++(2,0) node[above] {$\overrightarrow{F}$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Hai lực cùng phương, ngược chiều làm hạn chế hoặc triệt tiêu tác dụng của nhau lên vật.
+		\item Hợp lực của hai lực cùng phương, ngược chiều là lực cùng phương và cùng chiều với lực thành phần có độ lớn lớn hơn lực thành phần còn lại, có độ lớn
+		\[F=\left|F_1-F_2\right|.\]
+	\end{itemize}
+	\item Tổng hợp hai lực đồng quy – Quy tắc hình bình hành
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(65:3) coordinate (A)
+			($(A)+(C)-(D)$) coordinate (B)
+			;
+			
+			\draw[dashed] 
+			(A)--(B)--(C)
+			;
+			\draw[thick,orange,-stealth] (D)--(C) node[below] {$\overrightarrow{F_1}$};
+			\draw[thick,orange,-stealth] (D)--(A) node[left] {$\overrightarrow{F_2}$};
+			\draw[thick,cyan,-stealth] (D)--(B) node[above] {$\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}$};
+			%\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+			%\fill (\x) circle (1.5pt)
+			%+(\g:3mm) node{$\x$};
+			
+			\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = C--D--A};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(65:3) coordinate (A)
+			($(A)+(C)-(D)$) coordinate (B)
+			;
+			
+			\draw[dashed] 
+			(A)--(B)--(C)
+			;
+			\draw[thick,orange,-stealth] (D)--(C) node[below] {$\overrightarrow{F_1}$};
+			\draw[thick,orange,-stealth] (D)--(A) node[left] {$\overrightarrow{F_2}$};
+			\draw[thick,cyan,-stealth] (D)--(B) node[above] {$\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}$};
+			%\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+			%\fill (\x) circle (1.5pt)
+			%+(\g:3mm) node{$\x$};
+			
+			\draw[thin] pic[draw, angle radius = 20pt, "$\theta$", angle eccentricity = 1.5]{ angle = C--D--B};
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Xét hai lực $\overrightarrow{F}_1$, $\overrightarrow{F}_2$ đồng quy và hợp thành góc $\alpha$. 
+		\item Biểu diễn vectơ lực tổng hợp $\overrightarrow{F}$ bằng quy tắc hình bình hành
+		\item Độ lớn của hợp lực: $F^2=F_1^2+F_2^2+2F_1F_2\cos\alpha$.
+		\item Hướng của hợp lực so với lực $\overrightarrow{F}_1$:
+		\[F_2^2=F^2+F_1^2-2F\cdot F_1\cos\theta\Rightarrow\cos\theta=\dfrac{F^2+F_1^2-F_2^2}{2F\cdot F_1}.\]
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(90:3) coordinate (A)
+			($(A)+(C)-(D)$) coordinate (B)
+			;
+			
+			\draw[dashed] 
+			(A)--(B)--(C)
+			;
+			\draw[thick,orange,-stealth] (D)--(C) node[below] {$\overrightarrow{F_1}$};
+			\draw[thick,orange,-stealth] (D)--(A) node[left] {$\overrightarrow{F_2}$};
+			\draw[thick,cyan,-stealth] (D)--(B) node[above] {$\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}$};
+			%\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+			%\fill (\x) circle (1.5pt)
+			%+(\g:3mm) node{$\x$};
+			
+			\draw[thin] pic[draw, angle radius = 10pt, "$90^\circ$", angle eccentricity = 1.5]{right angle = C--D--A};
+			\draw[thin] pic[draw,double, angle radius = 28pt, "$\theta$", angle eccentricity = 1.5]{angle = C--D--B};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			
+			\path 
+			(0:0) coordinate (D)
+			+(0:4) coordinate (C)
+			+(60:4) coordinate (A)
+			($(A)+(C)-(D)$) coordinate (B)
+			;
+			
+			\draw[dashed] 
+			(A)--(B)--(C)
+			;
+			\draw[thick,orange,-stealth] (D)--(C) node[below] {$\overrightarrow{F_1}$};
+			\draw[thick,orange,-stealth] (D)--(A) node[left] {$\overrightarrow{F_2}$};
+			\draw[thick,cyan,-stealth] (D)--(B) node[above] {$\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}$};
+			%\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+			%\fill (\x) circle (1.5pt)
+			%+(\g:3mm) node{$\x$};
+			
+			\draw[thin] pic[draw, angle radius = 20pt, "$\alpha$", angle eccentricity = 1.5]{angle = C--D--A};
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\begin{enumerate}
+		\item Trường hợp hai lực: $\overrightarrow{F}_1\perp\overrightarrow{F}_2\left(\alpha=90^{\circ}\right)$.
+		\begin{itemize}
+			\item Độ lớn hợp lực: $F=\sqrt{F_1^2+F_2^2}$.
+			\item Hướng của hợp lực so với lực $\overrightarrow{F}_1$: $\cos\theta=\dfrac{F_1}{F}$.
+		\end{itemize}
+		\item Trường hợp $F_1=F_2$
+		\begin{itemize}
+			\item Độ lớn hợp lực: $F=2F_1\cos\dfrac{\alpha}{2}$.
+		\end{itemize}
+	\end{enumerate}
+	\item Tổng hợp hai lực song song cùng chiều
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(0,0) coordinate (0) node[below right] {$O$}
+			+(4,2) coordinate (2)
+			+(-2,-1) coordinate (1)
+			
+			;
+			\draw[thick] (1)--(2);
+			\draw[thick,orange,-stealth] (1)--++(0,-2.5) node[below] {$\overrightarrow{F_1}$};
+			\draw[thick,orange,-stealth] (2)--++(0,-1) node[left] {$\overrightarrow{F_2}$};
+			\draw[thick,cyan,-stealth] (0)--++(0,-
+			3.5) node[below] {$\overrightarrow{F}$};
+			\draw[stealth-stealth,dashed] (-2,0)--(0) node[midway,above] {$d_1$};
+			\draw[stealth-stealth,dashed] (4,0)--(0) node[midway,above] {$d_2$};
+			\draw[dashed] 
+			(-2,-1)--++(0,2)
+			(0)--++(0,1)
+			(4,1)--++(0,-2)
+			;
+		\end{tikzpicture}
+		
+	\end{center}
+	\begin{itemize}
+		\item Lực tổng hợp của hai lực song song cùng chiều là một lực:
+		\begin{itemize}
+			\item Song song, cùng chiều và có độ lớn bằng tổng các độ lớn của hai lực thành phần.
+			\item Có giá nằm trong mặt phẳng của hai lực thành phần, chia khoảng cách giữa hai giá của hai lực song song thành những đoạn tỉ lệ nghịch với độ lớn hai lực ấy.
+			\[\dfrac{F_1}{F_2}=\dfrac{d_2}{d_1}\,\text{(giá chia trong)}.\]
+		\end{itemize}
+	\end{itemize}
+\end{enumerate}
+
+
+
+\subsubsection{Điều kiện cân bằng}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%		\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+		
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (m) at (0,0) {};
+		
+		
+		\draw[thick,orange,-stealth] (m.center)--++(0,2) node[right] {$\overrightarrow{F_1}$};
+		\draw[thick,orange,-stealth] (m.center)--++(0,-2) node[right] {$\overrightarrow{F_2}$};
+		\fill (0,0) circle (2pt);
+	\end{tikzpicture}\hspace*{1cm}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%		\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+		
+		\path 
+		(0:0) coordinate (D)
+		+(0:3) coordinate (C)
+		+(80:2) coordinate (A)
+		($(A)+(C)-(D)$) coordinate (B)
+		($(B)!2!(D)$) coordinate (E)
+		
+		;
+		
+		\draw[dashed] 
+		(A)--(B)--(C)
+		;
+		\draw[thick,orange,-stealth] (D)--(C) node[below] {$\overrightarrow{F_1}$};
+		\draw[thick,orange,-stealth] (D)--(A) node[left] {$\overrightarrow{F_2}$};
+		\draw[dashed,cyan,-stealth] (D)--(B) node[above] {$\overrightarrow{F_{12}}=\overrightarrow{F_1}+\overrightarrow{F_2}$};
+		%\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+		%\fill (\x) circle (1.5pt)
+		%+(\g:3mm) node{$\x$};
+		\draw[thick,orange,-stealth] (D)--(E) node[left] {$\overrightarrow{F_3}$};
+		%\draw[thin] pic[draw, angle radius = 20pt, "$\alpha$", angle eccentricity = 1.5]{angle = C--D--A};
+		\fill (0,0) circle (2pt);
+		
+	\end{tikzpicture}
+\end{center}
+\begin{itemize}
+	\item Muốn một vật chịu tác dụng của nhiều lực đứng cân bằng thì hợp lực của các lực tác dụng lên nó phải bằng không.
+	\[\overrightarrow{F}=\overrightarrow{F}_1+\overrightarrow{F}_2+\cdots+\overrightarrow{F}_n=\overrightarrow{0}.\]
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Nếu một vật chịu tác dụng của hai lực cân bằng thì:
+		\begin{itemize}
+			\item Hai lực đó cùng tác dụng vào một vật.
+			\item Cùng giá, ngược chiều.
+			\item Có độ lớn bằng nhau.
+		\end{itemize}
+		\item Nếu trường hợp vật chịu tác dụng bởi $3$ lực cân bằng thì:
+		\begin{itemize}
+			\item Ba lực có giá đồng phẳng và đồng quy.
+			\item Hợp lực của hai lực cân bằng với lực thứ $3$: $\overrightarrow{F}_1+\overrightarrow{F}_2=-\overrightarrow{F}_3$.
+		\end{itemize}
+	\end{itemize}
+\end{luuy}
+\subsubsection{Các lực không cân bằng}
+
+\immini{
+\begin{itemize}
+	\item Khi hợp lực của các lực khác $0$ thì các lực này không cân bằng.
+	\item Khi hợp lực tác dụng lên vật khác $0$ thì có thể làm thay đổi vận tốc của vật. 
+\end{itemize}
+}
+{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+	%           \draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+	\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (1) at (0,0) {};
+	\draw[thick,orange,-stealth] (1.center)--++(-1.5,0) node[above ] {$\overrightarrow{F}_1$};
+	\draw[thick,orange,-stealth] (1.center)--++(3.5,0) node[below] {$\overrightarrow{F}_2$};
+	\draw[ultra thick,cyan,-stealth] (1.center)--++(2,0) node[above] {$\overrightarrow{F}$};
+	\fill (1.center) circle (2pt);
+\end{tikzpicture}
+}
+\subsubsection{Phân tích lực}
+\immini{
+\begin{itemize}
+	\item Phân tích lực là phép thay thế một lực bằng hai lực thành phần vuông góc với nhau, có tác dụng giống hệt lực đó.
+	\[\overrightarrow{F}=\overrightarrow{F}_x+\overrightarrow{F}_y.\]
+\end{itemize}
+}
+{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+	%		\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+	
+	\path 
+	(0:0) coordinate (O)
+	
+	;
+	
+	\draw[-stealth] (O)--++(0,3) node[right] {$y$};
+	\draw[-stealth] (O)--++(4,0) node[below] {$x$};
+	\draw[dashed] (0,2)-|(3,0);
+	\draw[thick,orange,-stealth] (O)--++(0,2) node[left] {$\overrightarrow{F_y}$};
+	\draw[thick,orange,-stealth] (O)--++(3,0) node[below] {$\overrightarrow{F_x}$};
+	\fill (0,0) circle (2pt);
+	\draw[thick,cyan,-stealth] (O)--++(3,2) node[above] {$\overrightarrow{F}$};
+	\fill (0,0) circle (2pt) node[below] {$O$};
+\end{tikzpicture}
+}
+\begin{itemize}
+	\item Khi một lực có tác dụng theo hai phương vuông góc ta mới phân tích lực theo hai phương vuông góc đó.
+\end{itemize}

@@ -1,0 +1,2171 @@
+%%%=============NAME_1=============%%%
+\begin{name}
+	{PHIẾU BÀI}
+	{HÌNH TAM GIÁC}
+	{TOÁN 5}
+	{\namhoc}
+\end{name}
+%%%=============================%%%
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	Vẽ và nêu tên các đường cao tương ứng với các đáy của các tam giác sau:
+	\begin{multicols}{2}
+		\begin{listEX}[1]
+			\item 
+			\begin{center}
+				\begin{tikzpicture}
+					\path (0:0) coordinate (B)
+					+(0:4) coordinate (C)
+					+(70:3) coordinate (A)
+					;
+					\draw (A)--(B)--(C)--cycle
+					;
+					\foreach \x/\g in {B/180,C/0,A/90}
+					\fill (\x) circle (1.5pt)
+					+(\g:3mm) node{$\x$};
+				\end{tikzpicture}
+			\end{center}
+			\item 
+			\begin{center}
+				\begin{tikzpicture}
+					\path (0:0) coordinate (M)
+					+(0:4) coordinate (N)
+					+(90:3) coordinate (P)
+					;
+					\draw (P)--(M)--(N)--cycle
+					;
+					\foreach \x/\g in {M/180,N/0,P/90}
+					\fill (\x) circle (1.5pt)
+					+(\g:3mm) node{$\x$};
+					\path pic[draw,angle radius=5pt]{right angle= N--M--P};
+				\end{tikzpicture}
+			\end{center}
+			\item \begin{center}
+				\begin{tikzpicture}
+					\path (0:0) coordinate (G)
+					+(0:4) coordinate (I)
+					+(120:3) coordinate (H)
+					;
+					\draw (H)--(G)--(I)--cycle
+					;
+					\foreach \x/\g in {G/-90,I/-90,H/90}
+					\fill (\x) circle (1.5pt)
+					+(\g:3mm) node{$\x$};
+					%\path pic[draw,angle radius=5pt]{right angle= N--M--P};
+				\end{tikzpicture}
+			\end{center}
+			\item \begin{center}
+				\begin{tikzpicture}[rotate=-90]
+					\path (0:0) coordinate (Q)
+					+(0:3) coordinate (P)
+					+(-120:2.5) coordinate (R)
+					;
+					\draw (R)--(Q)--(P)--cycle
+					;
+					\foreach \x/\g in {Q/90,R/-90,P/90}
+					\fill (\x) circle (1.5pt)
+					+(\g:3mm) node{$\x$};
+					%\path pic[draw,angle radius=5pt]{right angle= N--M--P};
+				\end{tikzpicture}
+			\end{center}
+		\end{listEX}
+	\end{multicols}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_2=============%%%
+\begin{ex}
+	Điền kết quả vào ô trống (với $a$ là chiều dài một cạnh của hình tam giác và h là chiều cao tương ứng với cạnh đó):
+	\begin{center}
+		\renewcommand{\arraystretch}{1.5}
+		\begin{longtable}{|c|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|}
+			\hline $a$&$400$ cm&$\dfrac{2}{5} $ dm&$38$ dm&$7$ cm&\\
+			\hline $h$&$25$ cm&$\dfrac{3}{8} $ dm&$25$ dm&&$2{,}5$ dm\\
+			\hline $S$&&&&$21$ cm$^2$&$4$ dm$^2$\\
+			\hline 
+		\end{longtable}
+	\end{center}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_3=============%%%
+\begin{ex}
+	Điền kết quả vào ô trống (với tam giác vuông):
+	\begin{center}
+		\renewcommand{\arraystretch}{1.5}
+		\begin{longtable}{|l|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|}
+			\hline Cạnh góc vuông $1$&$25$ m&$5{,}2$ dm&$4$ cm&\\
+			\hline Cạnh góc vuông $2$&$43$ m&$4{,}5$ dm&&$5$ dm\\
+			\hline Diện tích tam giác&&&$1$ cm$^2$&$10$ dm$^2$\\
+			\hline 
+		\end{longtable}
+	\end{center}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_4=============%%%
+\begin{ex}
+	\immini{
+	Hình tam giác $MNP$ có chiều cao $MH$ bằng $25$ cm và diện tích là $150$ cm$^2$. Tính độ dài đáy $NP$ của hình tam giác đó.\\
+	}
+	{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (N)
+			+(0:2) coordinate (P)
+			+(110:4) coordinate (M)
+			($(N)!(M)!(P)$) coordinate (H)
+			;
+			\draw (M)--(N)--(P)--cycle (M)--(H)
+			;
+			\draw[dashed] (N)--(H)
+			;
+			
+			\foreach \x/\g in {N/-90,P/0,M/90,H/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\path pic[draw,angle radius=6pt]{right angle= N--H--M};
+		\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_5=============%%%
+\begin{ex}
+	Một hình vuông có độ dài cạnh là $14$ cm. Một hình tam giác có diện tích bằng diện tích hình vuông đó và chiều cao là $16$ cm. Tính độ dài cạnh đáy của hình tam giác.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_6=============%%%
+\begin{ex}
+	Hai tấm bìa có diện tích bằng nhau. Tấm thứ nhất là một hình vuông có chu vi là $120$ cm. Tấm thứ hai là một hình tam giác có cạnh đáy dài $45$ cm. Tính chiều cao của tấm bìa hình tam giác đó.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_7=============%%%
+\begin{ex}
+	Một tấm bảng quảng cáo hình tam giác có tổng độ dài cạnh đáy và chiều cao tương ứng là $4{,}6$ m; độ dài cạnh đáy hơn chiều cao $2$ m. Tính diện tích tấm bảng quảng cáo đó.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_8=============%%%
+\begin{ex}
+Một tấm bìa hình chữ nhật có diện tích là $240$ cm$^2$ và bằng $\dfrac{2}{3}$ diện tích tấm bìa hình tam giác. Tính độ dài cạnh đáy của tấm bìa hình tam giác, biết chiều cao tương ứng là $18$ cm.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_9=============%%%
+\begin{ex}
+	Một tam giác vuông có độ dài một cạnh góc vuông là $8{,}4$ cm, độ dài cạnh góc vuông còn lại bằng $75\%$ độ dài cạnh đã biết. Hỏi diện tích của tam giác đó bằng bao nhiêu mét vuông?
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_10=============%%%
+\begin{ex}
+	Tam giác $ABC$ vuông tại $A$ có chu vi là $120$ cm. Cạnh $AB$ bằng $\dfrac{4}{3}$ cạnh $AC$, cạnh $BC$ bằng $\dfrac{5}{3}$ cạnh $AC$. Tính diện tích hình tam giác $ABC$.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_11=============%%%
+\begin{ex}
+	\immini{
+		Tính diện tích phần tô đậm, biết $BM=9$ cm; $MC=4$ cm và diện tích hình tam giác $ABM$ là $27$ cm$^2$.
+	}
+	{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (B)
+			+(0:5) coordinate (C)
+			+(70:3) coordinate (A)
+			($(B)!2/3!(C)$) coordinate (M)
+			;
+			\fill[gray!20] (A)--(M)--(C)--cycle;
+			\draw (A)--(B)--(C)--cycle (A)--(M)
+			;
+			\foreach \x/\g in {B/180,C/0,A/90,M/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_12=============%%%
+\begin{ex}
+Một hình tam giác có độ dài cạnh đáy bằng $\dfrac{7}{4}$ chiều cao. Nếu kéo dài cạnh đáy thêm $5$ cm thì diện tích của hình tam giác tăng thêm $30$ cm$^2$. Tính diện tích hình tam giác đó.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_13=============%%%
+\begin{ex}
+Cho tam giác $ABC$ vuông tại $A$. Nếu kéo dài $AC$ về phía $C$ một đoạn $CD$ sao cho $AC=CD=8$ cm thì diện tích tam giác $ABC$ tăng thêm $144$ cm$^2$. Tính độ dài cạnh $AB$ và diện tích tam giác vuông $ABC$.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_14=============%%%
+\begin{ex}
+	Cho tam giác $ABC$ có đường cao $AH$ bằng $4$ cm, $HB=\dfrac{1}{3} HC$. Tính diện tích tam giác $ABC$, biết tam giác $AHB$ có diện tích là $6$ cm$^2$.
+\end{ex}
+%%%=============================%%%
+\vspace*{21pt}
+%%%=============EX_15=============%%%
+\begin{ex}
+	\immini{
+		Cho tam giác $ABC$, đường cao $AH$ (hình vẽ), biết $BH=9$ cm và $HB=\dfrac{3}{2} HC$. Tính diện tích tam giác $AHC$, biết tam giác $AHB$ có diện tích $54$ cm$^2$.\\
+	}
+	{
+		\begin{tikzpicture}[baseline=-24pt]
+			%		\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path (0:0) coordinate (B)
+			+(0:5) coordinate (C)
+			+(0:3) coordinate (H)
+			(H)+(90:4) coordinate (A)
+			(2,1) node {$54$ cm$^2$}
+			(3.6,1) node {$?$ cm$^2$}
+			;
+			
+			\draw (A)--(B)--(C)--cycle (A)--(H)
+			;
+			\foreach \x in {1,2,4} \fill (\x,0) circle (1.5pt);
+			\foreach \x/\g in {B/180,C/0,A/90,H/-50}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\draw[>=stealth,<->,transform canvas={shift={(-90:.3)}}] (B)--(H) node[fill=white,inner sep=2pt,midway,sloped]{$9$ cm};
+		\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_16=============%%%
+\begin{ex}
+	\immini{
+	Cho hình vẽ bên, biết $S_{ABC}=90$ cm$^2$; $S_{ABM}=35$ cm$^2$; $S_{AMN}=\dfrac{2}{5} S_{ABM}$. Tính $S_{ANC}$.
+	}
+	{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			($(B)!.5!(C)$) coordinate (N)
+			($(B)!0.3!(C)$) coordinate (M)
+			;
+			\draw (A)--(B)--(C)--cycle (M)--(A)--(N)
+			;
+			\foreach \x/\g in {B/180,C/0,A/90,M/-90,N/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+	
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_17=============%%%
+\begin{ex}
+	\immini{
+	Tính diện tích hình tam giác $DEB$. Biết hình chữ nhật $ABCD$ có $DC=25$ cm; $AD=10$ cm và $AE=15$ cm.\\
+	}
+	{
+		\begin{tikzpicture}
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(90:2) coordinate (A)
+			($(A)+(C)-(D)$) coordinate (B)
+			($(A)!.6!(B)$) coordinate (E)
+			(A)--(E) node[midway,above] {$15$ cm}
+			(D)--(C) node[midway,below] {$25$ cm}
+			(A)--(D) node[midway,left] {$10$ cm}
+			;
+			
+			\fill[gray!20] (D)--(B)--(E)--cycle;
+			
+			\draw 
+			(A)--(B)--(C)--(D)--cycle (E)--(D)--(B)
+			;
+			\foreach \x/\g in {D/-90,C/-90,A/90,B/90,E/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_18=============%%%
+\begin{ex}
+	\immini{
+	Tính diện tích hình tứ giác $AECG$. Biết hình chữ nhật $ABCD$ có $AD=20$ cm; $AB=14$ cm; $BE=8$ cm và $DG=9$ cm.
+	}
+	{
+	\begin{tikzpicture}
+		\path 
+		(0:0) coordinate (D)
+		+(0:3) coordinate (C)
+		+(90:4) coordinate (A)
+		($(A)+(C)-(D)$) coordinate (B)
+		($(B)!.4!(C)$) coordinate (E)
+		($(D)!.6!(C)$) coordinate (G)
+		(A)--(B) node[midway,above] {$14$ cm}
+		(B)--(E) node[midway,right] {$8$ cm}
+		(A)--(D) node[midway,left] {$20$ cm}
+		(D)--(G) node[midway,below] {$9$ cm}
+		;
+		\fill[gray!20] (A)--(E)--(C)--(G)--cycle;
+		
+		\draw 
+		(A)--(B)--(C)--(D)--cycle (G)--(A)--(E)
+		;
+		\foreach \x/\g in {D/-90,C/-90,A/90,B/90,E/0,G/-90}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_19=============%%%
+\begin{ex}
+	\immini{
+	Cho hình chữ nhật $ABCD$ có: $AB=50$ cm, $BC=28$ cm. Điểm $E$ là trung điểm của cạnh $CD$. Tính
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Diện tích tam giác $AEC$;
+		\item Diện tích tứ giác $ABCE$. 
+	\end{enumEX}
+}
+{
+\begin{tikzpicture}
+	\path 
+	(0:0) coordinate (D)
+	+(0:5) coordinate (C)
+	+(90:3) coordinate (A)
+	($(A)+(C)-(D)$) coordinate (B)
+	($(C)!.5!(D)$) coordinate (E)
+	(A)--(B) node[midway,above] {$50$ cm}
+	(B)--(C) node[midway,right] {$28$ cm}
+	;
+	\draw 
+	(A)--(B)--(C)--(D)--cycle (E)--(A)--(C)
+	;
+	\foreach \x/\g in {D/-90,C/-90,A/90,B/90,E/-90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+}
+
+	
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_20=============%%%
+\begin{ex}
+\immini{
+Cho tam giác $ABC$ (hình vẽ bên), biết $S_1=\dfrac{1}{9} S_{ABC}$, $S_3=\dfrac{5}{9} S_{ABC}$ và $S_2=20$ cm$^2$. Tính diện tích tam giác $ABC$.
+}
+{
+\begin{tikzpicture}
+	\path (0:0) coordinate (B)
+	+(0:3) coordinate (C)
+	+(55:4) coordinate (A)
+	($(A)!1/3!(B)$) coordinate (1)
+	($(A)!2/3!(B)$) coordinate (2)
+	($(A)!1/3!(C)$) coordinate (3)
+	($(A)!2/3!(C)$) coordinate (4)
+	(1)--(3) node[above,midway] {$1$}
+	(2)--(4) node[above,midway] {$2$}
+	(B)--(C) node[above,midway] {$3$}
+	
+	;
+	\draw (A)--(B)--(C)--cycle (1)--(3) (2)--(4)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_21=============%%%
+\begin{ex}
+	\immini{
+	Tính diện tích tam giác $ABC$, biết: $S_1=\dfrac{1}{6} S_{ABC}$ và $S_2-S_1=60$ cm$^2$.
+	}
+	{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (B)
+			+(0:3) coordinate (C)
+			+(55:4) coordinate (A)
+			($(A)!1/3!(B)$) coordinate (1)
+			($(A)!.5!(C)$) coordinate (2)
+			(1.5,1) node {$2$}
+			(2.1,2.3) node {$1$}
+			;
+			\draw (A)--(B)--(C)--cycle (1)--(2)
+			;
+			\foreach \x/\g in {B/180,C/0,A/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_22=============%%%
+\begin{ex}
+	Xác định các tỉ số sau: (coi $S$ là diện tích tam giác $ABC$)
+	\begin{enumEX}[a)]{2} %Số cột
+		\item $\dfrac{S_1}{S}=\dfrac{\ldots}{\ldots};\dfrac{S_2}{S}=\dfrac{\ldots}{\ldots};$
+		\begin{center}
+			\begin{tikzpicture}
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)
+				($(C)!.5!(B)$) coordinate (M)
+				(A)--(M) node[midway, right=2mm] {$2$} node[midway,left=2mm] {$1$}
+				;
+				\draw (A)--(B)--(C)--cycle (A)--(M)
+				;
+				\foreach \x/\g in {B/180,C/0,A/90,M/-90}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+		\end{center}
+		\item $\dfrac{S_1}{S}=\dfrac{\ldots}{\ldots};\dfrac{S_2}{S}=\dfrac{\ldots}{\ldots};$
+		\begin{center}
+			\begin{tikzpicture}
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)
+				($(B)!1/3!(A)$) coordinate (M)
+				($(B)!2/3!(A)$) coordinate (1)
+				(C)--(M) node[pos=.8, below=0mm] {$2$} node[pos=.6,above=2mm] {$1$}
+				;
+				\draw (A)--(B)--(C)--cycle (C)--(M)
+				;
+				\fill (1) circle (1.5pt);
+				\foreach \x/\g in {B/180,C/0,A/90,M/180}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+		\end{center}
+		\item $\dfrac{S_1}{S}=\dfrac{\ldots}{\ldots};\dfrac{S_2}{S}=\dfrac{\ldots}{\ldots};$
+		\begin{center}
+			\begin{tikzpicture}
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)
+				($(A)!2/5!(C)$) coordinate (M)
+				($(A)!1/5!(C)$) coordinate (1)
+				($(A)!3/5!(C)$) coordinate (2)
+				($(A)!4/5!(C)$) coordinate (3)
+				(B)--(M) node[pos=.8, below=3mm] {$1$} node[pos=.6,above=3mm] {$2$}
+				;
+				\draw (A)--(B)--(C)--cycle (B)--(M)
+				;
+				\foreach \x in {1,2,3}
+				\fill (\x) circle (1.5pt);
+				\foreach \x/\g in {B/180,C/0,A/90,M/30}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+		\end{center}
+		\item $\dfrac{S_1}{S}=\dfrac{\ldots}{\ldots};\dfrac{S_{ACM}}{S}=\dfrac{\ldots}{\ldots};$
+		\begin{center}
+			\begin{tikzpicture}
+				\path (0:0) coordinate (B)
+				+(0:3) coordinate (C) node[above=2mm] {$1$}
+				+(70:2.5) coordinate (A)
+				($(B)!4/3!(C)$) coordinate (M)
+				($(B)!1/3!(C)$) coordinate (1)
+				($(B)!2/3!(C)$) coordinate (2)
+				;
+				\draw (A)--(B)--(C)--cycle (A)--(M)--(C)
+				;
+				\foreach \x in {1,2}
+				\fill (\x) circle (1.5pt);
+				\foreach \x/\g in {B/180,C/-90,A/90,M/0}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+		\end{center}
+	\end{enumEX}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_23=============%%%
+\begin{ex}
+	\immini{
+Cho tam giác $ABC$ có diện tích là $84$ cm$^2$. Lấy điểm $M$ trên cạnh $BC$ sao cho $BM=\dfrac{1}{3} BC$. Tính diện tích tam giác $AMC$.
+}
+{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			($(C)!2/3!(B)$) coordinate (M)
+			($(C)!1/3!(B)$) coordinate (1)
+			;
+			\draw (A)--(B)--(C)--cycle (A)--(M)
+			;
+			\foreach \x in {1}
+			\fill (\x) circle (1.5pt);
+			\foreach \x/\g in {B/180,C/0,A/90,M/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_24=============%%%
+\begin{ex}
+\immini{
+Cho tam giác $ABC$, điểm $M$ trên cạnh $AC$ sao cho $AM=3MC$. Tính diện tích tam giác $ABC$, biết diện tích tam giác $ABM$ là $12$ cm$^2$.}
+{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			($(A)!3/4!(C)$) coordinate (M)
+			($(A)!1/4!(C)$) coordinate (1)
+			($(A)!2/4!(C)$) coordinate (2)
+			;
+			\draw (A)--(B)--(C)--cycle (B)--(M)
+			;
+			\foreach \x in {1,2}
+			\fill (\x) circle (1.5pt);
+			\foreach \x/\g in {B/180,C/0,A/90,M/30}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_25=============%%%
+\begin{ex}
+\immini{
+Cho tam giác $ABC,M$ là điểm chính giữa cạnh $BC$, $N$ là điểm nằm trên cạnh $AC$ sao cho $AN=\dfrac{2}{3} NC$. Biết diện tích tam giác $ABM$ bằng $30$ cm$^2$. Tính:
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Diện tích tam giác $ABC$
+		\item Diện tích tam giác $ABN$. 
+	\end{enumEX}
+}
+{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			($(A)!2/5!(C)$) coordinate (N)
+			($(A)!1/5!(C)$) coordinate (1)
+			($(A)!3/5!(C)$) coordinate (2)
+			($(A)!4/5!(C)$) coordinate (3)
+			
+			($(B)!2/4!(C)$) coordinate (M)
+			;
+			\draw (A)--(B)--(C)--cycle (A)--(M) (B)--(N)
+			;
+			\foreach \x in {1,2,3}
+			\fill (\x) circle (1.5pt);
+			\foreach \x/\g in {B/180,C/0,A/90,M/-90,N/30}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_26=============%%%
+\begin{ex}
+	\immini{
+Cho hình vẽ bên, biết $S_{ABC}=48$ cm$^2$, $BM=\dfrac{1}{2} MC$, $AN=NM$. Tính $S_{ACN}$.
+	}
+	{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			
+			($(B)!2/3!(C)$) coordinate (1)
+			%	($(A)!3/5!(C)$) coordinate (2)
+			%($(A)!4/5!(C)$) coordinate (3)
+			
+			($(B)!1/3!(C)$) coordinate (M)
+			($(A)!.5!(M)$) coordinate (N)
+			;
+			\draw (A)--(B)--(C)--cycle (A)--(M) (C)--(N)
+			;
+			\foreach \x in {1}
+			\fill (\x) circle (1.5pt);
+			\foreach \x/\g in {B/-90,C/-90,A/90,M/-90,N/180}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_27=============%%%
+\begin{ex}
+	\immini{
+Cho hình vẽ bên. Trên cạnh $BC$ lấy điểm $M$ sao cho $BM=MC$, trên cạnh $AC$ lấy điểm $N$  sao cho $CN=\dfrac{1}{3} AC$. Biết $S_{CMN}=4$ cm$^2$, tính $S_{ABC}$.
+	}
+	{
+		\begin{tikzpicture}
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			
+			($(A)!1/3!(C)$) coordinate (1)
+			%	($(A)!3/5!(C)$) coordinate (2)
+			%($(A)!4/5!(C)$) coordinate (3)
+			
+			($(B)!.5!(C)$) coordinate (M)
+			($(A)!2/3!(C)$) coordinate (N)
+			;
+			\draw (A)--(B)--(C)--cycle (A)--(M) (M)--(N)
+			;
+			\foreach \x in {1}
+			\fill (\x) circle (1.5pt);
+			\foreach \x/\g in {B/-90,C/-90,A/90,M/-90,N/30}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+	
+\end{ex}
+%%%=============================%%%
+%%%=============EX_29=============%%%
+\begin{ex}
+	\immini{
+		Cho tam giác $ABC$ có diện tích là $90$ cm$^2$, $D$ là điểm chính giữa cạnh $AB$. Trên cạnh $AC$ lấy điểm $E$ sao cho $AE$ gấp đôi $EC$. Tính diện tích tam giác $AED$.
+	}
+	{
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+			\def\a{1} %Chia ti le canh BC
+			\def\b{3} %Chia ti le canh AC
+			\def\c{2} %Chia ti le canh AB
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			;
+			\ifthenelse{\a>1}
+			{
+				\foreach \i in {1,2,...,\a}
+				{
+					\path
+					($(B)!\i/\a!(C)$) coordinate (a\i);
+					\fill (a\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\b>1}
+			{
+				\foreach \i in {1,2,...,\b}
+				{
+					\path
+					($(A)!\i/\b!(C)$) coordinate (b\i);
+					\fill (b\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\c>1}
+			{
+				\foreach \i in {1,2,...,\c}
+				{
+					\path
+					($(A)!\i/\c!(B)$) coordinate (c\i);
+					\fill (c\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\path
+			($(A)!1/2!(B)$) coordinate (D)
+			($(A)!2/3!(C)$) coordinate (E)
+			;
+			
+			\draw (A)--(B)--(C)--cycle (D)--(E)
+			;
+			\foreach \x/\g in {B/180,C/0,A/90,D/150,E/0}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+		
+	}	
+\end{ex}
+%%%=============================%%%
+%%%=============EX_28=============%%%
+\begin{ex}
+	Xác định các tỉ số sau: (coi $S$ là diện tích tam giác $ABC$)
+	\begin{enumEX}[a)]{2} %Số cột
+		\item $\begin{aligned}[t]&\dfrac{S_1}{S}=\dfrac{\ldots}{\ldots}\times\dfrac{\ldots}{\ldots}=\dfrac{\ldots}{\ldots};\\&\dfrac{S_2}{S}=\dfrac{\ldots}{\ldots}\end{aligned}$
+		\begin{center}
+			\begin{tikzpicture}
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)	
+				($(A)!1/3!(C)$) coordinate (1)
+				%($(A)!3/5!(C)$) coordinate (2)
+				%($(A)!4/5!(C)$) coordinate (3)
+				($(B)!.5!(A)$) coordinate (M)
+				($(A)!2/3!(C)$) coordinate (N)
+				;
+				\draw (A)--(B)--(C)--cycle (M)--(N)
+				;
+				\foreach \x in {1}
+				\fill (\x) circle (1.5pt);
+				\foreach \x/\g in {B/-90,C/-90,A/90,M/160,N/30}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+				\path
+				(M)--(N) node[pos=.3,above=2mm] {$1$} node[pos=.5,below=2mm] {$2$}
+				;
+			\end{tikzpicture}
+		\end{center}
+		\item $\begin{aligned}[t]&\dfrac{S_1}{S}=\dfrac{\ldots}{\ldots}\times\dfrac{\ldots}{\ldots}=\dfrac{\ldots}{\ldots};\\&\dfrac{S_2}{S}=\dfrac{\ldots}{\ldots}\end{aligned}$
+		\begin{center}
+			\begin{tikzpicture}
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)	
+				($(A)!1/3!(C)$) coordinate (1)
+				%($(A)!3/5!(C)$) coordinate (2)
+				%($(A)!4/5!(C)$) coordinate (3)
+				($(B)!2/5!(C)$) coordinate (M)
+				($(B)!1/5!(C)$) coordinate (2)
+				($(B)!3/5!(C)$) coordinate (3)
+				($(B)!4/5!(C)$) coordinate (4)
+				($(A)!2/3!(C)$) coordinate (N)
+				;
+				\draw (A)--(B)--(C)--cycle (M)--(N)
+				;
+				\foreach \x in {1,2,3,4}
+				\fill (\x) circle (1.5pt);
+				\foreach \x/\g in {B/-90,C/-90,A/90,M/-90,N/30}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+				\path
+				(M)--(C) node[pos=0,above=5mm] {$2$} node[pos=.5,above=1mm] {$1$}
+				;
+			\end{tikzpicture}
+		\end{center}
+		\item $\begin{aligned}[t]&\dfrac{S_1}{S}=\dfrac{\ldots}{\ldots}\times\dfrac{\ldots}{\ldots}=\dfrac{\ldots}{\ldots};\\&\dfrac{S_2}{S}=\dfrac{\ldots}{\ldots}\end{aligned}$
+		\begin{center}
+			\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+				\def\a{5} %Chia ti le canh BC
+				\def\b{1} %Chia ti le canh AC
+				\def\c{4} %Chia ti le canh AB
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)
+				;
+				\ifthenelse{\a>1}
+				{
+					\foreach \i in {1,2,...,\a}
+					{
+						\path
+						($(B)!\i/\a!(C)$) coordinate (a\i);
+						\fill (a\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\ifthenelse{\b>1}
+				{
+					\foreach \i in {1,2,...,\b}
+					{
+						\path
+						($(A)!\i/\b!(C)$) coordinate (b\i);
+						\fill (b\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\ifthenelse{\c>1}
+				{
+					\foreach \i in {1,2,...,\c}
+					{
+						\path
+						($(A)!\i/\c!(B)$) coordinate (c\i);
+						\fill (c\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\path
+				(c2) coordinate (M)
+				(a2) coordinate (N)
+				(c3)--(a1) node[midway] {$1$}
+				(c1)--(a3) node[midway] {$2$}
+				;
+				
+				\draw (A)--(B)--(C)--cycle (M)--(N)
+				;
+				\foreach \x/\g in {B/180,C/0,A/90,M/150,N/-90}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+		\end{center}
+		\item $\dfrac{S_{AMN}}{S}=\dfrac{\ldots}{\ldots}$
+		\begin{center}
+			\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+				\def\a{1} %Chia ti le canh BC
+				\def\b{3} %Chia ti le canh AC
+				\def\c{2} %Chia ti le canh AB
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)
+				;
+				\ifthenelse{\a>1}
+				{
+					\foreach \i in {1,2,...,\a}
+					{
+						\path
+						($(B)!\i/\a!(C)$) coordinate (a\i);
+						\fill (a\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\ifthenelse{\b>1}
+				{
+					\foreach \i in {1,2,...,\b}
+					{
+						\path
+						($(A)!\i/\b!(C)$) coordinate (b\i);
+						\fill (b\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\ifthenelse{\c>1}
+				{
+					\foreach \i in {1,2,...,\c}
+					{
+						\path
+						($(A)!\i/\c!(B)$) coordinate (c\i);
+						\fill (c\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\path
+				(c1) coordinate (M)
+				($(A)!4/3!(C)$) coordinate (N)
+				;
+				
+				\draw (A)--(B)--(C)--cycle (M)--(N)--(C)
+				;
+				\foreach \x/\g in {B/180,C/0,A/90,M/150,N/-90}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+			
+		\end{center}
+	\end{enumEX}
+\end{ex}
+%%%=============================%%%
+
+
+
+%%%=============EX_30=============%%%
+\begin{ex}
+	\immini{
+	Cho tam giác $ABC$ có diện tích là $180$ cm$^2$. Trên cạnh $AB$ của tam giác $ABC$ lấy điểm $E$ sao cho $AE=\dfrac{1}{2} EB$ và trên cạnh $AC$ lấy điểm $N$  sao cho $AN=\dfrac{2}{3} AC$. Tính:
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Diện tích tam giác $AEN$
+		\item Diện tích tứ giác $BENC$. 
+	\end{enumEX}
+	}
+	{
+	\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+		\def\a{1} %Chia ti le canh BC
+		\def\b{3} %Chia ti le canh AC
+		\def\c{3} %Chia ti le canh AB
+		\path (0:0) coordinate (B)
+		+(0:4) coordinate (C)
+		+(70:3) coordinate (A)
+		;
+		\ifthenelse{\a>1}
+		{
+			\foreach \i in {1,2,...,\a}
+			{
+				\path
+				($(B)!\i/\a!(C)$) coordinate (a\i);
+				\fill (a\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\ifthenelse{\b>1}
+		{
+			\foreach \i in {1,2,...,\b}
+			{
+				\path
+				($(A)!\i/\b!(C)$) coordinate (b\i);
+				\fill (b\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\ifthenelse{\c>1}
+		{
+			\foreach \i in {1,2,...,\c}
+			{
+				\path
+				($(A)!\i/\c!(B)$) coordinate (c\i);
+				\fill (c\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\path
+		($(A)!1/3!(B)$) coordinate (E)
+		($(A)!2/3!(C)$) coordinate (N)
+		;
+		
+		\draw (A)--(B)--(C)--cycle (N)--(E)
+		;
+		\foreach \x/\g in {B/180,C/0,A/90,E/150,N/30}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+	
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_31=============%%%
+\begin{ex}
+	\immini{
+	Cho tam giác $ABC$, điểm $M$ nằm trên cạnh $AB$ sao cho $AM=BM$, điểm $N$  nằm trên cạnh $AC$ sao cho $AN=\dfrac{1}{3} AC$. Biết $S_{AMN}=6$ cm$^2$, tính $S_{ABC}$.
+	}
+	{
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+			\def\a{1} %Chia ti le canh BC
+			\def\b{3} %Chia ti le canh AC
+			\def\c{2} %Chia ti le canh AB
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			;
+			\ifthenelse{\a>1}
+			{
+				\foreach \i in {1,2,...,\a}
+				{
+					\path
+					($(B)!\i/\a!(C)$) coordinate (a\i);
+					\fill (a\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\b>1}
+			{
+				\foreach \i in {1,2,...,\b}
+				{
+					\path
+					($(A)!\i/\b!(C)$) coordinate (b\i);
+					\fill (b\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\c>1}
+			{
+				\foreach \i in {1,2,...,\c}
+				{
+					\path
+					($(A)!\i/\c!(B)$) coordinate (c\i);
+					\fill (c\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\path
+			($(A)!1/2!(B)$) coordinate (M)
+			($(A)!1/3!(C)$) coordinate (N)
+			;
+			
+			\draw (A)--(B)--(C)--cycle (N)--(M)
+			;
+			\foreach \x/\g in {B/180,C/0,A/90,M/150,N/30}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+	
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_32=============%%%
+\begin{ex}
+	\immini{
+		Cho tam giác $ABC$ có $AM=MC$, $BN=MN$, $BP=\dfrac{1}{3} BC$, $S_{BNP}=7$ cm$^2$. Tính $S_{ABC}$.
+	}
+	{
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+			\def\a{3} %Chia ti le canh BC
+			\def\b{2} %Chia ti le canh AC
+			\def\c{1} %Chia ti le canh AB
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			;
+			\ifthenelse{\a>1}
+			{
+				\foreach \i in {1,2,...,\a}
+				{
+					\path
+					($(B)!\i/\a!(C)$) coordinate (a\i);
+					\fill (a\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\b>1}
+			{
+				\foreach \i in {1,2,...,\b}
+				{
+					\path
+					($(A)!\i/\b!(C)$) coordinate (b\i);
+					\fill (b\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\c>1}
+			{
+				\foreach \i in {1,2,...,\c}
+				{
+					\path
+					($(A)!\i/\c!(B)$) coordinate (c\i);
+					\fill (c\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\path
+			($(A)!1/2!(C)$) coordinate (M)
+			($(B)!1/3!(C)$) coordinate (P)
+			($(B)!1/2!(M)$) coordinate (N)
+			;
+			
+			\draw (A)--(B)--(C)--cycle (N)--(P) (B)--(M)
+			;
+			\foreach \x/\g in {B/180,C/0,A/90,M/30,N/90,P/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+	
+	
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_33=============%%%
+\begin{ex}
+	\immini{
+	Cho hình vẽ bên, biết $S_{ABC}=160$ cm$^2$, $BM=3MA$, $AP=PC$, $BN=\dfrac{2}{3} NC$. Tính $S_1$, $S_2$ và $S_3$.
+	}
+	{
+			\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+				\def\a{5} %Chia ti le canh BC
+				\def\b{2} %Chia ti le canh AC
+				\def\c{4} %Chia ti le canh AB
+				\path (0:0) coordinate (B)
+				+(0:4) coordinate (C)
+				+(70:3) coordinate (A)
+				;
+				\ifthenelse{\a>1}
+				{
+					\foreach \i in {1,2,...,\a}
+					{
+						\path
+						($(B)!\i/\a!(C)$) coordinate (a\i);
+						\fill (a\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\ifthenelse{\b>1}
+				{
+					\foreach \i in {1,2,...,\b}
+					{
+						\path
+						($(A)!\i/\b!(C)$) coordinate (b\i);
+						\fill (b\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\ifthenelse{\c>1}
+				{
+					\foreach \i in {1,2,...,\c}
+					{
+						\path
+						($(A)!\i/\c!(B)$) coordinate (c\i);
+						\fill (c\i) circle (1.5pt);
+					}
+				}
+				%ELSE
+				{}
+				\path
+				($(A)!1/4!(B)$) coordinate (M) node[right=3mm] {$1$}
+				($(A)!1/2!(C)$) coordinate (P) node[below=5mm] {$3$}
+				($(B)!2/5!(C)$) coordinate (N)
+				(M)--(N) node[midway] {$2$}
+				;
+				
+				\draw (A)--(B)--(C)--cycle (M)--(P)--(N)
+				;
+				\foreach \x/\g in {B/180,C/0,A/90,M/150,N/-90,P/60}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+	}
+	
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_34=============%%%
+\begin{ex}
+	\immini{
+Cho hình vẽ bên, biết $S_{ABC}=240$ cm$^2$, $AM=3MB$, $AP=PC$, $BN=2NC$. Tính $S_1$, $S_2$ và $S_3$.
+}
+{
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+			\def\a{3} %Chia ti le canh BC
+			\def\b{2} %Chia ti le canh AC
+			\def\c{4} %Chia ti le canh AB
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			;
+			\ifthenelse{\a>1}
+			{
+				\foreach \i in {1,2,...,\a}
+				{
+					\path
+					($(B)!\i/\a!(C)$) coordinate (a\i);
+					\fill (a\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\b>1}
+			{
+				\foreach \i in {1,2,...,\b}
+				{
+					\path
+					($(A)!\i/\b!(C)$) coordinate (b\i);
+					\fill (b\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\c>1}
+			{
+				\foreach \i in {1,2,...,\c}
+				{
+					\path
+					($(A)!\i/\c!(B)$) coordinate (c\i);
+					\fill (c\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\path
+			($(A)!3/4!(B)$) coordinate (M)
+			($(A)!1/2!(C)$) coordinate (P) node[left=8mm] {$2$}
+			($(B)!2/3!(C)$) coordinate (N)
+			(M)--(a1) node[midway] {$1$}
+			(N)--(C) node[midway,above] {$3$}
+			;
+			
+			\draw (A)--(B)--(C)--cycle (M)--(N)--(P)
+			;
+			\foreach \x/\g in {B/180,C/0,A/90,M/150,N/-90,P/60}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_35=============%%%
+\begin{ex}
+	\immini{
+	Cho hình vẽ bên, biết $S_1=18$ cm$^2$, $AP=3PB$, $AM=\dfrac{2}{3} MC$, $BN=2NC$. Tính $S_{ABC}$, $S_2$, $S_3$ và $S_4$.
+	}
+	{
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+			\def\a{3} %Chia ti le canh BC
+			\def\b{5} %Chia ti le canh AC
+			\def\c{4} %Chia ti le canh AB
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			;
+			\ifthenelse{\a>1}
+			{
+				\foreach \i in {1,2,...,\a}
+				{
+					\path
+					($(B)!\i/\a!(C)$) coordinate (a\i);
+					\fill (a\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\b>1}
+			{
+				\foreach \i in {1,2,...,\b}
+				{
+					\path
+					($(A)!\i/\b!(C)$) coordinate (b\i);
+					\fill (b\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\ifthenelse{\c>1}
+			{
+				\foreach \i in {1,2,...,\c}
+				{
+					\path
+					($(A)!\i/\c!(B)$) coordinate (c\i);
+					\fill (c\i) circle (1.5pt);
+				}
+			}
+			%ELSE
+			{}
+			\path
+			($(A)!3/4!(B)$) coordinate (P)
+			($(A)!2/5!(C)$) coordinate (M) 
+			($(B)!2/3!(C)$) coordinate (N)
+			(B)--(P) node[midway,right=3mm] {$2$}
+			(M)--(P) node[midway,below right] {$4$}
+			(M)--(c2) node[midway,above] {$1$}
+			(N)--(b4) node[midway] {$3$}
+			
+			;
+			
+			\draw (A)--(B)--(C)--cycle (M)--(N)--(P)--cycle
+			;
+			\foreach \x/\g in {B/180,C/0,A/90,M/30,N/-90,P/180}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_36=============%%%
+\begin{ex}
+\immini{
+Cho hình vuông $ABCD$ có $DE=\dfrac{3}{4} DA$, $DF=FC$. Biết $S_{DEF}=60$ cm$^2$, tính $S_{BCF}$ và $S_{ABE}$.
+}
+{
+	\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\canh{4}
+	\path 
+	(0:0) coordinate (A)
+	++(0:\canh) coordinate (B)
+	++(-90:\canh) coordinate (C)
+	($(A)+(C)-(B)$) coordinate (D)
+	
+	($(A)!1/4!(D)$) coordinate (E)
+	($(C)!1/2!(D)$) coordinate (F)
+	
+	;
+	\draw (A)--(B)--(C)--(D)--cycle (B)--(E)--(F)--cycle
+	;
+	\foreach \x/\g in {A/90,B/90,C/-90,D/-90,E/180,F/-90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node {$\x$};
+\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_37=============%%%
+\begin{ex}
+\immini{
+Cho hình vẽ bên, biết $AB=4BM$, $BC=3B$ N và $S_{ABC}=72$ cm$^2$. Tính $S_{BMN}$.
+}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{3} %Chia ti le canh BC
+	\def\b{1} %Chia ti le canh AC
+	\def\c{4} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(B)!-1/3!(C)$) coordinate (N)
+	($(A)!5/4!(B)$) coordinate (M)
+	;
+	\draw (A)--(B)--(C)--cycle (A)--(N)--(B)--(M)--(N)
+	;
+	\foreach \x/\g in {B/120,C/0,A/90,N/180,M/-90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_38=============%%%
+\begin{ex}
+	\immini{
+	Cho hình vẽ bên, biết $CD=2DB$, điểm $I$ thuộc đoạn thẳng $AD$. Tính $\dfrac{S_{ABI}}{S_{ACI}}$.
+}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{3} %Chia ti le canh BC
+	\def\b{1} %Chia ti le canh AC
+	\def\c{1} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(B)!1/3!(C)$) coordinate (D)
+	($(A)!1/2!(D)$) coordinate (I)
+	;
+	\draw (A)--(B)--(C)--cycle (A)--(D) (B)--(I)--(C)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90,I/60,D/-90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+}
+		
+		
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_39=============%%%
+\begin{ex}
+	\immini{
+	Cho tam giác $ABC,M$ là điểm nằm trên cạnh $BC$. Trên cạnh $AM$ lấy điểm $N$  là trung điểm của $AM$. Biết $S_{ABC}=42$ cm$^2$. Tính $S_{NBC}$.
+}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{1} %Chia ti le canh BC
+	\def\b{1} %Chia ti le canh AC
+	\def\c{1} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(B)!2/3!(C)$) coordinate (M)
+	($(A)!1/2!(M)$) coordinate (N)
+	;
+	\draw (A)--(B)--(C)--cycle (A)--(M) (B)--(N)--(C)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90,N/80,M/-90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_40=============%%%
+\begin{ex}
+	\immini{
+	Cho hai tam giác $ABC$ và $BDC$ (hình vẽ). Tính $S_{BDC}$, biết $S_{ABC}=120$ cm$^2$ và đường cao $AH$ của tam giác $ABC$ bằng $\dfrac{3}{2}$ đường cao $DK$ của tam giác $BDC$.
+	}
+	{
+	\begin{tikzpicture}
+		\path (0:0) coordinate (B)
+		+(0:5) coordinate (C)
+		+(70:4) coordinate (A)
+		+(-30:4) coordinate (D)
+		($(B)!(A)!(C)$) coordinate (H)
+		($(B)!(D)!(C)$) coordinate (K)
+		;
+		\draw (A)--(B)--(C)--cycle (B)--(D)--(C)
+		(A)--(H) (D)--(K)
+		;
+		\foreach \x/\g in {B/180,C/0,A/90,D/-90,H/-90,K/90}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+		\path pic[draw,angle radius=5pt]{right angle= K--H--A};
+		\path pic[draw,angle radius=5pt]{right angle= B--K--D};
+	\end{tikzpicture}
+	
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_41=============%%%
+\begin{ex}
+	\immini{
+Biết $S_{ABE}=8$ cm$^2$, $S_{CBE}=12$ cm$^2$ và $S_{EDC}$ hơn $S_{EDA}$ $2$ cm$^2$. Tính $S_{ABC}$.
+}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{1} %Chia ti le canh BC
+	\def\b{1} %Chia ti le canh AC
+	\def\c{1} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(A)!2/5!(C)$) coordinate (D)
+	($(B)!.6!(D)$) coordinate (E)
+	;
+	\draw (A)--(B)--(C)--cycle (A)--(E)--(B) (D)--(E)--(C)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90,D/45,E/-90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_42=============%%%
+\begin{ex}
+	\immini{
+Cho tam giác $ABC$ có diện tích là $156$ cm$^2$. $E$ là điểm chính giữa cạnh $BC$, $I$ là điểm chính giữa đoạn thẳng $AE$. Nối $BI$ kéo dài cắt $AC$ ở $D$. Tính $S_{AID}$.}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{1} %Chia ti le canh BC
+	\def\b{1} %Chia ti le canh AC
+	\def\c{1} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(B)!.5!(C)$) coordinate (E)
+	($(A)!.5!(E)$) coordinate (I)
+	(intersection of A--C and I--B) coordinate (D)
+	
+	;
+	\draw (A)--(B)--(C)--cycle (A)--(E) (B)--(D) (I)--(C)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90,D/45,E/-90,I/180}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_43=============%%%
+\begin{ex}
+\immini{
+	Cho tam giác $ABC$, lấy điểm $M$ là trung điểm cạnh $BC$, điểm $N$  nằm trên cạnh $AC$ sao cho $AN=\dfrac{1}{3} AC$, $AM$ cắt $B$ N tại $O$. Biết $S_{AON}=20$ cm$^2$. Tính $S_{ABC}$.
+}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{2} %Chia ti le canh BC
+	\def\b{3} %Chia ti le canh AC
+	\def\c{1} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(B)!.5!(C)$) coordinate (M)
+	($(A)!1/3!(C)$) coordinate (N)
+	(intersection of A--M and N--B) coordinate (O)
+	
+	;
+	\draw (A)--(B)--(C)--cycle (A)--(M) (B)--(N)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90,M/-90,N/45,O/180}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_44=============%%%
+\begin{ex}
+\immini{
+	Cho tam giác $ABC$ có $MA=MB$, $CN=2AN$ (như hình vẽ). $BN$ cắt $CM$ tại $O$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item So sánh $BO$ và $ON$;
+		\item Biết $S_{OBC}=20$ cm$^2$. Tính $S_{ABC}$. 
+	\end{enumEX}
+}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{1} %Chia ti le canh BC
+	\def\b{3} %Chia ti le canh AC
+	\def\c{1} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(B)!.5!(A)$) coordinate (M)
+	($(A)!1/3!(C)$) coordinate (N)
+	(intersection of C--M and N--B) coordinate (O)
+	
+	;
+	\draw (A)--(B)--(C)--cycle (C)--(M) (B)--(N)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90,M/160,N/45,O/90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_45=============%%%
+\begin{ex}
+\immini{
+Cho tam giác $ABC$, lấy điểm $M$ là trung điểm cạnh $BC$, điểm $N$  nằm trên cạnh $AC$ sao cho $AN=\dfrac{1}{3} AC$. Biết $S_{ABC}=720$ cm$^2$. Tính $S_{AON}$.
+}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{2} %Chia ti le canh BC
+	\def\b{3} %Chia ti le canh AC
+	\def\c{1} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(B)!.5!(C)$) coordinate (M)
+	($(A)!1/3!(C)$) coordinate (N)
+	(intersection of A--M and N--B) coordinate (O)
+	
+	;
+	\draw (A)--(B)--(C)--cycle (A)--(M) (B)--(N)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90,M/-90,N/45,O/180}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_46=============%%%
+\begin{ex}
+	\immini{
+Cho tam giác $ABC$ có diện tích là $140$ cm$^2$. Lấy điểm $M$ trên cạnh $AB$ sao cho $AM=MB$, điểm $N$  trên cạnh $BC$ sao cho $BN=\dfrac{1}{3} NC$, $AN$ cắt $CM$ tại điểm $I$. Tính $S_{MBN}$.
+}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\a{4} %Chia ti le canh BC
+	\def\b{1} %Chia ti le canh AC
+	\def\c{1} %Chia ti le canh AB
+	\path (0:0) coordinate (B)
+	+(0:5) coordinate (C)
+	+(70:3) coordinate (A)
+	;
+	\ifthenelse{\a>1}
+	{
+		\foreach \i in {1,2,...,\a}
+		{
+			\path
+			($(B)!\i/\a!(C)$) coordinate (a\i);
+			\fill (a\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\b>1}
+	{
+		\foreach \i in {1,2,...,\b}
+		{
+			\path
+			($(A)!\i/\b!(C)$) coordinate (b\i);
+			\fill (b\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\ifthenelse{\c>1}
+	{
+		\foreach \i in {1,2,...,\c}
+		{
+			\path
+			($(A)!\i/\c!(B)$) coordinate (c\i);
+			\fill (c\i) circle (1.5pt);
+		}
+	}
+	%ELSE
+	{}
+	\path
+	($(B)!.5!(A)$) coordinate (M)
+	($(B)!1/4!(C)$) coordinate (N)
+	(intersection of C--M and N--A) coordinate (I)
+	
+	;
+	\draw (A)--(B)--(C)--cycle (C)--(M) (A)--(N)
+	;
+	\foreach \x/\g in {B/180,C/0,A/90,M/160,N/-90,I/45}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_47=============%%%
+\begin{ex}
+	\immini{
+	Cho hình vẽ bên. Biết $BM=MC$, $CN=3NA$, $MN$ cắt $BA$ tại $E$ và $S_{ABC}=216$ cm$^2$. Tính $S_{ANE}$.
+}
+{
+	\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+		\def\a{1} %Chia ti le canh BC
+		\def\b{4} %Chia ti le canh AC
+		\def\c{1} %Chia ti le canh AB
+		\path (0:0) coordinate (B)
+		+(0:5) coordinate (C)
+		+(70:3) coordinate (A)
+		;
+		\ifthenelse{\a>1}
+		{
+			\foreach \i in {1,2,...,\a}
+			{
+				\path
+				($(B)!\i/\a!(C)$) coordinate (a\i);
+				\fill (a\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\ifthenelse{\b>1}
+		{
+			\foreach \i in {1,2,...,\b}
+			{
+				\path
+				($(A)!\i/\b!(C)$) coordinate (b\i);
+				\fill (b\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\ifthenelse{\c>1}
+		{
+			\foreach \i in {1,2,...,\c}
+			{
+				\path
+				($(A)!\i/\c!(B)$) coordinate (c\i);
+				\fill (c\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\path
+		($(B)!.5!(C)$) coordinate (M)
+		($(A)!1/4!(C)$) coordinate (N)
+		(intersection of N--M and B--A) coordinate (E)
+		
+		;
+		\draw (A)--(B)--(C)--cycle (A)--(E)--(M)
+		;
+		\foreach \x/\g in {B/180,C/0,A/120,N/45,M/-90,E/90}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_48=============%%%
+\begin{ex}
+	\immini{
+Cho hình vuông $ABCD$, lấy điểm $M$ trên cạnh $AD$ sao cho $AM=MD$, $BM$ cắt $AC$ tại $N$. Biết $S_{ANB}$ là $15$ cm$^2$. Tính $S_{ABCD}$.}
+{
+\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+	\def\canh{4}
+	\path 
+	(0:0) coordinate (A)
+	++(0:\canh) coordinate (B)
+	++(-90:\canh) coordinate (C)
+	($(A)+(C)-(B)$) coordinate (D)
+	($(D)!.5!(A)$) coordinate (M)
+	(intersection of A--C and M--B) coordinate (N)
+	
+	;
+	\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(M)
+	;
+	\foreach \x/\g in {A/90,B/90,C/-90,D/-90,M/180,N/90}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node {$\x$};
+\end{tikzpicture}
+
+}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_49=============%%%
+\begin{ex}
+	\immini{
+	Cho tam giác $ABC$, trên cạnh $AB$ lấy điểm $M$ sao cho $AM=MB$, trên cạnh $AC$ lấy hai điểm $N$  và $P$ sao cho $AN=NP=PC$. Tính $S_{ABC}$, biết $S_{MNPB}=12$ cm$^2$.
+	}
+	{
+	\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+		\def\a{1} %Chia ti le canh BC
+		\def\b{1} %Chia ti le canh AC
+		\def\c{1} %Chia ti le canh AB
+		\path (0:0) coordinate (B)
+		+(0:5) coordinate (C)
+		+(70:3) coordinate (A)
+		;
+		\ifthenelse{\a>1}
+		{
+			\foreach \i in {1,2,...,\a}
+			{
+				\path
+				($(B)!\i/\a!(C)$) coordinate (a\i);
+				\fill (a\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\ifthenelse{\b>1}
+		{
+			\foreach \i in {1,2,...,\b}
+			{
+				\path
+				($(A)!\i/\b!(C)$) coordinate (b\i);
+				\fill (b\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\ifthenelse{\c>1}
+		{
+			\foreach \i in {1,2,...,\c}
+			{
+				\path
+				($(A)!\i/\c!(B)$) coordinate (c\i);
+				\fill (c\i) circle (1.5pt);
+			}
+		}
+		%ELSE
+		{}
+		\path
+		($(A)!.5!(B)$) coordinate (M)
+		($(A)!1/3!(C)$) coordinate (N)
+		($(A)!2/3!(C)$) coordinate (P)
+		;
+		
+		\draw (A)--(B)--(C)--cycle (M)--(N) (B)--(P)
+		;
+		\foreach \x/\g in {B/180,C/0,A/90,M/180,N/30,P/30}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_50=============%%%
+\begin{ex}
+	\immini{
+	Cho tam giác $ABC$ (hình vẽ bên) có $AM=MN=NB$, $AP=PQ=QC$. Biết $S_2-S_1=12$ cm$^2$. Tính diện tích tam giác $ABC$.}
+	{
+	\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+		\def\a{1} %Chia ti le canh BC
+		\def\b{1} %Chia ti le canh AC
+		\def\c{1} %Chia ti le canh AB
+		\path (0:0) coordinate (B)
+		+(0:5) coordinate (C)
+		+(70:3) coordinate (A)
+		;
+		\ifthenelse{\a>1}
+		{
+			\foreach \i in {1,2,...,\a}
+			{
+				\path
+				($(B)!\i/\a!(C)$) coordinate (a\i);
+				\fill (a\i) circle (1.5pt);
+			}
+		}
+		ELSE
+		{}
+		\ifthenelse{\b>1}
+		{
+			\foreach \i in {1,2,...,\b}
+			{
+				\path
+				($(A)!\i/\b!(C)$) coordinate (b\i);
+				\fill (b\i) circle (1.5pt);
+			}
+		}
+		ELSE
+		{}
+		\ifthenelse{\c>1}
+		{
+			\foreach \i in {1,2,...,\c}
+			{
+				\path
+				($(A)!\i/\c!(B)$) coordinate (c\i);
+				\fill (c\i) circle (1.5pt);
+			}
+		}
+		ELSE
+		{}
+		\path
+		($(A)!1/3!(B)$) coordinate (M)
+		($(A)!2/3!(B)$) coordinate (N)
+		($(A)!1/3!(C)$) coordinate (P)
+		($(A)!2/3!(C)$) coordinate (Q)
+		(M)--(P) node[above,midway] {$1$}
+		(N)--(Q) node[above,midway] {$2$}
+		(B)--(C) node[above,midway] {$3$}
+		;
+		
+		\draw (A)--(B)--(C)--cycle (M)--(P) (N)--(Q)
+		;
+		\foreach \x/\g in {B/180,C/0,A/90,M/180,N/180,P/0,Q/0}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_51=============%%%
+\begin{ex}
+	\immini{
+	Cho tam giác $ABC$, biết $S_{AMB}=S_{AMC}=S_{BMC}$. Kéo dài $AM$ cắt cạnh $BC$ tại $P$, kéo dài $BM$ cắt $AC$ tại $Q$. Tính $\dfrac{BP}{CP}$; $\dfrac{AQ}{AC}$.
+	}
+	{
+	\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+		\def\a{1} %Chia ti le canh BC
+		\def\b{1} %Chia ti le canh AC
+		\def\c{1} %Chia ti le canh AB
+		\path (0:0) coordinate (B)
+		+(0:5) coordinate (C)
+		+(70:3) coordinate (A)
+		;
+		\ifthenelse{\a>1}
+		{
+			\foreach \i in {1,2,...,\a}
+			{
+				\path
+				($(B)!\i/\a!(C)$) coordinate (a\i);
+				\fill (a\i) circle (1.5pt);
+			}
+		}
+		ELSE
+		{}
+		\ifthenelse{\b>1}
+		{
+			\foreach \i in {1,2,...,\b}
+			{
+				\path
+				($(A)!\i/\b!(C)$) coordinate (b\i);
+				\fill (b\i) circle (1.5pt);
+			}
+		}
+		ELSE
+		{}
+		\ifthenelse{\c>1}
+		{
+			\foreach \i in {1,2,...,\c}
+			{
+				\path
+				($(A)!\i/\c!(B)$) coordinate (c\i);
+				\fill (c\i) circle (1.5pt);
+			}
+		}
+		ELSE
+		{}
+		\path
+		($(B)!.5!(C)$) coordinate (P)
+		($(A)!.5!(C)$) coordinate (Q)
+		(intersection of A--P and B--Q) coordinate (M)
+		;
+		
+		\draw (A)--(B)--(C)--cycle (A)--(P) (B)--(Q) (C)--(M)
+		;
+		\foreach \x/\g in {B/180,C/0,A/90,M/70,P/-90,Q/60}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%

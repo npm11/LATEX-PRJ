@@ -1,0 +1,619 @@
+\section{TỨ GIÁC}
+\subsection{TÓM TẮT LÝ THUYẾT}
+\begin{enumerate}
+	\item Tứ giác $ABCD$ gồm bốn đoạn thẳng $AB, BC, CD, DA$ trong đó không có hai đoạn thẳng nào cùng nằm trên một đường thẳng.
+	\begin{center}
+		\begin{tikzpicture}[declare function={r=3;}]
+			\path (0,0) coordinate (B)
+			(1.3,2.5) coordinate (A)
+			(2.5,-2.7) coordinate (C)
+			(5,0) coordinate (D);
+			\draw (A)--(B)--(C)--(D)--cycle;
+			\foreach \t/\g in {A/90,B/180,C/-90,D/0}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+	\end{center}
+	Trong tứ giác $ABCD$, các điểm $A, B, C, D$ là các đỉnh; các đoạn thẳng $AB, BC, CD, DA$ là các cạnh.
+	\item  Tứ giác lồi là tứ giác mà hai đỉnh thuộc một cạnh bất kì luôn nằm về một phía của đường thẳng đi qua hai đỉnh còn lại.
+	\begin{luuy}
+		Khi nói đến tứ giác mà không chú thích gì thêm, ta hiểu đó là tứ giác lồi.
+	\end{luuy}
+	\item Trong tứ giác lồi $ABCD$, các góc $ABC, BCD, CDA$ và $DAB$ gọi là các góc của tứ giác. Kí hiệu đơn giản lần lượt là $\widehat{B}, \widehat{C}, \widehat{D}, \widehat{A}$.
+	\item  Trong tứ giác $ABCD$:\\
+	-- Hai đỉnh không cùng thuộc một cạnh gọi là hai đỉnh đối nhau. Đoạn thẳng nối hai đỉnh đối nhau là một đường chéo.\\
+	-- Các cặp cạnh $AB$ và $CD ; AD$ và $BC$ là các cặp cạnh đối.\\
+	-- Các cặp góc $A$ và $C$, cặp góc $B$ và $D$ là các cặp góc đối.
+	\begin{center}
+		\begin{tikzpicture}[declare function={r=3;}]
+			\path (0,0) coordinate (B)
+			(1.5,2.5) coordinate (A)
+			(2.5,-2.5) coordinate (C)
+			(5,0) coordinate (D);
+			\draw (A)--(B)--(C)--(D)--cycle
+			(A)--(C) (B)--(D)
+			;
+			\foreach \t/\g in {A/90,B/180,C/-90,D/0}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\item \begin{dl}
+		Tổng các góc của một tứ giác bằng $360^{\circ}$.
+	\end{dl}
+\end{enumerate}
+\subsection{CÁC DẠNG TOÁN VÀ PHƯƠNG PHÁP GIẢI}
+\begin{dang}{Tính số đo góc}
+\end{dang}
+\begin{vd}%[8C5Y2-2]
+	Tính các góc chưa biết của các tứ giác trong hình dưới đây:
+	\begin{center}
+		\begin{tikzpicture}[declare function={r=3;}]
+			\path (0,0) coordinate (C)
+			(r,0) coordinate (D)
+			($(C)!1!120:(D)$) coordinate (B)
+			($(B)!1!75:(C)$) coordinate (A)
+			($(C)+(1.75,-1)$) node{Hình 1}
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			pic["\small{$120^\circ$}",angle radius=20pt]{angle= D--C--B}
+			pic["\small{$75^\circ$}",angle radius=20pt]{angle= C--B--A}
+			pic["\small{$100^\circ$}",angle radius=20pt]{angle= B--A--D}
+			pic["\small{$?$}",angle radius=18pt]{angle= A--D--C}
+			;
+			\foreach \t/\g in {A/90,B/180,C/-135,D/-45}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+		\begin{tikzpicture}[declare function={r=3;}]
+			\path (0,0) coordinate (Q)
+			(r,0) coordinate (P)
+			($(P)!0.75!-90:(Q)$) coordinate (N)
+			($(Q)!1.2!90:(P)$) coordinate (Mt)
+			($(N)!1.2!-108:(P)$) coordinate (Nt)
+			(intersection of Q--Mt and N--Nt) coordinate (M)
+			($(Q)+(1.75,-1)$) node{Hình 2}
+			;
+			\draw (M)--(N)--(P)--(Q)--cycle
+			pic["\small{$108^\circ$}",angle radius=20pt]{angle= M--N--P}
+			pic["\small{$?$}",angle radius=18pt]{angle= Q--M--N}
+			pic[draw,angle radius=5pt]{right angle= M--Q--P}
+			pic[draw,angle radius=5pt]{right angle= N--P--Q}
+			;
+			\foreach \t/\g in {M/120,N/60,Q/-135,P/-45}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{listEX}
+			\item Hình 1.\\
+			Ta có: $\begin{aligned}[t]
+				\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}&=360^\circ~\text{(Định lý tổng các góc trong một tứ giác)}\\
+				100^\circ + 75^\circ + 120^\circ + \widehat{D}&=360^\circ\\
+				\widehat{D}&=65^\circ.
+			\end{aligned}$
+			\item Hình 2.\\
+			Ta có: $\begin{aligned}[t]
+				\widehat{M}+\widehat{N}+\widehat{P}+\widehat{Q}&=360^\circ~\text{(Định lý tổng các góc trong một tứ giác)}\\
+				108^\circ + 90^\circ + 90^\circ + \widehat{M}&=360^\circ\\
+				\widehat{M}&=72^\circ.
+			\end{aligned}$
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{vd}%[8C5Y2-2]
+	Tính các góc chưa biết của các tứ giác trong hình dưới đây:
+	\begin{center}
+		\begin{tikzpicture}[declare function={r=3;}]
+			\path (0:r) coordinate (Q)
+			(180:r) coordinate (S)
+			(120:r) coordinate (P)
+			(220:r) coordinate (R)
+			($(R)+(2,-1.5)$) node{Hình 3}
+			;
+			\draw (S)--(P)--(Q)--(R)--cycle
+			pic["\small{$?$}",angle radius=18pt]{angle= P--Q--R}
+			pic["\small{$100^\circ$}",angle radius=20pt]{angle= R--S--P}
+			pic[draw,angle radius=5pt]{right angle= S--P--Q}
+			pic[draw,angle radius=5pt]{right angle= S--R--Q}
+			;
+			\foreach \t/\g in {P/90,S/180,R/-90,Q/0}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+		\begin{tikzpicture}[declare function={r=3;}]
+			\path (-2,0) coordinate (O)
+			(0,0) coordinate (K)
+			($(K)!1.3!-120:(O)$) coordinate (G)
+			($(G)!1!105:(K)$) coordinate (H)
+			($(H)!1!135:(G)$) coordinate (It)
+			(intersection of O--K and H--It) coordinate (I)
+			($(G)!1.5!(H)$) coordinate (Ht)
+			($(K)+(1.5,-2)$) node{Hình 4}
+			;
+			\draw (O)--(K)--(G)--(H)--(I)--cycle (H)--(Ht)
+			pic["\small{$120^\circ$}",angle radius=18pt]{angle= G--K--O}
+			pic["\small{$?$}",angle radius=18pt]{angle= I--K--G}
+			pic["\small{$?$}",angle radius=18pt]{angle= H--I--K}
+			pic["\small{$?$}",angle radius=18pt]{angle= G--H--I}
+			pic["\small{$105^\circ$}",angle radius=20pt]{angle= K--G--H}
+			pic["\small{$45^\circ$}",angle radius=24pt]{angle= I--H--Ht}
+			;
+			\foreach \t/\g in {K/-90,G/120,H/80,I/-45}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{listEX}
+			\item Hình 3.\\
+			Ta có: $\begin{aligned}[t]
+				\widehat{S}+\widehat{P}+\widehat{Q}+\widehat{R}&=360^\circ~\text{(Định lý tổng các góc trong một tứ giác)}\\
+				100^\circ + 90^\circ + 90^\circ + \widehat{Q}&=360^\circ\\
+				\widehat{Q}&=80^\circ.
+			\end{aligned}$
+			\item Hình 4.\\
+			Ta có: $\begin{aligned}[t]
+				\widehat{K_1}+\widehat{GKI}&=180^\circ~\text{(Kề bù)}\\
+				120^\circ +\widehat{GKI} &= 180^\circ\\
+				\widehat{GKI} &= 60^\circ.
+			\end{aligned}$\\
+			Ta có: $\begin{aligned}[t]
+				\widehat{H_1}+\widehat{GHI}&=180^\circ~\text{(Kề bù)}\\
+				45^\circ +\widehat{GHI} &= 180^\circ\\
+				\widehat{GKI} &= 135^\circ.
+			\end{aligned}$\\
+			Ta có: $\begin{aligned}[t]
+				\widehat{GKI}+\widehat{KIH}+\widehat{IHG}+\widehat{HGK}&=360^\circ~\text{(Định lý tổng các góc trong một tứ giác)}\\
+				105^\circ + 60^\circ + 135^\circ + \widehat{KIH}&=360^\circ\\
+				\widehat{KIH}&=60^\circ.
+			\end{aligned}$
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{vd}%[8C5Y2-2]
+	Tính các góc chưa biết của tứ giác $ABCD$ trong hình dưới đây, biết rằng $\widehat{C}=\widehat{D}+46^{\circ}$.
+	\begin{center}
+		\begin{tikzpicture}
+			\path (0,0) coordinate (B)
+			(4,0) coordinate (C)
+			($(B)!0.75!90:(C)$) coordinate (A)
+			($(A)!0.75!100:(B)$) coordinate (Dy)
+			($(C)!0.75!-108:(B)$) coordinate (Dx)
+			(intersection of A--Dy and C--Dx) coordinate (D)
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			pic["\small{$100^\circ$}",angle radius=22pt]{angle= B--A--D}
+			pic[draw,angle radius=5pt]{right angle= A--B--C}
+			;
+			\foreach \t/\g in {A/90,B/-120,C/-60,D/45}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Ta có: $\begin{aligned}[t]
+			\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}&=360^\circ~\text{(Định lý tổng các góc trong một tứ giác)}\\
+			100^\circ + 90^\circ + \widehat{D}+46^\circ + \widehat{D}&=360^\circ\\
+			2.\widehat{D}&=124^\circ\\
+			\widehat{D}&=62^\circ
+		\end{aligned}$\\
+		Vậy $\widehat{D}=62^\circ$ và $\widehat{C}=62^\circ+46^\circ =108^\circ$.
+	}
+\end{vd}
+\begin{vd}%[8C5B2-3]
+	Tính các góc chưa biết của tứ giác $MNPQ$ trong hình dưới đây, biết rằng $\widehat{M}=\widehat{Q}$.
+	\begin{center}
+		\begin{tikzpicture}[declare function={r=5;},scale=1.3]
+			\path (0,0) coordinate (M)
+			(r,0) coordinate (Q)
+			($(M)!0.5!-60:(Q)$) coordinate (N)
+			($(Q)!0.5!60:(M)$) coordinate (P)
+			pic["\small{$120^\circ$}",angle radius=19pt]{angle= P--N--M}
+			pic["\small{$120^\circ$}",angle radius=15pt]{angle= Q--P--N}
+			;
+			\draw (M)--(N)--(P)--(Q)--cycle
+			;
+			\foreach \t/\g in {M/90,N/-120,P/-60,Q/45}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Ta có: $\begin{aligned}[t]
+			\widehat{M}+\widehat{N}+\widehat{P}+\widehat{Q}&=360^\circ~\text{(Định lý tổng các góc trong tứ giác)}\\
+			\widehat{M} +120^\circ + 120^\circ + \widehat{M}&=360^\circ\\
+			2.\widehat{M}&=120^\circ\\
+			\widehat{M}&=60^\circ.
+		\end{aligned}$\\
+		Vậy $\widehat{M}=\widehat{Q}=60^\circ$.
+	}
+\end{vd}
+\begin{vd}%[8C5K2-2]
+	Cho tứ giác $ABCD$ biết $\widehat{A}: \widehat{B}: \widehat{C}: \widehat{D}=4: 3: 2: 1$. Tính số đo các góc của tứ giác $ABCD$.
+	\loigiai{
+		Do $\widehat{A}: \widehat{B}: \widehat{C}: \widehat{D}=4: 3: 2: 1 \Rightarrow \dfrac{\widehat{A}}{4}=\dfrac{\widehat{B}}{3}=\dfrac{\widehat{C}}{2}=\dfrac{\widehat{D}}{1}$.\\
+		Lại có $\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}=360^\circ$.\\
+		Áp dụng tính chất dãy tỉ số bằng nhau, ta có\\
+		$\dfrac{\widehat{A}}{4}=\dfrac{\widehat{B}}{3}=\dfrac{\widehat{C}}{2}=\dfrac{\widehat{D}}{1}=\dfrac{\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}}{4+3+2+1}=\dfrac{360^\circ}{10}=36^\circ$.\\
+		Do đó\\
+		$\widehat{A}=36^\circ . 4 = 144^\circ$\\
+		$\widehat{B}=36^\circ . 3 = 108^\circ$\\ 
+		$\widehat{C}=36^\circ . 2 = 72^\circ$\\
+		$\widehat{D}=36^\circ . 1 = 36^\circ$.
+	}
+\end{vd}
+\begin{vd}%[8C5K2-2]
+	Cho tứ giác $ABCD$ biết $\dfrac{\widehat{A}}{5}=\dfrac{\widehat{B}}{8}=\dfrac{\widehat{C}}{13}=\dfrac{\widehat{D}}{10}$. Tính số đo các góc của tứ giác $ABCD$.
+	\loigiai{
+		Áp dụng tính chất dãy tỉ số bằng nhau, ta có\\
+		$\dfrac{\widehat{A}}{5}=\dfrac{\widehat{B}}{8}=\dfrac{\widehat{C}}{13}=\dfrac{\widehat{D}}{10}=\dfrac{\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}}{5+8+13+10}=\dfrac{360^\circ}{36}=10^\circ$.\\
+		Do đó\\
+		$\widehat{A}=10^\circ . 5= 50^\circ$\\
+		$\widehat{B}=10^\circ . 8 = 80^\circ$\\ 
+		$\widehat{C}=10^\circ . 13 = 130^\circ$\\
+		$\widehat{D}=10^\circ . 10 = 100^\circ$.
+	}
+\end{vd}
+\begin{dang}{Tìm mối liên hệ giữa các cạnh, góc và đường chéo của tứ giác.}
+\end{dang}
+\begin{vd}%[8C5K2-2]
+	Cho tứ giác $ABCD$. Hai cạnh $AD$ và $BC$ cắt nhau tại $E$, hai cạnh $DC$ và $AB$ cắt nhau tại $F$. Kẻ tia phân giác của các góc $CED$ và $BFC$, các tia phân giác này cắt nhau tại $I$. Chứng minh $\widehat{EIF}=\dfrac{\widehat{B}+\widehat{D}}{2}$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[declare function={r=3;},scale=1.5]
+				\path (0,0) coordinate (D)
+				(-3,3) coordinate (E)
+				(3,0) coordinate (C)
+				($(D)!1/3!(E)$) coordinate (A)
+				($(C)!1/2!(E)$) coordinate (B)
+				(intersection of A--B and C--D) coordinate (F)
+				($(E)!1cm!(C)$) coordinate (Ex)
+				($(E)!1cm!(D)$) coordinate (Ey)
+				($(Ex)!0.5!(Ey)$) coordinate (M)
+				($(F)!1cm!(B)$) coordinate (Fx)
+				($(F)!1cm!(C)$) coordinate (Fy)
+				($(Fx)!0.5!(Fy)$) coordinate (N)
+				(intersection of E--M and F--N) coordinate (I)
+				(intersection of F--I and E--C) coordinate (K)
+				;
+				\draw (D)--(E)--(C)-- cycle (F)--(B)--(C)--cycle (E)--(I)--(F) (I)--(K)
+				;
+				\foreach \t/\g in {A/90,B/60,D/-90,C/-45,I/-50,E/120,F/-90,K/60}{
+					\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+				}	
+			\end{tikzpicture}
+		\end{center}
+		Gọi $K$ là giao điểm của $FI$ và $BC$. \\
+		Xét $\triangle IKE$ có $\widehat{EIF}$ là góc ngoài đỉnh $I$.\\ $\Rightarrow \widehat{EIF}=\widehat{EKI}+\widehat{IEK}$ ~(1).\\
+		Xét $\triangle FBK$ có $\widehat{EKI}$ là góc ngoài đỉnh $K$.\\
+		$ \Rightarrow \widehat{EKI}=\widehat{B}+\widehat{BFK}$ ~(2).\\
+		Từ (1) và (2) suy ra: $\widehat{EIF}=\widehat{B}+\widehat{BFK}+\widehat{IEK}$~ (3).\\
+		Lại có: \\
+		$\begin{aligned}
+			\widehat{BFK}&=\dfrac{1}{2} \cdot \widehat{BFC} ~ \text{($FK$ là tia phân giác của góc $BFC$)}\\
+			& =\dfrac{1}{2} \cdot\left(180^{\circ}-\widehat{B}-\widehat{C}\right) ~\text{(tổng các góc trong  $\triangle BFC$) } \\
+			& =90^{\circ}-\dfrac{\widehat{B}+\widehat{C}}{2}~(4)
+		\end{aligned}$\\
+		Tương tự: $\widehat{IEK}=90^{\circ}-\dfrac{\widehat{A}+\widehat{B}}{2}$~(5)\\
+		Thay (4) và (5) vào (3) ta có\\
+		$\begin{aligned}
+			\widehat{EIF} & =\widehat{B}+90^{\circ}-\dfrac{\widehat{B}+\widehat{C}}{2}+90^{\circ}-\dfrac{\widehat{A}+\widehat{B}}{2} \\
+			& =180^{\circ}-\dfrac{\widehat{A}+\widehat{C}}{2}=\dfrac{360^{\circ}-(\widehat{A}+\widehat{C})}{2}=\dfrac{\widehat{B}+\widehat{D}}{2}
+		\end{aligned}$
+	}
+	
+\end{vd}
+\begin{vd}%[8C5K2-2]
+	Cho tứ giác $ABCD$ có $\widehat{B}+\widehat{D}=180^{\circ}$ và $CB=CD$. Chứng minh $AC$ là tia phân giác của góc $BAD$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[declare function={r=3;}]
+				\path (0:r) coordinate (D)
+				(-120:r) coordinate (B)
+				(-60:r) coordinate (C)
+				(90:r) coordinate (A)
+				($(A)!2.5!(D)$) coordinate (E)
+				;
+				\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (D)--(E)--(C)--cycle;
+				\foreach \x/\y in {C/B,C/D}{
+					\path (\x)--(\y) node[midway,sloped]{\tikz{\draw (-90:3pt)--(90:3pt);}};
+				}
+				\foreach \t/\g in {A/90,B/-120,C/-60,D/45,E/0}{
+					\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+				}
+			\end{tikzpicture}
+		\end{center}
+		Trên tia đối tia $DA$, lấy điểm $E$ sao cho $DE=AB$.\\
+		Ta có $\widehat{ABC}=\widehat{CDE}$ (cùng bù $\widehat{ADC}$).\\
+		Khi đó $\triangle ABC = \triangle EDC$ (c.g.c).\\
+		$\Rightarrow \widehat{BAC}=\widehat{DEC}$ và $AC=EC$.\\
+		Do đó $\triangle ACE$ cân tại $C$ $\Rightarrow \widehat{CAD}=\widehat{CEA}$.\\
+		Vậy $\widehat{BAC}=\widehat{CAD}$ hay $AC$ là phân giác của góc $BAD$.
+	}
+\end{vd}
+\begin{vd}%[8C5G2-2]
+	Cho tứ giác $ABCD$. Chứng minh:
+	\begin{listEX}
+		\item  Tổng hai cạnh đối nhỏ hơn tổng hai đường chéo.
+		\item  Tổng hai đường chéo lớn hơn nửa chu vi và nhỏ hơn chu vi tứ giác.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[declare function={r=3;}]
+				\path (0:r) coordinate (D)
+				(-120:r) coordinate (B)
+				(-60:r) coordinate (C)
+				(90:r) coordinate (A);
+				\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(D);
+				\foreach \t/\g in {A/90,B/-120,C/-60,D/45}{
+					\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+				}
+			\end{tikzpicture}
+		\end{center}
+		\begin{listEX}
+			\item Gọi $O$ là giao điểm của $AC$ và $BD$.\\
+			Theo bất đẳng thức trong tam giác $AOB$ có $OA+OB>AB$.\\
+			Theo bất đẳng thức trong tam giác $COD$ có $OC+OD>CD$.\\
+			Do đó $OA+OB+OC+OD>AB +CD$ hay $AC+BD>AB+CD$.\\
+			Chứng minh tương tự $AC+BD>AD+BC$.\\
+			Vậy tổng hai cạnh đối nhỏ hơn tổng hai đường chéo.
+			\item Do $AC+BD>AD+BC$ (chứng minh trên)\\
+			Suy ra\\
+			$\begin{aligned}
+				& 2(AC+BD)>AB+CD+AD + BC. \\
+				\Rightarrow & 2(AC+BD)>P_{ABCD} \\
+				\Rightarrow & AC+BD>\dfrac{1}{2} \cdot P_{ABCD} .
+			\end{aligned}$\\
+			Xét $\triangle ABC$ có: $AB+BC>AC$ (bất đẳng thức tam giác). \\
+			Xét $\triangle ADC$ có: $AD+CD>AC$ (bất đẳng thức tam giác).\\ Tương tự có: $AB+AD>BD; BC+CD>BD$.\\
+			Cộng các vế ta có: $2(AB+BC+CD+DA)>2.AC+2.BD$ \\
+			$\Rightarrow AC+BD<P_{ABCD}$ (đpcm).
+		\end{listEX}
+	}
+\end{vd}
+\begin{vd}%[8C5G2-2]
+	Cho tứ giác $ABCD$ và điểm $M$ nằm trong tứ giác. Chứng minh:
+	\begin{listEX}
+		\item $MA+MB+MC+MD \geq AB+CD$.
+		\item $MA +MB + MC + MD \geq \dfrac{1}{2}(AB+BC+CD+DA)$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[declare function={r=3;}]
+				\path (0:r) coordinate (D)
+				(-120:r) coordinate (B)
+				(-60:r) coordinate (C)
+				(90:r) coordinate (A)
+				(45:r/2) coordinate (M)
+				;
+				\draw (A)--(B)--(C)--(D)--cycle (M)--(A) (M)--(B) (M)--(C) (M)--(D)
+				;
+				\foreach \t/\g in {A/90,B/-120,C/-60,D/45,M/180}{
+					\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+				}
+			\end{tikzpicture}
+		\end{center}
+		\begin{listEX}
+			\item Áp dụng bất đẳng thức trong tam giác $AMB$ có $MA+MB>AB$.\\
+			Áp dụng bất đẳng thức trong tam giác $ACD$ có $MC+MD>DC$.\\
+			Vậy $MA+MB+MC+MD \geq AB+CD$.
+			\item Chứng minh tương tự ý trên ta có  $MA+MB+MC+MD \geq BC+AD$.\\
+			Do đó $(MA+MB+MC+MD)+(MA+MB+MC+MD) \geq AB+CD+BC+AD$.\\
+			Hay $MA +MB + MC + MD \geq \dfrac{1}{2}(AB+BC+CD+DA)$.
+		\end{listEX}
+	}
+\end{vd}
+\subsection{BÀI TẬP TỰ LUYỆN}
+\begin{bt}%[8C5B2-2]
+	Tính các góc chưa biết của các tứ giác trong hình dưới đây
+	\begin{center}
+		\begin{tikzpicture}[declare function={r=3;}]
+			\path (0,0) coordinate (Q)
+			(r,0) coordinate (P)
+			(4.5,0) coordinate (Pt)
+			($(Q)!1!100:(P)$) coordinate (M)
+			($(P)!1!-120:(Q)$) coordinate (Nt)
+			($(P)-(Q)+(M)$) coordinate (Mt)
+			(intersection of M--Mt and P--Nt) coordinate (N)
+			($(Q)!0.5!(P)$) node[below]{Hình 5}
+			;
+			\draw (M)--(Q)--(P)--(N)--cycle (Q)--(Pt)
+			pic["\small{$?$}",angle radius=18pt]{angle= Q--M--N}
+			pic["\small{$100^\circ$}",angle radius=20pt]{angle= P--Q--M}
+			pic["\small{$60^\circ$}",angle radius=24pt]{angle= Pt--P--N}
+			pic["\small{$60^\circ$}",angle radius=18pt]{angle= M--N--P}
+			;
+			\foreach \t/\g in {M/120,N/60,Q/-135,P/-45}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}
+		\end{tikzpicture}
+		\begin{tikzpicture}
+			\path (0,0) coordinate (D)
+			(2,3) coordinate (At)
+			($(D)!1!-80:(At)$) coordinate (C)
+			($(C)!1!-80:(D)$) coordinate (B)
+			($(B)!1!-80:(C)$) coordinate (Ax)
+			(intersection of At--D and Ax--B) coordinate (A)
+			($(D)+(1.2,-2)$) node{Hình 6}
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			pic["\small{$?$}",angle radius=18pt]{angle= C--D--A}
+			pic["\small{$?$}",angle radius=18pt]{angle= B--C--D}
+			pic["\small{$?$}",angle radius=18pt]{angle= A--B--C}
+			pic["\small{$120^\circ$}",angle radius=18pt]{angle= D--A--B}
+			;
+			\foreach \x/\y/\z in {C/D/A,B/C/D,A/B/C}{
+				\path pic[draw,angle radius=7pt]{angle= \x--\y--\z};
+			}
+			\foreach \t/\g in {A/120,B/60,D/-135,C/-45}{
+				\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+			}	
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{listEX}
+			\item Hình 5\\
+			Ta có $\begin{aligned}[t]
+				\widehat{QPN}+\widehat{P_1}&=180^\circ ~\text{(Kề bù)}\\
+				\widehat{QPN}&=180^\circ - \widehat{P_1}\\
+				\widehat{QPN}&=180^\circ-60^\circ\\
+				\widehat{QPN}&=120^\circ.
+			\end{aligned}$\\
+			Ta có: $\begin{aligned}[t]
+				\widehat{M}+\widehat{N}+\widehat{QPN}+\widehat{Q}&=360^\circ~\text{(Định lý tổng các góc trong một tứ giác)}\\
+				100^\circ + 120^\circ +60^\circ+ \widehat{M} &=360^\circ\\
+				\widehat{M}&=80^\circ.\\
+			\end{aligned}$
+			\item Hình 6\\
+			Ta có: $\begin{aligned}[t]
+				\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}&=360^\circ~\text{(Định lý tổng các góc trong một tứ giác)}\\
+				120^\circ +\widehat{D}+ \widehat{D}+ \widehat{D}&=360^\circ\\
+				3.\widehat{D}&=240^\circ\\
+				\widehat{D}&=80^\circ.
+			\end{aligned}$\\
+			Vậy $\widehat{D}=\widehat{C}=\widehat{B}=80^\circ$.
+		\end{listEX}
+	}
+\end{bt}
+\begin{bt}%[8C5K2-2]
+	Cho tứ giác $ABCD$ có $\widehat{B}+\widehat{C}=200^{\circ} ; \widehat{B}+\widehat{D}=180^{\circ} ; \widehat{C}+\widehat{D}=120^{\circ}$.
+	\begin{listEX}
+		\item Tính số đo các góc của tứ giác $ABCD$.
+		\item Gọi $I$ là giao điểm của các tia phân giác của các góc $BAD$ và $ABC$ của tứ giác. Chứng minh $\widehat{AIB}=\dfrac{\widehat{C}+\widehat{D}}{2}$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[declare function={r=6;}]
+				\path (0,0) coordinate (A)
+				(r,0) coordinate (Bt)
+				($(A)!0.75!110:(Bt)$) coordinate (D)
+				($(D)!1.3!50:(A)$) coordinate (C)
+				($(C)!0.5!70:(D)$) coordinate (Ct)
+				(intersection of A--Bt and Ct--C) coordinate (B)
+				($(A)!1cm!(D)$) coordinate (Dt)
+				($(A)!1cm!(B)$) coordinate (Kt)
+				($(Dt)!0.5!(Kt)$) coordinate (E)
+				($(B)!1cm!(A)$) coordinate (At)
+				($(B)!1cm!(C)$) coordinate (Mt)
+				($(At)!0.5!(Mt)$) coordinate (F)
+				(intersection of A--E and B--F) coordinate (I)
+				;
+				\draw (A)--(B)--(C)--(D)--cycle (I)--(A) (I)--(B)
+				;
+				\foreach \t/\g in {A/-120,B/-60,D/135,C/45,I/90}{
+					\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+				}	
+			\end{tikzpicture}
+		\end{center}
+		\begin{listEX}
+			\item Ta có $\widehat{B}+\widehat{C} + \widehat{B}+\widehat{D} + \widehat{C}+\widehat{D} = 200^{\circ} + 180^{\circ} + 120^{\circ} $\\
+			$\Rightarrow 2\widehat{B}+2\widehat{C}+2\widehat{D}=500^\circ$\\
+			$\Rightarrow \widehat{B}+\widehat{C}+\widehat{D}=250^\circ$.\\
+			Mà $\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}=360^\circ$\\
+			Do đó $\widehat{A}=110^\circ$.\\
+			Do $\widehat{B}+\widehat{C}=200^{\circ} \Rightarrow \widehat{D}=50^\circ$.\\
+			Do $\widehat{B}+\widehat{D}=180^{\circ} \Rightarrow \widehat{C}=70^\circ$.\\
+			Do $\widehat{C}+\widehat{D}=120^{\circ} \Rightarrow \widehat{B}=130^\circ$.
+			\item Ta có $\widehat{IAB}+\widehat{IBA}=\dfrac{\widehat{DAB}}{2}+\dfrac{\widehat{ABC}}{2}=\dfrac{110^\circ}{2}+\dfrac{130^\circ}{2}=120^\circ$.\\
+			Mà $\widehat{IAB}+\widehat{IBA}+\widehat{AIB}=180^\circ$ (Định lý tổng ba góc trong một  tam giác)\\
+			$\Rightarrow \widehat{AIB}=180^\circ - 120^\circ = 60^\circ$.\\
+			$\dfrac{\widehat{C}+\widehat{D}}{2}=\dfrac{70^\circ + 50^\circ}{2}=60^\circ$.\\
+			Vậy $\widehat{AIB}=\dfrac{\widehat{C}+\widehat{D}}{2}$.	
+		\end{listEX}
+	}
+\end{bt}
+\begin{bt}%[8C5K2-2]
+	Cho tứ giác $ABCD$ có $\widehat{A}-\widehat{B}=50^{\circ}$. Các tia phân giác của các góc $BCD$ và $CDA$ cắt nhau tại $I$. Biết $\widehat{CID}=115^{\circ}$. Tính các góc $BAD$ và $ABC$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\path (0,0) coordinate (D)
+				(3,3) coordinate (A)
+				($(A)!1!140:(D)$) coordinate (B)
+				($(B)!1!90:(A)$) coordinate (C)
+				($ (D)!1cm!(A) $) coordinate (Nt)
+				($ (D)!1cm!(C) $) coordinate (Mt)
+				($ (Mt)!0.5!(Nt) $) coordinate (Xt)
+				($ (C)!1cm!(B) $) coordinate (Kt)
+				($ (C)!1cm!(D) $) coordinate (Lt)
+				($ (Kt)!0.5!(Lt) $) coordinate (Yt)
+				(intersection of D--Xt and C--Yt) coordinate (I);
+				\draw (A)--(B)--(C)--(D)--cycle
+				(I)--(C) (I)--(D)
+				pic["\small{$115^\circ$}",angle radius=18pt]{angle= D--I--C}
+				;
+				\foreach \t/\g in {A/120,B/60,D/-135,C/-45,I/90}{
+					\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+				}	
+			\end{tikzpicture}
+		\end{center}
+		Ta có $\widehat{I}+\widehat{IDC}+\widehat{ICD}=180^\circ$ (Định lý tổng ba góc trong một tam giác)\\
+		$\Rightarrow \widehat{IDC}+\widehat{ICD}=180^\circ - 115^\circ $\\
+		$\Rightarrow \widehat{IDC}+\widehat{ICD}=65^\circ$\\
+		$\Rightarrow 2.\widehat{IDC}+2.\widehat{ICD}=130^\circ$\\
+		Hay $\widehat{D}+\widehat{C}=130$.\\
+		Mà $\widehat{A}+\widehat{B}+\widehat{C}+\widehat{D}=360^\circ$ (Định lý tổng các góc trong một tứ giác).\\
+		$\Rightarrow \widehat{A}+\widehat{B} = 360^\circ - 130^\circ $\\
+		$\Rightarrow \widehat{A}+\widehat{B} = 230^\circ$\\
+		Lại có $\widehat{A}-\widehat{B} = 50^\circ$.\\
+		Vậy $\widehat{A}=140^\circ; \widehat{B}=90^\circ$.
+	}
+\end{bt}
+\begin{bt}%[8C5K2-2]
+	Cho tứ giác $ABCD$ có $\widehat{A}=\widehat{B}$ và $BC=AD$. Chứng minh:
+	\begin{listEX}
+		\item  $\triangle DAB=\triangle C B A$, từ đó suy ra $BD=AC$.
+		\item  Góc $ADC$ bằng góc $BCD$.
+		\item  $AB  \parallel CD$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[declare function={r=5;},scale=1.5]
+				\path (0,0) coordinate (D)
+				(r,0) coordinate (C)
+				($(D)!0.5!60:(C)$) coordinate (A)
+				($(C)!0.5!-60:(D)$) coordinate (B)
+				(intersection of A--C and D--B) coordinate (O)
+				;
+				\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(D)
+				;
+				\foreach \x/\y in {A/D,B/C}{
+					\path (\x)--(\y) node[midway,sloped]{\tikz{\draw (-90:3pt)--(90:3pt);}};
+				}
+				\foreach \x/\y/\z in {D/A/B,A/B/C}{
+					\path pic[draw,angle radius=7pt, double]{angle= \x--\y--\z};
+				}
+				\foreach \t/\g in {A/120,B/60,D/-135,C/-45,O/-90}{
+					\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)}]{$ \t $};
+				}	
+			\end{tikzpicture}
+		\end{center}
+		\begin{listEX}
+			\item Xét $\triangle ABD$ và $\triangle BAC$ có\\
+			$AD=BC$ (gt)\\
+			$\widehat{DAB}=\widehat{CBA}$ (gt)\\
+			$AB$ chung\\ 
+			$\Rightarrow \triangle ABD=\triangle BAC$ (c.g.c)\\
+			$\Rightarrow AC=BD$ (hai cạnh tương ứng).\\
+			\item Xét $\triangle ACD$ và $\triangle BDC$ có\\
+			$AD=BC$ (gt)\\
+			$AC=BD$ (cmt)\\
+			$DC$ chung\\ 
+			$\Rightarrow \triangle ACD=\triangle BDC$ (c.c.c)\\
+			$\Rightarrow \widehat{ADC}=\widehat{BCD}$ (hai góc tương ứng).
+			\item Gọi $O$ là giao điểm của $AC$ và $BD$.\\
+			Do $ \triangle ACD=\triangle BDC$ nên $\widehat{ACD}=\widehat{BDC}$ (hai góc tương ứng).\\
+			$\Rightarrow \triangle ODC$ cân tại $O$\\
+			$\Rightarrow \widehat{OCD}=\dfrac{180^\circ - \widehat{DOC}}{2}$.\\
+			Chứng minh tương tự ta có $\widehat{OAB}=\dfrac{180^\circ - \widehat{AOB}}{2}$.\\
+			Mà $\widehat{DOC}=\widehat{AOB}$ (đối đỉnh).\\
+			Do đó $\widehat{OCD}=\widehat{OAB}$.\\
+			Mà hai góc này ở vị trí so le trong nên $AB  \parallel DC$ (dấu hiệu nhận biết).
+		\end{listEX}
+	}
+\end{bt}
+

@@ -1,0 +1,239 @@
+
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{ĐƯỜNG THẲNG VÀ MẶT PHẲNG TRONG KHÔNG GIAN}
+	{\chuyende}
+	{1.4.3.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Khái niệm mở đầu}
+\begin{itemize}
+	\item Mặt bảng, màn hình máy tính hay mặt nước lúc tĩnh lặng là một số hình ảnh về một phần của mặt phẳng. Mặt phẳng không có bề dày và không có giới hạn.
+\end{itemize}
+\begin{note}
+	\begin{itemize}
+		\item Để biểu diễn mặt phẳng ta thường 
+		dùng một hình bình hành và viết tên của mặt phẳng vào một góc của hình. Ta cũng có thể sử dụng một góc và viết tên của mặt phẳng ở bên trong góc đó.
+		\begin{center}
+			\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,scale=1] 
+				\def\a{4} %cạnh đáy
+				\def\b{2} %cạnh bên
+				\def\goc{60}
+				\coordinate (A) at (0,0); 
+				\coordinate (D) at ($(A)+(\a,0)$); 
+				\coordinate[shift=(\goc:\b cm)] (B) at (A); 
+				\coordinate (C) at ($(B)+(D)-(A)$);
+				%%
+				\coordinate (A') at ($(A)+(\a+1.5,0)$); 
+				\coordinate (D') at ($(D)+(\a+1.5,0)$); 
+				\coordinate (B') at ($(B)+(\a+1.5,0)$);
+				%%
+				\draw[mauchuong] (A)--(B)--(C)--(D)--cycle; 
+				\draw[mauchuong] (B')--(A')--(D');	
+				%%
+				\draw pic[draw,% double,% nét đôi
+				mauchuong,angle radius=8mm,angle eccentricity=0.5,"$P$"] {angle = D--A--B};
+				\draw pic[draw,% double,% nét đôi
+				mauchuong,angle radius=8mm,angle eccentricity=0.5,"$\alpha$"] {angle = D'--A'--B'};
+			\end{tikzpicture}
+		\end{center}
+		\item Để kí hiệu mặt phẳng ta dùng chữ cái in hoa hoặc chữ cái Hy Lạp đặt trong dấu ngoặc ( ). Trong hình trên, ta có mặt phẳng $(P)$ và mặt phẳng $(\alpha)$.
+	\end{itemize}
+\end{note}
+\begin{itemize}
+	\item Điểm $A$ thuộc mặt phẳng $(P)$, kí hiệu $A \in(P)$.
+	\item Điểm $B$ không thuộc mặt phẳng $(P)$, kí hiệu $B \notin(P)$.
+	\item Nếu $A \in(P)$ ta còn nói $A$ nằm trên $(P)$, hoặc $(P)$ chứa $A$, hoặc $(P)$ đi qua $A$.
+\end{itemize}
+\begin{note}%{\textbf{Chú ý !}}\\
+	\begin{itemize}
+		\item Để nghiên cứu hình học không gian, ta thường vẽ các hình đó lên bảng hoặc lên giấy. 
+		\item Hình vẽ đó được gọi là hình biểu diễn của một hình không gian. 
+	\end{itemize}
+	\vspace*{10pt}
+	\immini{
+	\begin{itemize}
+		\item Hình biểu diễn của một hình không gian cần tuân thủ những quy tắc sau
+		\begin{itemize}
+			\item Hình biểu diễn của đường thẳng là đường thẳng, của đoạn thẳng là đoạn thẳng.
+			\item Hình biểu diễn của hai đường thẳng song song là hai đường thẳng song song, của hai đường thẳng cắt nhau là hai đường thẳng cắt nhau.
+		\end{itemize}
+	\end{itemize}
+}
+{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.7,baseline=-.5cm]	
+			\def \a{1} \def \b{-1} \def \c{4} \def \h{3.5}
+			\path (.5,.5)coordinate(A) 
+			+(\a,\b)coordinate(B)
+			+(\c,0)coordinate(C)
+			($(A)!2/3!($(B)!1/2!(C)$)$)coordinate(G) %tọa độ G là trọng tâm ABC
+			+(0,\h)coordinate(S);	
+			\draw[mauchuong,dashed] (A)--(C);
+			\draw[mauchuong] (S)--(A)--(B)--(S)--(C)--(B);
+		\end{tikzpicture}\qquad\begin{tikzpicture}[line cap=round,line join=round, >=stealth,scale=0.5,baseline=-.5cm]
+			\def \a{-1.5} \def \b{-1}\def \c{3.5} \def \h{4}
+			\path (.5,.5)coordinate(A) 
+			+(\a,\b)coordinate(B)
+			+(\c,0)coordinate(D)
+			($(B)+(D)-(A)$)coordinate(C)
+			+(0,\h)coordinate(C')
+			($(B)+(C')-(C)$)coordinate(B')
+			($(A)+(C')-(C)$)coordinate(A')
+			($(D)+(C')-(C)$)coordinate(D');	
+			%\draw[ultra thin,color=gray] (-2.5,-1.5) grid (5.5,5.5);
+			\draw[dashed,mauchuong] (A)--(B)(D)--(A)--(A');
+			\draw[mauchuong] (B')--(B)--(C)(B')--(C')--(C)--(D)--(D')--(A')--(B')(C')--(D');	
+		\end{tikzpicture}
+}
+\begin{itemize}
+	\item[]
+	\begin{itemize}
+		\item Hình biểu diễn giữ nguyên quan hệ liên thuộc giữa điểm và đường thẳng.
+		\item Dùng nét vẽ liền để biểu diễn cho đường nhìn thấy và nét đứt đoạn để biểu diễn cho đường bị che khuất.
+	\end{itemize}
+\end{itemize}
+\end{note}
+\subsubsection{Các tính chất thừa nhận}
+\begin{listEX}[1]
+	\item Có một và chỉ một đường thẳng đi qua hai điểm phân biệt.
+	\item Có một và chỉ một mặt phẳng đi qua ba điểm không thẳng hàng.
+	\item Tồn tại $4$ điểm không cùng thuộc một mặt phẳng.
+	\begin{nx}
+		\begin{itemize}
+			\item Một mặt phẳng hoàn toàn xác định nếu biết ba điểm không thẳng hàng thuộc mặt phẳng đó. 
+			\item Ta kí hiệu mặt phẳng đi qua ba điểm không thẳng hàng $A$, $B$, $C$ là $(A B C)$. 
+			\item Nếu có nhiều điểm cùng thuộc một mặt phẳng thì ta nói những điểm đó đồng phẳng. 
+			\item Nếu \textit{không} có mặt phẳng nào chứa các điểm đó thì ta nói những điểm đó \textit{không đồng phẳng}.
+		\end{itemize}
+	\end{nx}
+	\item Nếu một đường thẳng có hai điểm thuộc một mặt phẳng thì tất cả các điểm của đường thẳng đều thuộc mặt phẳng đó.
+	\begin{nx}
+		\begin{itemize}
+			\item Nếu mọi điểm của đường thẳng $d$ đều thuộc mặt phẳng $(P)$ thì ta nói đường thẳng $d$ nằm trong $(P)$ hoặc $(P)$ chứa $d$. 
+			\item Khi đó ta kí hiệu là $d \subset(P)$ hoặc $(P) \supset d$.
+		\end{itemize}
+	\end{nx}
+	\item Nếu hai mặt phẳng phân biệt có điểm chung thì các điểm chung của hai mặt phẳng là một đường thẳng đi qua điểm chung đó.
+	\begin{nx}
+		\begin{itemize}
+			\item Đường thẳng chung $d$ (nếu có) của hai mặt phẳng phân biệt $(P)$ và $(Q)$ được gọi là giao tuyến của hai mặt phẳng đó và kí hiệu là $d=(P) \cap(Q)$.
+		\end{itemize}
+	\end{nx}
+	\item Trên mỗi mặt phẳng các kết quả đã biết trong hình học phẳng đều đúng.
+\end{listEX}
+\subsubsection{Cách xác định một mặt phẳng}
+\begin{listEX}[1]
+	\item Mặt phẳng được hoàn toàn xác định khi biết nó đi qua ba điểm không thẳng hàng.
+	\item Mặt phẳng được hoàn toàn xác định khi biết nó đi qua một điểm và chứa một đường thẳng không đi qua điểm đó.
+	\item Mặt phẳng hoàn toàn xác định khi biết nó chứa hai đường thẳng cắt nhau.
+	\begin{note}
+		\begin{itemize}
+			\item Mặt phẳng được xác định bởi điểm $A$ và đường thẳng $d$ không chứa $A$ được kí hiệu là mp$(A, d)$. 
+			\item Mặt phẳng được xác định bởi hai đường thẳng cắt nhau $a$ và $b$ được kí hiệu là mp$(a, b)$.
+		\end{itemize}
+	\end{note}
+\end{listEX}
+
+\subsubsection{Hình chóp và hình tứ diện}
+	\begin{itemize}
+		\item Cho đa giác $A_1A_2A_3\ldots A_n$ nằm trong mặt phẳng $(\alpha)$ và điểm $S \notin (\alpha)$. Lần lượt nối điểm $S$ với các đỉnh $A_1$, $A_2$, $A_3$, $\ldots$, $A_n$ ta được $n$ tam giác $SA_1A_2$, $SA_2A_3$, $\ldots$, $SA_{n-1}A_n$. Hình gồm đa giác $A_1A_2A_3\ldots A_n$ và $n$ tam giác $SA_1A_2$, $SA_2A_3$, $\ldots$, $SA_{n-1}A_n$ được gọi là hình chóp, kí hiệu hình chóp này là $S.A_1A_2A_3\ldots A_n$. Khi đó ta gọi\\
+		\immini{\begin{itemize}
+				\item điểm $S$ là đỉnh của hình chóp.
+				\item Đa giác $A_1A_2A_3\ldots A_n$ là mặt đáy của hình chóp.
+				\item Các tam giác $SA_1A_2$, $SA_2A_3$, $\ldots$, $SA_{n-1}A_n$ gọi là các mặt bên.
+				\item Các cạnh $SA_1$, $SA_2$, $SA_3$, $\ldots$, $SA_n$ được gọi là các cạnh bên. 
+		\end{itemize}}{\vspace*{-8mm}
+			\begin{tikzpicture}[scale = 0.5, font=\footnotesize, line join = round, line cap = round,>=stealth]
+				\def\a{5}
+				\def\g{50}
+				\def\b{4}
+				\def\c{2}
+				\def\d{4}
+				\path (0,0) coordinate (A1) --++(\a,0) coordinate (A3)
+				(A1)--++(-\g:\c) coordinate (A2)
+				(A1)--++(\g+10:\b) coordinate (S);
+				\draw(A1)--(A2)--(A3)--(S)--cycle (S)--(A2);
+				\draw[dashed,mauchuong] (A1)--(A3);
+				\foreach \x in {S,A1,A2,A3} \fill[black] (\x) circle (1pt);
+				\draw[mauchuong] (S) node[above]{$S$}
+				(A1) node[left]{$A_1$} (A2) node[below]{$A_2$} (A3) node[right]{$A_3$};
+			\end{tikzpicture}
+		}
+		\item Ta gọi hình chóp có đáy là tam giác, tứ giác, ngũ giác, $\ldots$, lần lượt là hình chóp đáy tam giác, hình chóp đáy tứ giác, hình chóp đáy ngũ giác, $\ldots$\\
+		\begin{center}
+			\begin{tikzpicture}[scale = 0.4, font=\footnotesize, line join = round, line cap = round,>=stealth]
+				\def\a{5}
+				\def\g{70}
+				\def\b{4.5}
+				\def\c{2}
+				\def\d{4}
+				\path (0,0) coordinate (A) --++(\a,0) coordinate (D)
+				(A)--++(-\g:\c) coordinate (B)
+				(A)--++(\g-10:\b) coordinate (S)
+				(B)--++(-10:\c) coordinate (C)
+				($(A)!0.5!(D)$) --++(0,-3) coordinate (x);
+				\draw[mauchuong](S)--(A)--(B)--(C)--(D)--cycle (C)--(S)--(B);
+				\draw[dashed,mauchuong] (A)--(D);
+				\foreach \x/\g in {A/180,B/-90,C/-90,D/0,S/90} \fill[black] (\x) circle (1pt) ($(\x)+(\g:5mm)$) node{$\x$};
+				%	\draw(x) node[below] {\text{Hình chóp tứ giác}};
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale = 0.4, font=\footnotesize, line join = round, line cap = round,>=stealth]
+				\def\a{4.5}
+				\def\g{125}
+				\def\c{2.5}
+				\path (0,0) coordinate (A) --++(\a,0) coordinate (D)
+				(A)--++(-\g:\c) coordinate (B)
+				(B)--++(\a,0) coordinate (C)
+				($(B)!0.5!(C)$) --++(0,-1) coordinate (x)
+				(A)--++(80:\a-1) coordinate (S);
+				\draw[mauchuong] (S)--(B)--(C)--(D)--cycle (C)--(S);
+				\draw[dashed,mauchuong](S)--(A)--(D) (A)--(B);
+				\foreach \x/\g in {A/180,B/-90,C/-90,D/0,S/90} \fill[black] (\x) circle (1pt) ($(\x)+(\g:5mm)$) node{$\x$};
+				%	\draw(x) node[below] {\text{Hình chóp tứ giác có đáy là hình bình hành}};
+			\end{tikzpicture}
+		\end{center}
+		\item Cho bốn điểm $A$, $B$, $C$, $D$ không đồng phẳng. Hình gồm $4$ tam giác $ABC$, $ACD$, $ABD$ và $BCD$ gọi là hình tứ diện (hay ngắn gọn là tứ diện) và kí hiệu là $ABCD$. Các điểm $A$, $B$, $C$, $D$ là bốn đỉnh của tứ diện.\\
+		\immini{\begin{itemize}
+				\item Các đoạn thẳng $AB$, $BC$, $CD$, $DA$, $CA$, $BD$ gọi là các cạnh của tứ diện.
+				\item Hai cạnh không đi qua một đỉnh gọi là hai cạnh đối của tứ diện.
+				\item Các tam giác $ABC$, $ACD$, $ABD$ và $BCD$ là các mặt của tứ diện.
+				
+		\end{itemize}}
+		{
+			\begin{tikzpicture}[scale = 0.5, font=\footnotesize, line join = round, line cap = round,>=stealth]
+				\def\a{5}
+				\def\g{30}
+				\def\b{4.5}
+				\def\c{3.5}
+				\def\d{4}
+				\path (0,0) coordinate (B) --++(\a,0) coordinate (D)
+				(B)--++(-\g:\c) coordinate (C)
+				(B)--++(\g+20:\b) coordinate (A)
+				($(B)!0.5!(D)$) --++(0,-2.5) coordinate (x);
+				\draw[mauchuong](B)--(A)--(D)--(C)--cycle (A)--(C);
+				\draw[dashed,mauchuong] (B)--(D);
+				\foreach \x/\g in {A/90,B/180,C/-90,D/0} \fill[black] (\x) circle (1pt) ($(\x)+(\g:3mm)$) node{$\x$};
+				%\draw(x) node {\text{Hình chóp tam giác tứ diện}};
+			\end{tikzpicture}
+		}
+	\end{itemize}
+	\begin{itemize}
+		\item[]
+		\begin{itemize}
+			\item Trong hình tứ diện, hai cạnh không có đỉnh chung được gọi là hai cạnh đối diện, đỉnh không nằm trên một mặt được gọi là đỉnh đối diện với mặt đó.
+			\item Hình tứ diện có bốn mặt là các tam giác đều gọi là hình tứ diện đều.
+		\end{itemize}
+	\end{itemize}
+\begin{note}
+	\begin{itemize}
+		\item Để xác định giao điểm của đường thẳng và mặt phẳng ta cần tìm giao điểm của đường thẳng đó với một đường thẳng nằm trong mặt phẳng đã cho.
+	\end{itemize}
+\end{note}
+	
+	
+\end{tomtat}

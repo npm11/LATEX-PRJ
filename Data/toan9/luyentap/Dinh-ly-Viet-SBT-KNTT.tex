@@ -1,0 +1,313 @@
+
+\begin{name}
+	{LUYỆN TÂP}
+	{ĐỊNH LÝ VIÉT VÀ ỨNG DỤNG}
+	{TOÁN 9 - KẾT NỐI TRI THỨC}
+	{\namhoc}
+\end{name}
+
+
+\subsection{KIẾN THỨC CẦN NHỚ}
+\begin{enumerate}[1.]
+	\item Định lý Viète: Nếu $x_{1}, x_{2}$ là hai nghiệm của phương trình bậc hai
+	\[
+	ax^{2} + bx + c = 0 \tag{1}
+	\]
+	thì
+	\[
+	\heva{
+		&x_{1} + x_{2} = -\dfrac{b}{a} \\
+		&x_{1} x_{2} = \dfrac{c}{a}.}
+	\]
+	\item Cách nhẩm nghiệm của phương trình bậc hai $\left(1 \right) $:
+	\begin{itemize}
+		\item Nếu $a + b + c = 0$, thì phương trình có một nghiệm là $x_{1} = 1$ và nghiệm còn lại là $x_{2} = \dfrac{c}{a}$.
+		\item Nếu $a - b + c = 0$, thì phương trình có một nghiệm là $x_{1} = -1$ và nghiệm còn lại là $x_{2} = -\dfrac{c}{a}$.
+	\end{itemize}
+	\item Nếu hai số có tổng là $S$ và tích là $P$, thì hai số đó là nghiệm của phương trình bậc hai
+	\[
+	x^{2} - Sx + P = 0.
+	\]
+	Điều kiện để phương trình bậc hai này có nghiệm là $S^{2} - 4P \geq 0$.
+\end{enumerate}
+
+\subsection{ KỸ NĂNG GIẢI TOÁN}
+
+Những dạng toán cơ bản thường gặp:
+\begin{itemize}
+	\item Vận dụng định lý Viète để tính giá trị của một biểu thức đối xứng chứa hai nghiệm của phương trình bậc hai.
+	\item Vận dụng định lý Viète để nhẩm nghiệm của phương trình bậc hai.
+	\item Vận dụng định lý Viète để tìm hai số khi biết tổng và tích của chúng.
+	\item Vận dụng định lý Viète để phân tích đa thức bậc hai thành nhân tử.
+\end{itemize}
+\begin{vd}
+	[Tính giá trị biểu thức đối xứng chứa hai nghiệm của phương trình bậc hai]
+	Gọi $x_{1}, x_{2}$ là hai nghiệm của phương trình $x^{2} - 13x + 11 = 0$.
+	Không giải phương trình, hãy tính:
+	\begin{multicols}{4}
+		\begin{enumerate}
+			\item $x_{1}^{2} + x_{2}^{2}$;
+			\item $x_{1}^{3} + x_{2}^{3}$;
+			\item $\dfrac{1}{x_{1}} + \dfrac{1}{x_{2}}$;
+			\item $\left| x_{1} - x_{2} \right|$.
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Ta có $\Delta = (-13)^{2} - 4 \cdot 11 = 125 > 0$ nên phương trình đã cho có hai nghiệm phân biệt. Theo định lý Viète, ta có $x_{1} + x_{2} = 13$; $x_{1} x_{2} = 11$. Do đó:
+		\begin{enumerate}
+			\item $x_{1}^{2} + x_{2}^{2} = \left(x_{1} + x_{2}\right)^{2} - 2x_{1}x_{2} = 13^{2} - 2 \cdot 11 = 147$.
+			\item $x_{1}^{3} + x_{2}^{3} = \left(x_{1} + x_{2}\right) \left( x_{1}^{2} - x_{1}x_{2} + x_{2}^{2} \right) = \left(x_{1} + x_{2}\right) \left[ \left(x_{1} + x_{2}\right)^{2} - 3x_{1}x_{2} \right] = 13 \cdot \left( 13^{2} - 3 \cdot 11 \right) = 1768$.
+			\item $\dfrac{1}{x_{1}} + \dfrac{1}{x_{2}} = \dfrac{x_{1} + x_{2}}{x_{1} x_{2}} = \dfrac{13}{11}$.
+			\item $\left| x_{1} - x_{2} \right| = \sqrt{\left( x_{1} - x_{2} \right)^{2}} = \sqrt{x_{1}^{2} - 2x_{1}x_{2} + x_{2}^{2}} = \sqrt{\left( x_{1} + x_{2} \right)^{2} - 4x_{1}x_{2}} = \sqrt{13^{2} - 4 \cdot 11} = 5\sqrt{5}$.
+		\end{enumerate}
+	}
+\end{vd}
+\begin{vd}[Tìm hai số khi biết tổng và tích của chúng]
+	Giả sử $u$ và $v$ là hai số thỏa mãn $u + v = 6$, $uv = m + 2$.
+	\begin{enumerate}
+		\item Tìm hai số $u$ và $v$ khi $m = -18$.
+		\item Tìm điều kiện của $m$ để có hai số $u$ và $v$ thỏa mãn điều kiện đề bài.
+	\end{enumerate}
+	\loigiai{
+		Ta có $u$ và $v$ là nghiệm của phương trình bậc hai:
+		\[x^{2} - 6x + \left( m + 2\right)  = 0. \tag{1}\]
+		\begin{enumerate}
+			\item Khi $m = -18$, phương trình $\left(1 \right)$  trở thành:
+			\[
+			x^{2} - 6x - 16 = 0.
+			\]
+			Ta có $\Delta' = \left( -3\right) ^{2} - 1 \cdot \left( -16\right)  = 25$; $\sqrt{\Delta'} = 5$. \\
+			Phương trình có hai nghiệm $x_{1} = 3 - 5 = -2$; $x_{2} = 3 + 5 = 8$. \\
+			Vậy có hai cặp số $(u, v)$ thỏa mãn là $\left( -2, 8\right) $ và $\left( 8, -2\right) $.
+			\item Điều kiện để có hai số $u$ và $v$ thỏa mãn điều kiện đề bài là phương trình bậc hai $\left(1 \right)$ có nghiệm, tức là
+			\[
+			\Delta' = \left( -3\right) ^{2} - \left( m + 2\right)  = 7 - m \geq 0,
+			\text{tức là}\, m \leq 7.\]
+		\end{enumerate}
+	}
+\end{vd} 
+\subsection{BÀI TẬP}
+%%%%%%%Bài 1%%%%%
+\begin{bt}
+	Tính nhẩm nghiệm của các phương trình sau:
+	\begin{enumerate}
+		\item $\sqrt{3} x^{2}-\left( \sqrt{3}+1\right)  x+1=0$;
+		\item  $3 x^{2}+(\sqrt{5}-1) x-4+\sqrt{5}=0$;
+		\item  $2 x^{2}-3 \sqrt{5} x+5=0$, biết rằng phương trình có một nghiệm là $x=\sqrt{5}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có: $a + b + c = \sqrt{3} + (-\sqrt{3} - 1) + 1 = 0$ nên phương trình có hai nghiệm là:
+			\[
+			x_{1} = 1 \text{ và } x_{2} = \dfrac{c}{a} = \dfrac{1}{\sqrt{3}}.
+			\]
+			
+			\item Ta có: $a - b + c = 3 - (\sqrt{5} - 1) + (-4) + \sqrt{5} = 0$ nên phương trình có hai nghiệm là:
+			\[
+			x_{1} = -1 \text{ và } x_{2} = -\dfrac{c}{a} = \dfrac{4 - \sqrt{5}}{3}.
+			\]
+			
+			\item Giả sử $x_{1} = \sqrt{5}$ là một nghiệm của phương trình. Gọi $x_{2}$ là nghiệm còn lại của phương trình. Theo định lí Viète, ta có: 
+			\[
+			x_{1} x_{2} = \dfrac{5}{2} \quad \text{nên suy ra} \quad x_{2} = \dfrac{\sqrt{5}}{2}.
+			\]
+			Vậy phương trình có hai nghiệm là $x_{1} = \sqrt{5}$ và $x_{2} = \dfrac{\sqrt{5}}{2}$.
+		\end{enumerate}
+		
+	}
+\end{bt}
+%%%%%%%%%%%Bài 2%%%%%%%%%
+\begin{bt}
+	Tìm hai số $u$ và $v$, biết:
+	\begin{enumerate}
+		\item $u + v = 17, u v = 72$;
+		\item $u^{2} + v^{2} = 73, u v = 24$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $u + v = 17$, $u v = 72$.\\
+			Ta được hai cặp số $(u ; v)$ cần tìm là $(9 ; 8)$ và $(8 ; 9)$.
+			\item $u^{2} + v^{2} = 73$, $u v = 24$.
+			Từ phương trình $u^{2} + v^{2} = 73$, ta suy ra $(u + v)^{2} - 2 u v = 73$.\\
+			Do đó $(u + v)^{2} = 73 + 2 \cdot 24 = 121 = 11^{2}$.\\
+			Từ đây, ta được $u + v = 11$ hoặc $u + v = -11$.\\
+			Trường hợp 1: $u + v = 11$.\\
+			Suy ra $u = 11 - v$. Ta thay vào phương trình $u v = 24$ để quy về giải phương trình ẩn $v$:
+			\[
+			(11 - v) v = 24 \quad \text{hay} \quad v^{2} - 11 v + 24 = 0.
+			\]
+			Phương trình này có nghiệm là $v = 3$ hoặc $v = 8$, từ đó suy ra $u = 8$ hoặc $u = 3$.\\
+			Trường hợp 2: $u + v = -11$.\\
+			Suy ra $u = -11 - v$. Ta thay vào phương trình $u v = 24$ để quy về giải phương trình ẩn $v$:
+			\[
+			(-11 - v) v = 24 \quad \text{hay} \quad v^{2} + 11 v + 24 = 0.
+			\]
+			Phương trình này có nghiệm là $v = -3$ hoặc $v = -8$, từ đó suy ra $u = -8$ hoặc $u = -3$.\\
+			Vậy kết hợp hai trường hợp trên, ta được các cặp $(u, v)$ thoả mãn đề bài là:
+			\[
+			(u ; v) \in \{(8 ; 3), (3 ; 8), (-8 ; -3), (-3 ; -8)\}.
+			\]
+		\end{enumerate}
+	}
+\end{bt}
+%%%%%%%%%Bài 3%%%%%%%%%%%%
+\begin{bt}
+	Dùng định lý Viète, tính nhẩm nghiệm của các phương trình sau:
+	\begin{enumerate}
+		\item $x^{2} - 8x + 15 = 0$;
+		\item $x^{2} + 5x + 6 = 0$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Gọi $x_{1}, x_{2}$ là hai nghiệm của phương trình đã cho. Theo định lí Viète, ta có:
+			\[
+			x_{1} + x_{2} = 8, \quad x_{1} x_{2} = 15.
+			\]
+			Khi đó $\left(x_{1}, x_{2}\right) \in \{(3 ; 5), (5 ; 3)\}$.\\
+			Vậy hai nghiệm của phương trình đã cho là $x = 3$ và $x = 5$.
+			\item Gọi $x_{1}, x_{2}$ là hai nghiệm của phương trình đã cho. Theo định lí Viète, ta có:
+			\[
+			x_{1} + x_{2} = -5, \quad x_{1} x_{2} = 6.
+			\]
+			Khi đó $\left(x_{1}, x_{2}\right) \in \{(-2 ; -3), (-3 ; -2)\}$.\\
+			Vậy hai nghiệm của phương trình đã cho là $x = -2$ và $x = -3$.
+		\end{enumerate}
+	}
+\end{bt}
+%%%%%%Bài 4 %%%%%%%
+\begin{bt}
+	Cho phương trình bậc hai (ẩn $x$ ): $x^{2} - 4x + m - 2 = 0$.
+	\begin{enumerate}
+		\item Tìm điều kiện của $m$ để phương trình có nghiệm.
+		\item Với các giá trị $m$ tìm được ở câu a, gọi $x_{1}$ và $x_{2}$ là hai nghiệm của phương trình. Hãy tính giá trị của các biểu thức sau theo $m$ :
+		\[A = x_{1}^{2} + x_{2}^{2}; \quad B = x_{1}^{3} + x_{2}^{3}\]
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Phương trình đã cho có nghiệm khi $\Delta = 16 - 4(m - 2) = 24 - 4m \geq 0$.\\
+			Từ đây suy ra $m \leq 6$.\\
+			Vậy với $m \leq 6$, phương trình đã cho có nghiệm.
+			\item Theo định lí Viète, ta có: $x_{1} + x_{2} = 4$, $x_{1} x_{2} = m - 2$.\\
+			Do đó:
+			\[
+			A = x_{1}^{2} + x_{2}^{2} = (x_{1} + x_{2})^{2} - 2 x_{1} x_{2} = 4^{2} - 2(m - 2) = 20 - 2m.
+			\]
+			\[
+			B = x_{1}^{3} + x_{2}^{3} = (x_{1} + x_{2})^{3} - 3 x_{1} x_{2}(x_{1} + x_{2}) = 4^{3} - 3 \cdot 4 \cdot (m - 2) = 88 - 12m.
+			\]
+		\end{enumerate}
+	}
+\end{bt}
+%%%%%%%Bài 5 %%%%%%%%%
+\begin{bt}
+	Giả sử phương trình bậc hai $ax^{2} + bx + c = 0$ ($a \neq 0$) có hai nghiệm là $x_{1}$, $x_{2}$ đều khác 0. Hãy lập phương trình bậc hai có hai nghiệm là $\dfrac{1}{x_{1}}$ và $\dfrac{1}{x_{2}}$.
+	\loigiai{
+		\begin{enumerate}
+			\item \textbf{Cách 1:} Ta có:
+			\[
+			\dfrac{1}{x_{1}} + \dfrac{1}{x_{2}} = \dfrac{x_{1} + x_{2}}{x_{1} x_{2}} = \dfrac{-\dfrac{b}{a}}{\dfrac{c}{a}} = -\dfrac{b}{c}, \quad \dfrac{1}{x_{1}} \cdot \dfrac{1}{x_{2}} = \dfrac{1}{x_{1} x_{2}} = \dfrac{1}{\dfrac{c}{a}} = \dfrac{a}{c}.
+			\]
+			Vậy $\dfrac{1}{x_{1}}$ và $\dfrac{1}{x_{2}}$ là hai nghiệm của phương trình bậc hai:
+			\[
+			y^{2} + \dfrac{b}{c} y + \dfrac{a}{c} = 0 \quad \text{hay} \quad c y^{2} + b y + a = 0.
+			\]
+			\item \textbf{Cách 2:} Đặt $y = \dfrac{1}{x}$ và thay $x = \dfrac{1}{y}$ vào phương trình bậc hai đã cho, ta được:
+			\[
+			a\left(\dfrac{1}{y}\right)^{2} + b\left(\dfrac{1}{y}\right) + c = 0 \quad \text{hay} \quad c y^{2} + b y + a = 0.
+			\]
+			Vậy phương trình bậc hai cần tìm là $c y^{2} + b y + a = 0 \quad (c \neq 0)$.
+		\end{enumerate}
+	}
+\end{bt}
+%%%%%%Bài 6%%%%%%%%%%
+\begin{bt}
+	Chứng tỏ rằng nếu phương trình bậc hai $ax^{2} + bx + c = 0$ có hai nghiệm là $x_{1}$, $x_{2}$ thì đa thức $ax^{2} + bx + c$ có thể phân tích được thành nhân tử như sau:
+	\[ax^{2} + bx + c = a\left( x - x_{1})(x - x_{2}\right).\]
+	Áp dụng: Hãy phân tích các đa thức sau thành nhân tử:
+	\begin{enumerate}
+		\item $2x^{2} - 9x + 7$; 
+		\item $4x^{2} + (\sqrt{2} - 3)x - 7 + \sqrt{2}$.
+	\end{enumerate}
+	\loigiai{
+		Sử dụng định lí Viète, ta có:
+		\[
+		\begin{aligned}
+			a\left(x - x_{1}\right)\left(x - x_{2}\right)
+			& = a\left[x^{2} - x\left(x_{1} + x_{2}\right) + x_{1} x_{2}\right] \\
+			&= a\left[x^{2} - \left(-\dfrac{b}{a}\right) x + \dfrac{c}{a}\right] \\
+			& = a x^{2} + b x + c
+		\end{aligned}
+		\]
+		Điều phải chứng minh.
+		\begin{enumerate}
+			\item  Vì $a + b + c = 2 + (-9) + 7 = 0$ nên phương trình $2 x^{2} - 9 x + 7 = 0$ có hai nghiệm là $x_{1} = 1, x_{2} = \dfrac{c}{a} = \dfrac{7}{2}$. Do đó:
+			\[2x^{2} - 9 x + 7 = 2(x - 1)\left(x - \dfrac{7}{2}\right)\]
+			\item Vì $a - b + c = 4 - (\sqrt{2} - 3) + (-7 + \sqrt{2}) = 0$ nên phương trình $4 x^{2} + (\sqrt{2} - 3) x - 7 + \sqrt{2} = 0$ có hai nghiệm là $x_{1} = -1, x_{2} = -\dfrac{c}{a} = \dfrac{7 - \sqrt{2}}{4}$. Do đó:
+			\[
+			4 x^{2} + (\sqrt{2} - 3) x - 7 + \sqrt{2} = 4(x + 1)\left(x + \dfrac{\sqrt{2} - 7}{4}\right)
+			\]
+		\end{enumerate}
+		
+	}
+\end{bt}
+%%%%%%Bài 7%%%%%%%%%%
+\begin{bt}
+	Tìm $m$ để phương trình $x^{2} + 4x + m = 0$ có hai nghiệm $x_{1}$, $x_{2}$ thoả mãn $x_{1}^{2} + x_{2}^{2} = 10$.
+	\loigiai{
+		Phương trình $x^{2} + 4 x + m = 0$ có nghiệm khi $\Delta^{\prime} = 4 - m \geq 0$. Suy ra $m \leq 4$. \\
+		Khi đó, gọi hai nghiệm của phương trình này là $x_{1}, x_{2}$. \\
+		Theo định lí Viète, ta có: $x_{1} + x_{2} = -4$ và $x_{1} x_{2} = m$.\\
+		Theo đề bài, ta có:
+		\[
+		\begin{aligned}
+			& x_{1}^{2} + x_{2}^{2} = 10 \\
+			& \left(x_{1} + x_{2}\right)^{2} - 2 x_{1} x_{2} = 10
+		\end{aligned}
+		\]
+		Thay $x_{1} + x_{2} = -4$ và $x_{1} x_{2} = m$, ta được: $16 - 2 m = 10$. Suy ra $m = 3$ (thoả mãn điều kiện có nghiệm $m \leq 4$).\\
+		Vậy với $m = 3$, phương trình đã cho có hai nghiệm $x_{1}, x_{2}$ thoả mãn yêu cầu của đề bài.
+	}
+\end{bt}
+%%%%%%Bài 8%%%%%
+\begin{bt}
+	Bác Long có $48$ mét lưới thép. Bác muốn dùng để rào xung quanh một mảnh đất trống (đủ rộng) thành một mảnh vườn hình chữ nhật để trồng rau.
+	\begin{enumerate}
+		\item Biết diện tích của mảnh vườn là $108$ m$^{2}$, hãy tính chiều dài và chiều rộng của mảnh vườn.
+		\item Hỏi diện tích lớn nhất của mảnh vườn mà bác Long có thể rào được là bao nhiêu mét vuông?
+	\end{enumerate}
+	\loigiai{
+		Gọi chiều rộng và chiều dài của mảnh vườn lần lượt là $x$ m và $y$ m. Điều kiện: $0 < x < y$.
+		\begin{enumerate}
+			\item Theo đề bài, diện tích của mảnh vườn là $108$ m$^{2}$ nên ta có:
+			\[x y = 108.\]
+			Theo đề bài, bác Long dùng $48$ mét lưới thép để rào quanh mảnh vườn nên tổng chiều dài và chiều rộng là $2(x+y) = 48$ hay $x + y = 24$.
+			Do đó, $x$ và $y$ là hai nghiệm của phương trình bậc hai:
+			\[X^{2} - 24 X + 108 = 0.\]
+			Ta có:
+			\[\Delta^{\prime} = (-12)^{2} - 108 = 36, \quad \sqrt{\Delta^{\prime}} = 6.\]
+			Áp dụng công thức nghiệm, ta được:
+			\[
+			X_{1} = \dfrac{12 + 6}{1} = 18\ (\text{thoả mãn}), \quad X_{2} = \dfrac{12 - 6}{1} = 6\ (\text{thoả mãn}).
+			\]
+			Từ đó ta được $x = 6$ m và $y = 18$ m. Vậy chiều dài và chiều rộng của mảnh vườn là $18$ m và $6$ m.
+			
+			\item Gọi $S \left(\mathrm{m}^{2}\right)$  là diện tích của mảnh vườn hình chữ nhật mà bác Long có thể rào được. Ta có:
+			\[
+			x + y = 24 \quad \text{và} \quad xy = S.
+			\]
+			Do đó, $x$ và $y$ là hai nghiệm của phương trình bậc hai:
+			\[
+			X^{2} - 24 X + S = 0.
+			\]
+			Phương trình này có nghiệm khi 
+			\[
+			\Delta^{\prime} = (-12)^{2} - S = 144 - S \geq 0, \quad \text{suy ra} \quad S \leq 144.
+			\]
+			Khi $S = 144$, thì phương trình trên có nghiệm kép $X_{1} = X_{2} = 12$.\\
+			Do đó $x = y = 12$.\\
+			Vậy diện tích lớn nhất của mảnh vườn mà bác Long có thể rào là $144$ m$^{2}$ (khi đó mảnh vườn là hình vuông có cạnh $12$ m).
+		\end{enumerate}
+	}
+\end{bt}
+
+

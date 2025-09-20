@@ -1,0 +1,745 @@
+\chapter{Một số vấn đề cơ bản liên quan đến tích phân}
+Trong chương này, chúng tôi sẽ trình bày một số định nghĩa, ví dụ, các tính chất cơ bản quan trọng và những kiến thức liên quan khác để làm nền tảng cho việc nghiên cứu các vấn đề trong chương 4. Để hiểu được một cách thấu đáo về định nghĩa tích phân, trước hết chúng tôi đưa ra bài toán về diện tích và bài toán  về quãng đường. Đối với một số tính chất cơ bản của tích phân, ngoài việc trình bày các tính chất cơ bản như nhiều tài liệu khác thường đề cập thì chúng tôi đặc biệt lưu ý đến định lý cơ bản của giải tích. Nhằm đưa ra các ứng dụng của tích phân trong thực tiễn, chúng tôi cần phải nhắc lại một số công thức  tính diện tích, thể tích và độ dài cung. Các kiến thức liên quan đến vật lí được đưa ra ở chương này là công, lực, áp suất thủy tĩnh và trọng tâm của vật; liên quan đến sinh học là định luật Poiseuille và hiệu suất của tim; liên quan đến kinh tế là hàm chi phí cận biên, hàm doanh thu cận biên, hàm cầu và thặng dư tiêu dùng, hàm cung và thặng dư sản xuất.
+\section{Định nghĩa tích phân và ví dụ}
+\subsection{Bài toán về diện tích}
+Đã từ rất lâu, con người có thể dễ dàng tính được diện tích của những hình mà đường biên của nó là những đoạn thẳng. Chẳng hạn diện tích hình chữ nhật được định nghĩa là tích chiều dài và chiều rộng, diện tích tam giác là nửa tích cạnh đáy và chiều cao. Diện tích của đa giác có thể được tính bằng cách cộng tất cả diện tích của các tam giác tạo nên nó (xem hình vẽ)
+
+\centerline{
+\begin{tikzpicture}
+\draw[fill=yellow!30] (-3,0)--(-6,0) node[pos=.5,below]{$l$}--(-6,2)node[pos=.5,left]{$w$}--(-3,2)--cycle;
+\draw[fill=yellow!30] (-2,0)--(0,2)--(1,0)--cycle node[pos=.5,below]{$b$};
+\draw[dashed] (0,0)--(0,2) node[pos=.5,left]{$h$};
+\draw[fill=yellow!30] (4,-.5)--(2,.5)--(2.25,2)--(4,2.5)--(5.5,2)--(6,.5)--cycle;
+\draw (2.25,2)--(4,-.5)--(4,2.5) (5.5,2)--(4,-.5)
+(0,-1.25) node{$A=\frac{1}{2}bh$}
+(-4.5,-1.25) node{$A=lw$}
+(2.5,.7) node{$A_{1}$}
+(3.25,1.5) node{$A_{2}$}
+(4.75,1.75) node{$A_{3}$}
+(5.25,.75) node{$A_{4}$}
+(4,-1.25) node{$A=A_{1}+A_{2}+A_{3}+A_{4}$}
+;
+\end{tikzpicture}
+
+}
+
+Tuy nhiên, thật không dễ dàng  khi chúng ta phải tính diện tích một cách chính xác của miền phẳng giới hạn  bới các đoạn cong.
+
+Chúng ta hãy bắt đầu  với bài toán đơn giản là tìm diện tích $A$ của một miền $S$ nằm bên dưới đường cong liên tục $y=f(x)$, nằm bên trên trục hoành và được giới hạn hai phía  bởi hai đường thẳng $x=a$ và $x=b$ (xem hình)
+
+Để dễ hình dung hơn, chúng ta chọn hàm số $f(x)=x^{2}$; $a=0$ và $b=1$, khi đó ta cần tính diện tích $A$ của miền $S$ được minh họa tại hình vẽ. Về mặt trực giác, vì miền $S$ nằm trọn trong một nửa hình vuông có cạnh bằng $1$ nên chúng ta sẽ thấy $0<A<0,5$. Tuy nhiên, mục đích của chúng ta là phải tìm chính xác hơn diện tích của miền $S$ này.
+
+\centerline{
+\begin{tikzpicture}
+\draw[fill=blue!30] 
+(1.5,0) node[below]{$a$}--(1.5,3)node[pos=.5,left]{\footnotesize $x=a$}
+..controls +(-70:3) and +(120:3) ..(4.5,1.5) 
+--(4.5,0) node[pos=.5,right]{\footnotesize $x=b$} node[below]{$b$}
+(4.5,2.5)node[above left]{$y=f(x)$}
+(0,0) node[below left]{$O$}
+(3,1) node{$S$}
+(2.75,-1)node{$S=\{(x;y)|a\leq x\leq b,0\leq y\leq f(x)\}$}
+;
+\draw[->] (-.5,0)--(6,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,4) node[left]{$y$};
+\path (current bounding box.south) node[below]{};
+\end{tikzpicture}
+\hfill\begin{tikzpicture}[x=4cm,y=4cm]
+\fill[blue!30,smooth] (0,0) plot[domain=0:1](\x,{(\x)^2})--(1,0);
+\draw[smooth] plot[domain=-.25:1.1](\x,{(\x)^2}) (1,1)--(1,0) node[below]{$1$};
+\path (0,0) node[below left]{$O$} (.75,.25) node{$S$} (.5,.6) node{$y=x^{2}$};
+\fill (1,1) circle (2pt) node[right]{$(1;1)$};
+\draw[->] (-.25,0)--(1.25,0) node[below]{$x$};
+\draw[->] (0,-.25)--(0,1.25) node[left]{$y$};
+\path (current bounding box.south) node[below]{};
+\end{tikzpicture}
+}
+
+Trong các phần tiếp theo, khi nói đến hình chữ nhật thì chúng tôi quy ước chiều rộng là chiều nằm trên trục $Ox$, chiều còn lại được gọi là chiều dài.
+
+\centerline{
+\begin{tikzpicture}[x=4cm,y=4cm]
+\def\f(#1){(#1)^2}
+\fill[blue!30,smooth] (0,0) plot[domain=0:1](\x,{(\x)^2})--(1,0);
+\draw[smooth] plot[domain=-.25:1.1](\x,{(\x)^2}) (1,1)--(1,0) node[below]{$1$};
+\path (0,0) node[below left]{$O$}  (.5,.6) node{$y=x^{2}$};
+\fill (1,1) circle (2pt) node[right]{$(1;1)$};
+\draw[->] (-.25,0)--(1.25,0) node[below]{$x$};
+\draw[->] (0,-.25)--(0,1.25) node[left]{$y$};
+\draw (.25,0)node[below]{$\frac{1}{4}$}--++(0,{\f(.25)}) (.5,0)node[below]{$\frac{1}{2}$}--++(0,{\f(.5)}) (.75,0)node[below]{$\frac{3}{4}$}--++(0,{\f(.75)});
+\path (.115,.15) node(s1){$S_{1}$} (.275,.3) node(s2){$S_{2}$} (.65,.25) node{$S_{3}$} (.85,.4) node{$S_{4}$};
+\draw[->] (s1) --(.2,.025);
+\draw[->] (s2)--(.4,.1);
+\path (current bounding box.south) node[below]{};
+\end{tikzpicture}
+\hfill
+\begin{tikzpicture}[x=4cm,y=4cm]
+\def\f(#1){(#1)^2}
+\fill[blue!30,smooth] (0,0) |-(.25,{\f(.25)})|-(.5,{\f(.5)})|-(.75,{\f(.75)})|-(1,{\f(1)})--(1,0);
+\draw 
+(0,{\f(.25)})--(.25,{\f(.25)}) 
+(.25,0)node[below]{$\frac{1}{4}$}|-(.5,{\f(.5)})
+(.5,0)node[below]{$\frac{1}{2}$}|-(.75,{\f(.75)}) 
+(.75,0)node[below]{$\frac{3}{4}$}|-(1,{\f(1)})
+;
+\draw[smooth] plot[domain=-.25:1.1](\x,{(\x)^2}) (1,1)--(1,0) node[below]{$1$};
+\path (0,0) node[below left]{$O$};
+\fill (1,1) circle (2pt) node[right]{$(1;1)$};
+\draw[->] (-.25,0)--(1.25,0) node[below]{$x$};
+\draw[->] (0,-.25)--(0,1.25) node[left]{$y$};
+\path (current bounding box.south) node[below]{};
+\end{tikzpicture}
+}
+
+Trước hết, ta phân chia $S$ thành bốn mảnh nhỏ $S_{1}$, $S_{2}$, $S_{3}$ và $S_{4}$ bằng cách vẽ các đường thẳng $x=\frac{1}{4}$, $x=\frac{1}{2}$, $x=\frac{3}{4}$ như hình vẽ.
+
+Chúng ta sẽ tính xấp xỉ mỗi mảnh bằng diện tích của hình chữ nhật có cùng chiều rộng và có chiều dài bằng cạnh bên phải của từng mảnh (xem hình vẽ).
+
+Do chiều dài của những hình chữ nhật này là giá trị của hàm số $f(x)=x^{2}$ tại các điểm đầu mút bên phải của các đoạn con $\left[0;\frac{1}{4}\right]$; $\left[\frac{1}{4};\frac{1}{2}\right]$; $\left[\frac{1}{2};\frac{3}{4}\right]$ và $\left[\frac{3}{4};1\right]$ nên các hình chữ nhật này có chiều rộng là $\frac{1}{4}$ và chiều dài lần lượt là $\left(\frac{1}{4}\right)^{2}$; $\left(\frac{1}{2}\right)^{2}$; $\left(\frac{3}{4}\right)^{2}$ và $1^{2}$. Đặt $R_{4}$ là tổng diện tích của các hình chữ nhật này thì ta được
+
+$R_{4}=\frac{1}{4}\cdot\left(\frac{1}{4}\right)^{2}+\frac{1}{4}\left(\frac{1}{2}\right)^{2}+\frac{1}{4}\cdot\left(\frac{3}{4}\right)^{2}+\frac{1}{4}\cdot 1^{2}=\frac{15}{32}= 0,46875$.
+\immini{
+Lúc này, diện tích $A$ của miền $S$ nhỏ hơn $R_{4}$, tức là $A<0,46875$.
+
+Bây giờ, thay vì dùng những hình chữ nhật như trong \xhinh{5} thì chúng ta có thể dùng những hình chữ nhật mà chiều dài của nó bằng giá trị của $f(x)$ tại đầu mút bên trái của các đoạn cong như trong \xhinh{6}.
+
+Khi đó tổng diện tích của những hình chữ nhật này là
+}{
+\begin{tikzpicture}[x=4cm,y=4cm]
+\def\f(#1){(#1)^2}
+\fill[blue!30,smooth] (.25,0)|-(.5,{\f(.25)})|-(.75,{\f(.5)})|-(1,{\f(.75)})--(1,0);
+\draw 
+(.25,0)node[below]{$\frac{1}{4}$}|-(.5,{\f(.25)}) 
+(.5,0)node[below]{$\frac{1}{2}$}|-(.75,{\f(.5)}) 
+(.75,0)node[below]{$\frac{3}{4}$}|-(1,{\f(.75)})
+;
+\draw[smooth] plot[domain=-.25:1.1](\x,{(\x)^2}) (1,1)--(1,0) node[below]{$1$};
+\path (0,0) node[below left]{$O$};
+\fill (1,1) circle (2pt) node[right]{$(1;1)$};
+\draw[->] (-.25,0)--(1.25,0) node[below]{$x$};
+\draw[->] (0,-.25)--(0,1.25) node[left]{$y$};
+\end{tikzpicture}
+
+}
+
+$L_{4}=\frac{1}{4}\cdot 0^{2}+\frac{1}{4}\cdot\left(\frac{1}{4}\right)^{2}+\frac{1}{4}\cdot\left(\frac{1}{2}\right)^{2}+\frac{1}{4}\cdot\left(\frac{3}{4}\right)^{2}=\frac{7}{32}=0,21875$.
+
+Vì diện tích $A$ của miền $S$ sẽ lớn hơn $L_{4}$ nên kết hợp với phân tích ở trên, ta được $0,21875<a<0,46875$.
+
+Mặc dù, chúng ta vẫn chưa biết được chính xác diện tích $A$ là bao nhiêu nhưng việc chuyển từ thông tin $0<A<0,5$ thành $0,21875<A<0,46875$ là một bước tiến quan trọng trong quá trình chính xác hóa diện tích $A$ của miền $S$ đã cho.
+
+Bây giờ, cũng bằng phương pháp như trên nhưng chúng ta chia miền $S$  thành nhiều miền hơn, chẳng hạn chia thành $8$ mảnh như hình vẽ
+
+\centerline{
+\begin{tikzpicture}[x=4cm,y=4cm]
+\def\f(#1){(#1)^2}
+\begin{scope}
+\foreach \i in {0,.125,...,.875}{
+\fill[blue!30] (\i,0) rectangle (\i+.125,{\f(\i)});
+\draw (\i,0)--(\i,{\f(\i)})--(\i+.125,{\f(\i)});
+}
+\draw[smooth] plot[domain=-.25:1.1](\x,{(\x)^2}) (1,1)--(1,0) node[below]{$1$};
+\path (0,0) node[below left]{$O$} (.125,0) node[below]{$\frac{1}{8}$} (1,0) node[below]{$1$};
+\fill (1,1) circle (2pt) node[right]{$(1;1)$};
+\draw[->] (-.25,0)--(1.25,0) node[below]{$x$};
+\draw[->] (0,-.25)--(0,1.25) node[left]{$y$};
+\end{scope}
+
+\begin{scope}[shift={(2,0)}]
+\foreach \i in {0,.125,...,.875}{
+\fill[blue!30] (\i,0) rectangle (\i+.125,{\f(\i+.125)});
+\draw (\i,0)--(\i,{\f(\i+.125)})--(\i+.125,{\f(\i+.125)});
+}
+\draw[smooth] plot[domain=-.25:1.1](\x,{(\x)^2}) (1,1)--(1,0) node[below]{$1$};
+\path (0,0) node[below left]{$O$} (.125,0) node[below]{$\frac{1}{8}$} (1,0) node[below]{$1$};
+\fill (1,1) circle (2pt) node[right]{$(1;1)$};
+\draw[->] (-.25,0)--(1.25,0) node[below]{$x$};
+\draw[->] (0,-.25)--(0,1.25) node[left]{$y$};
+\end{scope}
+\end{tikzpicture}
+
+}
+
+Bằng cách lập luận như trên, la được $L_{8}=0,2734375$ và $R_{8}=0,3984375$, tức là $0,2734375<A<0,3984375$.
+
+Nếu ta tiếp tục tăng số lượng các mảnh được chia lên $10$, $20$,\ldots thì ta có kết quả như bảng sau đây:
+
+\begin{tabular}{|c|c|c|}
+\hline
+$n$ & $L_{n}$ & $R_{n}$ \\
+\hline
+$10$ & $0,2850000$ & $0,3850000$ \\
+\hline
+$20$ & $0,3087500$ & $0,3587500$ \\
+\hline
+$30$ & $0,3168519$ & $0,3501852$ \\
+\hline
+$50$ & $0,3234000$ & $0,3434000$ \\
+\hline 
+$100$ & $0,3283500$ & $0,3383500$ \\
+\hline
+$1000$ & $0,3328335$ & $0,3338335$ \\
+\hline
+\end{tabular}
+
+Nhìn vào các giá trị trong bảng, chúng ta thấy dường như giá trị đúng của $A$ đang tiến dần tới $\frac{1}{3}$ khi $n$ tăng lên.
+\immini{
+Tổng quát các trường hợp nếu trên, ta sẽ chia đoạn $[0;1]$ thành $n$ đoạn con bằng nhau và chiều dài của mỗi hình chữ nhật là giá trị của hàm số tại điểm chia bên phải như \xhinh{8}. Như vậy mỗi hình chữ nhật có chiều rộng là $\frac{1}{n}$ và chiều dài lần lượt là $\left(\frac{1}{n}\right)^{2}$;  $\left(\frac{2}{n}\right)^{2}$;\ldots Khi đó
+
+$R_{n}=\frac{1}{n}\cdot\left(\frac{1}{n}\right)^{2}+\frac{1}{n}\cdot\left(\frac{2}{n}\right)^{2}+\ldots+\frac{1}{n}\left(\frac{n}{n}\right)^{2}$
+}{
+\begin{tikzpicture}[x=5cm,y=5cm]
+\def\f(#1){(#1)^2}
+\def\n{20}
+\foreach \i in {1,2,...,\n}{
+\pgfmathsetmacro\a{(\i-1)/\n}
+\pgfmathsetmacro\b{\i/\n}
+\fill[blue!30] (\a,0) rectangle (\b,{\f(\b)});
+\draw (\a,0)--(\a,{\f(\b)})--(\b,{\f(\b)});
+}
+\draw[smooth] plot[domain=-.25:1.1](\x,{(\x)^2}) (1,1)--(1,0) node[below]{$1$};
+\path (0,0) node[below left]{$O$} ({1/\n},0) node[below]{$\frac{1}{n}$} (1,0) node[below]{$1$};
+\fill (1,1) circle (2pt) node[right]{$(1;1)$};
+\draw[->] (-.25,0)--(1.25,0) node[below]{$x$};
+\draw[->] (0,-.25)--(0,1.25) node[left]{$y$};
+\end{tikzpicture}
+
+}
+$=\frac{1}{n^{3}}\cdot (1^{2}+2^{2}+\ldots+n^{2})=\frac{1}{n^{3}}\cdot\frac{n(n+1)(2n+1)}{6}=\frac{(n+1)(2n+1)}{6n^{2}}$.
+
+Vì $\lim\limits_{n\to \infty}R_{n}=\lim\limits_{n\to \infty}\frac{(n+1)(2n+1)}{6n^{2}}=\frac{1}{3}$ nên diện tích $A$ của miền $S$ sẽ là $\frac{1}{3}$.
+
+Bây giờ, ta trở lại trường hợp đối với hàm số $f(x)$ tổng quát ban đầu. Giả sử ta chia đoạn $[a;b]$ thành $n$ phần như hình vẽ, trong đó $x_{0}=a$, $x_{n}=b$
+
+\centerline{
+\begin{tikzpicture}[x=2cm]
+\def\f(#1){.75*((-1/3)*(#1)^3+2*(#1)^2-3*(#1))+3}
+\def\n{10}
+\fill[blue!40] (.25,0) --plot[domain=.25:4.25] (\x,{\f(\x)})--(4.25,0)--cycle;
+\foreach \i in {1,...,\n}{
+\pgfmathsetmacro\xa{.25+4*\i/\n}
+\draw (\xa,0)--(\xa,{\f(\xa)}); 
+}
+\draw (.25,0)--(.25,{\f(.25)});
+\draw[smooth] plot[domain=.25:4.25] (\x,{\f(\x)});
+\draw[->] (-.25,0)--(5,0)node[below]{$x$};
+\draw[->] (0,-.25)--(0,3.5)node[left]{$y$};
+\path (current bounding box.south) node[below]{};
+\end{tikzpicture}
+}
+
+Đặt chiều rộng của mỗi mảnh là $\Delta x$ thì ta có $\Delta x=\frac{b-a}{n}$. Nếu ta lấy chiều dài của mỗi hình chữ nhật là giá trị của hàm số tại điểm chia bên phải thì lúc đó diện tích $A$ của miền $S$ sẽ là:
+
+$A=\lim\limits_{n\to \infty}R_{n}=\lim\limits_{n\to \infty}[f(x_{1})\Delta x+f(x_{2})\Delta x+\ldots+f(x_{n})\Delta x]$
+
+Người ta chứng minh được rằng, thay vì lấy chiều dài của mỗi hình chữ nhật là giá trị của hàm số tại điểm chia bên phải thì ta cũng có thể lấy chiều dài của mỗi hình chữ nhật là giá trị là giá trị của $f(x)$ tại các điểm $x_{i}^{*}$ bất kỳ trong đoạn con $[x_{i-1};x_{i}]$, các $x_{i}^{*}$ được gọi là các điểm mẫu. Chẳng hạn nhue trong hình vẽ dưới đây thì ta vẫn có $A=\lim\limits_{n\to \infty}[f(x_{1}^{*})\Delta x+f(x_{2}^{*})\Delta x+\ldots+f(x_{n}^{*})\Delta x]$
+
+\centerline{
+\begin{tikzpicture}[x=2cm]
+\def\f(#1){.75*((-1/3)*(#1)^3+2*(#1)^2-3*(#1))+3}
+\def\n{10}
+\pgfmathsetmacro\xab{2/\n}
+\foreach \i in {1,...,\n}{
+\pgfmathsetmacro\a{.25+4*(\i-1)/\n}
+\pgfmathsetmacro\b{\a +2*\xab}
+\pgfmathsetmacro\x{\a+\xab}
+\draw[fill=blue!40] (\a,0) rectangle (\b,{\f(\x)});
+\draw[dashed] (\x,0)--(\x,{\f(\x)});
+}
+\draw[smooth] plot[domain=.25:4.25] (\x,{\f(\x)});
+\draw[->] (-.25,0)--(5,0)node[below]{$x$};
+\draw[->] (0,-.25)--(0,3.5)node[left]{$y$};
+\path (current bounding box.south) node[below]{};
+\end{tikzpicture}
+}
+
+\subsection{Bài toán về quãng đường}
+Bây giờ ta hãy tính quãng đường di chuyển được của một vật trong suốt một khoảng thời gian xác định nào đó nếu biết được vận tốc của vật. Nếu vận tốc của vật không đổi thì việc tính quãng đường đi được là quá đơn giản vì nó bằng vận tốc nhân với thời gian đi. Tuy nhiên, nếu vận tốc thay đổi thì đây không phải là một bài toán dễ dàng. Chúng ta sẽ tìm hiểu vấn đề này trong một tình huống cụ thể sau đây.
+
+Giả sử đồng hồ đo quãng đường đi được trên ô tô của chúng ta bị hỏng và ta muốn ước tính độ dài quãng đường đi được trong khoảng thời gian $30$ giây. Cứ $5$ giây, ta lại đọc số liệu trên đồng hồ vận tốc và kết quả được ghi lại trong bảng dưới đây
+
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+ Thời gian (s) & $0$ & $5$ & $10$ & $15$ & $20$ & $25$ & $30$ \\
+\hline
+Vận tốc (m/s) & $8$ & $10$ & $11$ & $13$ & $14$ & $13,5$ & $12,5$ \\
+\hline
+\end{tabular}
+
+Trong suốt $5$ giây đầu tiên, vận tốc không thay đổi nhiều, vì thế ta có thể  ước tính quãng đường đi được trong quãng thời gian đó với giả sử vận tốc là $8$ (m/s) (bằng vận tốc ban đầu). Khi đó, ta có quãng đường đi được trong $5$ giây đầu tiên là $8$m/s $\times 5$ s $=40$ m.
+
+Tương tự, trong $5$ giây tiếp theo, vận tốc cũng gần như không đổi  và ta chọn vận tốc trong khoảng thời gian đó là vận tốc vào thời gian $t=5$ s. Lúc này ta tính được quãng đường trong khoảng thời gian đó là $10$m/s $\times 5=50$ m.
+
+Bằng cách tính tương tự cho $4$ quãng đường còn lại, cuối cùng ta được quãng đường đi được trong $30$ giây là:
+
+$(8\times 5)+(10\times 5)+(11\times 5)+(13\times 5)+(14\times 5)+(13,5\times 5)=347,5$ m.
+
+Chúng ta cũng có thể thay vì chọn vận tốc tại đầu khoảng thời gian làm vận tốc không đổi  cho khoảng ấy thì ta chọn  vận tốc cuối khoảng thời gian đó. Lúc đó quãng đường đi được trong khoảng thời gian này sẽ là:
+
+$(10\times 5)+(11\times 5)+(13\times 5)+(14\times 5)+(13,5\times 5)+(12,5\times 5)=370$ m.
+
+Nếu chúng ta muốn kết quả chính xác hơn thì ta có thể đọc vận tốc trên đồng hồ với $2$ giây một lần hoặc thậm chí là đọc từng giây một.
+
+\immini{
+Việc tính các tổng trên đây làm ta nhớ lại việc tính tổng mà ta đã sử dụng trong bài toán về diện tích. Để làm rõ sự tương tự này, chúng ta sẽ vẽ đồ thị của hàm số vận tốc của ô tô như trong hình vẽ và vẽ những hình chữ nhật có chiều dài là những vận tốc  của mỗi khoảng thời gian đó. Diện tích hình chữ nhật đầu tiên là $5\times 0=40$, giá trị này có thể coi như là độ dài quãng đường đi được trong $5$ giây đầu tiên. Suy rộng ra, diện tích của mỗi hình chữ nhật có thể xem như quãng đường  vì chiều dài biểu thị cho vận tốc và chiều rộng biểu thị cho khoảng thời gian đi.
+}{
+\begin{tikzpicture}[xscale=.5,yscale=.4]
+\foreach \x/\y in {0/8,1/10,2/11,3/13,4/14,5/13.5}{
+\pgfmathsetmacro\j{int(5*(\x+1))}
+\draw[fill=blue!40] (\x,0) rectangle (\x+1,\y)  (\x+1,0) node[below]{$\j$};
+}
+\draw[->] (-.5,0)--(7,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,16) node[right]{$y$};
+\draw (0,14)--(4,14) (0,0) node[below left]{$O$} (0,8) node[left]{$8$} (0,14) node[left]{$14$};
+\end{tikzpicture}
+
+}
+
+Tổng diện tích các hình chữ nhật  trong hình vẽ là $L_{6}=347,5$ chính là giá trị gần đúng của quãng đường mà ta đã tính ở trên.
+
+Một cách tổng quát, giả sử một vật chuyển động với vận tốc $v=f(t)$, trong đó $a\leq t\leq b$ và $f(t)>0$ (tức là vật thể luôn chuyển động theo chiều dương). Chúng ta đọc vận tốc  trên đồng hồ tại những thời điểm $t_{0}$ ($t_{0}=a$), $t_{1}$, $t_{2}$,\ldots,$t_{n}$ ($t_{n}=b$) sao cho vận tốc trong mỗi khoảng thời gian gần như không đổi. Nếu những khoảng thời gian này đều bằng nhau thì khoảng thời gian giữa hai lần đọc vận tốc liên tiếp là $\Delta t=\frac{b-a}{n}$. Trong khoảng thời gian đầu tiên, vận tốc xấp xỉ bằng $f(t_{0})$ nên quãng đường đi được xấp xỉ $f(t_{0})\Delta t$. Tương tự, quãng đường đi được trong khoảng thời gian $[a;b]$ xấp xỉ bằng
+
+$f(t_{0})\Delta t+f(t_{1})\Delta t+\ldots+f(t_{n-1})\Delta t=\sum\limits_{i=1}^{n}f(t_{i-1})\Delta t$.
+
+Nếu ta dùng vận tốc tại những điểm mút bên phải thay vì bên trái thì giá trị xấp xỉ của tổng quãng đường bây giờ là
+
+$f(t_{1})\Delta t+f(t_{2})\Delta t+\ldots+f(t_{n})\Delta t=\sum\limits_{i=1}^{n}f(t_{i})\Delta t$.
+
+Nếu chúng ta đọc vận tốc nhiều lần hơn thì quãng đường đi càng ngày càng chính xác hơn, do đó quãng đường chính xác mà vật thể di chuyển được chính là $d=\lim\limits_{n\to \infty}\sum\limits_{i=1}^{n}f(t_{i-1})\Delta t=\sum\limits_{i=1}^{n}f(t_{i})\Delta t$.
+
+Tóm lại, từ bài toán về diện tích cũng như bài toán về quãng đường đã được trình bày ở trên, chúng ta thấy xuất hiện một giới hạn  có dạng 
+
+$\lim\limits_{n\to \infty}\sum\limits_{i=1}^{n}f(x_{i}^{*})\Delta x=\lim\limits_{n\to\infty}[f(x_{1}^{*})\Delta x+f(x_{2}^{*})\Delta x+\ldots+f(x_{n}^{*})\Delta x]$.
+
+Giới hạn này không chỉ xuất hiện trong hai bài toán trên mà trong thực tế, nó còn xuất hiện khi ta tính độ dài của một đường cong, thể tích và trọng lực của một khối, lực tạp ra do áp suất của nước, tính công và nhiều đại lượng khác nữa. Để thống nhất trong nghiên cứu, các nhà toán học đã đưa ra một thuật ngữ và ký hiệu riêng cho các loại giới hạn này, đó là tích phân.
+
+\subsection{Định nghĩa về tích phân}
+{\itshape Định nghĩa:} Cho $f(x)$ là một hàm số xác định trên đoạn $[a;b]$, ta chia đoạn $[a;b]$ thành $n$ đoạn con bằng nhau là $\Delta x=\frac{b-a}{n}$. Đặt $x_{0}$ ($x_{0}=a$), $x_{1}$, $x_{2}$,\ldots, $x_{n}$ ($x_{n}=b$) là các điểm đầu mút của các đoạn on này. Gọi $x_{i}^{*}$ là các điểm mẫu bất kỳ nằm trong đoạn $[x_{i-1};x_{i}]$. Khi đó {\itshape tích phân} (hay còn gọi là tích phân xác định) của $f(x)$ từ $a$ đến $b$ là 
+
+$\int\limits_{a}^{b}f(x)\mathrm{\ d}x=\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}f(x_{i}^{*})\Delta x$ nếu giới hạn $\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}f(x_{i}^{*})\Delta x$ tồn tại.
+\subsection{Một số lưu ý}
+\begin{itemize}
+\item Lưu ý 1: Kí hiệu $\int$ được gọi là dấu tích phân. Nó là chữ s được kos dài ra và được chọn vì bản chất tích phân là giới hạn của một tổng (sum). Trong kí hiệu $\int\limits_{a}^{b}f(x)\mathrm{\ d}x$ thì $f(x)$ được gọi là hàm số dưới dấu tích phân, $a$ được gọi là cận dưới và $b$ là cận trên của tích phân. Ký hiệu $\mathrm{\ d}x$ chỉ đơn giản là để biểu thị biến số độc lập $x$. Quá trình tính tích phân được gọi là phép tính tích phân.
+\item Lưu ý 2: Tích phân $\int\limits_{a}^{b}f(x)\mathrm{\ d}x$ là một số, nó không phụ thuộc vào biến $x$ và chúng ta có thể dùng bất kỳ kí tự nào để thay cho chữ $x$ mà vẫn không làm thay đổi giá trị của tích phân, tức là 
+
+$\int\limits_{a}^{b}f(x)\mathrm{\ d}x=\int\limits_{a}^{b}f(t)\mathrm{\ d}t=\int\limits_{a}^{b}f(v)\mathrm{\ d}v=\cdots$
+\item Lưu ý 3: Tổng $\sum\limits_{i=1}^{n}f(x_{i}^{*})\Delta x$ xuất hiện trong định nghĩa tích phân được gọi là tổng Riemann, nó được đặt theo tên của nhà toán học người Đức Bernhard Riemann (1826-1866)\footnote{Bernhard Riemann sinh năm 1826 tại Đức, ông là người bảo vệ thành công luận án tiến sĩ Toán học dưới sự hướng dẫn của nhà toán học Gauss huyền thoại tại Đại học Gottingen và được giữ lại tại đó để dạy học. Định nghĩa của tích phân mà ta biết ở trên là của Riemann. Ngoài việc nghiên cứu về tích phân, ông cũng có những đóng góp quan trọng cho lý thuyết hàm biến phức, lý thuyết vật lý toán học, lý thuyết số và cơ sở hình học. Khái niệm mở rộng về không gian và hình học của Riemann đã đặt nền móng cho lý thuyết tương đối tổng quát của Einstein đến tận 50 năm sau. Sức khỏe của Riemann không được tốt ngay từ nhỏ và ông qua đời vì bệnh lao khi chỉ mới 39 tuổi.}
+\item Lưu ý 4: Mặc dù chúng ta định nghĩa tích phân $\int\limits_{a}^{b}f(x)\mathrm{\ d}x$ bằng cách chia đoạn $[a;b]$ thành những đoạn con đều nhau nhưng trong nhiều trường hợp, chúng sẽ thuận lợi hơn nếu chúng ta chia các đoạn con này không đều nhau, khi đó $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}f(x_{i}^{*})\Delta x_{i}$.
+\end{itemize}
+
+\subsection{Một số ví dụ}
+\begin{vd}
+Tính tổng Riemann của hàm số $f(x)=x^{3}-6x$ nếu chúng ta lấy điểm mẫu là các điểm đầu mút bên phải, $a=0$, $b=3$ và $n=6$.
+\loigiai{
+Vì $a=0$, $b=3$ và $n=6$ nên ta có $\Delta x=\frac{b-a}{n}=\frac{3-0}{6}=\frac{1}{2}$.
+
+Do các điểm mẫu là các điểm đầu mút bên phải nên $x_{1}=0,5$; $x_{2}=1$; $x_{3=1,5}$; $x_{4}=2$; $x_{5}=2,5$ và $x_{6}=3$. Vậy tổng Riemann sẽ là 
+\begin{align*}
+R_{n} & =\sum\limits_{i=1}^{6}f(x_{i})\Delta x \\
+&=f(0,5)\Delta x+f(1)\Delta x+f(1,5)\Delta x+f(2)\Delta x+f(2,5)\Delta x+f(3)\Delta x \\
+&=\frac{1}{2}(-2,875-5-5,625-4+0,625+9)=-3,9375.\\
+\end{align*}
+}
+\end{vd}
+\begin{vd}
+Tính tích phân $\int\limits_{0}^{3}(x^{3}-6x)\mathrm{\ d}x$.
+\loigiai{
+Ta chia đoạn $[0;3]$ thành $n$ đoạn con. Thế thì, ta được $\Delta x=\frac{b-a}{n}=\frac{3-0}{n}=\frac{3}{n}$ và $x_{i}=\frac{3i}{n}$ với $i=\overline{0,n}$. Giả sử chúng ta chọn các điểm mẫu là các đầu mút bên phải, khi đó:
+\begin{align*}
+I&=\int\limits_{0}^{3}(x^{3}-6x)\mathrm{\ d}x=\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}f(x_{i})\Delta x=\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}f(3i){n}\cdot\frac{3}{n}\\ 
+&=\lim\limits_{n\to\infty}\frac{3}{n}\sum\limits_{i=1}^{n}\left[\left(\frac{3i}{n}\right)^{2}-6\left(\frac{3i}{n}\right)\right]=\lim\limits_{n\to\infty}\frac{3}{n}\sum\limits_{i=1}^{n}\left[\frac{27i^{3}}{n^{3}}-\frac{18i}{n}\right] \\
+&=\lim\limits_{n\to\infty}\left[\frac{81}{n^{4}}\sum\limits_{i=1}^{n}i^{3}-\frac{54}{n^{2}}\sum\limits_{i=1}^{n}i\right] =\lim\limits_{n\to\infty}\left\{\frac{81}{n^{4}}\left[\frac{n(n+1)^{2}}{2}\right]^{2}-\frac{54}{n^{2}}\cdot\frac{n(n+1)}{2}\right\} \\
+& =\lim\limits_{n\to\infty}\left[\frac{81}{4}\left(1+\frac{1}{n}\right)^{2}-27\left(1+\frac{1}{n}\right)\right] =\frac{81}{4}-27=\frac{-27}{4}=-6,75. \\
+\end{align*}
+}
+\end{vd}
+\section{Một số tính chất của tích phân}
+\subsection{Các tính chất cơ bản}
+\begin{enumerate}[(1)]
+\item $\int\limits_{a}^{a}f(x)\mathrm{\ d}x=0$.
+\item $\int\limits_{a}^{b}c\mathrm{\ d}x=c(b-a)$.
+\item $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=-\int\limits_{b}^{a}f(x)\mathrm{\ d}x$.
+\item $\int\limits_{a}^{b}\left[\alpha f(x)+\beta g(x)\right]\mathrm{\ d}x=\alpha\int\limits_{a}^{b}f(x)\mathrm{\ d}x+\beta\int\limits_{a}^{b}g(x)\mathrm{\ d}x$.
+\item $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=\int\limits_{a}^{c}f(x)\mathrm{\ d}x+\int\limits_{c}^{b}f(x)\mathrm{\ d}x$.
+\item Cho $f(x)$ liên tục trong $[-a;a]$. Khi đó $\int\limits_{-a}^{a}f(x)\mathrm{\ d}x=0$ nếu $f(x)$ là hàm số lẻ và $\int\limits_{-a}^{a}f(x)\mathrm{\ d}x=2\int\limits_{0}^{a}f(x)\mathrm{\ d}x$ nếu $f(x)$ là hàm số chẵn.
+\item {\itshape Định lý giá trị trung bình:} Giả sử $f(x)$ khả tích trên $[a;b]$ và trên đoạn này thì $m\leq f(x)\leq M$. Khi đó tồn tại $\mu\in[m;M]$ sao cho $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=\mu (b-a)$. Giá trị $\mu=\frac{1}{b-a}\int\limits_{a}^{b}f(x)\mathrm{\ d}x$ được gọi là giá trị trung bình của $f(x)$ trên $[a;b]$.
+\item Nếu $a\leq b$ và $f(x)\leq g(x)$, $\forall x\in (a;b)$ thì $\int\limits_{a}^{b}f(x)\mathrm{\ d}x\leq \int\limits_{a}^{b}g(x)\mathrm{\ d}x$.
+
+Đặc biệt:
+\begin{itemize}
+\item Nếu $f(x)\leq 0$, $forall x\in (a;b)$ thì $\int\limits_{a}^{b}f(x)\mathrm{\ d}x\leq 0$.
+\item Nếu $m\leq f(x)\leq M$ với mọi $a\leq x\leq b$ thì $m(b-a)\leq \int\limits_{a}^{b}f(x)\mathrm{\ d}x\leq M(b-a)$.
+\end{itemize}
+\item Nếu $a\leq b$ thì $\left|\int\limits_{a}^{b}f(x)\mathrm{\ d}x\right|\leq \int\limits_{a}^{b}|f(x)|\mathrm{\ d}x$.
+\item Bất đẳng thức Bunyakovsky hoặc Cauchy-Schwarz: Với mọi cặp hàm số $f(x)$ và $g(x)$ liên tục trên $[a;b]$ thì $\left(\int\limits_{a}^{b}|f(x)g(x)|\mathrm{\ d}x\right)^{2}\leq \int\limits_{a}^{b}f(x)\mathrm{\ d}x\cdot\int\limits_{a}^{b}g(x)\mathrm{\ d}x$. Dấu bằng xảy ra khi $f(x)=g(x)$.
+\end{enumerate}
+\subsection{Định lý cơ bản của giải tích}
+\begin{itemize}
+\item Phần 1: Nếu $f(x)$ liên tục trên $[a;b]$ thì hàm $F(x)=\int\limits_{a}^{x}f(t)\mathrm{\ d}t$ với $a\leq x\leq b$ liên tục trên $[a;b]$, khả vi trên $(a;b)$ và $F'(x)=f(x)$. Tổng quát hơn ta có:
+
+$\frac{\mathrm{d}}{\mathrm{d}x}\int\limits_{a}^{g(x)}f(t)\mathrm{\ d}t=f(g(x))g'(x)$ và $\frac{\mathrm{d}}{\mathrm{d}x}\int\limits_{h(x)}^{g(x)}f(t)\mathrm{dt}=f(g(x))g'(x)-f(h(x))h'(x)$.
+\item Phần 2: $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=F(x)\Bigm\vert^{b}_{a}=F(b)-F(a)$, trong đó $F(x)$ là một nguyên hàm của $f(x)$.
+\end{itemize}
+
+{\itshape Nhận xét:}
+\begin{enumerate}[1)]
+\item Các kết quả trong định lý cơ bản của giải tích có ý nghĩa vô cùng sâu sắc vì nó là chiếc cầu nối tuyệt vời giữa hai ngành của giải tích, đó là phép tính vi phân và phếp tính tích phân. Đây là một trong những phát minh vĩ đại của toán học thế giới. Phép tính vi phân khởi nguồn từ bài toán tiếp tuyến, trong khi phép tính tích phân lại khởi nguồn từ bài toán diện tích, hai vấn đề này dường như không liên hệ với nhau. Người thầy hướng dẫn của Newton tại Đại học Cambridge là Isaac Barrow (1630-1677) đã khám phá ra rằng hai bài toán này thực sự có mỗi liên hệ chặt chẽ với nhau và ông đã phát hiện ra vi phân và tích phân là hai tiến trình thuận nghịch. Chính Newton và Leibniz đã tận dụng mối liên hệ này và phát triển thành một phương pháp toán học có tính hệ thống. Trước khi các kết quả trong định lý được khám phá, từ thời của Eudoxus và Archimedes đến thời của Galileo và Fermat, những bài toán tìm diện tích, thể tích, độ dài của đoạn cong là những bài toán thách đố đến nỗi chỉ có những thiên tài mới giải được. Nhưng giờ đây, những vấn đề đó được giải quyết một cách đơn giản hơn rất nhiều nhờ định lý cơ bản của giải tích.
+\item Mặc dù công thức $F(x)=\int\limits_{a}^{x}f(t)\mathrm{\ d}t$ trong Phần 1 dường như là một cách hơi kỳ lạ để xác định một hàm số. Trong các giáo trình về vật lý, hóa học và thống kê thì những hàm như vậy là rất nhiều. Chẳng hạn {\itshape hàm số Fresnel} $S(x)=\int\limits_{0}^{x}\sin\frac{\pi t^{2}}{2}\mathrm{\ d}t$ được đặt theo tên nhà vật lý người Pháp Augustin Fresnel (1788-1827), một người rất nổi tiếng với những công trình về quang học. 
+\immini{
+Hàm số này lần đầu tiên xuất hiện trong lý thuyết của Fresnel về sự nhiễu xạ của sóng ánh sáng, nhưng gần đây nó đã được ứng dụng vào việc thiết kế các xa lộ.
+
+\item Công thức $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=F(b)-F(a)$ 
+}{
+\begin{tikzpicture}[x=1.5cm]
+\fill[blue!50] (0,0) plot[domain=0:.5*pi] (\x,{cos(\x r)})--(0,0);
+\draw[->] (-.5,0)--(pi,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,1.5) node[right]{$y$};
+\draw[smooth] 
+plot[domain=-.5:pi](\x,{cos(\x r)})
+(0,0) node[below left]{$O$}
+(0,1) node[above left]{$1$}
+(.5*pi,0) node[below left]{$\frac{\pi}{2}$}
+(1,1) node[right]{$y=\cos x$}
+;
+\end{tikzpicture}
+
+}
+được gọi là công thức Newton-Leibniz. Công thức này cho ta phương pháp để tính tích phân một cách đơn giản không cần phải thông qua giới hạn. Một ví dụ sinh động là trước đây, nhà toán học người Pháp  Gilles de Robervol lần đầu tiên tìm được diện tích  bên dưới những đường sin và cosin, thì đây là bài toán đầy thách thức và đòi hỏi các phương pháp tính toán rất khéo léo và tinh tế bởi vì để giải được, chúng ta phải tính được các giới hạn phức tạp của một tổng dựa vào những đẳng thức lượng giác rất rắc rối và thời đó các công cụ tìm giới hạn cũng chưa được nghiên cứu nhiều.
+
+Ngày nay, việc sử dụng công thức $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=F(x)\Bigm\vert^{b}_{a}=F(b)-F(a)$ giúp những bài toán loại đó trở thành đơn giản, chẳng hạn ta có diện tích được minh họa trong hình vẽ là $A=\int\limits_{0}^{\frac{\pi}{2}}\cos x\mathrm{\ d}x=\sin x\Bigm\vert^{\frac{\pi}{2}}_{0}=\sin\frac{\pi}{2}-\sin 0=1$.
+
+Ta cũng cần hiểu rằng, vì lí do sư phạm, trong sách giáo khoa của Việt Nam hiện hành, người ta đã không định nghĩa tích phân từ định nghĩa gốc mà lấy Phần 2 trong định lý cơ bản của giải tích để làm định nghĩa tích phân.
+\item Cho hàm số $f(x)$ xác định trên tập $D$. Hàm số $F(x)$ được gọi là {\itshape nguyên hàm} của hàm $f(x)$ trên $D$ nếu $F'(x)=f(x)$, $\forall x\in D$. Người ta dùng kí hiệu $\int f(x)\mathrm{\ d}x$ để chỉ họ nguyên hàm của $f(x)$. Do ta có mối liên hệ tuyệt vời $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=\left(\int f(x)\mathrm{\ d}x\right)\Bigm\vert^{b}_{a}$ nên người ta còn gọi $\int f(x)\mathrm{\ d}x$ là {\itshape tích phân bất định} của hàm $f(x)$.
+\item Với một đại lượng $f(x)$ biến thiên theo biến số $x$ thì tốc độ thay đổi theo biến số $x$ chính là đạo hàm $f'(x)$ (với giả thiết $f'(x)$ luôn tồn tại). Ngược lại, khi biết tốc độ thay đổi $f'(x)$ của một đại lượng $f(x)$ thì ta có thể suy ra mô hình hàm số biểu thị cho đại lượng đó bằng cách lấy nguyên hàm của $f'(x)$, nghĩa là $f(x)=\int f'(x)\mathrm{\ d}x$. Nếu trong bài toán có thêm các điều kiện ban đầu thích hợp thì ta sẽ tìm được hàm $f(x)$ một cách cụ thể.
+\item Khi biết tốc độ thay đổi $f'(x)$ của một đại lượng $f(x)$. Khi đó, sự chênh lệch giá trị của đại lượng $f(x)$ trong khoảng giá trị của biến $x$ đi từ $a$ đến $b$ được xác định bởi công thức $\int\limits_{a}^{b}f'(x)\mathrm{\ d}x=f(b)-f(a)$. Kết quả này có ý nghĩa rất quan trọng để giải quyết các bài toán thực tiễn như khi biết tốc độ tăng trưởng của một đại lượng, ta có thể tìm một hàm số biểu thị số lượng của đại lượng đó qua từng thời kì. Chẳng hạn như các bài toán liên quan tới sự chuyển động của vật, sự gia tăng dân số, sự phát triển của vi khuẩn, các bài toán về sản xuất kinh doanh,\ldots
+\end{enumerate}
+\section{Một số công thức tính diện tích của hình phẳng}
+\subsection{Công thức tính diện tích của hình phẳng}
+\begin{itemize}
+\item Nếu hàm số $f(x)$ liên tục trên $[a;b]$ thì diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y=f(x)$, trục hoành và hai đường thẳng $x=a$, $x=b$ là $S=\int\limits_{a}^{b}|f(x)|\mathrm{\ d}x$.
+\immini{
+\item Xét miền $S$ nằm giữa hai đường cong $y=f(x)$, $y=g(x)$ và giữa hai đường thẳng $x=a$, $x=b$, trong đó $f(x)$ và $g(x)$ là các hàm số liên tục và $f(x)\geq g(x)$, $\forall x\in [a;b]$. (xem hình vẽ)
+
+Khi đó diện tích $A$ của miền $S$ là $A=\int\limits_{a}^{b}[f(x)-g(x)]\mathrm{\ d}x$.
+}{
+\begin{tikzpicture}[scale=.5]
+\def\f(#1){.75*((-1/3)*(#1)^3+2*(#1)^2-3*(#1))+3}
+\def\g(#1){.5*((#1)^2-4*(#1))+.5}
+\def\a{.75}\def\b{4}
+\fill[blue!40] (\a,{\g(\a)})--plot[domain=\a:\b](\x,{\f(\x)})--(\b,{\g(\b)}) plot[domain=\b:\a](\x,{\g(\x)});
+\draw 
+(\a,{\f(\a)})--(\a,{\g(\a)}) (\b,{\f(\b)})--(\b,0) node[below]{$b$} 
+(\a,0) node[above left]{$a$} (0,0) node[below left]{$O$}
+(1.5,2.5) node[above]{$y=f(x)$}
+(3,-1) node[right]{$y=g(x)$}
+;
+\draw[smooth] 
+plot[domain=.5:4.5](\x,{\f(\x)})
+plot[domain=.5:4.5](\x,{\g(\x)})
+;
+\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+\draw[->] (0,-2)--(0,3) node[left]{$y$};
+\end{tikzpicture}
+
+}
+
+\immini{
+Nếu chúng ta cần tìm diện tích giữa hai đường cong $y=f(x)$ và $y=g(x)$ trong đó $f(x)\leq g(x)$ trong khoảng này nhưng $f(x)\geq g(x)$ trong khoảng kia thì chúng ta phải chia miền $S$ thành các miền nhỏ hơn là $S_{1}$, $S_{2}$,\ldots có diện tích là $A_{1}$, $A_{2}$,\ldots như trong hình vẽ.
+}{
+\begin{tikzpicture}[scale=.75]
+\def\f(#1){.15*(-(#1)^4+4*(#1)^2)+1}
+\def\g(#1){-.25*(\x)^2+1.5}
+\def\a{-2}\def\b{2}
+\fill[blue!40] (\a,{\f(\a)})--plot[domain=\a:\b] (\x,{\f(\x)})--plot[domain=\b:\a](\x,{\g(\x)})--cycle;
+\draw[smooth,samples=100] 
+(\a,0) node[below]{$a$}--(\a,{\f(\a)})--plot[domain=\a:\b] (\x,{\f(\x)})--(\b,0) node[below]{$b$}
+plot[domain=\a:\b] (\x,{\g(\x)})
+;
+\draw 
+(-2.5,0) node[below left]{$O$}
+(0,2) node{$y=g(x)$}
+(0,1) node[below]{$y=f(x)$}
+(-1.5,1.25) node{$S_{1}$}
+(0,1.25) node{$S_{2}$}
+(1.5,1.25) node{$S_{3}$}
+;
+\draw[->] (-3,0)--(3,0) node[below]{$x$};
+\draw[->] (-2.5,-.5)--(-2.5,2.5) node[left]{$y$};
+\end{tikzpicture}
+
+}
+
+Khi đó, diện tích $A$ của miền $S$ là tổng diện tích của các miền nhỏ hơn, tức là $A=A_{1}+A_{2}+A_{3}+\ldots$ Do $|f(x)-g(x)|=\begin{cases}f(x)-g(x) &\text{khi } f(x)\geq g(x) \\ g(x)-f(x) &\text{khi } f(x)\leq g(x)\end{cases}$ nên trong trường hợp này $A=\int\limits_{a}^{b}|f(x)-g(x)|\mathrm{\ d}x$
+\end{itemize}
+\subsection{Công thức tính diện tích của bề mặt tròn xoay}
+Cho đường cong $y=f(x)$ với $a\leq x\leq b$ và giả sử $f(x)>0$ với $x\in [a;b]$. Khi đó, diện tích bề mặt tròn xoay được tạo thành  khi quay đường cong $y=f(x)$ với $a\leq x\leq b$ quanh trục hoành là $S=\int\limits_{a}^{b}2\pi y\sqrt{1+[f'(x)]^{2}}\mathrm{\ d}x$.
+
+Nếu đường cong được cho bởi $x=g(y)$ với $c\leq y\leq d$ thì công thức tính diện tích của bề mặt tròn xoay được tạo thành  khi quay đường cong $x=g(y)$ với $c\leq y\leq d$ quanh trục hoành là $S=\int\limits_{c}^{d}2\pi y\sqrt{1+[g'(y)]^{2}}\mathrm{\ d}y$.
+
+Trong trường hợp quay quanh trục tung thì các công thức tương ứng lần lượt là $S=\int\limits_{a}^{b}2\pi x\sqrt{1+[f'(x)]^{2}}\mathrm{\ d}x$ và $S=\int\limits_{c}^{d}2\pi x\sqrt{1+[g'(y)]^{2}}\mathrm{\ d}y$.
+\subsection{Công thức tính thể tích}
+\immini{
+Giả sử ta có một khối $S$ được đặt trong không gian tọa độ $Oxyz$. Ta sẽ cắt $S$ bằng một mặt phẳng $P_{x}$ vuông góc với trục hoành. Gọi $A(x)$ là diện tích của thiết diện trong mặt phẳng $P_{x}$ mà đi qua điểm $x$, với $x\in [a;b]$. (xem hình vẽ)
+}{
+\begin{tikzpicture}
+\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,3) node[left]{$y$};
+\end{tikzpicture}
+
+}
+
+Giả sử $A(x)$ là một hàm số liên tục, khi đó thể tích $V$ của khối là $V=\int\limits_{a}^{b}A(x)\mathrm{\ d}x$.
+
+Đặc biệt, cho hàm số $f(x)$ liên tục, không âm trên $[a;b]$ (xem hình vẽ) nếu chúng ta quay hình phẳng giới hạn bởi đồ thị hàm số $y=f(x)$, trục hoành và đường thẳng $x=a$, $x=b$ xoay quanh trục hoành  thì ta được một khối tròn xoay (xem hình vẽ)
+\begin{center}
+	\begin{tikzpicture}
+		\def\f(#1){.2*(-(#1)^3+6*(#1)^2-9*(#1)+8)}
+		\def\a{.25}\def\b{3.75}
+		\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+		\draw[->] (-.5,-.5)--(-.5,2) node[left]{$y$};
+		\draw[smooth] 
+		plot[domain=\a:\b] (\x,{\f(\x)})
+		(\a,{\f(\a)})--(\a,0) node[below]{$a$}
+		(\b,{\f(\b)})--(\b,0) node[below]{$b$}
+		(-.5,0) node[below left]{$O$}
+		;
+		\path (current bounding box.south) node[below]{};
+	\end{tikzpicture}
+	\begin{tikzpicture}
+		\def\f(#1){.2*(-(#1)^3+6*(#1)^2-9*(#1)+8)}
+		\def\a{.25}\def\b{3.75}
+		\fill[top color=blue!30,bottom color=gray!40, middle color=white]
+		(\a,{\f(\a)}) --plot[domain=\a:\b](\x,{\f(\x)}) arc (90:270:{.2*\f(\b)} and {\f(\b)})--plot[domain=\b:\a](\x,{-\f(\x)}) arc (270:90:{.25*\f(\a)} and {\f(\a)});
+		\fill[gray!40] (\b,0) ellipse ({.2*\f(\b)} and {\f(\b)});
+		\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+		\draw[->] (-.5,-2)--(-.5,2) node[left]{$y$};
+		\draw[smooth] 
+		plot[domain=\a:\b] (\x,{\f(\x)})
+		plot[domain=\a:\b] (\x,{-\f(\x)})
+		(\a,{\f(\a)})--(\a,0) node[below]{$a$}
+		(\b,{\f(\b)})--(\b,0) node[below]{$b$}
+		(-.5,0) node[below left]{$O$}
+		;
+	\end{tikzpicture}
+\end{center}
+%\immini{
+
+%}{
+
+%
+%}
+
+Khi đó, thể tích của khối tròn xoay này là $V=\pi\int\limits_{a}^{b}[f(x)]^{2}\mathrm{\ d}x$.
+
+Tương tự cho hàm số $x=g(y)$ liên tục, không âm trên $[c;d]$, khi đó nếu chúng ta quay hình phẳng giới hạn bởi đồ thị hàm số $x=g(y)$, trục tung và hai đường thẳng $y=c$, $y=d$ quay quanh trục tung thì ta được một khối tròn xoay có thể tích là $V=\pi\int\limits_{c}^{d}[g(y)]^{2}\mathrm{\ d}y$.
+\subsection{Công thức tính độ dài cung}
+Nếu $f'(x)$ liên tục trên đoạn $[a;b]$ thì độ dài của đường cong $y=f(x)$ từ điểm $(a;f(a))$ đến điểm $(b,f(b))$ là $L=\int\limits_{a}^{b}\sqrt{1+[f'(x)]^{2}}\mathrm{\ d}x$. Nếu đường cong có phương trình $x=g(y)$ với $c\leq y\leq d$ và $g'(y)$ liên tục trên đoạn $[c;d]$ thì khi đó công thức tính độ dài của đường cong $x=g(y)$ từ điểm $(g(c);c)$ đến điểm $(g(d);d)$ là $L=\int\limits_{c}^{d}\sqrt{1+[g(y)]^{2}}\mathrm{\ d}y$.
+\section{Một số kiến thức liên quan đến Vật lý}
+\subsection{Công}
+Thuật ngữ công được dùng trong ngôn ngữ hằng ngày để chỉ tổng sức lực cần thiết phải bỏ ra nhằm thực hiện một công việc nào đó. Trong vật lý, nó là một thuật ngữ chuyên ngành gắn liền với khái niệm về lực. Nói một cách trực giác, chúng ta có thể nghĩ về lực là một cú đẩy hay kéo tác động lên một vật thể, chẳng hạn một cuốn sách được đẩy theo phương ngang trên mặt bàn hay một quả bóng bị hút xuống dưới bởi trọng lực của trái đất. Xét một cách tổng quát, nếu một vật thể di chuyển dọc theo một đường thẳng có hàm số vị trí theo thời gian $t$ là $s(t)$, theo định luật thứ hai của Newton, lực $F$ tác động lên vật thể (cùng hướng) là tích của khối lượng $m$ với gia tốc của nó, tức là $F=m\frac{d^{2}s}{dt^{2}}$. Trong hệ thống $SI$, khối lượng tính bằng kilogram (kg), độ dài tính bằng mét (m), thời gian tính bằng giây (s) và lực tính bằng Newton (N=kg.m/s$^{2}$). Như vậy, một lực có độ lớn $1$ N tác động lên vật thể có khối lượng $1$ kg sẽ sinh ra một gia tốc $1$ m/s$^{2}$.
+
+Trong trường hợp gia tốc không đổi thì lực $F$ cũng không đổi, khi đó công (kí hiệu là $W$) được định nghĩa là tích của lực $F$ với khoảng cách $d$ mà vật thể di chuyển được, tức là $W=Fd$.
+
+Trong trường hợp gia tốc thay đổi thì lực $F$ cũng thay đổi.
+
+Giả sử vật chuyển động theo trục $x$ theo chiều dương tà $x=a$ đến $x=b$ và tại mỗi điểm $x$ giữa $a$ và $b$ có một lực $f(x)$ tác động lên vật thể, trong đó $f(x)$ là một hàm số liên tục. Ta chia đoạn $[a;b]$ thành $n$ đoạn nhỏ hơn với các điểm đầu mút là $x_{0}$, $x_{1}$,\ldots, $x_{n}$ có khoảng cách $\Delta x$ bằng nhau. Ta chọn một điểm mẫu $x_{i}^{*}$ thuộc đoạn $[x_{i-1}; x_{i}]$. Thế thì, lực tại điểm đó là $f(x_{i}^{*})$. Nếu $n$ lớn thì $\Delta x$ càng nhỏ. Do $f$ liên tục nên giá trị của $f$ không thay đổi nhiều trên đoạn $[x_{i-1};x_{i}]$. Nói cách khác, $f$ hầu như không đổi trên đoạn đó và do đó công $W$, sinh ra khi di chuyển vật từ $x_{i-1}$ đến $x_{i}$ có giá trị xấp xỉ  là $W_{i}\simeq f(x_{i}^{*})\Delta x$. Từ đó, ta có thể tính xấp xỉ công toàn phần là $W\simeq \sum\limits_{i=1}^{n}f(x_{i}^{*})\Delta x$. Sự xấp xỉ này hiển nhiên càng chính xác nếu ta cho $n$ ngày càng lớn. Vì vậy, $W=\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}f(x_{i}^{*})\Delta x=\int\limits_{a}^{b}f(x)\mathrm{\ d}x$.
+
+Nếu $F$ tính bằng Newton (N) và $d$ tính bằng mét (m), thì đơn vị của công $W$ là Newton-mét, gọi là Joule (J). Nếu $F$ tính bằng pound (theo hệ thống đo lường của Mỹ) và $d$ tính bằng foot thì đơn vị của công $W$ là foo-pound (ft-lb), tương đương với $1,36$ J.
+\subsection{Lực, áp suất thủy tĩnh và trọng tâm của vật}
+\immini{
+Giả sử ta nhúng một tấm kim loại mỏng nằm ngang có diện tích $A$ (m$^{2}$) vào một chất lỏng có khối lượng riêng $\rho$ (kilogram/m$^{2}$) tại độ sâu $d$ (m) dưới bề mặt của chất lỏng như trong hình vẽ.
+}{
+\begin{tikzpicture}
+\fill[gray!50!black!60] (0:0)--++(30:1)--++(0:1.5)--++(210:1)--cycle;
+\draw[|<->|] (-1,0)--(-1,2) node[pos=.5,fill=white] {$d$};
+\fill[gray!30,opacity=.3] (-1.5,-.5) rectangle (3,2);
+\path 
+(0,0)++(1,.3) node{$A$}
+;
+\end{tikzpicture}
+
+}
+
+Khối lượng chất lỏng nằm ngay phía trên tấm kim loại có thể tích $V=Ad$, vì vậy khối lượng của nó là $m=\rho V=\rho Ad$. Khi đó lực do chất lỏng tác động lên tấm kim loại là $F=mg=\rho Adg$, trong đó $g$ là gia tốc trọng trường (thông thường, $g$ được tính là $9,8$ m/s$^{2}$).
+
+Áp suất $P$ tác động lên tấm kim loại được định nghĩa là lực trên một đơn vị diện tích, tức là $P=\frac{F}{A}=\rho gd$.
+
+Đơn vị đo áp suất theo hệ đo lường $SI$ là N/m$^{2}$ và được gọi là pascal (viết tắt là $1$ N/m$^{2}=1$ Pa). Vì đây là đơn vị nhỏ, nên ta hay dùng kilopascal (kPa). Chẳng hạn, vì khối lượng riêng của nước là $\rho=1000$ kg/m$^{2}$ nên áp suất tại đáy của hồ bơi sâu $2$ m là $P=\rho gd=1000$ kg/m$^{2}\times 9,8$ m/s$^{2}\times 2$ m $=19600$ Pa $=19,6$ kPa.
+
+Một nguyên lí quan trọng liên quan đến áp suất chất lỏng đã được kiểm chứng qua thực nghiệm là tại một điểm bất kỳ trong lòng chất lỏng, áp suất là như nhau theo mọi hướng (trong thực tế thì người thợ lặn thường cảm thấy chịu cùng một áp suất tác động lên mũi và hai tai). Do đó, áp suất theo mọi hướng bất kỳ tại độ sâu $d$ trong lòng chất lỏng có khối lượng riêng $\rho$ được tính theo công thức $P=\rho gd=\delta d$ ($\delta=\rho g$). Cong thức này giúp chúng ta xác định được lực thủy tĩnh tác động lên mặt phẳng nằm dọc, bức tường hoặc con đập trong lòng một chất lỏng. Tất nhiên viecj tính toán là không đơn giản vì áp suất không cố dịnh mà tăng khi độ sâu tăng. Do đó, ý tưởng chia nhỏ để tính rồi đưa về giới hạn của tổng nhằm áp dụng phép tính tích phân là vô cùng hữu ích trong trường hợp này.
+
+Như chúng ta đều biết, trong tâm của tam giác là giao điểm của ba đường trung tuyến, trọng tâm của hình bình hành hay hình chữ nhật là giao điểm của hai đường chéo của nó. Vấn đề đặt ra là trọng tâm của một hình phẳng có dạng phức tạp thì được xác định như thế nào?
+
+\immini{
+Giả sử ta cho một tấm phẳng $\Re$ được đặt trong hệ tọa độ $Oxy$ như hình vẽ.
+
+Khi đó bằng cách xây dựng phương pháp tính toán dựa vào ý tưởng như trong định nghĩa tích phân, chúng ta sẽ tìm được tọa độ trọng tâm của tấm phằng $\Re$ là
+}{
+\begin{tikzpicture}
+\draw[smooth,fill=blue!40] 
+(.5,0) node[below]{$a$}--
+(.5,2) .. controls +(30:2) and +(180:1).. (3,1.75)
+..controls +(0:.75) and +(150:1.5) .. (5,1.75)
+--(5,0) node[below]{$b$}
+(3,1) node{$\Re$}
+(3,2) node[above]{$y=f(x)$}
+;
+\draw[->] (-.5,0)--(6,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,3) node[left]{$y$};
+\end{tikzpicture}
+
+}
+
+$\left(\frac{1}{A}\int\limits_{a}^{b}xf(x)\mathrm{\ d}x;\frac{1}{A}\int\limits_{a}^{b}\frac{1}{2}[f(x)]^{2}\mathrm{\ d}x\right)$ trong đó $A$ là diện tích của tấm phẳng $\Re$.
+
+Nếu $\Re$ là miền phẳng nằm giữa hai đường cong $y=f(x)$ và $y=g(x)$ trong đó $f(x)\geq g(x)$ thì lúc này, tọa độ trọng tâm  của miền $\Re$ là:
+
+$\left(\frac{1}{A}\int\limits_{a}^{b}x[f(x)-g(x)]\mathrm{\ d}x;\frac{1}{A}\int\limits_{a}^{b}\frac{1}{2}\left\{[f(x)]^{2}-[g(x)]^{2}\right\}\mathrm{\ d}x\right)$
+
+Một trong những kết quả quan trọng liên quan đến trọng tâm của miền phẳng là định lý sau đây (định lý này được đặt theo tên của nhà toán học Hy lạp Papuss xứ Alexandria, sống vào thế kỉ thứ tư sau Công nguyên).
+
+{\itshape Địnhlý Papuss:} Cho $\Re$ là miền phẳng nằm toàn bộ về một phía của một đường thẳng  $l$ trong mặt phẳng. Nếu quay $\Re$ quang $l$ thì thể tích của khối tạo thành là tích của diện tích $A$ của miền $\Re$ và quãng đường $d$ di chuyển được của trọng tâm của $\Re$.
+\section{Một số kiến thức liên quan đến sinh học} 
+\subsection{Định luật Póieuille}
+Khi chúng ta xem xét dòng chảy của máu, như là tĩnh mạch hoặc động mạch, 
+\immini{
+chúng ta có thể mô phỏng hình dạng của mạch máu  dưới dạng một cái ống hình trụ với bán kính $R$ và chiều dài $l$ được minh họa như hình vẽ
+}{
+\begin{tikzpicture}
+\def\a{0.2}\def\b{0.5}
+\fill[top color=green!30,bottom color=red!80, middle color=white] (-3,-.5) arc (270:90:{\a} and {\b})--(3,.5) arc (90:270:{\a} and {\b})--cycle;
+\fill[top color=green!30,bottom color=red!80, middle color=yellow!50] (3,0) ellipse ({\a} and {\b});
+\draw[dashed] (-3,0)--(3,0);
+\draw
+(-3,-.5) arc (-90:90:{.2} and {.5})
+(0,0) ellipse ({\a} and {\b})
+;
+\draw[->] (0,.1)--++(0:1);
+\draw[->] (0,.2)--++(0:.75);
+\draw[->] (0,.3)--++(0:.5);
+\draw[->] (0,.4)--++(0:.25);
+\draw[->] (0,-.1)--++(0:1);
+\draw[->] (0,-.2)--++(0:.75);
+\draw[->] (0,-.3)--++(0:.5);
+\draw[->] (0,-.4)--++(0:.25);
+\draw[|<->|](-2,0)--(-2,.5) node[pos=.5,right]{$R$};
+\draw[|<->|](-1,0)--(-1,.4) node[pos=.5,right]{$r$};
+\draw[|<->|](-3,-1)--(3,-1) node[pos=.5,fill=white]{$l$};
+\end{tikzpicture}
+
+}
+
+Do lực ma sát tại các thành ống nên vận tốc $v$ của máu lớn nhất  dọc theo trục tâm của ống và giảm khi khoảng cách  $r$ tính từ trục tăng lên cho đến khi  $v=0$ tại thành ống. Mối quan hệ giữa $v$ và $r$ được cho bởi quy luật dòng chảy phân lớp. Quy luật này do nhà vật lý học người Pháp Jcan-Louis-Marie Poiseuille  tìm ra vào năm 1840. Quy luật này phát biểu rằng $v(r)=\frac{P}{4\eta l}(R^{2}-r^{2})$, trong đó $\eta$ là dộ nhớt của máu và $P$ là độ chênh áp suất giữa các đầu ống. Nếu $P$ và $l$ không đổi thì $v$ là một hàm số theo $r$ có miền xác định là $[0;R]$.
+
+Bây giờ, để tính tốc độ của dòng máu ({\itshape dung lượng trên một đơn vị thời gian}), ta xem xét các bán kính nhỏ hơn cách đều nhau $r_{1}$, $r_{2}$,\ldots 
+\immini{
+Diện tích xấp xỉ của vành mạch máu có bán kính trong là $r_{i-1}$ và bán kính ngoài là $r_{i}$ là $2\pi r_{i}\Delta r$, trong đó $\Delta r=r_{i}-r_{i-1}$ (xem hình vẽ).
+
+Nếu $\Delta r$ nhỏ, thì vận tốc gần như không đổi khắp vành mạch và có thể được tính xấp xỉ $v(r)$. 
+}{
+\begin{tikzpicture}
+\draw[fill=red!50] (0,0) circle (2);
+\draw[fill=white] (0,0) circle (1.5);
+\draw (0,0)--(2,0);
+\draw[|<->|] (0,-.5)--(2,-.5) node[pos=.4,fill=white]{$r_{i}$};
+\draw[|<->|] (1.5,.25)--(2,.25);
+\draw[->] (1.75,.25)++(30:1) node[right]{$\Delta r$}--(1.75,.25);
+\end{tikzpicture}
+
+}
+
+Do đó dung lượng máu trên đơn vị thời gian chảy qua vành mạch xấp xỉ $(2\pi r_{i}\Delta r)v(r_{i})=2\pi r_{i}v(r_{i})\Delta r$ và tổng dung lượng máu chảy qua mặt cắt trên một đơn vị thời gian là khoảng $\sum\limits_{i=1}^{n}2\pi r_{i}v(r_{i})\Delta r$.
+
+Lưu ý rằng vận tốc càng tăng khi càng gần trung tâm mạch máu và giá trị xấp xỉ chính xác hơn khi $n$ tăng. Khi ta lấy giới hạn, ta sẽ được giá trị chính xác của dung lượng máu đi qua mặt cắt trên một đơn vị thời gian. ta có:
+
+$F=\lim\limits_{n\to \infty}\sum\limits_{i=1}^{n}2\pi r_{i}v(r_{i})\Delta r=\int\limits_{0}^{R}2\pi r\frac{P}{4\eta l}(R^{2}-r^{2})\mathrm{\ d}r=\frac{\pi P}{2\eta l}\int\limits_{0}^{R}(R^{2}r-r^{3})\mathrm{\ d}r=\frac{\pi PR^{4}}{8\eta l}$.
+
+Kết quả trên được gọi là {\bfseries\itshape Định luật Poiseuille}, nó cho thấy rằng dung lượng máu tỷ lệ với lũy thừa bậc bốn của bán kính mạch máu.
+\subsection{Hiệu suất của tim}
+\immini{Trong hình vẽ dưới đây cho chúng ta thấy hệ tim mạch của con người.
+Máu từ cơ thể quay trở lại tim thông qua tĩnh mạch, đi vào tâm nhĩ phải của tim và được bơm vào phổi thông qua các động mạch phổi để bão hòa ôxy. Sau đó nó chảy trở lại vào tâm nhĩ trái thông qua các tĩnh mạch phổi và chảy tiếp ra ngoài đến phần  còn lại của cơ thể thông qua động mạch chủ.\\
+{\itshape Hiệu suất} của tim là thể tích của máu được bơm bởi tim trên một đơn vị thời gian, nghĩa là, dung lượng máu chảy vào động mạch chủ.\\
+{\itshape Người ta dùng phương pháp pha loãng chất chỉ thị màu} để đo hiệu suất của tim. Chất chỉ thị màu được bơm vào tâm nhĩ phải và chảy qua tim vào động mạch  chủ. Một đầu dò được đưa vào động mạch chủ đo nồng độ  của chất chỉ thị màu còn lại ở tim tại các thời điểm cách đều nhautrong một đoạn thời gian $[0;T]$ cho đến khi chất chỉ thị màu tan hết.
+}{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\pic[scale=2,opacity=1,rotate=0,anchor=south] (A) at (0,0) {traitim};
+\end{tikzpicture}
+}
+ Cho $c(t)$ là nồng độ của chất chỉ thị màu tại thời gian $t$. Nếu chúng ta chia đoạn $[0;T]$ thành các đoạn con có độ dài bằng nhau $\Delta t$ thì lượng chất chỉ thị màu chảy qua điểm đo suốt đoạn con từ $t=t_{i-1}$ đến $t=t_{i}$ xấp xỉ bằng (nồng độ) nhân với (dung lượng), tức là bằng $c(t_{i})(F\Delta t)$, trong đó $F$ là tốc độ của dòng máu mà chúng ta đang cố gắng xác định. Do đó tổng lượng chất chỉ thị màu xấp xỉ $\sum\limits_{i=1}^{n}c(t_{i})(F\Delta t)=F\sum\limits_{i=1}^{n}c(t_{i})\Delta t$. Khi cho $n\to\infty$ ta nhận thấy rằng lượng chất chỉ thị màu  là $A=F\int\limits_{0}^{T}c(t)\mathrm{\ d}t$. Như vậy, hiệu suất tìm được cho bởi công thức $F=\frac{A}{\int\limits_{0}^{T}c(t)\mathrm{\ d}t}$, trong đó đã biết lượng chất chỉ thị màu $A$ và có thể tính xấp xỉ tích phân khi đọc số đo nồng độ.
+\section{Một số kiến thức liên quan đến kinh tế}
+\subsection{Hàm chi phí cận biên}
+Giả sử $C(x)$ là tổng chi phí mà một công ty bỏ ra để sản xuất $x$ đơn vị của một sản phẩm nào đó. Hàm số $C(x)$ được gọi là {\bfseries\itshape hàm chi phí}. Nếu số lượng sản phẩm được sản xuất tăng lên từ $x_{1}$ đến $x_{2}$ thì chi phí tăng là $\Delta C=C(x_{2})-C(x_{1})$ và tốc độ biến thiên trung bình của chi  phí là $\frac{\Delta C}{\Delta x}=\frac{C(x_{2})-C(x_{1})}{x_{2}-x_{1}}=\frac{C(x_{1}+\Delta x)-C(x_{1})}{\Delta x}$.
+
+Giới hạn của tỷ số $\frac{\Delta C}{\Delta x}$ khi $\Delta x\to 0$ là tốc độ biến thiên tức thời của chi phí theo số sản phẩm được sản xuất. Các nhà kinh tế học gọi đó là {\itshape hàm chi phí cận biên}. Như vậy, hàm chi phí cận biên là $\lim\limits_{\Delta x\to 0}\frac{\Delta C}{\Delta x}=\frac{\mathrm{d}C}{\mathrm{d}x}=C'(x)$. Do $x$ thường chỉ lấy các giá trị nguyên nên khái niệm $\Delta x\to 0$ là không có nghĩa, do đó ta thường cho $\Delta x=1$ và $n$ đủ lớn để $\Delta x$ nhỏ so với $n$, khi đó $C'(n)\simeq C(n+1)-C(n)$.
+
+Như vậy, chi phí cận biên để sản xuất ra $n$ đơn vị sản phẩm xấp xỉ bằng chi phí để sản xuất thêm một đơn vị sản phẩm.
+\subsection{Hàm doanh thu cận biên}
+Gọi $p(x)$ là giá trên mỗi đơn vị sản phẩm mà công ty quy định nếu bán được $x$ đơn vị. Khi đó, $p(x)$ được gọi là {\itshape hàm cầu} (hay hàm giá cả). Nếu $x$ đơn vị sản phẩm được bán với giá mỗi đơn vị là $p(x)$ thì tổng doanh thu sẽ là $R(x)=xp(x)$ và $R(x)$ được gọi là {\itshape hàm doanh thu}. Đạo hàm $R'(x)$ của hàm doanh thu  $R(x)$ được các nhà kinh tế học gọi là {\itshape hàm doanh thu cận biên}, nó chính là tốc độ biến thiên của doanh thu đối với số đơn vị sản phẩm được bán ra.
+
+Nếu ta bán ra được $x$ đơn vị sản phẩm, thì lợi tức tổng cộng là $P(x)=R(x)-C(x)$ và $P(x)$ được gọi là {\itshape hàm lợi nhuận}. Đạo hàm của hàm số lợi nhuận $P'(x)$ được gọi là {\itshape hàm lợi nhuận cận biên}.
+\subsection{Hàm cầu và thặng dư tiêu dùng}
+\immini{
+Giả sử $p(x)$ là hàm cầu của một loại hàng hóa nào đó. Thông thường, khi bán một lượng hàng hóa cáng lớn thì giá bán càng giảm, vì vậy hàm cầu là hàm nghịch biến. Đồ thị của một hàm cầu được gọi là {\itshape đường cầu} (xem hình vẽ).
+
+Nếu $X$ là lượng hàng hóa hiện có, thì $p=p(X)$ là giá bán hiện thời.
+}{
+\begin{tikzpicture}
+\def\f(#1){3/(#1+1)}
+\def\a{3.5}
+\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,4) node[left]{$p$};
+\draw[smooth] plot[domain=0:5](\x,{\f(\x))});
+\draw[dashed] (\a,0) node[below]{$X$}--(3.5,{\f(\a)}) node[above right]{$p(x)$}--(0,{\f(\a)})node[left]{$P$} (0,0) node[below left]{$O$};
+\end{tikzpicture}
+
+}
+
+ Ta chia đoạn $[0;X]$ thành $n$ đoạn con thì mỗi đoạn có độ dài $\Delta x=\frac{X}{n}$. Chọn $x_{i}^{*}=x_{i}$ là điểm đầu mút bên phải của đoạn con thứ $i$, như trong hình vẽ
+
+\immini{
+Nếu sau khi $x_{i-1}$ đơn vị đầu tiên được bán, chỉ còn tổng cộng $x_{i}$ đơn vị và giá bán trên một đơn vị được thiết lập là $p(x_{i})$ đô la thì có thể bán thêm $\Delta x$ đơn vị (nhưng không nhiều hơn).
+
+Người tiêu dùng trả $p(x_{i})$ đô la là đã trả giá cao cho sản phẩm. Vì vậy, khi trả chỉ $P$ đô la, họ đã tiết kiệm được một số tiền bằng $[p(x_{i})-P]\Delta x$.
+}{
+\begin{tikzpicture}
+\def\f(#1){4.5/(#1+1)}
+\def\a{3.5}
+\foreach \x in {.5,1,1.5,2,2.5,3,3.5}{
+\fill[blue!50] (\x-.5,{\f(\a)}) rectangle (\x,{\f(\x)});
+\draw (\x,{\f(\a)})|-(\x-.5,{\f(\x)}) (\x,.05)--(\x,-.05);
+}
+\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,5) node[left]{$p$};
+\draw[smooth] plot[domain=0:5](\x,{\f(\x))}) (.5,0) node[below]{$x_{1}$} (1.5,0) node[below]{$x_{i}$};
+\draw[dashed] (\a,0) node[below]{$X$}--(3.5,{\f(\a)}) node[above right]{$p(x)$}--(0,{\f(\a)})node[left]{$P$} (0,0) node[below left]{$O$};
+\end{tikzpicture}
+
+}
+
+Xem xét các nhóm người tiêu dùng sẵn lòng mua của mỗi doạn con và cộng số tiền tiết kiệm lại, ta được tổng số tiền tiết kiệm là $\sum\limits_{i=1}^{n}[p(x_{i})-P]\Delta x$. Tổng số này  tương ứng với diện tích các hình chữ nhật trong hình vẽ.
+
+\immini{
+Theo định nghĩa của tích phân, ta có
+
+$\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}[p(x_{i})-P]\Delta x$
+
+$=\int\limits_{0}^{X}[p(x)-P]\mathrm{\ d}x$.
+
+Các nhà kinh tế học gọi kết quả $\int\limits_{0}^{X}[p(x)-P]\mathrm{\ d}x$ là {\itshape thặng dư tiêu dùng} của hàng hóa.
+}{
+\begin{tikzpicture}
+\def\f(#1){3/(#1+1)}
+\def\a{3.5}
+\fill[blue!40] (0,{\f(\a)})--plot[domain=0:\a](\x,{\f(\x)})--cycle;
+\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,4) node[left]{$p$};
+\draw[smooth] plot[domain=0:5](\x,{\f(\x))}) (.5,0) (3,3) node(a)[align=center]{thặng dư \\ tiêu dùng} (2.5,{\f(\a)}) node[below]{$p=P$};
+\draw[->] (a)--++(210:3);
+\draw[dashed] (\a,0) node[below]{$X$}--(3.5,{\f(\a)}) node[above right]{$p(x)$}--(0,{\f(\a)})node[left]{$P$} (0,0) node[below left]{$O$};
+\end{tikzpicture}
+
+}
+
+Nói khác đi, thặng dư tiêu dùng  là số tiền tiết kiệm của người tiêu dùng  khi mua hàng hóa với giá $P$, tương ứng với lượng cầu  $X$. hình vẽ diễn giải thặng dư tiêu dùng là diện tích dưới đường cầu và trên đường $p=P$.
+\subsection{Hàm cung và thặng dư sản xuất}
+Để đưa ra mối liên hệ giữa  giá bán của  một loại hàng hóa và số lượng  đơn vị sản phẩm mà các doanh nghiệp sẽ sản xuất với mức giá đó thì các nhà kinh tế  học đưa ra khái niệm {\itshape hàm cung} $p_{s}(x)$. Giá bán càng cao, nhà sản xuất sẽ sản xuất càng nhiều đơn vị sản phẩm. Vì vậy, $p_{s}(x)$ là hàm đồng biến theo $x$. Cho $X$ là lượng hàng hóa được sản xuất hiện thời và cho $P=p_{s}(X)$ là giá hiện thời. Một số doanh nghiệp  muốn sản xuất và bán hàng hóa với mức giá thấp hơn và vì vậy nhận được nhiều hơn mức giá tối thiểu của họ. Mức dư ra được gọi là {\itshape thặng dư sản xuất}. Tương tự với lập luận như thặng dư tiêu dùng, ta chứng minh được rằng thặng dư sản xuất được tính bởi tích phân $\int\limits_{0}^{X}[P-p_{s}(x)]\mathrm{\ d}x$.

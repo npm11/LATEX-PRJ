@@ -1,0 +1,181 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHƯƠNG TRÌNH MẶT PHẲNG}
+	{\chuyende}
+	{1.4.4.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Véctơ pháp tuyến. Cặp véctơ chỉ phương của mặt phẳng}
+	\begin{center}
+		\begin{tikzpicture}[line join = round, line cap=round,>=stealth,font=\footnotesize,scale=0.8]
+			\def\r{9}
+			\path 
+			(-2,0) coordinate (A)
+			(3.8,0) coordinate (B)
+			(-1.5,3) coordinate (D)
+			($(B)+(D)-(A)$)coordinate (C)
+			(-2+\r,0) coordinate (E)
+			(3.8+\r,0) coordinate (F)
+			(-1.5+\r,3) coordinate (H)
+			($(F)+(H)-(E)$)coordinate (G)
+			(0,1.2) coordinate (M_0)
+			(0,5) coordinate (J)
+			(0,3.5) coordinate (K)
+			(0,4.5) coordinate (L)
+			(0,-0.3) coordinate (I)
+			(intersection of M_0--I and A--B) coordinate (N)
+			(7.8,0.5)coordinate (Q)	
+			(10,2.5)coordinate (R)	
+			(7.3,0.8)coordinate (S)	
+			(11,0.8)coordinate (T)
+			(8,3.6)	coordinate (A')
+			(9.1,4.7)	coordinate (B')
+			(9,3.7)	coordinate (C')
+			(10.2,3.7)	coordinate (D')
+			(intersection of Q--R and S--T) coordinate (U)
+			;
+			\coordinate (P) at ($(M_0)!1!-90:(K)$);
+			\draw 	(A)--(B)-- (C)--(D)--cycle;
+			\draw 	(E)--(F)--(G)--(H)--cycle;
+			\draw [dashed](M_0)--(N) ;
+			\draw (M_0)--(J) (N)--(I) (Q)--(R) (S)--(T);
+			\draw (M_0) node [left]{$M_0$};
+			\fill (U)circle (1 pt) node [above left]{$M_0$};
+			\draw [->,color=red] (K)--(L)node[left] {$\overrightarrow{n}$};
+			\draw [->,color=red] (A')--(B')node[shift={(-150:6mm)}] {$\overrightarrow{a}$};
+			\draw [->,color=red] (C')--(D')node[shift={(150:5mm)}] {$\overrightarrow{b}$};
+			\draw pic[draw,angle radius=5 pt] {right angle = P--M_0--K}; 
+			\begin{scope}
+				\clip (D)--(C)--(B);
+				\draw (C) circle (5mm);
+			\end{scope}
+			\draw (C)node[shift={(-140:2.7mm)}]{$\alpha$};
+			\begin{scope}
+				\clip (H)--(G)--(F);
+				\draw (G) circle (5mm);
+			\end{scope}
+			\draw (G)node[shift={(-140:2.7mm)}]{$\alpha$};
+			\draw (1,-.2) node[below]{$a)$};
+			\draw (10,-.2) node[below]{$b)$};		
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Cho mặt phẳng $(\alpha)$.
+		\begin{itemize}
+			\item  Nếu véctơ $\overrightarrow{n}$ khác $\overrightarrow{0}$ và có giá vuông góc với $(\alpha)$ thì $\overrightarrow{n}$ được gọi là véctơ pháp tuyến của $(\alpha)$.
+			\item  Nếu hai véctơ $\overrightarrow{a}, \overrightarrow{b}$ không cùng phương, có giá song song hoặc nằm trong $(\alpha)$ thì $\overrightarrow{a}$, $\overrightarrow{b}$ được gọi là cặp véctơ chỉ phương của $(\alpha)$.
+		\end{itemize}
+	\end{itemize}
+	\begin{nx}
+		\begin{itemize}
+			\item Nếu hai véctơ $\vec{a} = \left(a_1; a_2; a_3\right)$, $\vec{b} = \left(b_1; b_2; b_3\right)$ là cặp véctơ chỉ phương của mặt phẳng $(P)$ thì \begin{center}
+				\fbox{$\vec{n}= [\vec{a}, \vec{b}]=\left(\left|\begin{array}{ll}a_2 & a_3 \\ b_2 & b_3\end{array}\right| ;\left|\begin{array}{ll}a_3 & a_1 \\ b_3 & b_1\end{array}\right| ;\left|\begin{array}{ll}a_1 & a_2 \\ b_1 & b_2\end{array}\right|\right)=\left(a_2b_3-a_3b_2;a_3b_1-a_1b_3;a_1b_2-a_2b_1\right)$}
+			\end{center}
+			là một véctơ pháp tuyến của mặt phẳng $(P)$.
+			\item Một mặt phẳng hoàn toàn được xác định khi biết một điểm và một véctơ pháp tuyến hoặc một điểm và một cặp véctơ chỉ phương của mặt phẳng đó.
+			\item Nếu $\overrightarrow{n}$ là một véctơ pháp tuyến của mặt phẳng $(\alpha)$ thì $k \overrightarrow{n}\,(k \neq 0)$ cũng là một véctơ pháp tuyến của $(\alpha)$.
+		\end{itemize}
+	\end{nx}
+	\subsubsection{Phương trình tổng quát của mặt phẳng}
+	\begin{itemize}
+		\item Cho mặt phẳng $(\alpha)$ có phương trình tổng quát là \fbox{$A x+B y+C z+D=0$}. Khi đó
+		\begin{itemize}
+			\item Mặt phẳng $(\alpha)$ có một vectơ pháp tuyến là $\overrightarrow{n}=(A ; B ; C)$.
+			\item $N\left(x_0 ; y_0 ; z_0\right) \in(\alpha) \Leftrightarrow A x_0+B y_0+C z_0+D=0$.
+		\end{itemize}
+		\item Mỗi phương trình $Ax+By+Cz+D=0$ (trong đó $A$, $B$, $C$ không đồng thời bằng $0$) đều là phương trình của một mặt phẳng xác định.
+	\end{itemize}
+	\begin{nx}
+		\begin{itemize}
+			\item Trong không gian $O x y z$, phương trình mặt phẳng đi qua điểm $M_0\left(x_0 ; y_0 ; z_0\right)$ và có vectơ pháp tuyến $\overrightarrow{n}=(A ; B ; C)$ là
+			\begin{center}
+				$	A\left(x-x_0\right)+B\left(y-y_0\right)+C\left(z-z_0\right)=0$ \\
+				hay $A x+B y+C z+D=0 \text { với } D=-A x_0-B y_0-C z_0 $.
+			\end{center}
+			\item Do $a, b, c$ đều khác $0$ nên có thể viết lại phương trình trên thành 
+			\begin{center}
+				\fbox{$\dfrac{x}{a} + \dfrac{y}{b} + \dfrac{z}{c} =1$.}
+			\end{center}
+			Phương trình này gọi là \textit{phương trình mặt phẳng theo đoạn chắn}.
+		\end{itemize}
+	\end{nx}
+	\subsubsection{Vị trí tương đối giữa hai mặt phẳng}
+	\begin{itemize}
+		\item Cho mặt phẳng $(P_1)$ có phương trình tổng quát là $A_1 x + B_1 y + C_1 z + D_1 = 0$ và mặt phẳng $(P_2)$ có phương trình tổng quát là $A_2 x + B_2 y + C_2 z + D_2 = 0$.
+		\item Gọi $\overrightarrow{n}_1 = \left(A_1 ; B_1 ; C_1\right)$, $\overrightarrow{n}_2 = \left(A_2 ; B_2 ; C_2\right)$ lần lượt là vectơ pháp tuyến của hai mặt phẳng $(P_1)$, $(P_2)$. Khi đó
+		\begin{itemize}
+			\item $(P_1) \parallel (P_2)$ khi và chỉ khi tồn tại số thực $k \neq 0$ sao cho $ \heva{&\overrightarrow{n}_1 = k \overrightarrow{n}_2 \\ &D_1 \neq k D_2.}$
+			
+			\item $(P_1) \equiv (P_2) $ khi và chỉ khi tồn tại số thực $k \neq 0$ sao cho $ \heva{&\overrightarrow{n_1} = k\overrightarrow{n_2}\\&D_1= kD_2.}$
+			
+			\item $(P_1)$ cắt $(P_2)$ khi và chỉ khi $\overrightarrow{n_1}$ và $\overrightarrow{n_2}$ không cùng phương.
+			\item $ (P_1) $ vuông góc $ (P_2) $ khi và chỉ khi
+			\begin{center}
+				\fbox{$
+					\overrightarrow{n_1} \perp \overrightarrow{n_2}
+					\Leftrightarrow \overrightarrow{n_1} \cdot \overrightarrow{n_2} = 0
+					\Leftrightarrow A_1A_2 + B_1B_2 + C_1C_2 = 0.
+					$}
+			\end{center}
+		\end{itemize}
+	\end{itemize}
+	
+	
+	\subsubsection{Khoảng cách}
+	\begin{itemize}
+		\item Cho mặt phẳng $(\alpha)$ có phương trình $Ax + By + Cz + D = 0$ và điểm $M_0(x_0; y_0; z_0)$. Khoảng cách từ điểm $M_0$ đến mặt phẳng $(\alpha)$ được tính theo công thức
+		\begin{center}
+			\fbox{$\mathrm{d}\left(M_0,(\alpha) \right)= \dfrac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}.$}
+		\end{center}
+		\item Hai mặt phẳng $\left( P \right)$ và $\left( Q \right)$ song song. Lấy điểm $M \in (P)$.
+		Khi đó
+		\[\mathrm{d}\left( \left( P \right),\left( Q \right) \right)=\mathrm{d}\left( M,\left( Q \right) \right).\]
+	\end{itemize}
+	\subsubsection{Góc}
+	Góc giữa hai mặt phẳng $(P)$ và $(P')$ có véctơ pháp tuyến lần lượt là $\overrightarrow{n}=\left (n_1;n_2;n_3 \right )$ và $\overrightarrow{n}'=\left (n_1';n_2';n_3' \right )$ được tính bởi công thức
+	\begin{center}
+		\fbox{$\cos \left((P),(P')\right)=\left |\cos\left (\overrightarrow{n},\overrightarrow{n}' \right ) \right |=\dfrac{\left |\overrightarrow{n}\cdot\overrightarrow{n}' \right |}{\left |\overrightarrow{n} \right |\cdot\left |\overrightarrow{n}' \right |}=\dfrac{\left |n_1\cdot n_1'+n_2\cdot n_2'+n_3\cdot n_3' \right |}{\sqrt{{n_1}^2+{n_2}^2+{n_3}^2}\cdot\sqrt{{n_1'}^2+{n_2'}^2+{n_3'}^2}}.$}
+	\end{center}
+	\subsubsection{Một số công thức tính nhanh quan trọng}
+	\begin{listEX}[1]
+		\item Mặt phẳng phân giác của hai mặt phẳng giao nhau $(P_1)\colon A_1x+B_1y+C_1z+D_1=0$ và $(P_1)\colon A_2x+B_2y+C_2z+D_2=0$ có phương trình
+		\begin{center}
+			\fbox{$\dfrac{A_1x+B_1y+C_1z+D_1}{\sqrt{A_1^2+B_1^2+C_1^2}}=\pm\dfrac{A_2x+B_2y+C_2z+D_2}{\sqrt{A_2^2+B_2^2+C_2^2}}.$}
+		\end{center}
+		\item Khoảng cách giữa hai mặt phẳng song song với nhau $(P_1)\colon Ax+By+Cz+D_1=0$ và $(P_2)\colon Ax+By+Cz+D_2=0$ là
+		\begin{center}
+			\fbox{$\mathrm{d}\left((P_1),(P_2)\right)=\dfrac{|D_1-D_2|}{\sqrt{A^2+B^2+C^2}}.$}
+		\end{center}
+		\item Mặt phẳng song song và cách đều hai mặt phẳng song song với nhau $(P_1)\colon Ax+By+Cz+D_1=0$ và $(P_2)\colon Ax+By+Cz+D_2=0$ có phương trình là
+		\begin{center}
+			\fbox{$Ax+By+Cz+\dfrac{D_1+D_2}{2}=0.$}
+		\end{center}
+		\item Mặt phẳng $(P)$ đi qua $M$ và cách điểm $N$ một khoảng lớn nhất
+		\begin{center}
+			\fbox{$(P)\colon \heva{&M\in (P)\\&\vec{n}=\vec{MN}.}$}
+		\end{center}
+		\item Mặt phẳng $(P)$ chứa $d$ và cách điểm $M\notin d$ một khoảng lớn nhất
+		\begin{center}
+			\fbox{$(P)\colon \heva{&A\in d\\&\vec{n}=\left[\vec{u_d},\left[\vec{u_d},\vec{MA}\right]\right].}$}
+		\end{center}
+		\begin{nx}
+			\begin{itemize}
+				\item Mặt phẳng $(P)$ khi thỏa mãn điều kiện này thì thì sẽ nhận véctơ $\vec{MH}$ ($H$ là hình chiếu của $M$ lên $d$) làm véctơ pháp tuyến.
+				\item $\left[\vec{MA},\vec{u}\right]$ chính là véctơ có phương song song với mặt phẳng $(P)$.
+			\end{itemize}
+		\end{nx}
+		\item Mặt phẳng $(Q)$ chứa đường thẳng $d$ và tạo với mặt phẳng $(P)$ cho trước một góc nhỏ nhất
+		\begin{center}
+			\fbox{$(Q)\colon \heva{&A\in d\\&\vec{n_Q}=\left[\vec{u_d},\left[\vec{u_d},\vec{n_P}\right]\right].}$}
+		\end{center}
+		\item Mặt phẳng $(P)$ chứa đường thẳng $d$ và tạo với đường thẳng $d'$ cho trước một góc lớn nhất
+		\begin{center}
+			\fbox{$(P)\colon \heva{&A\in d\\&\vec{n}=\left[\vec{u_d},\left[\vec{u_d},\vec{u_{d'}}\right]\right].}$}
+		\end{center}
+	\end{listEX}
+\end{tomtat}

@@ -1,0 +1,40 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{ĐỊNH NGHĨA PHÉP TOÁN MỚI}
+	{TOÁN 4}
+	{\namhoc}
+\end{name}
+
+
+\begin{tomtat}
+\begin{itemize}
+	\item Bốn phép toán cơ bản $+$; $-$; $\times$ và $\div$
+	\item Dựa vào bốn phép toán cơ bản, chúng ta có thể định nghĩa phép toán mới.
+	\item Trong phép toán mới, số liệu đầu vào sẽ đưa ra một kết quả mới.
+	\item Chúng ta có thể định nghĩa một phép toán mới bằng lời văn hoặc bằng kí hiệu.
+	\item Ví dụ
+	\begin{listEX}[1]
+		\item Phép toán $A$ là phép toán lấy tổng hai số cho trước rồi nhân với $2$.
+		\item $a\ominus b=(a+b)\times 2$.
+	\end{listEX}
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, font = \large, scale = 1]
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 2cm, rotate = 0] (r) at (0,0) {$a\ominus b = (a+b)\times 2$};
+			\draw[stealth-] ($(r.north west)+(-90:.5)$) --++(-2,0) node[midway,above] {$a=2$};
+			\draw[stealth-] ($(r.south west)+(90:.5)$) --++(-2,0) node[midway,below] {$b=3$};
+			\draw[-stealth] (r.0) --++(1,0) node[right] {$(2+3)\times 2=10$};
+		\end{tikzpicture}
+	\end{center}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Đầu vào của phép toán có thể nhiều hơn $2$ giá trị.
+		\item Đầu vào có thể là giá trị của một phép toán khác
+		\begin{eqnarray*}
+			&&a\ominus b = (a+b)\times 2\\
+			&&a\ominus (a\ominus b)=a\ominus \left[(a+b)\times 2\right]
+		\end{eqnarray*}
+		\item Ký hiệu phép toán có nhiều dạng như $\ominus$; $\oplus$; $\odot$; $\ldots$
+	\end{itemize}
+\end{luuy}
+\end{tomtat}

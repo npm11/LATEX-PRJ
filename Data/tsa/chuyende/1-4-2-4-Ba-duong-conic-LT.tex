@@ -1,0 +1,356 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{BA ĐƯỜNG CONIC}
+	{\chuyende}
+	{1.4.2.4}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Elip}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\a{3};\def\b{2};
+			\def\xmax{4.5}
+			\def\ymax{3}
+			\pgfmathsetmacro \c{sqrt(\a^2-\b^2)}
+			\pgfmathsetmacro \dc{(\a^2)/(\c)}
+			\draw[-stealth] (-\xmax,0)--(\xmax,0) node[below]{$x$};
+			\draw[-stealth] (0,-\ymax)--(0,\ymax) node[right]{$y$};
+			%Gán tọa độ.
+			\coordinate (O) at (0,0);
+			%Hình chữ nhật cơ sở
+			\fill[mauchuong!30,opacity=.3] (-\a,\b) rectangle (\a,-\b);
+			\draw[dashed] (-\a,\b) rectangle (\a,-\b);
+			\path
+			(-\a,0) coordinate (A_1)
+			(\a,0) coordinate (A_2)
+			(-\c,0) coordinate (F_1)
+			(\c,0) coordinate (F_2)
+			(0,-\b) coordinate (B_1)
+			(0,\b) coordinate (B_2)
+			(O)+(180:\a+2) coordinate (1)
+			(O)+(0:\a+2) coordinate (2)
+			(O)+(-90:\b+2) coordinate (3)
+			(O)+(90:\b+2) coordinate (4)
+			(\dc,\ymax) coordinate (5)
+			(\dc,-\ymax) coordinate (6)
+			(-\dc,\ymax) coordinate (7)
+			(-\dc,-\ymax) coordinate (8)
+			
+			;
+			\path ($(O)+(45:{\a} and {\b})$) coordinate (M);
+			%Vẽ đường chuẩn
+			\draw[color=mauchuong] (5)--(6) node[below] {$x=\dfrac{a}{e}$}
+			(7)--(8) node[below] {$x=-\dfrac{a}{e}$}
+			;
+			
+			%Vẽ đường Elip tâm O.
+			\draw[thick,color=mauchuong] (O) ellipse({\a} and {\b});
+			%Vẽ MF1 và MF2
+			\draw[dashed] (F_1)--(M)--(F_2);
+			%Gán nhãn.
+			\foreach \x/\y in {O/225,A_1/135,A_2/45,B_2/45,B_1/-45,F_1/-90,F_2/-90,M/30}{\fill (\x) circle(1pt) ($(\x)+(\y:0.4cm)$) node{$\x$};}
+		\end{tikzpicture}
+	\end{center}
+	Trong mặt phẳng toạ độ $Oxy$, cho trước $2$ điểm $F_1(-c;0)$,  $F_2(c;0)$ và số dương $a$ cho trước sao cho $a>c$. Khi đó:
+	\begin{itemize}
+		\item  Tập hợp tất cả điểm $M(x;y)$ thỏa $MF_1+MF_2=2a$ là một Elip.
+		\item  Phương trình chính tắc của Elip là \[\fbox{$\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$}\]
+		trong đó $b^2=a^2-c^2$.
+		\item Hình dạng Elip và các thông số:
+		\begin{itemize}
+			\item Đỉnh $A_1(-a;0)$; $A_2(a;0)$; $B_1(0,-b)$; $B_2(0,b)$.
+			\item Trục lớn $A_1A_2=2a$.
+			\item Trục bé $B_1B_2=2b$.
+			\item Tiêu cự $F_1F_2=2c$ và $a^2=b^2+c^2$.
+			\item Tọa độ $A_1(-a;0)$, $A_2(a;0)$, $B_1(0;-b)$, $B_2(0;b)$.
+			\item Elip có một tâm đối xứng $O(0;0)$.
+			\item Elip có hai trục đối xứng $Ox$ và $Oy$.
+			\item Tâm sai $e=\dfrac{c}{a}<1$.
+			\item Phương trình các cạnh chứa hình chữ nhật cơ sở $x=\pm a$; $x=\pm b$.
+			\item Độ dài bán kính qua tiêu của $M(x;y)$ thuộc $(E)$
+			\[
+			MF_1=a+\dfrac{c}{a}x;\,MF_2=a-\dfrac{c}{a}x
+			\]
+			\item Đường chuẩn của $(E)$ là $x=\pm \dfrac{a}{e}$.
+			\item Diện tích $S_{(E)}=\pi ab$.
+		\end{itemize}
+		\item Tiếp tuyến của Elip
+		\begin{itemize}
+			\item Phương trình tiếp tuyến tại điểm $M(x_0;y_0)$ thuộc $(E):\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ là 
+			\[
+			(\Delta)\colon\dfrac{x_0x}{a^2}+\dfrac{y_0y}{b^2}=1.
+			\]
+			\item Điều kiện tiếp xúc của đường thẳng và Elip
+			\begin{itemize}
+				\item Cho Elip 
+				\[(E)\colon \dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\]
+				\item và đường thẳng 
+				\[\Delta\colon Ax+By+C=0.\]
+				\item Điều kiện để $\Delta$ tiếp xúc với $(E)$ là 
+				\[A^2 a^2+B^2 b^2=C^2.\]
+			\end{itemize} 
+		\end{itemize}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Tổng khoảng cách từ mỗi điểm trên Elip tới hai tiêu cự bằng $2a$.
+			\item Tỉ số của khoảng cách từ một điểm $M$ bất kì thuộc đường Elip đến tiêu điểm và khoảng cách từ điểm đó đến đường chuẩn tương ứng luôn bằng tâm sai của Elip.
+			\[\dfrac{M F_1}{\mathrm{d}\left(M; \Delta_1\right)}=\dfrac{M F_2}{\mathrm{d}\left(M; \Delta_2\right)}=e.\]
+		\end{itemize}
+	\end{luuy}
+	%---------------------
+	\subsubsection{Hypebol}
+	\begin{center}
+		\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth,font=\footnotesize]
+			\def\xmax{4}
+			\def\ymax{3.5}
+			
+			\def\b{1.8}
+			\def\a{2}
+			\pgfmathsetmacro{\bb}{1/(\b^2)}
+			\pgfmathsetmacro \c{sqrt(\a^2+\b^2)}
+			\pgfmathsetmacro{\e}{\c/\a}
+			\pgfmathsetmacro{\dc}{\a^2/\c}
+			\def\xm{3} %chú ý xm lớn hơn a
+			\pgfmathsetmacro \ym{sqrt(((\xm^2)/(\a^2)-1)/\bb)}
+			\fill[mauchuong!30,opacity=.3] (-\a,\b) rectangle (\a,-\b);
+			\draw[dashed] (-\a,\b) rectangle (\a,-\b);
+			\draw[-stealth] (-\xmax,0)--(\xmax,0) node[below]{$x$};
+			\draw[-stealth] (0,-\ymax)--(0,\ymax) node[right]{$y$};
+			\draw (0,0) node[below left]{$O$};
+			\path
+			(-\c,0) coordinate (F_1)
+			(\c,0) coordinate (F_2)
+			(3,\ym) coordinate (M)
+			(-\a,0) coordinate (A_1)
+			(\a,0) coordinate (A_2)
+			(-\dc,\ymax) coordinate (1)
+			(-\dc,-\ymax) coordinate (2)
+			(\dc,\ymax) coordinate (3)
+			(\dc,-\ymax) coordinate (4)
+			(0,-\b) coordinate (B_1)
+			(0,\b) coordinate (B_2)
+			;
+			\draw[thick,domain=\a:\xmax,color=mauchuong] plot(\x,{sqrt(((\x^2)/(\a^2)-1)/\bb)});
+			\draw[thick,domain=\a:\xmax,color=mauchuong] plot(\x,{-sqrt(((\x^2)/(\a^2)-1)/\bb)});
+			\draw[thick,domain=\a:\xmax,xscale=-1,color=mauchuong] plot(\x,{sqrt(((\x^2)/(\a^2)-1)/\bb)});
+			\draw[thick,domain=\a:\xmax,xscale=-1,color=mauchuong] plot(\x,{-sqrt(((\x^2)/(\a^2)-1)/\bb)});
+			\draw[color=mauchuong] 
+			(1)--(2) node[below] {$x=-\dfrac{a}{e}$}
+			(3)--(4) node[below] {$x=\dfrac{a}{e}$};
+			\draw[dashed] (F_1)--(M)--(F_2);
+			\foreach \x/\g in {F_1/-150,F_2/-30,A_1/-135,A_2/-45,M/0,B_1/-45,B_2/45}\fill (\x) circle (1pt)+(\g:5mm) node{$\x$}; 
+		\end{tikzpicture}
+	\end{center}
+	Trong mặt phẳng toạ độ $Oxy$, cho trước $2$ điểm $F_1(-c;0)$, $F_2(c;0)$ và số dương $a$ cho trước sao cho $a<c$. Khi đó
+	\begin{itemize}
+		\item Tập hợp các điểm $M$ sao cho $\left|M F_1-M F_2\right|=2 a$ được gọi là đường Hypebol (hay Hypebol). 
+		\item Phương trình chính tắc của Hypebol là
+		\[\fbox{$\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$}\]
+		trong đó $a,b>0$; $b^2=a^2-c^2$.
+		\item Hình dạng Hypebol và các thông số
+		\begin{itemize}
+			\item Đỉnh $A_1(-a,0)$; $A_2(a;0)$.
+			\item Tiêu điểm $F_1(-c,0)$ và $F_2(c,0)$.
+			\item Tiêu cự $F_1 F_2=2c=2\sqrt{a^2+b^2}$.
+			\item Trục thực có độ dài bằng $2a$.
+			\item Trục ảo có độ dài bằng $2b$.
+			\item Hypebol có một tâm đối xứng $O(0;0)$.
+			\item Hypebol có hai trục đối xứng $Ox$ và $Oy$.
+			\item Tâm sai $e=\dfrac{c}{a}>1$.
+			\item Phương trình các cạnh chứa hình chữ nhật cơ sở $x=\pm a$; $x=\pm b$.
+			\item Độ dài bán kính qua tiêu của $M(x;y)$ thuộc $(H)$
+			\[
+			MF_1=\left|a+\dfrac{c}{a}x\right|;\,MF_2=\left|a-\dfrac{c}{a}x\right|
+			\]
+			\item Đường chuẩn của $(H)$ là $x=\pm \dfrac{a}{e}$.
+			\item Hypebol có hai đường tiệm cận có phương trình $y=\pm \dfrac{b}{a}x$.
+		\end{itemize}
+		\item Tiếp tuyến của Hypebol
+		\begin{itemize}
+			\item Phương trình tiếp tuyến tại điểm $M(x_0;y_0)$ thuộc $(H):\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ là 
+			\[
+			(\Delta)\colon\dfrac{x_0x}{a^2}-\dfrac{y_0y}{b^2}=1.
+			\]
+			\item Điều kiện tiếp xúc của đường thẳng và Hypebol
+			\begin{itemize}
+				\item Cho Hypebol 
+				\[(H)\colon \dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\]
+				\item và đường thẳng 
+				\[\Delta\colon Ax+By+C=0.\]
+				\item Điều kiện để $\Delta$ tiếp xúc với $(H)$ là 
+				\[A^2a^2-B^2b^2=C^2.\]
+			\end{itemize} 
+		\end{itemize}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trị tuyệt đối hiệu khoảng cách từ mỗi điểm trên Hypebol tới hai tiêu cự bằng $2a$.
+			\item Tỉ số của khoảng cách từ một điểm $M$ bất kì thuộc đường Hypebol đến tiêu điểm và khoảng cách từ điểm đó đến đường chuẩn tương ứng luôn bằng tâm sai của Hypebol.
+			\[\dfrac{M F_1}{\mathrm{d}\left(M; \Delta_1\right)}=\dfrac{M F_2}{\mathrm{d}\left(M; \Delta_2\right)}=e.\]
+		\end{itemize}
+	\end{luuy}
+	%---------------------
+	\subsubsection{Parabol}
+	\begin{center}
+		\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth,font=\footnotesize]
+			\def\xmax{3}
+			\def\ymax{3.5}
+			\draw[-stealth] (-\xmax,0)--(\xmax,0) node[below]{$x$};
+			\draw[-stealth] (0,-\ymax)--(0,\ymax) node[right]{$y$};
+			\draw (0,0) node[below left]{$O$};
+			\def\p{2}
+			\def\xm{2}
+			\pgfmathsetmacro \ym{sqrt(2*\p*\xm)}
+			\path
+			(-\p/2,\ymax) coordinate (1)
+			(-\p/2,-\ymax) coordinate (2) node[left] {$\Delta$}
+			(\p/2,0) coordinate (F)
+			(\xm,\ym) coordinate (M)
+			($(1)!(M)!(2)$) coordinate (N)
+			(-\p/2,0) coordinate (H)
+			;
+			\draw
+			pic[draw, thin, angle radius = 6pt]{right angle = 2--N--M}
+			;
+			\draw[thick, color=mauchuong] (1)--(2);
+			\draw[thick,domain=0:\xmax,color=mauchuong] plot(\x,{sqrt(2*\p*\x)});
+			\draw[thick,domain=0:\xmax,color=mauchuong] plot(\x,{-sqrt(2*\p*\x)});
+			\draw[dashed] (N)--(M)--(F);
+			\foreach \x/\g in {F/-90,M/90,H/-135}\fill (\x) circle (1pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	Cho một điểm $F$ cố định và một đường thẳng $\Delta$ cố định không đi qua $F$. 
+	\begin{itemize}
+		\item Tập hợp các điểm $M$ cách đều $F$ và $\Delta$ được gọi là đường Parabol (hay Parabol).
+		\item Phương trình chính tắc của Parabol
+		\[
+		\fbox{$y^2=2px$}
+		\]
+		với $p>0$.
+		\item Hình dạng Parabol và các thông số
+		\begin{itemize}
+			\item Đỉnh $(0;0)$.
+			\item Tiêu điểm $F\left(\dfrac{p}{2};0\right)$.
+			\item Tham số tiêu $p$ là khoảng cách từ $F$ đến $\Delta$.
+			\item Bán kính qua tiêu $MF=x+\dfrac{p}{2}$.
+			\item Parabol có một trục đối xứng $Ox$.
+			\item Tâm sai $e=1$.
+			\item Đường chuẩn $x=-\dfrac{p}{2}$.
+		\end{itemize}
+		\item Tiếp tuyến của Parabol
+		\begin{itemize}
+			\item Phương trình tiếp tuyến tại điểm $M(x_0;y_0)$ thuộc $(P)\colon y^2=2px$ là 
+			\[
+			(\Delta)\colon y_0y=p\left(x+x_0\right).
+			\]
+			\item Điều kiện tiếp xúc của đường thẳng và Parabol
+			\begin{itemize}
+				\item Cho Parabol 
+				\[(H)\colon y^2=2px\]
+				\item và đường thẳng 
+				\[\Delta\colon Ax+By+C=0.\]
+				\item Điều kiện để $\Delta$ tiếp xúc với $(P)$ là 
+				\[pB^2=2AC.\]
+			\end{itemize} 
+		\end{itemize}
+	\end{itemize}
+	\subsubsection{Đường conic}
+	\begin{center}
+		\tdplotsetmaincoords{70}{0}
+		\begin{tikzpicture}[declare function={radius(\x,\y,\z)=\z/(1+\y*cos(\x));
+				h(\x)=2.5*(2-\x);},scale=2,set scale/.code={\xdef\msc{#1}}]
+			\begin{scope}[tdplot_main_coords]
+				\begin{scope}[canvas is xy plane at z=0]
+					\path[fill=orange!30] (0,0) circle (2);
+					\coordinate (l) at (10:2);
+					\coordinate (r) at (170:2);
+					\draw[dashed,name path=back] (l) arc(10:170:2);
+					\draw[thick,name path=front] (r) arc(170:370:2);
+				\end{scope}
+				\begin{scope}[on background layer]
+					\draw[fill=orange!10] (l) -- (0,0,5) -- (r);   
+				\end{scope}
+				\path[name path global=coat] (l) -- (0,0,5) -- (r);   
+				\pgfmathsetmacro{\meps}{0}
+				%\pgfmathsetmacro{\msc}{0.75}
+				\path[fill=blue] plot[variable=\x,domain=-180:180,samples=72,set scale=0.75] 
+				({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+				%\pgfmathsetmacro{\msc}{0.76}
+				\fill[blue!60] plot[variable=\x,domain=170:370,samples=72,set scale=0.76] 
+				({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+				--
+				plot[variable=\x,domain=370:170,samples=72,set scale=0.75] 
+				({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+				-- cycle  ;
+				\pgfmathsetmacro{\meps}{0.15}
+				\path[fill=green!30!black] plot[variable=\x,domain=-180:180,samples=72,set
+				scale=1.25] 
+				({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+				\fill[green!70!black] plot[variable=\x,domain=170:370,samples=72,set
+				scale=1.265]  ({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+				-- plot[variable=\x,domain=370:170,samples=72,set
+				scale=1.25]  ({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+				\pgfmathsetmacro{\meps}{1.5}
+				\path[fill=red!80!black] plot[variable=\x,domain=-70.6:70.6,samples=72,set
+				scale=3] 
+				({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+				\path[fill=red!80] plot[variable=\x,domain=-70.6:10,samples=72,set
+				scale=3]   ({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+				-- plot[variable=\x,domain=10:-69.6,samples=72,set
+				scale=3.05]   ({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+				-- cycle;
+				\pgfmathsetmacro{\meps}{4}
+				\path[fill=orange!80!black] plot[variable=\x,domain=-51.4:51.4,samples=72,set
+				scale=7] 
+				({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+				\path[fill=orange!60] plot[variable=\x,domain=-51.4:10,samples=72,set
+				scale=7] 
+				({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+				-- plot[variable=\x,domain=10:-50,samples=72,set
+				scale=7.15] 
+				({radius(\x,\meps,\msc)*cos(\x)},
+				{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))}) -- cycle;
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	Đường conic là một đường cong bậc hai tạo nên bằng cách cắt một mặt nón tròn xoay bằng một mặt phẳng.
+	\begin{itemize}
+		\item Mặt phẳng vuông góc với trục của mặt nón: thu được đường tròn.
+		\item Mặt phẳng đi qua trục mặt nón và cắt đường sinh, hay mặt phẳng cắt mọi đường sinh của mặt nón: thu được đường Elip.
+		\item Mặt phẳng song song với chỉ một đường sinh: thu được đường Parabol.
+		\item Mặt phẳng song song với hai đường sinh của mặt nón: thu được đường hyperbol.
+	\end{itemize}
+	\subsubsection{Đường Conic trong cuộc sống}
+	\begin{listEX}[1]
+		\item Tia nước bắn ra từ đài phun nước, đường đi bổng của quả bóng là những hình ảnh về đường Parabol.
+		\item Khi nghiêng cốc tròn, mặt nước trong cốc có hình Elip. Tương tự, dưới ánh sáng mặt trời, bóng của một quả bóng, nhìn chung là một Elip.
+		\item Ánh sáng phát ra từ một bóng đèn LED trên trần nhà có thể tạo nên trên tường các nhánh Hypebol.
+		\item Nhiều công trình kiến trúc có hình Elip, Parabol hay Hypebol.
+		\item Trong vũ trụ bao la, ánh sáng đóng vai trò sứ giả truyền tin. Ánh sáng phát ra từ một thiên thể sẽ mang những thông tin về nơi nó xuất phát. Khi nhận được ánh sáng, các nhà khoa học sẽ dựa vào đó để nghiên cứu, khám phá thiên thể. Trong thiên văn học, các gương trong kính thiên văn giúp nhà khoa học nhận được hình ảnh quan sát rõ nét hơn, ánh sáng thu được có các chỉ số phân tích rõ hơn.
+		\item Anten vệ tinh Parabol là thiết bị thu tín hiệu truyền về từ vệ tinh. Tín hiệu sau khi gặp Parabol bị hắt lại và hội tụ về điểm thu được đặt lại tiêu điểm của Parabol.
+		\item Đèn pha đáy Parabol giúp ánh sáng có thể phát xa (chẳng hạn giúp đèn ô tô có thể chiếu xa). Ánh sáng xuất phát từ vị trí tiêu điểm của Parabol, chiếu vào đáy đèn, các tia sáng bị hắt lại thành các tia sáng nằm trên các đường thẳng song song.
+		\item Trong y học, để tán sỏi thận người ta có thể dùng chùm tia laser phát ra từ một tiêu điểm của gương Elip để sau khi phản xạ sẽ hội tụ tại tiêu điểm còn lại cũng chính là vị trí sỏi.
+		\item Tháp giải nhiệt hình Hypebol trong lò phản ứng hạt nhân hay trong nhà máy nhiệt điện có kiến trúc đảm bảo độ vững chãi, tiết kiệm nguyên vật liệu và giúp quá trình tỏa nhiệt được thuận lợi.
+		\item Bằng các quan sát và phân tích thiên văn, người ta đưa ra định luật nói rằng các hành tinh trong hệ mặt trời chuyển động theo quỹ đạo là các đường Elip nhận tâm Mặt trời là tiêu điểm.
+		\item $\ldots$
+	\end{listEX}
+\end{tomtat}
+%%%%%%%%%%%%%%%%%%%%%%%%%

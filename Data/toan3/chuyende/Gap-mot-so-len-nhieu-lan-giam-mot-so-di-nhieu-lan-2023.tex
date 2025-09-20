@@ -1,0 +1,478 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{GẤP MỘT SỐ LÊN NHIỀU LẦN - GIẢM MỘT SỐ ĐI NHIỀU LẦN}
+	{TOÁN 3}
+	{Năm học: \namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+
+\subsection{KIẾN THỨC CẦN NHỚ}
+\subsubsection{Gấp một số lên nhiều lần}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Muốn gấp một số lên một số lần, ta lấy số đó nhân với số lần.
+	\begin{vidu0}
+		\begin{center}
+			Gấp 5 lên 6 lần ta được
+			$$
+			5 \times 6 = 30.
+			$$
+			Gấp 2 lên 3 lần ta được
+			$$
+			2 \times 3= 6.
+			$$
+		\end{center}
+	\end{vidu0}
+	\item Sử dụng sơ đồ
+	\begin{enumerate}[\color{mautuongphan}1)]
+		\item Biểu diễn số cần gấp lên bằng một đoạn thẳng ngắn.
+		\item Xác định số lần cần gấp lên (giả sử cần gấp lên 3 lần).
+		\item Biểu diễn đoạn thẳng thứ hai có chiều dài bằng với 3 đoạn thẳng biểu diễn số cần gấp.
+		\item Từ sơ đồ xác định số cần tìm.
+	\end{enumerate}
+	\begin{vidu0}
+		\begin{center}
+			Gấp 5 lên 3 lần.\\
+		Ta có sơ đồ
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				\pgfmathsetmacro\a{2*1} %3 là số đoạn,2 là độ dài đoạn.
+				\pgfmathsetmacro\b{2*3}%4 là số đoạn,2 là độ dài đoạn.
+				\def\tenA{\Large Số trước khi gấp:}
+				\def\tenB{\Large Số sau khi gấp:}
+				\foreach \x in {0,2,...,\a}
+				{
+					\fill  (\x,1) circle (2pt);
+					\draw[thick] (0,1)--++(\a,0);
+					\node[left=2mm] (A) at (0,1) {\tenA};
+				}
+				
+				\foreach \x in {0,2,...,\b}
+				{
+					\fill  (\x,0) circle (2pt);
+					\draw[thick] (0,0)--++(\b,0);
+					\node[left=2mm] (B) at (0,0) {\Large \tenB};
+				}
+				\draw[dashed] (0,0) to[bend right = -15] node[midway,above] {\Large $?$} (\b,0);
+				\draw[dashed] (0,1) to[bend right = -20] node[midway,above] {\Large $5$} (\a,1);
+			\end{tikzpicture}
+		\end{center}
+		Từ sơ đồ ta có số 5 sau khi gấp 3 lần là:
+		$$
+		5\times 3=15.
+		$$
+		\vspace{-2mm}
+		\end{center}
+		\end{vidu0}
+\end{enumerate}
+\subsubsection{Giảm một số đi nhiều lần}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Muốn giảm một số đi nhiều lần, ta lấy số đó chia cho số lần.
+	\begin{vidu0}
+		Giảm 25 đi 5 lần ta được
+			$$
+			25 : 5 = 5.
+			$$
+		Giảm 6 đi 3 lần ta được
+			$$
+			6 :3 = 2.
+			$$
+	\end{vidu0}
+	\item Sử dụng sơ đồ
+	\begin{enumerate}[\color{mautuongphan}1)]
+		\item Biểu diễn số bị giảm đi bằng một đoạn thẳng dài.
+		\item Xác định số lần bị giảm (giả sử cần giảm đi 3 lần).
+		\item Chia đoạn thẳng biểu diễn số bị giảm đi thành 3 đoạn bằng nhau.
+		\item Biểu diễn đoạn thẳng thứ hai bằng một đoạn thẳng có độ dài bằng một trong các đoạn ở bước 3.
+		\item Từ sơ đồ xác định số cần tìm.
+	\end{enumerate}
+		\begin{vidu0}
+		\begin{center}
+			Giảm 6 đi 3 lần.\\
+		Ta có sơ đồ
+		\end{center}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				\pgfmathsetmacro\a{2*3} %3 là số đoạn,2 là độ dài đoạn.
+				\pgfmathsetmacro\b{2*1}%4 là số đoạn,2 là độ dài đoạn.
+				\def\tenA{\Large Số trước khi giảm.:}
+				\def\tenB{\Large Số sau khi giảm:}
+				\foreach \x in {0,2,...,\a}
+				{
+					\fill  (\x,1) circle (2pt);
+					\draw[thick] (0,1)--++(\a,0);
+					\node[left=2mm] (A) at (0,1) {\tenA};
+				}
+				
+				\foreach \x in {0,2,...,\b}
+				{
+					\fill  (\x,0) circle (2pt);
+					\draw[thick] (0,0)--++(\b,0);
+					\node[left=2mm] (B) at (0,0) {\Large \tenB};
+				}
+				\draw[dashed] (0,0) to[bend right = -15] node[midway,above] {\Large $?$} (\b,0);
+				\draw[dashed] (0,1) to[bend right = -15] node[midway,above] {\Large $6$} (\a,1);
+			\end{tikzpicture}
+		\end{center}
+		\begin{center}
+			Từ sơ đồ ta có số 6 sau khi giảm 3 lần là:
+		$$
+		6:3 =2.
+		$$
+		\end{center}
+	\end{vidu0}
+\end{enumerate}
+
+
+
+
+\newpage
+\subsection{BÀI TẬP VÍ DỤ}
+\setcounter{vd}{0}
+\begin{dang}
+	{Điền giá trị chưa biết}
+	\begin{pp}
+		Dựa vào bảng nhân, bảng chia để xác định giá trị cần tìm.
+	\end{pp}
+\end{dang}
+\begin{vidu}
+	Điền số vào ô trống:
+	\begin{center}
+		\begin{tabular}{|l|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline Số đã cho & 2 & 4 & ? & 3 & 6 \\
+			\hline Gấp số đã cho lên 4 lần & 8 & ? & 36 & ? & ? \\
+			\hline
+		\end{tabular}
+	\end{center}
+\loigiai{
+\begin{center}
+	\begin{tabular}{|l|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|}
+		\hline Số đã cho & 2 & 4 & 6 & 3 & 6 \\
+		\hline Gấp số đã cho lên 4 lần & 8 & 16 & 36 & 12 & 24 \\
+		\hline
+	\end{tabular}
+\end{center}
+
+}
+\end{vidu}
+
+\begin{vidu}
+	Điền số vào ô trống:
+	\begin{center}
+		\begin{tabular}{|l|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline Số đã cho & 3 & 6 & ? & 15 & 18 \\
+			\hline Giảm số đã cho đi 3 lần & 1 & ? & 3 & ? & ? \\
+			\hline
+		\end{tabular}
+	\end{center}
+\loigiai{
+\begin{center}
+	\begin{tabular}{|l|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|}
+		\hline Số đã cho & 3 & 6 & 9 & 15 & 18 \\
+		\hline Giảm số đã cho đi 3 lần & 1 & 2 & 3 & 5 & 6 \\
+		\hline
+	\end{tabular}
+\end{center}
+
+}
+\end{vidu}
+
+\begin{dang}
+	{Bài toán gấp lên nhiều lần có lời văn}
+	\begin{pp}
+		\begin{enumEX}[1)]{1} %Số cột
+			\item Vẽ sơ đồ bài toán.
+			\item Phân tích sơ đồ tìm ra lời giải.
+			\item Kết luận.
+		\end{enumEX}
+	\end{pp}
+\end{dang}
+\begin{vidu}
+	Đoạn thẳng $AB$ dài $5\mathrm{~cm}$, đoạn thẳng $CD$ dài gấp $3$ lần đoạn thẳng $AB$. Tính độ dài đoạn thẳng $CD$.
+	\loigiai{
+		\begin{center}
+			\vspace{-5mm}
+			Ta có sơ đồ
+		\end{center}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				\pgfmathsetmacro\a{2*1} %3 là số đoạn,2 là độ dài đoạn.
+				\pgfmathsetmacro\b{2*3}%4 là số đoạn,2 là độ dài đoạn.
+				\def\tenA{\Large AB:}
+				\def\tenB{\Large CD:}
+				\foreach \x in {0,2,...,\a}
+				{
+					\fill  (\x,1) circle (2pt);
+					\draw[thick] (0,1)--++(\a,0);
+					\node[left=2mm] (A) at (0,1) {\Large \tenA};
+				}
+				\foreach \x in {0,2,...,\b}
+				{
+					\fill  (\x,0) circle (2pt);
+					\draw[thick] (0,0)--++(\b,0);
+					\node[left=2mm] (B) at (0,0) {\Large \tenB};
+				}
+				\draw[dashed] (0,0) to[bend right =-15] node[midway,above] {\Large ? cm} (\b,0);
+				\draw[dashed] (0,1) to[bend right = -20] node[midway,above] {\Large 3 cm} (\a,1);
+			\end{tikzpicture}
+		\end{center}
+	\begin{nscenter}
+			Độ dài đoạn thẳng $CD$ là:
+		$$3 \times 5\SP=15 ~(\mathrm{cm}).$$
+	\end{nscenter}
+\UP \dapso{$15$ cm}
+
+	}
+\end{vidu}
+
+\begin{dang}
+	{Bài toán giảm đi nhiều lần có lời văn}
+	\begin{pp}
+		\begin{enumEX}[1)]{1} %Số cột
+			\item Vẽ sơ đồ bài toán.
+			\item Phân tích sơ đồ tìm ra lời giải.
+		\end{enumEX}
+	\end{pp}
+\end{dang}
+\begin{vidu}
+	Đoạn thẳng $AB$ dài $24\mathrm{~cm}$. Biết nếu giảm đoạn thẳng $AB$ đi $4$ lần thì sẽ bằng độ dài đoạn $CD$. Tính độ dài đoạn thẳng $CD$.
+	\loigiai{
+	\begin{center}
+		\vspace{-5mm}
+		Ta có sơ đồ
+	\end{center}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\pgfmathsetmacro\a{2*4} %3 là số đoạn,2 là độ dài đoạn.
+			\pgfmathsetmacro\b{2*1}%4 là số đoạn,2 là độ dài đoạn.
+			\def\tenA{\Large AB:}
+			\def\tenB{\Large CD:}
+			\foreach \x in {0,2,...,\a}
+			{
+				\fill  (\x,1) circle (2pt);
+				\draw[thick] (0,1)--++(\a,0);
+				\node[left=2mm] (A) at (0,1) {\Large \tenA};
+			}
+			\foreach \x in {0,2,...,\b}
+			{
+				\fill  (\x,0) circle (2pt);
+				\draw[thick] (0,0)--++(\b,0);
+				\node[left=2mm] (B) at (0,0) {\Large \tenB};
+			}
+			\draw[dashed] (0,0) to[bend right = -15] node[midway,above] {\Large ? cm} (\b,0);
+			\draw[dashed] (0,1) to[bend right = -15] node[midway,above] {\Large 24 cm} (\a,1);
+		\end{tikzpicture}
+	\end{center}
+\begin{nscenter}
+Độ dài đoạn thẳng $CD$ là: $$24:4\SP=6~\mathrm{(cm)}.$$
+\end{nscenter}
+\UP \dapso{$6$ cm}
+	}
+\end{vidu}
+
+
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+%%==========Bài 1
+\begin{bt}
+	Một đội công nhân dự kiến làm một đoạn đường hết $56$ ngày. Thực tế, đội đó được tăng cường thêm người nên thời gian làm giảm đi một nửa. Hỏi đội công nhân đó đã làm xong đoạn đường trong bao nhiêu ngày?
+	\oli{6}
+	\loigiai{
+	Ta có giảm đi 1 nửa $=$ giảm đi $2$ lần.\\
+	Đội công nhân đó đã làm xong đoạn đường trong số ngày là 
+	$$56:2=28~\text{(ngày)}.$$
+	Đáp số: 28 ngày.
+	}
+	
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Có ba thùng ngũ cốc, thùng thứ nhất nặng gấp $4$ lần thùng thứ hai, thùng thứ hai nặng gấp đôi thùng thứ ba. Hỏi thùng thứ nhất và thùng thứ ba mỗi thùng nặng bao nhiêu ki-lô-gam, biết thùng thứ hai nặng $16~\mathrm{kg}$?
+	\oli{6}
+	\loigiai{
+	Thùng thứ nhất nặng số kg là:
+	$$16 \times 4=64~\mathrm{(kg)}.$$
+	Thùng thứ ba nặng số kg là:
+	$$16:2=8 ~\mathrm{(kg)}.$$
+	Đáp số: Thùng thứ nhất: 64 kg; thùng thứ ba: 8 kg.
+	}
+	
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Cindy có 12 sticker, Kim có số sticker gấp 3 lần số sticker của Cindy, Toby có số sticker ít hơn Kim 15 cái. Hỏi Toby có bao nhiêu cái sticker?
+	\oli{6}
+	\loigiai{
+	Kim có số sticker là $$12\times 3=36~\text{(sticker)}.$$ 
+	Toby có số sticker là $$36-15=21~\text{(sticker)}.$$
+	Đáp số: 21 cái.
+	}
+	
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Năm nay con 3 tuổi và tuổi mẹ gấp 9 lần tuổi con. Tính tuổi bố hiện nay, biết bố hơn mẹ 3 tuổi.
+	\oli{6}
+	\loigiai{
+	Tuổi mẹ hiện nay là $$3\times 9=27~\text{(tuổi)}.$$ 
+	Tuổi bố hiện nay là $$27+3=30~\text{(tuổi)}.$$
+	Đáp số: 30 tuổi.
+	}
+	
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	Có hai giỏ kiwi, giỏ thứ nhất có $18$ quả. Nếu thêm vào giỏ thứ hai $6$ quả thì số quả ở giỏ thứ hai sẽ gấp $3$ lần số quả ở giỏ thứ nhất. Hỏi lúc đầu, giỏ thứ hai có bao nhiêu quả kiwi?
+	\oli{6}\loigiai{
+	Gấp $3$ lần số quả ở giỏ thứ nhất là 
+	$$18 \times 3=54~\text{(quả)}.$$
+	Lúc đầu, giỏ thứ hai có số quả kiwi là 
+	$$54-6=48~\text{(quả)}.$$
+	Đáp số: $48$ quả.
+	}
+	
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Có hai hộp bút chì, hộp thứ nhất có 1 tá bút chì. Nếu bớt đi 4 chiếc ở hộp thứ hai thì số bút chì còn lại ở hộp thứ hai gấp đôi số bút chì ở hộp thứ nhất. Hỏi lúc đầu, hộp thứ hai hơn hộp thứ nhất bao nhiêu bút chì? Biết 1 tá $=$ 12.
+	\oli{8}\loigiai{
+	1 tá bút chì $=12$ cái bút chì.\\
+	Gấp đôi số bút chì ở hộp thứ nhất là $$12\times 2=24~\text{(cái)}.$$ 
+	Lúc đầu, hộp thứ hai có số bút chì là $$24+4=28~\text{(cái)}.$$
+	Đáp số: 28 cái.
+	}
+	
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Có ba sợi dây, sợi thứ nhất dài $16\mathrm{~cm}$, sợi dây thứ hai dài gấp 4 lần sợi dây thứ nhất, sợi dây thứ ba ngắn hơn sợi dây thứ hai $18\mathrm{~cm}$. Hỏi cả ba sợi dây dài bao nhiêu xăng-ti-mét?
+	\oli{8}
+	\loigiai{
+	Sợi dây thứ hai dài số cm là $$16\times 4=64~\mathrm{(cm)}.$$
+	Sợi dây thứ ba dài số cm là $$64-18=46\mathrm{~(cm)}.$$
+	Cả ba sợi dây dài số cm là $$46+64+16=126\mathrm{~(cm)}.$$
+	Đáp số: 126 cm.
+	}
+	
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Cắt một sợi dây dài $9~\mathrm{m}~6~\mathrm{dm}$ thành bốn đoạn bằng nhau. Sau đó, cắt đôi mỗi đoạn thành hai đoạn bằng nhau. Hỏi mỗi đoạn sau khi cắt hai lần dài bao nhiêu đề-xi-mét?
+	\oli{6}\loigiai{
+	Đổi $9~\mathrm{m}~6\mathrm{~dm}=96\mathrm{~dm}$.\\
+	Độ dài mỗi đoạn sau lần cắt thứ nhất là $$96:4=24\mathrm{~(dm)}.$$ 
+	Mỗi đoạn sau khi cắt hai lần dài số dm là 
+	$$24:2=12\mathrm{~(dm)}.$$
+	Đáp số: 12 dm.
+	
+	}
+	
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Đoạn thẳng $AB$ dài $2\mathrm{~dm}~4\mathrm{~cm}$, đoạn thẳng $CD$ nếu bớt đi $5\mathrm{~cm}$ thì bằng độ dài đoạn thẳng $AB$ giảm đi 6 lần. Hỏi đoạn thẳng $CD$ dài bao nhiêu xăng-ti-mét?
+	\oli{8}\loigiai{
+	Đổi $2\mathrm{~dm}~4~\mathrm{cm}=24\mathrm{~cm}$.\\
+	Đoạn $AB$ giảm đi $6$ lần dài là $$24:6=4\mathrm{~(cm)}.$$
+	Đoạn thẳng $CD$ dài số cm là $$4+5=9\mathrm{~(cm)}.$$
+	Đáp số: $9$ cm.
+	}
+	
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	Một cửa hàng có $75~\mathrm{kg}$ đường, sau khi bán thì số đường còn lại so với lúc đầu giảm đi 5 lần. Tính số đường mà cửa hàng đã bán.
+	\oli{6}\loigiai{
+	Số đường còn lại là $$75:5=15~\mathrm{(kg)}.$$
+	Số đường mà cửa hàng bán là: $$75-15=60~\mathrm{(kg)}.$$
+	Đáp số: $6$ kg.
+	}
+	
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+	Một cửa hàng sách và thiết bị trường học vừa nhập về 90 bộ sách giáo khoa lớp 3. Sau một ngày bán, số bộ sách giáo khoa còn lại của cửa hàng giảm đi ba lần so với số bộ sách nhập về. Hỏi cửa hàng đã bán được bao nhiêu bộ sách giáo khoa?
+%	\vspace*{3mm}
+\oli{8}	\loigiai{
+	Số bộ sách giáo khoa còn lại của cửa hàng là 
+	$$90:3=30~\text{(bộ)}.$$
+	Cửa hàng đã bán được số bộ sách giáo khoa là 
+	$$90-30=60~\text{(bộ)}.$$
+	Đáp số: 60 bộ.
+	}
+	
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	(\faStar) Kim có 36 quyển truyện. Sau khi Kim cho Jenice 8 quyển thì số truyện của Kim gấp đôi số truyện của Jenice. Hỏi ban đầu Jenice có bao nhiêu quyển truyện?
+	\vspace{-3mm}
+	\oli{6}	\loigiai{
+	Số truyện của Kim sau khi cho Jenice là $$36-8=28~\text{(quyển)}.$$  
+	Số truyện ban đầu của Jenice là $$28:2-8=6~\text{(quyển)}.$$
+	Đáp số: 6 quyển.
+	}
+	
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	(\faStar) Mai, An, Bình có một số thẻ poker. Mai có 32 thẻ. Sau khi Mai cho An 4 thẻ, Bình cho An 5 thẻ thì số thẻ của An gấp đôi số thẻ của Mai và bằng một nửa số thẻ của Bình. Hỏi ban đầu An và Bình mỗi bạn có bao nhiêu thẻ?
+	\vspace{-3mm}
+	\oli{10}\loigiai{
+	Số thẻ lúc sau của Mai là $$32-4=28~\text{(thẻ)}.$$ 
+	Số thẻ lúc sau của An là $$28\times 2=56~\text{(thẻ)}.$$
+	Số thẻ ban đầu của An là $$56-4-5=47~\text{(thẻ)}.$$ 
+	Số thẻ ban đầu của Bình là $$56\times 2+5=117~\text{(thẻ)}.$$ 
+	Đáp số: An: 47 thẻ; Bình 56 thẻ.
+	}
+	
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+	(\faStar) Tấm vải xanh dài gấp 3 lần tấm vài đỏ. Sau khi cửa hàng bán đi 7 m vải đỏ và $37\mathrm{~m}$ vải xanh thì số mét vải của hai tấm bằng nhau. Hỏi trước khi bán, mỗi tấm vải dài bao nhiêu mét?
+	\oli{6}\loigiai{
+	Trước khi bán, tấm vải đỏ dài số mét là 
+	$$(37-7):2=15 ~\mathrm{(m)}.$$
+	Trước khi bán, tấm vải xanh dài số mét là 
+	$$15 \times 3=45 ~\mathrm{(m)}.$$
+	Đáp số: Vải đỏ dài 15 m; vải xanh dài 45 m.
+	}
+	
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+	(\faStar) Có hai hộp kẹo, hộp thứ nhất có 25 viên kẹo, hộp thứ hai có số kẹo gấp 3 lần số kẹo ở hộp thứ nhất. Hỏi phải chuyển bao nhiêu viên kẹo từ hộp thứ hai sang hộp thứ nhất để hai hộp có số kẹo bằng nhau?
+	\oli{10}\loigiai{
+	Số kẹo ở hộp thứ hai là $$25\times 3=75~\text{(viên kẹo)}.$$ 
+	Hộp thứ hai hơn hộp thứ nhất số viên kẹo là 
+	$$75-25=50~\text{(viên kẹo)}.$$ 
+	Phải chuyển số viên kẹo từ hộp thứ hai sang hộp thứ nhất để hai hộp có số kẹo bằng nhau là 
+	$$50:2=25 \text{viên kẹo}$$
+ 	Đáp số: 25 viên.
+	}
+	
+	
+\end{bt}
+
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

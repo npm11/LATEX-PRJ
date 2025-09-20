@@ -1,0 +1,154 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÀM SỐ VÀ ĐỒ THỊ BẬC HAI}
+	{\chuyende}
+	{1.1.3.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Khái niệm hàm số bậc hai}
+	\begin{itemize}
+		\item Hàm số bậc hai là hàm số cho bởi biểu thức
+		\[
+		y=a x^{2}+b x+c,
+		\]
+		trong đó $x$ là biến số, $a$, $b$, $c$ là các hằng số và $a \neq 0$.
+		\item Tập xác định của hàm số bậc hai là $\mathbb{R}$.
+		\item Các hệ số:
+		\begin{itemize}
+			\item $a$ là hệ số của $x^2$.
+			\item $b$ là hệ số của $x$.
+			\item $c$ là hệ số tự do.
+		\end{itemize}
+	\end{itemize}
+	
+	\begin{nx}
+		\begin{itemize}
+			\item Hàm số $y=a x^{2}(a \neq 0)$ là một trường hợp đặc biệt của hàm số bậc hai với $b=c=0$.
+			\item Tổng quát, ta có thể viết hàm số bậc hai $y=a x^2+b x+c\,(a\ne 0)$ có $\Delta=b^2-4ac$ dưới dạng 
+			\begin{center}
+				$y=a x^2+b x+c=a\left(x^2+2 \dfrac{b}{2 a} x+\dfrac{b^2}{4 a^2}\right)-\dfrac{b^2}{4 a}+c=a\left(x+\dfrac{b}{2 a}\right)^2-\dfrac{\Delta}{4 a}.$
+			\end{center}
+		\end{itemize}
+	\end{nx}
+	
+	\subsubsection{Đồ thị của hàm số bậc hai}
+	\begin{itemize}
+		\item Đồ thị hàm số $y=a x^{2}+b x+c~(a \neq 0)$ là một đường parabol có đỉnh là điểm $I\left(-\dfrac{b}{2 a} ;-\dfrac{\Delta}{4 a}\right)$, có trục đối xứng là đường thẳng $x=-\dfrac{b}{2 a}$. 
+		\item Parabol này quay bề lõm lên trên nếu $a>0$, xuống dưới nếu $a<0$.
+		\item Parabol này có thể cắt trục hoành tại hai điểm, tiếp xúc với trục hoành hoặc không cắt trục hoành.
+		\item Nếu $a>0$ thì $y=a\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a}\ge-\dfrac{\Delta}{4a}$ với mọi $x$. Như vậy điểm $I$ là điểm thấp nhất trên đồ thị.
+		\item Nếu $a<0$ thì $y=a\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a}\le-\dfrac{\Delta}{4a}$ với mọi $x$. Như vậy điểm $I$ là điểm cao nhất trên đồ thị.
+		\item Gọi $(P_0)$ là parabol $y=a x^2$. Nếu ta \lq\lq dịch chuyển\rq\rq\,$(P_0)$ theo vectơ $\vec{OI}$ thì ta sẽ thu được đồ thị $(P)$ của hàm số $y=a x^2+b x+c$.
+		\item Để vẽ đường parabol $y=a x^{2}+b x+c$ ta tiến hành theo các bước sau:
+		\begin{listEX}[1]
+			\item Xác định toạ độ đỉnh $I\left(-\dfrac{b}{2 a} ;-\dfrac{\Delta}{4 a}\right)$;
+			\item Vẽ trục đối xứng $x=-\dfrac{b}{2 a}$;
+			\item Xác định toạ độ các giao điểm của parabol với trục tung, trục hoành (nếu có) và một vài điểm đặc biệt trên parabol;
+			\item Vẽ parabol.
+		\end{listEX}
+		
+	\end{itemize}
+	\begin{multicols}{2}
+		\begin{center}
+			\fbox{$ a>0 $}\\
+			\begin{tikzpicture}[>= stealth, scale=.8]
+				% Vẽ 2 trục, điền các số lên trục
+				\draw[->] (-2.08,0) -- (4,0);
+				\foreach \x in {-2,1,3}
+				\draw[->,color=black] (0,-4.06) -- (0,3.5);
+				\foreach \y in {-2,-1,1,2}
+				\draw[color=black] (4.1,.2) node[right] {$x$};
+				\draw[color=black] (.1,3.6) node[above] { $y$};
+				\draw[color=black] (0pt,-8pt) node[right] { $O$};
+				\draw[samples=100,domain=-1.5:3.5,thick,mauchuong] 
+				plot(\x,{(\x)^2-2*(\x)-2});
+				% Vẽ thêm mấy cái râu ria
+				\draw[dashed] (0,-3) -- (1,-3);
+				\draw[dashed] (1,-4) -- (1,3);
+				\def\a{1.5}\def\r{2}
+				\path (0:\a) coordinate (A) (180:\a) coordinate (B);
+				\node at (-0.95,-0.4) {{$x_1$}};
+				\node at (3,-0.4) {$x_2$};
+				\draw (1.2,0.) node[anchor=north west,xshift=-2mm] {$\dfrac{-b}{2a}$};
+				\node at (0,-3) [left] {$\dfrac{-\Delta}{4a}$};
+				%Vẽ dấu chấmtròn 
+				\fill (0cm,0cm) circle (1.5pt); 
+				%%%%
+				\draw (1,-3) node[anchor=north west] {$I \left( \dfrac{-b}{2a}; \dfrac{-\Delta}{4a}\right)$};
+				\draw [fill=black] (1.,-3.) circle (2.0pt);
+			\end{tikzpicture}
+		\end{center}
+		\columnbreak
+		\begin{center}
+			\fbox{$ a<0 $}\\
+			\begin{tikzpicture}[>= stealth,scale=.8]
+				% Vẽ 2 trục, điền các số lên trục
+				\draw[->] (-2.08,0) -- (4,0);
+				\foreach \x in {-2,1,3}
+				\draw[->,color=black] (0,-4.06) -- (0,3.5);
+				\foreach \y in {-2,-1,1,2}
+				\draw[color=black] (4.1,.2) node[right] {$x$};
+				\draw[color=black] (.1,3.6) node[above] { $y$};
+				\draw[color=black] (0pt,-8pt) node[right] { $O$};
+				\draw[samples=100,domain=-1.5:3.5,thick,mauchuong] 
+				plot(\x,{-(\x)^2+2*(\x)+2});
+				% Vẽ thêm mấy cái râu ria
+				\draw[dashed] (0,3) -- (1,3);
+				\draw[dashed] (1,-4) -- (1,3.5);
+				\def\a{1.5}\def\r{2}
+				\path (0:\a) coordinate (A) (180:\a) coordinate (B);
+				\node at (-0.515,-0.4) {{$x_1$}};
+				\node at (2.5,-0.4) {$x_2$};
+				\draw (1.2,0.) node[anchor=north west,xshift=-2mm] {$\dfrac{-b}{2a}$};
+				\node at (0,3) [left] {$\dfrac{-\Delta}{4a}$};
+				%Vẽ dấu chấmtròn 
+				\fill (0cm,0cm) circle (1.5pt); 
+				%%%%
+				\node at (1,2.7) [above right]  {$I \left( \dfrac{-b}{2a}; \dfrac{-\Delta}{4a}\right)$};
+				\draw [fill=black] (1.,3.) circle (2.0pt);
+			\end{tikzpicture}
+		\end{center}
+	\end{multicols}
+	
+	\subsubsection{Tính chất của hàm số bậc hai}
+	\begin{listEX}[1]
+		\item Nếu $ a>0 $ thì hàm số nghịch biến trên khoảng $\left(-\infty ;-\dfrac{b}{2 a}\right)$
+		và đồng biến trên khoảng $\left(-\dfrac{b}{2 a} ;+\infty\right)$; $-\dfrac{\Delta}{4 a}$ là giá trị nhỏ nhất của hàm số.
+		\item Nếu $ a<0 $ thì hàm số đồng biến trên khoảng $\left(-\infty ;-\dfrac{b}{2 a}\right)$ và nghịch biến trên khoảng $\left(-\dfrac{b}{2 a} ;+\infty\right)$; $-\dfrac{\Delta}{4 a}$ là giá trị lớn nhất của hàm số.
+	\end{listEX}
+	
+	\subsubsection{Một số mô hình toán học sử dụng hàm bậc hai}
+	
+	\begin{listEX}[1]
+		\item Phương trình chuyển động của vật chuyển động thẳng biến đổi đều
+		\[x(t)=x_0+v_0 t+\dfrac{a t^2}{2}.\]
+		trong đó $x_0$ là tọa độ ban đầu của vật, $v_0$ là vận tốc ban đầu của vật và $a$ là gia tốc của vật ($a$ cùng dấu với $v_0$ nếu vật chuyển động nhanh dần đều và ngược dấu với $v_0$ nếu vật chuyển động chậm dần đều). Như vậy tọa độ $x(t)$ của vật là một hàm số bậc hai của thời gian $t$.
+		\item Khi bỏ qua sức cản của không khí, nếu ném một vật lên trên theo phương thẳng đứng thì chuyển động của vật sẽ chỉ chịu ảnh hưởng của trọng lực và vật sẽ có gia tốc bằng gia tốc trọng trường. Khi đó độ cao (so với mặt đất) của vật tại thởi điểm $t$ cho bởi phương trình 
+		\[y(t)=y_0+v_0 t-\dfrac{1}{2} g t^2.\]
+		trong đó $y_0$ (mét) là độ cao ban đầu của vật khi ném lên, $v_0$ (m/s) là vận tốc ban đầu của vật và $g$ là gia tốc trọng trường ($g\approx 9{,}8$ m/s$^2$).
+		\item Khi bỏ qua sức cản không khí, nếu một vật rơi tự do từ độ cao $y_0$ (mét) so với mặt đất thì độ cao $y$ (mét) của nó tại thời điểm $t$ (giây) cho bởi công thức 
+		\[y(t)=h_0-\dfrac{1}{2} g t^2.\]\vspace*{-18pt}
+		\item Phương trình chuyển động của vật ném xiên
+		\begin{itemize}
+			\item Một vật được ném từ độ cao $h$ (mét) so với mặt đất, với vận tốc ban đầu $v_0$ m/s hợp với phương ngang một góc $\alpha$. Khi đó quỹ đạo chuyển động của vật tuân theo phương trình 
+			\[y=\dfrac{-g}{2 v_0^2 \cos^2 \alpha} x^2+x \tan\alpha+h.\]
+			ở đó $x$ (mét) là khoảng cách vật bay được theo phương ngang tính từ mặt đất tại điểm ném, $y$ (mét) là độ cao so với mặt đất của vật trong quá trình bay, $g$ là gia tốc trọng trường. 
+			\item Như vậy quỹ đạo chuyển động của một vật ném xiên là một parabol.
+		\end{itemize}
+		\item Doanh thu bán hàng
+		\begin{itemize}
+			\item Trong kinh tế, doanh thu bán hàng là số tiền nhận được khi bán một mặt hàng. Doanh thu $R$ bằng đơn giá $x$ của mặt hàng (tức là giá bán của một sản phẩm) nhân với số lượng $n$ sản phẩm đã bán được, tức là 
+			\[R=x \cdot n.\]\vspace*{-18pt}
+			\item Định luật nhu cầu khẳng định rằng giữa $x$ và $n$ có mỗi liên hệ với nhau: Khi cái này tăng thì cái kia sẽ giảm. Phương trình liên hệ giữa $x$ và $n$ gọi là phương trình nhu cầu. Nếu phương trình nhu cầu là liên hệ bậc nhất, tức là $n=a-b x$ ($a,b$ là những hẳng số dương) thì doanh thu bán hàng sẽ là hàm số bậc hai của đơn giá 
+			\[R(x)=x n=x(a-b x)=a x-b x^2.\]\vspace*{-18pt}
+			\item Khi đó người ta thường quan tâm đến việc tìm giá bán $x$ để doanh thu đạt cực đại, hoặc tìm giá bán $x$ để doanh thu vượt một mức nào đó.
+		\end{itemize}
+	\end{listEX}
+	
+	
+\end{tomtat}

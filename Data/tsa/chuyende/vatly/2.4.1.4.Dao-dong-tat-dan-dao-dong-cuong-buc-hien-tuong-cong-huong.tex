@@ -1,0 +1,347 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{DAO ĐỘNG TẮT DẦN. DAO ĐỘNG CƯỠNG BỨC. HIỆN TƯỢNG CỘNG HƯỞNG}
+	{2.4.1.4}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\subsubsection{Dao động tắt dần}
+\begin{center}
+	\begin{tikzpicture}
+		\def\xmax{7.0} % max x axis
+		\def\ymax{2.5}
+		\def\A{2}
+		\def\om{(5.3*360/(0.94*\xmax))}
+		\def\t{1800/(0.94*\xmax)}
+		\def\T{2.5}
+		\draw[very thin,gray!30] (0,-\ymax) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+		
+		% AXIS
+		\draw[-stealth] (0,-\ymax) -- (0,\ymax) node[left] {$x$};
+		\draw[-stealth] (-0.2*\ymax,0) -- (\xmax,0) node[below] {$t$};
+		% PLOT
+		%Đường bao
+		\draw[dashed,samples=100,smooth,variable=\t,domain=0:0.96*\xmax]
+		plot(\t,{\A*exp(-\t/\T)}) plot(\t,{-\A*exp(-\t/\T)});
+		%Đồ thị
+		\draw[samples=200,smooth,variable=\t,domain=0:0.96*\xmax,orange, thick]
+		plot(\t,{\A*exp(-\t/\T)*cos(\om*\t)});
+		
+		%Nhãn trục Ox
+		\foreach \x/\g/\l in {1/-90/5,2/-90/10,3/-90/15,4/-90/20,5/-90/25}
+		\fill (\x,0) circle (0pt) + (\g:3mm) node {};
+		%Nhãn trục Oy
+		\foreach \y/\g/\l in {2/180/A_0,-2/180/-A_0}
+		\fill (0,\y) circle (1.5pt) node[left] {$\l$};  
+		
+		\draw[stealth-stealth] (1.25,1.5)--++(1.25,0) node[midway,above] {$T$};
+		
+	\end{tikzpicture}
+	
+\end{center}
+\begin{enumerate}
+	\item Dao động tắt dần
+	\begin{itemize}
+		\item Dao động có biên độ giảm dần theo thời gian gọi là \textbf{dao động tắt dần}.
+	\end{itemize}
+	\item Nguyên nhân
+	\begin{itemize}
+		\item Do lực ma sát và lực cản của môi trường sinh công làm mất dần năng lượng của dao động. Lực cản của môi trường càng lớn thì dao động tắt dần càng nhanh.
+	\end{itemize}
+	\item Đặc điểm
+	\begin{itemize}
+		\item Dao động tắt dần có chu kỳ dao động tắt dần không đổi và bằng chu kỳ riêng của hệ dao động.
+		\item Trong dao động tắt dần, biên độ $A$ giảm dần nên những đại lượng mang giá trị cực đại như $v_\text{max} = A\omega$, $a_\text{max} = A\omega^2$, $\ldots$\, cũng sẽ giảm dần theo thời gian.
+		\item Vì cơ năng $W$ bằng giá trị cực đại của động năng tại vị trí cân bằng $W_\text{đmax}$ và bằng với giá trị cực đại của thế năng tại biên $W_\text{tmax}$ nên trong dao động tắt dần, nếu cơ năng giảm dần thì $W_\text{đmax}$ và $W_\text{tmax}$ cũng giảm dần theo thời gian.
+	\end{itemize}
+	\item Các loại dao động tắt dần
+	\begin{center}
+		\begin{tikzpicture}
+			\def\xmax{7.0} % max x axis
+			\def\ymax{2.5} % max y axis
+			\def\A{2}
+			\def\om{(6.5/(0.94*\xmax))} % natural omega_0
+			\def\Za{0.50} % zeta underdamped 1
+			\def\Zb{0.95} % zeta underdamped 2
+			\def\Zc{1.00} % zeta critically damped
+			\def\Zd{2.00} % zeta overdamped
+			\def\Ga{(\Za*\om)} % gamma underdamped 1
+			\def\Gb{(\Zb*\om)} % gamma underdamped 2
+			\def\Gc{\om}       % gamma critically damped
+			\def\Gd{(\Zd*\om)} % gamma overdamped
+			\def\Wa{(\om*sqrt(1-\Za*\Za)}  % omega underdamped 1
+			\def\Wb{(\om*sqrt(1-\Zb*\Zb)}  % omega underdamped 2
+			\def\Wd{(\om*sqrt(\Zd*\Zd-1))} % omega overdamped
+			\def\N{100}
+			\draw[very thin,gray!30] (0,-\ymax) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+			
+			% AXIS
+			\draw[-stealth,thick] (0,-\ymax) -- (0,\ymax) node[left] {$x$};
+			\draw[-stealth,thick] (-0.2*\ymax,0) -- (\xmax,0) node[below] {$t$};
+			
+			% PLOT
+			\draw[green!50,thin,samples=200+\N,smooth,variable=\t,domain=0:0.96*\xmax]
+			plot(\t,{\A*cos(360*\om*\t)});
+			\draw[purple,samples=100+\N,smooth,variable=\t,domain=0:0.96*\xmax]
+			plot(\t,{\A*exp(-\Ga*\t)*cos(360*\Wa*\t)});
+			\draw[blue,samples=\N,smooth,variable=\t,domain=0:0.96*\xmax]
+			plot(\t,{\A*exp(-\Gb*\t)*cos(360*\Wb*\t)});
+			\draw[orange,samples=\N,smooth,variable=\t,domain=0:0.96*\xmax]
+			plot(\t,{\A*(1+\Gc*\t)*exp(-\Gc*\t)});
+			\draw[red,samples=\N,smooth,variable=\t,domain=0:0.96*\xmax]
+			plot(\t,{\A/2*( (1+\Gd/\Wd)*exp((\Wd-\Gd)*\t) + (1-\Gd/\Wd)*exp(-(\Wd+\Gd)*\t))});
+			%\node[above=4] at (0.15*\xmax,{\A*exp(-0.15*\xmax/\T)}) {$e^{-\frac{b}{2m}t}$};
+			
+			% NODES
+			\node[below,green!50] at ({5.20*\om},-1.00*\A) {$\zeta=0$};
+			\node[below=1mm,purple]   at ({1.15*\om},-0.65*\A) {\contour{white}{$\zeta=0{,}5$}};
+			\node[below,blue]     at ({4.58*\om},-0.10*\A) {\contour{white}{$\zeta=0{,}95$}};
+			\node[above,orange]   at ({0.90*\om}, 0.94*\A) {$\zeta=1$};
+			\node[above,red]      at ({2.40*\om}, 0.60*\A) {\contour{white}{$\zeta=2$}};
+			
+			%Nhãn trục Ox
+			\foreach \x/\g/\l in {1/-90/5,2/-90/10,3/-90/15,4/-90/20,5/-90/25}
+			\fill (\x,0) circle (0pt) + (\g:3mm) node {};
+			%Nhãn trục Oy
+			\foreach \y/\g/\l in {2/180/A_0,-2/180/-A_0}
+			\fill (0,\y) circle (1.5pt) node[left] {$\l$};  
+			
+			\draw[thin] 
+			(1,1.49)--++(30:2) node[right] {Tắt dần tới hạn}
+			(3,0.98)--++(30:1) node[right] {Tắt dần vượt hạn}
+			(1.8,-.8)--++(-30:1) node[right] {Tắt dần dưới hạn}
+			(1.8,-.36)--++(-30:1)
+			
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item \textbf{Dao động tắt dần dưới hạn:} Khi lực cản tác dụng lên vật có độ lớn nhỏ, vật thực hiện dao động với biên độ giảm dần theo thời gian và dừng lại sau một số chu kỳ dao động.
+		\item \textbf{Dao động tắt dần tới hạn:} Khi lực cản tác dụng lên vật có độ lớn vừa đủ, vật không thể thực hiện đủ một chu kì dao động mà trở về vị trí cân bằng tạm thời sau một khoảng thời gian ngắn khi lực kéo về có cỡ lớn không vượt quá lực ma sát nghỉ cực đại.
+		\item \textbf{Dao động tắt dần vượt hạn:} Khi lực cản tác dụng lên vật có độ lớn tăng lên, vật không thể thực hiện đủ một chu kì dao động mà trở về vị trí cân bằng sau một khoảng thời gian tương đối dài.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong hình trên, $\zeta$ là hệ số tắt dần. 
+		\end{itemize}
+	\end{luuy}
+	\item Ứng dụng
+	\begin{itemize}
+		\item Dao động tắt dần được dùng trong các thiết bị giảm xóc của ô tô, các thiết bị đóng cửa tự động.
+	\end{itemize}
+\end{enumerate}
+
+\subsubsection{Dao động duy trì}
+\begin{itemize}
+	\item Dao động duy trì là một dao động tắt dần được cung cấp thêm năng lượng để bù vào sự tiêu hao do ma sát mà không làm thay đổi chu kì riêng của vật dao động.
+	\item Dao động của con lắc đồng hồ, bà đu đưa võng cho cháu ngủ, $\ldots$ là các dao động duy trì.
+\end{itemize}
+\subsubsection{Dao động cưỡng bức}
+\begin{enumerate}
+	\item Dao động cưỡng bức
+	\begin{itemize}
+		\item Là dao động chịu tác dụng của một ngoại lực cưỡng bức tuần hoàn, kết quả vật dao động cưỡng bức sẽ dao động với chu kì và tần số của lực cưỡng bức.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			% Định nghĩa các biến
+			\def\A{1}         % Biên độ
+			\def\w{2*pi}    % Tần số góc (rad/s)
+			\def\p{pi/2}         % Pha ban đầu (rad)
+			\pgfmathsetmacro \T{2*pi/\w} % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+			\def\xmax{10}
+			\def\xmin{0}
+			\def\ymax{2.5}
+			\def\ymin{-2.5}
+			% Grid
+			\draw[very thin,gray!30] (0,\ymin) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+			
+			% Trục
+			\draw[-stealth,thick] (\xmin,0) -- (\xmax,0) node[below] {$t$};
+			\draw[-stealth,thick] (0,\ymin) -- (0,\ymax) node[right] {$x$};
+			
+			% Đồ thị li độ với biến
+			%\draw[domain=5:9.5,samples=100,orange,thick]
+			%plot (\x,{\A*cos(deg(\w*\x+\p))}) node[below] {};
+			\draw[domain=5:9.5,samples=100,orange,thick]
+			plot (\x,{\A*2*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=4.5:5,samples=100,orange,thick]
+			plot (\x,{\A*2*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=4:4.5,samples=100,orange,thick]
+			plot (\x,{\A*1.8*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=3.5:4,samples=100,orange,thick]
+			plot (\x,{\A*1.6*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=3:3.5,samples=100,orange,thick]
+			plot (\x,{\A*1.4*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=2.5:3,samples=100,orange,thick]
+			plot (\x,{\A*1.4*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=2:2.5,samples=100,orange,thick]
+			plot (\x,{\A*1.2*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=1.5:2,samples=100,orange,thick]
+			plot (\x,{\A*1*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=1:1.5,samples=100,orange,thick]
+			plot (\x,{\A*0.8*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=.5:1,samples=100,orange,thick]
+			plot (\x,{\A*0.6*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[domain=0:0.5,samples=100,orange,thick]
+			plot (\x,{\A*0.4*cos(deg(\w*\x+\p))}) node[above] {};
+			
+			
+			
+			
+			%Nhãn trục Ox
+			%\foreach \x/\g/\l in {1/-90/5,2/-90/10,3/-90/15,4/-90/20,5/-90/25}
+			%\fill (\x,0) circle (1.5pt) + (\g:3mm) node {$\l$};
+			%Nhãn trục Oy
+			%\foreach \y/\g/\l in {2/180/4,-1/180/-2,-2/180/-4}
+			%\fill (0,\y) circle (1.5pt) + (\g:3mm) node {$\l$};
+			\fill (0,0) circle (1.5pt) node[left] {$O$};
+			
+			\def\r{10} %dieu chinh do cao cua ngoac do
+			\draw [pen colour={red},
+			decorate, 
+			decoration = {calligraphic brace,
+				raise=\r pt,
+				amplitude=10pt}]  ($(4.75,0)+(90:\ymin)$)--($(0,0)+(90:\ymin)$)
+			node[pos=0.5,midway,below=\r+10 pt,black]{Giai đoạn chuyển tiếp};
+			
+			\draw [pen colour={blue},
+			decorate, 
+			decoration = {calligraphic brace,
+				raise=\r pt,
+				amplitude=10pt}]($(9.5,0)+(90:\ymin)$)--($(4.75,0)+(90:\ymin)$)
+			node[pos=0.5,midway,below=\r+10 pt,black]{Giai đoạn ổn định};
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\item Đặc điểm của dao động cưỡng bức
+	\begin{itemize}
+		\item Dao động cưỡng bức có biên độ không đổi và có tần số bằng tần số ngoại lực cưỡng bức: $f_\text{cưỡng bức} = f_\text{ngoại lực}$.
+		\item Biên độ $A_\text{cb}$ của dao động cưỡng bức vừa phụ thuộc vào biên độ dao động của ngoại lực, vừa phụ thuộc vào độ chênh lệch giữa tần số ngoại lực cưỡng bức $f_\text{ngoại lực}$ và tần số dao động riêng $f_0$.
+		\item Biên độ dao động cưỡng bức không phụ thuộc pha ban đầu của ngoại lực cưỡng bức cũng như pha ban đầu của dao động riêng.
+		\item Biên độ dao động cưỡng bức không phụ thuộc pha ban đầu của ngoại lực cưỡng bức cũng như pha ban đầu của dao động riêng. 
+	\end{itemize}
+	\item Đồ thị sự phụ thuộc của biên độ dao động cưỡng bức vào tần số\\
+	\immini{\begin{itemize}
+			\item Mỗi vật đều có tần số dao động riêng $f_0$.
+			\item Khi tần số ngoại lực cưỡng bức $f$ càng gần giá trị $f_0$ thì biên độ dao động cưỡng bức càng lớn, khi tần số ngoại lực cưỡng bức $f$ càng xa giá trị tần số dao động riêng $f_0$ thì biên độ dao động cưỡng bức càng nhỏ.
+	\end{itemize}}
+	{\begin{tikzpicture}
+			\def\xmax{4.5}
+			\def\ymax{2.7}
+			\def\c{1.4}        % natural frequency
+			\def\A{0.90*\ymax} % amplitude
+			\def\ba{0.5}       % drag coefficient 1
+			\def\bb{0.9}       % drag coefficient 2
+			\def\bc{2.0}       % drag coefficient 3
+			\def\bd{8.0}       % drag coefficient 4
+			\def\N{100}
+			\coordinate (O) at (0,0);
+			\coordinate (X) at (\xmax,0);
+			\coordinate (Y) at (0,\ymax);
+			\coordinate (C) at (\c,0);
+			% Grid
+			%\draw[very thin,gray!30] (0,0) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+			% Trục
+			\draw[-stealth,thick] (0,0) -- (\xmax,0) node[below] {$f$};
+			\draw[-stealth,thick] (0,0) -- (0,\ymax) node[right] {$A$};
+			% PLOT
+			\draw[thick,orange,samples=\N,smooth,variable=\x,domain=0.01:0.94*\xmax,name path=tanso]
+			plot(\x,{\A*\ba*\c/sqrt((\c*\c-\x*\x)^2 + (\ba*\x)^2 )});
+			\path[name path=dt] (0,1)--++(\xmax,0);
+			\path [name intersections = {of = tanso and dt}]
+			(intersection-1) coordinate (f1)
+			(intersection-2) coordinate (f2);
+			\path
+			($(O)!(f1)!(X)$) coordinate (1)
+			($(O)!(f2)!(X)$) coordinate (2)
+			;
+			\draw[dashed,thin] 
+			(f1)--(1) node[below] {$f_1$}
+			(f2)--(2) node[below] {$f_2$}
+			(0,1)--(f2)
+			;
+			\fill
+			(1) circle (1.5pt)
+			(2) circle (1.5pt)
+			;
+			\draw[dashed,thin] (C) --++ (0,\A);
+			\fill(C) circle (1.5pt) node[below] {$f_0$};  
+	\end{tikzpicture}}
+\end{enumerate}
+\begin{luuy}
+	\begin{itemize}
+		\item Trục hoành ở đồ thị trên có thể là tần số, tần số góc hoặc chu kì. 
+	\end{itemize}
+\end{luuy}
+\subsubsection{Hiện tượng cộng hưởng}
+\begin{enumerate}
+	\item Hiện tượng cộng hưởng
+	\hinhphai{
+	\begin{itemize}
+		\item Là hiện tượng biên độ dao động cưỡng bức tăng đến giá trị cực đại khi tần số $f$ của ngoại lực cưỡng bức bằng tần số riêng $f_0$ của hệ dao động.
+	\end{itemize}
+	}
+	{
+	% RESONANCE
+	\begin{tikzpicture}
+		\def\xmax{5}
+		\def\ymax{3}
+		\def\c{1.4}        % natural frequency
+		\def\A{0.90*\ymax} % amplitude
+		\def\ba{0.5}       % drag coefficient 1
+		\def\bb{0.9}       % drag coefficient 2
+		\def\bc{2.0}       % drag coefficient 3
+		\def\bd{8.0}       % drag coefficient 4
+		\def\N{100}
+		\coordinate (O) at (0,0);
+		\coordinate (X) at (\xmax,0);
+		\coordinate (Y) at (0,\ymax);
+		\coordinate (C) at (\c,0);
+		% Grid
+		\draw[very thin,gray!30] (0,0) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+		% Trục
+		\draw[-stealth,thick] (0,0) -- (\xmax,0) node[below] {$f$};
+		\draw[-stealth,thick] (0,0) -- (0,\ymax) node[right] {$A$};
+		% PLOT
+		\draw[thick,orange,samples=\N,smooth,variable=\x,domain=0.01:0.94*\xmax,name path=tanso]
+		plot(\x,{\A*\ba*\c/sqrt((\c*\c-\x*\x)^2 + (\ba*\x)^2 )});
+		\draw[thick,blue,samples=\N,smooth,variable=\x,domain=0.01:0.94*\xmax,name path=tanso]
+		plot(\x,{.3*\A*\ba*\c/sqrt((\c*\c-\x*\x)^2 + (\ba*\x)^2 )});
+		
+		
+		\draw[dashed,thin] ($(C)+(-0.05,0)$) --++ (0,\A);
+		\fill ($(C)+(-0.05,0)$) circle (1.5pt) node[below] {$f_0$}; 
+		\draw[thin]
+		(1.5,2.1)--++(30:1) node[right] {Lực cản nhỏ}
+		(1.5,0.7)--++(30:1.5) node[right] {Lực cản lớn}
+		
+		;
+		
+	\end{tikzpicture}
+	}
+	\begin{itemize}
+		\item Hiện tượng cộng hưởng xảy ra khi $\heva{&f=f_0\\&\omega=\omega_0\\&T=T_0}\Rightarrow$ Biên độ dao động $A$ đạt giá trị cực đại.
+		\item Đường cong trong hình bên là đồ thị cộng hưởng. Đồ thị càng nhọn thì lực cản môi trường càng nhỏ.
+	\end{itemize}
+	\item Hiện tượng cộng hưởng trong đời sống
+	\begin{itemize}
+		\item \textit{Hiện tượng cộng hưởng có lợi}: trong các hộp đàn của các đàn ghita, violon, $\ldots$ đã ứng dụng hiện tượng cộng hưởng để làm tăng cường độ âm.
+		\begin{center}
+			\includegraphics[width=10cm]{image/tsa/2.4.1.4.01.png}
+		\end{center}
+		\item \textit{Hiện tượng cộng hưởng có hại}: hệ dao động như toà nhà, cầu, bệ máy, khung xe, $\ldots$ khi chịu dao động cưỡng bức và xảy ra cộng hưởng cơ học sẽ gây hư hại và nguy hiểm.
+		\begin{center}
+			\includegraphics[width=14cm]{image/tsa/2.4.1.4.02.png}
+		\end{center}
+	\end{itemize}
+\end{enumerate}
+
+
+
+

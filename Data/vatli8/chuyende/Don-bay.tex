@@ -1,0 +1,4043 @@
+%\fontsize{13pt}{18pt}\selectfont 
+\section{Đòn bẩy} %chuyên đề
+\subsection{Kiến thức cần nhớ}
+%\begin{boxblue}
+\subsubsection{Khái niệm đòn bẩy}
+\begin{dn}
+	Đòn bẩy là một vật rắn được sử dụng với một \textbf{\textit{điểm tựa}} hay là \textbf{\textit{điểm quay}} để làm biến đổi lực tác dụng của một vật lên một vật khác.
+\end{dn}
+\begin{center}
+	\scalebox{.6}{
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]	
+		%	\draw[very thin,gray] (0,0) grid (10,10);
+		%	\def\maubullet{\maubullet}
+		%%Vi tri va kich thuoc cua tam rong rong
+		\def\x{5}
+		\def\y{5}
+		\def\gocnghieng{30}
+		\def\taydontrai{3} %%Chieu dai day trai
+		\def\taydonphai{4} %%Chieu dai day phai
+		\node[isosceles triangle,
+		draw=\maubullet,
+		rotate=90,
+		fill=\maubullet!50,
+		minimum size =1 cm,anchor=apex,isosceles triangle apex angle=40] (T) at (\x,\y) {};
+		%canh tay don
+		\draw[line width=1 mm,\maubullet] (T.apex)--++(\gocnghieng:\taydonphai) coordinate (dauphai) ;
+		\draw[line width=1 mm,\maubullet] (T.apex)--++(180+\gocnghieng:\taydontrai) coordinate (dautrai);
+		\draw[line width=0.5 mm,\maubullet,dashed] (T.apex)--++(\taydonphai,0);
+		\draw[line width=0.5 mm,\maubullet,dashed] (T.apex)--++(-\taydontrai,0);
+		\draw[line width=0.3 mm,\maubullet,dashed] (\x,\y-5)--(\x,\y+5);
+		\draw[dashed,stealth-stealth,thick]
+		($(dauphai)+(0,1)$)--($(\x,\y)!($(dauphai)+(0,1)$)!(\x,\y+5)$)
+		;
+		%Luc
+		\draw[line width=2 mm,-stealth,\maubullet]
+		(dauphai)--++(0,+2) node[right] {\Huge $\vec{F_1}$}
+		;
+		\draw[line width=2 mm,-stealth,\maubullet]
+		(dautrai)--++(0,-2) node[right] {\Huge $\vec{F_2}$}
+		;
+		%Chieu dai canh tay don
+		\draw[dashed,stealth-stealth,thick,\maubullet]
+		($(dauphai)+(0,1)$)--($(\x,\y)!($(dauphai)+(0,1)$)!(\x,\y+5)$) node[midway,above] {\Huge $l_1$}
+		;
+		\draw[dashed,stealth-stealth,thick,\maubullet]
+		(dauphai)--($(\x,\y)!(dauphai)!(\x+5,\y)$) node[midway,right] {\Huge $h_1$}
+		;
+		\draw[dashed,stealth-stealth,thick,\maubullet]
+		($(dautrai)+(0,-1)$)--($(\x,\y)!($(dautrai)+(0,-1)$)!(\x,\y-5)$) node[midway,above] {\Huge $l_2$}
+		;
+		\draw[dashed,stealth-stealth,thick,\maubullet]
+		(dautrai)--($(\x,\y)!(dautrai)!(\x-5,\y)$) node[midway,left] {\Huge $h_2$}
+		;
+	\end{tikzpicture}
+	}
+\end{center}
+\subsubsection{Tác dụng của đòn bẩy}
+\begin{itemize}
+	\item Biến đổi phương, chiều, độ lớn của lực.
+	\item Công không thay đổi. 
+\end{itemize}
+\subsubsection{Điều kiện cân bằng của đòn bẩy}
+\begin{itemize}
+	\item Khi đòn bẩy ở trạng thái cân bằng thì lực tác dụng lên hai đầu đòn bẩy sẽ tỉ lệ nghịch với chiều dài cánh tay đòn.
+	$$
+	\dfrac{F_1}{F_2}=\dfrac{l_2}{l_1}.
+	$$
+	trong đó: $l_1$, $l_2 $ lần lượt là chiều dài của cánh tay đòn tới lực $ F_1$, $F_2$
+	\item Cánh tay đòn là khoảng cách từ trục quay hoặc điểm tựa tới phương của lực
+	\item Ta có thể viết điều kiện cân bằng dưới dạng: 
+	$$
+	F_1l_1=F_2l_2.
+	$$ 
+\end{itemize}
+\begin{itemize}
+	\item Điều kiện cân bằng của đòn bẩy
+	\begin{itemize}
+		\item Khi đòn bẩy ở trạng thái cân bằng thì lực tác dụng lên hai đầu đòn bẩy sẽ tỉ lệ nghịch với chiều dài cánh tay đòn.
+		$$
+		\dfrac{F_1}{F_2}=\dfrac{l_2}{l_1}.
+		$$
+		trong đó: $l_1$, $l_2 $ lần lượt là chiều dài của cánh tay đòn tới lực $ F_1$, $F_2$
+		\item Cánh tay đòn là khoảng cách từ trục quay hoặc điểm tựa tới phương của lực
+		\item Ta có thể viết điều kiện cân bằng dưới dạng: 
+		$$
+		F_1l_1=F_2l_2.
+		$$ 
+	\end{itemize}
+	\item Công - Hiệu suất
+	\begin{itemize}
+		\item Giả sử ta cần nâng vật lên độ cao $ h_1 \Rightarrow$ Công có ích là: $ A_1=F_1.h_1 $.
+		\item Công toàn phần sẽ là: $ A_2=F_2\cdot h_2 $.
+		\item Hiệu suất của đòn bẩy: $ H=\dfrac{A_1}{A_2}=\dfrac{F_1\cdot h_1}{F_2\cdot h_2} $.
+	\end{itemize}
+	\item Phương pháp giải:
+	\begin{itemize}[Bước 1:]
+		\item[\color{\maubullet}Bước 1:] Xác định trục quay hoặc điểm tựa.
+		\item[\color{\maubullet}Bước 2:] Xác định các lực tác dụng trong hệ.
+		\item[\color{\maubullet}Bước 3:] Xác định cánh tay đòn của các lực.
+		\item[\color{\maubullet}Bước 4:] Sử dụng điều kiện cân bằng để giải bài toán.
+	\end{itemize}
+\end{itemize}
+
+%\end{boxblue}
+\subsection{Kĩ năng cần biết}
+\begin{boxkn}
+	\begin{enumEX}[\color{\maubullet}\itemKN]{1} %Số cột 
+		\item Biểu diễn lực
+		\item Xác định các lực cơ bản như lực trọng lực, lực căng dây, lực đẩy Ác-si-mét, phản lực, lực đỡ.
+		\item Xác định trọng tâm của vật rắn
+		\item Xác định độ lớn hợp lực của hai lực cùng phương cùng chiều (hoặc ngược chiều)
+		\item Giải bài toán bằng cách lập phương trình
+		\item Kiến thức lượng giác (lớp 9)
+		\item Hệ thức lượng trong tam giác vuông (lớp 9)
+	\end{enumEX}
+\end{boxkn}
+\newpage
+\subsection{Bài tập ví dụ}
+\Opensolutionfile{ans}[ans/ansTN]
+\begin{dang}
+	{Lực và cánh tay đòn}
+	\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+		\item Xác định trục quay hoặc điểm tựa
+		\item Xác định các lực
+		\item Xác định cánh tay đòn
+		\item Điều kiện cân bằng
+	\end{enumEX}
+\end{dang}
+
+%%==========Ví dụ 1
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	\immini{
+		Người ta dùng một xà beng có dạng như hình vẽ để nhổ một cây đinh cắm sâu vào gỗ.
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item 	Khi tác dụng một lực $F=100 \mathrm{~N}$ vuông góc với $OB$ tại đầu $B$ ta sẽ nhổ được đinh. Tính lực giữ của gỗ vào đinh. Biết $OB=10.OA$ và $\alpha=45^\circ$
+			\item Nếu lực tác dụng vào đầu $B$ vuông góc với tấm gỗ thì phải tác dụng một lực có độ lớn bằng bao nhiêu mới nhổ được đinh.
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\fill [pattern = north west lines] (0,0) rectangle ++(4,-.2);
+			\draw[thick] (0,0) -- ++(4,0);
+			\draw[\maubullet,line width=2pt] (0,0) -- ++(1,0)--++(3,3);
+			\begin{scope}
+				\clip (2,0)--(1,0)--(2,1); %Góc BAC
+				\draw[fill=\maubullet!40,opacity=0.5,draw=\maubullet] (1,0) circle
+				(0.8);
+			\end{scope}
+			\path
+			(1,0) node[xshift=15mm, yshift=4mm,black] {$ \alpha=45^\circ $} 
+			(0,0) node[above] {A}
+			(1,0) node[above] {O}
+			(4,3) node[above] {B}
+			;
+		\end{tikzpicture}
+	}
+	\loigiai{
+		%	\begin{wrapfigure}{R}{0.3\textwidth}
+			\begin{center}
+				\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+					\fill [pattern = north west lines] (0,0) rectangle ++(4,-.2);
+					\draw[thick] (0,0) -- ++(4,0);
+					\draw[\maubullet,line width=2pt] (0,0) -- ++(1,0)--++(3,3);
+					\begin{scope}
+						\clip (2,0)--(1,0)--(2,1); %Góc BAC
+						\draw[fill=\maubullet!40,opacity=0.5,draw=\maubullet] (1,0) circle
+						(0.8);
+					\end{scope}
+					\path
+					(1,0) node[xshift=15mm, yshift=4mm,black] {$ \alpha=45^\circ $} 
+					(0,0) node[above] {A}
+					(1,0) node[above] {O}
+					(4,3) node[above] {B}
+					;
+					%Luc canh tay don 
+					\draw[black,ultra thick,-stealth] (4,3)--++(1,-1) node[below] {$\vec{F} $};
+					\draw[black,ultra thick,-stealth] (0,0)--++(0,-1) node[below] {$\vec{F_c} $};
+				\end{tikzpicture}
+				\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+					\fill [pattern = north west lines] (0,0) rectangle ++(4,-.2);
+					\draw[thick] (0,0) -- ++(4,0);
+					\draw[\maubullet,line width=2pt] (0,0) -- ++(1,0)--++(3,3);
+					\begin{scope}
+						\clip (2,0)--(1,0)--(2,1); %Góc BAC
+						\draw[fill=\maubullet!40,opacity=0.5,draw=\maubullet] (1,0) circle
+						(0.8);
+					\end{scope}
+					\path
+					(1,0) node[xshift=15mm, yshift=4mm,black] {$ \alpha=45^\circ $} 
+					(0,0) node[above] {A}
+					(1,0) node[above] {O}
+					(4,3) node[above] {B}
+					;
+					%Luc canh tay don 
+					\draw[black,ultra thick,-stealth] (4,3)--++(0,-1.42) node[right] {$\vec{F} $};
+					\draw[black,ultra thick,-stealth] (0,0)--++(0,-1) node[below] {$\vec{F_c} $};
+					\draw[dashed,thin] (4,0) node[right] {H}--(4,1.58);
+				\end{tikzpicture}
+			\end{center}
+			%		\caption{Birds}
+			%	\end{wrapfigure}
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Điểm tựa của đòn bẩy tại $O$
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Các lực tác dụng vào đòn bẩy
+				\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+					\item Lực $ F $ vuông góc với $OB$ tại đầu $B$
+					\item Lực giữ của gỗ vào đinh hướng xuống dưới và vuông góc với $OA$
+				\end{enumEX}
+				\item $OA$ và $OB$ là cánh tay đòn của lực giữ của gỗ và lực $ F $.
+				\item Theo điều kiện cân bằng ta có:
+				$$
+				F_c.OA=F.OB \Rightarrow F_c=\dfrac{OB}{OA}\cdot F=10.100=1000 \mathrm{~N}
+				$$ 
+			\end{enumEX}
+			\item Khi lực $F$ vuông góc với mặt gỗ thì cách tay đòn lúc này là $OH$
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Ta có: $OH=OB . \cos 45^{\mathrm{O}}=\dfrac{OB.\sqrt{2}}{2}$
+				\item Điều kiện cân bằng của đòn bẩy: 
+				$$F_c .OA=F.OH \Rightarrow F=\dfrac{OA}{OH} \cdot F_c=\dfrac{2.OA}{OB.\sqrt{2}} \cdot F_{\mathrm{c}}$$
+				\item Thay $OB=10.OA$ và $F_c=1000 \mathrm{~N}$ ta có: $$F=\dfrac{2}{10 . \sqrt{2}} \cdot 1000=100 \sqrt{2} \mathrm{~N}$$
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+
+%%==========Ví dụ 2
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	\immini{
+		Hai bản kim loại đồng chất tiết diện đều có cùng chiều dài $l=20 \mathrm{~cm}$ và cùng tiết diện nhưng có trọng lượng riêng khác nhau $d_1=1,25.d_2$. Hai bản được hàn dính lại ở một đầu O và được treo bằng sợi dây. Để thanh nằm ngang người ta thực hiện hai biện pháp sau:
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Cắt một phần của thanh thứ nhất và đem đặt lên chính giữa của phần còn lại. Tìm chiều dài phần bị cắt.
+			\item Cắt bỏ một phần của bản thứ nhất. Tìm phần bị cắt đi.
+		\end{enumEX}
+	}
+	{
+		\scalebox{0.6}
+		{
+			
+			
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\fill [pattern = north west lines,pattern color=\maubullet,draw=\maubullet] (0,0) rectangle ++(3,-.5);
+				
+				\fill [white,draw=\maubullet] (3,0) rectangle ++(3,-.5);
+				
+				
+				\fill [pattern = north west lines] (2,6) rectangle ++(2,.2);
+				\draw[thick] (2,6) -- ++(2,0);
+				
+				\draw[\maubullet,thick] (3,6) -- ++(0,-6);
+				
+				\draw[black,stealth-stealth] (0,1)--++(3,0) node[above,midway] {\Large $ l $};
+				\draw[black,stealth-stealth] (3,1)--++(3,0) node[above,midway] {\Large $ l $};
+			\end{tikzpicture}
+		}
+	}
+	\loigiai{
+		\textbf{\textit{Phân tích:}}
+		\begin{enumEX}[\color{\maubullet}$-$]{1} %Số cột 
+			\item Sau khi cắt ta đặt lên chính giữa phần còn lại nên trọng lượng của phần bên trái sẽ không thay đổi. 
+			\item Trọng tâm của phần bên trái sẽ thay đổi nên cánh tay đòn sẽ thay đổi.
+			\item Cần chú ý điểm đặt của trọng lực sẽ nằm tại trọng tâm của thanh.
+		\end{enumEX}
+		%	
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Vì thanh nằm cân bằng nên ta có: $$P_1 \cdot\left(\dfrac{l-x}{2}\right)=P_2 \dfrac{l}{2}$$
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Gọi $S$ là tiết diện mỗi bản, ta có:
+				$$d_1.S.l. \left(\dfrac{l-x}{2}\right)=d_2.S.l.\dfrac{l}{2}$$
+				\item Ta có:
+				$$\Rightarrow d_1.(l-x)=d_2 .l\Rightarrow x=\dfrac{\left(d_1-d_2\right).l}{d_1}$$
+				\item Chiều dài phần bị cắt là: $x=4 \mathrm{~cm}$ 
+			\end{enumEX}
+			\item Gọi $ y $ là phần bị cắt bỏ đi, trọng lượng còn lại của bản là: $$P_1{}^{\prime}=P_1 \cdot\left(\dfrac{l-y}{l}\right)$$
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Do thanh cân bằng nên ta có: 
+				$$P_1^\prime \cdot\left(\dfrac{l-y}{2}\right)=P_2 \cdot \dfrac{l}{2}$$
+				\item Suy ra
+				$$
+				D_1 . s .(l-y) \cdot\left(\dfrac{l-y}{2}\right)=d_2.S.l \cdot \dfrac{l}{2} \Rightarrow (l-y)^{2}=\dfrac{d_2}{d_1} \cdot l^{2} \Rightarrow y=l .\left(l-\sqrt{\dfrac{d_2}{d_1}}\right)=2,11 \mathrm{~cm}
+				$$
+				\item Vậy chiều dài phần bị cắt bỏ là $ y=2,11 \mathrm{~cm} $
+			\end{enumEX}
+			
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+\begin{dang}
+	{Điểm tựa của đòn bẩy}
+	\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+		\item Khi chọn một điểm làm điểm tựa thì khi xét điều kiện cân bằng ta sẽ bỏ qua các lực đặt tại điểm tựa đó.
+		\item Cánh tay đòn chính là khoảng cách từ điểm tựa được chọn đến phương của lực.
+		\item Kết hợp với điều kiện cân bằng để giải bài toán.
+		\item Đối với bài toán có các lực theo phương thẳng đứng thì khi vật cân bằng tổng độ lớn các lực hướng lên phải bằng tổng độ lớn các lực hướng xuống.
+	\end{enumEX}
+\end{dang}
+
+%%==========Ví dụ 3
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	Một chiếc xà không đồng chất chiều dài $l=8 \mathrm{~m}$. Khối lượng $120 \mathrm{~kg}$ được tì đầu $A, B$ lên hai bức tường. Trọng tâm của xà cách đầu $A$ một khoảng $GA=3 \mathrm{~m}$. Hãy xác định lực đỡ của tường lên các đầu xà.
+	\loigiai{
+		\centering
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 8cm, 
+			minimum height = 0.2cm,
+			anchor=south west,
+			outer sep=0pt] (T) at (0,0) {};
+			
+			\node[isosceles triangle,
+			draw=\maubullet,
+			rotate=90,
+			fill=\maubullet!50,
+			minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (0,0) {};
+			
+			\node[isosceles triangle,
+			draw=\maubullet,
+			rotate=90,
+			fill=\maubullet!50,
+			minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T2) at (8,0) {};
+			
+			\draw[black,ultra thick,-stealth] (T.north west)--++(0,1) node[right] {$\vec{F_A} $};
+			
+			\draw[black,ultra thick,-stealth] (T.north east)--++(0,1) node[right] {$\vec{F_B} $};
+			
+			\draw[black,ultra thick,-stealth] (3,0)--++(0,-2) node[right] {$\vec{P} $};
+			
+			\path
+			(0,0) node[black,left] {A}
+			(3,0) node[black,below right] {G}
+			(8,0) node[black,right] {B}
+			;
+		\end{tikzpicture}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Trọng lượng của xà bằng: $$P=10.120=1200 \mathrm{~N}$$
+			\item Trọng tâm của xà tập trung tại trọng tâm $\mathrm{G}$ của xà
+			\item Xà có hai điểm tựa (hai giá đỡ), xà chịu tác dụng của 3 lực $\overrightarrow{F_A}, \overrightarrow{F_B}$ và $\vec{P}$
+			\item Để tính $F_A$ ta coi xà là một đòn bẩy có điểm tựa tại $B$.
+			\item Xà đứng yên khi: $$F_A . \mathrm{AB}=P . \mathrm{GB} \Rightarrow F_A=P \cdot \dfrac{\mathrm{GB}}{\mathrm{AB}}=1200 \cdot \dfrac{5}{8}=750 \mathrm{~N}$$
+			\item Để tính $F_B$ ta coi xà là một đòn bẩy có điểm tựa tại $A$.
+			\item Xà đứng yên khi: $$F . \mathrm{AB}=P . GA \Rightarrow F_B=P \cdot \dfrac{GA}{\mathrm{GB}}=1200 \cdot \dfrac{3}{8}=450 \mathrm{~N}$$
+			\item Vậy lực đỡ của bức tường đầu A là $750 \mathrm{~N}$, của bức tường đầu B là $450 \mathrm{~N}$.
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+
+%%==========Ví dụ 4
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	Một cái sào được treo theo phương nằm ngang bằng hai sợi dây $\mathrm{AA}^{\prime}$ và $\mathrm{BB^\prime}$. Tại điểm M người ta treo một vật nặng có khối lượng $70 \mathrm{~kg}$. Tính lực căng của các sợi dây $\mathrm{AA}^{\prime}$ và $\mathrm{BB^\prime}$. Cho biết: $\mathrm{AB}=1,4 \mathrm{~m} ; \mathrm{AM}=0,2 \mathrm{~m}$.
+	
+	\loigiai{
+		\centering
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\fill [pattern = north west lines] (0,4) rectangle ++(8,.2);
+			\draw[thick] (0,4) -- ++(8,0);
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 8cm, 
+			minimum height = 0.2cm,
+			anchor=south west,
+			outer sep=0pt] (T) at (0,0) {};
+			\draw[\maubullet,thick] (0,4)--(T.north west);
+			\draw[\maubullet,thick] (8,4)--(T.north east);
+			\draw[black,ultra thick,-stealth] (T.north east)--++(0,1) node[right] {$\vec{T_B} $};
+			\draw[black,ultra thick,-stealth] (T.north west)--++(0,1) node[right] {$\vec{T_A} $};
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 1cm, 
+			minimum height = 1cm,
+			anchor=center,
+			outer sep=0pt] (V) at (2,-1) {};
+			\draw[\maubullet,thick] (0,4)--(T.north west);
+			\draw[\maubullet,thick] (8,4)--(T.north east);
+			\draw[\maubullet,thick] (2,0)--(V.north);
+			\draw[black,ultra thick,-stealth] (T.north east)--++(0,1) node[right] {$\vec{T_B} $};
+			\draw[black,ultra thick,-stealth] (T.north west)--++(0,1) node[right] {$\vec{T_A} $};
+			\draw[black,ultra thick,-stealth] (V.center)--++(0,-2) node[right] {$\vec{P} $};
+			\path
+			(0,0) node[black,left] {A}
+			(0,4) node[black,left] {$ \mathrm{A^\prime} $}
+			(8,4) node[black,right] {$ \mathrm{B^\prime} $}
+			(2,0) node[black,above=0.3 cm] {M}
+			(8,0) node[black,right] {B}
+			;
+			
+		\end{tikzpicture}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Trọng lượng của vật nặng là: $P=10.70=700 \mathrm{~N}$
+			\item Gọi lực căng của các sợi đây $\mathrm{AA}^{\prime}$ và $\mathrm{BB^\prime}$ lần lượt là $T_A$ và $T_B$.
+			\item Cái sào chịu tác dụng của 3 lực $T_A, T_B$ và $P$.
+			\item Để tính $T_A$ coi sào như một đòn bẩy có điểm tựa tại B.
+			\item Để sào nằm ngang ta có: 
+			$$T_A.\mathrm{AB}=P. \mathrm{M B}
+			\Rightarrow T_A=P\cdot \dfrac{\mathrm{MB}}{\mathrm{AB}}=700 \cdot \dfrac{1,4-0,2}{1,4}=600 \mathrm{~N}$$
+			\item Để tính $T_B$ coi A là điểm tựa
+			\item Để sào nằm ngang ta có: 
+			$$T_B . \mathrm{A B}=P.\mathrm{MA}\Rightarrow T_B=P \cdot \dfrac{\mathrm{MA}}{\mathrm{AB}}=\dfrac{700.0,2}{1,4}=100 \mathrm{~N}$$
+			\item Vậy lực căng của sợi dây $\mathrm{AA}^{\prime}$ là $600 \mathrm{~N}$, lực căng của sợi dây $\mathrm{BB}^\prime$ là $100 \mathrm{~N}$.
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+\begin{dang}
+	{Hệ đòn bẩy nhiều lực tác dụng}
+	\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+		\item Trong dạng này ta sẽ thấy thường xuất hiện trên 3 lực trong hệ.
+		\item Phương pháp chung
+		\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+			\item Xác định các lực tác dụng trong hệ
+			\item Xác định điểm tựa hoặc trục quay.
+			\item Xác định các lực làm đòn bẩy quay theo một chiều.
+			\item Áp dụng quy tắc: Nếu tổng tác dụng của các lực làm quay đòn bẩy theo chiều kim đồng hồ bằng tổng tác dụng của các lực làm đòn bẩy quay ngược chiều kim đồng hồ thì đòn bẩy sẽ nằm yên hoặc quay đều.
+		\end{enumEX}
+		\item Chú ý muốn xác định lực nào thì không được chọn điểm có phương của lực đó đi qua.
+	\end{enumEX}
+\end{dang}
+
+%%==========Ví dụ 5
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	Một chiếc xà đồng chất tiết diện đều. Khối lượng $20 \mathrm{~kg}$, chiều dài $3 \mathrm{~m}$. Tì hai đầu lên hai bức tường. Một người có khối lượng $75 \mathrm{~kg}$ đứng cách đầu xà $2 \mathrm{~m}$. Xác định xem mỗi bức tường chịu tác dụng một lực bằng bao nhiêu?
+	\loigiai{
+		\centering
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 8cm, 
+			minimum height = 0.2cm,
+			anchor=south west,
+			outer sep=0pt] (T) at (0,0) {};
+			
+			\node[isosceles triangle,
+			draw=\maubullet,
+			rotate=90,
+			fill=\maubullet!50,
+			minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (0,0) {};
+			
+			\node[isosceles triangle,
+			draw=\maubullet,
+			rotate=90,
+			fill=\maubullet!50,
+			minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T2) at (8,0) {};
+			
+			\draw[black,ultra thick,-stealth] (T.north west)--++(0,1) node[right] {$\vec{F_A} $};
+			
+			\draw[black,ultra thick,-stealth] (T.north east)--++(0,1) node[right] {$\vec{F_B} $};
+			
+			\draw[black,ultra thick,-stealth] (T.center)--++(0,-2) node[right] {$\vec{P} $};
+			
+			\draw[black,ultra thick,-stealth] ($(T.center)+(-2,0)$)--++(0,-1.5) node[right] {$\vec{P_1} $};
+			
+			\path
+			(0,0) node[black,left] {A}
+			(4,0) node[black,below right] {G}
+			(8,0) node[black,right] {B}
+			(2,0) node[black,below right] {O}
+			;
+		\end{tikzpicture}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Các lực tác dụng lên xà gồm:
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Lực đỡ $\overrightarrow{F_A}, \overrightarrow{F_B}$
+				\item Trọng lượng của xà: $P=10.20=200 \mathrm{~N}$
+				\item Trọng lượng của người: $P_1=10.75=750 \mathrm{~N}$
+			\end{enumEX}
+			\item Xà đồng chất tiết diện đều nên trọng tâm của xà sẽ ở chính giữa xà $\Rightarrow GA=\mathrm{GB}=1,5 \mathrm{~m}$
+			\item Giả sử người đứng ở O cách A là $ OA=2 \mathrm{~m} $
+			\item Để xác định $ F_B $ ta chọn điểm tựa tại A. 
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Theo quy tắc cân bằng đòn bẩy khi có nhiều lực:
+				$$
+				F_B . \mathrm{AB}=P . \mathrm{AG}+P_1 . \mathrm{AO} 
+				$$
+				\item Độ lớn của lực $ F_B $ là
+				$$
+				\Rightarrow F_B=\dfrac{P . \mathrm{A G}+P_1 . OA}{\mathrm{A B}}=\dfrac{200 . 1,5+750 . 2}{3}=600 \mathrm{~N}
+				$$
+			\end{enumEX}
+			\item Để xác định $ F_A $ ta chọn điểm tựa tại B. 
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Theo quy tắc cân bằng đòn bẩy khi có nhiều lực:
+				$$
+				F_A.\mathrm{AB}=P.\mathrm{GB}+P_1.OB 
+				$$
+				\item Độ lớn của lực $ F_A $ là
+				$$
+				\Rightarrow F_A=\dfrac{P . \mathrm{GB}+P_1 . OB}{\mathrm{A B}}=\dfrac{200 . 1,5+750 . 2}{3}=600 \mathrm{~N}
+				$$
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+
+%%==========Ví dụ 6
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	\immini{
+		Một người muốn cân một vật nhưng trong tay không có cân mà chỉ có một thanh cứng có trọng lượng $P=3 \mathrm{~N}$ và một quả cân có khối lượng $0,3 \mathrm{~kg}$. Người ấy đặt thanh lên một điểm tựa O trên vật vào đầu A. Khi treo quả cân vào đầu B thì thấy hệ thống cân bằng và thanh nằm ngang. Đo khoảng cách giữa vật và điểm tựa thấy $OA=\dfrac{l}{4}$ và $OB=\dfrac{l}{2}$. Hãy xác định khối lượng của vật cần cân.
+	}
+	{
+		\scalebox{0.8}
+		{
+			
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!40,
+				minimum width = 8cm, 
+				minimum height = 0.2cm,
+				anchor=south west,
+				outer sep=0pt] (T) at (0,0) {};
+				
+				\node[isosceles triangle,
+				draw=\maubullet,
+				rotate=90,
+				fill=\maubullet!50,
+				minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (2,0) {};
+				
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!40,
+				minimum width = 1cm, 
+				minimum height = 1cm,
+				anchor=center,
+				outer sep=0pt] (V) at (0,-2) {};
+				
+				\node[
+				trapezium,
+				rounded corners=4pt,
+				draw = \maubullet,
+				text = brown,
+				fill = \maubullet!40,
+				opacity=0.5,
+				trapezium stretches = true,
+				minimum width = 1 cm,anchor=center,
+				minimum height = 1 cm] (C) at (6,-2) {};
+				
+				\draw[\maubullet,thick] (0,0)--(V.north);
+				\draw[\maubullet,thick] (6,0)--(C.north);
+				
+				\path
+				(0,0) node[black,above=0.3cm] {A}
+				(6,0) node[black,above=0.3cm] {B}
+				(2,0) node[black,above=0.3 cm] {O}
+				;
+				
+				
+				
+			\end{tikzpicture}
+			
+		}
+	}
+	\loigiai{
+		\centering
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 8cm, 
+			minimum height = 0.2cm,
+			anchor=south west,
+			outer sep=0pt] (T) at (0,0) {};
+			
+			\node[isosceles triangle,
+			draw=\maubullet,
+			rotate=90,
+			fill=\maubullet!50,
+			minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (2,0) {};
+			\path
+			(0,0) node[black,above=0.3cm] {A}
+			(6,0) node[black,above=0.3cm] {B}
+			(2,0) node[black,above=0.3 cm] {O}
+			(4,0) node[black,above=0.3 cm] {I}
+			;
+			
+			\draw[black,ultra thick,-stealth] (T.north west)--++(0,-2) node[right] {$\vec{P_1} $};
+			
+			\draw[black,ultra thick,-stealth] (T.center)--++(0,-1) node[right] {$\vec{P} $};
+			
+			\draw[black,ultra thick,-stealth] ($(T.center)+(2,0)$)--++(0,-1) node[right] {$\vec{P_2} $};
+		\end{tikzpicture}
+		
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Các lực tác dụng lên thanh gồm
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lượng $ P_1 $ và $ P_2 $ gây bởi các vật treo tại A và B
+				\item Trọng lượng $ P $ của thanh tại trung điểm của thanh $ \mathrm{OI}=\dfrac{l}{4} $
+			\end{enumEX}
+			\item Điểm tựa của thanh tại vị trí O.
+			\item Khi thanh cân bằng ta có:
+			$$P_1 . OA=P . \mathrm{OI}+P_2 . OB \Rightarrow P_1=\dfrac{P . \mathrm{OI}+P_2 . OB}{OA}$$
+			\item Thay $P_2=10m=10.0,3=3 \mathrm{~N}$ ta có
+			$$P_1=\dfrac{3 . \mathrm{OI}+3 . OB}{OA}=\dfrac{3 \cdot \dfrac{l}{4}+3 \cdot \dfrac{l}{2}}{1 / 4}=9 \mathrm{~N}$$
+			\item Khối lượng của vật là: $m_1=\dfrac{P_1}{10}=\dfrac{9}{10}=0,9 \mathrm{~kg} .$
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+\begin{dang}
+	{Lực đẩy Ác-si-mét tác dụng lên đòn bẩy}
+	\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+		\item Lực đẩy Ác-si-mét tác dụng lên vật: $ F=dV=10DV $,
+		trong đó:
+		\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+			\item $F$ là lực đẩy Ác-si-mét (N).
+			\item $d$ là trọng lượng riêng của chất lỏng (N/m).
+			\item $D$ là khối lượng riêng của chất lỏng $\left(\mathrm{kg} / \mathrm{m}^3\right)$.
+			\item $ \mathrm{V} $ là thể tích chất lỏng bị vật chiếm chỗ $\left(\mathrm{m}^3\right)$.
+		\end{enumEX}
+		\item Hợp lực của hai lực cùng phương:
+		\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+			\item Hợp lực của hai lực $F_1, F_2$ ngược chiều có độ lớn là: $F=\left|F_1-F_2\right|$
+			\item Hợp lực của hai lực $F_1, F_2$ cùng chiều có độ lớn là: $F=F_1+F_2$
+		\end{enumEX}
+		\item Phương pháp chung:
+		\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+			\item Khi chưa nhúng vật vào trong chất lỏng, đòn bẩy thăng bằng xác định lực, điểm tựa, cánh tay đòn và viết được điều kiện cân bằng của đòn bẩy.
+			\item Khi nhúng vào trong một chất lỏng, đòn bẩy mất cân bằng do sự xuất hiện của lực đẩy Ác-si-mét. Do đó, cần xác định lại điểm tựa, các lực tác dụng và cánh tay đòn của các lực. Sau đó áp dụng điều kiện cân bằng của đòn bẩy để giải bài toán.
+		\end{enumEX}
+	\end{enumEX}
+\end{dang}
+
+%%==========Ví dụ 7
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	Hai quả cầu A, B có trọng lượng bằng nhau nhưng làm bằng hai chất khác nhau, được treo vào đầu của một đòn cứng có trọng lượng không đáng kể và có độ dài $l=84 \mathrm{~cm}$. Lúc đầu đòn cân bằng. Sau đó đem nhúng cả hai quả cầu ngập trong nước. Người ta thấy phải dịch chuyển điểm tựa đi 6 cm về phía B để đòn trở lại thăng bằng. Tính trọng lượng riêng của quả cầu B nếu trọng lượng riêng của quả cầu A là $d_{a}=3.10^4 \mathrm{~N/m}$, của nước là $d_\mathrm{n}=10^4 \mathrm{~N/m}$
+	\loigiai{
+		\centering
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 8cm, 
+			minimum height = 0.2cm,
+			anchor=south west,
+			outer sep=0pt] (T) at (0,0) {};
+			
+			\node[isosceles triangle,
+			draw=\maubullet,
+			rotate=90,
+			fill=\maubullet!20,
+			minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (4,0) {};
+			
+			
+			
+			\node[isosceles triangle,
+			draw=\maubullet,
+			rotate=90,
+			fill=\maubullet!50,
+			minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (6,0) {};
+			
+			
+			\shade[top color=black] (-1,-1)--++(2,0)--++(0,-2)--++(-2,0)--cycle;
+			\shade[top color=black] (7,-1)--++(2,0)--++(0,-2)--++(-2,0)--cycle;
+			\draw[\maubullet,thick] (-1,-0.5)--++(0,-2.5)--++(2,0)--++(0,2.5);
+			\draw[\maubullet,thick] (7,-0.5)--++(0,-2.5)--++(2,0)--++(0,2.5);
+			
+			
+			\node[circle,
+			draw=\maubullet,
+			text=white,
+			fill=\maubullet!30,
+			minimum size=1 cm,
+			anchor=center,
+			outer sep=0] 
+			(m1) at (0,-2) {}; %c.goc hoac c.west,...
+			
+			\node[circle,
+			draw=\maubullet,
+			text=white,
+			fill=\maubullet!30,
+			minimum size=1 cm,
+			anchor=center,
+			outer sep=0] 
+			(m2) at (8,-2) {}; %c.goc hoac c.west,...
+			
+			\draw[\maubullet,thick] (T.south west)--(m1.north);
+			\draw[\maubullet,thick] (T.south east)--(m2.north);
+			\draw[\maubullet,thick,-stealth] (4,-2)--++(2,0) node[black,below,midway] {6 cm};
+			
+			\draw[black,ultra thick,-stealth] (m1.center)--++(0,-2) node[right] {$\vec{P} $};
+			\draw[black,ultra thick,-stealth] (m1.center)--++(0,1.5) node[right] {$\vec{F_A} $};
+			\draw[black,ultra thick,-stealth] (m2.center)--++(0,-2) node[right] {$\vec{P} $};
+			\draw[black,ultra thick,-stealth] (m2.center)--++(0,1.5) node[right] {$\vec{F_B} $};
+			
+			\fill[\maubullet]
+			(m1.center) circle(2pt)	
+			(m2.center) circle(2pt)
+			;
+			\path
+			(0,0) node[black,above=0.3cm] {A}
+			(8,0) node[black,above=0.3cm] {B}
+			(6,0) node[black,above=0.3 cm] {$ \mathrm{O^\prime} $}
+			(4,0) node[black,above=0.3 cm] {O}
+			;
+		\end{tikzpicture}
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Điểm tựa phải dịch chuyển về phía hợp lực kéo xuống lớn hơn để đảm bảo đòn bẩy cân bằng.
+				\item Ta cần xác định hợp lực khi xuất hiện lực đẩy Ác-si-mét, đây là bài toán xác định hợp lực của hai lực cùng phương, ngược chiều.
+			\end{enumEX}
+		\end{phantich}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Vì trọng lượng hai quả cầu cân bằng nhau nên lúc đâu điểm tựa O ở chính giữa đòn bẩy $\Rightarrow OA=OB=42 \mathrm{~cm}$
+			\item Khi nhúng A, B vào nước $\mathrm{O^\prime A}=48 \mathrm{~cm}, \mathrm{O^\prime B}=36 \mathrm{~cm}$
+			\item Lực đẩy Ác-si-mét tác dụng lên A và B là: $$\left\{\begin{array}{l}F_A=d_{n} V_A=d_{n} \dfrac{P}{d_A} \\[12 pt] F_B=d_{n} V_B=d_{n} \dfrac{P}{d_B}\end{array}\right.$$
+			\item Hợp lực tác dụng lên quả cầu A là: $P-F_A$
+			\item Hợp lực tác dụng lên quả cầu B là: $P-F_B$
+			\item Để đòn bẩy cân bằng khi A, B được nhúng trong nước, ta có:
+			$$\left(P-F_A\right) . \mathrm{O^{\prime} A}=\left(P-F_B\right) . \mathrm{O^{\prime} B}$$
+			\item Thay số ta có: 
+			$$\left(P-d_{n} \dfrac{P}{d_A}\right)\cdot 48=\left(P-d_{n} \dfrac{P}{d_B}\right) \cdot 32\Leftrightarrow\left(1-\dfrac{d_{n}}{d_A}\right) \cdot 3 =\left(1-\dfrac{d_{n}}{d_B}\right)\cdot 2$$
+			\item Trọng lượng riêng của quả cầu B là:
+			$$ d_B =\dfrac{3 d_{n} d_A}{4 d_{n}-d_A}=\dfrac{3 . 10^{4} . 3 . 10^{4}}{4 . 10^{4}-3 \cdot 10^{4}}=9 . 10^{4} \mathrm{~N/m}^{3}
+			$$
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+
+%%==========Ví dụ 8
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	Hai quả cầu cân bằng nhôm có cùng khối lượng được treo vào hai đầu A, B của một thanh kim loại mảnh nhẹ. Thanh được giữ thăng bằng nhờ dây mắc tại điểm giữa O của AB. Biết $OA=OB=l=25 \mathrm{~cm}$. Nhúng quả cầu ở đầu B vào nước thanh AB mất thăng bằng. Để thanh thăng bằng trở lại ta phải dời điểm treo O về phía nào? Một đoạn bao nhiêu? Cho khối lượng riêng của nhôm và nước lần lượt là: $D_1=2,7 \mathrm{~g/cm^3} ; D_2=1 \mathrm{~g/cm^3}$
+	\loigiai{
+		\centering
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\fill [pattern = north west lines] (1,2) rectangle ++(2,.2);
+			\draw[thick] (1,2) -- ++(2,0);
+			
+			
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 8cm, 
+			minimum height = 0.2cm,
+			anchor=south west,
+			outer sep=0pt] (T) at (0,0) {};
+			
+			
+			
+			
+			\shade[top color=black] (7,-1)--++(2,0)--++(0,-2)--++(-2,0)--cycle;
+			\draw[\maubullet,thick] (7,-0.5)--++(0,-2.5)--++(2,0)--++(0,2.5);
+			
+			
+			\node[circle,
+			draw=\maubullet,
+			text=white,
+			fill=\maubullet!30,
+			minimum size=1 cm,
+			anchor=center,
+			outer sep=0] 
+			(m1) at (0,-2) {}; %c.goc hoac c.west,...
+			
+			\node[circle,
+			draw=\maubullet,
+			text=white,
+			fill=\maubullet!30,
+			minimum size=1 cm,
+			anchor=center,
+			outer sep=0] 
+			(m2) at (8,-2) {}; %c.goc hoac c.west,...
+			
+			\draw[\maubullet,thick] (T.south west)--(m1.north);
+			\draw[\maubullet,thick] (T.south east)--(m2.north);
+			\draw[\maubullet,thick] (2,2)--($(T.north)+(-2,0)$);
+			
+			
+			\draw[\maubullet,thick,-stealth] (4,-2)--++(-2,0) node[black,below,midway] {$ x \mathrm{~cm} $};
+			\draw[\maubullet,stealth-stealth] (0,1)--++(2,0) node[above,midway,black] {$ l-x $};
+			\draw[\maubullet,stealth-stealth] (2,1)--++(6,0) node[above,midway,black] {$ l+x $};
+			
+			\draw[black,ultra thick,-stealth] (m1.center)--++(0,-2) node[right] {$\vec{P} $};
+			\draw[black,ultra thick,-stealth] (m2.center)--++(0,-2) node[right] {$\vec{P} $};
+			\draw[black,ultra thick,-stealth] (m2.center)--++(0,1.5) node[right] {$\vec{F} $};
+			
+			\fill[\maubullet]
+			(m1.center) circle(2pt)	
+			(m2.center) circle(2pt)
+			(T.north) circle(2pt)
+			($(T.north)+(-2,0)$) circle(2pt)
+			;
+			\path
+			(0,0) node[black,above=0.3cm] {A}
+			(8,0) node[black,above=0.3cm] {B}
+			(2,0) node[black,below=0.2 cm] {$ \mathrm{O^\prime} $}
+			(4,0) node[black,below=0.2 cm] {O}
+			;
+		\end{tikzpicture}
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Khi quả cầu ở B nhúng vào nước, lực đẩy Ác-si-mét xuất hiện sẽ làm cho hợp lực tác dụng lên quả cầu B theo hướng xuống dưới bị giảm đi nên đòn bẩy sẽ nghiêng về quả cầu A. Để cân bằng thì ta phải dịch chuyển điểm treo về phía quả cầu A với mục đích là tăng độ dài cánh tay đòn.
+			\end{enumEX}
+		\end{phantich}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Vì thanh cân bằng trở lại nên ta có: $$P(l-x)=(P-F)(l+x)$$
+			\item Gọi $ V $ là thể tích của quả cầu ta có:
+			$$
+			10 D_1 V(l-x)=\left(10 D_1 V-10 D_2 V\right)(l+x) \Leftrightarrow D_1(l-x)=(D_1-D_2)(l+x)
+			$$
+			\item Cần dịch điểm treo O về phía A một đoạn là:
+			$$
+			\Rightarrow x=\dfrac{D_2 l}{2 D_1-D_2}=\dfrac{1,25}{2.2,7-1}=5,68 \mathrm{~cm}
+			$$
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+\begin{dang}
+	{Cân bằng đòn bẩy}
+	\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+		\item Bài toán có dạng một vật rắn ở trạng thái cân bằng với các lực tác dụng lên vật rắn. Các lực này có xu hướng làm quay vật rắn quanh một điểm tựa nào đó.
+		\item Phương pháp giải chung
+		\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+			\item Xác định điểm tựa của đòn bẩy.
+			\item Xác định và đánh giá các lực tác dụng lên đòn bẩy
+			\begin{enumEX}[\color{\maubullet}$\bullet$]{1} %Số cột
+				\item Lực có phương đi qua điểm tựa sẽ không gây tác dụng quay.
+				\item Lực có phương không đi qua điểm điểm tựa sẽ gây tác dụng quay.
+			\end{enumEX}
+			\item Xác định cánh tay đòn của các lực.
+			\item Áp dụng quy tắc cân bằng của đòn bẩy: Tổng tác dụng của các lực làm đòn bẩy quay ngược chiều kim đồng hồ sẽ bằng tổng tác dụng của các lực làm đòn bẩy quay cùng chiều kim đồng hồ.
+		\end{enumEX} 
+	\end{enumEX}
+\end{dang}
+
+%%==========Ví dụ 9
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	Một thanh AB có trọng lượng $P=100 \mathrm{~N}$.
+	\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+		\item Đầu tiên thanh được đặt thẳng đứng chịu tác dụng của một lực $F=200 \mathrm{~N}$ theo phương ngang. Tìm lực căng của sợi dây AC. Biết $\mathrm{AB}=\mathrm{BC}$.
+		\item Sau đó người ta đặt thanh nằm ngang gắn vào tường nhờ bản lề tại B. Tìm lực căng của dây AC lúc này. Biết $\mathrm{AB}=\mathrm{BC}$.
+	\end{enumEX}
+	\loigiai{
+		\begin{minipage}[l]{0.6\textwidth}
+			\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+				\item Đòn bẩy có điểm tựa tại B
+				\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+					\item Các lực tác dụng lên đòn bẩy là:
+					\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+						\item Lực căng dây $ \vec{T} $, có cánh tay đòn là BH.
+						\item Lực $ \vec{F} $, có cánh tay đòn là AB.
+						\item Trọng lực của thanh $ \vec{P} $, có phương đi qua điểm tựa B nên không có tác dụng làm đòn bẩy quay.
+					\end{enumEX}
+					\item Để thanh cân bằng thì:
+					$$
+					F.\mathrm{AB}=T.\mathrm{BH}
+					$$
+					\item Tam giác ABC là tam giác vuông cân nên ta có:
+					$$
+					\mathrm{BH}=\mathrm{AB} \dfrac{\sqrt{2}}{2} \Rightarrow T=\dfrac{\mathrm{AB} . F}{\mathrm{BH}}=\dfrac{2}{\sqrt{2}} F=F \sqrt{2}=200 \sqrt{2} \mathrm{~N}
+					$$
+				\end{enumEX}
+			\end{enumEX}
+		\end{minipage}
+		\hfill
+		\begin{minipage}[t]{0.4\textwidth}
+			\begin{center}
+				\scalebox{0.8}
+				{
+					\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+						\fill [pattern = north west lines] (1,0) rectangle ++(7,-.2);
+						\draw[thick] (1,0) -- ++(7,0);
+						\node[rectangle,
+						draw = \maubullet,
+						opacity=0.5,
+						text = olive,
+						fill = \maubullet!40,
+						minimum width = 0.2cm, 
+						minimum height = 4cm,
+						anchor=south west,
+						outer sep=0pt] (T) at (6,0) {};
+						%	
+						\draw[\maubullet,thick] (2,0)--++(4,4);
+						\draw[\maubullet,thick,dashed] (4,2)--(6,0);
+						
+						\draw[black,ultra thick,-stealth] (T.north west)--++(2,0) node[above] {$\vec{F} $};
+						\draw[black,ultra thick,-stealth] (T.north west)--++(-1,-1) node[above left] {$\vec{T} $};
+						
+						\draw[black,ultra thick,-stealth] (T.center)--++(0,-1.5) node[right] {$\vec{P} $};
+						\path
+						(2,0) node[black,above=0.1cm] {C}
+						(4,2) node[black,above=0.1cm] {H}
+						(6,4) node[black,above=0.1 cm] {A}
+						(6,0) node[black,below=0.2 cm] {B}
+						;
+						
+						\node[rectangle,
+						draw = \maubullet,
+						opacity=0.5,
+						text = olive,
+						fill = \maubullet!40,
+						minimum width = 0.2cm, 
+						minimum height = 0.2cm,
+						rotate=-135,
+						anchor=south west,
+						outer sep=0pt] (R) at (4,2) {};
+					\end{tikzpicture}
+					
+				}
+			\end{center}
+			\begin{center}
+				\scalebox{0.8}
+				{
+					\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+						\fill [pattern = north west lines] (0,-1) rectangle ++(-0.2,6);
+						\draw[thick] (0,-1) -- ++(0,6);
+						
+						%%	
+						\node[rectangle,
+						draw = \maubullet,
+						opacity=0.5,
+						text = olive,
+						fill = \maubullet!40,
+						minimum width = 4cm, 
+						minimum height = 0.2cm,
+						anchor=north west,
+						outer sep=0pt] (T) at (0,0) {};
+						%%	
+						
+						\draw[\maubullet,thick] (0,4)--++(4,-4);
+						\draw[\maubullet,thick,dashed] (2,2)--(0,0);
+						%		
+						%		\draw[black,ultra thick,-stealth] (T.north east)--++(2,0) node[above] {$\vec{F} $};
+						\draw[black,ultra thick,-stealth] (T.north east)--++(-1,1) node[above right] {$\vec{T} $};
+						\draw[black,ultra thick,-stealth] (T.center)--++(0,-1.5) node[right] {$\vec{P} $};
+						\path
+						(0,0) node[black,xshift=0.2cm,yshift=-0.5cm] {B}
+						(2,0) node[black,above=0.1cm] {O}
+						(4,0) node[black,right] {A}
+						(2,2) node[black,above right] {H}
+						(0,4) node[black,right] {C}
+						;
+						
+					\end{tikzpicture}
+				}
+			\end{center}
+		\end{minipage}
+		\begin{enumEX}[\color{\maubullet}b)]{1} %Số cột
+			\item Điểm tựa trong trường hợp này vẫn là điểm B
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Các lực tác dụng lên đòn bẩy là:
+				\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+					\item Trọng lực $ \vec{P} $, điểm đặt tại trọng tâm của thanh, cánh tay đòn là OB.
+					\item Lực căng dây $ \vec{T} $, cánh tay đòn là BH.
+				\end{enumEX}
+				\item Vì tam giác ABC là tam giác vuông cân nên:
+				$$
+				\mathrm{BH}=\mathrm{AB} \cdot \dfrac{\sqrt{2}}{2}
+				$$
+				\item Theo quy tắc cân bằng ta có:
+				$$
+				P.OB=T.\mathrm{BH} \Rightarrow T=\dfrac{\mathrm{BO}}{\mathrm{BH}} P=\dfrac{P}{\sqrt{2}}=\dfrac{100}{\sqrt{2}} \mathrm{~N}=50 \sqrt{2} \mathrm{~N}
+				$$
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+
+%%==========Ví dụ 10
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	\immini{
+		Một khối trụ lục giác đều, được đặt trên mặt sàn nằm ngang. Một lực $\vec{F}$ tác dụng theo phương ngang đặt vào đỉnh C như hình vẽ. Trụ có thể quay quanh A.
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Xác định độ lớn của lực $\vec{F}$ để khối trụ còn cân bằng. Biết trọng lượng của khối trụ là $P=30 \mathrm{~N}$.
+			\item Lực $\vec{F}$ theo hướng nào thì độ lớn lực bé nhất sao cho khối trụ vẫn nằm cân bằng. Tính $F_{\min}$ khi đó (lực $F$ vẫn đặt tại C).
+		\end{enumEX}
+	}
+	{
+		\scalebox{1}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				\fill [pattern = north west lines] (0,0) rectangle ++(4,-0.2);
+				\draw[thick] (0,0) -- ++(4,0);
+				\node[regular polygon,
+				draw = \maubullet,
+				regular polygon sides = 6,
+				text = black,
+				fill = \maubullet!20,
+				minimum size = 3 cm,
+				outer sep=0,
+				anchor=south
+				] (p) at (2,0) {};
+				\fill[\maubullet]
+				(p.center) circle(2pt)	
+				(p.180) circle(2pt)	
+				;
+				\path
+				(p.0) node[black,right] {F}
+				(p.60) node[black,above] {E}
+				(p.120) node[black,above] {D}
+				(p.180) node[black,left] {C}
+				(p.240) node[black,below=0.2 cm] {B}
+				(p.300) node[black,below=0.2 cm] {A}
+				;
+				\draw[\maubullet,thick,dashed] (p.0)--(p.180);
+				\draw[black,ultra thick,-stealth] (p.180)--++(1,0) node[above] {$\vec{F} $};
+			\end{tikzpicture}
+		}
+	}
+	\loigiai{
+		\vspace*{-1 cm}
+		\immini
+		{
+			\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+				\item Điểm tựa chính là điểm A
+				\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+					\item Các lực tác dụng lên khối trụ
+					\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+						\item Trọng lực $ \vec{P} $ đặt tại trọng tâm của vật, cánh tay đòn là đoạn AH
+						\item Lực tác dụng $ \vec{F} $ đặt tại C, cánh tay đòn là AI.
+					\end{enumEX}
+					\item Gọi $ a $ là độ dài một cạnh của khối lục giác ta có:
+					\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+						\item Độ dài đoạn $\mathrm{AH}=\dfrac{a}{2}$
+						\item Độ dài đoạn $\mathrm{AH}=\dfrac{a\sqrt{3}}{2}$
+					\end{enumEX}
+					\item Khối lục giác cân bằng khi: 
+					$$
+					F.\mathrm{AI}=P.\mathrm{AH} \Rightarrow F \cdot a \dfrac{\sqrt{3}}{2}=P \cdot \dfrac{a}{2} \Rightarrow F=\dfrac{P}{\sqrt{3}}=\dfrac{30}{\sqrt{3}}=10 \sqrt{3} \mathrm{~N}
+					$$
+				\end{enumEX}
+				
+			\end{enumEX}
+		}
+		{
+			\scalebox{1}
+			{
+				\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+					\fill [pattern = north west lines] (0,0) rectangle ++(4,-0.2);
+					\draw[thick] (0,0) -- ++(4,0);
+					\node[regular polygon,
+					draw = \maubullet,
+					regular polygon sides = 6,
+					text = black,
+					fill = \maubullet!20,
+					minimum size = 3 cm,
+					outer sep=0,
+					anchor=south
+					] (p) at (2,0) {};
+					\fill[\maubullet]
+					(p.center) circle(2pt)	
+					(p.180) circle(2pt)	
+					;
+					\path
+					(p.0) node[black,right] {F}
+					(p.60) node[black,above] {E}
+					(p.120) node[black,above] {D}
+					(p.180) node[black,left] {C}
+					(p.240) node[black,below=0.2 cm] {B}
+					(p.300) node[black,below=0.2 cm] {A}
+					(p.center) node[black,above] {O}
+					($(p.center)!0.5!(p.0)$) node[black,above] {I}
+					(2,0) node[black,below=0.2 cm] {H}
+					;
+					\draw[\maubullet,thin,dashed] (p.0)--(p.180);
+					\draw[\maubullet,thin,dashed] ($(p.center)!0.5!(p.0)$)--(p.-60);
+					\draw[\maubullet,thin,dashed] ($(p.center)+(0,-1)$)--(p.-90);
+					\draw[black,ultra thick,-stealth] (p.180)--++(1,0) node[above] {$\vec{F} $};
+					\draw[black,ultra thick,-stealth] (p.center)--++(0,-1) node[left] {$\vec{P} $};
+					
+					
+				\end{tikzpicture}
+			}
+			%		\imlabel{Hình a}{nhãn hình vẽ}
+		}
+		\immini
+		{
+			\begin{enumEX}[\color{\maubullet}b)]{1} %Số cột
+				\item Giả sử cánh tay đòn của lực $ \vec{F} $ là $ x $, khi đó ta có: $$F.x=P\cdot\dfrac{a}{2}\Rightarrow F=\dfrac{Pa}{2x}$$
+				\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+					\item Vì $ a,P $ không đổi nên $ F_{\min} \Rightarrow x_{\max}$
+				\end{enumEX}
+			\end{enumEX}
+		}
+		{
+			
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\fill [pattern = north west lines] (0,0) rectangle ++(4,-0.2);
+				\draw[thick] (0,0) -- ++(4,0);
+				\node[regular polygon,
+				draw = \maubullet,
+				regular polygon sides = 6,
+				text = black,
+				fill = \maubullet!20,
+				minimum size = 3 cm,
+				outer sep=0,
+				anchor=south
+				] (p) at (2,0) {};
+				\fill[\maubullet]
+				(p.center) circle(2pt)	
+				(p.180) circle(2pt)	
+				;
+				\path
+				(p.0) node[black,right] {F}
+				(p.60) node[black,above] {E}
+				(p.120) node[black,above] {D}
+				(p.180) node[black,left] {C}
+				(p.240) node[black,below=0.2 cm] {B}
+				(p.300) node[black,below=0.2 cm] {A}
+				(p.center) node[black,above] {O}
+				($(p.center)!0.5!(p.0)$) node[black,above] {I}
+				(2,0) node[black,below=0.2 cm] {H}
+				(1.5,1) node[black] {$ \alpha $}
+				(2.5,0.8) node[black] {$ x $}
+				;
+				\draw[\maubullet,thin,dashed] (p.0)--(p.180);
+				\draw[\maubullet,thin,dashed] (p.-60)--(p.180);
+				
+				\begin{scope}
+					\clip (p.-60)--(p.180)--(p.center); %Góc BAC
+					\draw[fill=\maubullet!40,opacity=0.5,draw=\maubullet] (p.180) circle
+					(0.8);
+				\end{scope}
+				
+				
+				
+				\draw[\maubullet,thin,dashed] ($(p.center)!0.5!(p.0)$)--(p.-60);
+				\draw[\maubullet,thin,dashed] ($(p.center)+(0,-1)$)--(p.-90);
+				\draw[black,ultra thick,-stealth] (p.180)--++(1,0) node[above] {$\vec{F} $};
+				\draw[black,ultra thick,-stealth] (p.center)--++(0,-1) node[left] {$\vec{P} $};
+				
+				
+			\end{tikzpicture}
+			
+		}
+		\begin{enumerate}[\color{\maubullet}\checkmark,leftmargin=54 pt] %Số cột 
+			\item Ta có $x=\mathrm{AI^\prime}=\mathrm{AC}. \cos \alpha$ và $\mathrm{A I^\prime}$ lớn nhất khi $\cos \alpha=\max=1\Rightarrow \alpha=0$
+			\item Lúc đó $\mathrm{AI}^{\prime}=\mathrm{AC}\Rightarrow \mathrm{I^\prime}$ trùng vào C.
+			\item Vậy khi $\vec{F}$ trùng vào $\mathrm{CD}$ thì $F_{\min}$
+			\item Khi đó ta có: 
+			$$x_{\max}=\mathrm{AC}=2 a \dfrac{\sqrt{3}}{2}=a \sqrt{3}$$
+			\item Để khối trụ còn cân bằng ta có: 
+			$$
+			F_{\min}=\dfrac{Pa}{2x_{\max}}=5\sqrt{3} \mathrm{~N}
+			$$
+		\end{enumerate} 
+	}
+\end{vd}
+%===============
+
+%%==========Ví dụ 11
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	Cho một thước thẳng AB đồng chất tiết diện đều, có độ dài $l=24 \mathrm{~cm}$ trọng lượng $P=4 \mathrm{~N}$. Đầu A treo một vật có trọng lượng $P_1=2  \mathrm{~N}$. Thước đặt lên một giá đỡ nằm ngang $\mathrm{CD}=4 \mathrm{~cm}$. Xác định giá trị lớn nhất và nhỏ nhất của khoảng cách $\mathrm{BD}$ để cho thước nằm cân bằng trên giá đỡ.
+	\loigiai{
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Phân tích bài toán ta thấy BD lớn nhất khi thước nhận điểm D là điểm tựa, BD nhỏ nhất khi thước nhận điểm C làm điểm tựa.
+			\end{enumEX}
+		\end{phantich}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!40,
+				minimum width = 10cm, 
+				minimum height = 0.6cm,
+				anchor=south west,
+				outer sep=0pt] (T) at (0,0) {};
+				
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!40,
+				minimum width = 1 cm, 
+				minimum height = 1 cm,
+				anchor=center,
+				outer sep=0pt] (V) at (0,-2) {};
+				
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!80,
+				minimum width = 2 cm, 
+				minimum height = 2 cm,
+				anchor=center,
+				outer sep=0pt] (G) at (5,-1) {};
+				
+				\draw[\maubullet,thick] (0,0)--(V.north);
+				
+				\fill[\maubullet]
+				(G.north west) circle(2pt) node[black,below left] {C}
+				(G.north east) circle(2pt) node[black,below right] {D}
+				(V.center) circle(2pt)
+				(3,0.3) circle(2pt) node[black,above=0.2 cm] {$ \mathrm{G_1} $}
+				(8,0.3) circle(2pt) node[black,above=0.2 cm] {$ \mathrm{G_2} $}
+				(6,0.6) circle(2pt) node[black,above] {$ \mathrm{E} $}
+				;
+				
+				\path
+				(0,0.6) node[black,above] {A}
+				(10,0.6) node[black,above] {B}
+				;
+				
+				\draw[black,stealth-stealth] (0,2)--++(6,0) node[above,midway] {$ l_2 $};
+				\draw[black,stealth-stealth] (6,2)--++(4,0) node[above,midway] {$ l_1 $};
+				
+				
+				\draw[black,ultra thick,-stealth] (V.center)--++(0,-2) node[right] {$\vec{P_1} $};
+				
+				\draw[black,ultra thick,-stealth] (3,0.3)--++(0,-1) node[right] {$\vec{P_2} $};
+				
+				\draw[black,ultra thick,-stealth] (8,0.3)--++(0,-2) node[right] {$\vec{P_3} $};
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Giả sử thước đang ở vị trí ứng với BD lớn nhất, khi đó điểm tựa của đòn bẩy là điểm D.
+			\item Thước sẽ được chia thành hai phần với chiều dài $ l_1,l_2 $ như hình vẽ. 
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Phần AD có trọng lượng $ P_2 $ đặt tại $ \mathrm{G_1} $ là trung điểm của AD.
+				\item Phần BD có trọng lượng $ P_3 $ đặt tại $ \mathrm{G_2} $ là trung điểm của BD.
+			\end{enumEX}
+			\item Ta kí hiệu điểm E trên thước ứng với vị trí BD lớn nhất như hình vẽ.
+			\item Theo điều kiện cân bằng quanh trục quay D ta có:
+			$$
+			P_1 . \mathrm{AD}+P_2 . \mathrm{G_2E}=P_3 . \mathrm{G_1D} \qquad (1)
+			$$
+			\item Thước thẳng đồng chất tiết diện đều nên trọng lượng sẽ tỉ lệ với chiều dai của thước nên ta có:
+			$$
+			\left\{\begin{array}{l}
+				\dfrac{P_3}{P}=\dfrac{l_1}{l} \Rightarrow P_3=P \cdot \dfrac{l_1}{l}=\dfrac{l_1}{6} \\[12pt]
+				\dfrac{P_2}{P}=\dfrac{l_2}{l} \Rightarrow P_2=P \cdot \dfrac{l_2}{l}=\dfrac{l_2}{6}
+			\end{array}\right.
+			$$
+			\item Thay vào (1) và biến đổi về biến $ l_1 $ ta có:
+			$$
+			2.\left(24-l_1\right)+\left(\dfrac{24-l_1}{6}\right) \cdot\left(\dfrac{24-l_1}{2}\right)=\dfrac{l_1}{6} \cdot \dfrac{l_1}{2} \Leftrightarrow \text{12.2.}\left(24-l_1\right)+\left(24-l_1\right)^{2}=l_1^{2} \Rightarrow 72 l_1=1152
+			$$
+			\item Giá trị lớn nhất của BD là:
+			$$
+			\mathrm{BD_{\max}}=l_1=16 \mathrm{~cm}
+			$$
+			\item Nếu ta dịch chuyển thước từ phải sang trái, thì điểm E cũng sẽ di chuyển từ phải sang trái. Thước vẫn sẽ ở trạng thái cân bằng khi điểm E còn nằm trên giá CD. Như vậy, khi điểm E vượt điểm C thì thước sẽ mất cân bằng. Khi E trùng với C thì vị trí này sẽ ứng với BD nhỏ nhất.
+			\item Giá trị nhỏ nhất của BD khi đó là:
+			$$
+			\mathrm{BD_{\min}}=\mathrm{BD_{\max}}-\mathrm{CD}=16-4=12 \mathrm{~cm}
+			$$
+			
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+
+%%==========Ví dụ 12
+\begin{vd}%[<Nguồn câu hỏi (nếu có)>]%[ID]
+	Một thanh thẳng đồng chất tiết diện đều có trọng lượng $P=100 \mathrm{~N}$, chiều dài $\mathrm{AB}=100$ $\mathrm{cm}$, được đặt cân bằng trên hai giá đỡ ở A và C. Điểm C cách tâm O của thước một đoạn $\mathrm{OC}=x$
+	\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+		\item Tìm công thức tính áp lực của thước lên giá đỡ ở C theo $x$.
+		\item Tìm vị trí của C để áp lực ở đó có giá trị cực đại, cực tiểu
+	\end{enumEX}
+	.
+	\loigiai{
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Khi thanh đặt trên giá đỡ A và C thì thanh sẽ tác dụng lên hai giá đỡ A và C hai áp lực $ P_1 $ và $ P_2 $. 
+				\item Tại giá đỡ C cũng sẽ xuất hiện phản lực $ F_2 $ có độ lớn bằng với áp lực $ P_2 $.
+			\end{enumEX}
+		\end{phantich}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!40,
+				minimum width = 8cm, 
+				minimum height = 0.2cm,
+				anchor=south west,
+				outer sep=0pt] (T) at (0,0) {};
+				
+				\node[isosceles triangle,
+				draw=\maubullet,
+				rotate=90,
+				fill=\maubullet!50,
+				minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (0,0) {};
+				
+				\node[isosceles triangle,
+				draw=\maubullet,
+				rotate=90,
+				fill=\maubullet!50,
+				minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T2) at (6,0) {};
+				
+				\draw[black,ultra thick,-stealth] (T1.apex)--++(0,-1.5) node[right] {$\vec{P_1} $};
+				
+				\draw[black,ultra thick,-stealth] (T2.apex)--++(0,1.5) node[right] {$\vec{F_2} $};
+				\draw[black,ultra thick,-stealth] (T2.apex)--++(0,-1.5) node[right] {$\vec{P_2} $};
+				
+				
+				
+				\draw[black,ultra thick,-stealth] (T.center)--++(0,-2) node[right] {$\vec{P} $};
+				
+				
+				\path
+				(0,0) node[black,left] {A}
+				(4,0) node[black,below right] {O}
+				(8,0) node[black,right] {B}
+				(6,0) node[black,below right] {C}
+				;
+				\fill[\maubullet]
+				(T1.apex) circle(2pt) 
+				(T2.apex) circle(2pt) 
+				(T.center) circle(2pt)
+				
+				;
+				
+				\draw[black,stealth-stealth] (0,2)--++(4,0) node[above,midway] {$ l $};
+				\draw[black,stealth-stealth] (4,2)--++(2,0) node[above,midway] {$ x $};
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Để xác định phản lực $ F_2 $ ta chọn A làm điểm tựa.
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Các lực tác dụng lên thanh gồm:
+				\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+					\item Trọng lực $ P $ của thanh có điểm đặt tại trung điểm O của thanh, cánh tay đòn OA.
+					\item Phản lực $ F_2 $, đặt tại C, cánh tay đòn AC.
+				\end{enumEX}
+				\item Điều kiện cân bằng của thanh là:
+				$$
+				F_2 \cdot \mathrm{CA}=P \cdot OA \Leftrightarrow F_2=\dfrac{OA}{\mathrm{CA}} \cdot P=\dfrac{l}{l+x} \cdot P
+				$$
+				\item Áp lực của thước lên giá đỡ C là:
+				$$
+				P_2=\dfrac{l}{l+x}.P
+				$$
+			\end{enumEX}
+			\item Từ biểu thức $ P_2 $ theo $ x $ ta thấy $ P_2 $ cực đại khi $ x=0 $, $ P_2 $ cực tiểu khi $ x=l $
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Khi $ x=0 $ thì giá đỡ C đặt tại vị trí O.
+				$$
+				P_2=P=100 \mathrm{~N}
+				$$
+				\item Khi $ x=l $ thì giá đỡ C đặt tại vị trí B.
+				$$
+				P_2=\dfrac{P}{2}=50 \mathrm{~N}
+				$$
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{vd}
+%===============
+
+
+\Closesolutionfile{ans}
+\newpage
+\subsection{Bài tập vận dụng}
+\anloigiai
+\Opensolutionfile{ans}[ans/ansTN]
+
+%%==========Câu 1
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	\immini{
+		Người ta dùng một xà beng có dạng như hình vẽ để nhổ một cây đinh cắm sâu vào gỗ.
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Khi tác dụng một lực $F=200 \mathrm{~N}$ vuông góc với $OB$ tại đầu B ta sẽ nhổ được đinh. Tính lực giữ của gỗ vào đinh. Biết $OB=10. OA$ và $\alpha=60^{\circ}$.
+			\item Nếu lực tác dụng vào đầu B vuông góc với tấm gỗ thì phải tác dụng một lực có độ lớn bao nhiêu mới nhổ được đinh.
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%	\draw[very thin,gray] (0,0) grid (10,10);
+			%	\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%	\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%	\def\maubullet{\maubullet}
+			\fill [pattern = north west lines] (0,0) rectangle ++(3,-.2);
+			\draw[thick] (0,0) -- ++(3,0);
+			\draw[\maubullet,line width=2pt] (0,0) -- ++(1,0)--++(2,4);
+			\begin{scope}
+				\clip (2,0)--(1,0)--(2,2); %Góc BAC
+				\draw[fill=\maubullet!40,opacity=0.5,draw=\maubullet] (1,0) circle
+				(0.8);
+			\end{scope}
+			\path
+			(1,0) node[xshift=15mm, yshift=6mm,black] {$ \alpha=60^\circ $} 
+			(0,0) node[black,above] {A}
+			(1,0) node[black,above left] {O}
+			(3,4) node[black,above] {B}
+			;
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\immini{
+			\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+				\item Quy tắc cân bằng đòn bẩy:
+				$$
+				F_{\mathrm{c}} . OA=F . OB \Rightarrow F_{\mathrm{c}}=\dfrac{OB}{OA} \cdot F
+				$$
+				\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+					\item Thay $\dfrac{OB}{OA}=10$ và $F=200 \mathrm{~N}$ ta có: $$F_{\mathrm{c}}=10.200=2000 \mathrm{~N}$$
+				\end{enumEX}
+				\item Ta có: $OH=OB . \cos 60^{\circ}=\dfrac{OB}{2}$
+				\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+					\item Điều kiện cân bằng của đòn bẩy: $$F_{\mathrm{c}} . OA=F^{\prime} . OH\Rightarrow F^{\prime}=\dfrac{OA}{OH} F_{\mathrm{c}}=\dfrac{2 . OA}{OB} F_{\mathrm{c}}$$
+					\item Thay $OB=10 . OA$ và $F_{\mathrm{c}}=2000 \mathrm{~N}$ ta có: $$F^{\prime}=\dfrac{2}{10} \cdot 2000=400 \mathrm{~N}$$
+				\end{enumEX}
+			\end{enumEX}	
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,-5) grid (10,10);
+				%			%	\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%			%	\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%			\def\maubullet{\maubullet}
+				\fill [pattern = north west lines] (0,0) rectangle ++(3,-.2);
+				\draw[thick] (0,0) -- ++(3,0);
+				\draw[\maubullet,line width=2pt] (0,0) -- ++(1,0)--++(2,4);
+				\draw[dashed] (3,0)--(3,4);
+				\begin{scope}
+					\clip (2,0)--(1,0)--(2,2); %Góc BAC
+					\draw[fill=\maubullet!40,opacity=0.5,draw=\maubullet] (1,0) circle
+					(0.8);
+				\end{scope}
+				\path
+				(1,0) node[xshift=14mm, yshift=6mm,black] {$ \alpha=60^\circ $} 
+				(0,0) node[black,above] {A}
+				(1,0) node[black,above left] {O}
+				(3,4) node[black,above] {B}
+				(3,0) node[black,right] {H}
+				;
+				\draw[black,ultra thick,-stealth] (3,4)--++(0,-1.5) node[right] {$\vec{F^\prime}$};
+				\draw[black,ultra thick,-stealth] (3,4)--++(1.4,-0.7) node[below] {$\vec{F}$};
+				\draw[black,ultra thick,-stealth] (0,0)--++(0,-1) node[below] {$\vec{F_\mathrm{c}}$};
+			\end{tikzpicture}
+		}	
+		
+	}
+\end{ex}
+
+%%==========Câu 2
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Hai bản kim loại đồng chất tiết diện đều có cùng chiều dài $l=$ $30 \mathrm{~cm}$ và cùng tiết diện nhưng có trọng lượng riêng khác nhau $d_1=1,25 d_2$. Hai bản được hàn dính lại ở một đầu O và được treo bằng sợi dây. Để thanh nằm ngang và người ta thực hiện biện pháp sau:
+	\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+		\item Cắt một phần của thanh thứ nhất và đem đặt lên chính giữa của phần còn lại. Tìm chiều dài phần bị cắt.
+		\item Cắt bỏ một phần của bản thứ nhất. Tìm phần bị cắt đi.
+	\end{enumEX}
+	
+	\loigiai{}
+\end{ex}
+
+%%==========Câu 3
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một chiếc xà không đồng chất dài $l=4 \mathrm{~m}$, khối lượng $60 \mathrm{~kg}$ được tì hai đầu A, B lên hai bức tường. Trọng tâm của xà cách đầu A một khoảng $GA \approx 1,5 \mathrm{~m}$. Hãy xác định lực đỡ của tường lên các đầu xà.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%			\draw[very thin,gray] (0,0) grid (10,10);
+			%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%			\def\maubullet{orange}
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (8,0) {};
+			
+			
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			%		(4,0) node[above=0.2 cm,black] {O}
+			(8,0) node[above=0.2 cm,black] {B}
+			%		(2,0) node[above=0.2 cm,black] {C}
+			%		(6,0) node[above=0.2 cm,black] {D}
+			
+			;
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+				
+				\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (0,0) {};
+				
+				\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (8,0) {};
+				
+				\path
+				(0,0) node[left=0.2 cm,black] {A}
+				(3,0) node[above=0.2 cm,black] {G}
+				(8,0) node[right=0.2 cm,black] {B}
+				%		(2,0) node[above=0.2 cm,black] {C}
+				%		(6,0) node[above=0.2 cm,black] {D}
+				
+				;
+				\draw[line width=1 mm,-stealth,black]
+				(0,0)--++(0,2) node[right] {\Large $\vec{F_A}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(8,0)--++(0,1.5) node[right] {\Large $\vec{F_B}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(3,0.1)--++(0,-2.5) node[right] {\Large $\vec{P}$};
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Các lực tác dụng lên xà gồm:
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lực $P$ đặt tại trọng tâm G của xà, phương thẳng đứng, hướng xuống dưới.
+				\item Lực đỡ ở đầu xà A là $F_A$ phương thẳng đứng, hướng lên trên.
+				\item Lực đỡ ở đầu xà B là $F_B$ phương thẳng đứng hướng lên trên. 
+			\end{enumEX}
+			\item Trọng lượng của xà là:
+			$$
+			P=10m=10.60=600 \mathrm{~N}
+			$$
+			\item Để xác định lực đỡ tại các đầu xà ta phải sử dụng phương pháp chọn điểm tựa.
+			\item Để xác định lực đỡ tại đầu A, ta chọn điểm tựa đi qua B, ta có:
+			$$
+			P.\mathrm{GB}=F_A.\mathrm{AB} \Rightarrow F_A=\dfrac{P.\mathrm{GB}}{GA}=\dfrac{600.2,5}{4}=375 \mathrm{~N}
+			$$
+			\item Để xác định lực đỡ tại đầu B, ta chọn điểm tựa đi qua A, ta có:
+			$$
+			P.GA=F_B.\mathrm{AB} \Rightarrow F_B=\dfrac{P.GA}{\mathrm{AB}}=\dfrac{600.1,5}{4}=225 \mathrm{~N}
+			$$
+			
+		\end{enumEX}
+		
+	}
+\end{ex}
+
+%%==========Câu 4
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một cái sào được treo theo phương nằm ngang bằng hai sợi dây $\mathrm{AA}^{\prime}$ và $\mathrm{BB^\prime}$. Tại điểm $\mathrm{M}$ người ta treo một vật nặng có khối lượng $50 \mathrm{~kg}$. Tính lực căng của các sợi dây $\mathrm{AA^\prime}$ và $\mathrm{BB^\prime}$. Cho biết $\mathrm{AB}=1 \mathrm{~m} ; \mathrm{AM}=0,2 \mathrm{~m}$.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\fill [pattern = north west lines] (0,4) rectangle ++(8,.2);
+			\draw[thick] (0,4) -- ++(8,0);
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 8cm, 
+			minimum height = 0.2cm,
+			anchor=south west,
+			outer sep=0pt] (T) at (0,0) {};
+			\draw[\maubullet,thick] (0,4)--(T.north west);
+			\draw[\maubullet,thick] (8,4)--(T.north east);
+			\draw[black,ultra thick,-stealth] (T.north east)--++(0,1) node[right] {$\vec{T_B} $};
+			\draw[black,ultra thick,-stealth] (T.north west)--++(0,1) node[right] {$\vec{T_A} $};
+			\node[rectangle,
+			draw = \maubullet,
+			opacity=0.5,
+			text = olive,
+			fill = \maubullet!40,
+			minimum width = 1cm, 
+			minimum height = 1cm,
+			anchor=center,
+			outer sep=0pt] (V) at (2,-1) {};
+			\draw[\maubullet,thick] (0,4)--(T.north west);
+			\draw[\maubullet,thick] (8,4)--(T.north east);
+			\draw[\maubullet,thick] (2,0)--(V.north);
+			\draw[black,ultra thick,-stealth] (T.north east)--++(0,1) node[right] {$\vec{T_B} $};
+			\draw[black,ultra thick,-stealth] (T.north west)--++(0,1) node[right] {$\vec{T_A} $};
+			\draw[black,ultra thick,-stealth] (V.center)--++(0,-2) node[right] {$\vec{P} $};
+			\path
+			(0,0) node[black,left] {A}
+			(0,4) node[black,left] {$ \mathrm{A^\prime} $}
+			(8,4) node[black,right] {$ \mathrm{B^\prime} $}
+			(2,0) node[black,above=0.3 cm] {M}
+			(8,0) node[black,right] {B}
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Lực tác dụng lên sào gồm:
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lực $P$ của vật nặng đặt tại M của xà, phương thẳng đứng, hướng xuống dưới.
+				\item Lực căng dây ở đầu A là $T_A$ phương thẳng đứng, hướng lên trên.
+				\item Lực căng dây ở đầu B là $T_B$ phương thẳng đứng hướng lên trên. 
+			\end{enumEX}
+			\item Trọng lượng của vật treo tại M là:
+			$$
+			P=10m=10.50=500 \mathrm{~N}
+			$$
+			\item Để xác định lực căng dây tại A, ta chọn B làm điểm tựa, ta có:
+			$$
+			T_A.\mathrm{AB}=P.\mathrm{MB} \Rightarrow T_A=\dfrac{P.\mathrm{MB}}{\mathrm{AB}}=\dfrac{500.0,8}{1}=400 \mathrm{~N}
+			$$
+			\item Để xác định lực căng dây tại B, ta chọn A làm điểm tựa, ta có:
+			$$
+			T_B.\mathrm{AB}=P.\mathrm{MA} \Rightarrow T_B=\dfrac{P.\mathrm{MA}}{\mathrm{AB}}=\dfrac{500.0,2}{1}=100 \mathrm{~N}
+			$$
+		\end{enumEX}
+		
+		
+	}
+\end{ex}
+
+%%==========Câu 5
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một chiếc xà đồng chất tiết diện đều. Khối lượng $20 \mathrm{~kg}$, chiều dài $3 \mathrm{~m}$. Tì hai đầu lên hai bức tường. Một người có khối lượng $60 \mathrm{~kg}$ đứng cách đầu xà $2 \mathrm{~m}$. Xác định xem mỗi bức tường chịu tác dụng một lực bằng bao nhiêu?
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%			\draw[very thin,gray] (0,0) grid (10,10);
+			%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%			\def\maubullet{orange}
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 9cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (9,0) {};
+			
+			%		\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m1) at (0,-2) {1};  
+			%		
+			%		\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m2) at (8,-2) {2}; 
+			%		
+			%		\fill [pattern = north west lines] (3,2) rectangle ++(2,.2);
+			%		\draw[thick] (3,2) -- ++(2,0);
+			%		
+			%		\draw[\maubullet,thick] (4,2)--(D.north);
+			%		
+			%		
+			%		\draw[\maubullet,thick] (m1.90)--(0,0);
+			%		\draw[\maubullet,thick] (m2.90)--(D.south east);
+			%		\draw[\maubullet,thick] (m3.90)--(2,0);
+			%		\draw[\maubullet,thick] (m4.90)--(6,0);
+			
+			
+			
+			%		\draw[\maubullet,thick] (m3.90)--(0,5);
+			%		\draw[\maubullet,thick] (m4.90)--(5.5,5);
+			%		\draw[\maubullet,thick] (m5.90)--(8,5);
+			
+			
+			\path
+			(0,0) node[left=0.2 cm,black] {\Large A}
+			%		(4.5,0) node[above=0.2 cm,black] {\Large G}
+			(9,0) node[right=0.2 cm,black] {\Large B}
+			(6,0) node[above=0.2 cm,black] {\Huge \Gentsroom}
+			%		(2,0) node[above=0.2 cm,black] {C}
+			%		(6,0) node[above=0.2 cm,black] {D}
+			
+			;
+			%		\draw[line width=1 mm,-stealth,black]
+			%		(0,0)--++(0,1) node[right] {\Large $\vec{F_A}$};
+			%		
+			%		\draw[line width=1 mm,-stealth,black]
+			%		(9,0)--++(0,2.5) node[right] {\Large $\vec{F_B}$};
+			%		
+			%		\draw[line width=1 mm,-stealth,black]
+			%		(4.5,0.1)--++(0,-1) node[right] {\Large $\vec{P}$};
+			%		
+			%		\draw[line width=1 mm,-stealth,black]
+			%		(6,0.1)--++(0,-2.5) node[right] {\Large $\vec{P_1}$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%			\def\maubullet{orange}
+				
+				\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 9cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+				
+				\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (0,0) {};
+				
+				\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (9,0) {};
+				
+				
+				
+				\path
+				(0,0) node[left=0.2 cm,black] {\Large A}
+				(4.5,0) node[above=0.2 cm,black] {\Large G}
+				(9,0) node[right=0.2 cm,black] {\Large B}
+				(6,0) node[above=0.2 cm,black] {\Large O}
+				%		(2,0) node[above=0.2 cm,black] {C}
+				%		(6,0) node[above=0.2 cm,black] {D}
+				
+				;
+				\draw[line width=1 mm,-stealth,black]
+				(0,0)--++(0,1) node[right] {\Large $\vec{F_A}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(9,0)--++(0,2.5) node[right] {\Large $\vec{F_B}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(4.5,0.1)--++(0,-1) node[right] {\Large $\vec{P}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(6,0.1)--++(0,-2.5) node[right] {\Large $\vec{P_1}$};
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Lực tác dụng lên bức tường có độ lớn chính bằng lực đỡ của bức tường tác dụng lên xà.
+			\item Xà chịu tác dụng của các lực:
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lực $P_1$ của người đặt tại điểm O cách đầu xà A một đoạn $OA=2 \mathrm{~m}$, phương thẳng đứng, hướng xuống dưới.
+				\item Trọng lực $P$ của xà đặt tại trọng tâm G ở chính giữa xà, phương thẳng đứng, hướng xuống dưới.
+				\item Lực đỡ ở đầu A là $F_A$ phương thẳng đứng, hướng lên trên.
+				\item Lực đỡ ở đầu B là $T_B$ phương thẳng đứng hướng lên trên. 
+			\end{enumEX}
+			\item Trọng lượng của xà là:
+			$$
+			P=10.20=200 \mathrm{~N}
+			$$
+			\item Trọng lượng của người là:
+			$$
+			P_1=10.60=600 \mathrm{~N}
+			$$
+			\item Để xác định lực đỡ tại đầu A ta chọn đầu B làm điểm tựa, ta có
+			$$
+			F_A.\mathrm{AB}=P.\mathrm{GB}+P_1.OB \Rightarrow F_A=\dfrac{P.\mathrm{GB}+P_1.OB}{\mathrm{AB}}=\dfrac{200.1,5+600.1}{3}=300 \mathrm{~N}
+			$$
+			\item Để xác định lực đỡ tại đầu B ta chọn đầu A làm điểm tựa, ta có
+			$$
+			F_B.\mathrm{AB}=P.GA+P_1.OA \Rightarrow F_B=\dfrac{P.GA+P_1.OA}{\mathrm{AB}}=\dfrac{200.1,5+600.2}{3}=500 \mathrm{~N}
+			$$
+			\item Như vậy bức tường A sẽ chịu tác dụng một lực 300 N, bức tường B sẽ chịu tác dụng một lực 500 N.
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 6
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một người muốn cân một vật nhưng trong tay không có cân mà chỉ có một thanh cứng có trọng lượng $P=5 \mathrm{~N}$ và một quả cân có khối lượng $500 \mathrm{~g}$. Người ấy đặt thanh lên một điểm tựa O trên vật vào đầu A. Khi treo quả cân vào đầu B thì thấy hệ thống cân bằng và thanh nằm ngang. Đo khoảng cách giữa vật và điểm tựa thấy $OA=\dfrac{l}{4}$ và $OB=\dfrac{l}{2}$. Hãy xác định khối lượng của vật cần cân.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%			\draw[very thin,gray] (0,0) grid (10,10);
+			%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%			\def\maubullet{orange}
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (2,0) {};
+			
+			\node[trapezium, draw = \maubullet, fill = \maubullet!10, text = black,  minimum width = 1cm, minimum height = 1cm, rotate=0, anchor=north,  rounded corners=4pt,trapezium stretches = true ] (R) at (6,-2) {500 g}; 
+			
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m) at (0,-2) {m};  
+			
+			\draw[\maubullet,thick] (m.north)--(0,0);
+			\draw[\maubullet,thick] (R.90)--(6,0);
+			
+			
+			
+			
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			(6,0) node[above=0.2 cm,black] {B}
+			
+			(2,0) node[above=0.2 cm,black] {O}
+			(4,0) node[above=0.2 cm,black] {G}
+			
+			;
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%			\def\maubullet{orange}
+				%			
+				\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+				
+				\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (2,0) {};
+				\path
+				(0,0) node[above=0.2 cm,black] {\Large A}
+				(6,0) node[above=0.2 cm,black] {\Large B}
+				(2,0) node[above=0.2 cm,black] {\Large O}
+				(4,0) node[above=0.2 cm,black] {\Large G}
+				
+				;
+				\draw[line width=1 mm,-stealth,black]
+				(0,0)--++(0,-2) node[right] {\Large $\vec{P_1}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(6,0)--++(0,-2.5) node[right] {\Large $\vec{P_2}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(4,0)--++(0,-2) node[right] {\Large $\vec{P}$};
+				
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Thanh chịu tác dụng của các lực:
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lực $P_1$ của vật đặt tại đầu A, cách O một đoạn $OA=\dfrac{l}{4}$, phương thẳng đứng, hướng xuống dưới.
+				\item Trọng lực $P$ của xà đặt tại trọng tâm G ở chính giữa xà, phương thẳng đứng, hướng xuống dưới.
+				\item Trọng lực $P_2$ của quả cân đặt tại đầu B, cách O một đoạn $OB=\dfrac{l}{2}$, phương thẳng đứng, hướng xuống dưới.
+			\end{enumEX}
+			\item Trọng lượng quả cân là:
+			$$
+			P_2=10.0,5=5 \mathrm{~N}
+			$$
+			\item Thanh cân bằng nên ta có:
+			$$
+			P_1.OA=P.\mathrm{OG}+P_2.OB \Rightarrow P_1=\dfrac{P.\mathrm{OG}+P_2.OB}{OA}=\dfrac{5\cdot \dfrac{l}{4}+5\cdot \dfrac{l}{2}}{\dfrac{l}{4}}=15 \mathrm{~N}
+			$$
+			\item Khối lượng của vật nặng là
+			$$
+			m_1=\dfrac{P_1}{10}=\dfrac{15}{10}=1,5 \mathrm{~kg}=1500 \mathrm{~g}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 7
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Hai quả cầu A, B có trọng lượng bằng nhau nhưng làm bằng hai chất khác nhau, được treo vào đầu của một đòn cứng có trọng lượng không đáng kể là có độ dài $l=80 \mathrm{~cm}$. Lúc đầu đòn cân bằng. Sau đó đem nhúng cả hai quả cầu ngập trong nước. Người ta thấy phải dịch chuyển điểm tựa đi $x \mathrm{~cm}$ về phía B để đòn trở lại thăng bằng. Tính $x$ nếu trọng lượng riêng của quả cầu A là $d_A=3.10^{4} \mathrm{~N/m^3}$, của quả cầu B là $d_B=9.10^{4} \mathrm{~N/m^3}$, của nước là $d_n=10^{4} \mathrm{~N/m^3}$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%			\def\maubullet{orange}
+				
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!40,
+				minimum width = 8cm, 
+				minimum height = 0.2cm,
+				anchor=south west,
+				outer sep=0pt] (T) at (0,0) {};
+				
+				\node[isosceles triangle,
+				draw=\maubullet,
+				rotate=90,
+				fill=\maubullet!20,
+				minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (4,0) {};
+				
+				
+				
+				\node[isosceles triangle,
+				draw=\maubullet,
+				rotate=90,
+				fill=\maubullet!50,
+				minimum size =0.5 cm,anchor=apex,isosceles triangle apex angle=30] (T1) at (6,0) {};
+				
+				
+				\shade[top color=black] (-1,-1)--++(2,0)--++(0,-2)--++(-2,0)--cycle;
+				\shade[top color=black] (7,-1)--++(2,0)--++(0,-2)--++(-2,0)--cycle;
+				\draw[\maubullet,thick] (-1,-0.5)--++(0,-2.5)--++(2,0)--++(0,2.5);
+				\draw[\maubullet,thick] (7,-0.5)--++(0,-2.5)--++(2,0)--++(0,2.5);
+				
+				
+				\node[circle,
+				draw=\maubullet,
+				text=white,
+				fill=\maubullet!30,
+				minimum size=1 cm,
+				anchor=center,
+				outer sep=0] 
+				(m1) at (0,-2) {}; %c.goc hoac c.west,...
+				
+				\node[circle,
+				draw=\maubullet,
+				text=white,
+				fill=\maubullet!30,
+				minimum size=1 cm,
+				anchor=center,
+				outer sep=0] 
+				(m2) at (8,-2) {}; %c.goc hoac c.west,...
+				
+				\draw[\maubullet,thick] (T.south west)--(m1.north);
+				\draw[\maubullet,thick] (T.south east)--(m2.north);
+				\draw[\maubullet,thick,-stealth] (4,-2)--++(2,0) node[black,below,midway] {$x$ cm};
+				
+				\draw[black,ultra thick,-stealth] (m1.center)--++(0,-2) node[right] {$\vec{P} $};
+				\draw[black,ultra thick,-stealth] (m1.center)--++(0,1.5) node[right] {$\vec{F_A} $};
+				\draw[black,ultra thick,-stealth] (m2.center)--++(0,-2) node[right] {$\vec{P} $};
+				\draw[black,ultra thick,-stealth] (m2.center)--++(0,1.5) node[right] {$\vec{F_B} $};
+				
+				\fill[\maubullet]
+				(m1.center) circle(2pt)	
+				(m2.center) circle(2pt)
+				;
+				\path
+				(0,0) node[black,above=0.3cm] {A}
+				(8,0) node[black,above=0.3cm] {B}
+				(6,0) node[black,above=0.3 cm] {$ \mathrm{O^\prime} $}
+				(4,0) node[black,above=0.3 cm] {O}
+				;
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Hai quả cầu có trọng lượng bằng nhau nên ban đầu điểm tựa O nằm chính giữa thanh.
+			\item Khi nhúng hai quả cầu vào chất lỏng do thể tích hai quả cầu khác nhau nên lực đẩy Ác-si-mét tác dụng lên hai quả cầu khác nhau và dẫn tới đòn bẩy mất cân bằng.
+			\item Để đòn bẩy trở lại trạng thái cân bằng ta phải dịch điểm tựa về B một đoạn $x$.
+			\item Hợp lực tác dụng lên quả cầu A có phương thẳng đứng, hướng xuống dưới và có độ lớn:
+			$$
+			F_1=P-F_A=P-d_n \cdot \dfrac{P}{d_A}
+			$$
+			\item Hợp lực tác dụng lên quả cầu B có phương thẳng đứng, hướng xuống dưới và có độ lớn:
+			$$
+			F_2=P-F_B=P-d_n \cdot \dfrac{P}{d_B}
+			$$
+			\item Đòn bẩy ở trạng thái cân bằng nên ta có:
+			$$
+			F_1.\mathrm{AO^\prime}=F_2.\mathrm{BO^\prime} \Rightarrow \left(P-d_n \cdot \dfrac{P}{d_A}\right)\cdot (0,4+x)= \left(P-d_n \cdot \dfrac{P}{d_B}\right)\cdot (0,4-x)
+			$$
+			\item Rút gọn $P$ ở hai vế rồi thay số ta có:
+			$$
+			x=\dfrac{40}{7} \mathrm{~cm}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 8
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	\immini{
+		Một khối trụ lục giác đều, được đặt trên mặt sàn nằm ngang. Một lực $\vec{F}$ tác dụng theo phương ngang đặt vào đỉnh C như hình vẽ. Trụ có thể quay quanh A.
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Xác định độ lớn của lực $\overrightarrow{F}$ để khối trụ còn cân bằng. Biết trọng lượng của khối trụ là $P=10 \sqrt{3} \mathrm{~N}$.
+			\item Lực $\overrightarrow{F}$ theo hướng nào thì độ lớn lực bé nhất sao cho khối trụ vẫn nằm cân bằng. Tính $F_{\min}$ khi đó (lực $F$ vẫn đạt tại C).
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%		\draw[very thin,gray] (0,0) grid (10,10);
+			%		\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%		\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%		\def\maubullet{orange}
+			\fill [pattern = north west lines] (0,0) rectangle ++(4,-0.2);
+			\draw[thick] (0,0) -- ++(4,0);
+			\node[regular polygon,
+			draw = \maubullet,
+			regular polygon sides = 6,
+			text = black,
+			fill = \maubullet!20,
+			minimum size = 3 cm,
+			outer sep=0,
+			anchor=south
+			] (p) at (2,0) {};
+			\fill[\maubullet]
+			(p.center) circle(2pt)	
+			(p.180) circle(2pt)	
+			;
+			\path
+			(p.0) node[black,right] {F}
+			(p.60) node[black,above] {E}
+			(p.120) node[black,above] {D}
+			(p.180) node[black,left] {C}
+			(p.240) node[black,below=0.2 cm] {B}
+			(p.300) node[black,below=0.2 cm] {A}
+			;
+			\draw[\maubullet,thick,dashed] (p.0)--(p.180);
+			\draw[black,ultra thick,-stealth] (p.180)--++(1,0) node[above] {$\vec{F} $};
+			
+			
+		\end{tikzpicture}
+	}
+	\loigiai{
+		
+		\immini{
+			\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+				\item Xác định độ lớn của lực $\vec{F}$ để khối trụ còn cân bằng
+				\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+					\item Trụ chịu tác dụng của các lực
+					\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+						\item Lực $\vec{F}$ phương nằm ngang hướng sang phải, đặt tại điểm C.
+						\item Trọng lượng $P$ của khối trụ, đặt tại khối tâm O, phương thẳng đứng, hướng xuống dưới.
+					\end{enumEX}
+					\item Giả sử khối lục giác đều cạnh bằng $a$. Ta có cánh tay đòn của các lực:
+					\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+						\item Lực $\vec{F}$ có cánh tay đòn là đoạn $\mathrm{AI}=OH=\sqrt{\mathrm{AH^2}+\mathrm{OA^2}}=\dfrac{a\sqrt{3}}{2}$
+						\item Trọng lượng $\vec{P}$ có cánh tay đòn là đoạn $\mathrm{AH}=\dfrac{a}{2}$
+					\end{enumEX}
+					\item Khối trụ cân bằng nên ta có:
+					$$
+					F.\mathrm{AI}=P.\mathrm{AH} \Rightarrow F=\dfrac{P.\mathrm{AH}}{\mathrm{AI}}=\dfrac{10\sqrt{3}\cdot \dfrac{a}{2}}{\dfrac{a\sqrt{3}}{2}}=10 \mathrm{~N}
+					$$
+				\end{enumEX}
+			\end{enumEX}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%			\def\maubullet{orange}
+				
+				
+				\fill [pattern = north west lines] (0,0) rectangle ++(4,-0.2);
+				\draw[thick] (0,0) -- ++(4,0);
+				\node[regular polygon,
+				draw = \maubullet,
+				regular polygon sides = 6,
+				text = black,
+				fill = \maubullet!20,
+				minimum size = 3 cm,
+				outer sep=0,
+				anchor=south
+				] (p) at (2,0) {};
+				\fill[\maubullet]
+				(p.center) circle(2pt)	
+				(p.180) circle(2pt)	
+				;
+				\path
+				(p.0) node[black,right] {F}
+				(p.60) node[black,above] {E}
+				(p.120) node[black,above] {D}
+				(p.180) node[black,left] {C}
+				(p.240) node[black,below=0.2 cm] {B}
+				(p.300) node[black,below=0.2 cm] {A}
+				(p.center) node[black,above] {O}
+				($(p.center)!0.5!(p.0)$) node[black,above] {I}
+				(2,0) node[black,below=0.2 cm] {H}
+				;
+				\draw[\maubullet,thin,dashed] (p.0)--(p.180);
+				\draw[\maubullet,thin,dashed] ($(p.center)!0.5!(p.0)$)--(p.-60);
+				\draw[\maubullet,thin,dashed] ($(p.center)+(0,-1)$)--(p.-90);
+				\draw[black,ultra thick,-stealth] (p.180)--++(1,0) node[above] {$\vec{F} $};
+				\draw[black,ultra thick,-stealth] (p.center)--++(0,-1) node[left] {$\vec{P} $};
+				
+				
+			\end{tikzpicture}
+		}
+		\immini{
+			\begin{enumEX}[\color{\maubullet}b)]{1} %Số cột
+				\item Giả sử cánh tay đòn của lực $ \vec{F} $ là $ x $, khi đó ta có: $$F.x=P\cdot\dfrac{a}{2}\Rightarrow F=\dfrac{P.a}{2x}$$
+				\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+					\item Vì $ a,P $ không đổi nên $ F_{\min} \Rightarrow x_{\max}$
+					\item Ta có $x=\mathrm{AI^\prime}=\mathrm{AC}. \cos \alpha$ và $\mathrm{A I^\prime}$ lớn nhất khi $\cos \alpha=\max=1\Rightarrow \alpha=0$
+					\item Lúc đó $\mathrm{AI}^{\prime}=\mathrm{AC}\Rightarrow \mathrm{I^\prime}$ trùng vào C.
+					\item Vậy khi $\vec{F}$ trùng vào $\mathrm{CD}$ thì $F_{\min}$
+					\item Khi đó ta có: 
+					$$x_{\max}=\mathrm{AC}=2 a \dfrac{\sqrt{3}}{2}=a \sqrt{3}$$
+					\item Để khối trụ còn cân bằng ta có: 
+					$$
+					F_{\min}=\dfrac{Pa}{2x_{\max}}=5 \mathrm{~N}
+					$$
+				\end{enumEX}
+			\end{enumEX}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\fill [pattern = north west lines] (0,0) rectangle ++(4,-0.2);
+				\draw[thick] (0,0) -- ++(4,0);
+				\node[regular polygon,
+				draw = \maubullet,
+				regular polygon sides = 6,
+				text = black,
+				fill = \maubullet!20,
+				minimum size = 3 cm,
+				outer sep=0,
+				anchor=south
+				] (p) at (2,0) {};
+				\fill[\maubullet]
+				(p.center) circle(2pt)	
+				(p.180) circle(2pt)	
+				;
+				\path
+				(p.0) node[black,right] {F}
+				(p.60) node[black,above] {E}
+				(p.120) node[black,above] {D}
+				(p.180) node[black,left] {C}
+				(p.240) node[black,below=0.2 cm] {B}
+				(p.300) node[black,below=0.2 cm] {A}
+				(p.center) node[black,above] {O}
+				($(p.center)!0.5!(p.0)$) node[black,above] {I}
+				(2,0) node[black,below=0.2 cm] {H}
+				(1.5,1) node[black] {$ \alpha $}
+				(2.5,0.8) node[black] {$ x $}
+				;
+				\draw[\maubullet,thin,dashed] (p.0)--(p.180);
+				\draw[\maubullet,thin,dashed] (p.-60)--(p.180);
+				
+				\begin{scope}
+					\clip (p.-60)--(p.180)--(p.center); %Góc BAC
+					\draw[fill=\maubullet!40,opacity=0.5,draw=\maubullet] (p.180) circle
+					(0.8);
+				\end{scope}
+				
+				
+				
+				\draw[\maubullet,thin,dashed] ($(p.center)!0.5!(p.0)$)--(p.-60);
+				\draw[\maubullet,thin,dashed] ($(p.center)+(0,-1)$)--(p.-90);
+				\draw[black,ultra thick,-stealth] (p.180)--++(1,0) node[above] {$\vec{F} $};
+				\draw[black,ultra thick,-stealth] (p.center)--++(0,-1) node[left] {$\vec{P} $};
+				
+				
+			\end{tikzpicture}
+		}
+	}
+\end{ex}
+
+%%==========Câu 9
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Cho một thước thẳng AB đồng chất tiết diện đều, có độ dài $l=18 \mathrm{~cm}$ trọng lượng $P=4 \mathrm{~N}$. Đầu A treo một vật có trọng lượng $P_1=2 \mathrm{~N}$. Thước đặt lên một giá đỡ nằm ngang $\mathrm{CD}=4 \mathrm{~cm}$. Xác định giá trị lớn nhất và nhỏ nhất của khoảng cách $\mathrm{BD}$ để cho thước nằm cân bằng trên giá đỡ.
+	
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!40,
+				minimum width = 10cm, 
+				minimum height = 0.6cm,
+				anchor=south west,
+				outer sep=0pt] (T) at (0,0) {};
+				
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!40,
+				minimum width = 1 cm, 
+				minimum height = 1 cm,
+				anchor=center,
+				outer sep=0pt] (V) at (0,-2) {};
+				
+				\node[rectangle,
+				draw = \maubullet,
+				opacity=0.5,
+				text = olive,
+				fill = \maubullet!80,
+				minimum width = 2 cm, 
+				minimum height = 2 cm,
+				anchor=center,
+				outer sep=0pt] (G) at (5,-1) {};
+				
+				\draw[\maubullet,thick] (0,0)--(V.north);
+				
+				\fill[\maubullet]
+				(G.north west) circle(2pt) node[black,below left] {C}
+				(G.north east) circle(2pt) node[black,below right] {D}
+				(V.center) circle(2pt)
+				(3,0.3) circle(2pt) node[black,above=0.2 cm] {$ \mathrm{G_1} $}
+				(8,0.3) circle(2pt) node[black,above=0.2 cm] {$ \mathrm{G_2} $}
+				(6,0.6) circle(2pt) node[black,above] {$ \mathrm{E} $}
+				;
+				
+				\path
+				(0,0.6) node[black,above] {A}
+				(10,0.6) node[black,above] {B}
+				;
+				
+				\draw[black,stealth-stealth] (0,2)--++(6,0) node[above,midway] {$ l_2 $};
+				\draw[black,stealth-stealth] (6,2)--++(4,0) node[above,midway] {$ l_1 $};
+				
+				
+				\draw[black,ultra thick,-stealth] (V.center)--++(0,-2) node[right] {$\vec{P_1} $};
+				
+				\draw[black,ultra thick,-stealth] (3,0.3)--++(0,-1) node[right] {$\vec{P_2} $};
+				
+				\draw[black,ultra thick,-stealth] (8,0.3)--++(0,-2) node[right] {$\vec{P_3} $};
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Giả sử thước đang ở vị trí ứng với BD lớn nhất, khi đó điểm tựa của đòn bẩy là điểm D.
+			\item Thước sẽ được chia thành hai phần với chiều dài $ l_1,l_2 $ như hình vẽ. 
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Phần AD có trọng lượng $ P_2 $ đặt tại $ \mathrm{G_1} $ là trung điểm của AD.
+				\item Phần BD có trọng lượng $ P_3 $ đặt tại $ \mathrm{G_2} $ là trung điểm của BD.
+			\end{enumEX}
+			\item Ta kí hiệu điểm E trên thước ứng với vị trí BD lớn nhất như hình vẽ.
+			\item Theo điều kiện cân bằng quanh trục quay D ta có:
+			$$
+			P_1 . \mathrm{AD}+P_2 . \mathrm{G_2E}=P_3 . \mathrm{G_1D} \qquad (1)
+			$$
+			\item Thước thẳng đồng chất tiết diện đều nên trọng lượng sẽ tỉ lệ với chiều dai của thước nên ta có:
+			$$
+			\left\{\begin{array}{l}
+				\dfrac{P_3}{P}=\dfrac{l_1}{l} \Rightarrow P_3=P \cdot \dfrac{l_1}{l}=\dfrac{l_1}{4.5} \\[12pt]
+				\dfrac{P_2}{P}=\dfrac{l_2}{l} \Rightarrow P_2=P \cdot \dfrac{l_2}{l}=\dfrac{l_2}{4.5}
+			\end{array}\right.
+			$$
+			\item Thay vào (1) và biến đổi về biến $ l_1 $ ta có:
+			$$
+			2\left(18-l_1\right)+\left(\dfrac{18-l_1}{4,5}\right)\left(\dfrac{18-l_1}{2}\right)=\dfrac{l_1}{4,5} \dfrac{l_1}{2} \Rightarrow l_1=12 \mathrm{~cm}
+			$$
+			\item Giá trị lớn nhất của BD là:
+			$$
+			\mathrm{BD_{\max}}=l_1=12 \mathrm{~cm}
+			$$
+			\item Nếu ta dịch chuyển thước từ phải sang trái, thì điểm E cũng sẽ di chuyển từ phải sang trái. Thước vẫn sẽ ở trạng thái cân bằng khi điểm E còn nằm trên giá CD. Như vậy, khi điểm E vượt điểm C thì thước sẽ mất cân bằng. Khi E trùng với C thì vị trí này sẽ ứng với BD nhỏ nhất.
+			\item Giá trị nhỏ nhất của BD khi đó là:
+			$$
+			\mathrm{BD_{\min}}=\mathrm{BD_{\max}}-\mathrm{CD}=12-4=8 \mathrm{~cm}
+			$$
+			
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 10
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một thanh thẳng đồng chất tiết diện đều có trọng lượng $P=200 \mathrm{~N}$, chiều dài $\mathrm{AB}=1 \mathrm{~m}$, được đặt cân bằng trên hai giá đỡ ở A và C. Điểm C cách tâm O của thước đoạn $\mathrm{OC}=x$
+	\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+		\item Tìm công thức tính áp lực của thước lên giá đỡ ở C theo $x$
+		\item Tìm vị trí của C để áp lực ở đó có giá trị cực đại, cực tiểu.
+	\end{enumEX}
+	
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%			\def\maubullet{\maubullet}
+				
+				
+				\node[rectangle, draw = \maubullet, fill = \maubullet!20, text = white, opacity=0.5, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+				\node[isosceles triangle, draw=\maubullet, fill=\maubullet!20, text = white, opacity=0.5, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (0,0) {}; 
+				\node[isosceles triangle, draw=\maubullet, fill=\maubullet!20, text = white, opacity=0.5, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T2) at (6,0) {}; 
+				
+				\path
+				(0,0) node[black,above left=0.2 cm] {\Large A}
+				(6,0) node[black,above right=0.3 cm] {\Large C}
+				(4,0) node[black,above=0.2 cm] {\Large O}
+				(8,0) node[black,above=0.2 cm] {\Large B}
+				;
+				
+				\draw[line width=1 mm,-stealth,black]
+				(0,0)--++(0,1.5) node[right] {\Large $\vec{F_1}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(4,0.1)--++(0,-2) node[right] {\Large $\vec{P}$};
+				
+				\draw[line width=1 mm,-stealth,black]
+				(6,0)--++(0,2) node[right] {\Large $\vec{F_2}$};
+				
+				\draw[black,stealth-stealth] (0,3)--++(4,0) node[above,midway] {\Large $ l $};
+				\draw[black,stealth-stealth] (4,3)--++(2,0) node[above,midway] {\Large $ x $};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Áp lực trên giá đỡ ở C có độ lớn bằng lực đỡ thanh tại điểm C.
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Do thanh đồng chất nên tâm O sẽ nằm tại trung điểm của thanh.
+				\item Để tính lực đỡ tại C ta chọn điểm tựa tại A.
+				\item Ta có:
+				$$
+				P.OA=F_2.\mathrm{AC} \Rightarrow F_2=\dfrac{P.OA}{\mathrm{AC}}=\dfrac{200.0,5}{0,5+x}=\dfrac{100}{0,5+x}
+				$$
+				\item Độ lớn áp lực của thước lên giá đỡ ở C là:
+				$$
+				P_2=\dfrac{100}{0,5+x}
+				$$
+			\end{enumEX}
+			\item Áp lực cực đại hay cực tiểu phụ thuộc vào vị trí của C.
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Áp lực cực đại khi $x=0$, và có độ lớn bằng 200 N.
+				\item Áp lực cực tiểu khi $x=l=0,5 \mathrm{~m}$, khi đó độ lớn áp lực cực tiểu bằng 100 N.
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 11
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	\immini{
+		Một thanh kim loại dài, đồng chất, tiết diện đều được đặt trên mặt bàn sao cho $\dfrac{1}{4}$ chiều dài của nó nhô ra khỏi mặt bàn (hình vẽ). Tác dụng lên đầu A một lực $F=50 \mathrm{~N}$ thẳng đứng xuống dưới thì đầu B bắt đầu bênh lên. Hãy xác định trọng lượng của thanh sắt.
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%			\draw[very thin,gray] (0,0) grid (10,10);
+			%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%			\def\maubullet{\maubullet}
+			%			
+			%			
+			\def\l{5}
+			\def\w{0.5}
+			\def\h{2}
+			\fill[pattern=north east lines] (0,0)--++(\l,0)--++(0,-\h)--++(-\w,0)--++(0,\h-\w)--++(\w-\l,0)--cycle;
+			\draw[ultra thick] (0,0)--++(\l,0)--++(0,-\h);
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!20, text = white, opacity=0.5, minimum width = 5.3 cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (R) at (1,0) {}; 
+			
+			\path
+			(1,0) node[above=0.2 cm,black] {B}
+			(5,0) node[above=0.2 cm,black] {O}
+			(6.3,0) node[above=0.2 cm,black] {A}
+			;
+			
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%			\def\maubullet{\maubullet}
+				%			
+				%			
+				\def\l{5}
+				\def\w{0.5}
+				\def\h{2}
+				\fill[pattern=north east lines] (0,0)--++(\l,0)--++(0,-\h)--++(-\w,0)--++(0,\h-\w)--++(\w-\l,0)--cycle;
+				\draw[ultra thick] (0,0)--++(\l,0)--++(0,-\h);
+				
+				\node[rectangle, draw = \maubullet, fill = \maubullet!20, text = white, opacity=0.5, minimum width = 5.3 cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (R) at (1,0) {}; 
+				
+				\path
+				(1,0) node[above=0.2 cm,black] {B}
+				(5,0) node[above=0.2 cm,black] {O}
+				(6.3,0) node[above=0.2 cm,black] {A}
+				(3.65,0) node[above=0.2 cm,black] {G}
+				;
+				
+				\draw[line width=1 mm,-stealth,black]
+				(6.3,0)--++(0,-1.5) node[right] {\Large $\vec{F}$}
+				;
+				\draw[line width=1 mm,-stealth,black]
+				(3.65,0.1)--++(0,-1.5) node[right] {\Large $\vec{P}$}
+				;
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Thanh đồng chất nên trọng tâm G đặt tại trung điểm của thanh.
+			\item Thanh chịu tác dụng của các lực
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lượng $\vec{P}$, đặt tại trọng tâm G, phương thẳng đứng, chiều hướng xuống dưới.
+				\item Lực $\vec{F}$ đặt tại đầu A, phương thẳng đứng, hướng xuống dưới và có độ lớn 50 N.
+			\end{enumEX}
+			\item Cánh tay đòn của các lực:
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lượng $\vec{P}$ có cánh tay đòn là đoạn $\mathrm{OG}=\dfrac{l}{4}$
+				\item Lực $\vec{F}$ có cánh tay đòn là đoạn $OA=\dfrac{l}{4}$.
+			\end{enumEX}
+			\item Tại thời điểm thanh bắt đầu bênh lên thì tổng mômen lực tác dụng lên thanh bằng 0 nên ta có:
+			$$
+			P.\mathrm{OG}=F.OA \Rightarrow P\cdot \dfrac{l}{4}=F \cdot \dfrac{l}{4} \Rightarrow P=F=50 \mathrm{~N}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 12
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	\immini{
+		Một thanh mảnh, đồng chất, phân bố đều khối lượng có thể quay quanh trục O ở phía trên. Phần dưới của thanh nhúng trong nước. Khi cân bằng thanh nằm nghiêng như hình vẽ, một nửa chiều dài nằm trong nước. Hãy xác định khối lượng riêng chất làm thanh đó. Cho khối lượng riêng nước $1000 \mathrm{~kg/m^3}$.
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			\shade[top color=black] (0,1.5)--++(5,0)--++(0,-2)--++(-5,0)--cycle;
+			\fill [pattern = north west lines] (4,4) rectangle ++(2,.2);
+			\draw[ultra thick] (4,4) -- ++(2,0);
+			\draw[dashed] (0,1.5) -- ++(5,0);
+			
+			\node[trapezium, draw = red, fill = red!20, text = white, opacity=0.5,  minimum width = 0.5 cm, minimum height = 1.2cm, rotate=180, anchor=south,  rounded corners=4pt,trapezium stretches = true ] (R) at (5,4) {}; 
+			
+			\draw[\maubullet,ultra thick] (0,0)--++(5,3);
+			\fill[\maubullet] (5,3) circle(4pt);
+			
+			
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				\shade[top color=black] (0,1.5)--++(5,0)--++(0,-2)--++(-5,0)--cycle;
+				\fill [pattern = north west lines] (4,4) rectangle ++(2,.2);
+				\draw[ultra thick] (4,4) -- ++(2,0);
+				\draw[dashed] (0,1.5) -- ++(5,0);
+				
+				\node[trapezium, draw = red, fill = red!20, text = white, opacity=0.5,  minimum width = 0.5 cm, minimum height = 1.2cm, rotate=180, anchor=south,  rounded corners=4pt,trapezium stretches = true ] (R) at (5,4) {}; 
+				
+				\draw[\maubullet,ultra thick] (0,0)--++(5,3);
+				
+				
+				\draw[line width=1 mm,-stealth,black]
+				(2.5,1.5)--++(0,-2) node[right] {\Large  $\vec{P}$}
+				;
+				
+				\draw[line width=1 mm,-stealth,black]
+				(1.25,0.75)--++(0,2) node[right] {\Large  $\vec{F_A}$}
+				;
+				
+				\fill[\maubullet] 
+				(5,3) circle(3pt)
+				(2.5,1.5) circle(3pt)
+				(1.25,0.75) circle(3pt)
+				;
+				
+				\path
+				(2.5,1.5) node[black,above] {\Large G}
+				(1.25,0.75) node[black,below] {\Large A}
+				(5,3) node[black,below=0.2 cm] {\Large O}
+				;
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Thanh đồng chất nên trọng tâm G của thanh nằm tại trung điểm của thanh.
+			\item Thanh chịu tác dụng của các lực
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lực $P$ đặt tại trung điểm G của thanh, phương thẳng đứng, hướng xuống dưới.
+				\item Lực đẩy Ác-si-mét $F_A$ đặt tại chính giữa phần chìm, phương thẳng đứng, hướng lên trên.
+			\end{enumEX}
+			\item Độ dài cánh tay đòn của lực đẩy Ác-si-mét và trọng lực là $l_1; l_2$, ta có
+			$$
+			F_A.l_1=P.l_2 \Rightarrow F_A=P\cdot \dfrac{l_2}{l_1}=P\cdot \dfrac{OG}{OA}=P\cdot \dfrac{\dfrac{l}{2}}{\dfrac{3l}{4}}=\dfrac{2P}{3} \qquad (1)
+			$$
+			\item Gọi $V$ là thể tích của thanh, $V_n$ là thể tích phần chìm của thanh, ta thấy:
+			$$
+			V_n=\dfrac{V}{2}
+			$$
+			\item Biến đổi phương trình (1) ta có:
+			$$
+			10D_n\cdot \dfrac{V}{2}=\dfrac{2}{3}\cdot 10DV \Rightarrow D=\dfrac{3D_n}{4}=750 \mathrm{~kg/m^3}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 13
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	\immini{
+		Một khối gỗ hình hộp chữ nhật có thể quay quanh cạnh A như hình vẽ. Biết khối gỗ có trọng lượng $P=100 \mathrm{~N}$, cạnh $a=60 \mathrm{~cm}$, cạnh $b=80 \mathrm{~cm}$.
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Tính lực $F$ cần tác dụng vào cạnh C theo hướng $\mathrm{CB}$ để cạnh $\mathrm{D}$ khối gỗ nhấc lên khỏi sàn.
+			\item Tìm lực nhỏ nhất, lớn nhất tác dụng vào C để nhấc khối gỗ lên khỏi sàn. Hướng của các lực này ra sao?
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			\fill [pattern = north west lines] (-1.5,-0.2) rectangle ++(3,.2);
+			\draw[ultra thick] (-1.5,0) -- ++(3,0);
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!20, text = white, opacity=0.5, minimum width = 2cm, minimum height = 3cm, anchor=south west, outer sep=0pt] (R) at (-1,0) {}; 
+			
+			\path
+			(-1,0) node[black, above left] {A}
+			(-1,3) node[black,left] {B}
+			(1,3) node[black,right] {C}
+			(1,0) node[black,above right] {D}
+			(0,3) node[black,above] {$a$}
+			(1,1.5) node[black,right] {$b$}
+			;
+			
+			
+			
+		\end{tikzpicture}
+	}
+	
+	\loigiai{
+		\immini{
+			\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+				\item Xác định độ lớn lực $\vec{F}$
+				
+				\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+					\item Cạnh D khối gỗ nhấc lên khỏi sàn nên điểm A sẽ là điểm khi đó.
+					\item Các lực tác dụng lên khối gỗ gồm
+					\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+						\item Trọng lực $\vec{P}$, đặt tại trọng tâm của khối gỗ, phương thẳng đứng, hướng xuống dưới, có độ lớn là 100 N và có độ dài cánh tay đòn đối với điểm tựa A bằng $\dfrac{a}{2}$
+						\item Lực $\vec{F}$, đặt tại cạnh C, phương nằm ngang, chiều hướng từ C đến B, và có độ dài cánh tay đòn so với điểm tựa A là $c$.
+					\end{enumEX}
+					\item Theo điều kiện cân bằng đòn bẩy ta có
+					$$
+					P\cdot \dfrac{a}{2}=F.b \Rightarrow F=\dfrac{P.a}{2b}=\dfrac{100.0,6}{2.0,8}=37,5 \mathrm{~N}
+					$$
+					
+				\end{enumEX}
+			\end{enumEX}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%		\draw[very thin,gray] (-4,-4) grid (10,10);
+				%		\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%		\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%		\def\maubullet{orange}
+				\fill [pattern = north west lines] (-1.5,-0.2) rectangle ++(3,.2);
+				\draw[ultra thick] (-1.5,0) -- ++(3,0);
+				
+				\node[rectangle, draw = \maubullet, fill = \maubullet!20, text = white, opacity=0.5, minimum width = 2cm, minimum height = 3cm, anchor=south west, outer sep=0pt] (R) at (-1,0) {}; 
+				
+				\path
+				(-1,0) node[black, above left] {A}
+				(-1,3) node[black,left] {B}
+				(1,3) node[black,right] {C}
+				(1,0) node[black,above right] {D}
+				(0,3) node[black,above] {$a$}
+				(1,1.5) node[black,right] {$b$}
+				;
+				\draw[\maubullet,dashed] (-1,0)--++(2,3);
+				\draw[\maubullet,dashed] (-1,3)--++(2,-3);
+				
+				
+				
+				\draw[line width=0.5 mm,-stealth,black]
+				(1,3)--++(-1,0) node[below] {$\vec{F}$}
+				;
+				\draw[line width=0.5 mm,-stealth,black]
+				(0,1.5)--++(0,-1) node[right] {$\vec{P}$}
+				;
+				
+			\end{tikzpicture}
+		}
+		\begin{enumEX}[\color{\maubullet}b)]{1} %Số cột
+			\item Xác định lực nhỏ nhất, lớn nhất tác dụng vào C để nhấc khối gỗ lên khỏi sàn. 
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Gọi $x$ là độ dài cánh tay đòn của lực $\vec{F}$, ta có
+				\item Đòn bẩy cân bằng ta có:
+				$$
+				F.x=P\cdot\dfrac{a}{2} \Rightarrow F=\dfrac{P.a}{2x}
+				$$
+				\item Như vậy giá trị lực $F$ phụ thuộc vào độ dài cánh tay đòn của lực $F$ khi tác dụng vào điểm C, tức là phụ thuộc vào giá trị $x$.
+				\item $F_{\max}$ khi $x_{\min}=\mathrm{AD}=60 \mathrm{~cm}$ và có hướng lên trên $\Rightarrow$ giá trị của $F_{\max}$ bằng
+				$$
+				F_{\max} =\dfrac{P.a}{2.\mathrm{AD}}=\dfrac{100.0,6}{2.0,6}=50 \mathrm{~N}
+				$$
+				\item $F_{\min}$ khi $x_{\max}=\mathrm{AC}=100 \mathrm{~cm}$ và có hướng lên trên $\Rightarrow$ giá trị của $F_{\min}$ bằng
+				$$
+				F_{\min} =\dfrac{P.a}{2.\mathrm{AD}}=\dfrac{100.0,6}{2.1}=30 \mathrm{~N}
+				$$
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 14
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	\immini{
+		Một hình trụ khối lượng M đặt trên đường ray, đường này nghiêng một góc so với mặt phẳng nằm ngang. Một trọng vật $m$ buộc vào đầu sợi dây quấn quanh hình trụ phải có khối lượng nhỏ nhất là bao nhiêu để hình trụ lăn lên trên? Vật chỉ lăn không trượt. Bỏ qua mọi ma sát.
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%			\draw[very thin,gray] (0,0) grid (10,10);
+			%			\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%			\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%			\def\maubullet{orange}
+			
+			
+			
+			\def\ang{30}
+			\draw [draw = \maubullet, fill = \maubullet!10] (0,0) coordinate (O) -- (\ang:6) coordinate [pos=.6] (M) |- coordinate (B) (O);
+			\draw [draw = orange] (O) ++(.8,0) arc (0:\ang:0.8) 
+			node [pos=.4, left] {$\theta$};
+			\draw [draw = orange] (B) rectangle ++(-0.3,0.3);
+			
+			\node[circle, line width=0.2 mm,draw=\maubullet, fill=\maubullet!30, minimum size=1cm, anchor=\ang-90]  (C) at (M) {};  
+			
+			\draw[\maubullet,thin]
+			(C.0)--++(0,-1)
+			;
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!30, minimum width = 0.5cm, minimum height = 0.5cm, anchor=north, outer sep=0pt] (R) at ($(C.0)+(0,-1)$) {}; 
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\immini{
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Trụ lăn lên dốc nên điểm tựa chính là tiếp điểm của trụ với mặt phẳng nghiêng.
+				\item Trụ sẽ chịu tác dụng của hai lực
+				\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+					\item Trọng lực $P$ đặt tại tâm của trụ, có phương thẳng đứng, chiều hướng xuống dưới, cánh tay đòn đối với điểm tựa M chính là đoạn MK.
+					\item Lực căng dây $T$, đặt tại A, có phương thẳng đứng, chiều hướng xuống dưới, có độ lớn chính bằng trọng lượng của vật $m$ cánh tay đòn đối với điểm tựa M chính là đoạn MH.
+				\end{enumEX}
+				\item Để trụ lăn lên dốc thì mômen gây bởi lực căng dây $T$ phải lớn hơn mômen gây bởi trọng lực $P$.
+				$$
+				T.\mathrm{MH}\geq P.\mathrm{MK} \Rightarrow
+				10mR\left(1-\sin \theta \right) \geq 10MR\sin \theta
+				$$
+				\item Rút gọn ta có:
+				$$
+				m \geq \dfrac{M \cdot \sin \theta}{1-\sin \theta} \Rightarrow m_{\min}=\dfrac{M \cdot \sin \theta}{1-\sin \theta}
+				$$
+			\end{enumEX}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%		\draw[very thin,gray] (0,0) grid (10,10);
+				%		\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+				%		\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+				%		\def\maubullet{orange}
+				\def\ang{30}
+				\draw [draw = orange, fill = orange!0] (0,0) coordinate (O) -- (\ang:6) coordinate [pos=.6] (M) |- coordinate (B) (O);
+				\draw [draw = orange] (O) ++(.8,0) arc (0:\ang:0.8) 
+				node [pos=.4, left] {$\theta$};
+				\draw [draw = orange] (B) rectangle ++(-0.3,0.3);
+				\node[circle, line width=0.2 mm,draw=\maubullet, fill=\maubullet!20, minimum size=3cm, anchor=\ang-90] (C) at (M) {}; 
+				\draw[dashed] 
+				(C.center)--(C.0)
+				(C.center)--(C.\ang-90)
+				(M)-| coordinate (K) (C.center)
+				(M)-| coordinate (H) (C.0)
+				;
+				\draw[\maubullet,thin]
+				(C.0)--++(0,-2)
+				;
+				\node[rectangle, draw = \maubullet, fill = \maubullet!10, minimum width = 0.5cm, minimum height = 0.5cm, anchor=north, outer sep=0pt] (R) at ($(C.0)+(0,-2)$) {}; 
+				\fill[black]
+				(C.center) circle(2pt) node[black,above] {O}
+				(M) circle(2pt) node[black,below] {M}
+				(C.0) circle(2pt) node[black,right] {A}
+				(H) circle(2pt) node[black,right] {H}
+				(K) circle(2pt) node[black,left] {K}
+				;
+				\draw[line width=0.5 mm,-stealth,black]
+				(C.center)--++(0,-1) node[black,above left] {$\vec{P}$}
+				;
+				\draw[line width=0.5 mm,-stealth,black]
+				(C.0)--++(0,-1) node[black,right] {$\vec{T}$}
+				;
+				\fill[black]
+				(C.center) circle(2pt) node[black,above] {O}
+				(M) circle(2pt) node[black,below] {M}
+				(C.0) circle(2pt) node[black,right] {A}
+				(H) circle(2pt) node[black,right] {H}
+				(K) circle(2pt) node[black,left] {K}
+				;
+			\end{tikzpicture}
+		}
+	}
+\end{ex}
+
+%%==========Câu 15
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	\immini{
+		Một miếng gỗ mỏng, đồng chất hình tam giác vuông có cạnh $\mathrm{AB}=30 \mathrm{~cm}, \mathrm{AC}= 40 \mathrm{~cm}$ và khối lượng $m=0,5 \mathrm{~kg}$. Điểm A của miếng gỗ này được treo bằng một sợi dây không dãn có khối lượng không đáng kể vào một điểm cố định O. Hỏi phải treo vào đỉnh B hay C một vật có khối lượng bằng bao nhiêu để cạnh huyền $\mathrm{BC}$ nằm ngang.
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%		\draw[very thin,gray] (0,0) grid (10,10);
+			\path[name path=c1] (6,0) arc (0:180:3) coordinate (C);
+			\path[name path=d1,\maubullet,thick] (2,0)--++(0,3);
+			
+			
+			\path[name intersections={of=c1 and d1}] (intersection-1) coordinate (A);
+			
+			\draw[\maubullet,thick] (A)--(0,0)--(6,0)--cycle;
+			
+			\fill [pattern = north west lines] (1,4) rectangle ++(2,.2);
+			\draw[thick] (1,4) -- ++(2,0);
+			\draw[thick] (A)--(2,4);
+			\coordinate (G) at ($(A)!2/3!(3,0)$);
+			
+			
+			
+			\fill[black]
+			(A) circle(2pt) node[right] {A}
+			(0,0) circle(2pt) node[left] {B}
+			(6,0) circle(2pt) node[right] {C}
+			;
+			
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\path[name path=c1] (6,0) arc (0:180:3) coordinate (C);
+				\path[name path=d1,\maubullet,thick] (2,0)--++(0,6);
+				
+				\path[name intersections={of=c1 and d1}] (intersection-1) coordinate (A);
+				
+				\draw[\maubullet,thick] (A)--(0,0)--(6,0)--cycle;
+				
+				\fill [pattern = north west lines] (1,4) rectangle ++(2,.2);
+				\draw[thick] (1,4) -- ++(2,0);
+				\draw[thick] (A)--(2,4);
+				\coordinate (G) at ($(A)!2/3!(3,0)$);
+				
+				
+				\draw[dashed] 
+				(3,0)--(A)
+				(A)--(2,0)
+				;
+				
+				\path (G) |- coordinate (K) (0,0);
+				
+				
+				\fill[black]
+				(A) circle(2pt) node[above right] {A}
+				(0,0) circle(2pt) node[left] {B}
+				(6,0) circle(2pt) node[right] {C}
+				(3,0) circle (2pt) node[below] {M}
+				(G) circle(2pt) node[right] {G}
+				(2,0) coordinate (H) circle (2pt) node[below] {H}
+				(K) circle (2pt) node[above left] {K}
+				;
+				
+				\draw[line width=0.5 mm,-stealth,black]
+				(G)--++(0,-2) node[right] {$\vec{P}$}
+				;
+				\draw[line width=0.5 mm,-stealth,black]
+				(0,0)--++(0,-1) node[right] {$\vec{P^\prime}$}
+				;
+				
+				
+				
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Trọng tâm của tam giác nằm ở phía phải đường cao AH nên để tam giác cân bằng thì vật phải treo ở đầu B.
+			\item Điểm tựa tại đầu A của tam giác.
+			\item Tam giác ABC chịu tác dụng của các lực
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lực $P$ đặt tại trọng tâm G của tam giác, phương thẳng đứng, hướng xuống dưới, cánh tay đòn của lực $P$ chính là đoạn KH. Trọng lực $P$ có độ lớn bằng
+				$$
+				P=10m=10.0,5=5 \mathrm{~N}
+				$$
+				\item Trọng lực $P^\prime$ đặt tại đầu B của tam giác, phương thẳng đứng, hướng xuống dưới, cánh tay đòn của lực  $P^\prime$ là đoạn BH.
+			\end{enumEX}
+			\item Để cạnh huyền BC nằm ngang thì mômen lực gây bởi trọng lực $P$ và $P^\prime$ phải bằng nhau (đây chính là điều kiện cân bằng), ta có:
+			$$
+			P^\prime.\mathrm{BH}=P.\mathrm{KH} 
+			$$
+			\item Xác định độ dài cánh tay đòn BH:
+			$$
+			\mathrm{AB}^2=\mathrm{BH}.\mathrm{BC} \Rightarrow \mathrm{BH}=\dfrac{\mathrm{AB}^2}{\mathrm{BC}}=\dfrac{0,3^2}{0,5}=0,18 \mathrm{~m}
+			$$
+			\item Xác định độ dài cánh tay đòn KH
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Theo Pitago
+				$$
+				\mathrm{KH}=\dfrac{2}{3}\cdot \mathrm{HM}
+				$$
+				\item Ta có:
+				$$
+				\mathrm{HM}=\mathrm{BM}-\mathrm{BH}=\dfrac{\mathrm{BC}}{2}-\mathrm{BH}=25-18=7 \mathrm{~cm}
+				$$
+				\item Độ dài cánh tay đòn KH là:
+				$$
+				\mathrm{KH}=\dfrac{2}{3}\cdot \mathrm{7}=\dfrac{14}{7} \mathrm{~cm}
+				$$
+			\end{enumEX}
+			\item Thay vào phương trình cân bằng ta có:
+			$$
+			P^\prime=P\cdot \dfrac{\mathrm{KH}}{\mathrm{BH}}=5 \dfrac{\dfrac{14}{3}}{18}=\dfrac{35}{27} \mathrm{~N}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 16
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một thanh đồng chất tiết diện đều, đặt trên thành bình của một bình đựng nước, ở đầu thanh có buộc một quả cầu đồng chất có bán kính $\mathrm{R}$, sao cho quả cầu ngập hoàn toàn trong nước, hệ thống này nằm cân bằng như hình vẽ. Biết trọng lượng riêng của quả cầu và nước là $d$ và $d_0$, tỉ số $\dfrac{l_1}{l_2}=\dfrac{a}{b}$.
+	Tính trọng lượng của thanh đồng chất nói trên. Có thể xảy ra trường hợp $l_1 \geq l_2$ được không? Hãy giải thích.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			%			
+			\def\l{5}
+			\def\w{0.5}
+			\def\h{2}
+			\fill[pattern=north east lines] (0,0)--++(\l,0)--++(0,-\h)--++(-\w,0)--++(0,\h-\w)--++(\w-\l,0)--cycle;
+			\draw[ultra thick] (0,0)--++(\l,0)--++(0,-\h);
+			
+			\node[rectangle, draw = teal, fill = teal!20, text = white, opacity=0.5, minimum width = 6 cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (R) at (1,0) {}; 
+			
+			
+			\node[circle, draw=teal, fill=teal!20,minimum size=1cm, anchor=center]  (C) at (7,-3) {};  
+			
+			\draw[thin] (C.90)--(R.south east);
+			\draw[black,stealth-stealth] (1,1)--++(4,0) node[above,midway] {$ l_1 $};
+			\draw[black,stealth-stealth] (5,1)--++(2,0) node[above,midway] {$ l_2 $};
+			
+			
+			
+			
+			\def\l{2}
+			\def\h{2}
+			\shade[top color=black,opacity=0.5] (6,-2)--++(\l,0)--++(0,-\h)--++(-\l,0)--cycle;
+			
+			\def\h{3} %Chiều cao bình chứa
+			\def\l{2} %Chiều rộng bình chứa
+			\draw[gray,thick] (6,-1)--++(0,-\h)--++(\l,0)--++(0,\h);
+			
+		\end{tikzpicture}
+	\end{center}
+	
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				%			
+				\def\l{5}
+				\def\w{0.5}
+				\def\h{2}
+				\fill[pattern=north east lines] (0,0)--++(\l,0)--++(0,-\h)--++(-\w,0)--++(0,\h-\w)--++(\w-\l,0)--cycle;
+				\draw[ultra thick] (0,0)--++(\l,0)--++(0,-\h);
+				
+				\node[rectangle, draw = teal, fill = teal!20, text = white, opacity=0.5, minimum width = 6 cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (R) at (1,0) {}; 
+				
+				
+				\node[circle, draw=teal, fill=teal!20,minimum size=1cm, anchor=center]  (C) at (7,-3) {};  
+				
+				\draw[thin] (C.90)--(R.south east);
+				\draw[black,stealth-stealth] (1,1)--++(4,0) node[above,midway] {$ l_2 $};
+				\draw[black,stealth-stealth] (5,1)--++(2,0) node[above,midway] {$ l_1 $};
+				
+				
+				
+				
+				\def\maubullet{black}
+				\def\l{2}
+				\def\h{2}
+				\shade[top color=black,opacity=0.5] (6,-2)--++(\l,0)--++(0,-\h)--++(-\l,0)--cycle;
+				
+				\def\h{3} %Chiều cao bình chứa
+				\def\l{2} %Chiều rộng bình chứa
+				\draw[gray,thick] (6,-1)--++(0,-\h)--++(\l,0)--++(0,\h);
+				
+				\draw[line width=0.5 mm,-stealth,magenta]
+				(R.center)--++(0,-2) node[right] {$\vec{P}$}
+				;
+				
+				\draw[line width=0.5 mm,-stealth,magenta]
+				(R.south east)--++(0,-1) node[right] {$\vec{T}$}
+				;
+				
+				\draw[line width=0.5 mm,-stealth,magenta]
+				(C.center)--++(0,1) node[right] {$\vec{T}$}
+				;
+				
+				\draw[line width=0.5 mm,-stealth,magenta]
+				(C.center)--++(0,-2) node[right] {$\vec{P_c}$}
+				;
+				
+				\draw[line width=0.5 mm,-stealth,magenta]
+				(C.center)--++(0,1.5) node[left] {$\vec{F_A}$}
+				;
+				
+				\fill[magenta] (C.center) circle (3pt)
+				(R.center) circle (3pt)
+				;
+				\path
+				(1,0) node[above=3 mm] {A}
+				(4,0) node[above=3 mm] {M}
+				(5,0) node[above=3 mm] {O}
+				(7,0) node[above=3 mm] {B}
+				;
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Thanh sẽ chịu tác dụng của hai lực là trọng lực $\vec{P}$ đặt tại trọng tâm của thanh và lực căng dây $\vec{T}$ ở đầu B của thanh.
+				\item Ta có thể coi thanh như một đòn bẩy có điểm tựa tại O.
+				\item Do đó, ta cần đi xác định độ dài cánh tay đòn của các lực tới điểm tựa O. 
+			\end{enumEX}
+		\end{phantich}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Trọng lực $P$ có độ dài cánh tay đòn là: 
+			$$
+			\mathrm{OM}=l_2-\dfrac{l_1+l_2}{2}=\dfrac{l_2-l_1}{2}
+			$$
+			\item Lực căng dây $T$ có độ dài cánh tay đòn là $OB=l_1$ và có độ lớn:
+			$$
+			T=P_c-F_A=dV_c-d_0V_c=(d-d_0)V_c=\dfrac{4}{3}\pi R^3 (d-d_0)
+			$$
+			\item Áp dụng điều kiện cân bằng đòn bẩy ta có:
+			$$
+			P.\mathrm{OM}=T.OB \Rightarrow P\cdot \dfrac{l_2-l_1}{2}=\dfrac{4}{3}\pi R^3 (d-d_0) l_1 \Rightarrow P=\dfrac{8}{3}\left[\dfrac{\pi R^{3}\left(d-d_{0}\right) l_{1}}{l_{2}-l_{1}}\right]
+			$$
+			\item Theo đề bài $\dfrac{l_1}{l_2}=\dfrac{a}{b}$ nên ta biến đổi $P$ để xuất hiện tỉ số $\dfrac{l_1}{l_2}$:
+			$$
+			P=\dfrac{8}{3}\left[\dfrac{\pi R^{3}\left(d-d_{0}\right)}{\dfrac{l_{2}}{l_{1}}-1}\right]=\dfrac{8}{3}\left[\dfrac{\pi R^{3}\left(d-d_{0}\right)}{\dfrac{b}{a}-1}\right]=\dfrac{8 a \pi R^{3}\left(d-d_{0}\right)}{3(b-a)}
+			$$
+			\item Quả cầu chìm hoàn toàn nên $d-d_0>0$.
+			\item Nếu $l_1\geq l_2 \Rightarrow a\geq b \Rightarrow P$ sẽ không tồn tại hoặc $P<0$. Điều này là vô lí do $P>0$ nên không thể xảy ra trường hợp $l_1 \geq l_2$. 
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 17
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	
+	Một thanh đồng chất, tiết diện đều, một đầu nhúng vào nước, đầu kia tựa vào thành chậu tại O sao cho $OA=\dfrac{1}{3} OB$. Khi thanh cân bằng, mực nước ở chính giữa thanh. Tìm khối lượng riêng $D$ của thanh, biết khối lượng riêng của nước là $D_0=1000 \mathrm{~kg/m^3}$.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\def\l{8}
+			\def\h{3}
+			\shade[top color=black,opacity=0.5] (0,\h)--++(\l,0)[rounded corners=0pt]--++(0,-\h)[rounded corners=6pt]--++(-\l,0)[rounded corners=0pt]--cycle;
+			
+			\def\h{4} %Chiều cao bình chứa
+			\def\l{8} %Chiều rộng bình chứa
+			\draw[gray,ultra thick] (0,\h)[rounded corners=6pt]--++(0,-\h)--++(\l,0)--++(0,\h);
+			
+			
+			
+			\draw[gray,line width=1 mm] (6,1)--(-2,5);
+			
+			
+			
+			\path
+			(-2,5) node[above] {A}
+			(0,4) node[above] {O}
+			(6,1) node[above] {B}
+			;
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\def\l{8}
+				\def\h{3}
+				\shade[top color=black,opacity=0.5] (0,\h)--++(\l,0)[rounded corners=0pt]--++(0,-\h)[rounded corners=6pt]--++(-\l,0)[rounded corners=0pt]--cycle;
+				
+				\def\h{4} %Chiều cao bình chứa
+				\def\l{8} %Chiều rộng bình chứa
+				\draw[gray,ultra thick] (0,\h)[rounded corners=6pt]--++(0,-\h)--++(\l,0)--++(0,\h);
+				
+				
+				
+				\draw[gray,line width=1 mm] (6,1)--(-2,5);
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(2,3)--++(0,-2) node[right] {$\vec{P}$}
+				;
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(4,2)--++(0,1.5) node[right] {$\vec{F_A}$}
+				;
+				
+				\draw[dashed,thin] (2,3)--++(-2,0) node[left] {H};
+				\draw[dashed,thin] (4,2)--++(-4,0) node[left] {N};
+				
+				
+				\path
+				(-2,5) node[above] {A}
+				(0,4) node[above] {O}
+				(6,1) node[above] {B}
+				(2,3) node[above] {G}
+				(4,2) node[below] {M}
+				;
+				
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Có thể xem thanh AB như đòn bẩy có điểm tựa tại O. 
+				\item Các lực tác dụng lên thanh gồm có trọng lực $P$ và lực đẩy Ác-si-mét $F_A$ tương ứng với cánh tay đòn GH và MN.
+				\item Để xác định khối lượng riêng $D$ của thanh, ta sẽ dựa vào điều kiện cân bằng của đòn bẩy.
+			\end{enumEX}
+		\end{phantich}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Gọi $V$ là thể tích của thanh ta có thể tích phần chìm của thanh sẽ là $\dfrac{V}{2}$.
+			\item Độ lớn lực đẩy Ác-si-mét là:
+			$$
+			F_A=10D_0\dfrac{V}{2}=5D_0V
+			$$
+			\item Độ lớn trọng lực $P$ là:
+			$$
+			P=10DV
+			$$
+			\item Áp dụng điều kiện cân bằng đòn bẩy ta có:
+			$$
+			P.\mathrm{GH}=F_A.\mathrm{MN} \Rightarrow 10DV.\mathrm{GH}=5D_0V.\mathrm{MN} \Rightarrow D=D_0\dfrac{\mathrm{MN}}{\mathrm{GH}}
+			$$
+			\item Sử dụng định lý Ta-lét ta thấy:
+			$$
+			\dfrac{\mathrm{GH}}{\mathrm{MN}}=\dfrac{\mathrm{OG}}{\mathrm{OM}}=\dfrac{\dfrac{l}{4}}{\dfrac{l}{2}}=\dfrac{1}{2} \Rightarrow \dfrac{\mathrm{MN}}{\mathrm{GH}}=2
+			$$
+			\item Thay vào phương trình trên ta có:
+			$$
+			D=2D_0=2000 \mathrm{~kg/m^3}
+			$$
+		\end{enumEX}
+		
+	}
+\end{ex}
+
+
+
+%%==========Câu 18
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một thanh đồng chất, tiết diện đều, có chiều dài $\mathrm{AB}=l=40 \mathrm{~cm}$ được dựng trong chậu như hình vẽ sao cho $OA=\dfrac{1}{3} OB$. Người ta đổ nước vào chậu cho đến khi thanh bắt đầu nổi (đầu B không còn tựa trên đáy chậu). Biết thanh được giữ chặt tại O và chỉ có thể quay quanh O. 
+	\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+		\item Tìm mức nước cần đỗ vào chậu. Cho khối lượng riêng của thanh và nước lần lượt là $D_1=$ $1120 \mathrm{~kg/m^3}, D_2=1000 \mathrm{~kg/m^3}$.
+		\item Thay nước bằng chất lỏng khác. Khối lượng riêng của chất lỏng phải như thế nào để thực hiện được thí nghiệm trên.
+	\end{enumEX}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			\def\h{3} %Chiều cao bình chứa
+			\def\l{8} %Chiều rộng bình chứa
+			\draw[gray,ultra thick] (0,\h)[rounded corners=6pt]--++(0,-\h)--++(\l,0)--++(0,\h);
+			
+			\draw[gray,line width=1 mm] (6,0)--(-2,4);
+			
+			\path
+			(-2,4) node[above] {A}
+			(0,3) node[above] {O}
+			(6,0) node[above] {B}
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\def\l{8}
+				\def\h{1}
+				\shade[top color=black,opacity=0.5] (0,\h)--++(\l,0)[rounded corners=0pt]--++(0,-\h)[rounded corners=6pt]--++(-\l,0)[rounded corners=0pt]--cycle;
+				
+				\def\h{3} %Chiều cao bình chứa
+				\def\l{8} %Chiều rộng bình chứa
+				\draw[gray,ultra thick] (0,\h)[rounded corners=6pt]--++(0,-\h)--++(\l,0)--++(0,\h);
+				
+				
+				
+				\draw[gray,line width=1 mm] (6,0)--(-2,4);
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(2,2)--++(0,-1.5) node[above right] {$\vec{P}$};
+				%		
+				\draw[line width=1 mm,-stealth,magenta]
+				(5,0.5)--++(0,1) node[right] {$\vec{F_A}$}
+				;
+				%		
+				\draw[dashed,thin] (2,2)--++(-2,0) node[left] {H};
+				\draw[dashed,thin] (5,0.5)--++(-5,0) node[left] {K};
+				
+				
+				\path
+				(-2,4) node[above] {A}
+				(0,3) node[above] {O}
+				(6,0) node[above] {B}
+				(2,2) node[above] {G}
+				(4,1) node[above] {M}
+				(5,0.5) node[below] {N}
+				;
+				
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột 
+			\item Gọi $\mathrm{BM}=x$ là phần ngập nước của thanh lúc đầu B bắt đầu nổi.
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Trọng lực $P$ có độ dài cánh tay đòn GH
+				\item Lực đẩy Ác-si-mét $F_A$ có độ dài cánh tay đòn NP.
+				\item Độ dài đoạn OG là: 
+				$$
+				\mathrm{OG}=\dfrac{l}{4}
+				$$
+				\item Độ dài đoạn ON là:
+				$$
+				\mathrm{ON}=\mathrm{OG}+\mathrm{GN}=\dfrac{l}{4}+\dfrac{l}{2}-\dfrac{x}{2}=\dfrac{3l-2x}{4}
+				$$
+				\item Tỉ số độ dài hai cánh tay đòn là:
+				$$
+				\dfrac{\mathrm{GH}}{\mathrm{NK}}=\dfrac{\mathrm{OG}}{\mathrm{ON}}=\dfrac{\dfrac{l}{4}}{\dfrac{3l-2x}{4}}=\dfrac{l}{3l-2x}
+				$$
+				\item Gọi $V$ là thể tích của thanh $\Rightarrow$ thể tích phần chìm của thanh là:
+				$$
+				V_c=\dfrac{x}{l}V
+				$$
+				\item Áp dụng điều kiện cân bằng đòn bẩy ta có:
+				$$
+				P.\mathrm{GH}=F_A.\mathrm{NP} \Rightarrow 10D_1V.\mathrm{GH}=10D_2\dfrac{x}{l}V.\mathrm{NK} \Rightarrow D_1=D_2\dfrac{x}{l}\cdot \dfrac{\mathrm{NK}}{\mathrm{GH}}
+				$$
+				\item Rút gọn ta có:
+				$$
+				D_1=D_2\dfrac{x}{l} \cdot \dfrac{3l-2x}{l} \qquad (*)
+				$$
+				\item Thay số ta có:
+				$$
+				1120=1000\cdot \dfrac{x}{40} \cdot \dfrac{3.40-2x}{40} \Rightarrow 2x^2-120x+1792=0 \Rightarrow \hoac{&x=28 \mathrm{~cm}\\&x=32 \mathrm{~cm}}
+				$$
+				\item Vì $x<OB=\dfrac{3l}{4}=30 \mathrm{~cm}$, nên $x=28 \mathrm{~cm}$
+				\item Như vậy, ta cần đổ nước cho tới khi thanh AB ngập 28 cm trong nước thì đầu B bắt đầu nổi. 
+			\end{enumEX}
+			\item Gọi $D$ là khối lượng chất lỏng thay vào, từ phương trình $(*)$ ta rút ra:
+			$$
+			D_1=D\dfrac{x(3l-2x)}{l^2} \Rightarrow D =\dfrac{D_1l^2}{x(3l-2x)}=\dfrac{1792000}{x(120-2x)}
+			$$
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Xét $A=-2x^2+120x$, ta có:
+				$$
+				-2x^2+120x=-2(x-30)^2+1800
+				$$
+				\item Vì $x\leq OB=30 \Rightarrow -2(x-30)^2+1800 \leq 1800$, nên ta có:
+				$$D \geq \dfrac{1792000}{1800}=995,56 \mathrm{~kg/m^3}$$
+				\item Như vậy khối lượng riêng của chất lỏng phải thỏa mãn $D\geq 995,56 \mathrm{~kg/m^3}$, thì mới thực hiện được thí nghiệm trên.
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 19
+\begin{ex}%[Chuyên lý PTNK TPHCM - 2000]%[ID]
+	Một thanh sắt trọng lượng $P$, tiết diện đều, chiều dài $\mathrm{AB}=l$, được treo vào sợi dây buộc vào D, thanh cân bằng. Sau đó người ta bẻ gập thanh tại C  $\left(\mathrm{AC}=\mathrm{CD}=\dfrac{\mathrm{BD}}{2}\right)$ rồi treo vào điểm $\mathrm{E~} (\mathrm{EC}=\mathrm{ED})$ một quả cân trọng lượng $P_1$ thì hệ thống cân bằng.
+	\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+		\item Tính $P_1$.
+		\item Nhúng ngập cả hệ thống vào dầu hỏa thì thấy hệ vẫn cân bằng. Giải thích?
+		\item Ở câu b, có thể xảy ra trường hợp không cân bằng. Hãy giải thích và cho ví dụ?
+	\end{enumEX}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			\draw[teal,line width=1 mm] (0,-2)--++(0,2)--++(6,0);
+			
+			\draw[gray,line width=0.5 mm] (2,0)--++(0,2);
+			
+			
+			\fill [pattern = north west lines] (1,2) rectangle ++(2,.2);
+			\draw[thick] (1,2) -- ++(2,0);
+			
+			
+			\node[trapezium, draw = magenta, fill = magenta!20, text = black,  minimum width = 1cm, minimum height = 1cm, rotate=0, anchor=north,  rounded corners=4pt,trapezium stretches = true ] (R) at (1,-1) {$P_1$}; 
+			
+			\draw[gray,line width=0.5 mm] (R.north)--(1,0);
+			
+			\path
+			(0,-2) coordinate (A)
+			(6,0) coordinate (B)
+			(2,0) coordinate (D)
+			(0,0) coordinate (C)
+			(1,0) coordinate (E)
+			;
+			\foreach \x/\g in {A/180,B/90,C/90,D/45,E/90} 
+			\fill[magenta] (\x) circle (2pt) ($(\x)+(\g:3mm)$) node[black] {\x};
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				
+				\draw[teal,line width=1 mm] (0,0)--++(6,0);
+				
+				\draw[gray,line width=0.5 mm] (2,0)--++(0,2);
+				
+				
+				\fill [pattern = north west lines] (1,2) rectangle ++(2,.2);
+				\draw[thick] (1,2) -- ++(2,0);
+				
+				%		
+				%		\node[trapezium, draw = magenta, fill = magenta!20, text = black,  minimum width = 1cm, minimum height = 1cm, rotate=0, anchor=north,  rounded corners=4pt,trapezium stretches = true ] (R) at (1,-1) {$P_1$}; 
+				%		
+				%		\draw[gray,line width=0.5 mm] (R.north)--(1,0);
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(0,0)--++(0,-2) node[right] {$\vec{P_\mathrm{AC}}$}
+				;
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(1,0)--++(0,-1) node[right] {$\vec{P_1}$}
+				;
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(1,0)--++(0,-2) node[right] {$\vec{P_\mathrm{CD}}$}
+				;
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(4,0)--++(0,-3) node[right] {$\vec{P_\mathrm{DB}}$}
+				;
+				
+				
+				
+				\path
+				(4,0) coordinate (F)
+				(6,0) coordinate (B)
+				(2,0) coordinate (D)
+				(0,0) coordinate (C)
+				(1,0) coordinate (E)
+				;
+				\foreach \x/\g in {B/90,C/90,D/45,E/90,F/90} 
+				\fill[magenta] (\x) circle (3pt) ($(\x)+(\g:3mm)$) node[black] {\x};
+				
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Với hình dạng của thanh như đề bài, ta coi đoạn AC tương đương như treo vào đầu A của thanh một vật có trọng lượng $P_\mathrm{AC}$
+				\item Thanh sẽ được xem như đòn bẩy với điểm tựa là điểm D.
+				\item Hướng của bài toán sẽ là xác định các lực tác dụng lên thanh và cánh tay đòn tương ứng với các lực. Sau đó áp dụng điều kiện cân bằng đòn bẩy để giải bài toán.
+			\end{enumEX}
+		\end{phantich}
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột 
+			\item Xác định $P_1$
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột
+				\item Các lực tác dụng lên thanh sắt bao gồm:
+				\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+					\item Trọng lực $\vec{P_\mathrm{AC}}$ có độ lớn $\dfrac{P}{4}$ với cánh tay đòn là đoạn $\mathrm{CD}=\dfrac{l}{4}$.
+					\item Trọng lực $\vec{P_1}$ với cánh tay đòn là đoạn $\mathrm{ED}=\dfrac{l}{8}$.
+					\item Trọng lực $\vec{P_\mathrm{CD}}$ có độ lớn $\dfrac{P}{4}$ với cánh tay đòn là đoạn $\mathrm{ED}=\dfrac{l}{8}$.
+					\item Trọng lực $\vec{P_\mathrm{DB}}$ có độ lớn $\dfrac{P}{2}$ với cánh tay đòn là đoạn $\mathrm{DF}=\dfrac{l}{2}$. 
+				\end{enumEX}
+				\item Áp dụng điều kiện cân bằng của thanh ta có:
+				$$
+				\begin{aligned}
+					&P_\mathrm{AC}.\mathrm{CD}+(P_1+P_\mathrm{CD}).\mathrm{ED}=P_\mathrm{DB}.\mathrm{DF}\\
+					\Leftrightarrow & \dfrac{P}{4}\cdot \dfrac{l}{4}+\left(P_1+\dfrac{P}{4}\right)\dfrac{l}{8}=\dfrac{P}{2}\cdot \dfrac{l}{4} \Leftrightarrow 2P+4P_1+P=4P \Rightarrow P_1=\dfrac{P}{4}
+				\end{aligned}
+				$$
+			\end{enumEX}
+			\item Khi nhúng cả hệ vào dầu hỏa thì ngoài tác dụng của trọng lực, hệ còn chịu tác dụng của lực đẩy Ác-si-mét. Hệ vẫn cân bằng là do lực đẩy Ác-si-mét tác dụng lên các phần của thanh và quả cân thỏa mãn điều kiện cân bằng của đòn bẩy.
+			\item Để xác định khi nào xảy ra trường hợp không cân bằng, ta cần xác định điều kiện để hệ cân bằng.
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Ở đây ta không xét đến điều kiện cân bằng của thanh gây ra bởi trọng lực vì độ lớn trọng lực đều thỏa mãn điều kiện cân bằng ở câu a.
+				\item Gọi $F_A$ là độ lớn lực đẩy Ác-si-mét tác dụng lên thanh DB và đặt tại điểm F.
+				\item Phần AC sẽ chịu tác dụng của lực đẩy Ác-si-mét có độ lớn $F_\mathrm{AC}=\dfrac{F_A}{2}$
+				\item Phần CD cũng sẽ chịu tác dụng của lực đẩy Ác-si-mét có độ lớn $F_\mathrm{CD}=\dfrac{F_A}{2}$
+				\item Quả sẽ chịu tác dụng của lực đẩy Ác-si-mét có độ lớn $F_1$.
+				\item Áp dụng điều kiện cân bằng đòn bẩy ta có:
+				$$
+				\dfrac{F_A}{2} \cdot \dfrac{l}{4}+\left(\dfrac{F_A}{2}+F_1\right) \cdot \dfrac{l}{8}=F_A \dfrac{l}{4} \Rightarrow F_1=\dfrac{F_A}{2}
+				$$
+				\item Nếu gọi $V$ là thể tích của thanh, thể tích quả cầu là $V_1$ thì ta có:
+				$$
+				dV_1=\dfrac{d\dfrac{V}{2}}{2} \Rightarrow V_1=\dfrac{V}{4}
+				$$
+				\item Theo câu a, ta có: $P_1=\dfrac{P}{4}$, do đó
+				$$
+				d_1=\dfrac{P_1}{V_1}=\dfrac{\dfrac{P}{4}}{\dfrac{V}{4}}=\dfrac{P}{V}=d
+				$$
+				\item Như vậy, trọng lượng riêng của quả cân phải bằng trọng lượng riêng của thanh và thể tích của quả cân phải bằng $\dfrac{1}{4}$ thể tích của thanh thì hệ mới cân bằng khi nhúng vào chất lỏng. Nếu không thỏa mãn điều kiện trên thì hệ sẽ không còn cân bằng khi nhúng vào hệ chất lỏng.
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 20
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một thanh AB đồng chất, tiết diện đều, có chiều dài l. người ta muốn uốn gập nó lại tại một điểm M sao cho khi treo nó tại O ngay sát đầu A thì thanh sẽ thăng bằng. Tính chiều dài đoạn MA theo $ l $.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\draw[teal,line width=1 mm] (2,-0.3)--++(-2,0)--++(0,0.3)--++(6,0);
+				
+				\draw[gray,line width=0.5 mm] (2,0)--++(0,2);
+				
+				
+				\fill [pattern = north west lines] (1,2) rectangle ++(2,.2);
+				\draw[thick] (1,2) -- ++(2,0);
+				
+				%		
+				
+				%		
+				%		\draw[gray,line width=0.5 mm] (R.north)--(1,0);
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(1,0)--++(0,-2) node[above right] {$\vec{P_\mathrm{MO}}$}
+				;
+				\draw[line width=1 mm,-stealth,magenta]
+				(1,-0.3)--++(0,-2) node[left] {$\vec{P_\mathrm{MA}}$}
+				;
+				\draw[line width=1 mm,-stealth,magenta]
+				(4,0)--++(0,-2.5) node[right] {$\vec{P_OB}$}
+				;
+				
+				\draw[black,stealth-stealth] (0,1)--++(2,0) node[above,midway] {$ x $};
+				
+				\draw[black,stealth-stealth] (2,1)--++(4,0) node[above,midway] {$ l-2x $};
+				
+				\path
+				(4,0) coordinate (D)
+				(6,0) coordinate (B)
+				(2,0) coordinate (O)
+				(0,0) coordinate (M)
+				(1,0) coordinate (C)
+				(2,-0.3) coordinate (A)
+				;
+				\foreach \x/\g in {B/90,C/90,D/90,O/45,M/90,A/-90} 
+				\fill[magenta] (\x) circle (3pt) ($(\x)+(\g:3mm)$) node[black] {\x};
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Phần uốn gập có thể coi như hay thanh có chiều dài $x$ ghép song song với nhau.
+				\item Lực tác dụng lên phần uốn gập sẽ gồm trọng lượng của thanh MO và trọng lượng của thanh AM.
+				\item Thanh coi như một hệ đòn bẩy với điểm tựa tại O.
+				\item Hướng giải quyết của bài toán là liệt kê các lực tác dụng lên thanh, xác định cánh tay đòn, sau đó áp dụng điều kiện cân bằng của đòn bẩy để giải bài toán.
+			\end{enumEX}
+		\end{phantich}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Gọi $\mathrm{OM}=\mathrm{AM}=x \Rightarrow$ chiều dài đoạn $OB=l-2x$.
+			\item Gọi $P$ là trọng lượng của thanh khi đó:
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item $P_\mathrm{OM}=P_\mathrm{AM}=\dfrac{x}{l}P$
+				\item $P_OB=\dfrac{l-2x}{l}P$
+			\end{enumEX}
+			\item Thanh chịu tác dụng của các lực:
+			\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+				\item Trọng lực $P_\mathrm{OM}$ có độ dài cánh tay đòn là $\dfrac{x}{2}$.
+				\item Trọng lực $P_\mathrm{AM}$ có độ dài cánh tay đòn là $\dfrac{x}{2}$.
+				\item Trọng lực $P_OB$ có độ dài cánh tay đòn là $\dfrac{l-2x}{2}$.
+			\end{enumEX}
+			\item Áp dụng điều kiện cân bằng đòn bẩy ta có:
+			$$
+			\begin{aligned}
+				&\left(P_{\mathrm{OM}}+P_{\mathrm{AM}}\right) \cdot \dfrac{x}{2}=P_{OB}=\left(\dfrac{\ell-2 x}{2}\right)\\
+				\Leftrightarrow & \left(\dfrac{P}{l} \cdot 2 x\right) \cdot \dfrac{x}{2}=\dfrac{P}{l} \cdot(l-2 x) \cdot\left(\dfrac{l-2 x}{2}\right)\\
+				\Leftrightarrow & 2 x^{2}=(l-2 x)^{2} \Rightarrow x=\dfrac{l-2 x}{\sqrt{2}} \Rightarrow x=\dfrac{l}{2+\sqrt{2}}
+			\end{aligned}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+
+%%==========Câu 21
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một thanh phẳng AB đồng chất, tiết diện đều có rãnh dọc, khối lượng thanh $m=200 \mathrm{~g}$, chiều dài $l=90 \mathrm{~cm}$. Tại A, B có đặt hòn bi trên rãnh mà khối lượng lần lượt là $m_1=200 \mathrm{~g}$ và $m_2$. Đặt thanh (cùng 2 hòn bi ở A, B) trên mặt bàn nằm ngang vuông góc với mép bàn sao cho phần OA nằm trên mặt bàn có chiều dài $l_1=30 \mathrm{~cm}$, phần OB ở mép ngoài bàn. Khi đó người ta thấy thước cân bằng nằm ngang (thanh chỉ tựa lên điểm O ở trên mép bàn).
+	\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+		\item Tính khối lượng $m_2$.
+		\item Cùng một lúc, đẩy nhẹ hòn bi $m_1$ cho chuyển động đều trên rãnh với vận tốc $v_1=10 \mathrm{~cm/s}$ về phía O và đẩy nhẹ hòn bi $m_2$ cho chuyển động đều với vận tốc $v_2$ dọc trên rãnh về phía O. Tìm $v_2$ để cho thước vẫn cân bằng nằm ngang như trên.
+	\end{enumEX}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			\def\l{3}
+			\def\w{0.5}
+			\def\h{2}
+			\fill[pattern=north east lines]
+			(0,0)--++(\l,0)--++(0,-\h)--++(-\w,0)--++(0,\h-\w)--++(\w-\l,0)--cycle;
+			\draw[ultra thick] (0,0)--++(\l,0)--++(0,-\h);
+			
+			\node[rectangle, draw = teal, fill = teal!20, minimum width = 5cm, minimum height = 0.3cm, anchor=south west, outer sep=0pt] (R) at (1,0) {}; 
+			
+			\node[circle, draw=magenta, fill=magenta!20, text=white, minimum size=0.5cm, anchor=-90]  (A) at (1.25,0.3) {};
+			
+			\node[circle, draw=magenta, fill=magenta!20, text=white, minimum size=0.5cm, anchor=-90]  (B) at (5.75,0.3) {};
+			
+			\path
+			(1.25,0.3) node[above=5mm] {A} node[left=3mm] {$m_1$}
+			(5.75,0.3) node[above=5mm] {B} node[right=3mm] {$m_2$}
+			(3,0.3) node[above=1mm] {O}
+			;
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	
+	\loigiai{
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Thanh AB được coi như hệ đòn bẩy với điểm tựa O.
+				\item Thanh AB chịu tác dụng của 3 lực:
+				\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+					\item Trọng lực $\vec{P}$ của thanh đặt tại trọng tâm G của thanh (G là trung điểm của thanh AB do thanh AB đồng chất), cánh tay đòn là đoạn $\mathrm{OG}=\mathrm{AG}-OA=\dfrac{\mathrm{AB}}{2}-OA=\dfrac{90}{2}-30=15 \mathrm{~cm}$.
+					\item Trọng lực $\vec{P_1}$ của vật $m_1$ đặt tại đầu A, cánh tay đòn là đoạn $OA=30 \mathrm{~cm}$.
+					\item Trọng lực $\vec{P_2}$ của vật $m_2$ đặt tại đầu B, cánh tay đòn là đoạn $OB=60 \mathrm{~cm}$.
+				\end{enumEX}
+				\item Dựa vào điều kiện cân bằng của đòn bẩy ta dễ dàng xác định ra được giá trị $m_1$.
+				\item Đối với câu b, khi cả hai hòn bi được đẩy về phía O thì độ dài cánh tay đòn của hai hòn bi sẽ thay đổi theo vận tốc của hai hòn bi $\Rightarrow$ từ điều kiện cân bằng với ta hoàn toàn có thể xác định được vận tốc của hòn bi $m_1$.
+			\end{enumEX}
+		\end{phantich}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				
+				\def\l{3}
+				\def\w{0.5}
+				\def\h{2}
+				\fill[pattern=north east lines]
+				(0,0)--++(\l,0)--++(0,-\h)--++(-\w,0)--++(0,\h-\w)--++(\w-\l,0)--cycle;
+				\draw[ultra thick] (0,0)--++(\l,0)--++(0,-\h);
+				
+				\node[rectangle, draw = teal, fill = teal!20, minimum width = 5cm, minimum height = 0.3cm, anchor=south west, outer sep=0pt] (R) at (1,0) {}; 
+				
+				\node[circle, draw=magenta, fill=magenta!20, text=white, minimum size=0.5cm, anchor=-90]  (A) at (1.25,0.3) {};
+				
+				\node[circle, draw=magenta, fill=magenta!20, text=white, minimum size=0.5cm, anchor=-90]  (B) at (5.75,0.3) {};
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(1,0)--++(0,-2) node[right] {$\vec{P_1}$}
+				;
+				\draw[line width=1 mm,-stealth,magenta]
+				(6,0)--++(0,-1) node[right] {$\vec{P_2}$}
+				;
+				\draw[line width=1 mm,-stealth,magenta]
+				(3.5,0.15)--++(0,-2) node[right] {$\vec{P}$}
+				;
+				
+				\path
+				(1.25,0.3) node[above=5mm] {A} node[left=3mm] {$m_1$}
+				(5.75,0.3) node[above=5mm] {B} node[right=3mm] {$m_2$}
+				(3,0.3) node[above] {O}
+				(3.5,0.3) node[above] {G}
+				;
+			\end{tikzpicture}
+		\end{center}
+		
+		\begin{enumEX}[\color{\maubullet}a)]{1} %Số cột
+			\item Xác định khối lượng $m_2$
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Áp dụng điều kiện cân bằng ta có:
+				$$
+				\begin{aligned}
+					&P_1 . OA=P_2 . OB+P . \mathrm{OG} \\
+					\Leftrightarrow & 10 m_1 . OA=10 m_2 . OB+10 m . \mathrm{OG} \\
+					\Leftrightarrow & m_1 . OA=m_2 . OB+m . \mathrm{OG}
+				\end{aligned}
+				$$
+				\item Thay số ta có:
+				$$
+				200.30=m_2 .60+200.15 \Rightarrow m_2=50 \mathrm{~g}
+				$$
+			\end{enumEX}
+			\item Xác định vận tốc $v_2$.
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Độ dài cánh tay đòn tại thời điểm $t$ của trọng lực $P_1$ và $P_2$ là:
+				\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+					\item Đối với lực $P_1$: $d_1=OA-v_1t=30-10t \mathrm{~cm}$
+					\item Đối với lực $P_2$: $d_2=OB-v_2t=60-v_2t \mathrm{~cm}$
+				\end{enumEX}
+				\item Áp dụng điều kiện cân bằng của đòn bẩy:
+				$$
+				P_1 . d_1=P_2 . d_2+P . \mathrm{OG} \Leftrightarrow 10 m_1 .(30-10 t)=10 m_2\left(60-v_2 t\right)+10m . 15
+				$$
+				\item Thay số ta có:
+				$$
+				200.(30-10 t)=50.\left(60-v_2 t\right)+200.15 \Rightarrow v_2=40\mathrm{~cm/s}
+				$$
+			\end{enumEX}
+		\end{enumEX}
+	}
+\end{ex}
+
+%%==========Câu 22
+\begin{ex}%[Chuyên Vĩnh Phúc - 2013]%[ID]
+	Thả hai vật đồng chất: một quả cầu khối lượng $M=10 \mathrm{~kg}$ bán kính $R$ và một bán cầu có cùng bán kính vào một bình đáy phẳng đặt nằm ngang cố định thì nước trong bình có độ cao $h=R=7,8 \mathrm{~cm}$. Hai vật được nối với một cái đòn dài $L=1 \mathrm{~m}$ bằng hai sợi dây không dãn (hình vẽ). Đòn được nâng lên theo phương thẳng đứng từ điểm O. Cần phải đặt điểm O ở đâu để các vật nặng bắt đầu đi lên một cách đồng thời? Cho rằng giữa bán cầu và đáy bình là một lớp không khí mỏng có áp suất không đổi bằng áp suất khí quyển. Biết khối lượng riêng của nước là $1000 \mathrm{~kg/m^3}$, lấy khối lượng riêng của các vật là $5000 \mathrm{~kg/m^3}$ và diện tích tiếp xúc của bán cầu với đáy bình là $0,019 \mathrm{~m}^{2}$. Bỏ qua khối lượng của đòn và các sợi dây.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			\def\maubullet{black}
+			\def\l{9}
+			\def\h{1.6}
+			\shade[top color=\maubullet] (0,\h)[rounded corners=0pt]--++(\l,0)[rounded corners=6pt]--++(0,-\h)[rounded corners=6pt]--++(-\l,0)[rounded corners=0pt]--cycle;
+			
+			\def\h{3} %Chiều cao bình chứa
+			\def\l{9} %Chiều rộng bình chứa
+			\draw[black,ultra thick] (0,\h)[rounded corners=6pt]--++(0,-\h)--++(\l,0)--++(0,\h);
+			
+			\node[circle, ultra thick,draw=black, fill=red!20,opacity=0.5,minimum size=3cm, anchor=center, outer sep=0, shading=ball, ball color=gray]  (C) at (2,1.6) {};  
+			
+			\shade[ultra thick,draw=black,shading=ball, ball color=gray,opacity=0.5] (5,0.1)--++(3,0) arc (0:180:1.5 cm)
+			;
+			
+			\draw[teal,line width=1 mm] (2,5)--++(4.5,0);
+			\draw[gray,line width=0.5 mm] (C.90)--(2,5);
+			\draw[gray,line width=0.5 mm] (6.5,1.6)--(6.5,5);
+			\draw[black,stealth-stealth] (2,4)--++(4.5,0) node[below,midway] {$ L $};
+			\draw[black,stealth-stealth] (10,0)--++(0,1.6) node[left,midway] {$ h $};
+			
+			\fill[magenta] (5,5) circle (2pt) ($(5,5)+(90:3mm)$) node[black] {O};
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{phantich}
+			\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+				\item Để hai vật nặng đi lên đồng thời thì vị trí O phải thỏa mãn điều kiện cân bằng của đòn bẩy với điểm tựa là O.
+				\item Phương hướng của bài toán là xác định lực nâng cần thiết để nâng hai vật lên và dựa vào điều kiện cân bằng để xác định cánh tay đòn phù hợp.
+				\item Bài toán có liên quan tới áp suất, ở đây phân tích ta thấy bán cầu bên phải chịu tác dụng của trọng lực $P_2$, lực đẩy Ác-si-mét $F_\mathrm{A2}$ và áp lực của nước xuống mặt đáy (do có một lớp không khí mỏng bằng áp suất khí quyển nên sẽ có sự chênh lệch áp suất chất lỏng và áp suất khí quyển).
+			\end{enumEX}
+		\end{phantich}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				
+				\def\maubullet{black}
+				\def\l{9}
+				\def\h{1.6}
+				\shade[top color=\maubullet] (0,\h)[rounded corners=0pt]--++(\l,0)[rounded corners=6pt]--++(0,-\h)[rounded corners=6pt]--++(-\l,0)[rounded corners=0pt]--cycle;
+				
+				\def\h{3} %Chiều cao bình chứa
+				\def\l{9} %Chiều rộng bình chứa
+				\draw[black,ultra thick] (0,\h)[rounded corners=6pt]--++(0,-\h)--++(\l,0)--++(0,\h);
+				
+				\node[circle, ultra thick,draw=black, fill=red!20,opacity=0.5,minimum size=3cm, anchor=center, outer sep=0, shading=ball, ball color=gray]  (C) at (2,1.6) {};  
+				
+				\shade[ultra thick,draw=black,shading=ball, ball color=gray,opacity=0.5] (5,0.1)--++(3,0) arc (0:180:1.5 cm)
+				;
+				
+				\draw[teal,line width=1 mm] (2,5)--++(4.5,0);
+				\draw[gray,line width=0.5 mm] (C.90)--(2,5);
+				\draw[gray,line width=0.5 mm] (6.5,1.6)--(6.5,5);
+				\draw[black,stealth-stealth] (2,4)--++(4.5,0) node[below,midway] {$ L $};
+				\draw[black,stealth-stealth] (2,6)--++(3,0) node[above,midway] {$ x $};
+				
+				
+				\draw[black,stealth-stealth] (10,0)--++(0,1.6) node[left,midway] {$ h $};
+				
+				\fill[magenta] (5,5) circle (2pt) ($(5,5)+(90:3mm)$) node[black] {O};
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(2,1.6)--++(0,-2) node[right] {$\vec{P_1}$}
+				;
+				\draw[line width=1 mm,-stealth,magenta]
+				(2,1.6)--++(0,1) node[right] {$\vec{F_\mathrm{A1}}$}
+				;
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(6.5,0.5)--++(0,-1) node[right] {$\vec{P_2}$}
+				;
+				\draw[line width=1 mm,-stealth,magenta]
+				(6.5,0.5)--++(0,1) node[below right] {$\vec{F_\mathrm{A2}}$}
+				;
+				
+				\draw[line width=1 mm,-stealth,magenta]
+				(6.5,0)--++(0,-1.5) node[right] {$\vec{F}$}
+				;
+				
+				
+				
+				
+				\fill[magenta] 
+				(2,1.6) circle (3pt)
+				(6.5,0.5) circle (3pt)
+				(6.5,0) circle (3pt)
+				;
+				
+				
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Lực cần thiết để nâng quả cầu bên trái là:
+			$$
+			F_1=10 . M-\dfrac{\rho_0 . 10 . V}{2}=10 M\left(1-\dfrac{\rho_0}{2 \rho_1}\right)=10.10.\left(1-\dfrac{1000}{2.5000}\right)=90 \mathrm{~N}
+			$$
+			\item Lực cần thiết để nâng quả cầu bên phải là:
+			$$
+			\begin{aligned}
+				&F_2=P_2+pS-F_\mathrm{A2}=10\dfrac{M}{2}+\rho_0hS-10\rho_0\dfrac{V}{2}=5M\left(1-\dfrac{\rho_0}{\rho}\right)+10\rho_0Sh\\
+				\Rightarrow & F_1=5.10\left(1-\dfrac{1000}{5000}\right)+10.1000.0,019.0,078 \approx 55 \mathrm{~N}
+			\end{aligned}
+			$$
+			\item Gọi $x$ là khoảng cách từ điểm treo đến đầu đòn bẩy bên trái. 
+			\item Áp dụng điều kiện cân bằng đòn bẩy ta có:
+			$$
+			F_1x=F_2(L-x) \Rightarrow 90x=55(1-x) \Rightarrow x \approx 0,38 \mathrm{~m}=38 \mathrm{~cm}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+
+%%==========Câu 23
+\begin{ex}%[Chiến thắng kì thi 9 vào 10 chuyên - Trịnh Minh Hiệp]%[ID]
+	Một đĩa thép hình trụ đồng chất có bán kính $R=4 \mathrm{~cm}$, khối lượng 500 gam nằm ở đáy của một bể nước như hình vẽ. Biết độ sâu của nước trong bể là $h=0,5 \mathrm{~m}$, khối lượng riêng của nước là $D_\mathrm{n}=1 \mathrm{~g/cm^3}$, khối lượng riêng của thép là $D_{\mathrm{t}}=7,8 \mathrm{~g/cm^3}$ và áp suất khí quyển là $p_0=10^{5} \mathrm{~N/m}^{2}$. Tính lực cực tiểu cần đặt vào đĩa để nhấc (tách) đĩa khỏi đáy bể.
+	\loigiai{}
+\end{ex}
+%===============
+%===============
+%===============
+
+
+
+%%==========Câu 24
+\begin{ex}%[Sưu tầm]%[ID]
+	Một thanh nhẹ đồng chất $\mathrm{AB}$, khối lượng không đáng kể được đặt tựa trên điểm O. Khi treo một vật nặng $m_1=60 \mathrm{~kg}$ vào đầu A và một vật nặng $m_2=40 \mathrm{~kg}$ vào đầu B thì thanh cân bằng. Người ta giữ nguyên vật $m_1$ ở đầu A, bỏ vật $m_2$ ở đầu B và thay vào đó treo vật $m_3=80 \mathrm{~kg}$ ở điểm C cách đầu B một đoạn $45 \mathrm{~cm}$ thì vẫn thấy thanh cân bằng. Tính chiều dài của thanh AB.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\def\maubullet{orange}
+			\node[rectangle, draw = \maubullet, fill = \maubullet!20, text = white, opacity=0.5, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!20, text = white, opacity=0.5, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (3,0) {}; 
+			\node[circle, draw=\maubullet, fill=\maubullet!20, text=black, opacity=0.5, minimum size=1cm, anchor=center, outer sep=0]  (m1) at (0,-2) {\Large 60};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!20, text=black, opacity=0.5, minimum size=1cm, anchor=center, outer sep=0]  (m2) at (5,-2) {\Large 80};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!20, text=black, opacity=0.5, minimum size=1cm, anchor=center, outer sep=0]  (m3) at (8,-2) {\Large 40};  
+			
+			\draw[\maubullet,thick] (m1.90)--(0,0);
+			\draw[\maubullet,thick] (m2.90)--(5,0);
+			\draw[\maubullet,thick] (m3.90)--(8,0);
+			
+			\draw[black,stealth-stealth] (5,1)--++(3,0) node[above,midway] {$ 45 \mathrm{~cm} $};
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			(3,0) node[above=0.2 cm,black] {O}
+			(5,0) node[above=0.2 cm,black] {C}
+			(8,0) node[above=0.2 cm,black] {B}
+			;
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Trọng lượng của vật treo ở đầu A:
+			$$
+			P_1=10m_1=10.60=600 \mathrm{~N}
+			$$
+			\item Trọng lượng của vật treo ở đầu B:
+			$$
+			P_2=10m_2=10.40=400 \mathrm{~N}
+			$$
+			\item Trọng lượng của vật treo ở điểm C:
+			$$
+			P_3=10m_3=10.80=800 \mathrm{~N}
+			$$
+			\item Gọi độ dài đoạn AO là $x$, độ dài đoạn OB là $y$.
+			\item Khi treo vật nặng $m_1$ tại A và vật nặng $m_2$ tại B thì thanh cân bằng:
+			$$
+			P_1x=P_2y \Leftrightarrow 600x=400y \Rightarrow 3x=2y \qquad (1)
+			$$
+			\item Khi treo vật nặng $m_1$ tại A và vật nặng $m_3$ tại C thì thanh vẫn cân bằng nên ta có:
+			$$
+			P_1x=P_3(y-0,45) \Leftrightarrow 600x=800(y-0,45) \Rightarrow 3x=4(y-0,45) \Rightarrow 3x-4y=-1,8 \qquad (2)
+			$$
+			\item Giải hệ phương trình (1) và (2) ta có:
+			\begin{align*}
+				\begin{cases}
+					x &= 0,6 \mathrm{~m} \\
+					y &= 0,9 \mathrm{~m}
+				\end{cases}
+			\end{align*}
+			\item Chiều dài thanh AB là:
+			$$
+			\mathrm{AB}=x+y=0,6+0,9=1,5 \mathrm{~m}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+
+%%==========Câu 25
+\begin{ex}%[Sưu tầm]%[ID]
+	Một thanh nhẹ $\mathrm{AB}$, khối lượng không đáng kể được đặt tựa trên điểm O, biết $OA=20 \mathrm{~cm}$ và  $OB=50 \mathrm{~cm}$; C là trung điểm của đoạn OB. Tại B và C người ta treo hai quả cầu đồng chất giống nhau đều làm bằng sắt bán kính $r_1=5 \mathrm{~cm}$. Tại A người ta treo một quả cầu bằng đồng bán kính $r_2$ thì thấy thanh cân bằng. Biết khối lượng riêng của sắt là $D_1=5600 \mathrm{~kg/m^3}$ và của đồng là $D_2=$ $6400 \mathrm{~kg/m^3}$. Tìm bán kính $r_2$ của quả cầu bằng đồng.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%		\draw[very thin,gray] (0,0) grid (10,10);
+			%		\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%		\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%		\def\maubullet{orange}
+			\node[rectangle, draw = \maubullet, fill = \maubullet!20, text = white, opacity=0.5, minimum width = 7cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!20, text = white, opacity=0.5, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (2,0) {}; 
+			
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!20, text=black, opacity=0.5, minimum size=1.5cm, anchor=center, outer sep=0]  (m1) at (0,-2) {};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!20, text=black, opacity=0.5, minimum size=1cm, anchor=center, outer sep=0]  (m2) at (4.5,-2) {};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!20, text=black, opacity=0.5, minimum size=1cm, anchor=center, outer sep=0]  (m3) at (7,-2) {};  
+			
+			\draw[\maubullet,thick] (m1.90)--(0,0);
+			\draw[\maubullet,thick] (m2.90)--(4.5,0);
+			\draw[\maubullet,thick] (m3.90)--(D.south east);
+			
+			\draw[black,stealth-stealth] (0,1)--++(2,0) node[above,midway] {$20 \mathrm{~cm} $};
+			\draw[black,stealth-stealth] (2,1)--++(5,0) node[above,midway] {$50 \mathrm{~cm} $};
+			
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			(2,0) node[above=0.2 cm,black] {O}
+			(4.5,0) node[above=0.2 cm,black] {C}
+			(7,0) node[above=0.2 cm,black] {B}
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Trọng lượng quả cầu đồng là
+			$$
+			P_2=10D_2V_2
+			$$
+			\item Trọng lượng quả cầu sắt là
+			$$
+			P_\mathrm{C}=P_B=P_1=10D_1V_1
+			$$
+			\item Độ dài đoạn OC là:
+			$$
+			\mathrm{OC}=\dfrac{OB}{2}=\dfrac{50}{2}=25 \mathrm{~cm}
+			$$
+			\item Thanh cân bằng nên ta có:
+			$$
+			P_2.OA=P_1.\mathrm{OC}+P_1.OB \Rightarrow 10D_2V_2.0,2=10D_1V_1.0,25+10D_1V_1.0,5
+			$$
+			\item Thay số, rút gọn ta có:
+			$$
+			V_2=3,28125V_1 \Rightarrow r_2^3=3,28125r_1^3 \Rightarrow r_2 \approx 7,43 \mathrm{~cm}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+
+%%==========Câu 26
+\begin{ex}%[Sưu tầm]%[ID]
+	Một thanh nhẹ $\mathrm{AB}$ đồng chất, khối lượng không đáng kể dài $160 \mathrm{~cm}$ tựa trên một điểm O biết $OA=\dfrac{1}{4} OB$. Tại đầu A của thanh người ta treo vật $m_1=50 \mathrm{~kg}$ và đầu B treo một vật có khối lượng $m_2$ thì thanh cân bằng. Người ta thay đổi điểm tựa về phía B một đoan $\mathrm{OM}=20 \mathrm{~cm}$ (M là điểm tựa mới) do đó tại trung điểm của đoạn $\mathrm{MB}$ phải treo thêm một vật nặng $m_3$ thì thanh mới cân bằng. Tìm $m_3$.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (2,0) {};
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D1) at (0,5) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (3,5) {};
+			
+			
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m1) at (0,-2) {50};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m2) at (8,-2) {$m_2$}; 
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m3) at (0,3) {50};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m4) at (5.5,3) {$m_3$};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m5) at (8,3) {$m_2$};  
+			
+			
+			
+			\draw[\maubullet,thick] (m1.90)--(0,0);
+			\draw[\maubullet,thick] (m2.90)--(D.south east);
+			\draw[\maubullet,thick] (m3.90)--(0,5);
+			\draw[\maubullet,thick] (m4.90)--(5.5,5);
+			\draw[\maubullet,thick] (m5.90)--(8,5);
+			
+			\draw[black,stealth-stealth] (2,3)--++(1,0) node[above,midway] {$20 \mathrm{~cm} $};
+			
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			(2,0) node[above=0.2 cm,black] {O}
+			(8,0) node[above=0.2 cm,black] {B}
+			
+			(0,5) node[above=0.2 cm,black] {A}
+			(2,5) node[above=0.2 cm,black] {O}
+			(3,5) node[above=0.2 cm,black] {M}
+			(8,5) node[above=0.2 cm,black] {B}
+			(5.5,5) node[above=0.2 cm,black] {C}
+			
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Khi chưa thay đổi điểm tựa, thanh ở trạng thái cân bằng nên ta có:
+			$$
+			10m_1.OA=10m_2.OB \Rightarrow m_2 =\dfrac{m_1.OA}{OB}=\dfrac{50}{4}=12,5 \mathrm{~kg}
+			$$
+			\item Sau khi dịch chuyển điểm tựa sang vị trí M và treo thêm một vật nặng $m_3$ tại điểm C là trung điểm của MB thì thanh lại đạt trạng thái cân bằng.
+			$$
+			10m_1.\mathrm{AM}=10m_3.\mathrm{MC}+10m_2.\mathrm{MB}
+			$$
+			\item Thay số ta có
+			$$
+			50.0,6=m_3.0,5+12,5.1 \Rightarrow m_3=35 \mathrm{~kg}
+			$$
+		\end{enumEX}
+	}
+\end{ex}
+
+
+%%==========Câu 27
+\begin{ex}%[Sưu tầm]%[ID]
+	Một thanh nhẹ $\mathrm{AB}$ đồng chất, khối lượng không đáng kể tựa trên một điểm O. Khi treo vật $m_1=10 \mathrm{~kg}$ ở đầu A và vật $m_2=6 \mathrm{~kg}$ ở đầu B thì thanh cân bằng. Người ta dịch điểm tựa về phía B một đoạn $\mathrm{OM}=20 \mathrm{~cm}$ và vẫn giữ nguyên hai vật $m_1, m_2$ thì phải treo thêm vật $m_3=8 \mathrm{~kg}$ vào trung điểm C của đoạn $\mathrm{MB}$ thì thanh mới cân bằng. Tìm độ dài thanh $\mathrm{AB}$.
+	
+	
+	
+	
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%		\draw[very thin,gray] (0,0) grid (10,10);
+			%		\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%		\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%		\def\maubullet{orange}
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (2,0) {};
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D1) at (0,5) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T1) at (3,5) {};
+			
+			
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m1) at (0,-2) {10};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m2) at (8,-2) {6}; 
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m3) at (0,3) {10};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m4) at (5.5,3) {8};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m5) at (8,3) {6};  
+			
+			
+			
+			\draw[\maubullet,thick] (m1.90)--(0,0);
+			\draw[\maubullet,thick] (m2.90)--(D.south east);
+			\draw[\maubullet,thick] (m3.90)--(0,5);
+			\draw[\maubullet,thick] (m4.90)--(5.5,5);
+			\draw[\maubullet,thick] (m5.90)--(8,5);
+			
+			\draw[black,stealth-stealth] (2,3)--++(1,0) node[above,midway] {$20 \mathrm{~cm} $};
+			
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			(2,0) node[above=0.2 cm,black] {O}
+			(8,0) node[above=0.2 cm,black] {B}
+			
+			(0,5) node[above=0.2 cm,black] {A}
+			(2,5) node[above=0.2 cm,black] {O}
+			(3,5) node[above=0.2 cm,black] {M}
+			(8,5) node[above=0.2 cm,black] {B}
+			(5.5,5) node[above=0.2 cm,black] {C}
+			
+			;
+		\end{tikzpicture}
+	\end{center}
+	
+	\loigiai{
+		\begin{enumEX}[\color{\maubullet}\checkmark]{1} %Số cột 
+			\item Gọi đoạn OA có độ dài bằng $x$, đoạn OB có độ dài bằng $y$
+			\item Trước khi dịch điểm tựa, thanh ở vị trí cân bằng nên ta có:
+			$$
+			10m_1.OA=10m_2.OB \Rightarrow 10x=6y \Rightarrow 5x=3y \qquad (1)
+			$$
+			\item Sau khi dịch chuyển điểm tựa về phía B một đoạn OM và treo thêm một vật có khối lượng $m_3$ vào thanh tại trung điểm thì thanh lại đạt trạng thái cân bằng, ta có
+		\end{enumEX}
+	}
+\end{ex}
+
+
+%%==========Câu 28
+\begin{ex}%[Sưu tầm]%[ID]
+	Một thanh nhẹ $\mathrm{AB}$ khối lượng không đáng kể tựa trên một điểm O, biết $OA=OB;$ C và D lần lượt là trung điểm của OA và OB. Tại các điểm A, C, D và B người ta treo các vật có khối lượng tương ứng: $m_A=m \mathrm{~kg}, m_\mathrm{C}=3 n \mathrm{~kg}, m_\mathrm{D}=2m \mathrm{~kg}$ và $m_\mathrm{D}=n \mathrm{~kg}$ thì thấy thanh cân bằng. Biết $m+n=35$. Tìm khối lượng của 4 vật treo trên thanh AB.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (4,0) {};
+			
+			
+			
+			
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m1) at (0,-2) {$m$};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m2) at (8,-2) {$3n$}; 
+			
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m3) at (2,-2) {$n$}; 
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m4) at (6,-2) {$2m$}; 
+			
+			
+			
+			\draw[\maubullet,thick] (m1.90)--(0,0);
+			\draw[\maubullet,thick] (m2.90)--(D.south east);
+			\draw[\maubullet,thick] (m3.90)--(2,0);
+			\draw[\maubullet,thick] (m4.90)--(6,0);
+			
+			
+			
+			%		\draw[\maubullet,thick] (m3.90)--(0,5);
+			%		\draw[\maubullet,thick] (m4.90)--(5.5,5);
+			%		\draw[\maubullet,thick] (m5.90)--(8,5);
+			
+			
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			(4,0) node[above=0.2 cm,black] {O}
+			(8,0) node[above=0.2 cm,black] {B}
+			(2,0) node[above=0.2 cm,black] {C}
+			(6,0) node[above=0.2 cm,black] {D}
+			
+			;
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		
+	}
+\end{ex}
+
+
+%%==========Câu 29
+\begin{ex}%[Sưu tầm]%[ID]
+	Cho hệ thống như hình vẽ. Vật 1 treo ở A có trọng lượng $10 \mathrm{~N}$, có thể tích $0,1 \mathrm{~dm^3}$ nhúng chìm trong nước. Vật 2 treo ở B phải có trọng lượng là bao nhiêu để thanh cân bằng. Biết trọng lượng riêng của nước là $10000 \mathrm{~N/m^3}$ và $3 OA=4 OB$.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%		\draw[very thin,gray] (0,0) grid (10,10);
+			%		\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%		\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%		\def\maubullet{orange}
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (6,0) {};
+			
+			\def\l{2}
+			\def\h{2}
+			\shade[top color=black] (-1,-1)--++(\l,0)--++(0,-\h)--++(-\l,0)--cycle;
+			\draw[very thick] (-1,-0.8)--++(0,-2.2)--++(2,0)--++(0,2.2);
+			
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m1) at (0,-2) {1};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m2) at (8,-2) {2}; 
+			
+			
+			
+			
+			
+			
+			\draw[\maubullet,thick] (m1.90)--(0,0);
+			\draw[\maubullet,thick] (m2.90)--(D.south east);
+			%		\draw[\maubullet,thick] (m3.90)--(2,0);
+			%		\draw[\maubullet,thick] (m4.90)--(6,0);
+			
+			
+			
+			%		\draw[\maubullet,thick] (m3.90)--(0,5);
+			%		\draw[\maubullet,thick] (m4.90)--(5.5,5);
+			%		\draw[\maubullet,thick] (m5.90)--(8,5);
+			
+			
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			(6,0) node[above=0.2 cm,black] {O}
+			(8,0) node[above=0.2 cm,black] {B}
+			%		(2,0) node[above=0.2 cm,black] {C}
+			%		(6,0) node[above=0.2 cm,black] {D}
+			
+			;
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		
+	}
+\end{ex}
+
+
+%%==========Câu 30
+\begin{ex}%[Sưu tầm]%[ID]
+	Hai quả cầu sắt giống hệt nhau được treo vào hai đầu A và B của một thanh nhẹ được giữ cân bằng tại điểm O. Biết $OA=OB=20 \mathrm{~cm}$. Nhúng quả cầu ở đầu B vào một chậu đựng chất lỏng người ta thấy thanh $\mathrm{AB}$ mất thăng bằng. Để thanh cân bằng trở lại người ta dịch điểm treo O về phía A một đoạn $x=1,08 \mathrm{~cm}$. Tìm khối lượng riêng của chất lỏng, biết khối lượng riêng của sắt là $D_0=7800 \mathrm{~kg/m^3}$.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics]
+			%		\draw[very thin,gray] (0,0) grid (10,10);
+			%		\draw[-stealth,black,thick] (0,0) -- (10,0) node[above] {$ x $};
+			%		\draw[-stealth,black,thick] (0,0) -- (0,10) node[right] {$ y $};
+			%		\def\maubullet{orange}
+			
+			\node[rectangle, draw = \maubullet, fill = \maubullet!10, text = white, minimum width = 8cm, minimum height = 0.2cm, anchor=south west, outer sep=0pt] (D) at (0,0) {};
+			
+			\node[isosceles triangle, draw=\maubullet, fill=\maubullet!10, text = white, minimum size =0.3 cm, rotate=90, anchor=apex, isosceles triangle apex angle=30] (T) at (4,0) {};
+			
+			
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m1) at (0,-2) {1};  
+			
+			\node[circle, draw=\maubullet, fill=\maubullet!10, text=black, minimum size=1cm, anchor=center, outer sep=0]  (m2) at (8,-2) {2}; 
+			
+			\fill [pattern = north west lines] (3,2) rectangle ++(2,.2);
+			\draw[thick] (3,2) -- ++(2,0);
+			
+			\draw[\maubullet,thick] (4,2)--(D.north);
+			
+			
+			\draw[\maubullet,thick] (m1.90)--(0,0);
+			\draw[\maubullet,thick] (m2.90)--(D.south east);
+			%		\draw[\maubullet,thick] (m3.90)--(2,0);
+			%		\draw[\maubullet,thick] (m4.90)--(6,0);
+			
+			
+			
+			%		\draw[\maubullet,thick] (m3.90)--(0,5);
+			%		\draw[\maubullet,thick] (m4.90)--(5.5,5);
+			%		\draw[\maubullet,thick] (m5.90)--(8,5);
+			
+			
+			\path
+			(0,0) node[above=0.2 cm,black] {A}
+			%		(4,0) node[above=0.2 cm,black] {O}
+			(8,0) node[above=0.2 cm,black] {B}
+			%		(2,0) node[above=0.2 cm,black] {C}
+			%		(6,0) node[above=0.2 cm,black] {D}
+			
+			;
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	
+	\loigiai{
+		
+	}
+\end{ex}
+
+
+\Closesolutionfile{ans}

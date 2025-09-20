@@ -1,0 +1,305 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP CHIA HẾT - PHÉP CHIA CÓ DƯ}
+	{TOÁN 3 (2023$-$2024)}
+	{Tuần \thedeso}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+
+\subsection{TÓM TẮT KIẾN THỨC}
+\subsubsection{Phép chia hết}
+\begin{enumEX}[\checkmark]{1} %Số cột 
+	\item Phép chia hết là phép chia có số dư bằng 0. 
+	\begin{vidu}
+		Có 6 hình vuông chia đều cho 2 bạn, mỗi bạn được 3 hình vuông.
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				\foreach \x in {0,1,4,6}
+				\foreach \y in {0,1,2}
+				\node[rectangle, draw = black,minimum width = 1cm, minimum height = 1cm, anchor=south west] at (\x,\y) {}; 
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumEX}[\color{mautuongphan}$+$]{1} %Số cột
+			\item Ta có phép chia: $6:2=3$
+			\item Ta nói: Phép chia $6:2$ có thương là 3, số dư là 0.
+			\item Đây là phép chia hết. Ta viết: $6:2=3$
+		\end{enumEX} 
+	\end{vidu}
+\end{enumEX}
+\subsubsection{Phép chia có dư}
+\begin{enumEX}[\checkmark]{1} %Số cột 
+	\item Phép chia có dư là phép chia có số dự: $0<\text{số dư}<\text{số chia}$
+	\begin{vidu}
+		\item Ví dụ: Có 7 hình vuông chia đều cho 2 bạn, mỗi bạn được 3 hình vuông, còn dư 1 hình vuông.
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				\foreach \x in {0,1,4,6}
+				\foreach \y in {0,1,2}
+				\node[rectangle, draw = black,minimum width = 1cm, minimum height = 1cm, anchor=south west] at (\x,\y) {}; 
+				
+				\node[rectangle, draw = black,minimum width = 1cm, minimum height = 1cm, anchor=south west] at (-1,1) {}; 
+				\node[rectangle, draw = black,fill=gray!20,minimum width = 1cm, minimum height = 1cm, anchor=south west] at (8,1) {}; 
+			\end{tikzpicture}
+		\end{center}
+	\end{vidu}
+	
+	\begin{enumEX}[\color{mautuongphan}$+$]{1} %Số cột
+		\item Ta nói: Phép chia $7:2$ có thương là 3, số dư là 1.
+		\item Đây là phép chia có dư. Ta viết: $7:2=3~ (\text{dư}~1)$
+		\item Đọc: Bảy chia hai bằng ba, dư một.
+	\end{enumEX} 
+\end{enumEX}
+\begin{note}CHÚ Ý:\\
+\begin{enumEX}[\color{mautuongphan}$+$]{1} %Số cột
+	\item $\text{Số bị chia}=\text{Số chia} \times \text{Thương} +\text{Số dư}$.
+	\item $\text{Số chia}=(\text{Số bị chia}-\text{Số dư}):\text{Thương}$.
+	\item Số dư lớn nhất trong phép chia là số nhỏ hơn số chia 1 đơn vị.
+	\item Số dư nhỏ nhất trong phép chia là 1.
+	\item Số dư luôn nhỏ hơn số chia.
+\end{enumEX}
+\end{note}
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Thực hiện phép chia hết và phép chia có dư}
+\textbf{\textit{Phương pháp chung:}}
+\begin{enumerate}[\color{mautuongphan}$+$]
+	\item Sử dụng bảng chia.
+	\item Sử dụng phép chia theo cột.
+\end{enumerate}
+\end{dang}
+\begin{vd}
+Thực hiện phép chia:
+\begin{enumEX}[a)]{3} %Số cột
+	\item $24:8$
+	\item $35:7$
+	\item $48:6$
+	\item $26:8$
+	\item $36:7$
+	\item $53:6$
+\end{enumEX}	
+\loigiai{
+\begin{enumEX}[a)]{3} %Số cột
+	\item $24:8=3$
+	\item $35:7=5$
+	\item $48:6=8$
+	\item $26:8=3~(\text{dư}~2)$
+	\item $36:7=5~(\text{dư}~1)$
+	\item $53:6=8~(\text{dư}~5)$
+\end{enumEX}	
+}
+\end{vd}
+
+\begin{dang}
+	{Tìm thành phần chưa biết}
+	\textbf{\textit{Phương pháp chung:}}
+\begin{enumEX}[1)]{1} %Số cột
+	\item Xác định vị trí của thành phần chưa biết (Số bị chia, số chia, thương số, số dư)
+	\item Sử dụng mối quan hệ giữa các thành phần để tìm ra thành phần chưa biết.
+\end{enumEX}
+\end{dang}
+\begin{vd}
+Tìm số tự nhiên $x$, biết:
+\begin{enumEX}[a)]{2} %Số cột
+	\item $37:x=5$ (dư 2)
+	\item $x:7=5$ (dư 3).
+\end{enumEX}
+\loigiai{
+\begin{phantich}
+\begin{enumEX}[\checkmark]{1} %Số cột 
+	\item Câu a, vị trí của $x$ là số chia nên ta sử dụng mối quan hệ:
+	$$\text{Số chia}=(\text{Số bị chia}-\text{Số dư}):\text{Thương}$$
+	\item Câu b, vị trí của $x$ là số bị chia nên ta sử dụng mối quan hệ:
+	$$\text{Số bị chia}=\text{Số chia} \times \text{Thương} +\text{Số dư}$$
+\end{enumEX}
+\end{phantich}
+\begin{enumEX}[a)]{2} %Số cột
+	\item Ta có:\\$\begin{aligned} 37: x&=5~\left(\text{dư}~2\right)\\x&=(37-2):5\\x&=35:5\\x&=7\end{aligned}$
+	\item Ta có:\\$\begin{aligned} x:7&=5~(\text{dư}~ 3)\\x&=5\times 7+3\\x&=38\end{aligned}$
+\end{enumEX}
+}
+\end{vd}
+
+\begin{vd}
+Trong một phép chia có dư, số dư lớn nhất có thể là 2, thương bằng 6. Tìm số chia và số bị chia của phép chia đó
+\loigiai{
+Số dư lớn nhất có thể sẽ nhỏ hơn số chia 1 đơn vị.\\
+Vậy số chia là: $2+1=3$.\\
+Số bị chia là: $6 \times 3+2=20$.\\
+Đáp số: 20.
+}
+\end{vd}
+
+\begin{dang}
+	{Bài toán có lời văn}
+\textbf{\textit{Phương pháp chung:}}
+\begin{enumEX}[1)]{1} %Số cột
+\item Tóm tắt bài toán để xác định thành phần đã biết, thành phần chưa biết (Số bị chia, số chia, thương số, số dư)
+\item Sử dụng mối quan hệ giữa các thành phần để tìm ra thành phần chưa biết.
+\end{enumEX}
+\end{dang}
+\begin{vd}
+Một lớp gồm 42 học sinh muốn qua sông, nhưng mỗi thuyền chỉ chở được 5 bạn kể cả người lái thuyền. Hỏi cần ít nhất bao nhiêu thuyền để chở hết lớp đó đó?
+\loigiai{
+Mỗi thuyền chỉ chở được nhiều nhất số người là:
+$$5-1=4~\text{(người)}$$
+Ta có: 
+$$42:4=10~\text{(dư 2)}$$
+Để đưa hai bạn học sinh còn lại qua sông ta cần thêm 1 thuyền nữa.\\
+Cần ít nhất số thuyền là: $$8+1=9~\text{(thuyền)}$$
+Đáp số: 9 thuyền 
+}
+\end{vd}
+
+\subsection{BÀI TẬP VẬN DỤNG}
+%%==========Bài 1
+\begin{bt}
+Tìm số tự nhiên $x$, biết:
+\begin{enumEX}[a)]{2} %Số cột
+	\item 	$x:7=6 ~(\text{dư}~5)$
+	\item $40: x=6~(\text{dư}~4)$
+	\item $x:6=7~(\text{dư}~1)$
+	\item $48: x=5~(\text{dư}~3)$
+\end{enumEX}
+\oli{8}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+Có $69~\mathrm{kg}$ gạo chia vào các túi, mỗi túi đựng được $5~\mathrm{kg}$. Hỏi cần ít nhất bao nhiêu túi để đựng hết số gạo đó?
+\oli{2}
+\oli{6}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+Trong một phép chia có dư, số dư lớn nhất có thể là 5, thương bằng 6. Tìm số chia và số bị chia của phép chia đó. 
+\oli{6}
+\end{bt}
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+%%==========Bài 4
+\begin{bt}
+Điền đúng (Đ) hoặc sai (S) ô trống:\\
+\noindent
+\def\arraystretch{1.2}
+\noindent
+\begin{tabularx}{\textwidth}{cXc}
+	& &  \\
+	(\theabc) & 24 chia cho 5 được thương là 4 và số dư là 4 & \answerbox \\
+	(\theabc) & 17 chia cho 2 được thương là 6 và số dư là 1  & \answerbox \\
+	(\theabc) & 42 chia cho 7 được thương là 6 & \answerbox \\
+	(\theabc) & 23 chia cho 6 được thương là 3 và số dư là 5  & \answerbox 
+\end{tabularx}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+Điền các số thích hợp vào chỗ chấm:\\
+Trong một phép chia có dư:
+\begin{enumEX}[a)]{1} %Số cột
+	\item Với số chia là 3 thì các số dư có thể là \dotfill
+	\item Với số chia là 4 thì số dư lớn nhất là \dotfill
+	\item Với số chia là số tự nhiên $n$ ($n$ khác 0) thì số dư lớn nhất là \dotfill
+	\item Nếu số dư lớn nhất là 7 thì số chia là \dotfill
+	\item Số dư lớn nhất là số tự nhiên $m+1$ thì số chia là \dotfill
+\end{enumEX}
+
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+Tìm số tự nhiên $x$, biết:
+\begin{enumEX}[a)]{2} %Số cột
+	\item $x:6=4~(\text{dư}~2)$
+	\item $36: x=5~(\text{dư}~1)$
+
+\end{enumEX}
+	\oli{6}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+Trong một phép chia có dư, số dư lớn nhất có thể là 4, thương bằng 7. Tìm số chia và số bị chia của phép chia đó
+\oli{6}
+\end{bt}
+%%==========Bài 8
+\begin{bt}
+Trong phép chia có dư, số chia bằng 6, thương bằng 11 và số dư là số dư lớn nhất có thể. Tìm số bị chia của phép chia đó.
+\oli{6}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+Trong một phép chia có dư, lấy số bị chia trừ đi tích của số chia và số thương ta được 3 đơn vị. Tìm số dư trong phép chia đó.
+\oli{6}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+Để lắp ráp 1 chiếc ô tô Vinfast thì cần 4 bánh xe. Xưởng lắp ráp ô tô Vinfast có 87 bánh xe trong kho thì lắp được bao nhiêu chiếc ô tô và còn thừa bao nhiêu bánh?
+\oli{7}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+Cửa hàng có $43\mathrm{~m}$ vải màu, may mỗi bộ quần áo hết $3\mathrm{~m}$ vải. Hỏi cửa hàng có thể may được nhiều nhất bao nhiêu bộ quần áo và còn thừa bao nhiêu mét vải?
+\oli{6}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+Có một số lít dầu, nếu đem chia vào mỗi thùng 10 lít thì được 7 thùng và dư 5 lít. Hỏi nếu chia vào mỗi thùng 5 lít thì được mấy thùng và dư bao nhiêu lít?
+\oli{6}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+Người ta điều xe điện để chở 31 du khách tham quan Hà Nội, mỗi xe điện chở được 6 người (không kể người lái xe). Hỏi phải điều ít nhất bao nhiêu điện để chở hết số khách đó?
+\oli{7}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+Tìm một số biết rằng số đó nhân với 9 thì có kết quả bằng 48 cộng với 6.
+\oli{6}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+Hùng lấy một số chia cho 3 thì được thương bằng 18 và số dư là 1. Hỏi số đó chia cho 8 thì được số dư bằng bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 16
+\begin{bt}
+Nam có một số viên bi, Nam chia thành 8 túi mỗi túi có 10 cái thì còn dư lại 5 cái. Nếu số viên bi đó chia vào các túi, mỗi túi 6 cái thì chia được bao nhiêu túi kẹo?
+\oli{7}
+\end{bt}
+
+%%==========Bài 17
+\begin{bt}
+Một số tự nhiên chia cho 7 được thương là 15 và dư 6. Hỏi lấy số đó chia cho 9 thì được thương là bao nhiêu? Số dư là bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 18
+\begin{bt}
+Một cửa hàng có $412~\mathrm{kg}$ gạo ST 25 đóng vào các bao nhỏ, mỗi bao $8~\mathrm{kg}$. Hỏi cần ít nhất bao nhiêu bao để chứa hết số gạo đó?
+\oli{6}
+\end{bt}
+
+%%==========Bài 19
+\begin{bt}
+Tìm một số biết khi chia số đó cho 7 thì được thương là số bé nhất có hai chữ số và số dư là số lớn nhất có thể.
+\oli{7}
+\end{bt}
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}
+

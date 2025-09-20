@@ -1,0 +1,978 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{QUAN HỆ NHIỀU HƠN, ÍT HƠN, GẤP, GIẢM ĐI MỘT SỐ LẦN}
+	{LỚP 3}
+	{\namhoc}
+\end{name}
+\fontsize{14}{24}\selectfont
+\Opensolutionfile{ansbook}[ans/ansbook-NA3-C5B1]
+\Opensolutionfile{ans}[ans/ans-NA3-C5B1]	
+
+\setcounter{bt}{0}
+\subsection{KIẾN THỨC CẦN NHỚ}
+\subsubsection{Đặc điểm bài toán}
+\begin{enumerate}[\color{mautuongphan}a)]
+	\item \textbf{\textit{Bài toán nhiều hơn}}
+	\begin{enumerate}[$\bullet$]
+		\item Từ khóa: nhiều hơn, lớn hơn, cao hơn, to hơn, nặng hơn, $\ldots$
+		\item Phép cộng được sử dụng nhiều.
+	\end{enumerate}
+	\item \textbf{\textit{Bài toán ít hơn}}
+	\begin{enumerate}[$\bullet$]
+		\item Từ khóa: ít hơn, bé hơn, thấp hơn, nhỏ hơn, nhẹ hơn, $\ldots$
+		\item Phép trừ được sử dụng nhiều.
+	\end{enumerate}
+	\item \textbf{\textit{Bài toán gấp lên một số lần}}
+	\begin{enumerate}[$\bullet$]
+		\item Từ khóa: gấp $\ldots$ lần
+		\item Phép nhân được sử dụng nhiều.
+	\end{enumerate}
+	\item \textbf{\textit{Bài toán giảm đi một số lần}}
+	\begin{enumerate}[$\bullet$]
+		\item Từ khóa: giảm đi $\ldots$ lần
+		\item Phép chia được sử dụng nhiều.
+	\end{enumerate}
+\end{enumerate}
+
+
+\subsubsection{Sơ đồ bài toán}
+\begin{enumerate}[\color{mautuongphan}a)]
+	\item \textit{\textbf{Bài toán nhiều hơn:}} Cho đại lượng thứ nhất đã biết, đại lượng thứ hai nhiều hơn đại lượng thứ nhất $m$ đơn vị.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\def\tenA{Số bé}
+			\def\a{3} %độ dài đoạn thẳng ứng với số bé
+			\def\tenB{Số lớn}
+			\def\b{5.5} %độ dài đoạn thẳng ứng với số lớn
+			\def\hieu{$m$ đơn vị}
+			\def\tong{Tổng}
+			%KHAI BÁO TỌA ĐỘ ĐIỂM
+			\path
+			(0,1) coordinate (A1) node[left=1mm] {Đại lượng thứ nhất:}
+			(\a,1) coordinate (A2) 
+			(0,0) coordinate (B1) node[left=1mm] {Đại lượng thứ hai:}
+			(\b,0) coordinate (B2)
+			(B2)+(\a-\b,0)  coordinate (B3)
+			;
+			%KÍ HIỆU ĐIỂM
+			\draw[thick] (A1)--(A2) (B1)--(B2);
+			\foreach \x in {A1,A2,B1,B2,B3}
+			\fill  (\x) circle (1.5pt);
+			%KÍ HIỆU HIỆU
+			\draw[dashed] (B3) to[bend right = -30] node[midway,above] {\hieu} (B2)
+			(A1)--++(0,-1)
+			(A2)--++(0,-1)
+			;
+		\end{tikzpicture}
+	\end{center}
+	\item \textbf{\textit{Bài toán ít hơn:}} Cho đại lượng thứ nhất đã biết, đại lượng thứ hai ít hơn đại lượng thứ nhất $m$ đơn vị.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\def\tenA{Số bé}
+			\def\a{5.5} %độ dài đoạn thẳng ứng với số bé
+			\def\tenB{Số lớn}
+			\def\b{3} %độ dài đoạn thẳng ứng với số lớn
+			\def\hieu{$m$ đơn vị}
+			\def\tong{Tổng}
+			%KHAI BÁO TỌA ĐỘ ĐIỂM
+			\path
+			(0,1) coordinate (A1) node[left=1mm] {Đại lượng thứ nhất:}
+			(\a,1) coordinate (A2) 
+			(A1)+(\b,0)  coordinate (A3)
+			(0,0) coordinate (B1) node[left=1mm] {Đại lượng thứ hai:}
+			(\b,0) coordinate (B2)
+			;
+			%KÍ HIỆU ĐIỂM
+			\draw[thick] (A1)--(A2) (B1)--(B2);
+			\foreach \x in {A1,A2,A3,B1,B2}
+			\fill  (\x) circle (1.5pt);
+			%KÍ HIỆU HIỆU
+			\draw[dashed] (A3) to[bend right = 30] node[midway,below] {\hieu} (A2);
+		\end{tikzpicture}
+	\end{center}
+	\item \textbf{\textit{Bài toán gấp lên một số lần:}} Cho đại lượng thứ nhất đã biết, đại lượng thứ hai gấp $n$ lần đại lượng thứ nhất.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\def\tixich{2}
+			\pgfmathsetmacro\a{\tixich*1} %3 là số đoạn,2 là độ dài đoạn.
+			\pgfmathsetmacro\b{\tixich*3}%4 là số đoạn,2 là độ dài đoạn.
+			\def\tenA{Đại lượng thứ nhất:}
+			\def\tenB{Đại lượng thứ hai:}
+			\foreach \x in {0,\tixich,...,\a}
+			{
+				\fill  (\x,1) circle (2pt);
+				\draw[thick] (0,1)--++(\a,0);
+				\node[left=2mm] (A) at (0,1) {\tenA};
+			}
+			\foreach \x in {0,\tixich,...,\b}
+			{
+				\fill  (\x,0) circle (2pt);
+				\draw[thick] (0,0)--++(\b,0);
+				\node[left=2mm] (B) at (0,0) {\tenB};
+			}
+			\fill
+			(\b+\tixich,0) circle (2pt)
+			(\b+2*\tixich,0) circle (2pt)
+			;
+			\draw[dashed] (\b,0)--(\b+\tixich,0) ;
+			\draw[thick] (\b+\tixich,0)-- (\b+2*\tixich,0) ;
+			
+			\draw[dashed] (0,0) to[bend right = 10] node[midway,below] {$n$ lần} (\b+2*\tixich,0);
+		\end{tikzpicture}
+		
+	\end{center}
+	\item \textbf{\textit{Bài toán gấp lên một số lần:}} Cho đại lượng thứ nhất đã biết, đại lượng thứ nhất giảm đi $n$ lần thì được đại lượng thứ hai.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\def\tixich{2}
+			\pgfmathsetmacro\a{\tixich*1} %3 là số đoạn,2 là độ dài đoạn.
+			\pgfmathsetmacro\b{\tixich*3}%4 là số đoạn,2 là độ dài đoạn.
+			\def\tenA{Đại lượng thứ hai:}
+			\def\tenB{Đại lượng thứ nhất:}
+			\foreach \x in {0,\tixich,...,\a}
+			{
+				\fill  (\x,-1) circle (2pt);
+				\draw[thick] (0,-1)--++(\a,0);
+				\node[left=2mm] (A) at (0,-1) {\tenA};
+			}
+			\foreach \x in {0,\tixich,...,\b}
+			{
+				\fill  (\x,0) circle (2pt);
+				\draw[thick] (0,0)--++(\b,0);
+				\node[left=2mm] (B) at (0,0) {\tenB};
+			}
+			\fill
+			(\b+\tixich,0) circle (2pt)
+			(\b+2*\tixich,0) circle (2pt)
+			;
+			\draw[dashed] (\b,0)--(\b+\tixich,0) ;
+			\draw[thick] (\b+\tixich,0)-- (\b+2*\tixich,0) ;
+			
+			\draw[dashed] (0,0) to[bend right = -10] node[midway,above] {$n$ lần} (\b+2*\tixich,0);
+		\end{tikzpicture}
+		
+	\end{center}
+\end{enumerate}
+
+
+
+
+
+%\subsubsection{Phương pháp chung}
+\begin{pp}
+	\begin{enumerate}[\color{mautuongphan}1)]
+		\item Phân tích bài toán, xác định từ khóa quan trọng để nhận dạng bài toán \lq\lq nhiều hơn\rq\rq, \lq\lq ít hơn\rq\rq, \lq\lq gấp lên một số lần\rq\rq~ hay \lq\lq  giảm đi một số lần\rq\rq.
+		\item Tóm tắt bài toán.
+		\item Vẽ sơ đồ (nếu cần thiết).
+		\item Sử dụng phép tính cộng trừ nhân chia phụ thuộc vào yêu cầu của bài toán.
+		\item Tính toán các đại lượng bài toán yêu cầu.
+		\item Đáp số.
+	\end{enumerate}
+\end{pp}
+
+\newpage
+\subsection{BÀI TẬP KHỞI ĐỘNG}
+
+
+\newpage
+\subsection{LUYỆN TẬP}
+%%==========Bài 1
+\begin{bt}
+	Có $300$ cuốn sách đựng trong ba ngăn. Bạn Bình lấy $15$ cuốn ở ngăn thứ nhất chuyển sang ngăn thứ hai thì số sách ở ba ngăn bằng nhau. Hỏi lúc đầu ở mỗi ngăn có bao nhiêu cuốn sách?
+	\loigiai{
+	Ta có sơ đồ
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			\def\a{6}
+			\def\b{4}
+			\def\c{5}
+			\def\hieu{15}
+			\def\tong{300}
+			
+			%KÍ HIỆU ĐIỂM
+			\path
+			(0,2) coordinate (A1) node[left] {Ngăn 1:}
+			(\a,2) coordinate (A2) 
+			(A2)--++(-1,0) coordinate (A3) 
+			($(A3)!.5!(A2)$) coordinate (A4)
+			
+			(0,1) coordinate (B1) node[left] {Ngăn 2:}
+			(\b,1) coordinate (B2)
+			(B2)--++(1,0) coordinate (B3) 
+			(0,0) coordinate (C1) node[left] {Ngăn 3:}
+			(\c,0) coordinate (C2)
+			+(\a-\c,0) coordinate (C3)
+			;
+			\draw[thick] (A1)--(A2) (B1)--(B2) (C1)--(C2);
+			\foreach \x in {A1,A2,A3,B1,B2,B3,C1,C2}
+			\fill  (\x) circle (1.5pt);
+			\draw[-stealth] ($(A4)+(-90:1mm)$)--++(0,-1.4)--++(-1,0)--++(0,.3);
+			\draw[dashed] (B2) --(B3)
+			(A3)--(C2)
+			;
+			%KÍ HIỆU HIỆU
+			\draw[dashed] (A2) to[bend right = 20] node[midway,above] {$\hieu$}++(-1,0);
+			%KÝ HIỆU TỔNG
+			\def\r{10} %dieu chinh do cao cua ngoac do
+			\draw [pen colour={mautuongphan},
+			decorate, 
+			decoration = {calligraphic brace,
+				raise=\r pt,
+				amplitude=10pt},thick] (\a+.2,2.2) -- ++ (0,-2.2)
+			node[pos=0.5,midway,right=\r+10pt,black]{$\tong$};
+		\end{tikzpicture}
+	\end{center}
+	Số sách ở mỗi ngăn lúc sau (cũng là số sách ở ngăn thứ ba lúc đầu) là:
+	\[
+	300:3=100 ~\text{(cuốn)}.
+	\]
+	Lúc đầu số sách ở ngăn thứ nhất là:
+	\[
+	100+15=115~(\text{cuốn}).
+	\]
+	Lúc đầu số sách ở ngăn thứ hai là:
+	\[
+	100-15\SP=85 ~\text{(cuốn)}.
+	\]
+	\UP\dapso{$115$ cuốn; $100$ cuốn; $85$ cuốn}
+	}
+\end{bt}
+%%==========Bài 2
+\begin{bt}
+	Trong một cuộc thi làm hoa, bạn Hồng làm được $25$ bông hoa. Tính ra bạn Hồng làm ít hơn bạn Mai $5$ bông và chỉ bằng một nửa số bông hoa của bạn Hòa. Hỏi cả ba bạn đã làm được bao nhiêu bông hoa?
+	\loigiai{
+	Số bông hoa bạn Mai làm là:
+	\[
+	25+5=30 ~\text{(bông)}.
+	\]
+	Số bông hoa bạn Hoà làm là:
+	\[
+	25 \times 2=50~ \text{(bông)}.
+	\]
+	Số bông hoa cả ba bạn làm là:
+	\[
+	25+30+50\SP=105 ~\text{(bông)}.
+	\]
+	\UP\dapso{$105$ bông hoa}
+	}
+\end{bt}
+%%==========Bài 3
+\begin{bt}
+	Khối lớp $3$ của trường Đoàn Kết gồm ba lớp: $3\mathrm{A}$, $3\mathrm{B}$, $3\mathrm{C}$. Số học sinh của cả khối nhiều hơn số học sinh của lớp $3\mathrm{C}$ là $80$ bạn. Lớp $3\mathrm{B}$ có ít hơn lớp $3\mathrm{A}$ là $2$ bạn. Hỏi lớp $3\mathrm{B}$ có bao nhiêu học sinh?
+	\loigiai{
+	Số học sinh của hai lớp $3\mathrm{A}$ và $3\mathrm{B}$ bằng số học sinh cả khối trừ di số học sinh lớp $3\mathrm{C}$. \\
+	Vậy số học sinh lớp $3\mathrm{A}$ và $3\mathrm{B}$ là $80$ bạn. \\
+	Ta có sơ đồ
+	 \begin{center}
+	 	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+	 		\def\tenA{$3\mathrm{B}$}
+	 		\def\a{3} %độ dài đoạn thẳng ứng với số bé
+	 		\def\tenB{$3\mathrm{A}$}
+	 		\def\b{5} %độ dài đoạn thẳng ứng với số lớn
+	 		\def\hieu{2}
+	 		\def\tong{80}
+	 		%KHAI BÁO TỌA ĐỘ ĐIỂM
+	 		\path
+	 		(0,1) coordinate (A1) node[left] {\tenA:}
+	 		(\a,1) coordinate (A2) 
+	 		(0,0) coordinate (B1) node[left] {\tenB:}
+	 		(\b,0) coordinate (B2)
+	 		(B2)+(\a-\b,0)  coordinate (B3)
+	 		;
+	 		%KÍ HIỆU ĐIỂM
+	 		\draw[thick] (A1)--(A2) (B1)--(B2);
+	 		\foreach \x in {A1,A2,B1,B2,B3}
+	 		\fill  (\x) circle (1.5pt);
+	 		%KÍ HIỆU HIỆU
+	 		\draw[dashed] (B3) to[bend right = -30] node[midway,above] {$\hieu$} (B2);
+	 		%KÝ HIỆU TỔNG
+	 		\def\r{10} %dieu chinh do cao cua ngoac do
+	 		\draw [pen colour={mautuongphan},
+	 		decorate, 
+	 		decoration = {calligraphic brace,
+	 			raise=\r pt,
+	 			amplitude=10pt},thick] (\b,1.2) -- ++ (0,-1.4)
+	 		node[pos=0.5,midway,right=\r+10pt,black]{$\tong$};
+	 	\end{tikzpicture}
+	 \end{center}
+	$2$ lần số học sinh lớp $3\mathrm{B}$ là 
+	\[
+	80-2=78 ~\text{(bạn)}.
+	\]
+	Số học sinh lớp $3\mathrm{B}$ là 
+	\[
+	78:2\SP=39 ~\text{(bạn)}.
+	\]
+	\UP\dapso{$39$ bạn}
+	}
+\end{bt}
+%%==========Bài 4
+\begin{bt}
+	Trong túi có ba loại bi: bi đỏ, bi vàng và bi xanh. Biết rằng số bi của cả túi nhiều hơn tổng số bi vàng và bi đỏ là $15$ viên, số bi xanh ít hơn số bi vàng là $3$ viên và nhiều hơn số bi đỏ là $4$ viên. Hỏi trong túi có bao nhiêu viên bi?
+	\loigiai{
+	Tổng số bi đem trừ di số bi đỏ và bi vàng ta được số bi xanh.\\ 
+	Vậy số bi xanh là $15$ viên. \\
+	Số bi vàng là:
+	\[
+	15+3=18 ~\text{(viên)}.
+	\]
+	Số bi đỏ là:
+	\[
+	15-4=11 ~\text{(viên)}.
+	\]
+	Số bi trong túi có tất cả là:
+	\[
+	15+18+11\SP=44 ~\text{(viên)}.
+	\]
+	\UP\dapso{$44$ viên bi}
+	}
+\end{bt}
+%%==========Bài 5
+\begin{bt}
+	Một cửa hàng trong $4$ ngày bán được $150$ m vải. Hỏi mỗi ngày cửa hàng bán được bao nhiêu mét vải? Biết rằng số vải bán được trong hai ngày đầu bằng nhau, ngày thứ ba bán ít hơn ngày đầu $16$ m còn ngày thứ tư bán nhiều hơn ngày thứ hai $14$ m.
+	\loigiai{
+	Ta có sơ đồ
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			
+			\def\a{3}
+			\def\b{5}
+			\def\c{5}
+			\def\d{6.75}
+			\def\t{7}
+			\def\tena{Ngày $3$}
+			\def\tenb{Ngày $1$}
+			\def\tenc{Ngày $2$}
+			\def\tend{Ngày $4$}
+			
+			\def\hieu{$16$ m}
+			\def\tong{$150$ m}
+			
+			%KÍ HIỆU ĐIỂM
+			\path
+			(0,3) coordinate (A1) node[left=2mm] {\tena:}
+			(\a,3) coordinate (A2) 
+			
+			
+			(0,2) coordinate (B1) node[left=2mm] {\tenb:}
+			(\b,2) coordinate (B2)
+			(\b-2,2) coordinate (B3)
+			
+			(0,1) coordinate (C1) node[left=2mm] {\tenc:}
+			(\c,1) coordinate (C2)
+			
+			
+			(0,0) coordinate (D1) node[left=2mm] {\tend:}
+			(\d,0) coordinate (D2)
+			(\d-1.75,0) coordinate (D3)
+			
+			
+			(\t,3) coordinate (T1) 
+			(\t,0) coordinate (T2) 
+			;
+			
+			\draw[thick] (A1)--(A2) (B1)--(B2) (C1)--(C2) (D1)--(D2);
+			\foreach \x in {A1,A2,B1,B2,C1,C2,D1,D2}
+			\fill  (\x) circle (1.5pt);
+			
+			%KÍ HIỆU HIỆU
+			\draw[dashed] (B3) to[bend right = -30] node[midway,above] {\hieu} (B2);
+			\draw[dashed] (D3) to[bend right = -30] node[midway,above] {$14$ m} (D2);
+			
+			
+			\draw[dashed] (A2) --++(0,-3)
+			(A1) --++(0,-3)
+			(B2) --++(0,-2)
+			
+			;
+			
+			%KÝ HIỆU TỔNG
+			\def\r{10} %dieu chinh do cao cua ngoac do
+			\draw [pen colour={mautuongphan},
+			decorate, 
+			decoration = {calligraphic brace,
+				raise=\r pt,
+				amplitude=10pt},thick] (T1) -- (T2)
+			node[pos=0.5,midway,right=\r+10pt,black]{\tong};
+		\end{tikzpicture}
+		
+	\end{center}
+	Vì $16-14=2$ nên nếu thêm $2$ m vào ngày $4$ thì được $4$ lần số vải bán trong ngày $1$ (hoặc ngày $2)$ là 
+	\[
+	150+2=152~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày $1$ (hoặc ngày $2)$ là:
+	\[
+	152:4=38~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày $3$ là:
+	\[
+	38-16=22~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày $4$ là:
+	\[
+	38+14\SP=52~\mathrm{(m)}.
+	\]
+	\SP\dapso{$38$ m, $38$ m, $22$ m và $52$ m}\\
+	\textbf{\textit{Cách khác:}}\\
+	Nhìn vào sơ đó ta thấy $4$ lần số vải bán trong ngày thứ ba là:
+	\[
+	150-(16 \times 3+14)=88~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày thứ ba là:
+	\[
+	88:4=22~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày thứ nhất hoặc thứ hai là:
+	\[
+	22+16=38~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày thứ tư là:
+	\[
+	38+14\SP=52~\mathrm{(m)}.
+	\]
+	\SP\dapso{$38$ m, $38$ m, $22$ m và $52$ m}
+	Có thể nhận xét:\\
+	Giả sử ngày thứ tư bán nhiều hơn ngày thứ hai $16$ m (tức là bán thêm $16-14=2$ (m) thì số vải bán trong hai ngày cuối bằng số vải bán trong hai ngày đầu và bằng:
+	\[
+	(150+2):2=76~\mathrm{(m)}.
+	\]
+	Lúc đó ngày thứ tư bán nhiều hơn ngày thứ ba là: 
+	\[
+	16+16=32~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày thứ ba là:
+	\[
+	(76-32):2=22~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày thứ tư là:
+	\[
+	76-22-2=52~\mathrm{(m)}.
+	\]
+	Số vải bán trong ngày thứ nhất (hoặc ngày thứ hai) là:
+	\[
+	76:2=38~\mathrm{(m)}.
+	\]
+	}
+\end{bt}
+%%==========Bài 6
+\begin{bt}
+	An, Bình, Hòa được cô giáo cho một số nhãn vở. Nếu An cho Bình $6$ nhãn vở, Bình lại cho Hòa $4$ nhãn vở thì số nhãn vở của mỗi bạn đều bằng $12$ cái. Hỏi lúc đầu mỗi bạn có mấy nhãn vở?
+	\loigiai{
+	Số nhãn vở lúc đầu của Hoà là: 
+	\[
+	12-4=8~ \text{(nhãn vở)}.
+	\]
+	Bình cho $4$ nhãn vở lại được thêm $6$ nhãn vở, như vậy Bình được thêm so với lúc đầu là:
+	\[
+	6-4=2 ~\text{(nhãn vở)}.
+	\]
+	Số nhãn vở lúc đầu của Bình là:
+	\[
+	12-2=10 ~\text{(nhãn vở)}.
+	\]
+	Số nhãn vở lúc đầu của An là:
+	\[
+	12+6\SP=18 ~\text{(nhãn vở)}.
+	\]
+	\UP\dapso{\SP An: $18$ nhãn vở; \\ \UP Bình: $10$ nhãn vở; \\ \UP  Hòa: $8$ nhãn vở}
+	
+	}
+\end{bt}
+%%==========Bài 7
+\begin{bt}
+	Có $42$ bạn ở lớp $3\mathrm{A}$ xếp thành $3$ hàng nhưng không đều nhau. Bạn lớp trưởng chuyển $\dfrac{1}{3}$ số bạn ở hàng một sang hàng hai, rồi lại chuyển $6$ bạn từ hàng hai sang hàng ba, lúc này số bạn ở mỗi hàng đều bằng nhau. Hỏi lúc đầu mỗi hàng có bao nhiêu bạn?
+	\loigiai{
+	Số người ở mỗi hàng sau khi chuyển là 
+	\[
+	42:3=14~\text{(bạn)}.
+	\]
+	Số bạn lúc đầu ở hàng thứ ba là 
+	\[
+	14-6=8~ \text{(bạn)}.
+	\]
+	Nếu số bạn ở hàng $1$ gồm $3$ phần thi sau khi chuyến $\dfrac{1}{3}$ số  bạn ở hàng $1$ sang hăng $2$ thì ở hàng $1$ còn $2$ phần, như vậy $2$ phần là $14$ bạn. \\
+	Số bạn lúc đầu ở hàng $1$ là: 
+	\[
+	14:2 \times 3=21 ~\text{(bạn)}.
+	\]
+	Chuyển $\dfrac{1}{3}$ số  bạn ở hàng $1$ sang hàng $2$ rồi chuyển $6$ bạn ở hàng $2$ sang hàng $3$, như vậy so với lúc đầu, số bạn ở hàng $2$ được thêm:
+	\[
+	(21:3)-6=1~ \text{(bạn)}.
+	\]
+	Số bạn lúc đầu ở hàng $2$ là:
+	\[
+	14-1\SP=13 ~\text{(bạn)}.
+	\]
+	\UP\dapso{\SP Hàng $1$: $21$ bạn;\\ \UP Hàng $2$: $13$ bạn;\\ \UP Hàng $3$: $8$ bạn}
+	
+	}
+\end{bt}
+%%==========Bài 8
+\begin{bt}
+	Có ba hộp, mỗi hộp đựng một số bút chì. Bạn An lấy $6$ bút chì từ hộp thứ nhất chuyển sang hộp thứ hai, rồi lại lấy $4$ bút chì ở hộp thứ hai chuyển sang hộp thứ ba, cuối cùng lấy $2$ bút chì ở hộp thứ ba chuyển sang hộp thứ nhất. Bây giờ trong mỗi hộp có đúng một tá bút chì. Hỏi lúc đầu mỗi hộp có bao nhiêu bút chì?
+	\loigiai{
+	$1$ tá bút chì $=12$ bút chì.\\
+	Thêm $6$ bút chì rồi lại bớt đi $4$ bút chì, như vậy so với lúc đầu hộp thứ hai được thêm 
+	\[
+	6-4=2~ \text{(bút chì)}.
+	\]
+	Lúc đầu số bút chì trong hộp thứ hai là:
+	\[
+	12-2=10 ~\text{(bút chì)}.
+	\]
+	Thêm $4$ bút chì rồi lại bớt đi $2$ bút chì, như vậy so với lúc đầu hộp thứ ba được thêm 
+	\[
+	4-2=2 ~\text{(bút chì)}.
+	\]
+	Lúc đầu số bút chì trong hộp thứ ba là:
+	\[
+	12-2=10 ~\text{(bút chì)}.
+	\]
+	Bớt $6$ bút chì rồi lại được thêm $2$ bút chì, như vậy so với lúc đầu, hộp thứ nhất bị bớt đi.
+	\[
+	6-2=4~ \text{(bút chì)}.
+	\]
+	Lúc đầu số bút chì trong hộp thứ nhất là:
+	\[
+	12+4\SP=16 ~\text{(bút chì)}.
+	\]
+	\UP\dapso{\SP Hộp thứ nhất: $16$ bút chì;\\ \UP Hộp thứ hai: $10$ bút chì; \\ \UP Hộp thứ ba: $10$ bút chì}
+	}
+\end{bt}
+%%==========Bài 9
+\begin{bt}
+	\begin{listEX}[1]
+		\item Một chuồng thỏ có $5$ con thỏ. Hỏi số chân thỏ gấp mấy lần số tai thỏ? Số đuôi thỏ bằng một phần mấy số tai thỏ?
+		\item Trong bóng tối, bạn An đếm được $5$ đôi mắt mèo. Hỏi có mấy cái đuôi mèo? Số chân mèo nhiều hơn số tai mèo là bao nhiêu cái?
+	\end{listEX}
+	\loigiai{
+	\begin{enumerate}[a)]
+		\item Ở một con thỏ, số chân thỏ gấp $2$ lần số tai thỏ ($4:2=2$ lần) và số đuôi thỏ kém số tai thỏ $2$ lần ($2:1=2$ lần). \\
+		Với $5$ con thỏ thì số lần gấp kém ở trên không thay đổi.
+		\item Có $5$ đôi mắt mèo là có $5$ con mèo, tức là có $5$ đuôi mèo.\\
+		Số chân mèo là:
+		\[
+		4 \times 5=20 ~\text{(cái)}.
+		\]
+		Số tai mèo là:
+		\[
+		2\times 5=10~ \text{(cái)}.
+		\]
+		Vậy số chân mèo nhiều hơn số tai mèo là:
+		\[
+		20-10=10~ \text{(cái)}.
+		\]
+		\textbf{\textit{Cách khác:}}\\
+		$1$ con mèo có số chân hơn số tai là 
+		\[
+		4-2=2 ~\text{(cái)}.
+		\]
+		Vậy $5$ con mèo có số chân hơn số tai là 
+		\[
+		2 \times 5=10 ~\text{(cái)}.
+		\]
+	\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 10
+\begin{bt}
+	Có $12$ con chim đậu ở cành trên, số chim đậu ở cành dưới nhiều hơn cành trên là $4$ con. Bây giờ $5$ con ở cành trên đậu xuống cành dưới. Hỏi bây giờ số chim ở cành dưới so với số chim ở cành trên thì gấp mấy lần?
+	\loigiai{
+	Lúc đầu số chim đậu ở cành dưới là 
+	\[
+	12+4=16~\text{(con)}.
+	\]
+	Bây giờ số chim đậu cành trên là 
+	\[
+	12-5=7 ~\text{(con)}.
+	\]
+	Bây giờ số chim đậu ở cành dưới là 
+	\[
+	16+5=21~\text{(con)}.
+	\]
+	Vậy bây giờ số chim đậu cành dưới gấp số chim đậu ở cành trên một số lần là 
+	\[
+	21:7\SP=3 \text{(lần)}.
+	\]
+	\UP\dapso{$3$ lần}
+	}
+\end{bt}
+%%==========Bài 11
+\begin{bt}
+	Có $4$ đội công nhân. Biết rằng nếu gấp đôi số người ở đội Một thì được số người ở đội Ba, còn nếu giảm số người ở đội Bốn đi $2$ lần thì được số người ở đội Hai, tổng số người ở đội Một và đội Hai là $30$ người. Hỏi bốn đội công nhân có tất cả bao nhiêu người?
+	\loigiai{
+	Tổng số người ở đội $3$ và đội $4$ gấp $2$ lần tổng số người ở đội $1$ và đội $2$.\\ 
+	Như vậy tổng số người ở cả $4$ đội gấp $3$ lần tổng số người ở đội $1$ và đội $2$ và bằng 
+	\[
+	30 \times(2+1)=90 ~\text{(người)}
+	\]
+	Có thể hiểu: Đội $1$ có $a$ người, đội $2$ có $b$ người, thì đội $3$ có ($a\times 2$) người, đội $4$ có ($b\times 2$) người.\\ 
+	Ta có sơ đồ
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			
+			\def\a{4}
+			\def\b{2}
+			\def\c{3}
+			\def\e{6}
+			\def\t{7}
+			\def\tena{Đội $3$}
+			\def\tenb{Đội $1$}
+			\def\tenc{Đội $2$}
+			\def\tene{Đội $4$}
+			\def\hieu{$16$ m}
+			\def\tong{$30$ người}
+			%KÍ HIỆU ĐIỂM
+			\path
+			(0,3) coordinate (A1) node[left=1mm] {\tena:~}
+			(\a,3) coordinate (A2) 
+			(2,3) coordinate (A3) 
+			(1,3) node[above] {$a$}
+			(3,3) node[above] {$a$}
+			(1.5,1) node[above] {$b$}
+			(1.5,0) node[above] {$b$}
+			(4.5,0) node[above] {$b$}
+			
+			
+			(0,2) coordinate (B1) node[left=1mm] {\tenb:~}
+			(\b,2) coordinate (B2)
+			(\b-2,2) coordinate (B3)
+			(B1)--(B2) node[midway,above] {$a$}
+			(0,1) coordinate (C1) node[left=1mm] {\tenc:~}
+			(\c,1) coordinate (C2)
+			
+			
+			(0,0) coordinate (D1) node[left=1mm] {\tene:~}
+			(\e,0) coordinate (D2)
+			(\e-3,0) coordinate (D3)
+			
+			
+			(3,2) coordinate (T1) 
+			(3,1) coordinate (T2) 
+			;
+			
+			\draw[thick] (A1)--(A2) (B1)--(B2) (C1)--(C2) (D1)--(D2);
+			\foreach \x in {A1,A2,A3,B1,B2,C1,C2,D1,D2,D3}
+			\fill  (\x) circle (1.5pt);
+			
+			%KÍ HIỆU HIỆU
+			
+			
+			
+			
+			\draw[dashed] (A1) --++(0,-3)
+			(A3) --++(0,-1)
+			(C2) --++(0,-1)
+			
+			;
+			
+			%KÝ HIỆU TỔNG
+			\def\r{10} %dieu chinh do cao cua ngoac do
+			\draw [pen colour={mautuongphan},
+			decorate, 
+			decoration = {calligraphic brace,
+				raise=\r pt,
+				amplitude=5pt},thick] (T1) -- (T2)
+			node[pos=0.5,midway,right=\r+10pt,black]{\tong};
+		\end{tikzpicture}
+		
+	\end{center}
+	Tổng số người $4$ đội là 
+	\[
+	\begin{aligned}
+		a+b+(a \times 2)+(b \times 2)&=(a+b) \times 3\\
+		&=30 \times 3=90~(\text{người}).
+	\end{aligned}
+	\]
+	}
+\end{bt}
+%%==========Bài 12
+\begin{bt}
+	Túi thứ nhất đựng $18$ kg gạo, gấp $3$ lần túi thứ hai. Hỏi phải lấy ở túi thứ nhất bao nhiêu ki-lô-gam gạo đổ sang túi thứ hai để số gạo ở hai túi bằng nhau?
+	\loigiai{
+	Số gạo ở túi thứ hai là:
+	\[
+	18:3=6~\mathrm{(kg)}.
+	\]
+	Tổng số gạo ở hai túi là:
+	\[
+	18+6=24~\mathrm{(kg)}.
+	\]
+	Số gạo ở mỗi túi khi hai túi bằng nhau là:
+	\[
+	24:2=12~\mathrm{(kg)}.
+	\]
+	Số gạo lấy ở túi thứ nhất chuyển sang túi thứ hai là: 
+	\[
+	18-12\SP=6~\mathrm{(kg)}.
+	\]
+	\UP\dapso{$6$ kg}\\
+	Có thể nhận xét: (theo sơ đồ)
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			
+			\def\a{6}
+			\def\b{2}
+			\def\t{7}
+			\def\tena{Túi $1$}
+			\def\tenb{Túi $2$}
+			
+			\def\hieu{$18$ kg}
+			\def\tong{$150$ m}
+			
+			%KÍ HIỆU ĐIỂM
+			\path
+			(0,1) coordinate (A1) node[left=1mm] {\tena:~}
+			(\a,1) coordinate (A2)
+			($(A1)!1/3!(A2)$) coordinate (A3)
+			($(A1)!2/3!(A2)$) coordinate (A4)
+			($(A2)!.5!(A4)$) coordinate (A5)
+			
+			(0,0) coordinate (B1) node[left=1mm] {\tenb:~}
+			(\b,0) coordinate (B2)
+			(\b+2,0) coordinate (B3)
+			($(B2)!.5!(B3)$) coordinate (B4)
+			
+			(\t,1) coordinate (T1) 
+			(\t,0) coordinate (T2) 
+			;
+			
+			\draw[thick] (A1)--(A2) (B1)--(B2);
+			\foreach \x in {A1,A2,A3,A4,B1,B2,B3}
+			\fill  (\x) circle (1.5pt);
+			
+			%KÍ HIỆU HIỆU
+			\draw (A1) to[bend right = -20] node[midway,above] {\hieu} (A2);
+			\draw[smooth,-stealth] (A5) .. controls ++(-90:1) and ++(90:1) .. (B4);
+			
+			
+			\draw[dashed] 
+			(B2) --(B3)
+			(A1)--++(0,-1)
+			(A3)--++(0,-1)
+			(A4)--++(0,-1)
+			;
+		\end{tikzpicture}
+	\end{center}
+	Nếu số gạo ở túi $1$ là $3$ phần thì số gạo ở túi $2$ là $1$ phần, vậy phải chuyển $1$ phần gạo ở túi $1$ sang túi $2$ thì số gạo ở hai túi bằng nhau
+	Số gạo của $1$ phần là: \[18:3\SP=6~\mathrm{(kg)}.\]
+	\UP\dapso{$6$ kg}
+	}
+\end{bt}
+%%==========Bài 13
+\begin{bt}
+	Thùng thứ nhất có $6$ $\ell$ dầu, thùng thứ hai có $14$ $\ell$ dầu. Hỏi phải cùng rót thêm vào mỗi thùng một số lít dầu là bao nhiêu để số dầu của thùng thứ hai gấp đôi số dầu ở thùng thứ nhất?
+	\loigiai{
+	Nếu cùng rót thêm một số dầu vào hai thùng thì hiệu số dầu của hai thùng không đổi và bằng 
+	\[
+	14-6=8~\text{(lít)}.
+	\]
+	Biểu thị số dầu lúc sau ở thùng $1$ là $1$ phần ta có sơ đồ:
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			
+			\def\a{6}
+			\def\b{3}
+			\def\t{7}
+			\def\tena{Thùng $1$}
+			\def\tenb{Thùng $2$}
+			
+			\def\hieu{$8$ lít}
+			\def\tong{$150$ m}
+			
+			%KÍ HIỆU ĐIỂM
+			\path
+			(0,1) coordinate (A1) node[left=1mm] {\tena:~}
+			(\a,1) coordinate (A2)
+			($(A1)!.5!(A2)$) coordinate (A3)
+			
+			(0,0) coordinate (B1) node[left=1mm] {\tenb:~}
+			(\b,0) coordinate (B2)
+			
+			(\t,1) coordinate (T1) 
+			(\t,0) coordinate (T2) 
+			;
+			
+			\draw[thick] (A1)--(A2) (B1)--(B2);
+			\foreach \x in {A1,A2,A3,B1,B2}
+			\fill  (\x) circle (1.5pt);
+			
+			%KÍ HIỆU HIỆU
+			\draw[dashed] (A2) to[bend right = 20] node[midway,above] {\hieu} (A3);
+			
+			
+			\draw[dashed] 
+			(A1)--++(0,-1)
+			(A3)--++(0,-1)
+			;
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	Số dầu lúc sau ở thùng $2$ là:
+	\[
+	8 \times 2=16~\text{(lít)}.
+	\]
+	Số dầu rót thêm là:
+	\[
+	16-14\SP=2~\text{(lít)}.
+	\]
+	\UP\dapso{$2$ lít}\\
+	\textbf{\textit{Cách khác:}} Có thể thử từng trường hợp:
+	\begin{enumerate}[$\bullet$]
+		\item Nếu cùng rót thêm $1$ lít thì thùng $2$ có
+		\[
+		14+1=15~\text{(lít)}.
+		\]
+		Thùng $1$ có
+		\[
+		6+1=7~\text{(lít)}.
+		\]
+		Không được vì $15$ không chia hết cho $7$
+		\item Nếu cùng rót thêm $2$ lít thì thùng $2$ có
+		\[
+		14+2=16~\text{(lít)}.
+		\]
+		Thùng $1$ có: 
+		\[6+2=8~\mathrm{(l)}.\]
+		Số dầu ở thùng $2$ gấp đôi số dầu ở thùng $1$ ($16:8=2$ lần). Được. Vậy phải rót thêm $2$ lít.
+	\end{enumerate}
+	
+	}
+\end{bt}
+%%==========Bài 14
+\begin{bt}
+	Biết trong thúng có số quýt nhiều hơn cam là $8$ quả. Mẹ đã lấy ra $2$ quả quýt và $2$ quả cam cho hai anh em. Như vậy còn lại ở trong thúng số quýt gấp đôi số cam. Hỏi lúc đầu trong thùng có bao nhiêu quả cam, bao nhiêu quả quýt?
+	\loigiai{
+	Lấy ra cùng số cam và quýt $(2$ quả) nên số quýt còn lại trong thúng vẫn nhiều hơn số cam là $8$ quả.\\
+	Biểu thị số cam còn lại là $1$ phần, số quýt còn lại là $2$ phần, ta có sơ đồ (số cam, quýt còn lại):
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			
+			\def\a{6}
+			\def\b{3}
+			\def\t{7}
+			\def\tena{Quýt}
+			\def\tenb{Cam}
+			
+			\def\hieu{$8$ quả}
+			\def\tong{$150$ m}
+			
+			%KÍ HIỆU ĐIỂM
+			\path
+			(0,1) coordinate (A1) node[left=1mm] {\tena:~}
+			(\a,1) coordinate (A2)
+			($(A1)!.5!(A2)$) coordinate (A3)
+			
+			(0,0) coordinate (B1) node[left=1mm] {\tenb:~}
+			(\b,0) coordinate (B2)
+			
+			(\t,1) coordinate (T1) 
+			(\t,0) coordinate (T2) 
+			;
+			
+			\draw[thick] (A1)--(A2) (B1)--(B2);
+			\foreach \x in {A1,A2,A3,B1,B2}
+			\fill  (\x) circle (1.5pt);
+			
+			%KÍ HIỆU HIỆU
+			\draw[dashed] (A2) to[bend right = 20] node[midway,above] {\hieu} (A3);
+			
+			
+			\draw[dashed] 
+			(A1)--++(0,-1)
+			(A3)--++(0,-1)
+			;
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	Số cam còn lại có $8$ quả.\\
+	Số cam lúc đầu là:
+	\[
+	8+2=10 ~\text{(quả)}.
+	\]
+	Số quýt lúc đầu là:
+	\[
+	10+8\SP=18~ \text{(quả)}.
+	\]
+	\UP\dapso{Cam: $10$ quả; Quýt: $18$ quả}
+	}
+\end{bt}
+%%==========Bài 15
+\begin{bt}
+	Tấm vải xanh dài gấp $3$ lần tấm vải đỏ. Cửa hàng đã bán được $7$ m vải đỏ và $37$ m vải xanh, như vây số mét vải còn lại ở hai tấm bằng nhau. Hỏi lúc chưa bán, mỗi tấm vải dài bao nhiêu mét?
+	\loigiai{
+	Do số mét vải còn lại sau khi bán ở hai tấm bằng nhau nên số mét vải xanh nhiều hơn số mét vải đỏ là 
+	\[
+	37-7=30~\mathrm{(m)}
+	\]
+	Biểu thị số vải đỏ lúc đầu là $1$ phần, ta có sơ đồ:
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			
+			\def\a{9}
+			\def\b{3}
+			\def\t{7}
+			\def\tena{Xanh}
+			\def\tenb{Đỏ}
+			
+			\def\hieu{$30$ m}
+			\def\tong{$150$ m}
+			
+			%KÍ HIỆU ĐIỂM
+			\path
+			(0,1) coordinate (A1) node[left=1mm] {\tena:~}
+			(\a,1) coordinate (A2)
+			($(A1)!1/3!(A2)$) coordinate (A3)
+			($(A1)!2/3!(A2)$) coordinate (A4)
+			(0,0) coordinate (B1) node[left=1mm] {\tenb:~}
+			(\b,0) coordinate (B2)
+			
+			(\t,1) coordinate (T1) 
+			(\t,0) coordinate (T2) 
+			;
+			
+			\draw[thick] (A1)--(A2) (B1)--(B2);
+			\foreach \x in {A1,A2,A3,A4,B1,B2}
+			\fill  (\x) circle (1.5pt);
+			
+			%KÍ HIỆU HIỆU
+			\draw[dashed] (A2) to[bend right = 20] node[midway,above] {\hieu} (A3);
+			
+			
+			\draw[dashed] 
+			(A1)--++(0,-1)
+			(A3)--++(0,-1)
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	Lúc đầu số mét vải đỏ là:
+	\[
+	30: (3-1)=15~\mathrm{(m)}.
+	\]
+	Lúc đầu số mét vải xanh là: 
+	\[
+	15 \times 3=45~\mathrm{(m)}.
+	\]
+	\dapso{Đỏ: $15$ m; Xanh: $45$ m}
+	
+	}
+\end{bt}
+
+
+
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}

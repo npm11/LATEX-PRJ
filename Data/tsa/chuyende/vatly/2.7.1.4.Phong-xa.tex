@@ -1,0 +1,262 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{PHÓNG XẠ}
+	{2.7.1.4}
+	{\namhoc}
+\end{name}
+\subsubsection{Định nghĩa}
+\begin{itemize}
+	\item \textit{Phóng xạ} là hiện tượng một hạt nhân không bền vững (\textit{hạt nhân mẹ}) tự phát biến đổi thành một hạt nhân khác (\textit{hạt nhân con}) đồng thời phát ra tia phóng xạ. 
+	\item Phóng xạ là quá trình xảy ra một cách \textit{ngẫu nhiên}. Với một hạt nhân phóng xạ cho trước, thời điểm phân rã của nó là không xác định. 
+\end{itemize}
+\subsubsection{Các dạng phóng xạ}
+\begin{listEX}[1]
+	\item Phóng xạ alpha
+	\begin{itemize}
+		\item Tia phóng xạ $\alpha$ là hạt nhân $^{4}_{2}\text{He}$ phóng ra từ hạt nhân mẹ.
+		\item Có tốc độ khoảng $2\cdot 10^7$ m/s.
+		\item Ion hóa mạnh môi trường vật chất, do đó nó chỉ đi được khoảng vài cm trong không khí và dễ dàng bị chặn lại bởi tờ giấy dày $1$ mm.
+		\item Phương trình phóng xạ alpha
+		\[
+		^{A}_{Z}\text{X} \to ^{A-4}_{Z-2}\text{Y} + ^{4}_{2}\text{He}
+		\]
+	\end{itemize}
+	\item Phóng xạ beta
+	\begin{itemize}
+		\item Phóng xạ beta gồm hai loại
+		\begin{itemize}
+			\item \textit{Phóng xạ beta dương ($\beta^+$)}: phát ra positron ($^{0}_{+1}\text{e}$).
+			\item \textit{Phóng xạ beta âm ($\beta^-$)}: phát ra electron ($^{0}_{-1}\text{e}$).
+		\end{itemize}
+		\item \textit{Đặc điểm:}
+		\begin{itemize}
+			\item Tốc độ của tia beta xấp xỉ tốc độ ánh sáng trong chân không.
+			\item Ion hóa môi trường vật chất ở mức trung bình, có thể xuyên qua tờ giấy khoảng $1$ mm nhưng bị chặn bởi tấm nhôm dày khoảng $1$ mm.
+			\item Phương trình phóng xạ beta:
+			\begin{itemize}
+				\item \textit{Phóng xạ beta âm ($\beta^-$)}:
+				\[
+				^{A}_{Z}\text{X} \to ^{A}_{Z+1}\text{Y} + ^{0}_{-1}\text{e} + \bar{\nu}
+				\]
+				\item \textit{Phóng xạ beta dương ($\beta^+$)}:
+				\[
+				^{A}_{Z}\text{X} \to ^{A}_{Z-1}\text{Y} + ^{0}_{+1}\text{e} + \nu
+				\]
+			\end{itemize}
+		\end{itemize}
+	\end{itemize}
+	\item Phóng xạ gamma
+	\begin{itemize}
+		\item Một số hạt nhân con sau quá trình phóng xạ $\alpha$ hay $\beta$ được tạo ra trong trạng thái kích thích $^{A}_{Z}\text{X}^*$. Khi đó, xảy ra tiếp quá trình hạt nhân đó chuyển từ trạng thái kích thích về trạng thái có mức năng lượng thấp hơn $^{A}_{Z}\text{X}$ và phát ra bức xạ điện từ $\gamma$ (tia gamma).
+		\item \textit{Đặc điểm:}
+		\begin{itemize}
+			\item Tia gamma có bản chất là bức xạ điện từ không mang điện, có bước sóng rất ngắn cỡ nhỏ hơn $10^{-11}$\,m. 
+			\item Các tia $\gamma$ có năng lượng cao, dễ dàng xuyên qua các vật liệu thông thường.
+		\end{itemize}
+		\item \textit{Phương trình của phân rã phóng xạ gamma có dạng:}
+		\[
+		^{A}_{Z}\text{X}^* \to ^{A}_{Z}\text{X} + \gamma
+		\]
+		\item Sự lệch của các tia phóng xạ trong điện trường và từ trường\\
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				
+				\draw[red,thick,-stealth] (0,0) --++(0:5) node[right] {$\gamma$};
+				
+				\draw[green,thick,-stealth] (0,0) to[out = 0, in = -130] ++(5,2) node[below right] {$\beta^-$};
+				\draw[blue,thick,-stealth] (0,0) to[out = 0, in = 130] ++(5,-2) node[above right] {$\beta^+$};
+				\draw[brown,thick,-stealth] (0,0) .. controls ++(0:3) and ++(130:.5) ..  (5,-1) node[right] {$\alpha$};
+				\fill[gray!30] (-0.5,2) rectangle +(6,.5);
+				\fill[gray!30] (-0.5,-2) rectangle +(6,-.5);
+				\foreach \x in {0,1,2,3,4,5}
+				{
+					\path (\x,2.25) node {$+$};
+					\path (\x,-2.25) node {$-$};
+					\draw[thin,-stealth, dashed] (\x,2)--(\x,-2);
+				}
+				\path (0,0) node[left] {$\overrightarrow{E}$};
+				\path ($(current bounding box.south)+(0,-.5)$) node {Điện trường};
+				
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\foreach \x in {0,1,...,5}
+				\foreach \y in {-2,-1,...,2}
+				{
+					\path (\x,\y) node[text = cyan,opacity=.5] {\huge$\odot$};
+				}
+				\draw[red,thick,-stealth] (0,0) --++(0:5.5) node[right] {$\gamma$};
+				\draw[green,thick,-stealth] (0,0) to[out = 0, in = -130] ++(5.5,2) node[below right] {$\beta^-$};
+				\draw[blue,thick,-stealth] (0,0) to[out = 0, in = 130] ++(5.5,-2) node[above right] {$\beta^+$};
+				\draw[brown,thick,-stealth] (0,0) .. controls ++(0:3) and ++(130:.5) ..  (5.5,-1) node[right] {$\alpha$};
+				\path (0,0) node[left=5mm] {$\overrightarrow{B}$};
+				\path ($(current bounding box.south)+(0,-.5)$) node {Từ trường};
+			\end{tikzpicture}
+		\end{center}
+		\item Khả năng đâm xuyên của các tia phóng xạ
+		\begin{center}
+			\includegraphics[width=12cm]{image/tsa/3.1.7.4.01.pdf}
+		\end{center}
+	\end{itemize}
+\end{listEX}
+\subsubsection{Định luật phóng xạ. Độ phóng xạ}
+\begin{listEX}[1]
+	\item Định luật phóng xạ
+	\begin{itemize}
+		\item Chu kì bán rã $T$ là khoảng thời gian mà một nửa số hạt nhân hiện có sẽ bị phân rã, biến đổi thành hạt nhân khác
+		\item Số hạt nhân (số nguyên tử) $N_t$ chưa phân rã (còn lại) sau khoảng thời gian $t$ là
+		\[
+		N_t = N_0 2^{-\dfrac{t}{T}} = N_0 \mathrm{e}^{-\lambda t}
+		\]
+		Trong đó, $N_0$ là số hạt nhân ban đầu ($t = 0$). Số hạt nhân chất phóng xạ còn lại giảm theo thời gian theo định luật hàm số mũ.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{0}     \def\xmax{4.5}
+				\def\ymin{0}       \def\ymax{4.5}
+				\def\f(#1){4*2^(-(#1))}
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[below]{$O$}--(\xmax,0) node[below]{$x$};
+				\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+				%Vẽ hàm số
+				\begin{scope}
+					\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+					\draw[smooth, thick, mauchuong] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+				\end{scope}
+				%Vẽ các điểm gióng
+				\foreach \x in {}{
+					\pgfmathsetmacro\fx{\f(\x)}
+					\draw[dashed,thin] (\x,0) |- (0,{\fx});
+				}
+				%Vẽ các điểm trên trục Ox
+				\foreach \x/\g/\l in {1/-90/T,2/-90/2T,3/-90/3T,4/-90/4T}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (\g:3mm) node {$\l$};
+				%Vẽ các điểm trên trục Oy
+				\foreach \y/\g/\l in {.5/210/\dfrac{N_0}{8},1/150/\dfrac{N_0}{4},2/180/\dfrac{N_0}{2},4/180/N_0}
+				\draw[thin] (2pt,\y)--(-2pt,\y) + (\g:3mm) node {$\l$};
+				\fill[red] (0,4) circle (1.5pt)
+				(1,2) circle (1.5pt)
+				(2,1) circle (1.5pt)
+				(3,.5) circle (1.5pt)
+				;
+				\draw[dashed,thin] 
+				(0,2)-|(1,0)
+				(0,1)-|(2,0)
+				(0,.5)-|(3,0)
+				;
+				
+			\end{tikzpicture}
+		\end{center}
+		\item Số hạt nhân bị phân rã là
+		\[
+		\Delta N = N_0 - N_t = N_0 \left(1 - 2^{-\dfrac{t}{T}}\right) = N_0 \left(1 - \mathrm{e}^{-\lambda t}\right) = N_t \left(2^{\dfrac{t}{T}} - 1\right) = N_t \left(\mathrm{e}^{\lambda t} - 1\right)
+		\]
+		\item Liên hệ giữa khối lượng hạt nhân $(m)$ và số hạt nhân $(N)$ là
+		\[
+		N = \dfrac{m}{A} N_A \Leftrightarrow m = \dfrac{N\cdot A}{N_A}
+		\]
+		\item Khối lượng hạt nhân còn lại
+		\[
+		m = m_0 2^{-\dfrac{t}{T}} = m_0 \mathrm{e}^{-\lambda t}
+		\]
+		\item Khối lượng hạt nhân đã phân rã
+		\[
+		\Delta m = m_0 - m = m_0 \left(1 - 2^{-\dfrac{t}{T}}\right) = m_0 \left(1 - \mathrm{e}^{-\lambda t}\right)
+		\]
+	\end{itemize}
+	\begin{center}
+		\renewcommand{\arraystretch}{2}
+		\begin{longtable}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{1.8cm}|>{\centering\arraybackslash}m{1.8cm}|>{\centering\arraybackslash}m{1.8cm}|>{\centering\arraybackslash}m{1.8cm}|>{\centering\arraybackslash}m{1.8cm}|}
+			\hline Thời gian $t$&$1T$&$2T$&$3T$&$4T$&$5T$\\
+			\hline Số hạt còn lại&$\dfrac{N_0}{2}$&$\dfrac{N_0}{4}$&$\dfrac{N_0}{8}$&$\dfrac{N_0}{16}$&$\dfrac{N_0}{32}$\\
+			\hline Số hạt đã phân rã &$\dfrac{N_0}{2}$&$\dfrac{3N_0}{4}$&$\dfrac{7N_0}{8}$&$\dfrac{15N_0}{16}$&$\dfrac{31N_0}{32}$\\
+			\hline Tỉ lệ \% đã phân rã &$50\%$&$75\%$&$87{,}5\%$&$93{,}75\%$&$96{,}875\%$\\
+			\hline
+			\renewcommand{\arraystretch}{1}\begin{tabular}{c}
+				\color{black}Tỉ lệ đã phân\\
+				\color{black} rã và còn lại 
+			\end{tabular}&$1$&$3$&$7$&$15$&$31$\\
+			\hline 
+		\end{longtable}
+	\end{center}
+	\item Độ phóng xạ
+	\begin{itemize}
+		\item Đặc trưng cho tính phóng xạ mạnh hay yếu của một lượng chất phóng xạ, kí hiệu là $H$, có giá bằng số hạt nhân phân rã trong một giây. 
+		\item Đơn vị độ phóng xạ là becquerel (được lấy theo tên nhà bác học Becquerel), kí hiệu là Bq.
+		\[
+		1\,\text{Bq} = 1 \text{ phân rã}/1 \text{ giây}
+		\]
+		\item Hằng số phóng xạ $\lambda$ được xác định bởi công thức
+		\[
+		\lambda = \dfrac{\ln 2}{T}
+		\]
+		đặc trưng cho chất phóng xạ đang xét. 
+		\item Đơn vị của $\lambda$ là s$^{-1}$.
+		\item Độ phóng xạ sau khoảng thời gian $t$ là
+		\[
+		H_t = \lambda N_t =H_0 2^{-\tfrac{t}{T}}= H_0 \mathrm{e}^{-\lambda t}
+		\]
+		Trong đó $H_0$ là độ phóng xạ tại thời điểm ban đầu $t = 0$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi tính độ phóng xạ thì chu ký bán rã $T$ phải đổi về đơn vị (s);
+			\item Đơn vị độ phóng xạ có thể là Ci và $1$ Ci $=$ $3{,}7\cdot 10^{10}$ Bq
+		\end{itemize}
+	\end{luuy}
+\end{listEX}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, anchor = south west, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (1) at (0,0) {$X_0$};
+		
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, anchor = south west, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (2) at (3,0) {$X$};
+		
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, anchor = south west, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (3) at (6,0) {$\Delta X$};
+		
+		\path
+		(2.5,.5) node {$-$}
+		(5.5,.5) node {$=$}
+		;
+		\draw[-stealth] (1.90) to[bend left = 60] node[above,midway] {$\times \left(1-2^{-{\tfrac{t}{T}}}\right)$} (3.90);
+		
+		\draw[-stealth] (1.90) to[bend left = 30] node[above,midway] {$\times 2^{-{\tfrac{t}{T}}}$} (2.90);
+		
+		\draw[-stealth] (1.-90) to[bend left =- 30] node[below,midway] {$\times\mathrm{e}^{-\lambda t}$} (2.-90);
+		
+		\draw[-stealth] (1.-90) to[bend left =- 60] node[below,midway] {$\times\left(1-\mathrm{e}^{-\lambda t}\right)$} (3.-90);
+		\path ($(current bounding box.south)+(0,-.5)$) node {$X$ là $m$; $N$, $n$, $H$};
+		
+	\end{tikzpicture}
+	
+\end{center}
+
+\subsubsection{Ảnh hưởng của tia phóng xạ, biển cảnh báo phóng xạ}
+\begin{listEX}[1]
+	\item Ảnh hưởng của tia phóng xạ
+	\begin{itemize}
+		\item Các tia phóng xạ có thể gây tác động mạnh tới tế bào của con người cũng như sinh vật. 
+		\item Vì vậy khi bị phơi nhiễm tia phóng xạ với liều lượng lớn trong một khoảng thời gian dài, có thể ảnh hưởng nghiêm trọng tới sức khỏe cũng như di truyền.
+	\end{itemize}
+	\item Biển cảnh báo phóng xạ
+	\begin{itemize}
+		\item Mục đích cảnh báo mọi người không nên tiếp cận hoặc làm hỏng thiết bị hoặc vật chứa thiết bị phóng xạ, vì điều này rất nguy hiểm.
+	\end{itemize}
+	\begin{center}
+		\includegraphics[width=5.8cm]{image/tsa/3.1.7.4.02.pdf}\hspace*{1 cm}
+		\includegraphics[width=6cm]{image/tsa/3.1.7.4.03.pdf}
+	\end{center}
+	\item Nguyên tắc an toàn phóng xạ
+	\begin{center}
+		\includegraphics[width=12cm]{image/tsa/3.1.7.4.04.pdf}
+	\end{center}
+	\begin{itemize}
+		\item Cần giảm thiểu thời gian phơi nhiễm phóng xạ.
+		\item Giữ khoảng cách đủ xa đối với nguồn phóng xạ. Nếu tăng gấp đôi khoảng cách từ chúng ta đến nguồn phóng xạ thì liều hấp thụ phóng xạ giảm đi $4$ lần.
+		\item Cần sử dụng các tấm chắn nguồn phóng xạ đủ tốt. Tấm chắn càng dày và có khối lượng riêng càng lớn sẽ càng cản trở mạnh tia phóng xạ.
+	\end{itemize}
+\end{listEX}
+
+	
+	
+	
+	
+	

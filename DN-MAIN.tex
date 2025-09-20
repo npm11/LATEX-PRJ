@@ -1,0 +1,379 @@
+\documentclass[12pt,a4paper,openany,twoside]{book}
+\usepackage[utf8]{vietnam}
+\usepackage{xcolor}
+\usepackage{diagbox}
+\usepackage[shortlabels]{enumitem}
+\usepackage[a4paper,left=2cm, right=1.35cm, top=1.75cm, bottom=1.75cm]{geometry}
+\usepackage{setspace}
+\usepackage{miama}
+\usepackage{fontawesome}
+\setstretch{1.1}
+\def\trentrai{Hệ thống học và luyện thi CodeMath}
+\def\trentrai{\Large \fmmfamily Học cùng Châu Nhi}
+\def\trenphai{\faGlobe~ thidanhgia.vn}
+\def\trenphai{\Large \fmmfamily Trần Thiên Đức - HUST}
+\def\trenphai{\Large \fmmfamily Hoàng Đức Nam - Trần Thiên Đức}
+%\def\trentrai{\Large \fmmfamily Thầy Đức HUST - CLB MST}
+%\def\trentrai{Thầy Nam - CLB MST}
+%\def\trenphai{0902468000}
+%\def\trenphai{0988624083}
+\def\chantrang{\includegraphics[width=3cm]{image/Logo_DGNL.pdf}}
+%\def\chantrang{\faGlobe~\fmmfamily\Huge mst.edu.vn - \Large B5 Lô 19 Khu Đô Thị Định Công, Hoàng Mai, Hà Nội}
+\def\chantrang{\faMobilePhone~\fmmfamily\Large 0902468000}
+\def\chantrang{\faMobilePhone~\fmmfamily\Large 0975912207}
+
+\def\logo{mst_b.pdf}
+%\def\logo{cm-facon.png}
+\def\namhoc{$2024-2025$}
+\everymath{\color{magenta}}
+%\everydisplay{\color{magenta}}
+
+%
+%
+%\def\logo{cm.pdf}
+%\def\namhoc{$2024-2025$}
+
+
+%\def\trentrai{Thầy Đức HUST - CLB MST}
+%\def\trenphai{0902468000}
+%\def\logo{mst.pdf}
+
+
+
+\setlength{\parskip}{6pt}
+\input{Khaibao/Zalo}
+\input{Khaibao/KhaibaoToan}
+\input{Khaibao/Khaibao}
+\input{Khaibao/HeaderAndFooter}
+\input{Khaibao/MucLuc}
+\input{Khaibao/CacHop}
+\input{Khaibao/CacHopThem}%Thêm các môi trường từ dự án ngoài
+\input{Khaibao/PackageThem}%Thêm các gói bổ sung
+
+
+\input{Khaibao/background}
+\input{Khaibao/nhanxet}
+\input{Khaibao/phuongphapchung}
+\input{Khaibao/khungdang}
+
+\input{Khaibao/tikz-collection}
+
+\usepackage{ex_test}
+\newcommand{\smartspacing}{\ifnum\prevgraf>0 \vspace*{0pt} \else \vspace*{-12pt} \fi}
+\renewcommand{\[}{\begin{equation*}\color{magenta}}%really really not recommended
+	%	%%	\renewcommand{\]}{\end{equation*}}
+\renewcommand{\]}{\end{equation*}\smartspacing}
+
+\def\footerinfo{LaTeX Theme and Related Topics}
+\setlist[enumerate,1]{label*=\circlenum{\arabic*},itemsep=-1pt,topsep=0pt}
+\setlist[enumerate,2]{itemsep=0pt,topsep=0pt,label=\circlenumH{\alph*},wide=0cm,leftmargin=!}
+\setlist[enumerate,3]{itemsep=0pt,topsep=0pt,label=\protect{\textcolor{teal}{\roman*)}},wide=1cm,leftmargin=1cm}
+\setlist[itemize,1]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\rhombusdot}}
+\setlist[itemize,2]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\starletdot},wide=0.35cm,
+leftmargin=0.35cm}
+\setlist[itemize,3]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\faAngellist},wide=0.5cm,leftmargin=.5cm}
+
+\input{Khaibao/PhanTracNghiem}
+
+\usepackage{tkz-euclide,tkz-tab}
+\usetikzlibrary{angles,intersections,shapes.geometric,arrows,decorations.markings,arrows.meta,patterns.meta}
+\usetikzlibrary{shadows.blur,patterns,quotes}
+\raggedbottom
+\tikzset{>=stealth,line join=round,line cap=butt}
+\newcommand{\khungct}[1]{\tcboxmath[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\newcommand{\khung}[1]{\tcbox[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\usetikzlibrary{bending,matrix}%Mũi tên chỗ vòng cung
+\tikzset{line cap=round,line join=round,>=stealth}
+\def\chongbang{\rule[-14pt]{0pt}{33pt}}
+\usepackage{tasks}
+\usepackage{bm}
+\usepackage{paracol}
+\usepackage{casio580x}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{3}
+%\tableofcontents %bậc và tắt mục lục
+%\hienthiloigiai%bậc lời giải
+\newpage
+%\chapter{abc}
+%	\input{Data/Bai1Chuong1}
+%	\input{Data/Bai2Chuong1}
+%	\input{Data/Bai3Chuong1}
+
+%\input{Data/vatli12/dethi/gk1/GK1-LTV-01}
+
+
+
+\def\chuyende{ĐẠI SỐ}
+%\setcounter{section}{0}\input{Data/tsa/chuyende/1-1-1-1-Bieu-thuc-dai-so-LT}
+%\setcounter{section}{1}\input{Data/tsa/chuyende/1-1-1-2-Da-thuc-mot-bien-va-nhieu-bien-LT}
+%\setcounter{section}{2}\input{Data/tsa/chuyende/1-1-1-3-Hang-dang-thuc-LT}
+%\setcounter{section}{3}\input{Data/tsa/chuyende/1-1-1-4-Phan-thuc-dai-so-LT}
+
+
+%\setcounter{section}{4}\input{Data/tsa/chuyende/1-1-2-1-Can-bac-n-cua-so-thuc-LT}
+%\setcounter{section}{5}\input{Data/tsa/chuyende/1-1-2-2-Can-bac-n-cua-bieu-thuc-dai-so-LT}
+
+
+%%%%%% HÀM SỐ VÀ ĐỒ THỊ
+
+%\setcounter{section}{6}\input{Data/tsa/chuyende/1-1-3-1-Dai-cuong-ve-ham-so-va-do-thi-LT}
+%\setcounter{section}{7}\input{Data/tsa/chuyende/1-1-3-2-Ham-so-va-do-thi-bac-nhat-LT}
+%\setcounter{section}{8}\input{Data/tsa/chuyende/1-1-3-3-Ham-so-va-do-thi-bac-hai-LT}
+
+
+
+
+
+%\setcounter{section}{9}\input{Data/tsa/chuyende/1-1-4-1-Phuong-trinh-bac-nhat-mot-an-hai-an-LT}
+%\setcounter{section}{10}\input{Data/tsa/chuyende/1-1-4-2-He-phuong-trinh-bac-nhat-hai-an-ba-an-LT}
+
+%\setcounter{section}{11}\input{Data/tsa/chuyende/1-1-4-3-Phuong-trinh-bac-hai-mot-an-dinh-ly-viet-LT}
+
+
+
+
+%
+%\setcounter{section}{12}\input{Data/tsa/chuyende/1-1-5-1-Bat-dang-thuc-LT}
+%\setcounter{section}{13}\input{Data/tsa/chuyende/1-1-5-2-Bat-phuong-trinh-bac-nhat-mot-an-LT}
+%\setcounter{section}{14}\input{Data/tsa/chuyende/1-1-5-3-Dau-cua-tam-thuc-bac-hai-bat-phuong-trinh-bac-hai-mot-an-LT}
+%\setcounter{section}{15}\input{Data/tsa/chuyende/1-1-5-4-Bat-phuong-trinh-va-he-bat-phuong-trinh-bac-nhat-hai-an-LT}
+%
+
+
+%\setcounter{section}{16}\input{Data/tsa/chuyende/1-1-6-1-Menh-de-LT}
+%\setcounter{section}{17}\input{Data/tsa/chuyende/1-1-6-2-Tap-hop-LT}
+%
+%
+%\setcounter{section}{18}\input{Data/tsa/chuyende/1-1-7-1-Cac-quy-tac-dem-va-ung-dung-trong-thuc-tien-LT}
+%
+%\setcounter{section}{19}\input{Data/tsa/chuyende/1-1-7-2-Nhi-thuc-Newton-LT}
+%
+%\setcounter{section}{20}\input{Data/tsa/chuyende/1-1-8-1-Ham-so-luong-giac-LT}
+%\setcounter{section}{21}\input{Data/tsa/chuyende/1-1-8-2-Cong-thuc-luong-giac-LT}
+%\setcounter{section}{22}\input{Data/tsa/chuyende/1-1-8-3-Phuong-trinh-luong-giac-LT}
+
+
+
+%%%%CHUYÊN ĐỀ: DÃY SỐ - CẤP SỐ CỘNG - CẤP SỐ NHÂN
+
+%\setcounter{section}{23}\input{Data/tsa/chuyende/1-1-9-1-Dai-cuong-ve-day-so-LT}
+
+%\setcounter{section}{24}\input{Data/tsa/chuyende/1-1-9-2-Cap-so-cong-LT}
+
+%\setcounter{section}{25}\input{Data/tsa/chuyende/1-1-9-3-Cap-so-nhan-LT}
+
+%Tính chia hết trong tập số tự nhiên. Ước chung và bội chung
+\def\chuyende{SỐ HỌC}
+
+%\setcounter{section}{28}\input{Data/tsa/chuyende/1-2-1-1-So-tu-nhien-va-tap-hop-so-tu-nhien-LT}
+%\setcounter{section}{27}\input{Data/tsa/chuyende/1-2-1-2-Tinh-chia-het-trong-tap-hop-so-tu-nhien-uoc-chung-va-boi-chung-LT}
+%\setcounter{section}{28}\input{Data/tsa/chuyende/1-2-1-3-So-nguyen-to-LT}
+
+
+%\setcounter{section}{29}\input{Data/tsa/chuyende/1-2-2-1-So-nguyen-va-tap-hop-so-nguyen-LT}
+%\setcounter{section}{30}\input{Data/tsa/chuyende/1-2-2-2-Phep-chia-het-phep-chia-co-du-trong-tap-hop-so-nguyen-boi-va-uoc-LT}
+
+
+
+
+%\setcounter{section}{31}\input{Data/tsa/chuyende/1-2-3-1-Phan-so-LT}
+%\setcounter{section}{32}\input{Data/tsa/chuyende/1-2-3-2-So-thap-phan-LT}
+%\setcounter{section}{33}\input{Data/tsa/chuyende/1-2-3-3-So-huu-ti-va-tap-hop-so-huu-ti-LT}
+%\setcounter{section}{34}\input{Data/tsa/chuyende/1-2-4-1-So-thuc-va-tap-hop-so-thuc-LT}
+
+%\setcounter{section}{35}\input{Data/tsa/chuyende/1-2-5-1-Ti-so-ti-so-phan-tram-LT}
+%\setcounter{section}{36}\input{Data/tsa/chuyende/1-2-6-1-Ty-le-thuc-va-day-ty-so-bang-nhau-LT}
+%\setcounter{section}{37}\input{Data/tsa/chuyende/1-2-6-2-Dai-luong-ty-le-LT}
+
+
+\def\chuyende{GIẢI TÍCH}
+
+%%%%%%CHUYÊN ĐỀ: GIỚI HẠN - HÀM SỐ LIÊN TỤC
+%\setcounter{section}{38}\input{Data/tsa/chuyende/1-3-1-1-Gioi-han-day-so-phep-toan-gioi-han-day-so-tong-cua-mot-cap-so-nhan-lui-vo-han-LT}
+%\setcounter{section}{39}\input{Data/tsa/chuyende/1-3-1-2-Gioi-han-cua-ham-so-phep-toan-gioi-han-ham-so-LT}
+%\setcounter{section}{40}\input{Data/tsa/chuyende/1-3-1-3-Ham-so-lien-tuc-LT}
+
+
+
+
+%%%%%%CHUYÊN ĐỀ: ĐẠO HÀM
+%\setcounter{section}{41}\input{Data/tsa/chuyende/1-3-2-1-Khai-niem-dao-ham-y-nghia-hinh-hoc-cua-dao-ham-LT}
+%\setcounter{section}{42}\input{Data/tsa/chuyende/1-3-2-2-Cac-quy-tac-tinh-dao-ham-LT}
+%\setcounter{section}{43}\input{Data/tsa/chuyende/1-3-2-3-Dao-ham-cap-hai-LT}
+
+
+
+
+%%%%ỨNG DỤNG ĐẠO HÀM ĐỂ KHẢO SÁT VÀ VẼ ĐỒ THỊ CỦA HÀM SỐ
+%\setcounter{section}{44}\input{Data/tsa/chuyende/1-3-3-1-Tinh-don-dieu-cua-ham-so-LT}
+%\setcounter{section}{45}\input{Data/tsa/chuyende/1-3-3-2-Gia-tri-lon-nhat-gia-tri-nho-nhat-cua-ham-so-LT}
+%\setcounter{section}{46}\input{Data/tsa/chuyende/1-3-3-3-Khao-sat-va-ve-do-thi-cua-ham-so-LT}
+%\setcounter{section}{47}\input{Data/tsa/chuyende/1-3-3-4-Ung-dung-dao-ham-de-giai-quyet-mot-so-van-de-lien-quan-den-thuc-tien-LT}
+
+
+
+
+%\setcounter{section}{48}\input{Data/tsa/chuyende/1-3-4-1-Nguyen-ham-bang-nguyen-ham-cua-mot-so-ham-so-cap-LT}
+%\setcounter{section}{49}\input{Data/tsa/chuyende/1-3-4-2-Tich-phan-va-ung-dung-hinh-hoc-cua-tich-phan-LT}
+%
+%
+%
+%%%%HÀM SỐ MŨ VÀ HÀM SỐ LÔGARIT
+%\setcounter{section}{50}\input{Data/tsa/chuyende/1-3-5-1-Phep-tinh-luy-thua-voi-so-mu-nguyen-so-mu-huu-ty-so-mu-thuc-cac-tinh-chat-LT}
+%\newpage\setcounter{section}{51}\input{Data/tsa/chuyende/1-3-5-2-Phep-tinh-logarit-cac-tinh-chat-LT}
+%\newpage\setcounter{section}{52}\input{Data/tsa/chuyende/1-3-5-3-Ham-so-mu-ham-so-logarit-LT}
+%\newpage\setcounter{section}{53}\input{Data/tsa/chuyende/1-3-5-4-Phuong-trinh-bat-phuong-trinh-mu-va-logarit-LT}
+
+
+
+\def\chuyende{HÌNH HỌC VÀ ĐO LƯỜNG}
+
+%%%%%% HÌNH HỌC PHẲNG
+%\setcounter{section}{54}\input{Data/tsa/chuyende/1-4-1-1-Mot-so-tinh-chat-trong-hinh-hoc-phang-LT}
+%\setcounter{section}{55}\input{Data/tsa/chuyende/1-4-1-2-Vecto-trong-mat-phang-LT}
+
+
+
+%%%%% TỌA ĐỘ TRONG MẶT PHẲNG
+%\setcounter{section}{56}\input{Data/tsa/chuyende/1-4-2-1-He-truc-toa-do-trong-mat-phang-LT}
+%\setcounter{section}{57}\input{Data/tsa/chuyende/1-4-2-2-Duong-thang-trong-mat-phang-toa-do-LT}
+%\setcounter{section}{58}\input{Data/tsa/chuyende/1-4-2-3-Duong-tron-trong-mat-phang-toa-do-LT}
+%\setcounter{section}{59}\input{Data/tsa/chuyende/1-4-2-4-Ba-duong-conic-LT}
+%\newpage\setcounter{section}{59}\input{Data/tsa/chuyende/1-4-2-4-Ba-duong-conic-VD}
+
+
+
+
+
+%\setcounter{section}{60}\input{Data/tsa/chuyende/1-4-3-1-Duong-thang-va-mat-phang-trong-khong-gian-LT}
+%\setcounter{section}{61}\input{Data/tsa/chuyende/1-4-3-2-Quan-he-song-song-trong-khong-gian-phep-chieu-song-song-LT}
+%\setcounter{section}{62}\input{Data/tsa/chuyende/1-4-3-3-Quan-he-vuong-goc-trong-khong-gian-phep-chieu-vuong-goc-LT}
+%\setcounter{section}{63}\input{Data/tsa/chuyende/1-4-3-4-Hinh-non-hinh-tru-va-hinh-cau-LT}
+%\setcounter{section}{64}\input{Data/tsa/chuyende/1-4-3-5-Vecto-trong-khong-gian-LT}
+
+
+
+
+%\setcounter{section}{65}\input{Data/tsa/chuyende/1-4-4-1-He-truc-toa-do-trong-khong-gian-LT}
+%\setcounter{section}{66}\input{Data/tsa/chuyende/1-4-4-2-Phuong-trinh-mat-phang-LT}
+%\setcounter{section}{67}\input{Data/tsa/chuyende/1-4-4-3-Phuong-trinh-duong-thang-LT}
+%\setcounter{section}{68}\input{Data/tsa/chuyende/1-4-4-4-Mat-cau-trong-he-truc-toa-do-LT}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%THỐNG KÊ
+%\setcounter{section}{69}\input{Data/tsa/chuyende/1-5-1-1-So-gan-dung}
+%\setcounter{section}{70}\input{Data/tsa/chuyende/1-5-1-2-Sai-so}
+%\setcounter{section}{71}\input{Data/tsa/chuyende/1-5-2-1-Cac-thong-so-do-xu-the-trung-tam-do-muc-do-phan-tan-cho-mau-so-lieu-khong-ghep-nhom}
+%\setcounter{section}{72}\input{Data/tsa/chuyende/1-5-2-2-Cac-thong-so-do-xu-the-trung-tam-do-muc-do-phan-tan-cho-mau-so-lieu-ghep-nhom}
+%\setcounter{section}{73}\input{Data/tsa/chuyende/1-5-2-3-Mo-ta-va-bieu-dien-du-lieu-tren-cac-bang-bieu-do}
+
+
+
+%XÁC SUẤT
+%\setcounter{section}{74}\input{Data/tsa/chuyende/1-5-3-1-Mot-so-khai-niem-ve-xac-suat-co-dien}
+%\setcounter{section}{75}\input{Data/tsa/chuyende/1-5-3-2-Cac-quy-tac-tinh-xac-suat}
+%\setcounter{section}{76}\input{Data/tsa/chuyende/1-5-3-3-Xac-suat-co-dieu-kien}
+
+
+
+\def\chuyende{LOGIC}
+%SUY LUẬN LOGIC
+%\setcounter{section}{76}\input{Data/tsa/chuyende/1-6-1-1-Logic}
+%\setcounter{section}{76}\input{Data/tsa/chuyende/1-6-1-1-Logic-VD}
+
+
+%\setcounter{section}{76}\input{Data/tsa/chuyende/1-6-1-2-Logic-BT}
+
+
+
+
+%\setcounter{section}{67}\input{Data/tsa/dochieu/Gioi-thieu-phan-thi-doc-hieu}
+
+
+
+
+%\setcounter{section}{67}\input{Data/tsa/dochieu/scanning-skimming}
+
+
+%\olybt
+\fontsize{14}{20}\selectfont
+%VẬT LÝ
+
+%DAO ĐỘNG CƠ
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.1.Dao-dong-dieu-hoa}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.1.Dao-dong-dieu-hoa-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.1.Dao-dong-dieu-hoa-TN}
+
+
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.2.Van-toc-va-gia-toc-trong-dao-dong-dieu-hoa}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.2.Van-toc-va-gia-toc-trong-dao-dong-dieu-hoa-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.2.Van-toc-va-gia-toc-trong-dao-dong-dieu-hoa-TN}
+
+
+
+
+
+
+
+%%%VẬT LÍ HẠT NHÂN
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.1.Cau-truc-hat-nhan}
+%\newpage
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.1.Cau-truc-hat-nhan-VD}
+%\newpage
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.1.Cau-truc-hat-nhan-TN}
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.1.Cau-truc-hat-nhan-BT}
+
+%%%%%%%%%%%NĂNG LƯỢNG LIÊN KẾT
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.2.Nang-luong-lien-ket}
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.2.Nang-luong-lien-ket-VD}
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.2.Nang-luong-lien-ket-TN}
+%%%%%%%%%%PHẢN ỨNG HẠT NHÂN
+
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.3.Phan-ung-hat-nhan}
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.3.Phan-ung-hat-nhan-VD}
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.3.Phan-ung-hat-nhan-TN}
+
+%%%%PHÓNG XẠ
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.4.Phong-xa}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.4.Phong-xa-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.4.Phong-xa-TN}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.4.Phong-xa-TL}
+
+%CÔNG NGHIÊ
+
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.5.Cong-nghiep-hat-nhan}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.5.Cong-nghiep-hat-nhan-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.7.1.5.Cong-nghiep-hat-nhan-TN}
+%
+%
+%%VẬT LÝ NHIỆT
+
+
+
+%KHÍ LÍ TƯỞNG
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.6.2.1.Mo-hinh-dong-hoc-phan-tu}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.6.2.1.Mo-hinh-dong-hoc-phan-tu-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.6.2.1.Mo-hinh-dong-hoc-phan-tu-TN}
+
+
+
+%\newpage\setcounter{subsection}{0}\setcounter{bt}{0}\input{Data/mst/starter/HH6-Tam-giac-deu}
+\newpage\setcounter{subsection}{0}\setcounter{bt}{0}\input{Data/mst/starter/HH6-Hinh-vuong}
+\newpage\setcounter{subsection}{0}\setcounter{bt}{0}\input{Data/mst/starter/HH6-Hinh-luc-giac-deu}
+
+
+\end{document}

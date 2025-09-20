@@ -1,0 +1,288 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP CHIA SỐ TỰ NHIÊN}
+	{TOÁN 6 - CẤP ĐỘ A}
+	{\namhoc}
+\end{name}
+
+
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]
+\vspace*{.5cm}
+\begin{center}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\subsubsection{Phép chia hết số tự nhiên}
+\begin{itemize}
+	\item Với hai số tự nhiên $a$ và $b$ đã cho ($b$ khác $0$), nếu $a=q\cdot b$, trong đó $q$ là một số tự nhiên, thì ta có $a:b=q$.\vspace*{.5cm}
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\def\a{a} %Số hạng thứ nhất
+			\def\b{b} % Số hạng thứ hai
+			\def\c{q} %Tổng
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (1,2) {$\a$};
+			%Dấu +
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (2) at (3,2) {$:$};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (3) at (5,2) {$\b$};
+			%Dấu bằng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (4) at (7,2) {$=$};
+			%Tổng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (5) at (9,2) {$\c$};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (6) at (0,0) {Số bị chia};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (7) at (4,0) {Số chia};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (8) at (8,0) {Thương số};
+			%Mũi tên
+			\draw[-stealth] (6.90)--(1.-90);
+			\draw[-stealth] (7.90)--(3.-90);
+			\draw[-stealth] (8.90)--(5.-90);
+			
+		\end{tikzpicture}
+	\end{center}
+\end{itemize}
+
+
+\subsubsection{Phép chia có dư}
+\begin{itemize}
+	\item Với hai số tự nhiên $a$ và $b$ đã cho $(b$ khác 0$)$, ta luôn tìm được hai số tự nhiên $q$ và $r$ sao cho $a=b q+r$, trong đó $0 \leq r<b$.
+	\begin{itemize}
+		\item Nếu $r=0$ thì ta có phép chia hết $a: b=q ; a$ là \textbf{\textit{số bị chia}}, $b$ là \textbf{\textit{số chia}}, $q$ là \textbf{\textit{thương}}. 
+		\item Nếu $r \neq 0$ thì ta có phép chia có dư $a:b=q$ (dư $r$ ); $a$ là \textbf{\textit{số bị chia}}, $b$ là \textbf{\textit{số chia}}, $q$ là \textbf{\textit{thương}} và $r$ là \textbf{\textit{số dư}}.
+	\end{itemize}
+\end{itemize}
+
+\begin{luuy}
+	\begin{itemize}
+		\item Trong phép chia có dư, số dư bao giờ cũng \textbf{\textit{nhỏ hơn số chia}}. 
+	\end{itemize}
+\end{luuy}
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP VÍ DỤ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{dang}{0}
+\begin{dang}{Đặt tính rồi thực hiện phép chia}
+	\begin{itemize}
+		\item Đặt tính theo đúng cột đúng số, đúng vị trí của số bị chia, số chia, thương số.
+		\item Thực hiện phép tính từ trái sang phải, từ cột hàng cao nhất đến cột hàng đơn vị.
+		\item Mỗi lần tính phải trải qua ba bước tính nhẩm: \textbf{\textit{chia}}, \textbf{\textit{nhân}}, \textbf{\textit{trừ}}.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Cần thành thạo bảng cửu chương.
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+\begin{vd}
+	Đặt tính rồi tính:
+	\begin{listEX}[3]
+		\item $84 : 4$;
+		\item $95 : 5$;
+		\item $168 : 8$;
+		\item $132 : 11$;
+		\item $256 : 16$;
+		\item $625 : 25$;
+		\item $1\,210 : 10$;
+		\item $1\,144 : 52$;
+		\item $3\,450 : 150$;
+		\item $15\,625 : 125$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $84 : 4 = 21$;
+			\item $95 : 5 = 19$;
+			\item $168 : 8 = 21$;
+			\item $132 : 11 = 12$;
+			\item $256 : 16 = 16$;
+			\item $625 : 25 = 25$;
+			\item $1\,210 : 10 = 121$;
+			\item $1\,144 : 52 = 22$;
+			\item $3\,450 : 150 = 23$;
+			\item $15\,625 : 125 = 125$.
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{lt}
+	Đặt tính rồi tính:
+	\begin{listEX}[3]
+		\item $91 : 7$;
+		\item $96 : 6$;
+		\item $345 : 5$;
+		\item $182 : 14$;
+		\item $432 : 18$;
+		\item $864 : 24$;
+		\item $1\,225 : 35$;
+		\item $2\,430 : 45$;
+		\item $4\,440 : 120$;
+		\item $11\,875 : 125$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $91 : 7 = 13$;
+			\item $96 : 6 = 16$;
+			\item $345 : 5 = 69$;
+			\item $182 : 14 = 13$;
+			\item $432 : 18 = 24$;
+			\item $864 : 24 = 36$;
+			\item $1\,225 : 35 = 35$;
+			\item $2\,430 : 45 = 54$;
+			\item $4\,440 : 120 = 37$;
+			\item $11\,875 : 125 = 95$.
+		\end{listEX}
+	}
+\end{lt}
+
+
+\begin{vd}
+	Đặt tính rồi tính:
+	\begin{listEX}[3]
+		\item $85 : 4$;
+		\item $97 : 5$;
+		\item $170 : 8$;
+		\item $135 : 11$;
+		\item $260 : 16$;
+		\item $630 : 25$;
+		\item $1\,215 : 10$;
+		\item $1\,150 : 52$;
+		\item $3\,460 : 150$;
+		\item $15\,630 : 125$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $85 : 4 = 21 \text{ (dư } 1)$;
+			\item $97 : 5 = 19 \text{ (dư } 2)$;
+			\item $170 : 8 = 21 \text{ (dư } 2)$;
+			\item $135 : 11 = 12 \text{ (dư } 3)$;
+			\item $260 : 16 = 16 \text{ (dư } 4)$;
+			\item $630 : 25 = 25 \text{ (dư } 5)$;
+			\item $1\,215 : 10 = 121 \text{ (dư } 5)$;
+			\item $1\,150 : 52 = 22 \text{ (dư } 6)$;
+			\item $3\,460 : 150 = 23 \text{ (dư } 10)$;
+			\item $15\,630 : 125 = 125 \text{ (dư } 5)$.
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{lt}
+	Đặt tính rồi tính:
+	\begin{listEX}[3]
+		\item $94 : 7$;
+		\item $99 : 6$;
+		\item $348 : 5$;
+		\item $185 : 14$;
+		\item $435 : 18$;
+		\item $870 : 24$;
+		\item $1\,230 : 35$;
+		\item $2\,438 : 45$;
+		\item $4\,452 : 120$;
+		\item $11\,880 : 125$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $94 : 7 = 13 \text{ (dư } 3)$;
+			\item $99 : 6 = 16 \text{ (dư } 3)$;
+			\item $348 : 5 = 69 \text{ (dư } 3)$;
+			\item $185 : 14 = 13 \text{ (dư } 3)$;
+			\item $435 : 18 = 24 \text{ (dư } 3)$;
+			\item $870 : 24 = 36 \text{ (dư } 6)$;
+			\item $1\,230 : 35 = 35 \text{ (dư } 5)$;
+			\item $2\,438 : 45 = 54 \text{ (dư } 8)$;
+			\item $4\,452 : 120 = 37 \text{ (dư } 12)$;
+			\item $11\,880 : 125 = 95 \text{ (dư } 5)$.
+		\end{listEX}
+	}
+\end{lt}
+
+
+
+\begin{dang}{Bài toán có lời văn}
+	\begin{itemize}
+		\item Tóm tắt bài toán.
+		\item Lựa chọn phép chia phù hợp.
+		\item Giải bài toán.
+	\end{itemize}
+\end{dang}
+
+\begin{vd}
+	Một thư viện cần sắp xếp $1\,350$ cuốn sách vào các giá sách, biết mỗi giá sách chứa được $45$ cuốn. Hỏi thư viện cần bao nhiêu giá sách để sắp xếp hết số sách đó?
+	\loigiai{
+		\textbf{Tóm tắt bài toán} \\
+		Có: $1\,350$ cuốn sách. \\
+		Mỗi giá sách chứa: $45$ cuốn. \\
+		Cần tìm: $\ldots$ giá sách? \\
+		\textbf{Lựa chọn phép chia phù hợp} \\
+		Để tìm số giá sách cần thiết, ta thực hiện phép chia tổng số sách cho số sách trên mỗi giá. \\
+		\textbf{Giải bài toán} \\
+		Số giá sách thư viện cần là: \\
+		$1\,350 : 45 = 30$ (giá sách). \\
+		Đáp số: $30$ giá sách.
+	}
+\end{vd}
+
+\begin{lt}
+	Một công ty cần thuê xe buýt để chở $544$ công nhân đi làm. Biết rằng mỗi xe buýt có thể chở được $32$ công nhân. Hỏi công ty cần thuê bao nhiêu xe buýt để chở hết số công nhân đó?
+	\loigiai{
+		\textbf{Tóm tắt bài toán} \\
+		Có: $544$ công nhân. \\
+		Mỗi xe buýt chở: $32$ công nhân. \\
+		Cần tìm: $\ldots$ xe buýt? \\
+		\textbf{Lựa chọn phép chia phù hợp} \\
+		Để tìm số xe buýt cần thiết, ta thực hiện phép chia tổng số công nhân cho số công nhân trên mỗi xe. \\
+		\textbf{Giải bài toán} \\
+		Số xe buýt công ty cần thuê là: \\
+		$544 : 32 = 17$ (xe buýt). \\
+		Đáp số: $17$ xe buýt.
+	}
+\end{lt}
+\begin{vd}
+	Một trường học tổ chức cho $430$ học sinh đi tham quan bằng xe ô tô. Mỗi xe ô tô chở được $40$ học sinh. Hỏi nhà trường cần thuê ít nhất bao nhiêu xe để chở hết số học sinh?
+	\loigiai{
+		\textbf{Tóm tắt bài toán} \\
+		Có: $430$ học sinh. \\
+		Mỗi xe chở: $40$ học sinh. \\
+		Cần tìm: Ít nhất $\ldots$ xe? \\
+		\textbf{Lựa chọn phép chia phù hợp} \\
+		Để tìm số xe, ta thực hiện phép chia tổng số học sinh cho số học sinh mỗi xe có thể chở. \\
+		\textbf{Giải bài toán} \\
+		Ta có phép chia: \\
+		$430 : 40 = 10$ (dư $30$). \\
+		Như vậy, nếu thuê $10$ xe thì sẽ chở được $400$ học sinh và còn lại $30$ học sinh chưa có xe. Do đó, phải thuê thêm $1$ xe nữa để chở $30$ học sinh còn lại. \\
+		Số xe ít nhất cần thuê là: \\
+		$10 + 1 = 11$ (xe). \\
+		Đáp số: $11$ xe.
+	}
+\end{vd}
+
+
+\begin{lt}
+	Một xưởng sản xuất cần đóng gói $2\,150$ chiếc bút chì vào hộp, mỗi hộp chứa $144$ chiếc. Hỏi xưởng có thể đóng được nhiều nhất bao nhiêu hộp bút chì và còn thừa lại bao nhiêu chiếc?
+	\loigiai{
+		\textbf{Tóm tắt bài toán} \\
+		Có: $2\,150$ chiếc bút chì. \\
+		Mỗi hộp chứa: $144$ chiếc. \\
+		Cần tìm: $\ldots$ hộp và thừa $\ldots$ chiếc? \\
+		\textbf{Lựa chọn phép chia phù hợp} \\
+		Để tìm số hộp đóng được và số bút còn thừa, ta thực hiện phép chia tổng số bút chì cho số bút chì trong mỗi hộp. \\
+		\textbf{Giải bài toán} \\
+		Ta có phép chia: \\
+		$2\,150 : 144 = 14$ (dư $134$). \\
+		Thương của phép chia là số hộp có thể đóng được và số dư là số bút chì còn thừa lại. \\
+		Vậy, xưởng có thể đóng được nhiều nhất $14$ hộp và còn thừa lại $134$ chiếc bút chì. \\
+		Đáp số: $14$ hộp, thừa $134$ chiếc bút chì.
+	}
+\end{lt}
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}
+
+

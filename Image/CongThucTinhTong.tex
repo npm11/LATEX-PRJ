@@ -1,0 +1,75 @@
+\documentclass{article}
+%\usepackage[margin=1in]{geometry}
+\usepackage{fourier}
+\usepackage{tikz}
+\usepackage[active,tightpage]{preview}
+\PreviewEnvironment{tikzpicture}
+\setlength\PreviewBorder{2pt}%
+\usetikzlibrary{calc,angles}
+\begin{document}
+\begin{tikzpicture}[cap = round,>= stealth,
+lbl/.style ={fill=white,sloped,inner sep=1pt},
+declare function={al =35; bt=32;r=6;}]
+\clip (-0.5,-0.5) rectangle ({0.725*r+0.25},{r});
+ \path (al:r) coordinate (A)
+ 		({al+bt}:r) coordinate (B)
+ 		(0,0) coordinate (O)
+ 		(r,0) coordinate (Ax)
+  		($(O)!(A)!(Ax)$) coordinate (Ac)
+  		($(O)!(B)!(Ax)$) coordinate (Bc)
+  		($(O)!(B)!(A)$) coordinate (Bac)
+  		($(B)+(0.2,0)$) coordinate (Bt)
+ 		($(O)!(Bac)!(Ax)$) coordinate (Ac)
+ 		(intersection of Ac--Bac and Bt--B) coordinate (Abc)
+ 		($(O)+(0,1)$) coordinate (Ay)
+ 		(intersection of O--Ay and Bt--B) coordinate (Ayt);
+
+
+\path pic[draw,angle radius=15pt,->,fill=cyan!65]{angle=Ax--O--A} (15:9pt) node{$\alpha$};
+
+\path (B) pic[draw,angle radius=15pt,fill=cyan!65]{angle=Bc--B--Bac}
+	 + (-72:19pt) node{$\alpha$};
+	 
+\path (Bac) pic[draw,angle radius=15pt,fill=cyan!65]{angle=Abc--Bac--B}
+	 + (105:19pt) node{$\alpha$};
+
+\path pic[draw=blue,angle radius=17pt,->,fill=blue!25!white]{angle= A--O--B} (52:10pt) node[text=blue]{$\beta$};
+
+\path pic[draw=violet,angle radius=21pt,->]{angle= Ax--O--B};
+\path (45:20pt) node[rotate=40,text=violet,anchor=west]{$\alpha+\beta$};
+ 
+ \foreach \x/\y/\z in {O/Bc/B,O/Ac/Bac,B/Abc/Bac,B/Bac/O,O/Ayt/B}{
+ 	\path pic[draw,angle radius=5pt]{right angle= \x--\y--\z};
+ }
+ 
+\draw	 
+	 (O)--(Ac)--(Bac)--cycle
+	 (O)--(B)--(Bac)
+	 (B)--(Bc)
+	 (B)--(Abc)--(Bac)
+	 (B)--(Ayt)--(O);
+
+\draw[|<->|] (O)--(Ac) node[below,pos=0.5]{$\cos\alpha.\cos\beta$};
+
+\draw[|<->|] (Ac)--(Bac) node[below,sloped,pos=0.5]{$\sin\alpha.\cos\beta$};
+
+\draw[|<->|] (Bac)--(Abc) node[below,sloped,pos=0.5]{$\cos\alpha.\sin\beta$};
+
+\draw[|<->|] (B)--(Abc) node[above,pos=0.5]{$\sin\alpha.\sin\beta$};
+	 
+\path (O)--(B) node[sloped,midway,above,text=blue]{$1$};
+
+\path (B)--(Bac) node[sloped,midway,above,text=blue]{$\sin \beta$};
+
+\begin{scope}[color=violet,thick]
+	\draw[|<->|] (Ayt)--(B) node[above,pos=0.5]{$\cos(\alpha+\beta)$};
+	\draw[|<->|] (Bc)--(B) node[above,sloped,pos=0.5]{$\sin(\alpha+\beta)$};
+\end{scope}
+
+\path (O)--(Bac) node[sloped,pos=0.65,above=0.5pt,text=blue,inner sep=1pt,fill=white]{$\cos\beta$};
+
+\foreach \t/\ten/\g in {O/O/-135,Bac/A/0,B/B/90,Abc/C/45,Bc/H/45,Ac/E/-45,Ayt/F/135}{
+	\draw[fill=white] (\t) circle (1pt) node[shift={(\g:7pt)},font=\scriptsize]{$ \ten $};
+}
+\end{tikzpicture}
+\end{document}

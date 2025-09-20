@@ -1,0 +1,114 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{NHỊ THỨC NEWTON}
+	{\chuyende}
+	{1.1.7.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Công thức nhị thức Newton}
+	\begin{kttt}
+		\begin{itemize}
+			\item Ta thừa nhận công thức khai triển biểu thức $\left(a+b\right)^n$ thành tổng các đơn thức như sau
+			\[\left(a+b\right)^n = \mathrm{C}_n^0a^n+\mathrm{C}_n^1a^{n-1}b+\cdots+\mathrm{C}_n^ka^{n-k}b^k+\cdots+\mathrm{C}_n^{n-1}ab^{n-1}+\mathrm{C}_n^nb^n.\,\, (*)\]
+			\item Công thức $(*)$ được gọi là \emph{công thức nhị thức Newton}.
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}[Hệ quả]
+		\begin{itemize}
+			\item Với $a=b=1$, ta có $2^n=\mathrm{C}_n^0+\mathrm{C}_n^1+\cdots+\mathrm{C}_n^n$.
+			\item Với $a=1$, $b=-1$, ta có $0=\mathrm{C}_n^0-\mathrm{C}_n^1+\cdots+(-1)^k\mathrm{C}_n^k+\cdots+(-1)^n\mathrm{C}_n^n.$ 
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong biểu thức ở vế phải của công thức $(*)$:
+			\begin{enumerate}
+				\item Số các hạng tử là $n+1$.
+				\item Các hạng tử có số mũ của $a$ giảm dần từ $n$ đến $0$, số mũ của $b$ tăng dần từ $0$ đến $n$, nhưng tổng các số mũ của $a$ và $b$ trong mỗi hạng tử luôn bằng $n$.
+				\item Các hệ số của mỗi hạng tử cách đều hai hạng tử đầu và cuối thì bằng nhau.
+				\item Số hạng tổng quát là \fbox{$T_{k+1}=\mathrm{C}_n^ka^{n-k}b^k$} (số hạng thứ $k+1$).
+			\end{enumerate}
+		\end{itemize}
+	\end{luuy}
+	
+	
+	\begin{nx}
+		\begin{itemize}
+			\item Các công thức khai triển $(a+b)^n$ với $n\in\{4;5\}$, là một công cụ hiệu quả để tính chính xác hoặc xấp xỉ một số đại lượng mà không cần dùng máy tính.
+			\item \emph{Ví dụ:} Sử dụng ba hạng tử đầu tiên trong khai triển của $(3-0{,}01)^5$ ta có thể tính giá trị gần đúng của $2{,}99^5$.
+			\begin{itemize}
+				\item Ta có $2{,}99^5=(3-0{,}01)^5$
+				\item Sử dụng công thức khai triển $(a+b)^5$, áp dụng cho $a=3,b=-0{,}01$, ta thu được
+				\[\begin{aligned}
+					2{,}99^5&=(3-0{,}01)^5=3^5+5 \cdot 3^4 \cdot(-0{,}01)+10 \cdot 3^3 \cdot(-0{,}01)^2+\ldots\\
+					&=243-405 \cdot 0{,}01+270 \cdot 0{,}0001+\ldots\\
+					&=243-4{,}05+0{,}027+\ldots\\
+					&\approx 238{,}977.
+				\end{aligned}\]
+				\item Bằng máy tính, ta kiểm tra được rằng giá trị đúng là $238{,}97691015$.
+				\item Như vậy, sai số tuyệt đối của giá trị gần đúng nhận được trên đây là 
+				\[|238{,}97691015-238{,}977|=0{,}00008985.\]
+			\end{itemize}
+		\end{itemize}
+		
+	\end{nx}
+	
+	\subsubsection{Tam giác Pascal}
+	\begin{itemize}
+		\item Trong công thức nhị thức Newton, cho $n=0$, $1$, $\ldots$ và xếp các hệ số thành dòng, ta nhận được tam giác sau đây, gọi là \emph{tam giác Pascal}.
+	\end{itemize}
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=.7]
+			\def\dx{20pt}
+			\def\dy{30pt}
+			\newcounter{i}
+			\stepcounter{i}
+			\node (\arabic{i}) at (0,0) {1};
+			\foreach [count=\i] \x in {2,...,8}{
+				\pgfmathsetmacro{\lox}{\x-1}%
+				\pgfmathsetmacro{\loxt}{\x-3}%
+				\foreach [count=\j] \xx in {-\lox,-\loxt,...,\lox}{
+					\pgfmathsetmacro{\jj}{\j-1}%
+					\stepcounter{i}
+					\pgfmathsetmacro{\lbl}{\lox!/(\jj!*(\lox-\jj)!)}
+					\node  (\arabic{i}) at (\xx*\dx, -\lox*\dy) {\pgfmathint{\lbl}\pgfmathresult};
+				}
+			}
+			\newcounter{z}
+			\newcounter{xn}
+			\newcounter{xnn}
+			\pgfmathsetmacro{\maxx}{8 - 1}
+			\foreach \x in {1,...,\maxx}{
+				\foreach \xx in {1,...,\x}{
+					\stepcounter{z}
+					\setcounter{xn}{\arabic{z}}
+					\addtocounter{xn}{\x}
+					\setcounter{xnn}{\arabic{xn}}
+					\stepcounter{xnn}
+					\draw [->] (\arabic{z}) -- (\arabic{xn});
+					\draw [->] (\arabic{z}) -- (\arabic{xnn});
+				}
+			}
+			\foreach \i in {0,1,...,7}
+			\path (-7,-\i-.3) node {$n=\i$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{luuy}
+		\begin{itemize}
+			\item Từ công thức $\mathrm{C}_n^k=\mathrm{C}_{n-1}^{k-1}+\mathrm{C}_{n-1}^k$ suy ra cách tính các số ở mỗi dòng dựa vào các số ở dòng trước nó. Chẳng hạn $\mathrm{C}_5^2=\mathrm{C}_4^1+\mathrm{C}_4^2=4+6=10$.
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Một số khai triển quan trọng}	
+	\begin{itemize}
+		\item $(1-x)^n=C_n^0-C_n^1 x+C_n^2 x^2-C_n^3 x^3+\cdots+(-1)^n C_n^n x^n$.
+		\item $(1+x)^n=C_n^0  x^0+C_n^1  x+C_n^2  x^2+\cdots+C_n^n  x^n$.
+	\end{itemize}
+	
+\end{tomtat}

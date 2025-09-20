@@ -1,0 +1,174 @@
+%\section{XÁC SUẤT CÓ ĐIỀU KIỆN}
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{XÁC SUẤT CÓ ĐIỀU KIỆN}
+	{XÁC SUẤT VÀ THỐNG KÊ}
+	{1.5.3.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}	
+	\subsubsection{Xác suất có điều kiện}
+	\begin{itemize}
+		\item Cho hai biến cố $A$ và $B$. Xác suất của biến cố $A$, tính trong điều kiện biết rằng biến cố $B$ \emph{đã xảy ra}, được gọi là xác suất của $A$ với điều kiện $B$ và kí hiệu là $\mathrm{P}(A\mid B)$.
+		\item Xác suất có điều kiện có thể được tính theo công thức sau:\\
+		Cho hai biến cố $A$ và $B$ bất kì, với $\mathrm{P}(B)>0$. Khi đó 
+		\[\mathrm{P}(A \mid B)=\dfrac{\mathrm{P}(A B)}{\mathrm{P}(B)}=\dfrac{\mathrm{P}(A \cap B)}{\mathrm{P}(B)}.\]
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Để tính xác suất có điều kiện chúng ta có thể sử dụng sơ đồ cây.
+		\end{itemize}
+	\end{note}
+	\subsubsection{Công thức nhân xác suất}
+	\begin{itemize}
+		\item Vậy với hai biến cố $A$ và $B$ bất kì, ta có
+		\[\mathrm{P}(A B)=\mathrm{P}(B) \cdot \mathrm{P}(A \mid B).\]
+		Công thức trên được gọi là \emph{công thức nhân xác suất}.
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Vì $AB=BA$ nên với hai biến cố $A$ và $B$ bất kì, ta cũng có
+			\[\mathrm{P}(A B)=\mathrm{P}(A) \cdot \mathrm{P}(B \mid A) \text{. }\]
+			\item Nếu $A$ và $B$ là hai \emph{biến cố độc lập} thì 
+			\[\mathrm{P}(A B)=\mathrm{P}(A) \cdot \mathrm{P}(B).\]
+			\item Hai \emph{biến cố độc lập} nghĩa là việc xảy ra hay không xảy ra của biến cố này không ảnh hưởng đến xác suất xảy ra của biến cố kia.
+		\end{itemize}
+	\end{note}
+	\subsubsection{Công thức xác suất toàn phần}
+	\begin{itemize}
+		\item Cho hai biến cố $A$ và $B$ là hai biến cố tùy ý. Khi đó
+		\[\mathrm{P}(A)=\mathrm{P}(B)\cdot \mathrm{P}(A\mid B)+\mathrm{P}(\overline{B})\cdot \mathrm{P}(A\mid\overline{B}).\]
+		Công thức trên được gọi là \emph{công thức xác suất toàn phần}.
+	\end{itemize}
+	\subsubsection{Công thức Bayes}
+	\begin{itemize}
+		\item Cho hai biến cố $A$ và $B$ với $\mathrm{P}(A)>0$. Khi đó
+		\[\mathrm{P}\left(B\mid A\right)=\dfrac{\mathrm{P}(B)\cdot\mathrm{P}\left(A\mid B\right)}{\mathrm{P}(A)}.\]
+		Công thức trên được gọi là \emph{công thức Bayes}.
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Công thức Bayes còn được viết dưới dạng \[\mathrm{P}(B \mid A)=\dfrac{\mathrm{P}(B) \cdot \mathrm{P}(A \mid B)}{\mathrm{P}(B)\cdot \mathrm{P}(A \mid B)+\mathrm{P}\left(\overline{B}\right)\cdot  \mathrm{P}\left(A \mid \overline{B}\right)}.\]
+			\item Sơ đồ cây
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%Nhánh gốc trên
+					\def\a{0{,}3}
+					%Nhánh gốc dưới
+					\def\b{0{,}7}
+					%Nhánh ngọn 1 trên
+					\def\c{0{,}4}
+					%Nhánh ngọn 1 dưới
+					\def\d{0{,}6}
+					%Nhánh ngọn 2 trên
+					\def\e{0{,}7}
+					%Nhánh ngọn 2 dưới
+					\def\f{0{,}3}
+					
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (0) at (0,0) {$\clubsuit$};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (11) at (3,2) {$A$};
+					
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (12) at (3,-2) {$\overline{A}$};
+					
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (21) at (7,3) {$B$};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (22) at (7,1) {$\overline{B}$};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (23) at (7,-1) {$B$};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (24) at (7,-3) {$\overline{B}$};
+					
+					\draw
+					(0.0)--(11.180) node[midway,sloped,above] {$\mathrm{P}\left(A\right)=\a$}
+					;
+					\draw
+					(0.0)--(12.180) node[midway,sloped,below] {$\mathrm{P}\left(\overline{A}\right)=\b$}
+					;
+					\draw
+					(11.0)--(21.180) node[midway,sloped,above] {$\mathrm{P}\left(B|A\right)=\c$}
+					;
+					\draw
+					(11.0)--(22.180) node[midway,sloped,below] {$\mathrm{P}\left(\overline{B}|A\right)=\d$}
+					;
+					\draw
+					(12.0)--(23.180) node[midway,sloped,above] {$\mathrm{P}\left(B|\overline{A}\right)=\e$}
+					;
+					\draw
+					(12.0)--(24.180) node[midway,sloped,below] {$\mathrm{P}\left(\overline{B}|\overline{A}\right)=\f$}
+					;
+					
+					\path
+					(21.180) node[right=1cm] {$\mathrm{P}\left(A\right)\cdot\mathrm{P}\left(B|A\right)$}
+					(22.180) node[right=1cm] {$\mathrm{P}\left(A\right)\cdot\mathrm{P}\left(\overline{B}|A\right)$}
+					(23.180) node[right=1cm] {$\mathrm{P}\left(\overline{A}\right)\cdot\mathrm{P}\left(B|\overline{A}\right)$}
+					(24.180) node[right=1cm] {$\mathrm{P}\left(\overline{A}\right)\mathrm{P}\cdot\left(\overline{B}|\overline{A}\right)$}
+					;
+					\draw[dashed]
+					(10.2,3) to[bend left = 60] node[midway,right] {$\mathrm{P}\left(B\right)$} node[midway,left] {$+$} (10.2,-1) 
+					;
+					\draw[dashed]
+					(10.2,1) to[bend left = 60] node[midway,right] {$\mathrm{P}\left(\overline{B}\right)$} node[midway,left] {$+$} (10.2,-3) 
+					;
+					
+				\end{tikzpicture}
+			\end{center}
+		\item Bảng xác suất tổng quát
+		\vspace*{12pt}
+		\begin{center}
+			\renewcommand{\arraystretch}{1.2}
+			{\everymath{}\color{black}
+				\begin{tabular}{|>{\centering\arraybackslash}m{2cm}
+						|>{\centering\arraybackslash}m{2cm}
+						|>{\centering\arraybackslash}m{2cm}
+						|>{\centering\arraybackslash}m{2.5cm}|}
+					\hline
+					& \color{magenta}$B$ & \color{magenta}$\overline{B}$ & Tổng hàng \\ \hline
+					\color{magenta}$A$ & \color{magenta}$a$ & \color{magenta}$b$ & \color{magenta}$c$ \\ \hline
+					\color{magenta}$\overline{A}$ & \color{magenta}$d$ & \color{magenta}$e$ & \color{magenta}$f$ \\ \hline
+					Tổng cột & \color{magenta}$g$ & \color{magenta}$h$ & \color{magenta}$k$ \\ \hline
+				\end{tabular}
+			}
+		\end{center}
+		\begin{luuy}
+			\begin{itemize}
+				\item Quan hệ của các số liệu
+				\[
+				a + b = c;\quad d + e = f;\quad a + d = g;\quad b + d = h;\quad c + f = k = c + f.
+				\]\vspace*{-12pt}
+				\item Số liệu trên có thể là \emph{xác suất}, có thể là \emph{phần tử} của tập hợp.\vspace*{12pt}
+				\begin{center}
+					\renewcommand{\arraystretch}{1.2}
+					\begin{longtable}{|>{\centering\arraybackslash}m{2cm}
+						|>{\centering\arraybackslash}m{4.5cm}
+						|>{\centering\arraybackslash}m{4.5cm}
+						|>{\centering\arraybackslash}m{2.5cm}|}
+					\hline
+					& $B$ & $\overline{B}$ & \emph{Tổng hàng} \\ \hline
+					$\mathbf{A}$ 
+					& $\mathrm{P}(AB) = \mathrm{P}(A) \cdot \mathrm{P}(B|A)$ 
+					& $\mathrm{P}(A\overline{B}) = \mathrm{P}(A) \cdot \mathrm{P}(\overline{B}|A)$ 
+					& $\mathrm{P}(A)$ \\ \hline
+					$\mathbf{\overline{A}}$ 
+					& $\mathrm{P}(\overline{A}B) = \mathrm{P}(\overline{A}) \cdot \mathrm{P}(B|\overline{A})$ 
+					& $\mathrm{P}(\overline{A}\,\overline{B}) = \mathrm{P}(\overline{A}) \cdot \mathrm{P}(\overline{B}|\overline{A})$ 
+					& $\mathrm{P}(\overline{A})$ \\ \hline
+					\emph{Tổng cột}
+					& $\mathrm{P}(B)$ 
+					& $\mathrm{P}(\overline{B})$ 
+					& $1$ \\ \hline
+				\end{longtable}
+				\end{center}
+				\item Khai thác bảng số liệu
+				\begin{align*}
+					\mathrm{P}(A) &= \dfrac{c}{k}; &\quad \mathrm{P}(\overline{A}) &= \dfrac{f}{k}; &\quad \mathrm{P}(B) &= \dfrac{g}{k}; &\quad \mathrm{P}(\overline{B}) &= \dfrac{h}{k}; \\
+					\mathrm{P}(AB) &= \dfrac{a}{k}; &\quad \mathrm{P}(A\overline{B}) &= \dfrac{b}{k}; &\quad \mathrm{P}(\overline{A}B) &= \dfrac{d}{k}; &\quad \mathrm{P}(\overline{A}\,\overline{B}) &= \dfrac{e}{k}; \\
+					\mathrm{P}(B|A) &= \dfrac{a}{c}; &\quad \mathrm{P}(\overline{B}|A) &= \dfrac{b}{c}; &\quad \mathrm{P}(B|\overline{A}) &= \dfrac{d}{f}; &\quad \mathrm{P}(\overline{B}|\overline{A}) &= \dfrac{e}{f}; \\
+					\mathrm{P}(A|B) &= \dfrac{a}{g}; &\quad \mathrm{P}(A|\overline{B}) &= \dfrac{b}{h}; &\quad \mathrm{P}(\overline{A}|B) &= \dfrac{d}{g}; &\quad \mathrm{P}(\overline{A}|\overline{B}) &= \dfrac{e}{h}.
+				\end{align*}
+			\end{itemize}
+		\end{luuy}
+		\end{itemize}
+	\end{note}
+	
+\end{tomtat}

@@ -1,0 +1,299 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{DÃY SỐ CÓ QUY LUẬT - HÌNH VẼ CÓ QUY LUẬT}
+	{TOÁN 4}
+	{\namhoc}
+\end{name}
+
+\begin{tomtat}
+\subsubsection{Những điểm cần chú ý của một dãy số}
+\begin{itemize}
+	\item Số số hạng.
+	\item Số đầu, số cuối.
+	\item Khoảng cách giữa các số liên tiếp.
+	\item Vị trí của các số (số thứ tự của số trong dãy).
+\end{itemize}
+\subsubsection{Các công thức liên quan tới dãy số cách đều (tăng dần)}
+\begin{itemize}
+	\item Số số hạng $=$ (Số cuối $-$ Số đầu) $:$ Khoảng cách $+$ $1$.
+	\item Tổng các số hạng $=$ (Số đầu $+$ Số cuối) $\times$ Số số hạng $:$ $2$.
+	\item Số hạng cuối $=$ Số đầu $+$ Khoảng cách $\times$ (Số số hạng $-$ $1$).
+	\item Số đầu $=$ Số cuối $-$ Khoảng cách $\times$ (Số số hạng $-$ $1$).
+	\item Số hạng thứ $n$ $=$ Số đầu $+$ Khoảng cách $\times$ ($n-1$).
+	\item Tổng khoảng cách $=$ Khoảng cách $\times$ ($n-1$).
+\end{itemize}
+\subsubsection{Các quy luật thường gặp}
+\begin{listEX}[1]
+	\item Các số cách đều nhau.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/1,2/3,4/5,6/7,8/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+			}
+			\draw[-stealth] (c0.0)--(c2.180) node[midway,above] {$+2$};
+			\draw[-stealth] (c2.0)--(c4.180) node[midway,above] {$+ 2$};
+			\draw[-stealth] (c4.0)--(c6.180) node[midway,above] {$+ 2$};
+			\draw[-stealth] (c6.0)--(c8.180) node[midway,above] {$+ 2$};
+		\end{tikzpicture}
+	\end{center}
+	\item Số sau bằng số trước nhân hoặc chia cho một số $d$.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/1,2/2,4/4,6/8,8/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+			}
+			\draw[-stealth] (c0.0)--(c2.180) node[midway,above] {$\times2$};
+			\draw[-stealth] (c2.0)--(c4.180) node[midway,above] {$\times 2$};
+			\draw[-stealth] (c4.0)--(c6.180) node[midway,above] {$\times 2$};
+			\draw[-stealth] (c6.0)--(c8.180) node[midway,above] {$\times 2$};
+		\end{tikzpicture}\\[12pt]
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\foreach \i/\l in {0/256,2/128,4/64,6/32,8/. . .}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+				}
+				\draw[-stealth] (c0.0)--(c2.180) node[midway,above] {$\div 2$};
+				\draw[-stealth] (c2.0)--(c4.180) node[midway,above] {$\div 2$};
+				\draw[-stealth] (c4.0)--(c6.180) node[midway,above] {$\div 2$};
+				\draw[-stealth] (c6.0)--(c8.180) node[midway,above] {$\div 2$};
+			\end{tikzpicture}
+	\end{center}
+	\item Kể từ số thứ $3$, các số được tạo thành bằng cách lấy tổng của $2$ số liền trước nó.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/0,2/1,4/1,6/2,8/3,10/5,12/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+			}
+			\draw (c0.90) to[bend left = 30] coordinate[pos=.5] (1) node[midway,below] {$+$} (c2.90);
+			\draw[-stealth] (1) to[bend left = 30] (c4.90);
+			\draw (c2.-90) to[bend right = 30] coordinate[pos=.5] (1) node[midway,above] {$+$} (c4.-90);
+			\draw[-stealth] (1) to[bend right = 30] (c6.-90);
+			\draw (c4.90) to[bend left = 30] coordinate[pos=.5] (1) node[midway,below] {$+$} (c6.90);
+			\draw[-stealth] (1) to[bend left = 30] (c8.90);
+			\draw (c6.-90) to[bend right = 30] coordinate[pos=.5] (1) node[midway,above] {$+$} (c8.-90);
+			\draw[-stealth] (1) to[bend right = 30] (c10.-90);
+			
+			\draw (c8.90) to[bend left = 30] coordinate[pos=.5] (1) node[midway,below] {$+$} (c10.90);
+			\draw[-stealth] (1) to[bend left = 30] (c12.90);
+		\end{tikzpicture}
+	\end{center}
+	\item Kể từ số thứ $3$, các số được tạo thành bằng cách lấy tích của hai số liền trước.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/2,2/3,4/6,6/18,8/108,10/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+			}
+			\draw (c0.90) to[bend left = 30] coordinate[pos=.5] (1) node[midway,below] {$\times$} (c2.90);
+			\draw[-stealth] (1) to[bend left = 30] (c4.90);
+			\draw (c2.-90) to[bend right = 30] coordinate[pos=.5] (1) node[midway,above] {$\times$} (c4.-90);
+			\draw[-stealth] (1) to[bend right = 30] (c6.-90);
+			
+			
+			\draw (c4.90) to[bend left = 30] coordinate[pos=.5] (1) node[midway,below] {$\times$} (c6.90);
+			\draw[-stealth] (1) to[bend left = 30] (c8.90);
+			\draw (c6.-90) to[bend right = 30] coordinate[pos=.5] (1) node[midway,above] {$\times$} (c8.-90);
+			\draw[-stealth] (1) to[bend right = 30] (c10.-90);
+		\end{tikzpicture}
+		
+	\end{center}
+	\item Kể từ số hạng thứ $4$, các số được tạo thành bằng tổng ba số liền trước.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/0,2/1,4/3,6/4,8/8,10/15,12/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+			}
+			
+			
+			\node[ellipse, line width = .2 mm, draw = black, dashed, anchor = center, outer sep = 0pt, minimum width = 5.5cm, minimum height = 3cm] (E1) at (c2.center) {};
+			
+			
+			
+			\node[ellipse, line width = .2 mm, draw = cyan, dashed, anchor = center, outer sep = 0pt, minimum width = 5.5cm, minimum height = 3cm] (E2) at (c4.center) {};
+			
+			\node[ellipse, line width = .2 mm, draw = red, dashed, anchor = center, outer sep = 0pt, minimum width = 5.5cm, minimum height = 3cm] (E3) at (c6.center) {};
+			
+			
+			\draw[-stealth] (E1.0)--(c6) node[midway,above] {$+$};
+			\draw[-stealth,cyan] (E2.0)--(c8) node[midway,above] {$+$};
+			\draw[-stealth, red] (E3.0)--(c10) node[midway,above] {$+$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\item Kể từ số hạng thứ $4$, các số được tạo thành bằng tích ba số liền trước.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/1,2/1,4/2,6/2,8/4,10/16,12/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+			}
+			
+			
+			\node[ellipse, line width = .2 mm, draw = black, dashed, anchor = center, outer sep = 0pt, minimum width = 5.5cm, minimum height = 3cm] (E1) at (c2.center) {};
+			
+			
+			
+			\node[ellipse, line width = .2 mm, draw = cyan, dashed, anchor = center, outer sep = 0pt, minimum width = 5.5cm, minimum height = 3cm] (E2) at (c4.center) {};
+			
+			\node[ellipse, line width = .2 mm, draw = red, dashed, anchor = center, outer sep = 0pt, minimum width = 5.5cm, minimum height = 3cm] (E3) at (c6.center) {};
+			
+			
+			\draw[-stealth] (E1.0)--(c6) node[midway,above] {$\times$};
+			\draw[-stealth,cyan] (E2.0)--(c8) node[midway,above] {$\times$};
+			\draw[-stealth, red] (E3.0)--(c10) node[midway,above] {$\times$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\item Kể từ số hạng thứ $2$, các số được tạo thành bằng cách lấy số liền trước cộng (hoặc trừ) với một số $d$ và số thứ tự của số liền trước.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/1,2/4,4/8,6/13,8/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+			}
+			
+			
+			\foreach \i/\l in {0/1,2/2,4/3,6/4,8/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (t\i) at (\i,2) {$\l$};
+			}
+			
+			\draw[-stealth] (c0.90)--(t0.-90) node[midway,right] {$+$};
+			\draw[-stealth] (t0.-45)--(c2.135) node[midway,sloped,above] {$+2$};
+			
+			\draw[-stealth] (c2.90)--(t2.-90) node[midway,right] {$+$};
+			\draw[-stealth] (t2.-45)--(c4.135) node[midway,sloped,above] {$+2$};
+			
+			\draw[-stealth] (c4.90)--(t4.-90) node[midway,right] {$+$};
+			\draw[-stealth] (t4.-45)--(c6.135) node[midway,sloped,above] {$+2$};
+			
+			\draw[-stealth] (c6.90)--(t6.-90) node[midway,right] {$+$};
+			\draw[-stealth] (t6.-45)--(c8.135) node[midway,sloped,above] {$+2$};
+		\end{tikzpicture}
+	\end{center}\\
+	\item Kể từ số hạng thứ $2$, các số được tạo thành bằng cách lấy số liền trước nhân với số thứ tự của số liền trước.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/4,2/4,4/8,6/24,8/96,10/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+			}
+			
+			
+			\foreach \i/\l in {0/1,2/2,4/3,6/4,8/. . .}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (t\i) at (\i,2) {$\l$};
+			}
+			
+			\draw[-stealth] (c0.90)--(t0.-90) node[midway,right] {$\times$};
+			\draw[-stealth] (t0.-45)--(c2.135) node[midway,sloped,above] {};
+			
+			\draw[-stealth] (c2.90)--(t2.-90) node[midway,right] {$\times$};
+			\draw[-stealth] (t2.-45)--(c4.135) node[midway,sloped,above] {};
+			
+			\draw[-stealth] (c4.90)--(t4.-90) node[midway,right] {$\times$};
+			\draw[-stealth] (t4.-45)--(c6.135) node[midway,sloped,above] {};
+			
+			\draw[-stealth] (c6.90)--(t6.-90) node[midway,right] {$\times$};
+			\draw[-stealth] (t6.-45)--(c8.135) node[midway,sloped,above] {};
+			
+			\draw[-stealth] (c8.90)--(t8.-90) node[midway,right] {$\times$};
+			\draw[-stealth] (t8.-45)--(c10.135) node[midway,sloped,above] {};
+		\end{tikzpicture}
+	\end{center}
+		\item Kể từ số hạng thứ $3$, các số được tạo thành bằng cách lấy tích của số thứ tự của nó với số thứ tự của số liền trước.\\
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\foreach \i/\l in {0/6,2/1,4/6,6/12,8/20,10/. . .}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+				}
+				
+				\foreach \i/\l in {0/1,2/2,4/3,6/4,8/5,10/. . .}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (t\i) at (\i,2) {$\l$};
+				}
+				
+				
+				
+				\draw[-stealth] (t2.0)--(t4.180) node[midway,above] {$\times$};
+				\draw[-stealth] (t4.-90)--(c4.90) node[midway,sloped,above] {};
+				
+				\draw[-stealth] (t4.0)--(t6.180) node[midway,above] {$\times$};
+				\draw[-stealth] (t6.-90)--(c6.90) node[midway,sloped,above] {};
+				
+				\draw[-stealth] (t6.0)--(t8.180) node[midway,above] {$\times$};
+				\draw[-stealth] (t8.-90)--(c8.90) node[midway,sloped,above] {};
+				
+				\draw[-stealth] (t8.0)--(t10.180) node[midway,above] {$\times$};
+				\draw[-stealth] (t10.-90)--(c10.90) node[midway,sloped,above] {};
+				
+				
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		\item Kể từ số hạng thứ $2$, các số được tạo thành bằng cách nhân số liền trước với một số $d$ và số thứ tự của số liền trước đó.\\
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\foreach \i/\l in {0/1,2/3,4/18,6/162,8/. . . }
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (c\i) at (\i,0) {$\l$};
+				}
+				
+				\foreach \i/\l in {0/1,2/2,4/3,6/4,8/. . .}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1.2cm] (t\i) at (\i,2) {$\l$};
+				}
+				
+				
+				\draw[-stealth] (c0.90)--(t0.-90) node[midway,right] {$\times$};
+				\draw[-stealth] (t0.-45)--(c2.135) node[midway,sloped,above] {$\times 3$};
+				
+				
+				\draw[-stealth] (c2.90)--(t2.-90) node[midway,right] {$\times$};
+				\draw[-stealth] (t2.-45)--(c4.135) node[midway,sloped,above] {$\times 3$};
+				
+				
+				\draw[-stealth] (c4.90)--(t4.-90) node[midway,right] {$\times$};
+				\draw[-stealth] (t4.-45)--(c6.135) node[midway,sloped,above] {$\times 3$};
+				
+				\draw[-stealth] (c6.90)--(t6.-90) node[midway,right] {$\times$};
+				\draw[-stealth] (t6.-45)--(c8.135) node[midway,sloped,above] {$\times 3$};
+			\end{tikzpicture}
+		\end{center}
+		\item Kết hợp hai hoặc ba quy luật thường gặp. 
+\end{listEX}
+\begin{luuy}
+	\begin{itemize}
+		\item Một dãy số có thể được mô tả bằng nhiều quy luật.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Quy luật hình vẽ}
+\begin{itemize}
+	\item Quan sát hình vẽ.
+	\item Tìm quy luật tổng quát.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Một số bài có thể đưa từ hình vẽ về dãy số để tìm ra quy luật.
+	\end{itemize}
+\end{luuy}
+\end{tomtat}
+
+

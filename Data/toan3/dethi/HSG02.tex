@@ -1,0 +1,151 @@
+%=================================
+\begin{name}
+	{ĐỀ}
+	{KỲ THI HỌC SINH GIỎI}
+	{TOÁN 3}
+	{Thời gian làm bài: 45 phút}
+\end{name}
+
+
+
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+
+\begin{ex}
+	Tính nhanh 
+	\begin{enumEXV}[\color{mautuongphan}a)]{2} %Số cột
+		\item $24 \times 5+24 \times 3+24 \times 2$;
+		\item $217 \times 45+50 \times 217+217 \times 5$.
+	\end{enumEXV}
+\loigiai{
+\begin{enumEXV}[\color{mautuongphan}a)]{2} %Số cột
+	\item $\begin{aligned}[t]
+		&24 \times 5+24 \times 3+24 \times 2\\
+		&=24 \times(5+3+2)\\
+		&=24 \times 10\\
+		&=240.
+	\end{aligned}$
+	\item $\begin{aligned}[t]
+		&217 \times 45+50 \times 217+217 \times 5\\
+		&=217 \times(45+50+5)\\
+		&=217 \times 100\\
+		&=21700.
+	\end{aligned}$
+\end{enumEXV}
+}
+\end{ex}
+
+\begin{ex}
+	Tính nhanh tổng sau: $3+7+11+\cdots+75$.
+\loigiai{
+Ta viết tổng $3+7+11+\cdots+75$ với đầy đủ các số hạng như sau
+\allowdisplaybreaks
+\begin{align}
+	&=3+7+11+15+19+23+27+31+35+39+43+47+51+55+59+63+67+71+75\nonumber\\
+	&=(3+75)+(7+71)+(11+67)+(15+63)+(19+59)+(23+55)+(27+51)+(31+47)\nonumber\\
+	&+(35+43)+39\nonumber\\
+	&=78+78+78+78+78+78+78+78+78+39\nonumber\\
+	&=78 \times 9+39\nonumber\\
+	&=702+39\nonumber\\
+	&=741.\nonumber
+\end{align}
+}
+\end{ex}
+
+\begin{ex}
+	Tìm $x$:
+	\begin{enumEXV}[\color{mautuongphan}a)]{2} %Số cột
+		\item $2752-x:5=2604$;
+		\item $1876: x=5~\text{(d 1)}$;
+		\item $x:7=5~\text{(d 2)}$;
+		\item $x \times 8+25=81$.
+	\end{enumEXV}
+\loigiai{
+\begin{enumEXV}[\color{mautuongphan}a)]{2} %Số cột
+	\item $\begin{aligned}[t]
+		2752-x:5&=2604\\
+		2752-(x:5)&=2604\\
+		x:5&=2752-2604\\
+		x:5&=148\\
+		x&=148 \times 5\\
+		x&=740.
+	\end{aligned}$
+	\item $\begin{aligned}[t]
+		1876: x&=5~~\text{(d 1)}\\
+		x&=(1876-1):5\\
+		x&=1875:5\\
+		x&=375.
+	\end{aligned}$
+	\item $\begin{aligned}[t]
+		x:7&=5~\text{(d 2)}\\
+		x&=5 \times 7+2\\
+		x&=35+2\\
+		x&=37.\\
+	\end{aligned}$
+	\item $\begin{aligned}[t]
+		x \times 8+25&=81\\
+		(x \times 8)+25&=81\\
+		x \times 8&=81-25\\
+		x \times 8&=56\\
+		x&=56:8\\
+		x&=7.
+	\end{aligned}$
+\end{enumEXV}
+}
+\end{ex}
+
+\begin{ex}
+	Một cửa hàng có 1245 cái áo. Ngày thứ nhất cửa hàng bán $\dfrac{1}{3}~\text{số}$ áo. Ngày thứ hai cửa hàng bán $\dfrac{1}{5}~\text{số}$ áo còn lại. Hỏi sau hai ngày bán cửa hàng còn lại bao nhiêu cái áo?
+	
+\loigiai{
+Ngày thứ nhất bán được số cái áo là 
+$$1245:3=415~\text{(cái áo)}$$
+Số áo còn lại của cửa hàng sau ngày thứ nhất là 
+$$1245-415=830~\text{(cái áo)}$$
+Ngày thứ hai cửa hàng bán được số áo là 
+$$830:5=166~\text{(cái áo)}$$
+Cửa hàng còn lại số áo là 
+$$830-166=664~\text{(cái áo)}$$
+Đáp số: 664 cái áo.
+}
+\end{ex}
+
+\begin{ex}
+	Hồng hỏi Cúc: \lq\lq Bây giờ là mấy giờ chiều?\rq\rq . Cúc trả lời: \lq\lq Thời gian từ lúc 12 giờ trưa đến bây giờ bằng $\dfrac{1}{3}$ thời gian từ bây giờ đến nửa đêm (tức 12 giờ đêm hôm nay)\rq\rq. Em hãy tính xem bây giờ là mấy giờ.
+\loigiai{
+Từ 12 giờ trưa đến 12 giờ đêm có 12 giờ.\\
+Ta có sơ đồ:
+\begin{center}
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1,draw=mautuongphan,fill=mautuongphan]
+		\path 
+		(0:0) coordinate (O) node[below] {bây giờ}
+		
+		+(180:2) coordinate (1) node[above] {12 giờ trưa}
+		+(0:2) coordinate (2)
+		+(0:4) coordinate (3)
+		+(0:6) coordinate (4) node[above] {12 giờ đêm}
+		;
+		\draw (1)--(4);
+		
+		\foreach \x/\g in {O,1,2,3,4}
+		\fill (\x) circle (1.5pt);
+	\end{tikzpicture}
+\end{center}
+Từ 12 giờ trưa đến bây giờ đã qua số thời gian là 
+$$10: (1+3)=4~\text{(giờ)}$$
+Vậy bây giờ là 15 giờ $(12+3=15)$ hay 3 giờ chiều.\\
+Đáp số: 3 giờ chiều.
+}
+\end{ex}
+
+
+
+\begin{center}
+	$--$ {\bf HẾT} $--$\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

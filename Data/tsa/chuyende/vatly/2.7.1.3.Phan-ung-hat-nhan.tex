@@ -1,0 +1,278 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{PHẢN ỨNG HẠT NHÂN}
+	{2.1.7.3}
+	{\namhoc}
+\end{name}
+
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\subsubsection{Phản ứng hạt nhân}
+\begin{itemize}
+\item \textit{Phản ứng hạt nhân} là quá trình biến đổi từ hạt nhân này thành hạt nhân khác.
+\item \textit{Phản ứng hạt nhân kích thích} là quá trình các hạt nhân tương tác với các hạt khác (hạt nhân, neutron, ...) tạo thành hạt nhân mới (ví dụ: phản ứng tổng hợp hạt nhân, phản ứng phân hạch).
+\item \textit{Phản ứng hạt nhân tự phát} là quá trình tự phân rã của một hạt nhân không bền thành các hạt nhân mới (ví dụ: hiện tượng phân rã hạt nhân $^{238}_{92}U$).
+\end{itemize}
+\subsubsection{Các định luật bảo toàn trong phản ứng hạt nhân}
+\begin{itemize}
+\item Xét phản ứng hạt nhân tổng quát:
+\[
+{}_{Z_1}^{A_1} \text{A} + {}_{Z_2}^{A_2}\text{B} \rightarrow {}_{Z_3}^{A_3} \text{C} + {}_{Z_4}^{A_4} \text{D}
+\]
+\begin{listEX}[1]
+	\item Bảo toàn điện tích: $Z_1 + Z_2 = Z_3 + Z_4$
+	\item Bảo toàn số nucleon: $A_1 + A_2 = A_3 + A_4$
+	\item Bảo toàn động lượng: $\vec{p}_\text{A} + \vec{p}_\text{B} = \vec{p}_\text{C} + \vec{p}_\text{D}$
+	\item Bảo toàn năng lượng toàn phần:
+	\textit{Năng lượng toàn phần bằng tổng năng lượng nghỉ và động năng của hạt nhân:}
+	\[
+	m_\text{A} c^2 + K_\text{A} + m_\text{B} c^2 + K_\text{B} = m_\text{C} c^2 + K_\text{C} + m_\text{D} c^2 + K_\text{D}
+	\]
+\end{listEX}
+\end{itemize}
+\begin{luuy}
+\begin{itemize}
+	\item Trong phản ứng hạt nhân không bảo toàn khối lượng, số neutron và năng lượng nghỉ.
+	\item Mối quan hệ giữa độ lớn động lượng và động năng $p^2=2mK \Leftrightarrow p=\sqrt{2mK}$.
+	\item Các trường hợp đặc biệt khi sử dụng định luật bảo toàn động lượng.
+	\begin{listEX}[1]
+		\item Trường hợp phóng xạ
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path
+				(0,0) coordinate (O) node[below] {$\overrightarrow{p}_\text{A}=\overrightarrow{0}$}
+				+(0:2) coordinate (C)
+				+(180:2) coordinate (D)
+				;
+				
+				\draw[-stealth, thick] (O) -- (C) node[above] {$\overrightarrow{p}_\text{C}$};
+				\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+				\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			\end{tikzpicture}
+		\end{center}
+		\[
+		^{A_1}_{Z_1}\mathrm{A} \rightarrow _{Z_3} ^{A_3}\mathrm{C} + _{Z_4} ^{A_4} \mathrm{D} \,\left( \text{Bỏ qua tia } \gamma \right)
+		\]
+		Vì \( p_\text{C} = p_\text{D} \) ta có
+		\[
+		\heva{
+			&m_\text{C} v_\text{C} = m_\text{D} v_\text{D} \Rightarrow \dfrac{m_\text{C}}{m_\text{D}} = \dfrac{v_\text{D}}{v_\text{C}} \\
+			&\sqrt{2 m_\text{C} K_\text{C}} = \sqrt{2 m_\text{D} K_\text{D}} \Rightarrow m_\text{C} = \dfrac{K_\text{D}}{K_\text{C}} \cdot m_\text{D}
+		}\Rightarrow \dfrac{m_\text{C}}{m_\text{D}} = \dfrac{v_\text{D}}{v_\text{C}} = \dfrac{K_\text{D}}{K_\text{C}}
+		\]
+		\item Có một hạt bay vuông góc với hạt khác (giả sử hạt C bay vuông góc với hạt A)
+		\immini{
+			\[
+			\begin{aligned}
+				&p_{\text{D}}^2 = p_{\text{C}}^2 + p_{\text{A}}^2
+				\\&\Rightarrow 2m_{\text{D}}K_{\text{D}} = 2m_{\text{C}}K_{\text{C}} + 2m_{\text{A}}K_{\text{A}}
+				\\&\Rightarrow m_{\text{D}}K_{\text{D}} = m_{\text{C}}K_{\text{C}} + m_{\text{A}}K_{\text{A}}
+			\end{aligned}
+			\]
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path
+				(0,0) coordinate (O)
+				+(0:3) coordinate (A)
+				+(-90:2) coordinate (C)
+				($(A)+(O)-(C)$) coordinate (D)
+				;
+				
+				\draw[-stealth, thick] (O) -- (C) node[left] {$\overrightarrow{p}_\text{C}$};
+				\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+				\draw[-stealth, thick] (O) -- (A) node[right] {$\overrightarrow{p}_\text{A}$};
+				\draw[thin] pic[draw, angle radius = 6pt]{right angle = C--O--A};
+				\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			\end{tikzpicture}
+		}
+		\item Hai hạt sinh ra cùng vận tốc
+		\immini{
+			\[
+			p_{\text{A}} = p_{\text{C}} + p_{\text{D}}
+			\Leftrightarrow m_{\text{A}} v_{\text{A}} = m_{\text{C}} v_{\text{C}} + m_{\text{D}} v_{\text{D}}
+			\]
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path
+				(0,0) coordinate (O)
+				+(0:3) coordinate (A)
+				++(0:2) coordinate (C)
+				+(0:1) coordinate (D)
+				;
+				
+				\draw[-stealth, thick] (O) -- (C) node[above] {$\overrightarrow{p}_\text{C}$};
+				\draw[-stealth, thick] (C) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+				\draw[-stealth, thick,yshift=1cm] ($(O)+(-90:3mm)$) -- ($(A)+(-90:3mm)$) node[below] {$\overrightarrow{p}_\text{A}$};
+				
+				\fill ($(O)+(-90:3mm)$) circle (1.5pt);
+				
+				\foreach \x/\g in {O/90,C/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			\end{tikzpicture}
+		}
+		\item Sản phẩm bay ra có góc lệch $\alpha$ so với đạn.
+		\immini{
+			\[
+			\begin{aligned}
+				&p_{\text{D}}^2 = p_{\text{C}}^2 + p_{\text{A}}^2 - 2p_{\text{C}}p_{\text{A}} \cos\alpha
+				\\&\Rightarrow 2m_{\text{D}} K_{\text{D}} = 2m_{\text{C}} K_{\text{C}} + 2m_{\text{A}} K_{\text{A}} - 2\sqrt{2m_{\text{C}} K_{\text{C}} 2m_{\text{A}} K_{\text{A}} \cos\alpha}
+				\\&\Rightarrow m_{\text{D}} K_{\text{D}} = m_{\text{C}} K_{\text{C}} + m_{\text{A}} K_{\text{A}} - 2 \sqrt{m_{\text{C}} K_{\text{C}} m_{\text{A}} K_{\text{A}} \cos\alpha}
+				\\&\Rightarrow \cos\alpha = \frac{m_{\text{C}} K_{\text{C}} + m_{\text{A}} K_{\text{A}} - m_{\text{D}} K_{\text{D}}}{2 \sqrt{m_{\text{C}} K_{\text{C}} m_{\text{A}} K_{\text{A}}}}
+			\end{aligned}
+			\]
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path
+				(0,0) coordinate (O)
+				+(0:3) coordinate (A)
+				++(-60:2) coordinate (C)
+				($(A)+(O)-(C)$) coordinate (D)
+				
+				;
+				
+				\draw[-stealth, thick] (O) -- (C) node[below] {$\overrightarrow{p}_\text{C}$};
+				\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+				\draw[-stealth, thick] (O) -- (A) node[right] {$\overrightarrow{p}_\text{A}$};
+				\draw[thin,dashed] (D)--(A)--(C);
+				
+				\draw[thin] pic[draw, angle radius = 12pt, "$\varphi$", angle eccentricity = 1.5]{ angle = C--O--A};
+				\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			\end{tikzpicture}
+		}
+		\item Tạo ra hai hạt giống nhau chuyển động cùng tốc độ.
+		(trong đó: A là đạn và B là hạt bia)\\
+		\immini{
+			Ta có \\$
+			\begin{aligned}
+				&p_{\text{A}} = 2p_{\text{C}} \cos \varphi
+				\\&\Rightarrow \heva{
+					&m_{\text{A}} v_{\text{A}} = 2m_{\text{C}} v_{\text{C}} \cos \varphi \\
+					&m_{\text{A}} K_{\text{A}} = 4m_{\text{C}} K_{\text{C}} \cos^2 \varphi}
+			\end{aligned}
+			$
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path
+				(0,0) coordinate (O)
+				+(0:2) coordinate (A)
+				+(-60:2) coordinate (C)
+				+(60:2) coordinate (D)
+				;
+				
+				\draw[-stealth, thick] (O) -- (C) node[below] {$\overrightarrow{p}_\text{C}$};
+				\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+				\draw[-stealth, thick] (O) -- (A) node[right] {$\overrightarrow{p}_\text{A}$};
+				\draw[thin,dashed] (D)--(A)--(C);
+				
+				\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = C--O--A};
+				
+				\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			\end{tikzpicture}
+		}
+	\end{listEX}
+\end{itemize}
+\end{luuy}
+\subsubsection{Năng lượng của phản ứng hạt nhân}
+\begin{listEX}[1]
+\item Tính theo khối lượng
+\[
+\Delta E = (m_t - m_s)c^2
+\]
+trong đó
+\begin{itemize}
+	\item $m_t = m_\text{A} + m_\text{B}$: Tổng khối lượng các hạt trước phản ứng.
+	\item $m_s = m_\text{C} + m_\text{D}$: Tổng khối lượng các hạt sau phản ứng.
+\end{itemize}
+\item Tính theo động năng
+\[
+\Delta E = K_\text{C}+K_\text{D}-K_\text{A}-K_\text{B}
+\]
+\item Tính theo độ hụt khối
+\[
+\Delta E = \left(\Delta m_\text{D}+\Delta m_\text{C}-\Delta m_\text{B}-\Delta m_\text{A}\right) \cdot c^2
+\]
+\item Tính theo năng lượng liên kết
+\[
+\Delta E = E_\text{lkD}+E_\text{lkC}-E_\text{lkB}-E_\text{lkA}
+\]
+\item Tính theo năng lượng liên kết riêng
+\[
+\Delta E = E_\text{lkrD} A_4+E_\text{lkrC} A_3- E_\text{lkrB} A_2-E_\text{lkrA} A_1
+\]
+\end{listEX}
+\begin{luuy}
+\begin{itemize}
+	\item Nếu $\Delta E > 0\colon$ Phản ứng tỏa năng lượng.
+	\item Nếu $\Delta E < 0\colon$ Phản ứng thu năng lượng.
+\end{itemize}
+\end{luuy}
+\subsubsection{Phản ứng phân hạch}
+\begin{itemize}
+\item \emph{Phản ứng phân hạch} là một hạt nhân rất nặng hấp thụ một neutron chậm sẽ trở thành hai hạt nhân trung bình, cùng với một vài neutron mới sinh ra.
+\item Phương trình phản ứng phân hạch có dạng tổng quát
+\[
+^{1}_0n + \,^{A}_Z \text{X} \rightarrow \,^{A+1}_{Z}\text{X}^* \rightarrow \,^{A_1}_{Z_1}\text{X}_1 + \,^{A_2}_{Z_2}\text{X}_2 + k^{1}_0n
+\]
+trong đó
+\begin{itemize}
+	\item $\text{X}_1$ và $\text{X}_2$ là các hạt nhân có số khối trung bình và hầu hết là các hạt nhân phân hạch;
+	\item $k=1$, $2$, $3$ là số hạt neutron được sinh ra.
+\end{itemize}
+\item Quá trình phân hạch của $^{A}_{Z}\text{X}$ là không trực tiếp mà phải trang thái kích thích $^{A+1}_{Z}\text{X}^*$ không bền vững.
+\begin{center}
+	\includegraphics[width=12cm]{image/tsa/3.1.7.3.01.pdf}
+\end{center}
+\item Phản ứng phân hạch Uranium ($^{235}_{92}$U):
+\[
+^{235}_{92}\text{U} + ^1_0n \rightarrow ^{236}_{92}\text{U} \rightarrow ^{A}_Z\text{X} + ^{A'}_Z\text{Y} + k_0 + 200\,\text{MeV}
+\]
+\item \emph{Phản ứng phân hạch dây chuyền:} Nếu sự phân hạch tiếp diễn thành một dây chuyền thì ta có phản ứng phân hạch dây chuyền, khi đó số phân hạch tăng lên nhanh chóng trong một thời gian rất ngắn và có năng lượng rất lớn được tỏa ra.
+\item Điều kiện để xảy ra phản ứng dây chuyền:
+\begin{listEX}[1]
+	\item Xét số neutron trung bình $k$ sinh ra sau mỗi phản ứng phân hạch ($k$ là hệ số neutron).
+	\begin{itemize}
+		\item Nếu $k < 1$: thì phản ứng dây chuyền không thể xảy ra.
+		\item Nếu $k = 1$: thì phản ứng dây chuyền sẽ dễ dàng tự điều khiển được.
+		\item Nếu $k > 1$: thì phản ứng dây chuyền xảy ra không điều khiển được.
+	\end{itemize}
+	\item Ngoài ra khối lượng $^{235}\text{U}$ phải đạt tới giới hạn tối thiểu gọi là khối lượng tối hạn $m_\text{th}$.
+\end{listEX}
+\begin{center}
+	\includegraphics[width=12cm]{image/tsa/3.1.7.3.02.pdf}
+\end{center}
+\end{itemize}
+\subsubsection{Phản ứng nhiệt hạch}
+\begin{itemize}
+\item \emph{Phản ứng nhiệt hạch:}
+Phản ứng nhiệt hạch là phản ứng kết hợp hai hạt nhân nhẹ thành một hạt nhân nặng hơn.
+\[
+{}^2_1\text{H} + {}^2_1\text{H} \rightarrow {}^3_1\text{H} + {}^1_0n + 3{,}25\,\text{MeV}
+\]
+\item \emph{Điều kiện xảy ra phản ứng nhiệt hạch:}
+\begin{listEX}[1]
+	\item Nhiệt độ cao khoảng từ $10^7$ K tới $10^8$ K.
+	\item Mật độ hạt nhân $n$ phải đủ lớn.
+	\item Thời gian $\Delta t$ duy trì nhiệt độ cao đủ dài 
+	\[n\cdot \Delta t>10^{14}~\mathrm{s/cm^3}\]
+\end{listEX}
+\end{itemize}
+\immini{
+\begin{itemize}
+	\item \emph{Năng lượng nhiệt hạch:}
+	\begin{itemize}
+		\item Tuy một phản ứng nhiệt hạch tỏa năng lượng ít hơn một phản ứng phân hạch nhưng nếu tính theo khối lượng nhiên liệu thì phản ứng nhiệt hạch tỏa ra năng lượng lớn hơn.
+		\item Nhiên liệu nhiệt hạch là vô tận trong thiên nhiên: đó là deuteri, triti rất nhiều trong nước sông và biển.
+		\item Về mặt sinh thái, phản ứng nhiệt hạch sạch hơn so với phản ứng phân hạch vì không có bức xạ hay cặn bã phóng xạ làm ô nhiễm môi trường.
+	\end{itemize}
+	
+\end{itemize}
+}
+{
+\includegraphics[width=5cm]{image/tsa/3.1.7.3.03.pdf}
+}

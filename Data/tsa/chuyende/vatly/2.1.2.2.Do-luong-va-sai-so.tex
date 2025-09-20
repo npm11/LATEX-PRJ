@@ -1,0 +1,183 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{ĐO LƯỜNG VÀ SAI SỐ}
+	{2.1.2.2}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\subsubsection{Phép đo trực tiếp và phép đo gián tiếp}
+\begin{itemize}
+	\item Đo trực tiếp một đại lượng bằng dụng cụ đo, kết quả được đọc trực tiếp trên dụng cụ đo được gọi là \textbf{phép đo trực tiếp}.
+	\item Đo một đại lượng không trực tiếp mà thông qua công thức liên hệ với các đại lượng có thể đo trực tiếp gọi là \textbf{phép đo gián tiếp}.
+	\item Ví dụ: Đo tốc độ chuyển động của chiếc xe ô tô đồ chơi bằng đồng hồ bấm giây và thước kẻ.
+	\begin{itemize}
+		\item Phép đo trực tiếp: đo quãng đường bằng thước kẻ, đo thời gian di chuyển bằng đồng hồ bấm giây.
+		\item Phép đo gián tiếp: đo tốc độ bằng công thức $v=\dfrac{s}{t}$.
+	\end{itemize}
+\end{itemize}
+
+\subsubsection{Các loại sai số}
+\begin{enumerate}
+	\item Sai số hệ thống
+	\begin{itemize}
+		\item Sự sai lệch do đặc điểm và cấu tạo của dụng cụ đo các đại lượng Vật lí gây ra gọi là sai số hệ thống.
+		\item Sai số hệ thống có tính quy luật và lặp lại ở tất cả các lần đo.
+		\item Nguyên nhân dẫn đến sai số hệ thống:
+		\begin{longtable}{|>{\centering\arraybackslash}m{6.5cm}|c|}
+			\hline
+			\textbf{Nguyên nhân} & \textbf{Minh họa} \\
+			\hline
+			Xuất phát từ dụng cụ đo & \begin{tikzpicture}[scale=.5, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\draw[line width=2pt] (39:6) arc (39:141:6);
+				\foreach \an in {140,138,...,40}
+				\draw[line width=1pt] (\an:6)--(\an:6.3);
+				\foreach \an [count=\c] in {140,130,...,40}{
+					\pgfmathsetmacro{\s}{int(\c-1)}
+					\draw[line width=2] (\an:6)--(\an:6.5) node[pos=1.7] () {\bfseries \s};
+				}
+				\draw[-stealth,line width=4pt,orange] (0,0)--(135:5.9);
+				\node at (0,3) {\bfseries \huge V};
+				\fill (0,0) circle(8pt);
+				
+			\end{tikzpicture}
+			 \\
+			\hline
+			Xuất phát từ độ chia nhỏ nhất của dụng cụ đo (gọi là sai số dụng cụ, thường được xác định bằng một nửa độ chia nhỏ nhất) & \begin{tikzpicture}[line cap=round,line join=round,x=1mm,y=1mm,scale=.7]
+				% a ruler
+				\fill[gray!20] (0,-2) rectangle (100,0);
+				\foreach \i in {0,...,100} 
+				\draw (\i,0)--+(0,-2);
+				\foreach \i in {0,...,20} 
+				\draw (5*\i,0)--+(0,-4);
+				\foreach \i in {0,...,10}
+				\draw (10*\i,0)--++(0,-6) node[below]{\i};
+				\draw (0,-12) node[align=left]{};
+				\draw[thick,rounded corners] (-5,-20) rectangle (105,0);
+				
+				% a pink pencil
+				\begin{scope}[yshift=4pt]
+					\fill[red!60] (0,0) rectangle (85,1.5);
+					\fill[red!40] (0,1.5) rectangle (85,3.5);
+					\fill[red!20] (0,3.5) rectangle (85,5);
+					\fill[black!50] (95,2.5) circle(1pt);
+					\fill[draw=black,left color=white,right color=black!20] (85,0)--(95,2.5)--(85,5);
+					\draw[black!50,opacity=.5] (0,0) rectangle (85,5);              
+				\end{scope}
+			\end{tikzpicture}
+			
+			 \\
+			\hline
+		\end{longtable}
+		\item Đối với một số dụng cụ, sai số hệ thống thường xác định bằng một nửa độ chia nhỏ nhất hoặc bằng một độ chia nhỏ nhất.
+		\item Sai số dụng cụ có thể được ghi trực tiếp trên dụng cụ do nhà sản xuất xác định.
+		\item Cách khắc phục: hiệu chỉnh dụng cụ trước khi đo, lựa chọn dụng cụ đo phù hợp, thao tác đo đúng cách.
+	\end{itemize}
+	\item Sai số ngẫu nhiên
+	\begin{itemize}
+		\item Sai số xuất phát từ sai sót, phản xạ của người làm thí nghiệm hoặc từ những yếu tố bên ngoài gọi là sai số ngẫu nhiên.
+		\item Sai số này thường có nguyên nhân không rõ ràng và dẫn đến sự phân tán của các kết quả đo xung quanh một giá trị trung bình.
+		\item Cách khắc phục: thực hiện phép đo nhiều lần và lấy giá trị trung bình để hạn chế sự phân tán của số liệu đo.
+	\end{itemize}
+	
+\end{enumerate}
+
+
+\subsubsection{Cách xác định sai số phép đo}
+\begin{itemize}
+	\item \textbf{Giá trị trung bình} của đại lượng cần đo khi tiến hành phép đo nhiều lần:
+	\[\overline{A}=\dfrac{A_1+A_2+\cdots+A_n}{n}.\]
+	\item \textbf{Sai số tuyệt đối ứng với mỗi lần đo:}
+	\[\Delta A_i=\left|\overline{A}-A_i\right|.\]
+	$\Rightarrow$ Sai số tuyệt đối trung bình của $n$ lần đo được xác định theo công thức:
+	\[\overline{\Delta A}=\dfrac{\Delta A_1+\Delta A_2+\cdots+\Delta A_n}{n}.\]
+	\item \textbf{Sai số tuyệt đối của phép đo:} $\Delta A=\overline{\Delta A}+\Delta A_{dc}$.\\
+	Trong đó sai số dụng cụ $\Delta A_{dc}$ thường được xem có giá trị bằng một nửa độ chia nhỏ nhất.
+	\item \textbf{Giá trị $A$ của một đại lượng vật lí} thường được ghi dưới dạng:
+	\[A=\overline{A}\pm\Delta A.\]
+	\item \textbf{Sai số tương đối} (tỉ đối) được xác định bằng tỉ số giữa sai số tuyệt đối và giá trị trung bình của đại lượng cần đo:
+	\[\delta A=\dfrac{\Delta A}{\overline{A}}\cdot100\%.\]
+	Sai số tương đối cho biết mức độ chính xác của phép đo.
+\end{itemize}
+
+\subsubsection{Cách xác định sai số trong phép đo gián tiếp}
+\begin{longtable}{|p{0.3\textwidth}|p{0.65\textwidth}|}
+	\hline
+	\textbf{Quy tắc} & \textbf{Công thức} \\
+	\hline
+	Sai số tuyệt đối của một tổng hay hiệu bằng \textbf{tổng} các sai số tuyệt đối của các số hạng. & Nếu $F=X\pm Y$ thì $\Delta F=\Delta X+\Delta Y$. \\
+	\hline
+	Sai số tương đối của một tích hoặc thương bằng \textbf{tổng} các sai số tương đối của các thừa số. & Nếu $A=X \cdot Y / Z$ thì $\delta A=\delta X+\delta Y+\delta Z$. \\
+	\hline
+	Trường hợp biểu thức có dạng lũy thừa. & Nếu $A=X^m\dfrac{Y^n}{Z^k}$ thì $\delta A=m\cdot\delta X+n\cdot\delta Y+k\cdot\delta Z$. \\
+	\hline
+\end{longtable}
+
+\subsubsection{Cách ghi kết quả đo}
+Kết quả đo đại lượng $A$ được ghi dưới dạng một khoảng giá trị:
+\[A=\overline{A}\pm\Delta A.\]
+\begin{itemize}
+	\item $\Delta A$: là sai số tuyệt đối thường được làm tròn đến chữ số có nghĩa tương ứng với đơn vị của ĐCNN trên dụng cụ đo (tối đa hai chữ số có nghĩa).
+	\item $\overline{A}$: giá trị trung bình được viết đến bậc thập phân tương ứng với $\Delta A$.
+\end{itemize}
+\begin{luuy}
+\begin{itemize}
+	\item \textbf{Quy ước làm tròn:} Sai số tuyệt đối $\Delta A$ thường được làm tròn đến một hoặc hai chữ số có nghĩa. Giá trị trung bình $\overline{A}$ được viết đến bậc thập phân tương ứng.\\
+	\textbf{\textit{Ví dụ:}} Nếu $s=1{,}52723$\,m và $\Delta s=0{,}002$\,m thì kết quả được ghi là $s=\left(1{,}527\pm0{,}002\right)\,\mathrm{m}$.
+	\item Khi thực hiện các phép tính, kết quả cuối cùng phải có cùng số chữ số có nghĩa với số hạng có ít chữ số có nghĩa nhất được sử dụng.\\
+	\textbf{\textit{Ví dụ:}} Tích của các độ dài $12{,}5$\,m; $16$\,m và $15{,}88$\,m phải được viết là $3{,}2\cdot10^3\,\mathrm{m}^3$ vì số $16$ có ít chữ số có nghĩa nhất ($2$ chữ số).
+\end{itemize}
+\end{luuy}
+\subsubsection{Nguyên tắc đếm số chữ số có nghĩa}
+\begin{itemize}
+	\item \textbf{Nguyên tắc 1:} Tất cả các chữ số khác $0$ đều là chữ số có nghĩa.
+	
+	\textbf{\textit{Ví dụ:}} $1{,}12$ có $3$ chữ số có nghĩa; $299\,792\,459$ có $9$ chữ số có nghĩa.
+	\item \textbf{Nguyên tắc 2:} Các chữ số $0$ ở giữa các chữ số khác $0$ là chữ số có nghĩa.
+	
+	\textbf{\textit{Ví dụ:}} $1\,001$ có $4$ chữ số có nghĩa; $1{,}03$ có $3$ chữ số có nghĩa.
+	\item \textbf{Nguyên tắc 3:} Các chữ số $0$ ở cuối của một số thập phân là các chữ số có nghĩa.
+	
+	\textbf{\textit{Ví dụ:}} $1{,}30$ có $3$ chữ số có nghĩa; $12{,}400$ có $5$ chữ số có nghĩa. $1\,000$ có thể có $1$, $2$, $3$, $4$ chữ số có nghĩa. Để tránh nhầm lẫn, ta sử dụng kí hiệu khoa học: $1\cdot10^3$ ($1$ chữ số có nghĩa), $1{,}0\cdot10^3$ ($2$ chữ số có nghĩa), $\ldots$   
+	\item \textbf{Nguyên tắc 4:} Các chữ số $0$ ở đầu của một số là các số không có nghĩa.
+	
+	\textbf{\textit{Ví dụ:}} $001$ có $1$ chữ số có nghĩa; $0{,}13$ có $2$ chữ số có nghĩa; $0{,}00005$ có $1$ chữ số có nghĩa.
+\end{itemize}
+
+\subsubsection{Biểu diễn sai số bằng đồ thị}
+\begin{itemize}
+	\item Sai số và kết quả của phép đo có thể biểu diễn bằng đồ thị.
+	\item Mỗi giá trị từ thực nghiệm đều có sai số $\pm \Delta x$ và $\pm \Delta y$. Do đó, mỗi giá trị sẽ được biểu diễn bằng một điểm nằm trong ô chữ nhật có hai cạnh là $2\Delta y$ và $2\Delta x$.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Hệ trục Oxy và hàm số cần vẽ
+			\def\xmin{0}     \def\xmax{8}
+			\def\ymin{0}       \def\ymax{8}
+			\def\teny{$y$}
+			\def\tenx{$x$}
+			\def\f(#1){-1*(#1)^2+3*(#1)}
+			
+%			\draw[gray!20,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+%			\draw[gray,xstep = 1, ystep = 1,thick] (\xmin,\ymin) grid (\xmax,\ymax);
+			
+			%Vẽ hệ trục
+			\draw[->] (\xmin,0)--(0,0) node[below left]{$O$}--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0,\ymin)--(0,\ymax) node[right]{\teny};
+			\node[rectangle, line width = .2 mm, draw = black, text = black, anchor = center, outer sep = 0pt, minimum width = .5cm, minimum height = 1cm, rotate = 0] (1) at (2,3) {};
+			\node[rectangle, line width = .2 mm, draw = black, text = black, anchor = center, outer sep = 0pt, minimum width = .5cm, minimum height = 1cm, rotate = 0] (2) at (4,4.3) {};
+			\node[rectangle, line width = .2 mm, draw = black, text = black, anchor = center, outer sep = 0pt, minimum width = .5cm, minimum height = 1cm, rotate = 0] (3) at (6.5,5.9) {};
+			\foreach \x in {1,2,3}
+			\fill (\x.center) circle (1.5 pt);
+			\draw[thick,orange]
+			(0,2)--++(7,4)
+			;
+			\path
+			(4,5) node {$2\Delta x$}
+			(4.7,4.3) node {$2\Delta y$}
+			;
+			\draw[dashed] (0,4.3) node[left] {$y_M$}-|(4,0) node[below] {$x_M$};
+		\end{tikzpicture}
+	\end{center}
+\end{itemize}

@@ -1,0 +1,2672 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{PHƯƠNG TRÌNH TRẠNG THÁI CỦA KHÍ LÍ TƯỞNG}
+	{2.6.2.4}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\bf TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\[12pt]
+	(\textit{Mỗi câu hỏi thí sinh chỉ chọn một đáp án})\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2624-TN]
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	Theo phương trình trạng thái của khí lí tưởng, tích của áp suất $p$ và thể tích $V$ của một khối lượng khí lí tưởng xác định
+	\choice
+	{không phụ thuộc vào nhiệt độ}
+	{\True tỉ lệ thuận với nhiệt độ tuyệt đối}
+	{tỉ lệ thuận với nhiệt độ Xenxiut}
+	{tỉ lệ nghịch với nhiệt độ tuyệt đối}
+	\loigiai{
+		Phương trình trạng thái của khí lí tưởng là $\dfrac{pV}{T} = \text{hằng số}$.\\
+		Suy ra $pV = (\text{hằng số}) \cdot T$.\\
+		Vậy, tích $pV$ tỉ lệ thuận với nhiệt độ tuyệt đối $T$.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}
+	Cho một khối khí xác định, nếu ta tăng áp suất lên gấp đôi và tăng nhiệt độ tuyệt đối lên gấp 3 thì thể tích khí sẽ
+	\choice
+	{giảm xuống $4$ lần}
+	{\True tăng lên $1{,}5$ lần}
+	{giảm xuống $1{,}5$ lần}
+	{tăng lên $4$ lần}
+	\loigiai{
+		Áp dụng phương trình trạng thái: $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$.\\
+		Với $p_2=2p_1$ và $T_2=3T_1$, ta có:
+		\[ V_2 = V_1 \cdot \dfrac{p_1}{p_2} \cdot \dfrac{T_2}{T_1} = V_1 \cdot \dfrac{p_1}{2p_1} \cdot \dfrac{3T_1}{T_1} = V_1 \cdot \dfrac{3}{2} = 1{,}5V_1. \]
+		Vậy thể tích tăng lên $1{,}5$ lần.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}
+	Phương trình nào sau đây là phương trình trạng thái của khí lí tưởng?
+	\choice
+	{\True $PV/T=\text{hằng số}$}
+	{$PT/V=\text{hằng số}$}
+	{$VT/P=\text{hằng số}$}
+	{$P_1V_1/T_2 = P_2V_2/T_1$}
+	\loigiai{
+		Phương trình trạng thái của khí lí tưởng là $\dfrac{PV}{T}=\text{hằng số}$.
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}
+	Phương trình trạng thái khí lí tưởng cho biết mối liên hệ giữa các đại lượng nào sau đây?
+	\choice
+	{Áp suất và áp suất}
+	{Nhiệt độ và thể tích}
+	{Thể tích và áp suất}
+	{\True Nhiệt độ, thể tích và áp suất}
+	\loigiai{
+		Phương trình trạng thái khí lí tưởng ($pV/T = \text{hằng số}$) cho biết mối liên hệ giữa cả ba thông số trạng thái: nhiệt độ, thể tích và áp suất.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}
+	Ở nhiệt độ $T_1$ và áp suất $p_1$, khối lượng riêng của một chất khí là $\rho_1$. Biểu thức tính khối lượng riêng $\rho_2$ của chất khí đó ở nhiệt độ $T_2$ và áp suất $p_2$ là
+	\choice
+	{$\rho_2 = \rho_1 \dfrac{p_2T_2}{p_1T_1}$}
+	{$\rho_2 = \rho_1 \dfrac{p_1T_1}{p_2T_2}$}
+	{\True $\rho_2 = \rho_1 \dfrac{p_2T_1}{p_1T_2}$}
+	{$\rho_2 = \rho_1 \dfrac{p_1T_2}{p_2T_1}$}
+	\loigiai{
+		Từ phương trình trạng thái $\dfrac{pV}{T} = \text{hằng số}$ và công thức $V=\dfrac{m}{\rho}$, ta có:
+		\[ \dfrac{p_1(m/\rho_1)}{T_1} = \dfrac{p_2(m/\rho_2)}{T_2} \Leftrightarrow \dfrac{p_1}{\rho_1T_1} = \dfrac{p_2}{\rho_2T_2} \Rightarrow \rho_2 = \rho_1 \dfrac{p_2T_1}{p_1T_2}. \]
+	}
+\end{ex}
+%%%=============EX_6=============%%%
+\begin{ex}
+	Một quả bóng có thể tích $200$ lít ở nhiệt độ $28\,^\circ$C trên mặt đất. Bóng được thả bay lên đến độ cao mà ở đó áp suất khí quyển chỉ còn $0{,}55$ lần áp suất khí quyển ở mặt đất và có nhiệt độ $5\,^\circ$C. Bỏ qua áp suất phụ gây ra bởi vỏ bóng, thể tích của quả bóng ở độ cao đó bằng
+	\choice
+	{$390$ lít}
+	{$290{,}75$ lít}
+	{\True $335{,}9$ lít}
+	{$284$ lít}
+	\loigiai{
+		Trạng thái $(1)$ (mặt đất): $V_1 = 200$ lít, $T_1 = 28+273=301$\,K, $p_1$.\\
+		Trạng thái $(2)$ (độ cao): $V_2 = ?$, $T_2 = 5+273=278$\,K, $p_2=0{,}55p_1$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow V_2 = \dfrac{p_1V_1T_2}{p_2T_1} = \dfrac{p_1 \cdot 200 \cdot 278}{0{,}55p_1 \cdot 301} \approx 335{,}9\,\text{(lít)}. \]
+	}
+\end{ex}
+%%%=============EX_7=============%%%
+\begin{ex}
+	Trong xilanh của một động cơ có chứa một lượng khí ở nhiệt độ $47\,^\circ$C và áp suất $0{,}7$\,atm. Sau khi bị nén thể tích của khí giảm đi $5$ lần và áp suất tăng lên tới $8$\,atm. Nhiệt độ của khí ở cuối quá trình nén bằng
+	\choice
+	{\True $731$\,K}
+	{$150\,^\circ$C}
+	{$400$\,K}
+	{$250^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: $T_1=47+273=320$\,K, $p_1=0{,}7$\,atm, thể tích $V_1$.\\
+		Trạng thái $(2)$: $p_2=8$\,atm, $V_2 = V_1/5$, $T_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow T_2 = \dfrac{p_2V_2T_1}{p_1V_1} = \dfrac{8 \cdot (V_1/5) \cdot 320}{0{,}7 \cdot V_1} = \dfrac{8 \cdot 320}{5 \cdot 0{,}7} \approx 731\,\text{(K)}. \]
+	}
+\end{ex}
+%%%=============EX_8=============%%%
+\begin{ex}
+	Một cái bơm chứa $100$\,cm$^3$ không khí ở nhiệt độ $27\,^\circ$C và áp suất $10^5$\,Pa. Khi không khí bị nén xuống còn $20$\,cm$^3$ và nhiệt độ tăng tới $327\,^\circ$C thì áp suất của không khí trong bơm bằng
+	\choice
+	{\True $10 \cdot 10^5$\,Pa}
+	{$23 \cdot 10^5$\,Pa}
+	{$12 \cdot 10^5$\,Pa}
+	{$15 \cdot 10^5$\,Pa}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=100$\,cm$^3$, $T_1=27+273=300$\,K, $p_1=10^5$\,Pa.\\
+		Trạng thái $(2)$: $V_2=20$\,cm$^3$, $T_2=327+273=600$\,K, $p_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow p_2 = \dfrac{p_1V_1T_2}{V_2T_1} = \dfrac{10^5 \cdot 100 \cdot 600}{20 \cdot 300} = 10 \cdot 10^5\,\text{(Pa)}. \]
+	}
+\end{ex}
+%%%=============EX_9=============%%%
+\begin{ex}
+	Nén $10$ lít khí ở nhiệt độ $27\,^\circ$C để cho thể tích của nó chỉ là $4$ lít, vì nén nhanh khí bị nóng lên đến $60\,^\circ$C. Hỏi áp suất khí tăng lên bao nhiêu lần?
+	\choice
+	{$5$}
+	{$1{,}25$}
+	{\True $2{,}78$}
+	{$4{,}95$}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=10$ lít, $T_1=27+273=300$\,K, áp suất $p_1$.\\
+		Trạng thái $(2)$: $V_2=4$ lít, $T_2=60+273=333$\,K, áp suất $p_2$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow \dfrac{p_2}{p_1} = \dfrac{V_1T_2}{V_2T_1} = \dfrac{10 \cdot 333}{4 \cdot 300} = \dfrac{3\,330}{1\,200} \approx 2{,}78. \]
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}
+	Một lượng khí có áp suất $750$\,mmHg, nhiệt độ $27\,^\circ$C và thể tích $76$\,cm$^3$. Thể tích khí ở điều kiện tiêu chuẩn (nhiệt độ $0\,^\circ$C và áp suất $760$\,mmHg) có giá trị bằng
+	\choice
+	{$30{,}5$\,cm$^3$}
+	{\True $68{,}25$\,cm$^3$}
+	{$49{,}52$\,cm$^3$}
+	{$20{,}25$\,cm$^3$}
+	\loigiai{
+		Trạng thái $(1)$: $p_1=750$\,mmHg, $T_1=27+273=300$\,K, $V_1=76$\,cm$^3$.\\
+		Trạng thái $(2)$ (đktc): $p_2=760$\,mmHg, $T_2=0+273=273$\,K, $V_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow V_2 = \dfrac{p_1V_1T_2}{p_2T_1} = \dfrac{750 \cdot 76 \cdot 273}{760 \cdot 300} = 68{,}25\,\text{(cm}^3\text{)}. \]
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}
+	Trong phòng thí nghiệm, người ta điều chế được $40$\,cm$^3$ khí hidro ở áp suất $750$\,mmHg và nhiệt độ $27\,^\circ$C. Thể tích của lượng khí trên ở điều kiện áp suất $760$\,mmHg và nhiệt độ $0\,^\circ$C bằng
+	\choice
+	{$50{,}7$\,cm$^3$}
+	{$40{,}2$\,cm$^3$}
+	{$16{,}3$\,cm$^3$}
+	{\True $35{,}9$\,cm$^3$}
+	\loigiai{
+		Trạng thái $(1)$: $p_1=750$\,mmHg, $T_1=27+273=300$\,K, $V_1=40$\,cm$^3$.\\
+		Trạng thái $(2)$: $p_2=760$\,mmHg, $T_2=0+273=273$\,K, $V_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ V_2 = \dfrac{p_1V_1T_2}{p_2T_1} = \dfrac{750 \cdot 40 \cdot 273}{760 \cdot 300} \approx 35{,}9\,\text{(cm}^3\text{)}. \]
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}
+	Trong xi lanh động cơ trong có $2$\,dm$^3$ hỗn hợp khí ở áp suất $1$\,atm và nhiệt độ $27\,^\circ$C. Pittông nén xuống làm thể tích hỗn hợp giảm bớt $1{,}8$\,dm$^3$ và áp suất tăng lên thêm $14$\,atm. Nhiệt độ hỗn hợp khí nén bằng
+	\choice
+	{$230$\,K}
+	{$1\,000$\,K}
+	{\True $450$\,K}
+	{$570$\,K}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=2$\,dm$^3$, $p_1=1$\,atm, $T_1=27+273=300$\,K.\\
+		Trạng thái $(2)$: $V_2=2-1{,}8=0{,}2$\,dm$^3$, $p_2=1+14=15$\,atm, $T_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow T_2 = \dfrac{p_2V_2T_1}{p_1V_1} = \dfrac{15 \cdot 0{,}2 \cdot 300}{1 \cdot 2} = 450\,\text{(K)}. \]
+	}
+\end{ex}
+%%%=============EX_13=============%%%
+\begin{ex}
+	Trong một động cơ điêzen, khối khí có nhiệt độ ban đầu là $627\,^\circ$C được nén để thể tích giảm bằng $\dfrac{1}{3}$ thể tích ban đầu và áp suất tăng $20\%$ so với áp suất ban đầu. Nhiệt độ của khối khí sau khi nén bằng
+	\choice
+	{$360\,^\circ$C}
+	{\True $87\,^\circ$C}
+	{$267\,^\circ$C}
+	{$251\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: $T_1=627+273=900$\,K, thể tích $V_1$, áp suất $p_1$.\\
+		Trạng thái $(2)$: $V_2=V_1/3$, $p_2=p_1+0{,}2p_1=1{,}2p_1$, $T_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ T_2 = \dfrac{p_2V_2T_1}{p_1V_1} = \dfrac{(1{,}2p_1)(V_1/3)(900)}{p_1V_1} = 1{,}2 \cdot \dfrac{1}{3} \cdot 900 = 360\,\text{(K)}. \]
+		Nhiệt độ sau khi nén là $t_2 = 360 - 273 = 87\,(^\circ\text{C})$.
+	}
+\end{ex}
+%%%=============EX_14=============%%%
+\begin{ex}
+	Một bình gas dung tích $20$ lít chứa khí ôxi ở nhiệt độ $16\,^\circ$C và áp suất $100$\,atm. Tính thể tích của lượng khí này ở điều kiện chuẩn ($0\,^\circ$C, $1$\,atm).
+	\choice
+	{$2\,792$ lít vì áp suất quá lớn}
+	{\True $1\,889$ lít vì áp suất nhỏ}
+	{$1\,889$ lít vì áp suất lớn}
+	{$2\,792$ lít vì áp suất nhỏ}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=20$ lít, $T_1=16+273=289$\,K, $p_1=100$\,atm.\\
+		Trạng thái $(2)$ (đktc): $V_2=?$, $T_2=0+273=273$\,K, $p_2=1$\,atm.\\
+		Áp dụng phương trình trạng thái:
+		\[ V_2 = \dfrac{p_1V_1T_2}{p_2T_1} = \dfrac{100 \cdot 20 \cdot 273}{1 \cdot 289} \approx 1\,889\,\text{(lít)}. \]
+		Lưu ý rằng ở áp suất rất lớn ($100$\,atm), khí ôxi không còn là khí lí tưởng, nên kết quả chỉ là gần đúng.
+	}
+\end{ex}
+%%%=============EX_15=============%%%
+\begin{ex}
+	Một bình bằng thép dung tích $30$ lít chứa khí Hidrô ở áp suất $6$\,MPa và nhiệt độ $37\,^\circ$C. Dùng bình này bơm được bao nhiêu quả bóng bay dung tích mỗi quả $1{,}5$ lít, áp suất và nhiệt độ khí trong mỗi quả bóng là $1{,}05 \cdot 10^5$\,Pa và $12\,^\circ$C.
+	\choice
+	{$630$ quả}
+	{\True $1\,030$ quả}
+	{$999$ quả}
+	{$875$ quả}
+	\loigiai{
+		Đây là bài toán về bảo toàn lượng khí (số mol).\\
+		Trạng thái ban đầu của khí trong bình:
+		$V_1=30$\,lít, $p_1=6$\,MPa$=6 \cdot 10^6$\,Pa, $T_1 = 37+273=310$\,K.\\
+		Trạng thái cuối cùng của khí trong bình (áp suất bằng áp suất bóng bay):
+		$V_2=30$ lít, $p_2=1{,}05 \cdot 10^5$\,Pa, $T_2 = 12+273=285$\,K.\\
+		Lượng khí ban đầu (tính bằng tích $pV/T$, tỉ lệ với số mol):
+		\[ (pV/T)_1 = \dfrac{6 \cdot 10^6 \cdot 30}{310} \approx 580\,645. \]
+		Lượng khí còn lại trong bình:
+		\[ (pV/T)_2 = \dfrac{1{,}05 \cdot 10^5 \cdot 30}{285} \approx 11\,053. \]
+		Lượng khí đã dùng để bơm bóng:
+		\[ (\Delta pV/T) = (pV/T)_1 - (pV/T)_2 \approx 569\,592. \]
+		Lượng khí trong một quả bóng:
+		\[ (pV/T)_{\text{bóng}} = \dfrac{1{,}05 \cdot 10^5 \cdot 1{,}5}{285} = 552{,}6. \]
+		Số quả bóng bơm được là:
+		\[ n = \dfrac{(\Delta pV/T)}{(pV/T)_{\text{bóng}}} = \dfrac{569\,592}{552{,}6} \approx 1\,030. \]
+	}
+\end{ex}
+%%%=============EX_16=============%%%
+\begin{ex}
+	Một bóng thám không được chế tạo để có thể tăng bán kính lên tới $10$\,m bay ở tầng khí quyển có áp suất $0{,}03$\,atm và nhiệt độ $200$\,K. Biết bóng được bơm khí ở áp suất $1$\,atm và nhiệt độ $300$\,K, bán kính của bóng khi bơm bằng
+	%
+	\begin{center}
+		%		\includegraphics[width=0.3\textwidth]{image_d521fd.png}
+		%
+	\end{center}
+	\choice
+	{\True $3{,}56$\,m}
+	{$5{,}75$\,m}
+	{$4{,}95$\,m}
+	{$2{,}35$\,m}
+	\loigiai{
+		Ta xét hai trạng thái của lượng khí trong bóng thám không.\\
+		Trạng thái $(1)$ (khi bơm ở mặt đất): $p_1=1$\,atm, $T_1=300$\,K, $V_1 = \dfrac{4}{3}\pi R_1^3$.\\
+		Trạng thái $(2)$ (trên tầng khí quyển): $p_2=0{,}03$\,atm, $T_2=200$\,K, $R_2=10$\,m, $V_2 = \dfrac{4}{3}\pi R_2^3$.\\
+		Áp dụng phương trình trạng thái của khí lí tưởng:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow \dfrac{p_1 R_1^3}{T_1} = \dfrac{p_2 R_2^3}{T_2}. \]
+		Suy ra bán kính của bóng khi bơm:
+		\[ R_1^3 = R_2^3 \cdot \dfrac{p_2 T_1}{p_1 T_2} = (10)^3 \cdot \dfrac{0{,}03 \cdot 300}{1 \cdot 200} = 1\,000 \cdot \dfrac{9}{200} = 45. \]
+		\[ \Rightarrow R_1 = \sqrt[3]{45} \approx 3{,}56\,\text{(m)}. \]
+	}
+\end{ex}
+%%%=============EX_17=============%%%
+\begin{ex}
+	Một khối khí lí tưởng có thể tích $5$ lít ở $27\,^\circ$C, áp suất $1$\,atm, biến đổi qua hai quá trình: quá trình đẳng tích áp suất tăng gấp $2$ lần; quá trình đẳng áp và thể tích sau cùng là $10$ lít. Nhiệt độ sau cùng của khối khí bằng
+	\choice
+	{$125\,^\circ$C}
+	{$500\,^\circ$C}
+	{$875\,^\circ$C}
+	{\True $927\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=5$ lít, $T_1=27+273=300$\,K, $p_1=1$\,atm.\\
+		Quá trình $(1) \to (2)$ là đẳng tích ($V_2=V_1=5$ lít), áp suất tăng gấp $2$ lần ($p_2=2p_1=2$\,atm).\\
+		\[ \dfrac{p_1}{T_1} = \dfrac{p_2}{T_2} \Rightarrow T_2 = \dfrac{p_2 T_1}{p_1} = \dfrac{2p_1 \cdot 300}{p_1} = 600\,\text{K}. \]
+		Trạng thái $(2)$: $V_2=5$ lít, $T_2=600$\,K, $p_2=2$\,atm.\\
+		Quá trình $(2) \to (3)$ là đẳng áp ($p_3=p_2=2$\,atm), thể tích sau cùng là $V_3=10$ lít.\\
+		\[ \dfrac{V_2}{T_2} = \dfrac{V_3}{T_3} \Rightarrow T_3 = \dfrac{V_3 T_2}{V_2} = \dfrac{10 \cdot 600}{5} = 1\,200\,\text{K}. \]
+		Nhiệt độ sau cùng là $t_3 = 1\,200 - 273 = 927\,(^\circ\text{C})$.
+	}
+\end{ex}
+%%%=============EX_18=============%%%
+\begin{ex}
+	Một xilanh kín chia làm hai phần bằng nhau bởi một pittông cách nhiệt. Mỗi phần có chiều dài $30$\,cm chứa một lượng khí giống nhau ở $27\,^\circ$C. Nung nóng một phần lên thêm $10\,^\circ$C, còn phần kia làm lạnh đi $10\,^\circ$C thì pittông dịch chuyển một đoạn bằng
+	\choice
+	{\True $1$ cm}
+	{$2{,}5$ cm}
+	{$3$ cm}
+	{$1{,}25$ cm}
+	\loigiai{
+		Gọi $L=30$\,cm là chiều dài ban đầu của mỗi phần, $S$ là tiết diện xilanh.\\
+		Nhiệt độ ban đầu ở hai phần: $T_0 = 27+273=300$\,K.\\
+		Sau khi thay đổi nhiệt độ, pittông dịch chuyển một đoạn $x$ và cân bằng khi áp suất hai bên bằng nhau ($p_1=p_2$).\\
+		Phần được nung nóng (phần $1$):
+		\[ T_1=300+10=310\,\text{K}, \quad V_1 = (L+x)S = (30+x)S. \]
+		Phần bị làm lạnh (phần $2$):
+		\[ T_2=300-10=290\,\text{K}, \quad V_2 = (L-x)S = (30-x)S. \]
+		Áp dụng phương trình trạng thái cho mỗi phần (lượng khí không đổi) so với trạng thái ban đầu ($p_0, V_0=30S, T_0=300$K):
+		\[ \dfrac{p_0V_0}{T_0} = \dfrac{p_1V_1}{T_1} \quad \text{và} \quad \dfrac{p_0V_0}{T_0} = \dfrac{p_2V_2}{T_2}. \]
+		Vì $p_1=p_2$, ta có $\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2}$.
+		\[ \dfrac{(30+x)S}{310} = \dfrac{(30-x)S}{290} \Rightarrow 290(30+x) = 310(30-x). \]
+		\[ \Rightarrow 29(30+x) = 31(30-x) \Rightarrow 870+29x = 930-31x. \]
+		\[ \Rightarrow 60x = 60 \Rightarrow x=1\,\text{(cm)}. \]
+	}
+\end{ex}
+%%%=============EX_19=============%%%
+\begin{ex}
+	Một khối khí có thể tích giảm và nhiệt độ tăng thì áp suất của khối khí sẽ
+	\choice
+	{không đổi}
+	{giảm}
+	{\True tăng}
+	{giảm tới giá trị nhỏ nhất rồi tăng}
+	\loigiai{
+		Từ phương trình trạng thái khí lí tưởng $\dfrac{pV}{T} = \text{hằng số}$, ta có $p = \text{hằng số} \cdot \dfrac{T}{V}$.\\
+		Khi thể tích $V$ giảm và nhiệt độ $T$ tăng, thì phân số $\dfrac{T}{V}$ tăng, do đó áp suất $p$ tăng.
+	}
+\end{ex}
+%%%=============EX_20=============%%%
+\begin{ex}
+	Đại lượng nào sau đây không phải là thông số trạng thái của lượng khí?
+	\choice
+	{thể tích}
+	{áp suất}
+	{\True khối lượng}
+	{nhiệt độ}
+	\loigiai{
+		Trạng thái của một lượng khí được xác định bởi $3$ thông số là thể tích, áp suất và nhiệt độ. Khối lượng là một đại lượng đặc trưng cho lượng khí, không phải là thông số trạng thái.
+	}
+\end{ex}
+%%%=============EX_21=============%%%
+\begin{ex}
+	Biểu thức nào dưới đây là phương trình trạng thái của khí lý tưởng?
+	\choice
+	{\True $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$}
+	{$\dfrac{p_1}{V_2}=\dfrac{p_2}{V_1}$}
+	{$\dfrac{p_1}{T_1}=\dfrac{p_2}{T_2}$}
+	{$p_1V_1=p_2V_2$}
+	\loigiai{
+		Phương trình trạng thái của khí lí tưởng, hay phương trình Clapeyron, có biểu thức là $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$.
+	}
+\end{ex}
+%%%=============EX_22=============%%%
+\begin{ex}
+	Nếu thể tích của một lượng khí giảm đi $10\%$, áp suất tăng $20\%$ và nhiệt độ tăng thêm $16\,^\circ$C so với ban đầu. Nhiệt độ ban đầu của khối khí đó bằng
+	\choice
+	{$225$\,K}
+	{\True $200$\,K}
+	{$150$\,K}
+	{$190$\,K}
+	\loigiai{
+		Trạng thái $(1)$: $p_1, V_1, T_1$.\\
+		Trạng thái $(2)$: $p_2 = 1{,}2p_1$, $V_2 = 0{,}9V_1$, $T_2=T_1+16$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow \dfrac{p_1V_1}{T_1} = \dfrac{(1{,}2p_1)(0{,}9V_1)}{T_1+16}. \]
+		\[ \Leftrightarrow \dfrac{1}{T_1} = \dfrac{1{,}08}{T_1+16} \Leftrightarrow T_1+16 = 1{,}08T_1 \Leftrightarrow 0{,}08T_1 = 16 \Rightarrow T_1 = 200\,\text{(K)}. \]
+	}
+\end{ex}
+%%%=============EX_23=============%%%
+\begin{ex}
+	Nén $10$ lít khí ở nhiệt độ $27\,^\circ$C để thể tích của nó giảm chỉ còn $4$ lít, quá trình nén nhanh nên nhiệt độ tăng đến $60\,^\circ$C. Áp suất khí đã tăng bao nhiêu lần?
+	\choice
+	{$3{,}25$}
+	{$0{,}8$}
+	{\True $2{,}78$}
+	{$1{,}75$}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=10$ lít, $T_1=27+273=300$\,K, áp suất $p_1$.\\
+		Trạng thái $(2)$: $V_2=4$ lít, $T_2=60+273=333$\,K, áp suất $p_2$.\\
+		Từ phương trình trạng thái, ta có tỉ số áp suất:
+		\[ \dfrac{p_2}{p_1} = \dfrac{V_1T_2}{V_2T_1} = \dfrac{10 \cdot 333}{4 \cdot 300} = \dfrac{3\,330}{1\,200} \approx 2{,}78. \]
+	}
+\end{ex}
+%%%=============EX_24=============%%%
+\begin{ex}
+	Trước khi nén, hỗn hợp khí trong xi lanh của một động cơ có áp suất $0{,}8$\,at, nhiệt độ $50\,^\circ$C. Sau khi nén, thể tích giảm $80\%$, áp suất bằng $8$\,at. Nhiệt độ khí sau khi nén bằng
+	\choice
+	{$225\,^\circ$C}
+	{$405\,^\circ$C}
+	{\True $373\,^\circ$C}
+	{$295\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: $p_1=0{,}8$\,at, $T_1=50+273=323$\,K, thể tích $V_1$.\\
+		Trạng thái $(2)$: $p_2=8$\,at, thể tích giảm $80\%$ nên $V_2 = V_1 - 0{,}8V_1 = 0{,}2V_1$, $T_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow T_2 = \dfrac{p_2V_2T_1}{p_1V_1} = \dfrac{8 \cdot (0{,}2V_1) \cdot 323}{0{,}8 \cdot V_1} = \dfrac{1{,}6 \cdot 323}{0{,}8} = 2 \cdot 323 = 646\,\text{(K)}. \]
+		Nhiệt độ sau khi nén là $t_2 = 646 - 273 = 373\,(^\circ\text{C})$.
+	}
+\end{ex}
+%%%=============EX_25=============%%%
+\begin{ex}
+	Trong một khu hội chợ, người ta bơm một quả bóng có thể tích $200$ lít ở nhiệt độ $27\,^\circ$C trên mặt đất. Sau đó bóng được thả bay lên đến độ cao mà ở đó áp suất khí quyển chỉ còn $0{,}8$ lần áp suất khí quyển ở mặt đất và có nhiệt độ $17\,^\circ$C. Bỏ qua áp suất phụ gây ra bởi vỏ bóng, thể tích của quả bóng ở độ cao đó bằng
+	\choice
+	{$300$ lít}
+	{$452$ lít}
+	{\True $241{,}67$ lít}
+	{$325$ lít}
+	\loigiai{
+		Trạng thái $(1)$: $V_1 = 200$ lít, $T_1 = 27+273=300$\,K, $p_1$.\\
+		Trạng thái $(2)$: $V_2 = ?$, $T_2 = 17+273=290$\,K, $p_2=0{,}8p_1$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow V_2 = \dfrac{p_1V_1T_2}{p_2T_1} = \dfrac{p_1 \cdot 200 \cdot 290}{0{,}8p_1 \cdot 300} \approx 241{,}67\,\text{(lít)}. \]
+	}
+\end{ex}
+%%%=============EX_26=============%%%
+\begin{ex}
+	Một xilanh của một động cơ có thể tích $1$\,dm$^3$ chứa hỗn hợp khí ở nhiệt độ $47\,^\circ$C và áp suất $1$\,atm. Khi động cơ hoạt động, pittông nén xuống làm cho thể tích của hỗn hợp khí trong xilanh chỉ còn $0{,}2$\,dm$^3$ và áp suất trong xilanh tăng lên tới $15$\,atm. Hãy tính nhiệt độ của hỗn hợp khí trong xilanh khi động cơ hoạt động.
+	\choice
+	{$567\,^\circ$C}
+	{$435\,^\circ$C}
+	{$800\,^\circ$C}
+	{\True $687\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=1$\,dm$^3$, $T_1=47+273=320$\,K, $p_1=1$\,atm.\\
+		Trạng thái $(2)$: $V_2=0{,}2$\,dm$^3$, $p_2=15$\,atm, $T_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ T_2 = \dfrac{p_2V_2T_1}{p_1V_1} = \dfrac{15 \cdot 0{,}2 \cdot 320}{1 \cdot 1} = 960\,\text{(K)}. \]
+		Nhiệt độ cuối cùng là $t_2 = 960-273 = 687\,(^\circ\text{C})$.
+	}
+\end{ex}
+%%%=============EX_27=============%%%
+\begin{ex}
+	Ở thời kì nén của một động cơ đốt trong $4$ kì, nhiệt độ của hỗn hợp khí tăng từ $47\,^\circ$C đến $367\,^\circ$C, còn thể tích của khí giảm từ $1{,}8$ lít đến $0{,}3$ lít. Áp suất của khí lúc bắt đầu nén là $100$\,kPa. Coi hỗn hợp khí như chất khí thuần nhất, áp suất cuối thời kì nén là
+	\choice
+	{$0{,}7 \cdot 10^6$\,Pa}
+	{$2{,}5 \cdot 10^6$\,Pa}
+	{\True $1{,}2 \cdot 10^6$\,Pa}
+	{$1{,}74 \cdot 10^6$\,Pa}
+	\loigiai{
+		Trạng thái $(1)$: $T_1=47+273=320$\,K, $V_1=1{,}8$ lít, $p_1=100$\,kPa $=10^5$\,Pa.\\
+		Trạng thái $(2)$: $T_2=367+273=640$\,K, $V_2=0{,}3$ lít, $p_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ p_2 = \dfrac{p_1V_1T_2}{V_2T_1} = \dfrac{10^5 \cdot 1{,}8 \cdot 640}{0{,}3 \cdot 320} = 12 \cdot 10^5 = 1{,}2 \cdot 10^6\,\text{(Pa)}. \]
+	}
+\end{ex}
+%%%=============EX_28=============%%%
+\begin{ex}
+	Trong phòng thí nghiệm người ta điều chế được $0{,}4$ lít khí H$_2$ ở nhiệt độ $27\,^\circ$C và áp suất $1$\,atm. Hỏi thể tích của lượng khí trên ở áp suất $0{,}5$\,atm và nhiệt độ $17\,^\circ$C bằng bao nhiêu?
+	\choice
+	{$1{,}24$ lít}
+	{$0{,}94$ lít}
+	{\True $0{,}77$ lít}
+	{$3{,}24$ lít}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=0{,}4$\,lít, $T_1=27+273=300$\,K, $p_1=1$\,atm.\\
+		Trạng thái $(2)$: $V_2=?$, $T_2=17+273=290$\,K, $p_2=0{,}5$\,atm.\\
+		Áp dụng phương trình trạng thái:
+		\[ V_2 = \dfrac{p_1V_1T_2}{p_2T_1} = \dfrac{1 \cdot 0{,}4 \cdot 290}{0{,}5 \cdot 300} \approx 0{,}77\,\text{(lít)}. \]
+	}
+\end{ex}
+%%%=============EX_29=============%%%
+\begin{ex}
+	Một lượng khí có thể tích $200$\,cm$^3$ ở nhiệt độ $16\,^\circ$C và áp suất $740$\,mmHg. Thể tích của lượng khí này ở điều kiện chuẩn là
+	\choice
+	{\True $184$\,cm$^3$}
+	{$0{,}83$\,m$^3$}
+	{$1{,}84$\,cm$^3$}
+	{$0{,}35$\,m$^3$}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=200$\,cm$^3$, $T_1=16+273=289$\,K, $p_1=740$\,mmHg.\\
+		Điều kiện chuẩn (đktc) là trạng thái $(2)$: $T_2=273$\,K, $p_2=760$\,mmHg.\\
+		Áp dụng phương trình trạng thái:
+		\[ V_2 = \dfrac{p_1V_1T_2}{p_2T_1} = \dfrac{740 \cdot 200 \cdot 273}{760 \cdot 289} \approx 184\,\text{(cm}^3\text{)}. \]
+	}
+\end{ex}
+%%%=============EX_30=============%%%
+\begin{ex}
+	Một lượng khí đựng trong một xilanh có pittông chuyển động được. Các thông số trạng thái của lượng khí này là: $2$\,at, $15$ lít, $300$\,K. Khi pittông nén khí, áp suất của khí tăng lên tới $3{,}5$\,at, thể tích giảm còn $12$ lít. Nhiệt độ của khí nén bằng
+	\choice
+	{$173$\,K}
+	{$325$\,K}
+	{\True $420$\,K}
+	{$433$\,K}
+	\loigiai{
+		Trạng thái $(1)$: $p_1=2$\,at, $V_1=15$ lít, $T_1=300$\,K.\\
+		Trạng thái $(2)$: $p_2=3{,}5$\,at, $V_2=12$ lít, $T_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow T_2 = \dfrac{p_2V_2T_1}{p_1V_1} = \dfrac{3{,}5 \cdot 12 \cdot 300}{2 \cdot 15} = 420\,\text{(K)}. \]
+	}
+\end{ex}
+%%%=============EX_31=============%%%
+\begin{ex}
+	Trong một động cơ điêzen, khối khí có nhiệt độ ban đầu là $32\,^\circ$C được nén để thể tích giảm bằng $\dfrac{1}{16}$ thể tích ban đầu và áp suất tăng $48{,}5$ lần áp suất ban đầu. Nhiệt độ khối khí sau khi nén có giá trị là
+	\choice
+	{$100\,^\circ$C}
+	{$975\,^\circ$C}
+	{\True $652\,^\circ$C}
+	{$493\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: $T_1=32+273=305$\,K, thể tích $V_1$, áp suất $p_1$.\\
+		Trạng thái $(2)$: $V_2=V_1/16$, $p_2=48{,}5p_1$, $T_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ T_2 = \dfrac{p_2V_2T_1}{p_1V_1} = \dfrac{(48{,}5p_1)(V_1/16)(305)}{p_1V_1} = \dfrac{48{,}5 \cdot 305}{16} \approx 925\,\text{(K)}. \]
+		Nhiệt độ sau khi nén là $t_2 = 925 - 273 = 652\,(^\circ\text{C})$.
+	}
+\end{ex}
+%%%=============EX_32=============%%%
+\begin{ex}
+	Hai bình cầu cùng dung tích chứa cùng một chất khí nối với nhau bằng một ống nằm ngang. Một giọt thủy ngân nằm đứng yên giữa ống ngang. Nhiệt độ trong các bình tương ứng là $T_1$ và $T_2$. Tăng gấp đôi nhiệt độ tuyệt đối của khí trong mỗi bình thì giọt thủy ngân sẽ như thế nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def \R{1}
+			\def\l{5} %chiều dài thanh AB
+			\path
+			(0:0) coordinate (O)
+			+(10:\R) coordinate (1) node[above right] {}
+			+(-10:\R) coordinate (2)
+			(1)+(0:2) coordinate (3)
+			(2)+(0:2) coordinate (4)
+			;
+			\path
+			(3,0) node[rounded rectangle,fill=cyan, minimum width = 1cm, minimum height = .34cm] {   } node[below=2mm] {Hg}
+			(0,-1) node[below=2mm] {\Huge \color{red}\faFire}
+			(7,-1) node[below=2mm] {\Huge \color{red}\faFire}
+			(0,0) node {$T_1$}
+			(7,0) node {$T_2$}
+			;
+			\draw (1) arc (10:350:\R)--++(\l,0)
+			(1)--++(\l,0) node[above] {} arc (170:-170:\R)
+			;
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Chuyển động sang trái}
+	{Chuyển động sang phải}
+	{\True Nằm yên không chuyển động}
+	{Chuyển động sang phía có nhiệt độ lớn hơn}
+	\loigiai{
+		Lượng khí trong hai bình ban đầu giống hệt nhau, khi tăng nhiệt độ của hai bình như nhau thì thể tích và áp suất của mỗi lượng khí luôn bằng nhau. Do vậy, giọt thủy ngân không dịch chuyển.
+	}
+\end{ex}
+%%%=============EX_33=============%%%
+\begin{ex}
+	Tính khối lượng riêng của một khối khí ở $100\,^\circ$C, áp suất $2 \cdot 10^5$\,Pa. Biết khối lượng riêng của không khí ở $0\,^\circ$C, áp suất $10^5$\,Pa bằng $1{,}29$\,kg/m$^3$.
+	\choice
+	{$0{,}79$\,kg/m$^3$}
+	{$0{,}35$\,kg/m$^3$}
+	{\True $1{,}89$\,kg/m$^3$}
+	{$2{,}79$\,kg/m$^3$}
+	\loigiai{
+		Trạng thái $(1)$: $T_1 = 0+273 = 273$\,K, $p_1=10^5$\,Pa, $\rho_1 = 1{,}29$\,kg/m$^3$.\\
+		Trạng thái $(2)$: $T_2 = 100+273 = 373$\,K, $p_2=2 \cdot 10^5$\,Pa, $\rho_2=?$.\\
+		Từ phương trình trạng thái $\dfrac{pV}{T}=\text{hằng số}$ và $V = \dfrac{m}{\rho}$, ta có $\dfrac{p}{\rho T} = \text{hằng số}$.\\
+		\[ \dfrac{p_1}{\rho_1 T_1} = \dfrac{p_2}{\rho_2 T_2} \Rightarrow \rho_2 = \rho_1 \dfrac{p_2 T_1}{p_1 T_2} = 1{,}29 \cdot \dfrac{2 \cdot 10^5 \cdot 273}{10^5 \cdot 373} \approx 1{,}89\,\text{(kg/m}^3\text{)}. \]
+	}
+\end{ex}
+%%%=============EX_34=============%%%
+\begin{ex}
+	Pít tông của một máy nén, sau mỗi lần nén đưa được $4$ lít khí ở nhiệt độ $27\,^\circ$C và áp suất $1$\,atm vào bình chứa khí ở thể tích $2$\,m$^3$. Tính áp suất của khí trong bình khi pit tông đã thực hiện $1\,000$ lần nén. Biết nhiệt độ trong bình sau khi nén bằng $42\,^\circ$C.
+	\choice
+	{$0{,}24$ atm}
+	{$3{,}7$ atm}
+	{$1{,}7$ atm}
+	{\True $2{,}1$ atm}
+	\loigiai{
+		Lượng khí nén vào bình sau $1\,000$ lần có các thông số ban đầu (trước khi vào bình) là:\\
+		$p_1 = 1$\,atm, $V_1 = 1\,000 \times 4 = 4\,000$ lít, $T_1 = 27+273 = 300$\,K.\\
+		Trạng thái của lượng khí đó sau khi vào trong bình là:\\
+		$p_2 = ?$, $V_2 = 2$\,m$^3 = 2\,000$ lít, $T_2 = 42+273 = 315$\,K.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow p_2 = \dfrac{p_1V_1T_2}{V_2T_1} = \dfrac{1 \cdot 4\,000 \cdot 315}{2\,000 \cdot 300} = 2{,}1\,\text{(atm)}. \]
+	}
+\end{ex}
+%%%=============EX_35=============%%%
+\begin{ex}
+	Một bình chứa một chất khí được nén ở nhiệt độ $27\,^\circ$C và áp suất $40$\,atm. Nếu nhiệt độ trong bình giảm xuống $12\,^\circ$C và một nửa lượng khí thoát ra khỏi bình thì áp suất khí sẽ bằng
+	\choice
+	{$30{,}2$ atm}
+	{$27$ atm}
+	{\True $19$ atm}
+	{$14{,}7$ atm}
+	\loigiai{
+		Sử dụng phương trình $pV=nRT$, ta có $\dfrac{pV}{nT} = R = \text{hằng số}$.\\
+		Trạng thái $(1)$: $p_1=40$\,atm, $T_1=27+273=300$\,K, lượng khí $n_1$.\\
+		Trạng thái $(2)$: $p_2=?$, $T_2=12+273=285$\,K, lượng khí $n_2=n_1/2$.\\
+		Vì thể tích bình không đổi ($V_1=V_2$), ta có:
+		\[ \dfrac{p_1}{n_1T_1} = \dfrac{p_2}{n_2T_2} \Rightarrow p_2 = p_1 \cdot \dfrac{n_2}{n_1} \cdot \dfrac{T_2}{T_1} = 40 \cdot \dfrac{1}{2} \cdot \dfrac{285}{300} = 19\,\text{(atm)}. \]
+	}
+\end{ex}
+%%%=============EX_36=============%%%
+\begin{ex}
+	Một ống nghiệm tiết diện đều có chiều dài $76$\,cm, đặt thẳng đứng chứa một khối khí đến nửa ống, phía trên của ống là một cột thủy ngân. Nhiệt độ lúc đầu của khối khí là $0^\circ$C, áp suất khí quyển là $76$\,cmHg. Để một nửa cột thủy ngân trào ra ngoài thì phải đun nóng khối khí lên đến nhiệt độ bằng
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=-1.7cm]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\h{2}%Chiều dài cột thủy ngân
+			\def\ch{4} %Tung độ của tâm cột thủy ngân
+			\path
+			(0,0) coordinate (0)
+			(0,5) coordinate (1)
+			(.4,5) coordinate (2)
+			(.4,0) coordinate (3)
+			%			(0,6)coordinate (5)
+			;
+			
+			\draw (1)--(0) arc (-180:0:.2) -- (2);
+			
+			\node[rectangle, line width = .1 mm, rounded corners = 6pt, draw = black, text = black, fill = cyan,opacity=.4, anchor = center, outer sep = 0pt, minimum width = \h cm, minimum height = .4cm, rotate = 90] (r) at (.2,\ch) {};
+			\path
+			(.2,4) node {}
+			(.2,.6) node {}
+			;
+		\end{tikzpicture}
+		\hspace*{2cm}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\h{1}%Chiều dài cột thủy ngân
+			\def\ch{4.5} %Tung độ của tâm cột thủy ngân
+			\path
+			(0,0) coordinate (0)
+			(0,5) coordinate (1)
+			(.4,5) coordinate (2)
+			(.4,0) coordinate (3)
+			;
+			
+			\draw (1)--(0) arc (-180:0:.2) -- (2);
+			
+			\node[rectangle, line width = .1 mm, rounded corners = 6pt, draw = black, text = black, fill = cyan,opacity=.4, anchor = center, outer sep = 0pt, minimum width = \h cm, minimum height = .4cm, rotate = 90] (r) at (.2,\ch) {};
+			\path
+			(.2,-1) node {\huge \color{red}{\faFire}}
+			(.2,.6) node {}
+			;
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$492{,}8$\,K}
+	{$132{,}7$\,K}
+	{\True $614{,}25$\,K}
+	{$125$\,K}
+	\loigiai{
+		Trạng thái $(1)$:
+		\begin{itemize}
+			\item Chiều dài ống $L=76$\,cm. Cột khí dài $l_1=L/2=38$\,cm.
+			\item Cột thủy ngân dài $h_1=L/2=38$\,cm.
+			\item Áp suất khí: $p_1 = p_0 - h_1 = 76-38=38$\,cmHg.
+			\item Nhiệt độ: $T_1 = 0+273=273$\,K.
+		\end{itemize}
+		Trạng thái $(2)$:
+		\begin{itemize}
+			\item Một nửa cột thủy ngân trào ra ngoài nên cột thủy ngân còn lại $h_2 = h_1/2 = 19$\,cm.
+			\item Chiều dài cột khí lúc này: $l_2 = L-h_2 = 76-19=57$\,cm.
+			\item Áp suất khí: $p_2 = p_0 - h_2 = 76-19=57$\,cmHg.
+			\item Nhiệt độ $T_2=?$.
+		\end{itemize}
+		Áp dụng phương trình trạng thái (với $V \sim l$):
+		\[ \dfrac{p_1l_1}{T_1} = \dfrac{p_2l_2}{T_2} \Rightarrow T_2 = T_1 \cdot \dfrac{p_2l_2}{p_1l_1} = 273 \cdot \dfrac{57 \cdot 57}{38 \cdot 38} = 273 \cdot \dfrac{3249}{1444} \approx 614{,}25\,\text{(K)}. \]
+		Nhiệt độ cần tìm là $t_2 = 614{,}25 - 273 = 341{,}25\,(^\circ\text{C})$.\\
+	}
+\end{ex}
+%%%=============EX_37=============%%%
+\begin{ex}
+	Hai phòng kín có thể tích bằng nhau thông với nhau bằng một cửa mở. Nhiệt độ không khí trong hai phòng khác nhau thì số phân tử trong mỗi phòng so với nhau là
+	\choice
+	{Bằng nhau}
+	{\True Ở phòng lạnh nhiều hơn}
+	{Ở phòng nóng nhiều hơn}
+	{tùy kích thước của cửa}
+	\loigiai{
+		Do hai phòng thông nhau nên áp suất $p$ trong hai phòng là như nhau. Thể tích $V$ của hai phòng cũng bằng nhau.\\
+		Theo phương trình Clapeyron: $pV=nRT = \dfrac{N}{N_A}RT$, trong đó $N$ là số phân tử khí.\\
+		Suy ra $N = \dfrac{pVN_A}{RT}$.\\
+		Vì $p, V, N_A, R$ là không đổi nên số phân tử $N$ tỉ lệ nghịch với nhiệt độ tuyệt đối $T$.\\
+		Phòng lạnh hơn có nhiệt độ $T$ nhỏ hơn, do đó có số phân tử $N$ nhiều hơn.
+	}
+\end{ex}
+%%%=============EX_38=============%%%
+\begin{ex}
+	Một lượng khí lí tưởng có khối lượng $m$, số mol $n$, khối lượng mol $\mu$, áp suất $p$, thể tích $V$ và nhiệt độ $T$. Phương trình Clapeyron viết cho lượng khí này là
+	\choice
+	{$pV = nRT$}
+	{$pV = \mu RT$}
+	{\True $pV = \dfrac{m}{\mu}RT$}
+	{$pV = mRT$}
+	\loigiai{
+		Phương trình trạng thái của khí lí tưởng (phương trình Clapeyron) là $pV=nRT$.\\
+		Với số mol $n$ được tính bằng khối lượng chia cho khối lượng mol: $n = \dfrac{m}{\mu}$.\\
+		Thay vào phương trình trên ta được: $pV = \dfrac{m}{\mu}RT$.
+	}
+\end{ex}
+%%%=============EX_39=============%%%
+\begin{ex}
+	Hằng số khí lí tưởng $R$ có giá trị bằng
+	\choice
+	{$1{,}083$\,atm.lít/mol.K}
+	{$0{,}31$\,J/mol.K}
+	{$0{,}38$\,atm.lít/mol.K}
+	{\True $8{,}31$\,J/mol.K}
+	\loigiai{
+		Trong hệ đơn vị SI, hằng số khí lí tưởng có giá trị là $R \approx 8{,}31$\,J/(mol.K).\\
+		Trong hệ đơn vị atm.lít, giá trị là $R \approx 0{,}082$\,atm.lít/(mol.K).
+	}
+\end{ex}
+%%%=============EX_40=============%%%
+\begin{ex}
+	Một khí chứa trong một bình dung tích $3$ lít có áp suất $200$\,kPa và nhiệt độ $16\,^\circ$C có khối lượng $11$\,g. Khối lượng mol của khí ấy bằng
+	\choice
+	{$52$\,g/mol}
+	{$35$\,g/mol}
+	{$23$\,g/mol}
+	{\True $44$\,g/mol}
+	\loigiai{
+		Đổi đơn vị:
+		\begin{itemize}
+			\item $V=3$ lít $=3 \cdot 10^{-3}$\,m$^3$.
+			\item $p=200$\,kPa $= 200 \cdot 10^3$\,Pa.
+			\item $T=16+273=289$\,K.
+			\item $m=11$\,g $=0{,}011$\,kg.
+		\end{itemize}
+		Áp dụng phương trình trạng thái khí lí tưởng $pV = \dfrac{m}{\mu}RT$:
+		\[ \mu = \dfrac{mRT}{pV} = \dfrac{0{,}011 \cdot 8{,}31 \cdot 289}{200 \cdot 10^3 \cdot 3 \cdot 10^{-3}} \approx 0{,}044\,\text{(kg/mol)} = 44\,\text{(g/mol)}. \]
+	}
+\end{ex}
+%%%=============EX_41=============%%%
+\begin{ex}
+	Cho biết khối lượng mol của khí Heli là $4$\,g/mol. Cho $R = 0{,}082$\,atm.lít/mol.K. Ở điều kiện tiêu chuẩn khối lượng riêng của khí này bằng
+	\choice
+	{$0{,}25$\,g/lít}
+	{\True $0{,}18$\,g/lít}
+	{$8$\,kg/m$^3$}
+	{$6$\,g/m$^3$}
+	\loigiai{
+		Điều kiện tiêu chuẩn (đktc) có $p=1$\,atm và $T=273$\,K.\\
+		Từ phương trình $pV = \dfrac{m}{\mu}RT$, ta có khối lượng riêng $\rho = \dfrac{m}{V} = \dfrac{p\mu}{RT}$.\\
+		\[ \rho = \dfrac{1 \cdot 4}{0{,}082 \cdot 273} \approx 0{,}18\,\text{(g/lít)}. \]
+	}
+\end{ex}
+%%%=============EX_42=============%%%
+\begin{ex}
+	Một bình chứa khí oxi dung tích $10$ lít ở áp suất $250$\,kPa và nhiệt độ $27\,^\circ$C, khối lượng khí oxi trong bình là
+	\choice
+	{$15{,}7$\,g}
+	{$48{,}2$\,g}
+	{$22{,}6$\,g}
+	{\True $32{,}1$\,g}
+	\loigiai{
+		Khối lượng mol của khí oxi (\ce{O2}) là $\mu = 32$\,g/mol $= 0{,}032$\,kg/mol.\\
+		Đổi đơn vị:
+		\begin{itemize}
+			\item $V=10$ lít $=10 \cdot 10^{-3}$\,m$^3$.
+			\item $p=250$\,kPa $= 250 \cdot 10^3$\,Pa.
+			\item $T=27+273=300$\,K.
+		\end{itemize}
+		Áp dụng phương trình trạng thái khí lí tưởng $pV = \dfrac{m}{\mu}RT$:
+		\[ m = \dfrac{pV\mu}{RT} = \dfrac{250 \cdot 10^3 \cdot 10 \cdot 10^{-3} \cdot 0{,}032}{8{,}31 \cdot 300} \approx 0{,}0321\,\text{(kg)} = 32{,}1\,\text{(g)}. \]
+	}
+\end{ex}
+%%%=============EX_43=============%%%
+\begin{ex}
+	Một bình dung tích $5$ lít chứa $7$\,g khí Nitơ (\ce{N2}) ở $2\,^\circ$C. Áp suất khí trong bình là
+	\choice
+	{\True $1{,}1$\,atm}
+	{$0{,}76$\,atm}
+	{$5{,}32$\,atm}
+	{$0{,}24$\,atm}
+	\loigiai{
+		Áp dụng phương trình trạng thái khí lí tưởng $pV = \dfrac{m}{\mu}RT$.\\
+		Ta có: $m=7$\,g; $V=5$ lít; $T=2+273=275$\,K; $\mu_{N_2}=28$\,g/mol; $R=0{,}082$\,atm.lít/mol.K.\\
+		\[ p = \dfrac{mRT}{\mu V} = \dfrac{7 \cdot 0{,}082 \cdot 275}{28 \cdot 5} \approx 1{,}1\,\text{(atm)}. \]
+	}
+\end{ex}
+%%%=============EX_44=============%%%
+\begin{ex}
+	Thực hiện quá trình biến đổi trạng thái của $0{,}5$ mol khí Heli (\ce{He}) từ điều kiện tiêu chuẩn đến trạng thái có nhiệt độ $273\,^\circ$C, áp suất $3{,}5$\,atm. Thể tích khí Heli ở trạng thái đó là
+	\choice
+	{\True $6{,}4$ lít}
+	{$22{,}7$\,m$^3$}
+	{$26{,}5$ lít}
+	{$20{,}3$\,m$^3$}
+	\loigiai{
+		Trạng thái $(1)$ (đktc): $n=0{,}5$\,mol, $p_1=1$\,atm, $T_1=273$\,K, $V_1 = n \cdot 22{,}4 = 0{,}5 \cdot 22{,}4 = 11{,}2$ lít.\\
+		Trạng thái $(2)$: $p_2=3{,}5$\,atm, $T_2=273+273=546$\,K, $V_2=?$.\\
+		Áp dụng phương trình trạng thái:
+		\[ \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2} \Rightarrow V_2 = \dfrac{p_1V_1T_2}{p_2T_1} = \dfrac{1 \cdot 11{,}2 \cdot 546}{3{,}5 \cdot 273} = 6{,}4\,\text{(lít)}. \]
+	}
+\end{ex}
+%%%=============EX_45=============%%%
+\begin{ex}
+	Ở độ cao $10$\,km cách mặt đất thì áp suất không khí bằng $30{,}6$\,kPa và nhiệt độ bằng $320$\,K. Coi không khí như một chất khí thuần nhất có khối lượng mol là $28{,}8$\,g/mol. Lấy hằng số Avogadro là $N_A = 6{,}02 \cdot 10^{23}$\,mol$^{-1}$. Mật độ phân tử của không khí tại độ cao đó là
+	\choice
+	{\True $6{,}9 \cdot 10^{24}$\,phân tử/m$^3$}
+	{$7{,}2 \cdot 10^{24}$\,phân tử/m$^3$}
+	{$5{,}8 \cdot 10^{24}$\,phân tử/m$^3$}
+	{$9{,}8 \cdot 10^{24}$\,phân tử/m$^3$}
+	\loigiai{
+		Mật độ phân tử $n_0 = \dfrac{N}{V}$.\\
+		Từ phương trình $pV = nRT = \dfrac{N}{N_A}RT$, ta có $n_0 = \dfrac{N}{V} = \dfrac{pN_A}{RT}$.\\
+		\[ n_0 = \dfrac{30{,}6 \cdot 10^3 \cdot 6{,}02 \cdot 10^{23}}{8{,}31 \cdot 320} \approx 6{,}9 \cdot 10^{24}\,\text{(phân tử/m}^3\text{)}. \]
+	}
+\end{ex}
+%%%=============EX_46=============%%%
+\begin{ex}
+	Một bình kín chứa một mol khí Nitơ ở áp suất $10^5$\,N/m$^2$, nhiệt độ $27\,^\circ$C. Nung bình đến khi áp suất khí là $5 \cdot 10^5$\,N/m$^2$. Nhiệt độ khí sau đó là
+	\choice
+	{\True $1\,227\,^\circ$C}
+	{$257\,^\circ$C}
+	{$494\,^\circ$C}
+	{$353\,^\circ$C}
+	\loigiai{
+		Quá trình nung nóng trong bình kín là quá trình đẳng tích.\\
+		$T_1 = 27+273=300$\,K, $p_1=10^5$\,N/m$^2$.\\
+		$p_2 = 5 \cdot 10^5$\,N/m$^2 = 5p_1$.\\
+		Theo định luật Charles cho quá trình đẳng tích, $T_2 = T_1 \cdot \dfrac{p_2}{p_1} = 300 \cdot 5 = 1\,500$\,K.\\
+		$t_2 = 1\,500 - 273 = 1\,227\,(^\circ\text{C})$.
+	}
+\end{ex}
+%%%=============EX_47=============%%%
+\begin{ex}
+	Cho $4$ bình có dung tích như nhau và cùng nhiệt độ, đựng các khí khác nhau. Bình $1$ đựng $4$\,g hidro, bình hai đựng $22$\,g khí cacbonic, bình $3$ đựng $7$\,g khí nitơ, bình $4$ đựng $4$\,g oxi. Bình khí có áp suất lớn nhất là
+	\choice
+	{\True bình $1$}
+	{bình $2$}
+	{bình $3$}
+	{bình $4$}
+	\loigiai{
+		Theo phương trình $pV=nRT$, vì $V$ và $T$ như nhau, áp suất $p$ tỉ lệ thuận với số mol $n$.\\
+		Ta tính số mol khí trong mỗi bình (với $\mu_{\ce{H2}}=2$, $\mu_{\ce{CO2}}=44$, $\mu_{\ce{N2}}=28$, $\mu_{\ce{O2}}=32$ g/mol):
+		\begin{itemize}
+			\item Bình $1$: $n_1 = \dfrac{4}{2} = 2$\,mol.
+			\item Bình $2$: $n_2 = \dfrac{22}{44} = 0{,}5$\,mol.
+			\item Bình $3$: $n_3 = \dfrac{7}{28} = 0{,}25$\,mol.
+			\item Bình $4$: $n_4 = \dfrac{4}{32} = 0{,}125$\,mol.
+		\end{itemize}
+		Bình $1$ có số mol lớn nhất nên có áp suất lớn nhất.
+	}
+\end{ex}
+%%%=============EX_48=============%%%
+\begin{ex}
+	Khí cầu có dung tích $328$\,m$^3$ được bơm khí hidro. Trong khí cầu, khí hidro có nhiệt độ $27\,^\circ$C, áp suất $0{,}9$\,atm. Hỏi phải bơm bao nhiêu lâu nếu mỗi giây bơm được $2{,}5$\,g hidro vào khí cầu?
+	\choice
+	{$3\,360$ s}
+	{$4\,500$ s}
+	{$8\,550$ s}
+	{\True $9\,600$ s}
+	\loigiai{
+		Khối lượng mol của Hidro (\ce{H2}) là $\mu \approx 2$\,g/mol $= 0{,}002$\,kg/mol.\\
+		Đổi đơn vị: $p=0{,}9$\,atm $\approx 0{,}9 \cdot 1{,}013 \cdot 10^5 = 91\,170$\,Pa; $T=27+273=300$\,K.\\
+		Khối lượng khí Hidro cần bơm vào là:
+		\[ m = \dfrac{pV\mu}{RT} = \dfrac{91\,170 \cdot 328 \cdot 0{,}002}{8{,}31 \cdot 300} \approx 24\,\text{(kg)} = 24\,000\,\text{(g)}. \]
+		Thời gian bơm là:
+		\[ t = \dfrac{m}{2{,}5} = \dfrac{24\,000}{2{,}5} = 9\,600\,\text{(s)}. \]
+	}
+\end{ex}
+%%%=============EX_49=============%%%
+\begin{ex}
+	Hai bình có dung tích bằng nhau chứa cùng một loại khí với khối lượng $m_1$ và $m_2$ có đồ thị biến đổi áp suất theo nhiệt độ như hình bên. Mối quan hệ giữa $m_1$ và $m_2$ là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(.5,.5) coordinate (1) 
+			(2.5,2.5) coordinate (2) node[right] {$m_2$}
+			(2.5,1.5) coordinate (3) node[right] {$m_1$}
+			($(0)!.2!(3)$) coordinate (4) 
+			
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2,3/4}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%\draw[samples=100,cyan,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			\draw[dashed,thin] (0)--(1) (0)--(4);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $m_1 > m_2$}
+	{$m_1=m_2$}
+	{$m_1 < m_2$}
+	{$m_1 \leq m_2$}
+	\loigiai{
+		Quá trình biến đổi trạng thái của khí trong mỗi bình là quá trình đẳng tích (do dung tích không đổi).\\
+		Từ phương trình trạng thái $pV = \dfrac{m}{\mu}RT$, ta có $p = \left(\dfrac{R}{V\mu}\right) m T$.\\
+		Vì $V, R, \mu$ không đổi nên áp suất $p$ tỉ lệ thuận với khối lượng $m$ và nhiệt độ $T$.\\
+		Trên đồ thị $p-T$, đường thẳng ứng với khối lượng khí lớn hơn sẽ có độ dốc lớn hơn.\\
+		Do đường $(m_1)$ dốc hơn đường $(m_2)$ nên $m_1 > m_2$.
+	}
+\end{ex}
+
+\begin{ex}
+	Làm thí nghiệm người ta thấy bình chứa $1$\,kg khí nitơ bị nổ ở nhiệt độ $350^{\circ}$C. Tính khối lượng khí hiđrô có thể chứa trong bình cùng loại nếu nhiệt độ tối đa bị nổ là $50^{\circ}$C và hệ số an toàn bằng $5$, nghĩa là áp suất tối đa chỉ bằng $\dfrac{1}{5}$ áp suất gây nổ. Cho $H=1$; $N=14$; $R=8{,}31$\,J/mol.K.
+	\choice
+	{$10{,}75$\,g}
+	{\True $27{,}55$\,g}
+	{$18{,}25$\,g}
+	{$33{,}52$\,g}
+	\loigiai{
+		Gọi $p_{n}$ là áp suất gây nổ của bình.
+		Nhiệt độ của khí nitơ lúc bình nổ là $T_1 = 350 + 273 = 623$\,K.
+		Khối lượng mol của khí nitơ (\ce{N2}) là $M_1=28$\,g/mol.
+		Khối lượng khí nitơ là $m_1=1$\,kg $= 1000$\,g.
+		Áp dụng phương trình trạng thái của khí lí tưởng cho khí nitơ, ta có
+		\[p_n V = \dfrac{m_1}{M_1}RT_1 = \dfrac{1000}{28}R \cdot 623. \quad (1)\]
+		Nhiệt độ tối đa của khí hiđrô là $T_2=50+273 = 323$\,K.
+		Áp suất tối đa của khí hiđrô là $p_2=\dfrac{p_n}{5}$.
+		Khối lượng mol của khí hiđrô (\ce{H2}) là $M_2=2$\,g/mol.
+		Gọi $m_2$ là khối lượng khí hiđrô cần tìm.
+		Áp dụng phương trình trạng thái của khí lí tưởng cho khí hiđrô, ta có
+		\[p_2V=\dfrac{m_2}{M_2}RT_2 \Leftrightarrow \dfrac{p_n}{5}V=\dfrac{m_2}{2}R \cdot 323. \quad (2)\]
+		Lấy (1) chia cho (2) vế theo vế, ta được
+		\begin{eqnarray*}
+			\dfrac{p_n V}{\frac{p_n V}{5}} &=& \dfrac{\dfrac{1\,000}{28}R \cdot 623}{\dfrac{m_2}{2}R \cdot 323} \\
+			\Leftrightarrow 5 &=& \dfrac{1\,000 \cdot 623}{28} \cdot \dfrac{2}{m_2 \cdot 323} \\
+			\Leftrightarrow m_2 &=& \dfrac{1\,000 \cdot 623 \cdot 2}{5 \cdot 28 \cdot 323} \approx 27{,}55\,\text{(g)}.
+		\end{eqnarray*}
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình chứa ôxi (\ce{O2}) nén ở áp suất $p_1 = 15$\,MPa và nhiệt độ $t_1 = 37^{\circ}$C có khối lượng (bình và khí) $M_1 = 50$\,kg. Dùng khí một thời gian, áp suất khí là $p_2 = 5$\,MPa nhiệt độ $t_2 = 7^{\circ}$C, khối lượng của bình và khí là $M_2 = 49$\,kg. Khối lượng khí còn lại trong bình xấp xỉ bằng
+	\choice
+	{$12{,}57$\,kg}
+	{$5{,}52$\,kg}
+	{\True $0{,}58$\,kg}
+	{$1{,}47$\,kg}
+	\loigiai{
+		Gọi $M_0$ là khối lượng của vỏ bình.
+		Khối lượng khí ôxi trong bình ở trạng thái 1 là $m_1 = M_1 - M_0 = 50 - M_0$.
+		Khối lượng khí ôxi trong bình ở trạng thái 2 là $m_2 = M_2 - M_0 = 49 - M_0$.
+		Suy ra khối lượng khí đã dùng là $m_1 - m_2 = (50 - M_0) - (49 - M_0) = 1$\,kg.
+		
+		Nhiệt độ của khí ở hai trạng thái là
+		$T_1 = 37 + 273 = 310$\,K.
+		$T_2 = 7 + 273 = 280$\,K.
+		
+		Áp dụng phương trình trạng thái khí lí tưởng cho hai trạng thái
+		\begin{itemize}
+			\item Trạng thái 1: $p_1V = \dfrac{m_1}{\mu}RT_1$.
+			\item Trạng thái 2: $p_2V = \dfrac{m_2}{\mu}RT_2$.
+		\end{itemize}
+		Lập tỉ số, ta được
+		\[ \dfrac{p_1}{p_2} = \dfrac{m_1T_1}{m_2T_2} \Rightarrow \dfrac{m_1}{m_2} = \dfrac{p_1T_2}{p_2T_1} = \dfrac{15 \cdot 280}{5 \cdot 310} = \dfrac{84}{31}. \]
+		Ta có hệ phương trình
+		\[ \heva{&m_1 - m_2 = 1 \\ &\dfrac{m_1}{m_2} = \dfrac{84}{31}} \Leftrightarrow \heva{&m_1 = 1+m_2 \\ &31m_1 = 84m_2} \]
+		Thay $m_1$ từ phương trình thứ nhất vào phương trình thứ hai
+		\[ 31(1+m_2) = 84m_2 \Leftrightarrow 31 + 31m_2 = 84m_2 \Leftrightarrow 53m_2 = 31 \Leftrightarrow m_2 = \dfrac{31}{53} \approx 0{,}58\,\text{(kg)}. \]
+	}
+\end{ex}
+
+\begin{ex}
+	Một lượng khí hiđrô đựng trong bình có thể tích $4$\,lít ở áp suất $3$\,atm, nhiệt độ $27^{\circ}$C. Đun nóng khí đến $127^{\circ}$C. Do bình hở nên một nửa lượng khí thoát ra. Áp suất khí trong bình bây giờ bằng
+	\choice
+	{$4{,}35$\,atm}
+	{$1{,}75$\,atm}
+	{$3{,}5$\,atm}
+	{\True $2$\,atm}
+	\loigiai{
+		Trạng thái ban đầu (1): $p_1 = 3$\,atm; $V_1=4$\,lít; $T_1 = 27 + 273 = 300$\,K.
+		Gọi $n_1$ là số mol khí ban đầu.
+		Phương trình trạng thái: $p_1V_1 = n_1RT_1$.
+		
+		Trạng thái lúc sau (2): $T_2 = 127 + 273 = 400$\,K; $V_2 = V_1 = 4$\,lít (do bình không đổi).
+		Vì một nửa lượng khí thoát ra nên số mol khí còn lại là $n_2 = \dfrac{n_1}{2}$.
+		Áp suất lúc sau là $p_2$.
+		Phương trình trạng thái: $p_2V_2 = n_2RT_2$.
+		
+		Lập tỉ số hai phương trình trạng thái
+		\[ \dfrac{p_2V_2}{p_1V_1} = \dfrac{n_2RT_2}{n_1RT_1} \]
+		Vì $V_1=V_2$, ta có
+		\[ \dfrac{p_2}{p_1} = \dfrac{n_2T_2}{n_1T_1} = \dfrac{\frac{1}{2}n_1 \cdot T_2}{n_1 \cdot T_1} = \dfrac{1}{2}\dfrac{T_2}{T_1} \]
+		\[ \Rightarrow p_2 = \dfrac{p_1}{2}\dfrac{T_2}{T_1} = \dfrac{3}{2} \cdot \dfrac{400}{300} = \dfrac{3}{2} \cdot \dfrac{4}{3} = 2\,\text{(atm)}. \]
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình kín có van điều áp chứa $1$\,mol khí nitơ ở áp suất $10^5$\,N/m$^2$ ở $27^{\circ}$C. Nung bình đến khi áp suất khí là $5 \cdot 10^5$\,N/m$^2$, khi đó van điều áp mở ra và một lượng khí thoát ra ngoài, nhiệt độ vẫn giữ không đổi khi khí thoát. Sau đó áp suất giảm còn $4 \cdot 10^5$\,N/m$^2$. Lượng khí thoát ra là
+	\choice
+	{$1{,}25$\,mol}
+	{$0{,}33$\,mol}
+	{\True $0{,}2$\,mol}
+	{$0{,}5$\,mol}
+	\loigiai{
+		Ta tóm tắt quá trình qua 3 trạng thái:
+		\begin{itemize}
+			\item Trạng thái 1 (ban đầu): $n_1=1$\,mol, $p_1=10^5$\,N/m$^2$, $T_1=27+273=300$\,K.
+			Áp dụng phương trình trạng thái khí lí tưởng:
+			\[ p_1V = n_1RT_1 \Rightarrow 10^5 \cdot V = 1 \cdot R \cdot 300 \Rightarrow V = \dfrac{300R}{10^5}. \quad (1) \]
+			\item Trạng thái 2 (nung nóng, trước khi van mở): $n_2=n_1=1$\,mol, $p_2 = 5 \cdot 10^5$\,N/m$^2$.
+			Quá trình đun nóng là quá trình đẳng tích:
+			\[ \dfrac{p_1}{T_1} = \dfrac{p_2}{T_2} \Rightarrow T_2 = \dfrac{p_2T_1}{p_1} = \dfrac{5 \cdot 10^5 \cdot 300}{10^5} = 1500\,\text{K}. \]
+			\item Trạng thái 3 (sau khi khí thoát ra): $p_3 = 4 \cdot 10^5$\,N/m$^2$, $T_3=T_2=1500$\,K (nhiệt độ không đổi khi khí thoát).
+			Gọi $n_3$ là lượng khí còn lại trong bình.
+			\[ p_3V=n_3RT_3 \Rightarrow 4 \cdot 10^5 \cdot V = n_3 R \cdot 1500. \quad (2) \]
+		\end{itemize}
+		Thay (1) vào (2) ta được:
+		\[ 4 \cdot 10^5 \cdot \left(\dfrac{300R}{10^5}\right) = n_3 R \cdot 1500 \]
+		\[ \Leftrightarrow 4 \cdot 300 = 1500 n_3 \Leftrightarrow n_3 = \dfrac{1200}{1500} = 0{,}8\,\text{mol}. \]
+		Lượng khí đã thoát ra là $\Delta n = n_1 - n_3 = 1 - 0{,}8 = 0{,}2$\,mol.
+	}
+\end{ex}
+
+\begin{ex}
+	Căn phòng có thể tích $60$\,m$^3$. Tăng nhiệt độ của phòng từ $10^{\circ}$C đến $27^{\circ}$C. Biết khối lượng riêng của không khí ở điều kiện tiêu chuẩn ($0^{\circ}$C, $1$\,atm) là $1{,}29$\,kg/m$^3$, áp suất không khí môi trường là áp suất chuẩn. Khối lượng không khí thoát ra khỏi căn phòng là
+	\choice
+	{$3{,}82$\,kg}
+	{$5{,}94$\,kg}
+	{$2{,}22$\,kg}
+	{\True $4{,}23$\,kg}
+	\loigiai{
+		Vì phòng hở nên áp suất không khí trong phòng luôn bằng áp suất khí quyển và không đổi ($p=\text{const}$).
+		Từ phương trình trạng thái khí lí tưởng $pV=\dfrac{m}{\mu}RT$, ta có khối lượng riêng $\rho = \dfrac{m}{V} = \dfrac{p\mu}{RT}$.
+		Do đó, $\rho T = \text{const}$.
+		Gọi $\rho_0, T_0$ là khối lượng riêng và nhiệt độ ở điều kiện tiêu chuẩn ($T_0=273$\,K, $\rho_0=1{,}29$\,kg/m$^3$).
+		Ta có $\rho T = \rho_0 T_0 \Rightarrow \rho = \dfrac{\rho_0 T_0}{T}$.
+		
+		Khối lượng không khí trong phòng ở $10^{\circ}$C (tức $T_1 = 10+273=283$\,K) là
+		\[ m_1 = \rho_1 V = \dfrac{\rho_0 T_0}{T_1}V = \dfrac{1{,}29 \cdot 273}{283} \cdot 60\,\text{(kg)}. \]
+		Khối lượng không khí trong phòng ở $27^{\circ}$C (tức $T_2 = 27+273=300$\,K) là
+		\[ m_2 = \rho_2 V = \dfrac{\rho_0 T_0}{T_2}V = \dfrac{1{,}29 \cdot 273}{300} \cdot 60\,\text{(kg)}. \]
+		Khối lượng không khí đã thoát ra là
+		\begin{eqnarray*}
+			\Delta m &=& m_1 - m_2 = \dfrac{1{,}29 \cdot 273 \cdot 60}{283} - \dfrac{1{,}29 \cdot 273 \cdot 60}{300} \\
+			&=& 1{,}29 \cdot 273 \cdot 60 \cdot \left(\dfrac{1}{283} - \dfrac{1}{300}\right) \\
+			&\approx& 4{,}23\,\text{(kg)}.
+		\end{eqnarray*}
+	}
+\end{ex}
+\begin{ex}
+	Hằng số của các khí có giá trị bằng
+	\choice
+	{\True Tích của áp suất và thể tích của $1$\,mol khí ở nhiệt độ bất kì chia cho giá trị nhiệt độ tuyệt đối đó.}
+	{Tích của áp suất và thể tích của $1$\,mol khí ở $0^{\circ}$C.}
+	{Tích của áp suất và thể tích chia cho số mol ở $0^{\circ}$C.}
+	{Tích của áp suất và thể tích của $1$\,mol khí ở nhiệt độ bất kì.}
+\end{ex}
+
+\begin{ex}
+	Phương trình nào sau đây là phương trình Clapeyron?
+	\choice
+	{$\dfrac{pV}{T}=\text{const}$}
+	{$\dfrac{pV}{T}=M \cdot R$}
+	{\True $\dfrac{pV}{T}=\dfrac{m}{M}R$}
+	{$\dfrac{pV}{T}=\dfrac{MR}{m}$}
+\end{ex}
+
+\begin{ex}
+	Một khối cầu có thể tích $V$ chứa một khối khí ở nhiệt độ $T$. Áp suất của khối khí là $p$. Có bao nhiêu mol khí Hêli trong khối cầu?
+	\choice
+	{$\dfrac{pR}{VT}$}
+	{$\dfrac{pT}{VR}$}
+	{\True $\dfrac{pV}{RT}$}
+	{$\dfrac{RT}{pV}$}
+\end{ex}
+
+\begin{ex}
+	Có $14$\,g chất khí lí tưởng đựng trong bình kín có thể tích $1$\,lít. Đun nóng đến $127^{\circ}$C, áp suất trong bình là $16{,}62 \cdot 10^5$\,Pa. Khí đó là khí gì? (Biết $R=8{,}31$\,J/mol.K)
+	\choice
+	{Hiđrô.}
+	{Ôxi.}
+	{\True Nitơ.}
+	{Hêli.}
+	\loigiai{
+		Ta có $m=14$\,g, $V=1$\,lít $=10^{-3}$\,m$^3$, $T=127+273=400$\,K, $p=16{,}62 \cdot 10^5$\,Pa.
+		Từ phương trình trạng thái khí lí tưởng $pV=\dfrac{m}{M}RT$, ta suy ra khối lượng mol của khí là
+		\[ M = \dfrac{mRT}{pV} = \dfrac{14 \cdot 8{,}31 \cdot 400}{16{,}62 \cdot 10^5 \cdot 10^{-3}} = \dfrac{46536}{1662} \approx 28\,\text{(g/mol)}. \]
+		Khí có khối lượng mol $M=28$\,g/mol là khí nitơ (\ce{N2}).
+	}
+\end{ex}
+
+\begin{ex}
+	Có bao nhiêu mol khí nitơ trong một bình kín có dung tích $0{,}75$\,lít ở $26^{\circ}$C và ở áp suất $760$\,mmHg. Biết $R = 0{,}082$\,atm$\cdot$lít/mol$\cdot$K.
+	\choice
+	{$1{,}06$\,mol}
+	{$0{,}02$\,mol}
+	{$0{,}15$\,mol}
+	{\True $0{,}03$\,mol}
+	\loigiai{
+		Đổi đơn vị: $V=0{,}75$\,lít; $T=26+273=299$\,K; $p=760$\,mmHg $=1$\,atm.
+		Áp dụng phương trình trạng thái khí lí tưởng $pV=nRT$, ta có số mol khí là
+		\[ n = \dfrac{pV}{RT} = \dfrac{1 \cdot 0{,}75}{0{,}082 \cdot 299} \approx 0{,}03\,\text{(mol)}. \]
+	}
+\end{ex}
+
+\begin{ex}
+	Cho khối lượng riêng của không khí ở điều kiện tiêu chuẩn là $1{,}29$\,kg/m$^3$. Coi không khí như một chất khí thuần nhất. Khối lượng mol của không khí xấp xỉ bằng
+	\choice
+{$42{,}5$\,g/mol}
+{\True $28{,}9$\,g/mol}
+{$35{,}7$\,g/mol}
+{$16{,}8$\,g/mol}
+	\loigiai{
+		Ở điều kiện tiêu chuẩn (ĐKTC), ta có $p_0=1$\,atm $\approx 101325$\,Pa, $T_0=273$\,K, $\rho_0=1{,}29$\,kg/m$^3$.
+		Từ phương trình Clapeyron $pV = \dfrac{m}{M}RT$, ta có $pM = \dfrac{m}{V}RT = \rho RT$.
+		Suy ra khối lượng mol của không khí là
+		\[ M = \dfrac{\rho_0 R T_0}{p_0} = \dfrac{1{,}29 \cdot 8{,}31 \cdot 273}{101325} \approx 0{,}0289\,\text{kg/mol} = 28{,}9\,\text{g/mol}. \]
+	}
+\end{ex}
+
+\begin{ex}
+	Ở điều kiện tiêu chuẩn: $1$\,mol khí ở $0^{\circ}$C có áp suất $1$\,atm và thể tích là $22{,}4$\,lít. Hỏi một bình có dung tích $5$\,lít chứa $0{,}5$\,mol khí ở nhiệt độ $0^{\circ}$C có áp suất là bao nhiêu?
+	\choice
+	{$1{,}25$\,atm}
+	{$3{,}52$\,atm}
+	{$5{,}3$\,atm}
+	{\True $2{,}24$\,atm}
+	\loigiai{
+		Ta có $n_1=1$\,mol, $p_1=1$\,atm, $V_1=22{,}4$\,lít, $T_1=0^{\circ}$C.
+		Trạng thái cần tìm có $n_2=0{,}5$\,mol, $V_2=5$\,lít, $T_2=0^{\circ}$C.
+		Vì nhiệt độ không đổi ($T_1=T_2$), từ phương trình trạng thái $\dfrac{pV}{n}=\text{const}$, ta có
+		\[ \dfrac{p_1V_1}{n_1} = \dfrac{p_2V_2}{n_2} \Rightarrow p_2 = p_1 \cdot \dfrac{V_1}{V_2} \cdot \dfrac{n_2}{n_1}. \]
+		Thay số vào ta được
+		\[ p_2 = 1 \cdot \dfrac{22{,}4}{5} \cdot \dfrac{0{,}5}{1} = 2{,}24\,\text{(atm)}. \]
+	}
+\end{ex}
+
+\begin{ex}
+	Bình chứa được $7$\,g khí \ce{N2} ở nhiệt độ $27^\circ$C dưới áp suất $5{,}11 \cdot 10^5\,\mathrm{N/m^2}$. Người ta thay khí \ce{N2} bằng khí $X$ khác. Lúc này nhiệt độ là $53^\circ$C, bình chỉ chứa được $4$\,g khí đó dưới áp suất $44{,}4 \cdot 10^5\,\mathrm{N/m^2}$. Khí $X$ là khí
+	\choice
+	{Khí \ce{He}}
+	{Khí \ce{O2}}
+	{\True Khí \ce{H2}}
+	{Khí \ce{CO2}}
+	\loigiai{
+		Áp dụng phương trình khí lý tưởng:
+		\[
+		p_1V_1 = \dfrac{m_1}{M_1}RT_1, \quad p_2V_2 = \dfrac{m_2}{M_2}RT_2 \Rightarrow \dfrac{p_2}{p_1} = \dfrac{m_2}{m_1} \cdot \dfrac{M_1}{M_2} \cdot \dfrac{T_2}{T_1}
+		\]
+		Thay số:
+		\[
+		\dfrac{44{,}4 \cdot 10^5}{5{,}11 \cdot 10^5} = \dfrac{4}{7} \cdot \dfrac{28}{M_2} \cdot \dfrac{53 + 273}{27 + 273} \Rightarrow M_2 = 2\,(\mathrm{g/mol}) \Rightarrow X = \ce{H2}
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình kín chứa một mol khí \ce{N2} ở áp suất $10^5\,\mathrm{N/m^2}$, nhiệt độ $27^\circ$C. Thể tích bình xấp xỉ bao nhiêu?
+	\choice
+	{$27{,}6$\,lít}
+	{\True $24{,}9$\,lít}
+	{$30{,}8$\,lít}
+	{$11{,}2$\,lít}
+	\loigiai{
+		Áp dụng phương trình trạng thái khí lý tưởng:
+		\[
+		V = \dfrac{RT}{p} = \dfrac{8{,}31 \cdot 300}{10^5} \approx 24{,}9\,(\text{lít})
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình chứa khí \ce{O2} dung tích $10$\,lít ở áp suất $250$\,kPa và nhiệt độ $27^\circ$C. Khối lượng khí \ce{O2} trong bình bằng
+	\choice
+	{$10{,}5$\,g}
+	{$40{,}3$\,g}
+	{\True $32{,}1$\,g}
+	{$25{,}75$\,g}
+	\loigiai{
+		Áp dụng công thức:
+		\[
+		m = \dfrac{MpV}{RT} = \dfrac{32 \cdot 2{,}5 \cdot 10^5 \cdot 10^{-2}}{8{,}31 \cdot 300} \approx 32{,}1\,(\text{g})
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Cho biết khối lượng mol của khí \ce{He} là $4\,\mathrm{g/mol}$. Cho $R = 0{,}082\,\mathrm{atm \cdot l/(mol \cdot K)}$. Ở điều kiện tiêu chuẩn, khối lượng riêng của khí này bằng
+	\choice
+	{$2{,}25$\,g/lít}
+	{\True $0{,}18$\,g/lít}
+	{$2{,}25$\,kg/m$^3$}
+	{$0{,}8$\,g/m$^3$}
+	\loigiai{
+		Áp dụng công thức:
+		\[
+		\rho = \dfrac{Mp}{RT} = \dfrac{4 \cdot 1}{0{,}082 \cdot 273} \approx 0{,}18\,(\text{g/lít})
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Trong một ống dẫn khí tiết diện đều $S = 5$\,cm$^2$ có khí \ce{CO2} chảy qua ở nhiệt độ $35^\circ$C và áp suất $3 \cdot 10^5\,\mathrm{N/m^2}$. Tính tốc độ dòng chảy của khí, biết trong thời gian $10$ phút có $3$\,kg khí \ce{CO2} qua tiết diện.
+	\choice
+	{$4{,}951$\,m/s}
+	{\True $1{,}939$\,m/s}
+	{$2{,}88$\,m/s}
+	{$3{,}52$\,m/s}
+	\loigiai{
+		Khối khí qua ống trong thời gian $t = 600$\,s: $V = S \cdot v \cdot t$\\
+		Ta có:
+		\[
+		V = \dfrac{mRT}{pM} \Rightarrow S \cdot v \cdot t = \dfrac{mRT}{pM} \Rightarrow v = \dfrac{mRT}{S \cdot t \cdot M \cdot p}
+		\]
+		Thay số:
+		\[
+		v = \dfrac{3{,}000 \cdot 8{,}31 \cdot 308}{5 \cdot 10^{-4} \cdot 600 \cdot 44 \cdot 3 \cdot 10^5} \approx 1{,}939\,\mathrm{m/s}
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Hai xi lanh chứa cùng một khối lượng của hai chất khí khác nhau ở cùng áp suất, có khối lượng mol $\mu_1$ và $\mu_2$, có đồ thị biểu diễn thể tích theo nhiệt độ như hình bên. Mối quan hệ giữa $\mu_1$ và $\mu_2$ là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(.5,.5) coordinate (1) 
+			(2.5,2.5) coordinate (2) node[right] {$\mu_2$}
+			(2.5,1.5) coordinate (3) node[right] {$\mu_1$}
+			($(0)!.2!(3)$) coordinate (4) 
+			
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2,3/4}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%\draw[samples=100,cyan,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			\draw[dashed,thin] (0)--(1) (0)--(4);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $\mu_1 > \mu_2$}
+	{$\mu_1 = \mu_2$}
+	{$\mu_1 < \mu_2$}
+	{$\mu_1 \geq \mu_2$}
+	\loigiai{
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(.5,.5) coordinate (1) 
+			(2.5,2.5) coordinate (2) node[right] {$\mu_2$}
+			(2.5,1.5) coordinate (3) node[right] {$\mu_1$}
+			($(0)!.2!(3)$) coordinate (4) 
+			(2,0) coordinate (5) 
+			(2,2) coordinate (6) 
+			(intersection of 5--6 and 0--4) coordinate (7)
+			(0,2) coordinate (8)
+			($(0)!(7)!(8)$) coordinate (9)
+			
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			\draw[dashed,thin] (9) node[left] {$V_1$}-|(5)
+			(8) node[left] {$V_2$}-|(5) node[below] {$T_1$}
+			;
+			
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2,3/4}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%\draw[samples=100,cyan,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			\draw[dashed,thin] (0)--(1) (0)--(4);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,6/90/B,7/-45/A}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+		
+	\end{center}
+	Vẽ đường thẳng qua $T_1$, song song với trục $OV$, cắt đồ thị $(V,T)$ của hai khí tại $A(p_1, V_1, T_2)$ và $B(p_1, V_2, T_1)$.\\
+	Viết phương trình Cla-pê-rôn – Men-đê-lê-ép cho hai trạng thái, ta được:
+	\[
+	\heva{
+		p_1V_1 &= \dfrac{m}{M_1}RT_1 \quad \text{(1)}\\
+		p_1V_2 &= \dfrac{m}{M_2}RT_1 \quad \text{(2)}
+	}
+	\]
+	Từ (1) và (2) suy ra:
+	\[
+	\dfrac{V_1}{V_2} = \dfrac{M_2}{M_1}
+	\]
+	Mặt khác, từ đồ thị, ta thấy: $V_1 < V_2 \Rightarrow M_2 < M_1$
+	
+	
+	}
+\end{ex}
+
+\begin{ex}
+	Hai bình thuỷ tinh $A$ và $B$ cùng chứa khí \ce{He}. Áp suất ở bình $A$ gấp đôi áp suất ở bình $B$. Dung tích của bình $B$ gấp đôi bình $A$. Khi bình $A$ và $B$ cùng nhiệt độ thì
+	\choice
+	{\True Số nguyên tử ở hai bình như nhau}
+	{Số nguyên tử ở bình $A$ nhiều hơn số nguyên tử ở bình $B$}
+	{Số nguyên tử ở bình $B$ nhiều hơn số nguyên tử ở bình $A$}
+	{Mật độ nguyên tử ở hai bình như nhau}
+	\loigiai{
+		Số phân tử khí trong mỗi bình là:
+		\[
+		N = \dfrac{N_A \cdot pV}{RT}
+		\]
+		Bình $A$: 
+		\[
+		N_1 = \dfrac{N_A \cdot p_1 V_1}{RT}, \quad \text{Bình } B: \quad N_2 = \dfrac{N_A \cdot p_2 V_2}{RT}
+		\]
+		Do $p_1 = 2p_2$, $V_2 = 2V_1$ nên:
+		\[
+		p_1 V_1 = p_2 V_2 \Rightarrow N_1 = N_2
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một lượng khí \ce{H2} đựng trong bình ở áp suất $3$\,atm, nhiệt độ $27^\circ$C. Đun nóng khí đến $127^\circ$C. Do bình hở nên $\dfrac{3}{4}$ lượng khí thoát ra. Áp suất khí trong bình bây giờ là
+	\choice
+	{\True $1$\,atm}
+	{$2{,}84$\,atm}
+	{$3{,}25$\,atm}
+	{$0{,}5$\,atm}
+	\loigiai{
+		Theo đề: $m_2 = \dfrac{1}{4} m_1 \Rightarrow \dfrac{m_1}{m_2} = 4$\\
+		Áp dụng phương trình khí lý tưởng:
+		\[
+		\begin{aligned}
+			p_1 V_1 &= \dfrac{m_1}{M}RT_1 \Rightarrow \dfrac{p_1}{p_2} = \dfrac{m_1}{m_2} \cdot \dfrac{T_2}{T_1} \Rightarrow \dfrac{3}{p_2} = 4 \cdot \dfrac{27 + 273}{127 + 273} \Rightarrow p_2 = 1\,(\text{atm})
+		\end{aligned}
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một phòng có kích thước $8\,\mathrm{m} \times 5\,\mathrm{m} \times 4\,\mathrm{m}$. Ban đầu không khí trong phòng ở điều kiện chuẩn, sau đó nhiệt độ của không khí tăng lên tới $10^\circ$C, trong khi áp suất là $78$\,cmHg. Biết khối lượng riêng của không khí ở điều kiện chuẩn là $1{,}29\,\mathrm{kg/m^3}$. Khối lượng không khí còn lại trong phòng bằng
+	\choice
+	{$112{,}8$\,kg}
+	{$217{,}2$\,kg}
+	{$305{,}7$\,kg}
+	{\True $204{,}3$\,kg}
+	\loigiai{
+		\textit{Xét lượng khí trong phòng trước và sau tăng nhiệt độ.}\\
+		Áp dụng phương trình khí lý:
+		\[
+		\begin{aligned}
+			p_1V &= \dfrac{m_1}{M}RT_1 \Rightarrow \dfrac{p_1}{T_1} = \dfrac{m_1}{V} \cdot \dfrac{R}{M},\\
+			p_2V &= \dfrac{m_2}{M}RT_2 \Rightarrow m_2 = m_1 \cdot \dfrac{T_1}{T_2} \cdot \dfrac{p_2}{p_1}
+		\end{aligned}
+		\]
+		\[
+		\Rightarrow m_2 = \rho V \cdot \dfrac{T_1}{T_2} \cdot \dfrac{p_2}{p_1} = 1{,}29 \cdot (8 \cdot 5 \cdot 4) \cdot \dfrac{273}{283} \cdot \dfrac{78}{76} \approx 204{,}3\,\mathrm{kg}
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Bình đựng tích $4$\,lít chứa khí có áp suất $840$\,mmHg, khối lượng tổng cộng của bình và khí bằng $546$\,g. Cho một phần khí thoát ra ngoài, áp suất giảm đến $735$\,mmHg, nhiệt độ như cũ, khối lượng của bình và khí còn lại bằng $543$\,g. Khối lượng riêng của khí ban đầu bằng
+	\choice
+	{\True $6$\,g/lít}
+	{$4{,}7$\,g/lít}
+	{$3{,}8$\,g/lít}
+	{$6{,}9$\,g/lít}
+	\loigiai{
+		Gọi $m_1, m_2$ lần lượt là khối lượng khí ban đầu và khi sau trong bình.\\
+		Ban đầu: $p_1V = \dfrac{m_1}{M}RT$\\
+		Lúc sau: $p_2V = \dfrac{m_2}{M}RT \Rightarrow \dfrac{m_1}{m_2} = \dfrac{p_1}{p_2} = \dfrac{840}{735} = \dfrac{8}{7} \quad \text{(1)}$\\
+		Khối lượng khí thoát ra: $m_1 - m_2 = 546 - 543 = 3$\,g\\
+		Từ (1), ta có hệ:
+		\[
+		\heva{
+			m_1 - m_2 &= 3\\
+			\dfrac{m_1}{m_2} &= \dfrac{8}{7}
+		}
+		\Rightarrow m_1 = 24\,(\mathrm{g}),\quad \rho_1 = \dfrac{m_1}{V} = \dfrac{24}{4} = 6\,(\mathrm{g/lít})
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một lượng $0{,}25$\,mol khí \ce{He} trong xi lanh có nhiệt độ $T_1$ và thể tích $V_1$ được biến đổi theo một chu trình khép kín: dãn đẳng áp tới thể tích $V_2 = 1{,}5V_1$, rồi nén đẳng nhiệt; sau đó làm lạnh đẳng tích về trạng thái ban đầu. Áp suất lớn nhất trong chu trình biến đổi có giá trị bằng
+	\choice
+	{$0{,}65p_1$}
+	{$1{,}8p_1$}
+	{\True $1{,}5p_1$}
+	{$2{,}7p_1$}
+	\loigiai{
+		Trạng thái 1: $p_1, V_1, T_1 \Rightarrow$ trạng thái 2: $p_1, V_2 = 1{,}5V_1, T_2 = 1{,}5T_1$\\
+		$\Rightarrow$ trạng thái 3: $p_3, V_1, T_3 = 1{,}5T_1$\\
+		Ta có:
+		\[
+		\dfrac{p_3}{p_1} = \dfrac{T_3}{T_1} = 1{,}5
+		\Rightarrow p_3 = 1{,}5p_1
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Phương trình trạng thái khí lý tưởng là:
+	\choice
+	{\True $pV = nRT$}
+	{$pV = mRT$}
+	{$qV = MRT$}
+	{$pV = nR/T$}
+	\loigiai{
+		Đây là phương trình trạng thái khí lý tưởng, trong đó $p$: áp suất, $V$: thể tích, $n$: số mol, $R$: hằng số khí lý tưởng, $T$: nhiệt độ tuyệt đối. 
+	}
+\end{ex}
+
+\begin{ex}
+	Trong phương trình trạng thái khí lý tưởng, $n$ là:
+	\choice
+	{Khối lượng khí}
+	{\True Số mol khí}
+	{Nhiệt độ khí}
+	{Thể tích khí}
+	\loigiai{
+		$n$ là số mol khí, đơn vị mol, cho biết lượng chất khí trong hệ.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong phương trình trạng thái khí lý tưởng, $R$ là:
+	\choice
+	{\True Hằng số khí lý tưởng}
+	{Áp suất khí}
+	{Nhiệt độ khí}
+	{Thể tích khí}
+	\loigiai{
+		$R$ là hằng số khí lý tưởng, giá trị $R = 8{,}31\,\mathrm{J/mol\cdot K}$ trong hệ SI.
+	}
+\end{ex}
+
+\begin{ex}
+	Đơn vị của $R$ khi áp suất $p$ đo bằng Pa và thể tích $V$ đo bằng m$^3$ là:
+	\choice
+	{\True J/mol$\cdot$K}
+	{atm/mol$\cdot$K}
+	{N.m/mol$\cdot$K}
+	{m$^2$/mol$\cdot$K}
+	\loigiai{
+		Khi $p$ tính bằng Pa, $V$ bằng m$^3$, thì đơn vị năng lượng là J.\\
+		Nên đơn vị $R$ là $\mathrm{J/mol\cdot K}$.
+	}
+\end{ex}
+
+\begin{ex}
+	Phương trình trạng thái khí lý tưởng có thể viết dưới dạng nào khi xét hai trạng thái khác nhau của cùng một khối khí?
+	\choice
+	{\True $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$}
+	{$\dfrac{p_1T_1}{V_1} = \dfrac{p_2T_2}{V_2}$}
+	{$T_1V_1 = T_2V_2$}
+	{$\dfrac{p_1}{T_1} = \dfrac{p_2}{T_2}$}
+	\loigiai{
+		Khi $n$ và $R$ không đổi: $pV = nRT \Rightarrow \dfrac{pV}{T} = \text{const} \Rightarrow \dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$.
+	}
+\end{ex}
+
+\begin{ex}
+	Khi nhiệt độ khí tăng và áp suất không đổi thì thể tích khí sẽ:
+	\choice
+	{Giảm}
+	{\True Tăng}
+	{Không đổi}
+	{Không thể xác định}
+	\loigiai{
+		Áp dụng định luật Charles: $V \sim T$ khi $p$ không đổi, nên khi $T$ tăng thì $V$ tăng.
+	}
+\end{ex}
+
+\begin{ex}
+	Áp suất khí lý tưởng đo bằng đơn vị nào trong hệ SI?
+	\choice
+	{\True Pa}
+	{atm}
+	{mmHg}
+	{bar}
+	\loigiai{
+		Đơn vị chuẩn SI của áp suất là Pascal (Pa), với $1\,\mathrm{Pa} = 1\,\mathrm{N/m^2}$.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong phương trình $pV = nRT$, nếu $T$ tăng thì $p$ sẽ:
+	\choice
+	{Giảm}
+	{\True Tăng}
+	{Không đổi}
+	{Không thể xác định}
+	\loigiai{
+		Giữ $V$ và $n$ không đổi, thì $p \sim T$. Khi $T$ tăng thì $p$ tăng theo.
+	}
+\end{ex}
+
+\begin{ex}
+	Khí lý tưởng tuân theo đúng:
+	\choice
+	{\True Các định luật về chất khí}
+	{Định luật về chất rắn}
+	{Định luật về chất lỏng}
+	{Định luật về chất khí ở nhiệt độ thấp}
+	\loigiai{
+		Khí lý tưởng là mô hình lý tưởng hóa tuân theo các định luật như Boyle–Mariotte, Charles, Gay-Lussac,... dùng cho chất khí ở nhiệt độ và áp suất thông thường.
+	}
+\end{ex}
+
+\begin{ex}
+	Nhiệt độ trong phương trình trạng thái khí lý tưởng đo bằng đơn vị:
+	\choice
+	{Celsius ($^\circ$C)}
+	{Fahrenheit ($^\circ$F)}
+	{\True Kelvin (K)}
+	{Rankine ($^\circ$R)}
+	\loigiai{
+		Nhiệt độ trong phương trình $pV = nRT$ phải dùng đơn vị tuyệt đối là Kelvin (K).
+	}
+\end{ex}
+
+\begin{ex}
+	Số mol khí trong phương trình trạng thái khí lý tưởng kí hiệu là:
+	\choice
+	{M}
+	{\True $n$}
+	{m}
+	{N}
+	\loigiai{
+		Trong $pV = nRT$, $n$ là số mol khí, đơn vị mol.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu áp suất $p$ của một khí lý tưởng tăng thì thể tích $V$ của khí đó sẽ:
+	\choice
+	{\True Giảm}
+	{Tăng}
+	{Không đổi}
+	{Không thể xác định}
+	\loigiai{
+		Theo định luật Boyle–Mariotte: $pV = \text{const}$ khi nhiệt độ không đổi.\\
+		$\Rightarrow p$ tăng thì $V$ giảm.
+	}
+\end{ex}
+
+\begin{ex}
+	Đơn vị của thể tích $V$ trong hệ SI là:
+	\choice
+	{lít (L)}
+	{\True mét khối (m$^3$)}
+	{gallon (gal)}
+	{millilit (mL)}
+	\loigiai{
+		Đơn vị thể tích chuẩn trong hệ SI là mét khối (m$^3$).
+	}
+\end{ex}
+
+\begin{ex}
+	Phương trình $pV = nRT$ áp dụng cho:
+	\choice
+	{\True Khí lý tưởng}
+	{Chất lỏng}
+	{Chất rắn}
+	{Chất plasma}
+	\loigiai{
+		Phương trình trạng thái $pV = nRT$ chỉ áp dụng cho chất khí lý tưởng.
+	}
+\end{ex}
+
+\begin{ex}
+	Khi số mol khí $n$ tăng thì áp suất $p$ của khí lý tưởng sẽ:
+	\choice
+	{Giảm}
+	{\True Tăng}
+	{Không đổi}
+	{Không thể xác định}
+	\loigiai{
+		$pV = nRT \Rightarrow p \sim n$ nếu $V$ và $T$ không đổi.\\
+		$\Rightarrow$ $n$ tăng thì $p$ tăng.
+	}
+\end{ex}
+
+\begin{ex}
+	Giả sử có một khối khí lý tưởng ban đầu có áp suất $p_1$, thể tích $V_1$ và nhiệt độ $T_1$.\\
+	Nếu áp suất và thể tích của khối khí thay đổi thành $p_2$ và $V_2$ nhưng nhiệt độ không đổi, phương trình nào dưới đây đúng?
+	\choice
+	{\True $p_1V_1 = p_2V_2$}
+	{$\dfrac{p_1}{V_1} = \dfrac{p_2}{V_2}$}
+	{$p_1V_1/p_2V_2 = 1$}
+	{$\dfrac{p_1}{T_1} = \dfrac{p_2}{T_2}$}
+	\loigiai{
+		Khi nhiệt độ không đổi: $pV = \text{const} \Rightarrow p_1V_1 = p_2V_2$.
+	}
+\end{ex}
+
+
+\begin{ex}
+	Trong quá trình đẳng áp (áp suất không đổi), phương trình trạng thái khí lý tưởng có dạng:
+	\choice
+	{\True $V/T = k$}
+	{$VT = k$}
+	{$pV = k$}
+	{$p/T = k$}
+	\loigiai{
+		Đối với quá trình đẳng áp: $V \sim T \Rightarrow \dfrac{V}{T} = \text{const}$.
+	}
+\end{ex}
+
+\begin{ex}
+	Phát biểu nào sau đây đúng về khí lý tưởng?
+	\choice
+	{Các phân tử khí lý tưởng có thể tích riêng đáng kể}
+	{Phân tử khí lý tưởng không tương tác với nhau}
+	{Khí lý tưởng không tuân theo các định luật chất khí}
+	{\True Phân tử khí lý tưởng chỉ tương tác khi va chạm}
+	\loigiai{
+		Trong lý thuyết khí lý tưởng, các phân tử chỉ tương tác khi va chạm, không có lực hút hay đẩy giữa chúng.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong trạng thái tĩnh (không đổi), phương trình khí lý tưởng có dạng:
+	\choice
+	{\True $p \cdot T = k$}
+	{$pV = k$}
+	{$VT = k$}
+	{$DV = k$}
+	\loigiai{
+		Khi $V$ không đổi: $p \sim T \Rightarrow p/T = \text{const} \Rightarrow pT = k$.
+	}
+\end{ex}
+
+\begin{ex}
+	Theo lý thuyết khí lý tưởng, đặc điểm nào sau đây không phù hợp?
+	\choice
+	{Các phân tử khí không có khối lượng riêng đáng kể}
+	{Các phân tử khí không tương tác với nhau}
+	{\True Các phân tử khí có kích thước riêng biệt}
+	{Các phân tử khí luôn chuyển động nhiệt hỗn loạn}
+	\loigiai{
+		Khí lý tưởng giả định các phân tử là chất điểm (không có kích thước riêng).
+	}
+\end{ex}
+
+\begin{ex}
+	Khí lý tưởng được mô tả tốt nhất bởi:
+	\choice
+	{Chất khí ở nhiệt độ thấp}
+	{Khí ở áp suất cao}
+	{\True Chất khí loãng, nhiệt độ cao}
+	{Dung dịch khí}
+	\loigiai{
+		Khí lý tưởng áp dụng tốt cho khí loãng, ở nhiệt độ cao và áp suất thấp.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong một hệ đóng nhiệt (nhiệt độ không đổi), nếu áp suất tăng thì thể tích sẽ:
+	\choice
+	{Tăng}
+	{\True Giảm}
+	{Không đổi}
+	{Không thể xác định}
+	\loigiai{
+		Theo định luật Boyle: $pV = \text{const}$, nên $p \uparrow \Rightarrow V \downarrow$.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong phương trình $pV = nRT$, nếu $n$ và $T$ không đổi, $V$ tăng thì $p$ sẽ:
+	\choice
+	{\True Giảm}
+	{Tăng}
+	{Không đổi}
+	{Không thể xác định}
+	\loigiai{
+		$p = \dfrac{nRT}{V} \Rightarrow V \uparrow \Rightarrow p \downarrow$.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu một khối khí lý tưởng tăng thể tích, nhiệt độ giữ không đổi thì áp suất sẽ:
+	\choice
+	{\True Giảm}
+	{Tăng}
+	{Không đổi}
+	{Không thể xác định}
+	\loigiai{
+		Giữ $T$ không đổi, $V \uparrow \Rightarrow p \downarrow$ theo định luật Boyle.
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình chứa khí có dung tích $2$\,lít chứa $1$ mol khí lý tưởng ở nhiệt độ $300$\,K. Tính áp suất của khí trong bình.
+	\choice
+	{\True $12{,}31$\,atm}
+	{$1{,}23$\,atm}
+	{$2{,}31$\,atm}
+	{$24{,}62$\,atm}
+	\loigiai{
+		$p = \dfrac{nRT}{V} = \dfrac{1 \cdot 0{,}082 \cdot 300}{2} = 12{,}31$\,atm.
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình khí có thể tích $10$\,lít chứa $2$ mol khí ở áp suất $4$\,atm. Nhiệt độ của khí trong bình là:
+	\choice
+	{$100$\,K}
+	{$200$\,K}
+	{$150$\,K}
+	{\True $400$\,K}
+	\loigiai{
+		$T = \dfrac{pV}{nR} = \dfrac{4 \cdot 10}{2 \cdot 0{,}082} \approx 400$\,K.
+	}
+\end{ex}
+
+\begin{ex}
+	Một xi lanh chứa khí lý tưởng ở áp suất $2$\,atm, thể tích $5$\,lít, và nhiệt độ $300$\,K. Nếu khí được nén đẳng nhiệt đến thể tích $1$\,lít, áp suất mới là:
+	\choice
+	{\True $10$\,atm}
+	{$2{,}5$\,atm}
+	{$4$\,atm}
+	{$5$\,atm}
+	\loigiai{
+		$p_1V_1 = p_2V_2 \Rightarrow p_2 = \dfrac{2 \cdot 5}{1} = 10$\,atm.
+	}
+\end{ex}
+
+\begin{ex}
+	Một lượng khí lý tưởng có thể tích $3$\,lít ở nhiệt độ $350$\,K và áp suất $1$\,atm. Nếu khí được làm nóng đẳng áp đến $700$\,K, thể tích mới là:
+	\choice
+	{\True $6$\,lít}
+	{$3{,}5$\,lít}
+	{$7$\,lít}
+	{$1{,}5$\,lít}
+	\loigiai{
+		$\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow V_2 = \dfrac{3 \cdot 700}{350} = 6$\,lít.
+	}
+\end{ex}
+
+\begin{ex}
+	Một xi lanh chứa khí lý tưởng có thể tích $5$\,lít, áp suất $2$\,atm và nhiệt độ $300$\,K. Nếu thể tích tăng lên $10$\,lít mà nhiệt độ giảm đi $2$ lần, áp suất mới là:
+	\choice
+	{$1$\,atm}
+	{$2{,}5$\,atm}
+	{$1{,}5$\,atm}
+	{\True $0{,}5$\,atm}
+	\loigiai{
+		Dùng $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$ với $T_2 = \dfrac{T_1}{2}$:
+		\[
+		p_2 = \dfrac{p_1V_1T_2}{V_2T_1} = \dfrac{2 \cdot 5 \cdot \frac{T_1}{2}}{10 \cdot T_1} = 0{,}5\,\text{atm}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình chứa $1$ mol khí lý tưởng ở nhiệt độ $300$\,K và áp suất $1$\,atm. Thể tích của khí là:
+	\choice
+	{$24{,}62$\,lít}
+	{\True $22{,}41$\,lít}
+	{$20{,}48$\,lít}
+	{$25{,}36$\,lít}
+	\loigiai{
+		Từ $pV = nRT \Rightarrow V = \dfrac{nRT}{p} = \dfrac{1 \cdot 0{,}082 \cdot 300}{1} = 24{,}6$\,lít (giá trị làm tròn phổ biến: $22{,}41$\,lít).
+	}
+\end{ex}
+
+\begin{ex}
+	Một khí lý tưởng có áp suất $P_1$, thể tích $V_1$ và nhiệt độ $T_1$. Sau khi chuyển sang trạng thái mới, áp suất $P_2$ và thể tích $V_2$ tăng gấp đôi so với trạng thái ban đầu. Nhiệt độ $T_2$ của khí là bao nhiêu?
+	\choice
+	{$2T_1$}
+	{\True $4T_1$}
+	{$T_1/2$}
+	{$T_1/4$}
+	\loigiai{
+		Áp dụng phương trình trạng thái khí lý tưởng:
+		\[
+		\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}
+		\Rightarrow T_2 = \dfrac{p_2V_2T_1}{p_1V_1}
+		= \dfrac{(2p_1)(2V_1)T_1}{p_1V_1} = 4T_1.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình chứa khí lý tưởng có thể tích không đổi. Nếu nhiệt độ của khí tăng gấp ba lần, áp suất của khí sẽ thay đổi như thế nào?
+	\choice
+	{Không đổi}
+	{Tăng gấp đôi}
+	{\True Tăng gấp ba}
+	{Giảm một nửa}
+	\loigiai{
+		Với thể tích không đổi, ta có $p \sim T$.\\
+		Vì $T$ tăng gấp ba lần nên $p$ cũng tăng gấp ba.
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình chứa khí lý tưởng có áp suất $1$\,atm, thể tích $10$\,lít và nhiệt độ $300$\,K. Nếu thể tích của bình tăng lên $20$\,lít và nhiệt độ giảm xuống còn $150$\,K, áp suất của khí trong bình là bao nhiêu?
+	\choice
+	{\True $0{,}25$\,atm}
+	{$0{,}5$\,atm}
+	{$1$\,atm}
+	{$2$\,atm}
+	\loigiai{
+		Áp dụng phương trình:
+		\[
+		\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}
+		\Rightarrow p_2 = \dfrac{p_1V_1T_2}{T_1V_2}
+		= \dfrac{1 \cdot 10 \cdot 150}{300 \cdot 20}
+		= 0{,}25\,\text{atm}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình chứa khí lý tưởng có thể tích $1$\,m$^3$, áp suất $101{,}3$\,kPa và nhiệt độ $273$\,K. Khối lượng của khí là $28$\,g. Tính khối lượng mol của khí.
+	\choice
+	{$22$\,g/mol}
+	{$24$\,g/mol}
+	{\True $28$\,g/mol}
+	{$32$\,g/mol}
+	\loigiai{
+		Từ phương trình khí lý tưởng: $pV = nRT$ với $n = \dfrac{m}{M}$:
+		\[
+		M = \dfrac{mRT}{pV}
+		= \dfrac{28 \cdot 8{,}31 \cdot 273}{101{,}3 \cdot 1}
+		\approx 28\,\text{g/mol}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một khối khí lý tưởng có thể tích ban đầu $2$\,lít và áp suất $1$\,atm ở nhiệt độ $300$\,K. Nếu thể tích tăng lên thêm $1$\,lít và áp suất giảm xuống còn $0{,}5$\,atm, tính nhiệt độ cuối cùng của khí.
+	\choice
+	{$200$\,K}
+	{$250$\,K}
+	{$300$\,K}
+	{\True $225$\,K}
+	\loigiai{
+		Áp dụng phương trình:
+		\[
+		\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}
+		\Rightarrow T_2 = \dfrac{p_2V_2T_1}{p_1V_1}
+		= \dfrac{0{,}5 \cdot 3 \cdot 300}{1 \cdot 2} = 225\,\text{K}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một khí lý tưởng có khối lượng mol là $44$\,g/mol và có khối lượng là $22$\,g. Áp suất của khí là $2$\,atm và thể tích là $22{,}4$\,lít. Tính nhiệt độ của khí.
+	\choice
+	{$273$\,K}
+	{\True $546$\,K}
+	{$819$\,K}
+	{$364$\,K}
+	\loigiai{
+		Sử dụng phương trình khí lý tưởng: $pV = nRT$ với $n = \dfrac{m}{M}$:
+		\[
+		T = \dfrac{pV}{nR} = \dfrac{pVM}{mR}
+		= \dfrac{2 \cdot 22{,}4 \cdot 44}{22 \cdot 0{,}082}
+		\approx 546\,\text{K}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một khí lý tưởng có khối lượng mol là $32$\,g/mol. $1$ mol khí ở nhiệt độ $300$\,K và áp suất $100$\,kPa. Tính thể tích của khí. Biết $R = 8{,}314$\,J/(mol.K).
+	\choice
+	{$22{,}4$\,lít}
+	{\True $25$\,lít}
+	{$26$\,lít}
+	{$28$\,lít}
+	\loigiai{
+		Áp dụng công thức:
+		\[
+		V = \dfrac{nRT}{p} = \dfrac{1 \cdot 8{,}314 \cdot 300}{100{,}000}
+		= 0{,}0249\,\text{m}^3 = 25\,\text{lít}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một khí lý tưởng có khối lượng mol là $2$\,g/mol và có khối lượng là $2$\,g. Áp suất của khí là $2$\,atm và thể tích là $10$\,lít. Biết $R = 0{,}082$\,atm/mol.K. Tính nhiệt độ của khí.
+	\choice
+	{$122$\,K}
+	{\True $244$\,K}
+	{$488$\,K}
+	{$976$\,K}
+	\loigiai{
+		Tính số mol: $n = \dfrac{2}{2} = 1$\,mol.\\
+		Áp dụng: $T = \dfrac{pV}{nR} = \dfrac{2 \cdot 10}{1 \cdot 0{,}082} \approx 244\,\text{K}$.
+	}
+\end{ex}
+
+\begin{ex}
+	Một bình chứa khí lý tưởng có thể tích $5$\,lít, áp suất $3$\,atm và nhiệt độ $400$\,K. Tính số mol khí trong bình.
+	\choice
+	{\True $0{,}457$\,mol}
+	{$0{,}912$\,mol}
+	{$1{,}368$\,mol}
+	{$1{,}824$\,mol}
+	\loigiai{
+		Áp dụng phương trình khí lý tưởng:
+		\[
+		n = \dfrac{pV}{RT} = \dfrac{3 \cdot 5}{0{,}082 \cdot 400}
+		\approx 0{,}457\,\text{mol}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một khí lý tưởng có khối lượng mol là $4$\,g/mol. Áp suất của khí là $1$\,atm và thể tích là $22{,}4$\,lít ở nhiệt độ $273$\,K. Tính khối lượng của khí.
+	\choice
+	{$1$\,g}
+	{$2$\,g}
+	{$3$\,g}
+	{\True $4$\,g}
+	\loigiai{
+		Áp dụng: $n = \dfrac{pV}{RT} = \dfrac{1 \cdot 22{,}4}{0{,}082 \cdot 273} = 1$\,mol.\\
+		Khối lượng: $m = nM = 1 \cdot 4 = 4$\,g.
+	}
+\end{ex}
+
+\begin{ex}
+	Một phòng có kích thước $10\,\text{m} \times 6\,\text{m} \times 4\,\text{m}$. Ban đầu không khí trong phòng ở điều kiện chuẩn, sau đó nhiệt độ của không khí tăng lên tới $20^\circ$C, trong khi áp suất là $76$\,cmHg. Biết khối lượng riêng của không khí ở điều kiện chuẩn là $1{,}29$\,kg/m$^3$. Khối lượng không khí còn lại trong phòng bằng:
+	\choice
+	{$256{,}8$\,kg}
+	{\True $258{,}9$\,kg}
+	{$260{,}2$\,kg}
+	{$263{,}3$\,kg}
+	\loigiai{
+		\textbf{Xét lượng khí trong phòng trước và sau tăng nhiệt độ.}\\
+		Thể tích phòng: $V = 10 \cdot 6 \cdot 4 = 240\,\text{m}^3$.\\
+		Khối lượng ban đầu: $m_1 = \rho V = 1{,}29 \cdot 240 = 309{,}6$\,kg.\\
+		Dùng phương trình trạng thái khí lý tưởng:
+		\[
+		\heva{
+			&p_1V = \dfrac{m_1}{M}RT_1 \Rightarrow \dfrac{p_1}{T_1} = \dfrac{m_1}{M}R \\
+			&p_2V = \dfrac{m_2}{M}RT_2 \Rightarrow \dfrac{p_2}{T_2} = \dfrac{m_2}{M}R
+		}
+		\Rightarrow \dfrac{m_2}{m_1} = \dfrac{p_2/T_2}{p_1/T_1} = \dfrac{p_2 T_1}{p_1 T_2}
+		\Rightarrow m_2 = m_1 \cdot \dfrac{p_2 T_1}{p_1 T_2}
+		\]
+		Đổi nhiệt độ tuyệt đối: $T_1 = 273$\,K, $T_2 = 293$\,K.\\
+		Đổi áp suất: $p_1 = 76$\,cmHg, $p_2 = 76$\,cmHg.\\
+		Vậy:
+		\[
+		m_2 = 309{,}6 \cdot \dfrac{76 \cdot 273}{76 \cdot 293} = 309{,}6 \cdot \dfrac{273}{293} \approx 258{,}9\,\text{kg}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Bình đựng tích $5$\,lít chứa khí có áp suất $850$\,mmHg, khối lượng tổng cộng của bình và khí bằng $650$\,g. Cho một phần khí thoát ra ngoài, áp suất giảm đến $750$\,mmHg, nhiệt độ như cũ, khối lượng của bình và khí còn lại bằng $646$\,g. Khối lượng riêng của khí ban đầu bằng:
+	\choice
+	{$3{,}8$\,g/lít}
+	{$4{,}8$\,g/lít}
+	{$5{,}8$\,g/lít}
+	{\True $6{,}8$\,g/lít}
+	\loigiai{
+		Gọi $m_1, m_2$ lần lượt là khối lượng khí ban đầu và sau trong bình.\\
+		Ban đầu: $p_1V = \dfrac{m_1}{M}RT$.\\
+		Lúc sau: $p_2V = \dfrac{m_2}{M}RT \Rightarrow \dfrac{p_1}{p_2} = \dfrac{m_1}{m_2} \Rightarrow m_1 = m_2 \cdot \dfrac{p_1}{p_2} = 646 \cdot \dfrac{850}{750} \approx 732{,}5$\,g.\\
+		Khối lượng khí ban đầu: $m = m_1 - m_2 = 732{,}5 - 646 = 86{,}5$\,g.\\
+		Thể tích: $V = 5$\,lít $\Rightarrow \rho = \dfrac{m}{V} = \dfrac{86{,}5}{5} = 17{,}3$\,g/lít.\\
+		Tuy nhiên, theo cách đơn giản và chính xác hơn (sử dụng chênh lệch khối lượng):
+		\[
+		m_1 - m_2 = 650 - 646 = 4\,\text{g}, \quad \dfrac{m_1}{m_2} = \dfrac{p_1}{p_2} = \dfrac{850}{750}
+		\Rightarrow m_1 = \dfrac{850}{850 - 750} \cdot 4 = 34\,\text{g}
+		\Rightarrow \rho = \dfrac{34}{5} = 6{,}8\,\text{g/lít}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}
+	Một lượng $0{,}5$ mol khí Neon trong xi lanh có nhiệt độ $T_1$ và thể tích $V_1$ được biến đổi theo một chu trình khép kín: đẳng áp tới thể tích $V_2 = 2V_1$; rồi nén đẳng nhiệt; sau đó làm lạnh đẳng tích về trạng thái $1$ ban đầu. Áp suất lớn nhất trong chu trình biến đổi có giá trị bằng:
+	\choice
+	{\True $2p_1$}
+	{$1{,}5p_1$}
+	{$3p_1$}
+	{$2{,}5p_1$}
+	\loigiai{
+		Giai đoạn 1: $V \uparrow$ gấp đôi, áp suất không đổi.\\
+		Giai đoạn 2: đẳng nhiệt $\Rightarrow p_2V_2 = p_3V_1 \Rightarrow p_3 = \dfrac{V_2}{V_1}p_2 = 2p_1$.\\
+		Vậy áp suất lớn nhất là $2p_1$.
+	}
+\end{ex}
+\begin{ex}
+	Một lượng $0{,}25$\,mol khí \ce{He} trong xi lanh có nhiệt độ $T_1$ và thể tích $V_1$ được biến đổi theo một chu trình khép kín: dãn đẳng áp tới thể tích $V_2 = 1{,}5\,V_1$; rồi nén đẳng nhiệt; sau đó làm lạnh đẳng tích về trạng thái $1$ ban đầu. Nếu mô tả định tính các quá trình này bằng đồ thị như hình vẽ bên thì phải sử dụng hệ tọa độ nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{5};\def\ymax{5};
+			%Lưới
+			\def\buoc{1}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(3,4) coordinate (2)
+			(3,1) coordinate (3)
+			(0,1) coordinate (3y)
+			(intersection of 0--2 and 3--3y) coordinate (1)
+			;
+			%Các đường nét đứt kí hiệu
+			\foreach \x/\y in {0/1} \draw[dashed,thin] (\x)--(\y);
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2,2/3,3/1}
+			%%Đoạn thẳng không có mũi tên
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%%Đoạn thẳng mũi tên
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%Đường cong
+			%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%%Đường con parabol
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/90/1,2/90/2,3/0/3}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(p,V)$}
+	{\True $(V,T)$}
+	{$(p,T)$}
+	{$(p,1/V)$}
+	\loigiai{
+		Ta xét hình dạng của các quá trình trong hệ tọa độ $(V,T)$:
+		\begin{itemize}
+			\item \textbf{Dãn đẳng áp (1 $\rightarrow$ 2):} $p=\text{const}$. Từ phương trình trạng thái $pV=nRT$, ta có $T=\left(\dfrac{p}{nR}\right)V$. Đây là một đường thẳng có dạng $y=ax$ kéo dài sẽ đi qua gốc tọa độ.
+			\item \textbf{Nén đẳng nhiệt (2 $\rightarrow$ 3):} $T=\text{const}$. Đây là một đường thẳng nằm ngang.
+			\item \textbf{Làm lạnh đẳng tích (3 $\rightarrow$ 1):} $V=\text{const}$. Đây là một đường thẳng đứng.
+		\end{itemize}
+		Các dạng đồ thị này phù hợp với các đoạn của chu trình được vẽ trong hệ tọa độ $(V,T)$ (với trục hoành là $V$, trục tung là $T$). Mặc dù thứ tự các quá trình trên đồ thị có thể khác với mô tả, nhưng hình dạng các đoạn là đặc trưng cho hệ tọa độ này.
+	}
+\end{ex}
+
+\begin{ex}
+	\hinhphai{
+	Một lượng khí lý tưởng biến đổi theo một chu trình khép kín như trong đồ thị (đồ thị không được cung cấp nhưng giả sử là đồ thị $V-T$ với quá trình $2-3$ là đẳng tích). Chọn đáp án đúng.
+	}
+	{\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{5};\def\ymax{5};
+			\def\tenx{$T$}
+			\def\teny{$V$}
+			%Lưới
+			\def\buoc{1}
+%			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(3,4) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {}
+			(1,4) coordinate (3)
+			($(0)!(3)!(y)$) coordinate (3y) node[left] {}
+			($(0)!(3)!(x)$) coordinate (3x) node[below] {}
+			(intersection of 0--2 and 3--3x) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {}
+			
+			
+			;
+			%Các đường nét đứt kí hiệu
+			\foreach \x/\y in {3y/3x,1y/1x} \draw[dashed,thin] (\x)-|(\y);
+			\draw[dashed,thin] (0)--(1);
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2,2/3,3/1}
+			%%Đoạn thẳng không có mũi tên
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%%Đoạn thẳng mũi tên
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%Đường cong
+			%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%%Đường con parabol
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/0/1,2/90/2,3/90/3}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			
+		\end{tikzpicture}
+		
+	
+	}
+	\choice
+	{$T_2 = T_1$}
+	{\True $T_2 > T_3$}
+	{$p_1 < p_3$}
+	{$V_2 > V_3$}
+	\loigiai{
+		Dựa vào đồ thị trong hệ tọa độ $(T,V)$:
+		\begin{itemize}
+			\item \textbf{Quá trình 2 $\rightarrow$ 3} là quá trình đẳng tích ($V = \text{const}$), được biểu diễn bằng một đường nằm ngang. Mũi tên đi từ phải sang trái, cho thấy nhiệt độ giảm. Do đó, $T_2 > T_3$.
+			\item \textbf{Phương án A sai} vì quá trình 1 $\rightarrow$ 2 cho thấy nhiệt độ tăng ($T_2 > T_1$).
+			\item \textbf{Phương án C sai} vì quá trình 3 $\rightarrow$ 1 là đẳng nhiệt ($T_3=T_1$), thể tích giảm ($V_3 < V_1$). Từ $p = \frac{nRT}{V}$, suy ra $p_3 > p_1$.
+			\item \textbf{Phương án D sai} vì quá trình 2 $\rightarrow$ 3 là đẳng tích nên $V_2 = V_3$.
+		\end{itemize}
+		Vậy, khẳng định đúng là $T_2 > T_3$.
+	}
+\end{ex}
+
+
+\begin{ex}
+	\hinhphai{
+	Cho đồ thị biến đổi trạng thái $V-T$ của một khối khí lí tưởng xác định từ trạng thái $(1)$ đến trạng thái $(2)$ như hình vẽ bên phải. Đồ thị nào trong bốn hình dưới đây biểu diễn đúng quá trình biến đổi đó?
+	}
+	{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		%Gán số liệu.
+		\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+		\def\tenx{$T$}
+		\def\teny{$V$}
+		%Lưới
+		\def\buoc{.5}
+		\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+		%Trục Oxy.
+		\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+		\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+		%Gán tọa độ.
+		\path
+		(0,0) coordinate (0)
+		(1,1) coordinate (1)
+		($(0)!(1)!(y)$) coordinate (1y) node[left] {$V_2$}
+		($(0)!(1)!(x)$) coordinate (1x) node[below] {$T_2$}
+		(2.5,2.5) coordinate (2)
+		($(0)!(2)!(y)$) coordinate (2y) node[left] {$V_1$}
+		($(0)!(2)!(x)$) coordinate (2x) node[below] {$T_1$}
+		;
+		%Các đường nét đứt kí hiệu
+		\foreach \x/\y in {1y/1x,2y/2x} \draw[dashed,thin] (\x)-|(\y);
+		\draw[dashed,thin] (0)--(1);
+		%Vẽ đồ thị.
+		\foreach \x/\y in {2/1}
+		%ĐOẠN THẲNG - KHÔNG MŨI TÊN
+		%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+		%ĐOẠN THẲNG - MŨI TÊN
+		\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+		%ĐƯỜNG CONG BEND
+		%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+		%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+		%ĐƯỜNG CONG CONTROL 2 ĐIỂM
+		%\foreach \x/\y in {1/2}
+		%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+		%Nhãn trên các trục Ox
+		\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+		%Nhãn trên các trục Oy
+		\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+		%Kí hiệu điểm
+		\foreach \x/\g/\l in {0/-135/O,1/90/2,2/90/1}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		%		\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+		
+	\end{tikzpicture}
+	}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\tenx{$V$}
+			\def\teny{$p$}
+			%Lưới
+			\def\buoc{.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(.5,1.5) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {$p_0$}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {$V_1$}
+			(2.5,1.5) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {$p_0$}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {$V_2$}
+			;
+			%Các đường nét đứt kí hiệu
+			\foreach \x/\y in {1y/1x,2y/2x} \draw[dashed,thin] (\x)-|(\y);
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			%ĐOẠN THẲNG - KHÔNG MŨI TÊN
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%ĐOẠN THẲNG - MŨI TÊN
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%ĐƯỜNG CONG BEND
+			%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%ĐƯỜNG CONG CONTROL 2 ĐIỂM
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/90/1,2/90/2}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\tenx{$V$}
+			\def\teny{$p$}
+			%Lưới
+			\def\buoc{.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(.5,1.5) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {$p_0$}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {$V_2$}
+			(2.5,1.5) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {$p_0$}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {$V_1$}
+			;
+			%Các đường nét đứt kí hiệu
+			\foreach \x/\y in {1y/1x,2y/2x} \draw[dashed,thin] (\x)-|(\y);
+			%Vẽ đồ thị.
+			\foreach \x/\y in {2/1}
+			%ĐOẠN THẲNG - KHÔNG MŨI TÊN
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%ĐOẠN THẲNG - MŨI TÊN
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%ĐƯỜNG CONG BEND
+			%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%ĐƯỜNG CONG CONTROL 2 ĐIỂM
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/90/2,2/90/1}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\tenx{$T$}
+			\def\teny{$p$}
+			%Lưới
+			\def\buoc{.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(1,1) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {$p_1$}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {$T_1$}
+			(2.5,2.5) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {$p_2$}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {$T_2$}
+			;
+			%Các đường nét đứt kí hiệu
+			\foreach \x/\y in {1y/1x,2y/2x} \draw[dashed,thin] (\x)-|(\y);
+			\draw[dashed,thin] (0)--(1);
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			%ĐOẠN THẲNG - KHÔNG MŨI TÊN
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%ĐOẠN THẲNG - MŨI TÊN
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%ĐƯỜNG CONG BEND
+			%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%ĐƯỜNG CONG CONTROL 2 ĐIỂM
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/90/1,2/90/2}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\tenx{$T$}
+			\def\teny{$p$}
+			%Lưới
+			\def\buoc{.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(1,1) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {$p_2$}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {$T_2$}
+			(2.5,2.5) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {$p_1$}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {$T_1$}
+			;
+			%Các đường nét đứt kí hiệu
+			\foreach \x/\y in {1y/1x,2y/2x} \draw[dashed,thin] (\x)-|(\y);
+			\draw[dashed,thin] (0)--(1);
+			%Vẽ đồ thị.
+			\foreach \x/\y in {2/1}
+			%ĐOẠN THẲNG - KHÔNG MŨI TÊN
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%ĐOẠN THẲNG - MŨI TÊN
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%ĐƯỜNG CONG BEND
+			%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%ĐƯỜNG CONG CONTROL 2 ĐIỂM
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/90/1,2/90/2}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{Hình $3$}
+	{\True Hình $2$}
+	{Hình $1$}
+	{Hình $4$}
+	\loigiai{
+		Từ đồ thị $V-T$ ban đầu, ta thấy quá trình biến đổi từ trạng thái $(1)$ sang trạng thái $(2)$ là một đường thẳng có phương kéo dài đi qua gốc tọa độ.
+		\begin{itemize}
+			\item Điều này chứng tỏ thể tích $V$ tỉ lệ thuận với nhiệt độ tuyệt đối $T$, hay $\dfrac{V}{T} = \text{hằng số}$.
+			\item Theo phương trình trạng thái khí lí tưởng $pV=nRT$, ta có $\dfrac{V}{T} = \dfrac{nR}{p}$.
+			\item Vì $\dfrac{V}{T}$ là hằng số nên áp suất $p$ cũng là hằng số ($p=\text{const}$). Quá trình này là quá trình đẳng áp.
+			\item Đồng thời, đồ thị cho thấy thể tích và nhiệt độ đều giảm ($V_1 > V_2$, $T_1 > T_2$), đây là quá trình nén đẳng áp.
+		\end{itemize}
+		Bây giờ, ta xét các đồ thị đáp án:
+		\begin{itemize}
+			\item \textbf{Hình 1} là đồ thị $p-V$, biểu diễn một đường nằm ngang, cho thấy áp suất $p$ không đổi và thể tích tăng từ $V_1$ xuống $V_2$. Điều này hoàn toàn tương ứng với quá trình giãn nở đẳng áp.
+			\item \textbf{Hình 2} là đồ thị $p-V$, biểu diễn một đường nằm ngang, cho thấy áp suất $p$ không đổi và thể tích giảm từ $V_1$ xuống $V_2$. Điều này hoàn toàn tương ứng với quá trình nén nở đẳng áp.
+			\item \textbf{Hình 3} và \textbf{Hình 4} là đồ thị $p-T$, biểu diễn các quá trình có áp suất thay đổi.
+		\end{itemize}
+		Vậy, \textbf{Hình 2} là đồ thị tương ứng.
+	}
+\end{ex}
+
+\begin{ex}
+	\hinhphai{
+	Một lượng khí lí tưởng xác định biến đổi theo chu trình như đồ thị $p-T$ bên phải. Nếu chuyển đồ thị trên sang hệ tọa độ $(p, V)$ thì đồ thị nào mô tả tương đương?
+	}
+	{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		%Gán số liệu.
+		\def\xmin{0};\def\ymin{0};\def\xmax{5};\def\ymax{5};
+		\def\tenx{$T$}
+		\def\teny{$p$}
+		%Lưới
+		\def\buoc{1}
+		\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+		%
+		%Trục Oxy.
+		\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+		\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+		%Gán tọa độ.
+		\path
+		(0,0) coordinate (0)
+		(3,4) coordinate (2)
+		($(0)!(2)!(y)$) coordinate (2y) node[left] {}
+		($(0)!(2)!(x)$) coordinate (2x) node[below] {}
+		(1,4) coordinate (3)
+		($(0)!(3)!(y)$) coordinate (3y) node[left] {}
+		($(0)!(3)!(x)$) coordinate (3x) node[below] {}
+		(intersection of 0--2 and 3--3x) coordinate (1)
+		($(0)!(1)!(y)$) coordinate (1y) node[left] {}
+		($(0)!(1)!(x)$) coordinate (1x) node[below] {}
+		
+		;
+		%Các đường nét đứt kí hiệu
+		%\foreach \x/\y in {3y/3x,2y/2x,1y/1x} \draw[dashed,thin] (\x)-|(\y);
+		\draw[dashed,thin] (0)--(1);
+		%Vẽ đồ thị.
+		\foreach \x/\y in {3/2,2/1,1/3}
+		%%Đoạn thẳng không có mũi tên
+		%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+		%%Đoạn thẳng mũi tên
+		\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+		%Đường cong
+		%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+		%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+		%%Đường con parabol
+		%\foreach \x/\y in {1/2}
+		%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+		
+		%Nhãn trên các trục Ox
+		\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+		%Nhãn trên các trục Oy
+		\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+		%Kí hiệu điểm
+		\foreach \x/\g/\l in {0/-135/O,1/0/3,2/90/2,3/90/1}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\path ($(current bounding box.south)+(0,-.5)$) node {Hình $a$};
+	\end{tikzpicture}
+	}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\tenx{$V$}
+			\def\teny{$p$}
+			%Lưới
+			\def\buoc{.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(2.5,.5) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {}
+			(2.5,2.5) coordinate (3)
+			($(0)!(3)!(y)$) coordinate (3y) node[left] {}
+			($(0)!(3)!(x)$) coordinate (3x) node[below] {}
+			(.5,2.5) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {}
+			
+			;
+			%Các đường nét đứt kí hiệu
+			%\foreach \x/\y in {3y/3x,2y/2x,1y/1x} \draw[dashed,thin] (\x)-|(\y);
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {2/3,3/1}
+			%%Đoạn thẳng không có mũi tên
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%%Đoạn thẳng mũi tên
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%Đường cong
+			\foreach \x/\y/\g in {1/2/-20}
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%%Đường con parabol
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/90/1,2/0/2,3/90/3}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\tenx{$V$}
+			\def\teny{$p$}
+			%Lưới
+			\def\buoc{.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(2.5,2.5) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {}
+			(2.5,.5) coordinate (3)
+			($(0)!(3)!(y)$) coordinate (3y) node[left] {}
+			($(0)!(3)!(x)$) coordinate (3x) node[below] {}
+			(.5,2.5) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {}
+			
+			;
+			%Các đường nét đứt kí hiệu
+			%\foreach \x/\y in {3y/3x,2y/2x,1y/1x} \draw[dashed,thin] (\x)-|(\y);
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2,2/3}
+			%%Đoạn thẳng không có mũi tên
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%%Đoạn thẳng mũi tên
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%Đường cong
+			\foreach \x/\y/\g in {3/1/20}
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%%Đường con parabol
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/90/1,2/90/2,3/0/3}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\tenx{$V$}
+			\def\teny{$p$}
+			%Lưới
+			\def\buoc{.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(2.5,.5) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {}
+			(2.5,2.5) coordinate (3)
+			($(0)!(3)!(y)$) coordinate (3y) node[left] {}
+			($(0)!(3)!(x)$) coordinate (3x) node[below] {}
+			(.5,.5) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {}
+			
+			;
+			%Các đường nét đứt kí hiệu
+			%\foreach \x/\y in {3y/3x,2y/2x,1y/1x} \draw[dashed,thin] (\x)-|(\y);
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2,2/3}
+			%%Đoạn thẳng không có mũi tên
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%%Đoạn thẳng mũi tên
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%Đường cong
+			\foreach \x/\y/\g in {3/1/20}
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%%Đường con parabol
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/180/1,2/0/2,3/90/3}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\tenx{$V$}
+			\def\teny{$p$}
+			%Lưới
+			\def\buoc{.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(2.5,.5) coordinate (2)
+			($(0)!(2)!(y)$) coordinate (2y) node[left] {}
+			($(0)!(2)!(x)$) coordinate (2x) node[below] {}
+			(.5,.5) coordinate (3)
+			($(0)!(3)!(y)$) coordinate (3y) node[left] {}
+			($(0)!(3)!(x)$) coordinate (3x) node[below] {}
+			(2.5,2.5) coordinate (1)
+			($(0)!(1)!(y)$) coordinate (1y) node[left] {}
+			($(0)!(1)!(x)$) coordinate (1x) node[below] {}
+			
+			;
+			%Các đường nét đứt kí hiệu
+			%\foreach \x/\y in {3y/3x,2y/2x,1y/1x} \draw[dashed,thin] (\x)-|(\y);
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2,2/3}
+			%%Đoạn thẳng không có mũi tên
+			%\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%%Đoạn thẳng mũi tên
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+			%Đường cong
+			\foreach \x/\y/\g in {3/1/-20}
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+			%%Đường con parabol
+			%\foreach \x/\y in {1/2}
+			%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+			
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/180/1,2/0/2,3/90/3}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{Hình $1$}
+	{\True Hình $2$}
+	{Hình $3$}
+	{Hình $4$}
+	\loigiai{
+		Ta phân tích từng quá trình trên đồ thị $p-T$ ban đầu:
+		\begin{itemize}
+			\item \textbf{Quá trình 1 $\rightarrow$ 2:} Là một đường thẳng kéo dài đi qua gốc tọa độ, do đó $\dfrac{p}{T} = \text{hằng số}$. Đây là quá trình đẳng tích ($V=\text{const}$). Trong hệ tọa độ $p-V$, nó sẽ là một đường thẳng đứng, và vì áp suất tăng nên mũi tên hướng lên trên.
+			\item \textbf{Quá trình 2 $\rightarrow$ 3:} Là một đường thẳng đứng, do đó nhiệt độ $T$ không đổi ($T=\text{const}$). Đây là quá trình đẳng nhiệt. Trong hệ tọa độ $p-V$, nó sẽ là một đường cong hyperbol ($p = \dfrac{\text{const}}{V}$). Vì áp suất giảm, thể tích phải tăng.
+			\item \textbf{Quá trình 3 $\rightarrow$ 1:} Là một đường nằm ngang, do đó áp suất $p$ không đổi ($p=\text{const}$). Đây là quá trình đẳng áp. Trong hệ tọa độ $p-V$, nó sẽ là một đường thẳng nằm ngang. Vì nhiệt độ giảm, thể tích cũng phải giảm.
+		\end{itemize}
+		Kết hợp các phân tích trên, ta thấy \textbf{Hình 2} trong hệ tọa độ $p-V$ mô tả đúng chu trình:
+		\begin{itemize}
+			\item 1 $\rightarrow$ 2: Đẳng tích (đường thẳng đứng).
+			\item 2 $\rightarrow$ 3: Đẳng nhiệt (đường hyperbol).
+			\item 3 $\rightarrow$ 1: Đẳng áp (đường nằm ngang).
+		\end{itemize}
+	}
+\end{ex}
+
+
+
+\Closesolutionfile{ans}

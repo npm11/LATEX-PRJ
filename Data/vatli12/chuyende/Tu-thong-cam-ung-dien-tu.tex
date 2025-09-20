@@ -1,0 +1,75 @@
+\section{TỪ THÔNG - CẢM ỨNG ĐIỆN TỪ}
+
+
+
+
+
+
+\subsection{Câu hỏi trắc nghiệm đúng sai}
+\Opensolutionfile{ansbook}[Ansbook/TenFileTF]
+%%%==============Cau_EX1==============%%%
+\begin{ex}
+	\immini{
+	Một khung dây hình lập phương cạnh $a=20$ cm đặt trong từ trường đều $B=50$ $\mu$T như hình vẽ.
+	\choiceTF 
+	{Vectơ cảm ứng từ vuông góc với vectơ pháp tuyến của mặt $SRUT$}
+	{Từ thông qua mặt $PQUT$ bằng $0$ Wb}
+	{Độ lớn từ thông qua mặt $PQUT$ và mặt $SRUT$ bằng nhau}
+	{Từ thông qua mặt SPQR là $2{,}0$ $\mu$Wb khi pháp tuyến của nó được chỉ ra trong hình vẽ}
+	}
+	{
+	\begin{tikzpicture}[scale=.8, font=\footnotesize,>=stealth, line width=1pt]%<DTools>
+		%Gán số liệu.
+		\def\canhUQ{4};\def\canhTU{2};\def\gocTUQ{-130};\def\h{4};\def\xdinhR{0};
+		%Gán tọa độ.
+		
+		\coordinate (U) at (0,0);
+		\coordinate (T) at ($(U)+(\gocTUQ:\canhTU)$);
+		\coordinate (P) at ($(T)+(0:\canhUQ)$);
+		\coordinate (Q) at ($(U)+(0:\canhUQ)$);
+		\coordinate (R) at ($(U)+(\xdinhR,\h)$);
+		\coordinate (S) at ($(T)+(\xdinhR,\h)$);
+		\coordinate (1) at ($(P)+(\xdinhR,\h)$);
+		\coordinate (2) at ($(Q)+(\xdinhR,\h)$);
+		\path 
+		($(S)!.5!(Q)$) coordinate (M)
+		($(P)!.5!(Q)$) coordinate (N)
+		($(P)!.5!(T)$) coordinate (B)
+		;
+		%Vẽ khối lẳng trụ UTPQ.RS12.
+		\draw (R)--(S)--(T)--(P)--(1)--(2)--cycle (S)--(1) (2)--(Q)--(P);
+		\draw[dashed] (U)--(Q) (R)--(U)--(T);
+		\draw[-stealth] (Q)--++(1,0) node[above] {$x$};
+		\draw[-stealth] (T)--++(\gocTUQ:1) node[above] {$y$};
+		\draw[-stealth] (R)--++(90:1) node[right] {$z$};
+		\draw[-stealth,thick] (M)--++(45:1.5) coordinate (3) node[below] {$\vec{n}$};
+		\draw[thin] pic[draw, angle radius = 6pt]{right angle = N--M--3};
+		
+		
+		\fill[gray,opacity=.5] 
+		(R)--(Q)--(P)--(S)--cycle
+		;
+		\foreach 
+		\x in {0,1,2,3}
+		{
+			\draw[-stealth] (\x,-0.5)--++(90:.5);
+			\draw[-stealth] (\x-0.5,-1)--++(90:.5);
+			\draw[-stealth] (\x-1,-1.5)--++(90:.5);
+		}
+		\path (B) node[below] {$\vec{B}$};
+		%Gán nhãn.
+		\foreach \x/\y in {U/180, T/180, P/0, Q/45, R/180, S/180}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+	\end{tikzpicture}
+	}
+	\loigiai{
+	
+	}
+\end{ex}
+%%%==============HetCau_EX1==============%%%
+
+
+
+
+
+
+\Closesolutionfile{ansbook}

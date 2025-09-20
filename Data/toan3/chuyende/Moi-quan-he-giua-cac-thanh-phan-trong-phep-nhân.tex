@@ -1,0 +1,338 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{MỐI QUAN HỆ GIỮA CÁC THÀNH PHẦN TRONG PHÉP NHÂN}
+	{LỚP 3}
+	%	{}
+	{Năm học: \namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\subsection{KIẾN THỨC, KĨ NĂNG CẦN CÓ}
+\begin{enumerate}[$\bullet$]
+	\item Thành thạo bảng nhân chia $2; 3;4;5;6;7;8;9$.
+	\item Các thành phần trong phép nhân.
+\end{enumerate}
+
+\subsection{TÓM TẮT LÝ THUYẾT}
+
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1]
+		%		\draw[very thin,gray] (0,0) grid (10,10);
+		\foreach \x/\y/\i in {a/0/1,\times/2/3,b/4/3,=/6/4,c/8/5}
+		\node[rectangle, minimum width = 1cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (\i) at (\y,0) {\Large $\x$}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S1) at (-1,-2) {Thừa số}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S2) at (3,-2) {Thừa số}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S3) at (7,-2) {Tích số}; 
+		\draw[->] (S1.90) --(1.-90);
+		\draw[->] (S2.90) --(3.-90);
+		\draw[->] (S3.90) --(5.-90);
+	\end{tikzpicture}
+\end{center}
+\begin{enumerate}[$\bullet$]
+	\item $a\times b$ gọi là tích số.
+	\item Mối quan hệ trong phép nhân:
+	\begin{enumerate}[\color{mautuongphan}$+$]
+		\item Thừa số chưa biết $=$ Tích $:$ Thừa số đã biết.
+		\item Nếu gấp lên(giảm đi) một thừa số bao nhiêu lần thì tích cũng gấp lên(giảm đi) bấy nhiêu lần.
+		\item Nếu gấp thừa số này lên bao nhiêu lần và giảm thừa số kia bấy nhiêu lần thì tich đó không đổi.
+	\end{enumerate}
+\item Thứ tự thực hiện phép tính
+\begin{enumerate}[\color{mautuongphan}$+$]
+	\item Nếu chỉ có phép cộng và phép trừ thì thực hiện các phép tính từ trái qua phải.
+	\item Nếu chỉ có phép nhân, phép chia thi thực hiện các phép tính từ trái qua phải.
+	\item Nếu có các phép tính cộng, trừ, nhân, chia thì thực hiện nhân (chia) trước, rồi đến cộng (trừ) sau.
+\end{enumerate}
+
+\end{enumerate}
+
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Tính giá trị biểu thức}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Xác định các phép toán trong biểu thức.
+			\item Thực hiện phép tính theo đúng thứ tự.
+		\end{enumerate}
+	\end{pp}
+	
+	
+\end{dang}
+\begin{vd}
+	Tính:
+	\begin{listEX}[2]
+		\item $4\times 3+15$;
+		\item $36-4\times 3$.
+	\end{listEX}
+	\loigiai{	
+		\item  $\begin{aligned}[t]
+			&4 \times 3+15\\
+			=&12+15\\
+			=&27.
+		\end{aligned}$
+		\item $\begin{aligned}[t]
+			&36-4 \times 3\\
+			=&36-12\\
+			=&24.
+		\end{aligned}$
+	}
+
+\end{vd}
+
+\begin{dang}
+	{Tìm thành phần chưa biết của phép nhân}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Xác định tên của thành phần chưa biết.
+			\item Dựa vào mối quan hệ trong phép nhân để xác định thành phần chưa biết.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Tìm $y$, biết:
+	\begin{listEX}[2]
+		\item $3x y=27$;
+		\item $y\times 5-10=30$.
+	\end{listEX}
+	\loigiai{
+\begin{listEX}[2]
+	\item $\begin{aligned}[t]
+		3 \times y&=27\\
+		y&=27:3\\
+		y&=9.
+	\end{aligned}$
+	\item $\begin{aligned}[t]
+		y \times 5-10&=30\\
+		y \times 5&=40\\
+		y&=40:5\\
+		y&=8.
+	\end{aligned}$
+\end{listEX}
+}
+	
+\end{vd}
+
+
+\begin{dang}
+	{Bài toán tích thay đổi khi thừa số thay đổi}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Tóm tắt bài toán.
+			\item Xác định sự thay đổi của thừa số.
+			\item Xác định thay đổi của tích.
+			\item Giải bài toán.
+			\item Đáp số.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+
+	\begin{vd}
+		Tích của hai số là $8$. Hỏi nếu giữ nguyên thừa số thứ nhất và gấp thừa số thứ hai lên $5$ lần thì tích mới là bao nhiêu?
+	\loigiai{
+		Nếu giữ nguyên thừa số thứ nhất và gấp thừa số thứ hai lên $5$ lần thì tích mới tăng gấp $5$ lần.\\
+		Tích mới là: \[8\times 5\SP=40.\]
+		\UP\dapso{$40$}
+}
+\end{vd}
+
+
+
+\begin{dang}
+	{Bài toán có lời văn}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Tóm tắt bài toán.
+			\item Vẽ sơ đồ (nếu cần thiết).
+			\item Dựa vào mối quan hệ trong phép trừ để xác định thành phần chưa biết.
+			\item Đáp số.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+\begin{vd}
+	Một hộp đựng trứng có $6$ quả. Hỏi $4$ hộp như thế có bao nhiêu quả trứng?
+\loigiai{	
+	$4$ hộp có số quả trứng là:
+	$$6\times 4\SP=24~\text{(quả)}.$$
+	\UP\dapso{$24$ quả trứng}
+}
+
+\end{vd}
+
+
+
+
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+%%==========Bài 1
+\begin{bt}
+	Tính:
+	\begin{listEX}[3]
+		\item $6\times 4+1\,738$;
+		\item $8\times 6+2\,919$;
+		\item $9\times 10-23$.
+	\end{listEX}
+\oli{7}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Tìm $y$, biết:
+	\begin{listEX}[2]
+		\item $y\times 7=36+6$;
+		\item $8\times y=28+12$;
+		\item $y\times 6+y=77$;
+		\item $y\times 9=12\times 3$.
+	\end{listEX}
+	
+\oli{10}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Viết phép tính và giải
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Tích của $3$ và số bé nhất có hai chữ số;
+		\item Tích của $4$ và số lớn nhất có một chữ số;
+		\item Tích của $5$ và số liền trước số lớn nhất có một chữ số. 
+	\end{enumerate}
+	
+\oli{9}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Mai đọc hết một cuốn sách trong hai tuần. Tuần đầu, mỗi ngày Mai đọc $5$ trang. Tuần thứ hai, mỗi ngày Mai đọc $4$ trang sách. Hỏi cuốn sách đó có bao nhiêu trang sách?
+\oli{9}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	An, Bình mỗi bạn viết thư cho các bạn là Xuân, Hạ, Thu, Đông. Hỏi cả hai bạn viết tất cả bao nhiêu bức thư?
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Nhóm bạn An, Bình, Chi, Lam cùng gấp ngôi sao, Mỗi bạn gấp được $8$ ngôi sao, riêng Chi gấp được ít hơn các bạn khác $3$ ngôi sao. Hỏi bốn bạn gấp được tất cả bao nhiêu ngôi sao?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Một hình chữ nhật được chia thành các ở vuông như nhau. An đã tô màu $4$ ở vuông. Số ở vuông chưa tô gấp hai lần số ô đã tô. Hỏi hình chữ nhật ban đầu gồm bao nhiêu ở vuông?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Mỗi hộp có $8$ cái bút chì. Bạn Hùng có $4$ hộp nguyên và $1$ hộp chỉ còn $5$ cái. Hỏi bạn Hùng có bao nhiêu cái bút chì?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Tích của hai số là $10$. Hỏi nếu giữ nguyên thừa số thứ nhất và gấp thừa số thứ hai lên $3$ lần thì tích mới là bao nhiêu?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	Tích của hai số là $36$. Hỏi nếu giữ nguyên thừa số thứ nhất và giảm thừa số thứ hai đi $4$ lần thì tích mới là bao nhiêu?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+	Trong một phép tính nhân, nếu gấp thừa số thứ hai lên $2$ lần và giữ nguyên thừa số thứ nhất thì được tích mới là $40$. Tìm tích ban đầu.
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Tích của hai số là số chẵn nhỏ nhất có hai chữ số khác nhau. Hỏi nếu gấp thừa số thứ nhất lên $6$ lần và giảm thừa số thứ hai đi $6$ lần thì tích mới là bao nhiêu?
+\oli{7}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	[\faStar] Điền dấu \lq\lq $\times$\rq\rq, \lq\lq $+$\rq\rq~vào chỗ trống để được phép tính đúng:
+	\[6\ldots\ldots4\ldots\ldots3\ldots\ldots2=29\vspace*{-18pt}\]
+\oli{3}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+	[\faStar\faStar] Hoàng viết $4$ số tự nhiên liên tiếp có hai chữ số lên bảng sau đó lấy hai chữ số của mỗi số nhân với nhau thì được $4$ tích lần lượt là $24;28;32;36$. Hỏi tổng của $4$ số Hoàng đã viết bằng bao nhiêu?
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+	[\faStar\faStar] Bình có ba chiếc bút với các màu đỏ, xanh lá và vàng. Anh ấy muốn tô một màu vào mỗi ô vuông dưới đây sao cho hai ở vuông cạnh nhau phải khác màu. Hỏi anh ấy có bao nhiêu cách khác nhau để tô hết ba hình vuông.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\draw[xstep = 1, ystep = 1] (0,0) grid (3,1);
+		\end{tikzpicture}
+	\vspace*{-18pt}
+	\end{center}
+\oli{9}
+\loigiai{
+
+}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

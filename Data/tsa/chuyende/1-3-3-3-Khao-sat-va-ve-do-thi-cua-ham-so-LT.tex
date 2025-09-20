@@ -1,0 +1,906 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{KHẢO SÁT VÀ VẼ ĐỒ THỊ CỦA HÀM SỐ}
+	{\chuyende}
+	{1.3.3.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Đường tiệm cận đứng}
+	\begin{itemize}
+		\item Đường thẳng $x=a$ được gọi là một \textbf{\textit{đường tiệm cận đứng}} (hay \textbf{\textit{tiệm cận đứng}}) của đồ thị hàm số $y=f(x)$ nếu ít nhất một trong các điều kiện sau thoả mãn:		
+		\[
+		\lim\limits_{x \rightarrow a^{-}} f(x)=+\infty, \lim\limits_{x \rightarrow a^{+}} f(x)=+\infty, \lim\limits_{x \rightarrow a^{-}} f(x)=-\infty, \lim\limits_{x \rightarrow a^{+}} f(x)=-\infty \text {. }
+		\]
+		\item Đường thẳng $x=a$ là tiệm cận đứng của đồ thị hàm số $y=f(x)$ được minh hoạ như Hình vẽ.
+		\begin{center}
+			\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+				%Hình a
+				\def\xmin{-2.2} \def\xmax{3.5}
+				\def\ymin{-2} \def\ymax{2} 
+				%\draw[color=gray!50,dashed] (\xmin,\ymin) grid (\xmax,\ymax); 
+				\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+				\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+				\fill (0,0) circle (1pt) node[shift={(-45:2.5mm)}]{$O$};
+				\draw[green] (2.1,\ymin)--(2.1,\ymax)node[below right]{$x=a$};
+				\fill (2.1,0) circle (1pt) node[shift={(-45:3mm)}]{$a$};
+				%\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+				\draw[mauchuong,thick] (-2,-1)..controls +(80:0.5) and +(0:-.5)..(-1,0.5)node[above]{$y=f(x)$}
+				..controls +(0:0.5) and +(180:0.5)..(0.5,-1.5)
+				..controls +(0:0.5) and +(87:-0.2)..(1.6,0)
+				..controls +(87:-.2) and +(90:-0.2)
+				..(2,1.85);
+				\node at (current bounding box.south) [below=-2pt] {a) $\lim\limits_{x \rightarrow a^{-}} f(x)=+\infty$};
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+				%Hình b
+				\def\xmin{-1.2} \def\xmax{4}
+				\def\ymin{-2} \def\ymax{2} 
+				%\draw[color=gray!50,dashed] (\xmin,\ymin) grid (\xmax,\ymax); 
+				\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+				\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+				\fill (0,0) circle (1pt) node[shift={(-45:2.5mm)}]{$O$};
+				\draw[green] (1,\ymin)node[above right]{$x=a$}--(1,\ymax);
+				\fill (1,0) circle (1pt) node[shift={(-135:3mm)}]{$a$};
+				\path[mauchuong,thick] (1.25,1)node[above right]{$y=f(x)$};
+				%\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+				\draw[mauchuong,thick] (1.2,2)..controls +(80:0) and +(0:-1.4)..(2.5,-0.8)
+				..controls +(0:0.1) and +(-80:-0.6)
+				..(3.5,-1.5);
+				\node at (current bounding box.south) [below=-2pt] {b) $\lim\limits_{x \rightarrow a^{+}} f(x)=+\infty$};		
+			\end{tikzpicture}\\
+			\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+				%Hình c
+				\def\xmin{-2.2} \def\xmax{3.5}
+				\def\ymin{-2} \def\ymax{2} 
+				%\draw[color=gray!50,dashed] (\xmin,\ymin) grid (\xmax,\ymax); 
+				\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+				\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+				\fill (0,0) circle (1pt) node[shift={(-45:2.5mm)}]{$O$};
+				\draw[green] (2,\ymin)--(2,\ymax)node[below right]{$x=a$};
+				\fill (2,0) circle (1pt) node[shift={(-45:3mm)}]{$a$};
+				\path[mauchuong] (-2.25,1.2)node[below right]{$y=f(x)$};
+				%\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+				\draw[mauchuong,thick] (-2,1.4)..controls +(-10:-0.2) and +(-55:-.7)
+				..(1.3,0.65)..controls +(-50:0.4) and +(-90:0)
+				..(1.8,-2)
+				;
+				\node at (current bounding box.south) [below=-2pt] {c) $\lim\limits_{x \rightarrow a^{-}} f(x)=-\infty$};		
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+				%Hình d
+				\def\xmin{-2.2} \def\xmax{3.5}
+				\def\ymin{-2} \def\ymax{2} 
+				%\draw[color=gray!50,dashed] (\xmin,\ymin) grid (\xmax,\ymax); 
+				\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+				\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+				\fill (0,0) circle (1pt) node[shift={(-135:2.5mm)}]{$O$};
+				\draw[green] (.6,\ymin)--(.6,\ymax)node[below right]{$x=a$};
+				\fill (.6,0) circle (1pt) node[shift={(-135:3mm)}]{$a$};
+				%\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+				\draw[mauchuong,thick] (0.7,-2)..controls +(85:0.2) and +(180:0.2)
+				..(1.2,-0.3)..controls +(0:0.2) and +(180:0.2)
+				..(1.7,-0.6)..controls +(0:0.4) and +(90:0)
+				..(2.5,2)
+				;
+				\node at (current bounding box.south) [below=-2pt] {d) $\lim\limits_{x \rightarrow a^{+}} f(x)=-\infty$};		
+			\end{tikzpicture}
+		\end{center}
+	\end{itemize}
+	\subsubsection{Đường tiệm cận ngang}
+	\begin{itemize}
+		\item Đường thẳng $y=m$ được gọi là một \textbf{\textit{đường tiệm cận ngang}} (hay \textbf{\textit{tiệm cận ngang}}) của đồ thị hàm số $y=f(x)$ nếu $\lim\limits_{x \rightarrow-\infty} f(x)=m$ hoặc $\lim\limits_{x \rightarrow+\infty} f(x)=m$.
+		\item Đường thẳng $y=m$ là tiệm cận ngang của đồ thị hàm số $y=f(x)$ được minh hoạ như Hình vẽ.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+			\def\xmin{-4} \def\xmax{2}
+			\def\ymin{-0.5} \def\ymax{3}
+			%\draw[color=gray!50,dashed] (\xmin,\ymin) grid (\xmax,\ymax);
+			\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+			\fill (0,0) circle (1pt) node[shift={(-135:2.5mm)}]{$O$};
+			\node at (current bounding box.south) [below=-2pt] {a) $\lim\limits_{x \rightarrow-\infty} f(x)=m$};
+			\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+			\draw[mauchuong,thick,smooth,samples=300,domain=\xmin:\xmax]
+			(-4,0.9)..controls +(0:2) and +(180:0.5)
+			..(-1.5,0.5)..controls +(0:0.5) and +(180:0.5)
+			..(-0.3,1.4)..controls +(0:0.5) and +(135:1)
+			..(1.8,0.3);
+			\draw [green](\xmin,1)--(\xmax,1);
+			\path[green] (-3,1)node[above]{$y=m$};
+			\path (0,1.3)node[above left]{$y=f(x)$};
+			\fill (0,1) circle (1pt) node[shift={(-135:3mm)}]{$m$};
+		\end{tikzpicture}\hspace*{1cm}
+		\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+			\def\xmin{-1.5} \def\xmax{4}
+			\def\ymin{-0.5} \def\ymax{3}
+			%\draw[color=gray!50,dashed] (\xmin,\ymin) grid (\xmax,\ymax);
+			\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+			\fill (0,0) circle (1pt) node[shift={(-135:2.5mm)}]{$O$};
+			\node at (current bounding box.south) [below=-2pt] {b) $\lim\limits_{x \rightarrow+\infty} f(x)=m$};
+			\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+			\draw[mauchuong,thick,smooth,samples=300,domain=\xmin:\xmax]
+			(-1,3)..controls +(-80:1) and +(170:1)
+			..(0.5,1.1)..controls +(170:-1) and +(180:-0.5)
+			..(3.9,0.8);
+			\draw[green](\xmin,0.7)--(\xmax,0.7);
+			\path[green] (4,0.7)node[below left]{$y=m$};
+			\path (0.5,1)node[above right]{$y=f(x)$};
+			\fill (0,0.7) circle (1pt) node[shift={(-135:3mm)}]{$m$};
+		\end{tikzpicture}
+	\end{center}	
+	\subsubsection{Đường tiệm cận xiên}
+	\begin{itemize}
+		\item Đường thẳng $y=ax+b$, $a \neq 0$, được gọi là \textbf{\textit{đường tiệm cận xiên}} (hay \textbf{\textit{tiệm cận xiên}}) của đồ thị hàm số $y=f(x)$ nếu $\lim\limits_{x \rightarrow-\infty}[f(x)-(ax+b)]=0$ hoặc $\lim\limits_{x \rightarrow+\infty}[f(x)-(ax+b)]=0$.
+		\item 	Đường thẳng $y=ax+b$ là tiệm cận xiên của đồ thị hàm số $y=f(x)$ được minh hoạ như Hình 3.	
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+			\def\xmin{-4} \def\xmax{2.5}
+			\def\ymin{-0.5} \def\ymax{3}
+			%\draw[color=gray!50,dashed] (\xmin,\ymin) grid (\xmax,\ymax);
+			\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+			\fill (0,0) circle (1pt) node[shift={(-135:2.5mm)}]{$O$};
+			\node at (current bounding box.south) [below=-2pt] {a) $\lim\limits_{x \rightarrow-\infty}\left[f(x)-(ax+b)\right]=0$};
+			\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+			\draw[mauchuong,thick,smooth,samples=300,domain=\xmin:\xmax]
+			(-3.8,-0.6)..controls +(34:0.5) and +(180:.75)
+			..(-0.2,1.2)..controls +(0:0.75) and +(180:.75)
+			..(1,0.3)..controls +(0:0.5) and +(80:0)
+			..(2.2,1);
+			\draw[green,smooth,samples=300,domain=\xmin:\xmax] plot(\x,{2/3*(\x)+2});
+			\path[green] (-3,0)--(0,2)node[below,sloped,pos=1.3]{$y=ax+b$};
+			\path[mauchuong] (0.5,1)node[above right]{$y=f(x)$};
+		\end{tikzpicture}\hspace{1cm}
+		\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+			\def\xmin{-3.5} \def\xmax{3}
+			\def\ymin{-0.5} \def\ymax{3}
+			%\draw[color=gray!50,dashed] (\xmin,\ymin) grid (\xmax,\ymax);
+			\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+			\fill (0,0) circle (1pt) node[shift={(-135:2.5mm)}]{$O$};
+			\node at (current bounding box.south) [below=-2pt] {a) $\lim\limits_{x \rightarrow+\infty}\left[f(x)-(ax+b)\right]=0$};
+			\clip (\xmin+0.1,\ymin+0.1) rectangle (\xmax-0.1,\ymax-0.1);
+			\draw[mauchuong,thick,smooth,samples=300,domain=\xmin:\xmax]
+			(-3,0.8)..controls +(60:0.5) and +(180:.75)
+			..(-1.5,2)..controls +(0:.5) and +(180:.75)
+			..(0.5,1.3)..controls +(0:.75) and +(-160:.5)
+			..(2.8,1.8);
+			\draw[green,smooth,samples=300,domain=\xmin:\xmax] plot(\x,{1/3*(\x)+0.75});
+			\path[green] (-3,-0.25)--(0,0.75)node[below,sloped,pos=1.6]{$y=ax+b$};
+			\path[mauchuong] (-2.5,2)node[above right]{$y=f(x)$};
+		\end{tikzpicture}\\
+		{\footnotesize Hình 3}
+	\end{center}
+	\subsubsection{Sơ đồ khảo sát hàm số}
+	\begin{listEX}[1]
+		\item Tìm tập xác định của hàm số.
+		\item Xét sự biến thiên của hàm số.
+		\begin{itemize}
+			\item Tính đạo hàm $y'$. Tìm các điểm tại đó $y'$ bằng $0$ hoặc đạo hàm không xác định.
+			\item Xét dấu $y'$, xác định khoảng đơn điệu
+			\item Tìm cực trị (nếu có) của hàm số.
+			\item Tìm giới hạn tại vô cực, giới hạn vô cực của hàm số và các đường tiệm cận của đồ thị hàm số (nếu có).
+			\item Lập bảng biến thiên của hàm số.
+		\end{itemize}
+		\item Vẽ đồ thị của hàm số dựa vào bảng biến thiên.
+	\end{listEX}
+	\begin{note}
+		\begin{itemize}
+			\item Khi vẽ đồ thị, nên xác định thêm một số điểm đặc biệt của đồ thị, chẳng hạn hãy tìm giao điểm của đồ thị với các trục tọa độ (khi có và việc tìm không quá phức tạp). Ngoài ra cần lưu ý đến tính đối xứng của đồ thị (đối xứng tâm, đối xứng trục).
+		\end{itemize}
+	\end{note}
+	\subsubsection{Đặc điểm của đồ thị hàm bậc ba}
+	\begin{itemize}
+		\item Đồ thị của hàm số bậc ba $y=ax^3+bx^2+cx+d\,(a\neq0)$
+		\begin{itemize}
+			\item Có tâm đối xứng là điểm có hoành độ thỏa mãn $y''=0$ hay $x=-\dfrac{b}{3a}$.
+			\item Không có tiệm cận.
+			\item Hệ số $a$ cho biết dáng đi lên hay đi xuống của đồ thị.
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2};\def\ymin{-2};\def\xmax{2};\def\ymax{2};
+					%Gán tọa độ.
+					%				\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+					
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$a>0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:\xmax](\x,{(\x)^3-2*\x});
+					%				\foreach \x in {0,-1.6}
+					%				\fill[mauchuong] (\x,{-(\x+.8)^3+2*\x+1.6}) circle (2pt)
+					%				;
+				\end{tikzpicture}\hspace*{1cm}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2};\def\ymin{-2};\def\xmax{2};\def\ymax{2};
+					%Gán tọa độ.
+					%				\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+					
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$a<0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:\xmax](\x,{-(\x)^3+2*\x});
+				\end{tikzpicture}
+			\end{center}
+			\item Tích số $ab$ cho biết vị trí điểm uốn 
+			\begin{itemize}
+				\item $ab<0$ điểm uốn bên phải trục tung $Oy$
+				\item $ab>0$ điểm uốn bên trái trục tung $Oy$
+			\end{itemize}
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-.5};\def\ymin{-2};\def\xmax{3.5};\def\ymax{2};
+					%Gán tọa độ.
+					%				\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+					
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ab<0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=-2:4](\x,{-(\x-1.5)^3+2*\x-3});
+					\foreach \x in {1.5}
+					\fill[mauchuong] (\x,{-(\x-1.5)^3+2*\x-3}) circle (2pt)
+					;
+					
+				\end{tikzpicture}\hspace*{1cm}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-4};\def\ymin{-2};\def\xmax{.5};\def\ymax{2};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ab<0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:\xmax](\x,{-(\x+2)^3+2*\x+4});
+					\foreach \x in {-2}
+					\fill[mauchuong] (\x,{-(\x+2)^3+2*\x+4}) circle (2pt)
+					;
+					
+				\end{tikzpicture}
+				
+			\end{center}
+			\item Tích số $ac$ cho thông tin về vị trí hai điểm cực trị
+			\begin{itemize}
+				\item $ac<0$ hai cực trị nằm ở hai phía trục tung $Oy$.
+				\item $ac>0$ hai cực trị nằm ở cùng một phía trục tung $Oy$.
+				\item $c=0$ một cực trị nằm trên trục tung.
+			\end{itemize}
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-.5};\def\ymin{-2};\def\xmax{3.5};\def\ymax{2};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ac>0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=-2:4](\x,{-(\x-1.5)^3+2*\x-3});
+					\foreach \x in {.7,2.3}
+					\fill[mauchuong] (\x,{-(\x-1.5)^3+2*\x-3}) circle (2pt)
+					;
+					
+				\end{tikzpicture}\hspace*{1cm}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-3.5};\def\ymin{-2};\def\xmax{.5};\def\ymax{2};
+					%Gán tọa độ.
+					%				\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+					
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ac>0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:\xmax](\x,{-(\x+1.5)^3+2*\x+3});
+					\foreach \x in {-2.3,-0.7}
+					\fill[mauchuong] (\x,{-(\x+1.5)^3+2*\x+3}) circle (2pt)
+					;
+				\end{tikzpicture}
+				\\
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2};\def\ymin{-2};\def\xmax{2};\def\ymax{2};
+					%Gán tọa độ.
+					%				\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+					
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ac<0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:\xmax](\x,{-(\x)^3+2*\x});
+					\foreach \x in {-0.8,0.8}
+					\fill[mauchuong] (\x,{-(\x)^3+2*\x}) circle (2pt)
+					;
+				\end{tikzpicture}\hspace*{1cm}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2.8};\def\ymin{-2};\def\xmax{1.2};\def\ymax{2};
+					%Gán tọa độ.
+					%				\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+					
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$c=0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:\xmax](\x,{-(\x+.8)^3+2*\x+1.6});
+					\foreach \x in {0,-1.6}
+					\fill[mauchuong] (\x,{-(\x+.8)^3+2*\x+1.6}) circle (2pt)
+					;
+				\end{tikzpicture}
+				
+			\end{center}
+			\item Hệ số $d$ cho biết vị trí giao điểm với trục tung $Oy$.
+			\begin{itemize}
+				\item $d>0$: giao điểm của đồ thị với trục tung nằm trên gốc tọa độ $O$.
+				\item $d<0$: giao điểm của đồ thị với trục tung nằm dưới gốc tọa độ $O$.
+				\item $d=0$: giao điểm của đồ thị với trục tung trùng với gốc tọa độ $O$. 
+			\end{itemize}
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2};\def\ymin{-1};\def\xmax{2};\def\ymax{3};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$d>0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {1}{
+						\fill[mauchuong] (0,\y) node[left]{$d$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=-2:2](\x,{-(\x)^3+2*\x+1});
+					\foreach \y in {1}{
+						\fill[mauchuong] (0,\y) node[left]{$d$} circle(2pt);
+					}
+				\end{tikzpicture}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2};\def\ymin{-2};\def\xmax{2};\def\ymax{2};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$d=0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=-2:2](\x,{-(\x)^3+2*\x});
+					\foreach \y in {0}{
+						\fill[mauchuong] (0,\y) node[above left]{$d$} circle(2pt);
+					}
+					
+				\end{tikzpicture}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2};\def\ymin{-3};\def\xmax{2};\def\ymax{1};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$d<0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=-2:2](\x,{-(\x)^3+2*\x-1});
+					\foreach \y in {-1}{
+						\fill[mauchuong] (0,\y) node[left]{$d$} circle(2pt);
+					}
+					
+				\end{tikzpicture}
+			\end{center}
+		\end{itemize}
+	\end{itemize}
+	\subsubsection{Đặc điểm của đồ thị hàm phân thức bậc nhất trên bậc nhất}
+	\begin{itemize}
+		\item Đồ thị hàm phân thức $\dfrac{ax+b}{cx+d}$ $(c\neq 0;ad-bc\neq 0)$
+		\begin{itemize}
+			\item Tập xác định $D=\mathbb{R}\setminus\left\{-\dfrac{d}{c}\right\}$.
+			\item Đạo hàm: $y=\dfrac{ad-bc}{(cx+d)^2}$.
+			\item Đồ thị hàm số có TCN là đường thẳng $y=\dfrac{a}{c}$.
+			\begin{itemize}
+				\item TCN nằm phía trên trục hoành $\Leftrightarrow ac>0$.
+				\item TCN nằm phía dưới trục hoành $\Leftrightarrow ac<0$.
+				\item TCN là trục hoành $\Leftrightarrow ac>0$.
+			\end{itemize}
+			\item Đồ thị có TCĐ là đường thẳng $x=-\dfrac{d}{c}$
+			\begin{itemize}
+				\item TCĐ nằm bên phải trục tung $\Leftrightarrow dc<0$.
+				\item TCĐ nằm bên trái trục tung $\Leftrightarrow dc>0$.
+				\item TCĐ là trục tung $\Leftrightarrow d=0$.
+			\end{itemize}
+			\item Đồ thị có tâm đối xứng $I\left(-\dfrac{d}{c};\dfrac{a}{c}\right)$.
+			\item Giao điểm của đồ thị đối với trục tung là $M\left(0;\dfrac{b}{d}\right)$.
+			\begin{itemize}
+				\item $M$ nằm phía trên trục hoành $\Leftrightarrow bd>0$. 
+				\item $M$ nằm phía dưới trục hoành $\Leftrightarrow bd<0$.
+				\item $M$ thuộc trục hoành $\Leftrightarrow b=0$.
+			\end{itemize}
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2.5};\def\ymin{-1.5};\def\xmax{1.5};\def\ymax{2.5};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$bd<0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:-0.51](\x,{(0.5*\x-0.2)/(\x+0.5)});
+					\draw[thick,samples=100,mauchuong] plot[domain=-0.49:\xmax](\x,{(0.5*\x-0.2)/(\x+0.5)});
+					\draw[green] (-0.5,\ymin)--(-0.5,\ymax);
+					\draw[green] (\xmin,0.5)--(\xmax,0.5);
+					\fill[mauchuong] (0,-.4) circle (2pt); 
+				\end{tikzpicture}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2.5};\def\ymin{-1.5};\def\xmax{1.5};\def\ymax{2.5};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below right]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$b=0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:-0.51](\x,{(0.5*\x)/(\x+0.5)});
+					\draw[thick,samples=100,mauchuong] plot[domain=-0.49:\xmax](\x,{(0.5*\x)/(\x+0.5)});
+					\draw[green] (-0.5,\ymin)--(-0.5,\ymax);
+					\draw[green] (\xmin,0.5)--(\xmax,0.5);
+					\fill[mauchuong] (0,0) circle (2pt); 
+				\end{tikzpicture}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-2.5};\def\ymin{-1.5};\def\xmax{1.5};\def\ymax{2.5};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below right]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$bd>0$};
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:-0.51](\x,{(0.5*\x+.4)/(\x+0.5)});
+					\draw[thick,samples=100,mauchuong] plot[domain=-0.49:\xmax](\x,{(0.5*\x+.4)/(\x+0.5)});
+					\draw[green] (-0.5,\ymin)--(-0.5,\ymax);
+					\draw[green] (\xmin,0.5)--(\xmax,0.5);
+					\fill[mauchuong] (0,.8) circle (2pt); 
+				\end{tikzpicture}
+			\end{center}
+			\item Dấu của $ad-bc$ cho biết đồ thị hàm số đi lên hay đi xuống.
+			\begin{itemize}
+				\item $ad-bc>0 \Rightarrow$ đồ thị hàm số đi lên.
+				\item $ad-bc>0 \Rightarrow$ đồ thị hàm số đi xuống.
+			\end{itemize}
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-4};\def\ymin{-2};\def\xmax{2};\def\ymax{4};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ad-bc>0$};
+					
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:-1.01](\x,{(\x+.5)/(\x+1)});
+					\draw[thick,samples=100,mauchuong] plot[domain=-0.99:\xmax](\x,{(\x+.5)/(\x+1)});
+					\draw[green] (-1.0,\ymin)--(-1.0,\ymax);
+					\draw[green] (\xmin,1.0)--(\xmax,1.0);
+				\end{tikzpicture}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-4};\def\ymin{-2};\def\xmax{2};\def\ymax{4};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ad-bc<0$};
+					
+					%Giới hạn đồ thị.
+					\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+					\foreach \x in {}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Vẽ đồ thị.
+					\draw[thick,samples=100,mauchuong] plot[domain=\xmin:-1.01](\x,{(\x+1.5)/(\x+1)});
+					\draw[thick,samples=100,mauchuong] plot[domain=-0.99:\xmax](\x,{(\x+1.5)/(\x+1)});
+					\draw[green] (-1.0,\ymin)--(-1.0,\ymax);
+					\draw[green] (\xmin,1.0)--(\xmax,1.0);
+				\end{tikzpicture}
+			\end{center}
+		\end{itemize}
+	\end{itemize}
+	\subsubsection{Đặc điểm đồ thị hàm phân thức bậc hai trên bậc nhất}
+	\begin{itemize}
+		\item Xét hàm phân thức $y=\dfrac{ax^2+bx+c}{dx+e}$ ($ad\neq 0$; $-\dfrac{e}{d}$ không là nghiệm của tử)
+		\begin{itemize}
+			\item Tập xác định $\mathscr{D}=R\setminus\left\{-\dfrac{e}{d}\right\}$.
+			\item Đạo hàm: $y'=\dfrac{adx^2+2aex+be-cd}{\left(dx+e\right)^2}=\dfrac{g(x)}{\left(dx+e\right)^2}$.
+			\item Đồ thị hàm số có TCĐ là đường thẳng $x=-\dfrac{e}{d}$.
+			\begin{itemize}
+				\item $ed>0$ thì TCĐ nằm phía bên trái trục tung. 
+				\item $ed<0$ thì TCĐ nằm phía bên phải trục tung.
+			\end{itemize}
+			\item $y=\dfrac{ax^2+bx+c}{dx+e}=Ax+B+\dfrac{C}{dx+e} \Rightarrow$ đồ thị hàm số có tiệm cận xiên là đường thẳng $y=Ax+B$.
+			\item Đồ thị nhận giao điểm của hai đường tiệm cận làm tâm đối xứng.
+			\item Đồ thị hàm số có hai trường hợp là có hai cực trị hoặc không có cực trị.
+			\begin{itemize}
+				\item $g(x)$ có hai nghiệm phân biệt khác $-\dfrac{e}{d}$ thì hàm số có hai cực trị.
+				\item $g(x)$ có nghiệm kép hoặc vô nghiệm thì hàm số không có cực trị.
+			\end{itemize}
+			\item Đồ thị cắt trục tung (nếu có) tại điểm $M\left(0;\dfrac{c}{e}\right)$
+			\begin{itemize}
+				\item $M$ nằm phía trên trục hoành $\Leftrightarrow ce>0$.
+				\item $M$ nằm phía dưới trục hoành $\Leftrightarrow ce<0$.
+				\item $M$ thuộc trục hoành $\Leftrightarrow c=0$.
+			\end{itemize}
+			\begin{center}
+				\begin{tikzpicture}[scale=.35, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-4.5}     \def\xmax{2.5}
+					\def\ymin{-4.5}       \def\ymax{4.5}
+					\def\f(#1){((#1)^2+2*(#1)+2)/(-#1-1)}
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below right]{$O$}--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ce<0$};
+					
+					%Vẽ hàm số
+					\begin{scope}
+						\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+						\draw[smooth, thick, mauchuong] plot[domain = \xmin:-1.2, samples = 200, variable=\x]({\x},{\f(\x)});
+						\draw[smooth, thick, mauchuong] plot[domain = -.8:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+					\end{scope}
+					%Vẽ tiệm cận
+					\draw[green]
+					(-1,\ymin)--(-1,\ymax);
+					\draw[smooth, green] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{-(\x)-1});
+					%Vẽ các điểm gióng
+					\foreach \x in {}{
+						\pgfmathsetmacro\fx{\f(\x)}
+						\draw[dashed,thin] (\x,0) |- (0,{\fx});
+					}
+				\end{tikzpicture}\hspace*{2cm}
+				\begin{tikzpicture}[scale=.35, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-4.5}     \def\xmax{2.5}
+					\def\ymin{-4.5}       \def\ymax{4.5}
+					\def\f(#1){((#1)^2+2*(#1)+2)/(#1+1)}
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below right]{$O$}--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\path ($(current bounding box.south)+(0,-.5)$) node {$cd>0$};
+					%Vẽ hàm số
+					\begin{scope}
+						\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+						\draw[smooth, thick, mauchuong] plot[domain = \xmin:-1.2, samples = 200, variable=\x]({\x},{\f(\x)});
+						\draw[smooth, thick, mauchuong] plot[domain = -.8:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+					\end{scope}
+					%Vẽ tiệm cận
+					\draw[green]
+					(-1,\ymin)--(-1,\ymax);
+					\draw[smooth, green] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{(\x)+1});
+					%Vẽ các điểm gióng
+					\foreach \x in {}{
+						\pgfmathsetmacro\fx{\f(\x)}
+						\draw[dashed,thin] (\x,0) |- (0,{\fx});
+					}
+				\end{tikzpicture}\hspace*{2cm}
+				\begin{tikzpicture}[scale=.35, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-4.5}     \def\xmax{2.5}
+					\def\ymin{-4.5}       \def\ymax{4.5}
+					\def\f(#1){((#1)^2+2*(#1))/(-#1-1)}
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[above right]{$O$}--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ce<0$};
+					
+					%Vẽ hàm số
+					\begin{scope}
+						\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+						\draw[smooth, thick, mauchuong] plot[domain = \xmin:-1.2, samples = 200, variable=\x]({\x},{\f(\x)});
+						\draw[smooth, thick, mauchuong] plot[domain = -.8:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+					\end{scope}
+					%Vẽ tiệm cận
+					\draw[green]
+					(-1,\ymin)--(-1,\ymax);
+					\draw[smooth, green] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{-(\x)-1});
+					%Vẽ các điểm gióng
+					\foreach \x in {}{
+						\pgfmathsetmacro\fx{\f(\x)}
+						\draw[dashed,thin] (\x,0) |- (0,{\fx});
+					}
+				\end{tikzpicture}
+				
+			\end{center}
+			\item Dấu của $ad$ sẽ cho biết độ dốc của tiệm cận xiên.
+			\begin{itemize}
+				\item $ad>0$ tiệm cân xiên có độ dốc dương.
+				\item $ad<0$ tiệm cân xiên có độ dốc âm.
+			\end{itemize}
+			\begin{center}
+				\begin{tikzpicture}[scale=.5, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-4.5}     \def\xmax{2.5}
+					\def\ymin{-4.5}       \def\ymax{4.5}
+					\def\f(#1){((#1)^2+2*(#1)+2)/(#1+1)}
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below right]{$O$}--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ad>0$ và có hai cực trị};
+					
+					%Vẽ hàm số
+					\begin{scope}
+						\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+						\draw[smooth, thick, mauchuong] plot[domain = \xmin:-1.2, samples = 200, variable=\x]({\x},{\f(\x)});
+						\draw[smooth, thick, mauchuong] plot[domain = -.8:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+					\end{scope}
+					%Vẽ tiệm cận
+					\draw[green]
+					(-1,\ymin)--(-1,\ymax);
+					\draw[smooth, green] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{(\x)+1});
+					%Vẽ các điểm gióng
+					\foreach \x in {}{
+						\pgfmathsetmacro\fx{\f(\x)}
+						\draw[dashed,thin] (\x,0) |- (0,{\fx});
+					}
+					%Vẽ các điểm trên trục Ox
+					%				\foreach \x/\g in {-4/-90,-3/-90,-2/-90,-1/-90,1/-90,2/-90,3/-90,4/-90}
+					%				\fill (\x,0) circle (1pt) + (\g:3mm) node {$\x$};
+					%Vẽ các điểm trên trục Oy
+					%				\foreach \y/\g in {-4/180,-3/180,-2/180,-1/180,1/180,2/180,3/180,4/180}
+					%				\fill (0,\y) circle (1pt) + (\g:3mm) node {$\y$};
+				\end{tikzpicture}\hspace*{2cm}
+				\begin{tikzpicture}[scale=.5, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-4.5}     \def\xmax{2.5}
+					\def\ymin{-4.5}       \def\ymax{4.5}
+					\def\f(#1){((#1)^2+2*(#1)-2)/(#1+1)}
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below left]{$O$}--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ad>0$ và không có cực trị};
+					
+					%Vẽ hàm số
+					\begin{scope}
+						\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+						\draw[smooth, thick, mauchuong] plot[domain = \xmin:-1.2, samples = 200, variable=\x]({\x},{\f(\x)});
+						\draw[smooth, thick, mauchuong] plot[domain = -.8:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+					\end{scope}
+					%Vẽ tiệm cận
+					\draw[green]
+					(-1,\ymin)--(-1,\ymax);
+					\draw[smooth, green] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{(\x)+1});
+					%Vẽ các điểm gióng
+					\foreach \x in {}{
+						\pgfmathsetmacro\fx{\f(\x)}
+						\draw[dashed,thin] (\x,0) |- (0,{\fx});
+					}
+					%Vẽ các điểm trên trục Ox
+					%				\foreach \x/\g in {-4/-90,-3/-90,-2/-90,-1/-90,1/-90,2/-90,3/-90,4/-90}
+					%				\fill (\x,0) circle (1pt) + (\g:3mm) node {$\x$};
+					%Vẽ các điểm trên trục Oy
+					%				\foreach \y/\g in {-4/180,-3/180,-2/180,-1/180,1/180,2/180,3/180,4/180}
+					%				\fill (0,\y) circle (1pt) + (\g:3mm) node {$\y$};
+				\end{tikzpicture}\\
+				\begin{tikzpicture}[scale=.5, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-4.5}     \def\xmax{2.5}
+					\def\ymin{-4.5}       \def\ymax{4.5}
+					\def\f(#1){((#1)^2+2*(#1)+2)/(-#1-1)}
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below right]{$O$}--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ad<0$ và có hai cực trị};
+					%Vẽ hàm số
+					\begin{scope}
+						\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+						\draw[smooth, thick, mauchuong] plot[domain = \xmin:-1.2, samples = 200, variable=\x]({\x},{\f(\x)});
+						\draw[smooth, thick, mauchuong] plot[domain = -.8:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+					\end{scope}
+					%Vẽ tiệm cận
+					\draw[green]
+					(-1,\ymin)--(-1,\ymax);
+					\draw[smooth, green] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{-(\x)-1});
+					%Vẽ các điểm gióng
+					\foreach \x in {}{
+						\pgfmathsetmacro\fx{\f(\x)}
+						\draw[dashed,thin] (\x,0) |- (0,{\fx});
+					}
+				\end{tikzpicture}\hspace*{2cm}
+				\begin{tikzpicture}[scale=.5, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-4.5}     \def\xmax{2.5}
+					\def\ymin{-4.5}       \def\ymax{4.5}
+					\def\f(#1){((#1)^2+2*(#1)-2)/(-#1-1)}
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below right]{$O$}--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+					\path ($(current bounding box.south)+(0,-.5)$) node {$ad<0$ và không có cực trị};
+					
+					%Vẽ hàm số
+					\begin{scope}
+						\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+						\draw[smooth, thick, mauchuong] plot[domain = \xmin:-1.2, samples = 200, variable=\x]({\x},{\f(\x)});
+						\draw[smooth, thick, mauchuong] plot[domain = -.8:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+					\end{scope}
+					%Vẽ tiệm cận
+					\draw[green]
+					(-1,\ymin)--(-1,\ymax);
+					\draw[smooth, green] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{-(\x)-1});
+					%Vẽ các điểm gióng
+					\foreach \x in {}{
+						\pgfmathsetmacro\fx{\f(\x)}
+						\draw[dashed,thin] (\x,0) |- (0,{\fx});
+					}
+				\end{tikzpicture}
+				
+			\end{center}
+		\end{itemize}
+		
+	\end{itemize}
+\end{tomtat}

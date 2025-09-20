@@ -1,0 +1,151 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHƯƠNG TRÌNH, BẤT PHƯƠNG TRÌNH MŨ VÀ LÔGARIT}
+	{\chuyende}
+	{1.3.5.4}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Phương trình mũ}
+\begin{kttt}
+	\begin{itemize}
+		\item Phương trình mũ cơ bản có dạng $a^x=b$ với $0<a\neq 1$.
+		\begin{itemize}
+			\item Nếu $b>0$ thì phương trình có nghiệm duy nhất $x= \log _{a}b$.
+			\item Nếu $b\leq 0$ thì phương trình vô nghiệm.
+		\end{itemize}
+	\end{itemize}
+\end{kttt}
+\begin{center}
+	\begin{tikzpicture}[line join=round,scale=0.7, line cap=round,>=stealth,thick,font=\footnotesize]
+		\draw[->] (-3.5,0)--(3.5,0) node[below left] {$x$};
+		\draw[->] (0,-1.1)--(0,5.1) node[below left] {$y$};
+		\draw (0,0) node [below left] {$O$};
+		\foreach \y in {1}
+		\draw[thin] (1pt,\y)--(-1pt,\y) node [above left] {$\y$};
+		\draw[thin] (1pt,2)--(-1pt,2) node [above left] {$b$};
+		\draw[green](-3.5,2)--(3.5,2)node [above] {$y=b$};
+		\draw[dashed](1,2)--(1,0)node [below] {$\log _{a}b$};
+		\begin{scope}
+			\clip (-3.5,-1) rectangle (3,5);
+			\draw[samples=200,domain=-3.5:3,smooth,variable=\x,mauchuong] plot (\x,{2^(\x)});
+		\end{scope}
+		\draw (2.3,4.3) node[above right]{$y=a^x$};
+		\draw (0,-2) node{$a>1$};
+	\end{tikzpicture}\hspace*{1cm}
+	\begin{tikzpicture}[line join=round,scale=0.7, line cap=round,>=stealth,thick,font=\footnotesize]
+		\draw[->] (-3.5,0)--(0,0)node [below right] {$O$}--(3.5,0) node[below left] {$x$};
+		\draw[->] (0,-1.1)--(0,5.1) node[below right] {$y$};
+		\foreach \y in {1}
+		\draw[thin] (1pt,\y)--(-1pt,\y) node [above right] {$\y$};
+		\draw[thin] (1pt,2)--(-1pt,2) node [above left] {$b$};
+		\draw[green](-3.5,2)--(3.5,2)node [above] {$y=b$};
+		\draw[dashed](-1,2)--(-1,0)node [below] {$\log _{a}b$};
+		\begin{scope}
+			\clip (-3.5,-1) rectangle (3,5);
+			\draw[samples=200,domain=-3.5:3.5,smooth,variable=\x,mauchuong] plot (\x,{0.5^(\x)});
+		\end{scope}
+		\draw (-2.26,4.3) node[above right]{$y=a^x$};
+		\draw (0,-2) node{$0<a<1$};
+	\end{tikzpicture}
+\end{center}
+\begin{note}
+	\begin{itemize}
+		\item Phương pháp giải phương trình mũ bằng cách đưa về cùng cơ số.
+		\item Nếu $0<a\neq 1$ thì $a^u=a^v\Leftrightarrow u=v$. 
+	\end{itemize}
+\end{note}
+\subsubsection{Phương trình lôgarit}
+\begin{kttt}
+	\begin{itemize}
+		\item Phương trình lôgarit cơ bản có dạng $\log_a x=b$ ($0<a\neq1$).
+		\item Phương trình lôgarit cơ bản $\log_a x=b$ có nghiệm duy nhất $x=a^b$.
+	\end{itemize}
+\end{kttt}
+\begin{center}
+	\begin{tikzpicture}[line join=round,scale=0.6, line cap=round,>=stealth,thick,font=\footnotesize]
+		\draw[->] (-1,0)--(6,0) node[below left] {$x$};
+		\draw[->] (0,-2.5)--(0,3.5) node[below left] {$y$};
+		\draw (0,0) node [below left] {$O$};
+		\foreach \x in {1}
+		\draw[thin] (\x,1pt)--(\x,-1pt) node [below] {$\x$};
+		\draw[thin] (1pt,2)--(-1pt,2) node [above left] {$b$};
+		\draw[green](-1,2)--(5.8,2)node [below] {$y=b$};
+		\draw[dashed](4,2)--(4,0)node [below] {$a^b$};
+		\begin{scope}
+			\clip (-1,-2.5) rectangle (6,3);
+			\draw[samples=350,domain=0.001:5.8,smooth,variable=\x,mauchuong] plot (\x,{ln(\x)/ln(2)});
+		\end{scope}
+		\draw (5.5,2.9) node{$y=\log _{a}x$};
+		\draw (3,-3.2) node{$a>1$};
+	\end{tikzpicture}\hspace{1cm}
+	\begin{tikzpicture}[line join=round,scale=0.6, line cap=round,>=stealth,thick,font=\footnotesize]
+		\draw[->] (-1,0)--(6,0) node[below left] {$x$};
+		\draw[->] (0,-2.5)--(0,3.5) node[below left] {$y$};
+		\draw (0,0) node [below left] {$O$};
+		\foreach \x in {1}
+		\draw[thin] (\x,1pt)--(\x,-1pt) node [below] {$\x$};
+		\draw[thin] (1pt,2)--(-1pt,2) node [above left] {$b$};
+		\draw[green](-1,2)--(5.8,2)node [below] {$y=b$};
+		\draw[dashed](0.25,2)--(0.25,0)node [below,xshift=1mm] {$a^b$};
+		\begin{scope}
+			\clip (-1,-2.5) rectangle (6,3);
+			\draw[samples=350,domain=0.001:5.8,smooth,variable=\x,mauchuong] plot (\x,{ln(\x)/ln(0.5)});
+		\end{scope}
+		\draw (5.5,-1.6) node{$y=\log _{a}x$};
+		\draw (3,-3.2) node{$0<a<1$};
+	\end{tikzpicture}
+\end{center}
+\begin{note}
+	\begin{itemize}
+		\item Phương pháp giải phương trình lôgarit bằng cách đưa về cùng cơ số.
+		\item Nếu $u$, $v>0$ và $0<a\neq 1$ thì $\log _{a}u=\log _{a}v\Leftrightarrow u=v$. 
+	\end{itemize}
+\end{note}
+\subsubsection{Bất phương trình mũ}
+\begin{kttt}
+	\begin{itemize}
+		\item Bất phương trình mũ cơ bản có dạng $a^x>b$ (hoặc $a^x\geq b$, $a^x<b$, $a^x\leq b$) với ($a>0$, $a\neq 1$).
+		\item Xét bất phương trình dạng $a^x>b$:
+		\begin{itemize}
+			\item Nếu $b\le 0$ thì tập nghiệm của bất phương trình là $S=\mathbb{R}$.
+			\item Nếu $b>0$ thì bất phương trình tương đương với $a^x>a^{\log _{a}b}$.
+			\begin{itemize}
+				\item Với $a>1$, nghiệm của bất phương trình là $x>{\log }_{a}b$.
+				\item Với $0<a<1$, nghiệm của bất phương trình $x<{\log }_{a}b$.
+			\end{itemize}
+		\end{itemize}
+	\end{itemize}
+\end{kttt}
+\begin{note}
+	\begin{itemize}
+		\item Các bất phương trình mũ cơ bản còn lại được giải tương tự.
+		\item Nếu $a> 1$ thì $a^u>a^v\Leftrightarrow u>v$.
+		\item Nếu $0<a< 1$ thì $a^u>a^v\Leftrightarrow u<v$. 
+	\end{itemize}
+\end{note}
+\subsubsection{Bất phương trình lôgarit}
+\begin{kttt}
+	\begin{itemize}
+		\item Bất phương trình lôgarit cơ bản có dạng $\log_a x>b$ (hoặc $\log_a x\geq b$, $\log_a x<b$, $\log_a x\leq b$) với ($a>0$, $a\neq 1$).
+		\item Xét bất phương trình dạng $\log_a x>b$:
+		\begin{itemize}
+			\item Nếu $a>1$ thì nghiệm của bất phương trình là $x>a^b$.
+			\item Với $0<a<1$ thì nghiệm của bất phương trình $0<x<a^b$.
+		\end{itemize}
+	\end{itemize}
+\end{kttt}
+\begin{note}
+	\begin{itemize}
+		\item 
+		Các bất phương trình lôgarit cơ bản còn lại được giải tương tự.
+		\item
+		Nếu $a> 1$ thì $\log_a u>\log_a v\Leftrightarrow u>v>0$.
+		\item Nếu $0<a< 1$ thì $\log_a u>\log_a v\Leftrightarrow 0<u<v$. 
+	\end{itemize}
+\end{note}
+\end{tomtat}

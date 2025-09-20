@@ -1,0 +1,1009 @@
+\section{CÁC TRƯỜNG HỢP BẰNG NHAU CỦA TAM GIÁC VUÔNG}
+\subsection{TÓM TẮT LÝ THUYẾT}
+\subsubsection{Ba trường hợp bằng nhau của tam giác vuông}
+\begin{listEX}[1]
+	\item Nếu hai cạnh góc vuông của tam giác vuông này lần lượt bằng hai cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (0,2);
+			\coordinate (C) at (3,0);
+			\coordinate (D) at (4,0);
+			\coordinate (E) at (4,2);
+			\coordinate (F) at (7,0);
+			\draw (A)--(B)--(C)--(A) (D)--(E)--(F)--(D);
+			%%Đánh dấu đoạn thẳng bằng nhau
+			\draw 
+			(A)--(B) node[midway, sloped]{$|$}
+			(D)--(E) node[midway, sloped]{$|$}
+			(A)--(C) node[midway, sloped]{$||$}
+			(D)--(F) node[midway, sloped]{$||$};
+			%%Đánh dấu góc vuông
+%			\foreach \a/\b/\c in {B/A/C,E/D/F}{\draw pic[draw,angle radius=2mm] {right angle = \a--\b--\c};}
+%			\foreach \a/\b/\c in {A/B/C,D/E/F}{\draw pic[draw,angle radius=3.5mm] {angle = \a--\b--\c};}
+			\foreach \x/\g in {A/-90,B/90,C/-90,D/-90,E/90,F/-90}\fill[black] (\x) circle (1pt) ($(\x)+(\g:3mm)$) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\item Nếu một cạnh góc vuông và góc nhọn kề cạnh ấy của tam giác vuông này bằng một cạnh góc vuông và góc nhọn kề cạnh ấy của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (0,2);
+			\coordinate (C) at (3,0);
+			\coordinate (D) at (4,0);
+			\coordinate (E) at (4,2);
+			\coordinate (F) at (7,0);
+			\draw (A)--(B)--(C)--(A) (D)--(E)--(F)--(D);
+			%%Đánh dấu đoạn thẳng bằng nhau
+			\draw 
+			(A)--(B) node[midway, sloped]{$|$}
+			(D)--(E) node[midway, sloped]{$|$}
+			%(A)--(C) node[midway, sloped]{$||$}
+			%(D)--(F) node[midway, sloped]{$||$}
+			;
+			%%Đánh dấu góc vuông
+			\foreach \a/\b/\c in {B/A/C,E/D/F}{\draw pic[draw,angle radius=2mm] {right angle = \a--\b--\c};}
+			\foreach \a/\b/\c in {A/B/C,D/E/F}{\draw pic[draw,angle radius=3.5mm] {angle = \a--\b--\c};}
+			\foreach \x/\g in {A/-90,B/90,C/-90,D/-90,E/90,F/-90}\fill[black] (\x) circle (1pt) ($(\x)+(\g:3mm)$) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\item Nếu cạnh huyền và một góc nhọn của tam giác vuông này bằng cạnh huyền và một góc nhọn của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (0,2);
+			\coordinate (C) at (3,0);
+			\coordinate (D) at (4,0);
+			\coordinate (E) at (4,2);
+			\coordinate (F) at (7,0);
+			\draw (A)--(B)--(C)--(A) (D)--(E)--(F)--(D);
+			%%Đánh dấu đoạn thẳng bằng nhau
+			\draw 
+			%(A)--(B) node[midway, sloped]{$|$}
+			%(D)--(E) node[midway, sloped]{$|$}
+			(B)--(C) node[midway, sloped]{$||$}
+			(E)--(F) node[midway, sloped]{$||$}
+			;
+			%%Đánh dấu góc vuông
+			\foreach \a/\b/\c in {B/A/C,E/D/F}{\draw pic[draw,angle radius=2mm] {right angle = \a--\b--\c};}
+			\foreach \a/\b/\c in {A/B/C,D/E/F}{\draw pic[draw,angle radius=3.5mm] {angle = \a--\b--\c};}
+			\foreach \x/\g in {A/-90,B/90,C/-90,D/-90,E/90,F/-90}\fill[black] (\x) circle (1pt) ($(\x)+(\g:3mm)$) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{listEX}
+\subsubsection{Trường hợp bằng nhau đặc biệt của tam giác vuông}
+Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		\coordinate (A) at (0,0);
+		\coordinate (B) at (0,2);
+		\coordinate (C) at (3,0);
+		\coordinate (D) at (4,0);
+		\coordinate (E) at (4,2);
+		\coordinate (F) at (7,0);
+		\draw (A)--(B)--(C)--(A) (D)--(E)--(F)--(D);
+		%%Đánh dấu đoạn thẳng bằng nhau
+		\draw 
+		(A)--(B) node[midway, sloped]{$|$}
+		(D)--(E) node[midway, sloped]{$|$}
+		(B)--(C) node[midway, sloped]{$||$}
+		(E)--(F) node[midway, sloped]{$||$};
+		%%Đánh dấu góc vuông
+		\foreach \a/\b/\c in {B/A/C,E/D/F}{\draw pic[draw,angle radius=2mm] {right angle = \a--\b--\c};}
+		\foreach \a/\b/\c in {A/B/C,D/E/F}{\draw pic[draw,angle radius=3.5mm] {angle = \a--\b--\c};}
+		\foreach \x/\g in {A/-90,B/90,C/-90,D/-90,E/90,F/-90}\fill[black] (\x) circle (1pt) ($(\x)+(\g:3mm)$) node{$\x$};
+	\end{tikzpicture}
+\end{center}
+Xét $\triangle ABC$ vuông tại $A$ và $\triangle DEF$ vuông tại $D$, ta có: $\heva{&BC=EF\text{ (gt)}\\&AB=DE\text{ (gt)}.}$\\ 
+Suy ra $\triangle ABC=\triangle DEF$ (cạnh huyền - cạnh góc vuông).
+\subsection{CÁC DẠNG BÀI TẬP}
+\begin{dang}{Chứng minh hai tam giác vuông bằng nhau}
+\end{dang}
+%%=====Ví dụ 1
+\begin{vd}
+	Mỗi hình sau có các cặp tam giác vuông nào bằng nhau? Vì sao?\\
+	\begin{center}
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize,>=stealth]
+			\def\canhBC{4};\def\gocABC{60};
+			\pgfmathsetmacro\canhAB{\canhBC/(2*cos(\gocABC))};
+			%Định nghĩa điểm.
+			\coordinate (B) at (0,0);
+			\coordinate (C) at ($(B)+(0:\canhBC)$);
+			\coordinate (A) at (\gocABC:\canhAB);
+			%Vẽ tam giác ABC.
+			\draw (A)--(B)--(C)--cycle;
+			\coordinate (M) at ($(B)!(A)!(C)$);\draw (A)--(M);
+			\path (A)--(B)node[sloped, midway]{\tiny ||};
+			\path (A)--(C)node[sloped, midway]{\tiny ||};
+			\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--M--C};
+			%Hiển thị các điểm.
+			\foreach \x/\y in {A/90,B/180,C/0,M/-90}{\fill
+				(\x)circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\draw (3,-1)node[left,black]{Hình a};
+		\end{tikzpicture} \hspace{3cm}
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize,>=stealth]
+			\def\canhPN{5};\def\canhMP{3};\def\gocMPN{60};
+			%Định nghĩa điểm.
+			\coordinate (P) at (0,0);
+			\coordinate (M) at ($(P)+(\gocMPN:\canhMP)$);
+			\coordinate (N) at ($(P)+(0:\canhPN)$);
+			\coordinate (Q) at ($(M)+(0:\canhPN)$);
+			%Vẽ hình và kí hiệu.
+			\draw (M)--(P)(M)--(N)(P)--(Q)(N)--(Q);
+			\coordinate (K) at (intersection of M--N and P--Q);
+			\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = Q--P--M};
+			\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = P--Q--N};
+			\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = P--M--K};
+			\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = Q--N--K};
+			\path (P)--(K)node[sloped, midway]{$\times$};
+			\path (K)--(Q)node[sloped, midway]{$\times$};
+			%Hiển thị các điểm.
+			\foreach \x/\y in {M/90,P/-90,N/-90,Q/90,K/90}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\draw (3,-1)node[left,black]{Hình b};%tạo ra hộp ghi chú tại tọa độ
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{\faHandORight~Hình a)\\Xét $\triangle ABM$ vuông tại $M$ và $\triangle ACM$ vuông tại $M$, ta có:\\ $\heva{&AB=AC\text{ (gt)}\\&AM\text{ cạnh chung}}$\\ $\Rightarrow \triangle ABM=\triangle ACM$ (ch-cgv)\\
+		\faHandORight~Hình b)\\	Xét $\triangle MPK$ vuông tại $M$ và $\triangle NQK$ vuông tại $N$, ta có:\\
+		$\heva{&PK=QK\text{ (gt)}\\&\widehat{MPK}=\widehat{NQK}\text{ (gt)}}$\\$\Rightarrow \triangle MPK=\triangle NQK$ (ch-gn)
+	}
+\end{vd}
+
+%%=====Ví dụ 2
+\begin{vd}
+	Tìm và chứng minh các tam giác vuông bằng nhau trong mỗi hình sau:\\
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]
+			\def\canhDG{2};\def\canhED{3};
+			%Định nghĩa điểm.
+			\coordinate (D) at (0,0);
+			\coordinate (E) at ($(D)+(90:\canhED)$);
+			\coordinate (G) at ($(D)+(0:\canhDG)$);
+			\coordinate (F) at ($(E)+(0:\canhDG)$);
+			%Vẽ hình .
+			\draw (E) rectangle (G);
+			\draw (E)--(G);
+			\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = E--D--G};
+			\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = E--F--G};
+			\path (E)--(D)node[sloped, midway]{\tiny ||};
+			\path (F)--(G)node[sloped, midway]{\tiny ||};
+			%Hiển thị các điểm.
+			\foreach \x/\y in {E/90, D/-90, G/-90, F/90}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\draw (2,-1)node[left,black]{Hình a};
+		\end{tikzpicture}	\hspace{3cm}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+			\def\canhCD{2};\def\canhAB{5};\def\h{2};
+			\pgfmathsetmacro\gocCAB{atan((2*\h)/(\canhAB-\canhCD))};
+			\pgfmathsetmacro\canhAC{sqrt((\canhAB-\canhCD)^2/4+\h^2)};
+			\coordinate (A) at (0,0);
+			\coordinate (C) at ($(A)+(\gocCAB:\canhAC)$);
+			\coordinate (B) at ($(A)+(0:\canhAB)$);
+			\coordinate (D) at ($(C)+(0:\canhCD)$);
+			\draw (C)--(A)(C)--(B)(B)--(D)(B)--(A)(A)--(D);
+			\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = B--A--D};
+			\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = C--B--A};
+			\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--C--B};
+			\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--D--B};
+			%Hiển thị các điểm.
+			\foreach \x/\y in {C/90,A/-90,B/-90,D/90}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\draw (3,-1)node[left,black]{Hình b};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{\faHandORight~Hình a)\\Xét $\triangle EDG$ vuông tại $D$ và $\triangle GFE$ vuông tại $F$, ta có:\\ $\heva{&ED=FG\text{ (gt)}\\&EG\text{ cạnh chung}}$\\ $\Rightarrow \triangle EDG=\triangle GFE$(ch-cgv)\\
+		
+		\faHandORight~Hình b)\\Xét $\triangle ABC$ vuông tại $C$ và $\triangle BAD$ vuông tại $D$, ta có:\\
+		$\heva{&AB\text{ cạnh chung}\\&\widehat{ABC}=\widehat{BAD}\text{ (gt)}}$\\$\Rightarrow \triangle ABC=\triangle BAD$ (ch-gn)
+		
+	}
+\end{vd}
+
+%%=====Ví dụ 3
+\begin{vd}
+	Cho $\triangle A B C$ có $AB=AC$. Kẻ $AH\perp BC$ tại $H$.\\
+	a) Chứng minh $\triangle ABH=\triangle ACH$.\\
+	b) Kẻ $HM \perp AB$ tại $M, HN \perp AC$ tại $N$. Chứng minh $\triangle AMH=\triangle ANH$.\\
+	c) Chứng minh $\triangle MBH=\triangle NCH$.\\
+	d) Chứng minh $HA$ là tia phân giác của $\widehat{MHN}$.
+	\loigiai{
+		\immini{
+			a) Chứng minh $\triangle ABH=\triangle ACH$.\\
+			Xét $\triangle ABH$ vuông tại $H$ và $\triangle ACH$ vuông tại $H$, ta có:\\ $\heva{&AB=AC\text{ (gt)}\\&AH\text{ (cạnh chung)}}$\\ $\Rightarrow \triangle ABH=\triangle ACH$ (ch-cgv)\\
+			b)  Chứng minh $\triangle AMH=\triangle ANH$.\\
+			Xét $\triangle AMH$ vuông tại $M$ và $\triangle ANH$ vuông tại $N$, ta có:\\
+			$\heva{&AH\text{ cạnh chung}\\&\widehat{MAH}=\widehat{NAH}(\triangle \mathrm{ABH}=\triangle\mathrm{ACH})}$\\$\Rightarrow \triangle AMH=\triangle$ (ch-gn)\\
+			c) Chứng minh $\triangle MBH=\triangle NCH$.\\
+			Xét $\triangle MBH$ vuông tại $M$ và $\triangle NCH$ vuông tại $N$, ta có:\\
+			$\heva{&BH=HC(\triangle\mathrm{ABH}=\triangle\mathrm{ACH})\\&\widehat{MBH}=\widehat{NCH}(\triangle\mathrm{ABH}=\triangle\mathrm{ACH})}$\\$\Rightarrow \triangle MBH=\triangle NCH$ (ch-gn)\\
+			d) Chứng minh $HA$ là tia phân giác của $\widehat{MHN}$.\\
+			Ta có:
+			$\widehat{MHA}=\widehat{NHA}(\triangle\mathrm{AMH}=\triangle\mathrm{ANH})$\\
+			$\Rightarrow$ $HA$ là tia phân giác của $\widehat{MHN}$	}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]
+				\def\canhBC{3};\def\gocABC{60};
+				\pgfmathsetmacro\canhAB{\canhBC/(2*cos(\gocABC))};
+				%Định nghĩa điểm.
+				\coordinate (B) at (0,0);
+				\coordinate (C) at ($(B)+(0:\canhBC)$);
+				\coordinate (A) at (\gocABC:\canhAB);
+				%Vẽ tam giác ABC.
+				\draw (A)--(B)--(C)--cycle;
+				\coordinate (H) at ($(B)!(A)!(C)$);\draw (A)--(H);
+				\coordinate (M) at ($(A)!(H)!(B)$);
+				\coordinate (N) at ($(A)!(H)!(C)$);\draw (H)--(M) (H)--(N);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--H--B};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--M--H};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--N--H};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90,B/180,C/0,H/-90,M/180,N/0}{\fill
+					(\x)circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+		
+	}
+\end{vd}
+
+%%=====Ví dụ 4
+\begin{vd}
+	Cho $\triangle ABC$ có $AB=AC$. Kẻ $BM\perp AC$ tại $M, CN \perp AB$ tai $N$. Chứng minh:\\
+	a) $\triangle AMB=\triangle ANC$.\\
+	b) $\triangle BCN=\triangle CBM$.
+	\loigiai{
+		\immini{
+			a) Chứng minh $\triangle AMB=\triangle ANC$.\\
+			Xét $\triangle AMB$ vuông tại $M$ và $\triangle ANC$ vuông tại $N$, ta có:\\
+			$\heva{&AB=AC\text{ (gt)}\\&\widehat{BAM}=\widehat{CAN}\text{ (góc chung)}}$\\$\Rightarrow \triangle AMB=\triangle ANC$ (ch-gn)\\
+			b) Chứng minh $\triangle BCN=\triangle CBM$.\\
+			Xét $\triangle BCN$ vuông tại $N$ và $\triangle CBM$ vuông tại $M$, ta có:\\ $\heva{&NC=BM(\triangle\mathrm{AMB}=\triangle\mathrm{ANC})\\&AM\text{ (cạnh chung)}}$\\ $\Rightarrow \triangle BCN=\triangle CBM$ (ch-cgv)
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				\def\canhBC{3};\def\gocABC{65};
+				\pgfmathsetmacro\canhAB{\canhBC/(2*cos(\gocABC))};
+				%Định nghĩa điểm.
+				\coordinate (B) at (0,0);
+				\coordinate (C) at ($(B)+(0:\canhBC)$);
+				\coordinate (A) at (\gocABC:\canhAB);
+				%Vẽ tam giác ABC.
+				\draw (A)--(B)--(C)--cycle;
+				\coordinate (M) at ($(A)!(B)!(C)$);
+				\coordinate (N) at ($(A)!(C)!(B)$);\draw (B)--(M) (C)--(N);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--N--C};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--M--B};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90,B/180,C/0,N/180,M/0}{\fill
+					(\x)circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+	}
+\end{vd}
+%%=====Ví dụ 5
+\begin{vd}
+	Cho $\triangle ABC$ vuông tại $A$ có $AB=AC$. Gọi $d$ là đường thằng bất kì đi qua $A$ và cắt $B C$ tại $M$. Kẻ $BH \perp d$ tại $H, CK \perp d$ tại $K$.\\
+	Chứng minh $\triangle BHA=\triangle AKC$.\\
+	\loigiai{
+		\immini{
+			Ta có:\\
+			$\heva{&\widehat{ BAH }+\widehat{ KAC }=90^{\circ} \text { (hai góc kề phụ) } \\ &\widehat{ ACK }+\widehat{KAC}=90^{\circ} (\triangle\mathrm{ACK}\text{ vuông tại K }) 
+			}$\\
+			$\Rightarrow \widehat{ BAH }=\widehat{ ACK } $\\
+			Xét $\triangle BHA$ vuông tại $H$ và $\triangle AKC$ vuông tại $K$, ta có:\\
+			$\heva{&AB=AC\text{ (gt)}\\&\widehat{BAH}=\widehat{ACK}\text{ (cmt)}}$\\$\Rightarrow \triangle BHA=\triangle ACK$ (ch-gn)}
+		{\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				\def\canhAC{4};\def\canhBA{4};
+				\pgfmathsetmacro\canhCB{sqrt((\canhBA)^2+(\canhAC)^2)};
+				\pgfmathsetmacro\gocABC{atan((\canhAC)/(\canhBA))};
+				%Định nghĩa điểm.
+				\coordinate (B) at (0,0);
+				\coordinate (A) at (\gocABC:\canhBA);
+				\coordinate (C) at (0:\canhCB);
+				\coordinate (M) at (2,0);
+				%Vẽ tam giác vuông CAB.
+				\draw (B)--(A)--(C)--cycle;
+				\draw pic[draw, angle radius=3mm, angle eccentricity=1.5]{right angle = C--A--B};
+				\draw ($(A)!1.3!(M)$)--($(M)!1.3!(A)$)node[above right]{d};
+				\coordinate (H) at ($(A)!(B)!(M)$);
+				\coordinate (K) at ($(A)!(C)!(M)$);\draw (B)--(H) (C)--(K);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--K--C};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--H--B};
+				\path (A)--(B)node[sloped, midway]{\tiny ||};
+				\path (A)--(C)node[sloped, midway]{\tiny ||};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/-220,B/180,C/0,M/-220,H/0,K/120}{\fill (\x)circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+		
+	}
+\end{vd}
+%%=====Ví dụ 6
+\begin{vd}
+	Cho $\triangle A B C$ vuông tại $A(A B<A C)$. Kẻ $AH \perp BC$ tại $H$. Trên $AB$ lấy điểm $I$ sao cho $AI=AC$. Kẻ $IK \perp AH$ tại $K$. Chứng minh $\triangle AHC=\triangle IKA $.\\
+	\loigiai{
+		\immini{
+			Ta có:\\
+			$\heva{&\widehat{ IAK }+\widehat{ KAC }=90^{\circ} \text { (hai góc kề phụ) } \\ &\widehat{ ACH }+\widehat{KAC}=90^{\circ} (\triangle\mathrm{AHC}\text{ vuông tại H }) 
+			}$\\
+			$\Rightarrow \widehat{ IAK }=\widehat{ ACH } $\\
+			Xét $\triangle AHC$ vuông tại $H$ và $\triangle IKA$ vuông tại $K$, ta có:\\
+			$\heva{&AC=AI\text{ (gt)}\\&\widehat{ACH}=\widehat{IAK}\text{ (cmt)}}$\\$\Rightarrow \triangle AHC=\triangle IKA$ (ch-gn)
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				\def\canhAC{4};\def\canhBA{3};
+				\pgfmathsetmacro\canhCB{sqrt((\canhBA)^2+(\canhAC)^2)};
+				\pgfmathsetmacro\gocABC{atan((\canhAC)/(\canhBA))};
+				%Định nghĩa điểm.
+				\coordinate (B) at (0,0);
+				\coordinate (A) at (\gocABC:\canhBA);
+				\coordinate (C) at (0:\canhCB);
+				\coordinate (I) at ($(A)!1!-90:(C)$);
+				%Vẽ tam giác vuông CAB.
+				\draw (B)--(A)--(C)--cycle;
+				\draw pic[draw, angle radius=3mm, angle eccentricity=1.5]{right angle = C--A--B};
+				\draw (A)--(I);
+				\coordinate (H) at ($(B)!(A)!(C)$);\draw (A)--(H);
+				\coordinate (K) at ($(A)!(I)!(H)$);\draw (I)--(K);
+				\draw (H)--(K);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--K--I};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--H--C};
+				\path (A)--(C)node[midway, right]{$AC=AI$};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90,B/180,C/0,I/90,H/120, K/-90}{\fill (\x)circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+	}
+\end{vd}
+\begin{dang}{Sử dụng trường hơp bằng nhau của hai tam giác vuông để chứng minh hai đoạn thẳng bằng nhau, hai góc bằng nhau.}
+\end{dang}
+%%=====Ví dụ 7
+\begin{vd}
+	Cho $\widehat{xOy}$ nhọn. Lấy hai điểm $A, B$ lần lượt thuộc $Ox,Oy$ sao cho $OA=OB$. Từ $A$ kẻ đường thẳng vuông góc với $Oy$ tại $E$. Từ $B$ kẻ đường thẳng vuông góc với $Ox$ tại $F$. Chứng minh:\\
+	a) $OE=OF$.\\
+	b) $\widehat{BAE}=\widehat{ABF}$.\\
+	c) Gọi $I$ là giao điểm của $AE$ và $BF$. Chứng minh $OI \perp AB$.
+	\loigiai{
+		\immini{
+			a) Chứng minh $OE=OF$.\\  
+			Xét $\triangle OEA$ vuông tại $E$ và $\triangle OFB$ vuông tại $F$, ta có:\\
+			$\heva{&OA=OB\text{ (gt)}\\&\widehat{AOE}=\widehat{BOF}\text{ (góc chung)}}$\\$\Rightarrow \triangle OEA=\triangle OFB$ (ch-gn)\\
+			$\Rightarrow  {OE}= {OF}$ (hai cạnh tương ứng)\\
+			b) Chứng minh $\widehat{BAE}=\widehat{ABF}$.\\
+			Xét $\triangle BAE$ vuông tại $E$ và $\triangle ABF$ vuông tại $F$, ta có:\\ $\heva{&AE=BF(\triangle\mathrm{OEA}=\triangle\mathrm{OFB})\\&AB\text{ (cạnh chung)}}$\\ $\Rightarrow \triangle BAE=\triangle ABF$ (ch-cgv)\\
+			c) Chứng minh $OI \perp AB$.\\
+			Xét $\triangle OEI$ vuông tại $E$ và $\triangle OFI$ vuông tại $F$, ta có:\\
+			$\heva{&OE=OF\text{ (cm câu a)}\\&OI\text{ cạnh chung}}$\\$\Rightarrow \triangle OEI=\triangle OFI$ (ch-cgv)\\
+			Gọi D là giao điểm của $OI$ và $OB$.\\
+			Xét $\triangle BOD$ và $\triangle AOD$ , ta có:\\
+			$\heva{&OB=OA\text{ (gt)}\\ &OD \text{ cạnh chung}\\
+				&\widehat{BOD}=\widehat{AOD}(\triangle\mathrm{OEI}=\triangle\mathrm{OFI})}$\\$\Rightarrow \triangle BOD=\triangle AOD$ (c-g-c)\\
+			$\Rightarrow\widehat{BDO}=\widehat{ADO}$(2 góc tướng ứng)\\
+			$\Rightarrow \text{DO là tia phân giác của}~\widehat{BDA}$\\
+			$\Rightarrow\widehat{BDO}=\widehat{BDA}:2$\\
+			$\Rightarrow\widehat{BDO}=180^{\circ}:2$\\
+			$\Rightarrow\widehat{BDO}=90^{\circ}$\\
+			$\Rightarrow OD \perp AB$ \text{tại D}\\
+			$\Rightarrow OI \perp AB $	
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]
+				\tikzset{label style/.style={font=\footnotesize}}
+				\path
+				(0,0)coordinate[label=left:$O$](O) (4,0)coordinate[label=right:$x$](x) ;
+				\coordinate[label=right:$y$] (y) at ($(O)!1!60:(x)$);
+				\coordinate (A) at (3.5,0);
+				\coordinate (B) at ($(O)!1!60:(A)$);
+				\draw (O)--(x) (O)--(y);
+				\coordinate (E) at ($(O)!(A)!(B)$);
+				\coordinate (F) at ($(O)!(B)!(A)$);
+				\draw (A)--(E) (B)--(F);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--E--O};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = B--F--O};
+				\coordinate (E) at ($(O)!(A)!(B)$);\draw (A)--(E);
+				\coordinate (I) at (intersection of B--F and A--E);
+				\draw (A)--(B);
+				\coordinate (D) at (intersection of A--B and O--I);
+				\draw (O)--(I);
+				\draw (I)--(D);
+				\draw (4,2.5)node[left,black]{OA=OB};%tạo ra hộp ghi chú tại tọa độ
+				\foreach \x/\y in {A/-90,B/180,E/180,F/-90,I/50, D/0}{\fill (\x)circle (1pt) ($(\x)+(\y:0.3cm)				$) node{$\x$};}
+			\end{tikzpicture}
+		}
+	}
+\end{vd}
+%%=====Ví dụ 8
+\begin{vd}
+	Cho $\triangle ABC$ có $A B=AC$. Đường thẳng qua $B$ vuông góc với $A B$ cắt đường thẳng qua $C$ vuông góc với $AC$ tại $O$. Chứng minh:\\
+	a) $BO=CO$.\\
+	b) $AO \perp BC$.\\
+	c) $\widehat{BCO}=\widehat{CBO}$.
+	\loigiai{
+		\immini{
+			a) Chứng minh $BO=CO$.\\
+			Xét $\triangle BAO$ vuông tại $B$ và $\triangle CAO$ vuông tại $C$, ta có:\\ $\heva{&AB=AC(gt)\\&AO\text{ cạnh chung}}$\\ $\Rightarrow \triangle BAO=\triangle CAO$ (ch-cgv)\\
+			$\Rightarrow  {BO}= {CO}$ (hai cạnh tương ứng)\\
+			b)  Chứng minh $AO \perp BC$.\\
+			Gọi I là giao điểm của $OA$ và $BC$.\\
+			Xét $\triangle ABI$ và $\triangle ACI$ , ta có:\\
+			$\heva{&AB=AC\text{ (gt)}\\ &AI \text{ cạnh chung}\\
+				&\widehat{BAI}=\widehat{CAI}(\triangle\mathrm{BAO}=\triangle\mathrm{CAO})}$\\$\Rightarrow \triangle BAI=\triangle CAI$ (c-g-c)\\
+			$\Rightarrow\widehat{BIA}=\widehat{CIA}$~(2 góc tướng ứng)\\
+			$\Rightarrow \text{IA là tia phân giác của}~\widehat{BIC}$\\
+			$\Rightarrow\widehat{BIA}=\widehat{BIC}:2$\\
+			$\Rightarrow\widehat{BIA}=180^{\circ}:2$\\
+			$\Rightarrow\widehat{BIA}=90^{\circ}$\\
+			$\Rightarrow AI \perp BC$ \text{tại I}\\
+			$\Rightarrow AO \perp BC $	\\
+			c) Chứng minh: $\widehat{BCO}=\widehat{CBO}$.\\
+			Ta có:\\
+			$\heva{&\widehat{ CBO }+\widehat{ ABI }=90^{\circ} \text { (hai góc kề phụ) } \\ &\widehat{ BCO }+\widehat{ ACI }=90^{\circ} \text { (hai góc kề phụ) } \\ &\widehat{ABI}=\widehat{ACI}\;(\triangle\mathrm{BAI}=\triangle\mathrm{CAI}).}$\\ 
+			$\Rightarrow \widehat{ CBO }=\widehat{ BCO}$.
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]
+				%Định nghĩa điểm.
+				\coordinate (A) at (1.5,3);
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (3,0);
+				\coordinate (O) at (1.5,-0.75);
+				%Vẽ tứ giác ABCO.
+				\draw (A)--(B)--(C)--(O)--cycle;
+				\draw (A)--(C) (B)--(O);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--B--O};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--C--O};
+				\path (A)--(C)node[sloped, midway]{\tiny ||};
+				\path (A)--(B)node[sloped, midway]{\tiny ||};
+				\coordinate (I) at (intersection of A--O and B--C);
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90,B/180,C/0,O/-90, I/150}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+		
+	}
+\end{vd}
+%%=====Ví dụ 9
+\begin{vd}
+	Cho $\triangle ABC$ vuông tại $A$ có $BM$ là tia phân giác của $\widehat{B}(M \in AC)$. Kẻ $MD \perp BC$ tại $D$. Kéo dài $MD$ cắt $A B$ tại $E$.\\
+	a) Chứng minh $BA=BD$.\\
+	b) Chứng minh $\triangle ABC=\triangle DBE$.\\
+	c) Kẻ $DH \perp AC$ tại $H, AK \perp DE$ tại $K, AK$ cắt $DH$ tại $N$. Chứng minh $MN$ là tia phân giác của $\widehat{KMH}$.\\
+	d) Chứng minh $B, M, N$ thẳng hàng.\\
+	\loigiai{
+		\immini{
+			a) Chứng minh $BA=BD$.\\  
+			Xét $\triangle ABM$ vuông tại $A$ và $\triangle DBM$ vuông tại $D$, ta có:\\
+			$\heva{&OM\text{ cạnh chung}\\&\widehat{ABM}=\widehat{DBM}(\text{BM là tia phân giác của}~\widehat{B})}$\\
+			$\Rightarrow \triangle ABM=\triangle DBM$ (ch-gn)\\
+			$\Rightarrow  {BA}= {BD}$ (hai cạnh tương ứng)\\
+			b) Chứng minh $\triangle ABC=\triangle DBE$.\\
+			Xét $\triangle ABC$ và $\triangle DBE$ , ta có:\\
+			$\heva{&BA=BD\text{ (cm câu a)}\\ &\widehat{B}~\text{chung} \\
+				&\widehat{BAC}=\widehat{BDE}(=90^{\circ})}$\\$\Rightarrow \triangle ABC=\triangle DBE$ (g-c-g)\\
+			c) Chứng minh $MN$ là tia phân giác của $\widehat{KMH}$.\\
+			Xét $\triangle MAK$ vuông tại $K$ và $\triangle MDH$ vuông tại $H$, ta có:\\
+			$\heva{&AM=DM(\triangle\mathrm{BAM}=\triangle\mathrm{BDM})\\&\widehat{AMK}=\widehat{DHM}\text{ (hai góc đối đỉnh)}}$\\$\Rightarrow \triangle MAK=\triangle MDH$ (ch-gn)\\
+			$\Rightarrow  {KM}= {HM}$ (hai cạnh tương ứng)\\
+			Xét $\Delta \mathrm{KMN}$ vuông tại $\mathrm{K}$ và $\Delta \mathrm{HMN}$ vuông tại $\mathrm{H}$ ta có:
+			$\heva{&\mathrm{KM}=\mathrm{HM}(\triangle\mathrm{AKM}=\triangle\mathrm{DHM}) \\
+				&\mathrm{MN}\text{ cạnh chung }}\\
+			\Rightarrow \triangle \mathrm{KNM}=\triangle \mathrm{HNM}(\mathrm{ch}-\mathrm{gn}) \\
+			\Rightarrow \widehat{\mathrm{KMN}}=\widehat{\mathrm{HMN}} \text{( hai góc tương ứng) } \\
+			\Rightarrow \text{IA là tia phân giác của}~\widehat{KMH}\\
+			$
+			d) Chứng minh $B, M, N$ thẳng hàng.\\
+			Ta có :\\
+			$\heva{& \mathrm{AK}=\mathrm{DH}(\triangle \mathrm{AKM}=\triangle \mathrm{DHM}) \\
+				&\mathrm{KN}=\mathrm{HN}(\triangle \mathrm{NKM}=\triangle \mathrm{NHM})}\\
+			\Rightarrow \mathrm{AK}+\mathrm{KN}=\mathrm{DH}+\mathrm{HN} \\
+			\Rightarrow \mathrm{AN}=\mathrm{DN}$ \\
+			Xét $\triangle{BAN}$ và $\triangle{BDN}$ ta có \\
+			$\heva{&\mathrm{BA}=\mathrm{BD}(\mathrm{cm} \text { câu } 1) \\
+				&\mathrm{BM}\text { cạnh chung } \\
+				&\mathrm{AN}=\mathrm{DN}(\mathrm{cmt})}\\
+			\Rightarrow \triangle \mathrm{ABM}=\triangle \mathrm{DBM}(c-c-c) \\
+			\Rightarrow \widehat{\mathrm{ABN}}=\widehat{\mathrm{DBN}} \text { ( hai góc tương ứng) } \\
+			\Rightarrow \mathrm{BN} \text { là tia phân giác của } \widehat{\mathrm{ABC}} \\
+			\text {Mà BM là tia phân giác của } \widehat{\mathrm{ABC}}(gt) \\
+			\text { Nên BM  trùng với BN } \\
+			\Rightarrow \mathrm{B}, \mathrm{M}, \mathrm{N} \text {thẳng hàng }
+			$	
+			
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]
+				\def\canhAC{4};\def\canhBA{3};
+				\pgfmathsetmacro\canhCB{sqrt((\canhBA)^2+(\canhAC)^2)};
+				\pgfmathsetmacro\gocABC{atan((\canhAC)/(\canhBA))};
+				%Định nghĩa điểm.
+				\coordinate (B) at (0,0);
+				\coordinate (A) at (\gocABC:\canhBA);
+				\coordinate (C) at (0:\canhCB);
+				%Vẽ tam giác CAB.
+				\draw (B)--(A)--(C)--cycle;
+				\path ($(B)!1mm!(C)$) coordinate (ab)
+				($(B)!1mm!(A)$) coordinate (ac)
+				($(ab)-(B)+(ac)$) coordinate (a)
+				(intersection of B--a and A--C) coordinate (M);
+				\draw (B)--(M);
+				\coordinate (D) at ($(B)!(M)!(C)$);\draw (M)--(D);
+				\coordinate (E) at (intersection of B--A and D--M);\draw (A)--(E)--(M);
+				\coordinate (H) at ($(A)!(D)!(C)$);\draw (D)--(H);
+				\coordinate (K) at ($(E)!(A)!(D)$);\draw (A)--(K);
+				\coordinate (N) at (intersection of A--K and D--H);
+				\draw (K)--(N) (H)--(N);
+				\draw[dashed] (M)--(N);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = B--A--C};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = M--D--B};
+				\draw pic[draw, angle radius=4mm, angle eccentricity=2.5]{angle = M--B--A};
+				\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = D--B--M};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--K--M};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = D--H--M};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90,B/180,C/0,M/0,D/-90,E/90,H/0,K/50,N/0}{\fill (\x)circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+		
+	}
+\end{vd}
+%%=====Ví dụ 10
+\begin{vd}
+	Cho $\triangle A B C$ nhọn có $AB<A C$. Gọi $I$ là giao điểm tia phân giác của góc $B$ và góc $C$. Từ I lần lượt kẻ các đường thẳng vuông góc với $BC, AC, AB$ tại $M, N, P$. Chứng minh:\\
+	a) $IM=IN$.\\
+	b) $BM=BP$.\\
+	c) $BP+CN=BC$.\\
+	d) $AI$ là tia phân giác của $\widehat{BAC}$.
+	\loigiai{
+		\immini{
+			a) Chứng minh $IM=IN$.\\
+			Xét $\triangle CIM$ vuông tại $M$ và $\triangle CIN$ vuông tại $N$ ta có:
+			$\heva{&\widehat{MCI}=\widehat{NCI}(\text {CI là tia phân giác của } \widehat{ACB}) \\ 
+				&\mathrm{CI}\text{ cạnh chung }}\\
+			\Rightarrow \triangle \mathrm{MCI}=\triangle \mathrm{NCI}(ch-gn) \\
+			\Rightarrow \mathrm{IM}=\mathrm{IN}(\text { hai cạnh tương ứng})$\\
+			b) Chứng minh $BM=BP$.\\
+			Xét $\triangle PBI$ vuông tại $P$ và $\triangle MPI$ vuông tại $M$ ta có:
+			$\heva{&\widehat{\mathrm{PBI}}=\widehat{MBI}(\text {BI là tia phân giác của } \widehat{ABC}) \\
+				&BI \text { cạnh chung }}\\
+			\Rightarrow \triangle{PBI} =\triangle{MPI}(ch-gn)\\
+			\Rightarrow \mathrm{PB}=\mathrm{MB}(\text { hai cạnh tương ứng })$ \\
+			c) Chứng minh $BP+CN=BC$.\\
+			Ta có:\\
+			$\heva{
+				&\mathrm{PB}=\mathrm{MB}(cmt) \\
+				&\mathrm{CN}=\mathrm{CM}(\triangle{NCI}=\triangle{MCI}) \\
+				&\mathrm{BC}=\mathrm{MB}+\mathrm{MC}(\mathrm{M} \in \mathrm{BC})}\\
+			\Rightarrow \mathrm{BC}=\mathrm{PB}+\mathrm{NC}$\\
+			d) Chứng minh $AI$ là tia phân giác của $\widehat{BAC}$.\\
+			Xét $\triangle A P I$ vuông tại $P$ và $\triangle A N I$ vuông tại $N$ ta có:
+			$\heva{&\mathrm{PI}=\mathrm{IN}(=\mathrm{IM}) \\
+				&AI\text{cạnh chung}}\\
+			\Rightarrow \triangle{API}=\triangle{ANI}(\text{ch-cgv})\\
+			\Rightarrow \widehat{PAI}=\widehat{NAI} \text {(hai góc tương ứng)}\\
+			\Rightarrow \text { AI là tia phân giác của } \widehat{BAC}$ \\	
+		}
+		{
+			\begin{tikzpicture}[line cap=round, line join=round,font=\footnotesize,>=stealth, scale=1.5]
+				\tikzset{label style/.style={font=\footnotesize}}
+				\path (0,0) coordinate (B)
+				(3,0) coordinate (C)
+				(1,2) coordinate (A)
+				($(C)!1mm!(A)$) coordinate (ab)
+				($(C)!1mm!(B)$) coordinate (ac)
+				($(ab)-(C)+(ac)$) coordinate (a)
+				(intersection of C--a and B--A) coordinate (D);
+				\draw (A)--(B)(A)--(C)(C)--(D)(B)--(C)
+				($(B)!1mm!(C)$) coordinate (ab)
+				($(B)!1mm!(A)$) coordinate (ac)
+				($(ab)-(B)+(ac)$) coordinate (a)
+				(intersection of B--a and A--C) coordinate (L);
+				\draw (B)--(L);
+				pic[draw, angle radius=4mm]{angle=B--A--D}
+				pic[draw, angle radius=3mm]{angle=D--A--C};
+				\coordinate (I) at (intersection of D--C and B--L);
+				\coordinate (M) at ($(B)!(I)!(C)$);
+				\coordinate (N) at ($(A)!(I)!(C)$);
+				\coordinate (P) at ($(A)!(I)!(B)$);
+				\draw (I)--(M) (I)--(N) (I)--(P);
+				\draw (A)--(I);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--P--I};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--N--I};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = I--M--C};
+				\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = L--B--A};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=2.5]{angle = C--B--L};
+				\draw pic[draw, angle radius=3mm, angle eccentricity=2.5, double]{angle = A--C--D};
+				\draw pic[draw, angle radius=4mm, angle eccentricity=2.5, double]{angle = D--C--B};
+				\foreach\x/\y in {A/90,B/-135,C/-45,I/90,M/-90,N/70,P/100} \draw[fill=black] (\x) circle (0.5pt)+(\y:0.3) 	node{$\x$};
+			\end{tikzpicture}
+		}
+		
+	}
+\end{vd}
+\begin{dang}{ Ứng dụng trường hợp bằng nhau của hai tam giác vuông vào thực tế}
+\end{dang}
+%%=====Ví dụ 11
+\begin{vd}
+	\immini{
+		``Để biết độ dài các cột đèn cao áp (trường hợp thẳng đứng) có bằng nhau không, ta có thể đo bóng của chúng dưới ánh sáng Mặt Trời mà không cần đo chính xác độ dài của mỗi cột''.\\
+		Do Mặt Trời ờ xa Trái Đất nên có thể coi ánh sáng tạo với mặt đất những góc bằng nhau. Sử dụng hình vẽ bên cạnh, em hãy chứng tỏ nhận xét trên nhé.}{ \begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\tiny,scale=.3]
+			\def\r{5};
+			\begin{scope}
+				\draw[yellow!80!white,line width=10] (0.3,17.4) -- (2.6,17.4); 
+				\draw[black,line width=3] (6.6,0) -- (10.5,0)(8.6,0) -- (8.6,18.5)(0,17.6) .. controls (1,17.6) and (1.7,17.6) .. (3,17.6) .. controls (4.8,17.6) and (7.5,15.7) .. (8.6,12.8)(8.6,16.9) .. controls (5.7,17.9) and (2.8,17.8) .. (0,17.8)(7.5,17.2) -- (7.5,14.8); 
+				\draw[black,line width=1] (0,17.65) -- (2.9,17.65); 
+				\coordinate (D) at (8.6,0); \coordinate (E) at (8.6,18.6); \coordinate (F) at (0,0); 
+				\draw[thick,red] (D)--(E)--(F)--cycle; 
+				
+				\draw[thick,violet] pic[draw, angle radius=5mm, angle eccentricity=2.5]{angle = D--F--E};
+				\foreach \x/\y in {D/-90,E/90,F/-90}{\fill (\x) circle(2pt) ($(\x)+(\y:0.3cm)$) node{$\x$};} 
+			\end{scope}
+			\begin{scope}[shift=(500:12)]
+				\draw[yellow!80!white,line width=10] (0.3,17.4) -- (2.6,17.4); 
+				\draw[black,line width=3] (6.6,0) -- (10.5,0)(8.6,0) -- (8.6,18.5)(0,17.6) .. controls (1,17.6) and (1.7,17.6) .. (3,17.6) .. controls (4.8,17.6) and (7.5,15.7) .. (8.6,12.8)(8.6,16.9) .. controls (5.7,17.9) and (2.8,17.8) .. (0,17.8)(7.5,17.2) -- (7.5,14.8); 
+				\draw[black,line width=1] (0,17.65) -- (2.9,17.65); 
+				\coordinate (A) at (8.6,0); \coordinate (B) at (8.6,18.6); \coordinate (C) at (0,0); 
+				\draw[thick,red] (A)--(B)--(C)--cycle; 
+				\draw[thick,violet] pic[draw, angle radius=5mm, angle eccentricity=2.5]{angle = A--C--B};
+				\foreach \x/\y in {A/-130,B/150,C/-90}{\fill (\x) circle(3pt) ($(\x)+(\y:0.3cm)$) node{$\x$};} 
+			\end{scope}
+			
+			\coordinate (T) at (8.6,0);
+			\coordinate (V) at (0,7.2);
+			\draw[dashed,thick,blue,line width=1pt] ($(T)!1.3!(V)$)--($(V)!1.3!(T)$);
+		\end{tikzpicture}
+	}
+	
+	\loigiai{
+		Gọi các điểm như hình vẽ:\\
+		Xét $\triangle {ABC}$ và $\triangle{DEF}$ ta có :\\
+		$\heva{	
+			&\mathrm{AC}=\mathrm{DE}(\text{gt}) \\
+			&\widehat {BAC}=\widehat{EDF}(=90^\circ)\\
+			&\widehat {BCA}=\widehat{EFD}(\text{gt})}\\
+		\Rightarrow \triangle {ABC}=\triangle {DEF}(g-c-g) \\
+		\Rightarrow\mathrm{AB}=\mathrm{DE}~(\text{hai cạnh tương ứng})$\\
+		Vậy độ dài của hai cây cột đèn bằng nhau
+	}
+\end{vd}
+%%=====Ví dụ 12
+\begin{vd}
+	\immini{
+		Diều giấy là một loại diều đơn giản, dễ làm và rất hay gặp ở các vùng nông thôn Việt Nam. Muốn diều bay được ngoài phần đuôi diều thì thân diều cũng phải được thiết kế là một tứ giác cân xứng, không "lệch". Để làm được diều này, người ta đặt hai que tre (gọi là "xương" diều) vuông góc với nhau tại trung điểm của mỗi que và 4 đỉnh của thân diều trùng với 4 đầu của hai que tre. Khi đó, thân diều là một tứ giác có 2 cặp cạnh bằng nhau và đảm bảo tính cân xứng.\\
+		Em hãy chỉ ra và chứng minh hai cặp cạnh bằng nhau đó trên hình vẽ nhé.\\ 
+	}{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\path
+			(0,0) coordinate (O)
+			(180:1.1) coordinate (A)
+			(0:1.1) coordinate (C)
+			(90:1) coordinate (B)
+			(-90:2) coordinate (D)
+			;
+			\draw (A)--(B)--(C)--(D)--cycle (B)--(D) (C)--(A);
+			\foreach \x/\g in {A/180,B/90,C/0,D/-90,O/-45}{\fill (\x) circle (1pt) +(\g:3mm) node {$\x$};}
+			\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = B--O--C};
+			\path (A)--(O)node[sloped, midway]{\tiny |};
+			\path (O)--(C)node[sloped, midway]{\tiny |};
+		\end{tikzpicture} 
+	}
+	
+	\loigiai{
+		-Các cặp tam giác bằng nhau là: $\triangle{AOB}=\triangle{COB}$,$\triangle{AOD}=\triangle{COD}$,$\triangle{ABD}=\triangle{CBD}$\\
+		Xét $\triangle {AOB}$ và $\triangle {COB}$ ta có:\\
+		$\heva{	
+			&\mathrm{OA}=\mathrm{OC}( \text { O là trung điểm của AC }) \\
+			&\mathrm{BO} \text { cạnh chung } \\
+			&\widehat {BOA}=\widehat{BOC}(=90^{\circ})}\\
+		\Rightarrow \triangle{BOA}=\triangle {BOC}(c-g-c)$ \\
+		Xét $\triangle {AOD}$ và $\triangle {COD}$ ta có:\\
+		$\heva{	
+			&\mathrm{OA}=\mathrm{OC}( \text { O là trung điểm của AC }) \\
+			&\mathrm{DO} \text { cạnh chung } \\
+			&\widehat {DOA}=\widehat{DOC}(=90^{\circ})}\\
+		\Rightarrow \triangle{DOA}=\triangle {DOC}(c-g-c)$ \\
+		Xét $\triangle {ABD}$ và $\triangle {CBD}$ ta có:\\
+		$\heva{	
+			&\mathrm{AB}=\mathrm{AC}(\triangle{ABO}=\triangle{CBO}) \\
+			&\mathrm{DB} \text { cạnh chung } \\
+			&\mathrm{DA}=\mathrm{DC}(\triangle{ADO}=\triangle{CDO})} \\
+		\Rightarrow \triangle{ABD}=\triangle {CBD}(c-c-c)$ \\
+	}
+\end{vd}
+
+\subsection{BÀI TẬP TỰ LUYỆN}
+%%=====Bài 1
+\begin{bt}
+	Cho $\triangle A B C$ nhọn có $A B<A C$. Gọi $M$ là trung điểm của $BC$. Qua $M$ kẻ đường thẳng vuông góc với $BC$, cắt tia phân giác của $\widehat{BAC}$ tại $I$. Kè $IH \perp AB$ tại $H, IK \perp AC$ tại $K$. Chứng minh:\\
+	a) $IB=IC$.\\
+	b) $IH=IK$.\\
+	c) $BH=CK$.\\
+	\loigiai{
+		\immini{
+			a) Chứng minh $IB=IC$.\\
+			Xét $\triangle {BMI}$ và $\triangle {CMI}$ ta có:\\
+			$\heva{	
+				&\mathrm{BM}=\mathrm{MC}( \text { M là trung điểm của BC }) \\
+				&\mathrm{IM} \text { cạnh chung } \\
+				&\widehat {BMI}=\widehat{CMI}(=90^{\circ})}\\
+			\Rightarrow \triangle{BMI}=\triangle {CMI}(c-g-c) \\
+			\Rightarrow \mathrm{BI}=\mathrm{CI}(\text { hai cạnh tương ứng })$\\
+			b) Chứng minh $IH=IK$.\\
+			Xét $\triangle {AHI}$ vuông tại $ {H}$ và $\triangle {AKI}$ vuông tại $ {K}$ ta có :\\
+			$\heva{	
+				&\text { AM cạnh chung } \\
+				&\widehat {HAI}=\widehat {KAI}(\text { AI là tia phân giác của } \widehat{ ABC})}\\
+			\Rightarrow \triangle {AHI}=\triangle {AKI}(ch-gn)\\
+			\Rightarrow$IH=IK$(\text { hai cạnh tương ứng })\\
+			$
+			c)Chứng minh $BH=CK$.\\
+			Xét $\triangle{BHI}$ vuông tại ${H}$ và $\triangle {CKI}$ vuông tại ${K}$ ta có:\\
+			$\heva{	
+				& \mathrm{BI}=\mathrm{CI}( cm \text{ câu a }) \\
+				&\mathrm{IH}=\mathrm{IK}( cm \text { câu b})}\\
+			\Rightarrow \triangle {BHI}=\triangle{CKI}(ch-cgv)\\
+			\Rightarrow~$BH=CK$ (\text{hai cạnh tương ứng}) $	
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]
+				\def\canhAB{3};\def\canhBC{5};\def\gocABC{70};
+				%Định nghĩa điểm.
+				\coordinate (B) at (0,0);
+				\coordinate (A) at ($(B)+(\gocABC:\canhAB)$);
+				\coordinate (C) at ($(B)+(0:\canhBC)$);
+				
+				%Vẽ tam giác ABC.
+				\draw (A)--(B)--(C)--cycle;
+				\coordinate (M) at ($(B)!0.5!(C)$);
+				\path ($(A)!1mm!(C)$) coordinate (ab)
+				($(A)!1mm!(B)$) coordinate (ac)
+				($(ab)-(A)+(ac)$) coordinate (a)
+				(intersection of A--a and B--C) coordinate (L);
+				\draw (A)--(L);
+				\coordinate (J) at ($(M)!0.5!-90:(C)$);
+				\coordinate (I) at (intersection of A--L and M--J);
+				\draw (L)--(I);
+				\draw ($(M)!1.3!(I)$)--($(I)!1.3!(M)$);
+				\coordinate (H) at ($(A)!(I)!(B)$);
+				\coordinate (K) at ($(A)!(I)!(C)$);
+				\draw (I)--(H) (I)--(K);
+				\draw (B)--(H);
+				\draw (I)--(B) (I)--(C);
+				\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = B--A--I};
+				\draw pic[draw, angle radius=4mm, angle eccentricity=2.5]{angle = I--A--C};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--H--I};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--K--I};
+				\path (B)--(M)node[sloped, midway]{$\times$};
+				\path (C)--(M)node[sloped, midway]{$\times$};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90, B/180, C/0,M/-30,I/-40,H/-90,K/0}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = B--M--I};
+			\end{tikzpicture}
+		}	
+	}
+\end{bt}
+
+%%=====Bài 2
+\begin{bt}
+	Cho $\triangle ABC$ có $AB=AC$. Lấy điểm $E$ thuộc tia phân giác của $\widehat{BAC}$ sao cho $E$ nằm ngoài $\triangle ABC$. Kẻ $EN \perp AB$ tại $N, E P \perp A C$ tại $P$. Chứng minh:\\
+	a) $\triangle A E N=\triangle A E P$.\\
+	b) $\triangle A B E=\triangle A C E$.\\
+	c) $\triangle B N E=\triangle C P E$.\\
+	d) Gọi $M$ là trung điểm của $BC$. Chứng minh $A, M, E$ thẳng hàng.\\
+	\loigiai{
+		\immini{
+			a) Chứng minh $\triangle A E N=\triangle A E P$.\\
+			Xét $\triangle {AEN}$ vuông tại ${N}$ và $\triangle {AEP}$ vuông tại $ {P}$ ta có:\\
+			$\heva{	
+				& AE\text {cạnh chung } \\
+				& \widehat {NAE}=\widehat{PAE}(\text { AE là tia phân giác của }\widehat{ BAC})}\\
+			\Rightarrow \triangle{ANE}=\triangle {APE}(ch-gn)$\\
+			b) Chứng minh $\triangle A B E=\triangle ACE$.\\
+			Xét $\triangle{ABE}$ và $\triangle{ACE}$ ta có:\\
+			$\heva{	
+				&\mathrm{AB}=\mathrm{AC}( \text {gt}) \\
+				&\mathrm{AE} \text { cạnh chung } \\
+				&\widehat {BAE}=\widehat{CAE}(\text{ AE là tia phân giác của }\widehat{ BAC})}\\
+			\Rightarrow \triangle{ABE}=\triangle {CAE}(c-g-c) \\
+			$
+			c)Chứng minh $\triangle B N E=\triangle C P E$.\\
+			Xét $\triangle {BNE}$ vuông tại $N$ và $\triangle{CPE}$ vuông tại $P$ ta có:\\
+			$\heva{	
+				& \mathrm{NE}=\mathrm{PE}(\triangle{AEN}=\triangle{AEP}) \\
+				& \mathrm{BE}=\mathrm{CE}(\triangle {ABE}=\triangle {ACE})}\\
+			\Rightarrow \triangle{BNE}=\triangle {CPE}(ch-cgv)$\\
+			d) Chứng minh $A, M, E$ thẳng hàng.\\
+			Xét $\triangle {ABM}$ và $\triangle{ACM}$ ta có :\\
+			$\heva{	
+				&\mathrm{BA}=\mathrm{AC}( gt) \\
+				&\mathrm{AM} \text { cạnh chung } \\
+				&\mathrm{MB}=\mathrm{MC}( \text { M là trung điểm BC})}\\
+			\Rightarrow \triangle {ABM}=\triangle {ACM}(c-c-c) \\
+			\Rightarrow \widehat {BAM}=\widehat{CAM}(\text { Hai góc tương ứng }) \\
+			\Rightarrow \text {AM là tia phân giác của } \widehat{BAC} \\
+			\text {Mà AE là tia phân giác của } \widehat {BAC} \\
+			\text {Nên AE trùng với AM}\\
+			\Rightarrow \mathrm{A}, \mathrm{M}, \mathrm{E} \text{thẳng hàng}$
+		} {
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]
+				\def\canhBC{3};\def\gocABC{65};
+				\pgfmathsetmacro\canhAB{\canhBC/(2*cos(\gocABC))};
+				%Định nghĩa điểm.
+				\coordinate (B) at (0,0);
+				\coordinate (C) at ($(B)+(0:\canhBC)$);
+				\coordinate (A) at (\gocABC:\canhAB);
+				%Vẽ tam giác ABC.
+				\draw (A)--(B)--(C)--cycle;
+				\coordinate (M) at ($(B)!0.5!(C)$);
+				\draw[dashed] (A)--(M);
+				\coordinate (E) at ($(M)!0.4!-180:(A)$);
+				\coordinate (N) at ($(A)!(E)!(B)$);
+				\coordinate (P) at ($(A)!(E)!(C)$);
+				\draw (E)--(N) (E)--(P) (B)--(N) (C)--(P)(E)--(M)(E)--(B)(E)--(C);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--N--E};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--P--E};
+				\path (B)--(M)node[sloped, midway]{$\times$};
+				\path (C)--(M)node[sloped, midway]{$\times$};
+				\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = B--A--M};
+				\draw pic[draw, angle radius=4mm, angle eccentricity=2.5]{angle = M--A--C};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90,B/180,C/0,M/130,E/-90,N/180,P/0}{\fill
+					(\x)circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+		
+	}
+\end{bt}
+
+%%=====Bài 3
+\begin{bt}
+	Cho $\triangle ABC$ nhọn. Kẻ $AH \perp BC(H \in BC)$. Trên nửa mặt phẳng bờ $AH$ chứa điểm $B$, vẽ $AD \perp AB$ sao cho $AD=AB$. Trên nửa mặt còn lại, vẽ $AE \perp AC$ sao cho $AE=AC$. Kẻ $DK \perp AH$ tại $K$, $E M \perp AH$ tại $M$. Chứng minh:\\
+	a) $DK=EM$.\\
+	b) Gọi $I$ là giao điểm của $AH$ và $DE$. Chứng minh $I$ là trung điểm của $DE$.
+	\loigiai{
+		\immini{
+			a) Chứng minh $DK=EM$.\\
+			Xét $\triangle {DKA}$ vuông tại ${K}$ và $\triangle {AHB}$ vuông tại $ {H}$ ta có:\\
+			$\heva{	
+				& \mathrm{AD}=\mathrm{AB}(gt) \\
+				& \widehat {DAK}=\widehat{ABH}(\text{cùng phụ với}~\widehat{BAH})}\\
+			\Rightarrow \triangle{DKA}=\triangle {AHB}(ch-gn)\\
+			\Rightarrow\mathrm{DK}=\mathrm{AH}~(\text{hai cạnh tương ứng})~(1)$\\
+			Xét $\triangle {AME}$ vuông tại ${M}$ và $\triangle {CHA}$ vuông tại $ {H}$ ta có:\\
+			$\heva{	
+				& \mathrm{AE}=\mathrm{AC}(gt) \\
+				& \widehat {MAE}=\widehat{HCA}(\text{cùng phụ với}~\widehat{CAH})}\\
+			\Rightarrow \triangle{AME}=\triangle {CHA}(ch-gn)\\
+			\Rightarrow\mathrm{ME}=\mathrm{HA}~(\text{hai cạnh tương ứng})~(2)\\
+			\text{Từ (1) và (2) suy ra}~\mathrm{DK}=\mathrm{EM}$\\
+			b) Chứng minh $I$ là trung điểm của $DE$\\
+			Ta có:\\
+			$\heva{	
+				&\mathrm{DK}\perp\mathrm{AH}~\text{tại K}(gt)\\
+				&\mathrm{ME}\perp\mathrm{AH}~\text{tại M}(gt) }\\
+			\Rightarrow\mathrm{ME}\parallel\mathrm{DK}$\\
+			Xét $\triangle {DKI}$ và $\triangle{EMI}$ ta có :\\
+			$\heva{	
+				&\mathrm{DK}=\mathrm{EM}(\text{cm câu a}) \\
+				&\widehat {DKI}=\widehat{EMI}(=90^\circ)\\
+				&\widehat {KDI}=\widehat{MEI}(\text{Hai góc so le trong và DK//ME})}\\
+			\Rightarrow \triangle {DKI}=\triangle {EMI}(g-c-g) \\
+			\Rightarrow\mathrm{DI}=\mathrm{EI}~(\text{hai cạnh tương ứng})\\
+			\Rightarrow\text{I là trung điểm DE}(I\in\mathrm{DE})$
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				\def\canhAB{3};\def\canhBC{4};\def\gocABC{60};
+				%Định nghĩa điểm.
+				\coordinate (B) at (0,0);
+				\coordinate (A) at ($(B)+(\gocABC:\canhAB)$);
+				\coordinate (C) at ($(B)+(0:\canhBC)$);
+				%Vẽ tam giác ABC.
+				\draw (A)--(B)--(C)--cycle;
+				\coordinate (H) at ($(B)!(A)!(C)$);
+				\draw (A)--(H);
+				\coordinate (D) at ($(A)!1!-90:(B)$);\draw(A)--(D);
+				\coordinate (E) at ($(A)!1!90:(C)$);\draw(A)--(E);
+				\coordinate (K) at ($(H)!(D)!(A)$);
+				\coordinate (M) at ($(H)!(E)!(A)$);
+				\draw (D)--(K) (E)--(M)--(A)(D)--(E);
+				\coordinate (I) at (intersection of A--M and D--E);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = D--A--B};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = C--A--E};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = D--K--A};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = E--M--A};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = A--H--C};
+				\path (A)--(D)node[sloped, midway]{$\times$};
+				\path (A)--(B)node[sloped, midway]{$\times$};
+				\path (A)--(E)node[sloped, midway]{\tiny ||};
+				\path (A)--(C)node[sloped, midway]{\tiny ||};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/-250, B/180, C/0,H/-90,D/90,E/0,M/90,K/0,I/160}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+		
+	}
+\end{bt}
+
+%%=====Bài 4
+\begin{bt}
+	Cho $\triangle A B C$ vuông tại $A$ có $AB>AC$. Tia phân giác của góc $B$ cắt $AC$ tại $I$. Kẻ $IH \perp BC$ tại $H$. Trên tia $AC$ lấy điểm $M$ sao cho $A M=A B$. Đường thẳng vuông góc với $AM$ tại $M$ cắt $IH$ tại $N$. Chứng minh:\\
+	a) $AB=BH$\\
+	b) $\widehat{IBN}=45^{\circ}$\\
+	\loigiai{
+		\immini{
+			a) Chứng minh $AB=BH$\\
+			Xét $\triangle {ABI}$ vuông tại ${A}$ và $\triangle {HBI}$ vuông tại $ {H}$ ta có:\\
+			$\heva{	
+				& BI\text {cạnh chung } \\
+				& \widehat {ABI}=\widehat{HBI}(\text { BI là tia phân giác của }\widehat{ABC})}\\
+			\Rightarrow \triangle{ABI}=\triangle {HBI}(ch-gn)\\
+			\Rightarrow\mathrm{AB}=\mathrm{HB}~(\text{hai cạnh tương ứng})$\\
+			b) Chứng minh $\widehat{IBN}=45^{\circ}$\\
+			Qua A kẻ $\mathrm{BK}\perp\mathrm{MN}$ như hình vẽ:\\
+			Ta có:\\
+			$\heva{	
+				&\mathrm{BA}\perp\mathrm{AM}~\text{tại A}(\triangle{ABC}\text{vuông tại A})\\
+				&\mathrm{KM}\perp\mathrm{AM}~\text{tại M}(gt)}\\
+			\Rightarrow\mathrm{BA}\parallel\mathrm{KM}$\\
+			Xét $\triangle {ABM}$ vuông tại ${A}$ và $\triangle {KMB}$ vuông tại $ {K}$ ta có:\\
+			$\heva{	
+				& \text{BM cạnh chung} \\
+				& \widehat{MBA}=\widehat{BMK}(\text{hai góc so le trong và}~ \mathrm{BA}\parallel\mathrm{KM})}\\
+			\Rightarrow \triangle{ABM}=\triangle{KMB}(ch-gn)\\
+			\Rightarrow\mathrm{MA}=\mathrm{BK}~(\text{hai cạnh tương ứng})$\\
+			Ta có:\\
+			$\heva{
+				&\mathrm{BA}=\mathrm{AM}(gt)\\
+				&\mathrm{BA}=\mathrm{BH}(cmt)\\
+				&\mathrm{AM}=\mathrm{BK}(cmt)}\\
+			\Rightarrow\mathrm{BH}=\mathrm{BK}$\\
+			Xét $\triangle {BHN}$ vuông tại ${H}$ và $\triangle {BKN}$ vuông tại $ {K}$ ta có:\\
+			$\heva{	
+				& BN\text {cạnh chung } \\
+				&\mathrm{BH}=\mathrm{BK}(cmt)}\\
+			\Rightarrow \triangle{BHN}=\triangle {BKN}(ch-cgv)\\
+			\Rightarrow\widehat{HBN}=\widehat{KBN}~(\text{hai góc tương ứng})\\
+			\Rightarrow\text{BN là tia phân giác của}~\widehat{KBC}$\\
+			Ta có:\\
+			$\heva{	
+				&\mathrm{BA}\parallel\mathrm{KM}(\text{cm câu b})\\
+				&\mathrm{KM}\perp\mathrm{KB}~\text{tại K}(gt)}\\
+			\Rightarrow\mathrm{AB}\perp\mathrm{BK}(\text{tại B})\\
+			\Rightarrow\widehat{ABK}=90^{\circ}$\\
+			Ta có:	$\heva{
+				&2.\widehat{IBH}=\widehat{ABC}(\text{BI là tia phân giác của}~ \widehat{ABC})\\
+				&2.\widehat{NBH}=\widehat{HBK}(\text{BN là tia phân giác của}~ \widehat{KBC})}\\
+			\Rightarrow 2.\widehat{IBH}+ 2.\widehat{NBH}=\widehat{ABC}+\widehat{HBK}\\
+			\Rightarrow 2.(\widehat{IBH}+\widehat{NBH})=\widehat{ABC}+\widehat{HBK}\\
+			\Rightarrow 2.\widehat{IBN}=\widehat{ABK}\\
+			\Rightarrow 2.\widehat{IBN}=90^{\circ}\\
+			\Rightarrow\widehat{IBN}=45^{\circ}
+			$
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]
+				\def\canhAB{4};\def\canhCA{3};
+				\pgfmathsetmacro\canhBC{sqrt((\canhCA)^2+(\canhAB)^2)};
+				\pgfmathsetmacro\gocACB{atan((\canhAB)/(\canhCA))};
+				%Định nghĩa điểm.
+				\coordinate (C) at (0,0);
+				\coordinate (A) at (\gocACB:\canhCA);
+				\coordinate (B) at (0:\canhBC);
+				\path ($(B)!1mm!(C)$) coordinate (ab)
+				($(B)!1mm!(A)$) coordinate (ac)
+				($(ab)-(B)+(ac)$) coordinate (a)
+				(intersection of B--a and A--C) coordinate (I);
+				%Vẽ tam giác vuông BAC.
+				\draw (C)--(A)--(B)--cycle;
+				\draw pic[draw, angle radius=3mm, angle eccentricity=1.5]{right angle = B--A--C};
+				\coordinate (H) at ($(B)!(I)!(C)$);
+				\draw (I)--(H);
+				\coordinate (M) at ($(A)!1!-90:(B)$);
+				\draw (C)--(M);
+				\coordinate (L) at ($(M)!1!-90:(I)$);
+				\draw ($(M)!1.3!(L)$)--($(L)!1.3!(M)$);
+				\coordinate (N) at (intersection of I--H and M--L);
+				\draw (H)--(N)--(B);
+				\draw (B)--(I);
+				\coordinate (K) at ($(M)!(B)!(N)$);
+				\draw (B)--(K)--(N)(B)--(M);
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = C--M--N};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = B--K--N};
+				\draw pic[draw, angle radius=2mm, angle eccentricity=1.5]{right angle = I--H--B};
+				\draw pic[draw, angle radius=4mm, angle eccentricity=2.5]{angle = A--B--I};
+				\draw pic[draw, angle radius=3mm, angle eccentricity=2.5]{angle = I--B--C};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90,C/180,B/0, I/180, H/-120, M/-90, N/-90,K/-90}{\fill (\x)circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+	}
+\end{bt}
+

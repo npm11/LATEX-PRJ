@@ -1,0 +1,276 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{ĐỒ THỊ ĐỘ DỊCH CHUYỂN VÀ THỜI GIAN}
+	{2.2.1.3}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\subsubsection{Chuyển động thẳng}
+
+\begin{enumerate}
+	\item \textbf{Quỹ đạo}
+	\begin{itemize}
+		\item Tập hợp tất cả vị trí của một vật chuyển động theo thời gian trong không gian gọi là \textbf{quỹ đạo chuyển động} của vật.
+	\end{itemize}
+	\item \textbf{Chuyển động thẳng}
+	\begin{itemize}
+		\item Chuyển động thẳng là chuyển động có quỹ đạo là đường thẳng.
+		\item Nếu vật chuyển động thẳng và có tốc độ không thay đổi thì chuyển động đó gọi là chuyển động thẳng đều.
+	\end{itemize}
+	\begin{luuy}
+		Khi vật chuyển động thẳng không đổi chiều thì:
+		\begin{itemize}
+			\item Quãng đường và độ dịch chuyển có độ lớn như nhau: $s = d$.
+			\item Tốc độ và vận tốc có độ lớn như nhau: $v_\text{tốc độ} = v$.
+			\item Nếu vật đang chuyển động theo chiều dương mà đổi chiều:
+			\begin{itemize}
+				\item Quãng đường vẫn dương, nhưng độ dịch chuyển có thể âm: $s > 0$, $d < 0$.
+				\item Tốc độ luôn không âm, vận tốc có thể dương, âm hoặc bằng $0$: $v > 0$, $v < 0$ hoặc $v=0$.
+			\end{itemize} 
+		\end{itemize}
+	\end{luuy}
+	\item \textbf{Chuyển động thẳng đều}
+	\begin{itemize}
+		\item Là chuyển động có quỹ đạo là đường thẳng và tốc độ không đổi theo thời gian.
+		\item Công thức tính quãng đường: $s = v \cdot t$.
+	\end{itemize}
+\end{enumerate}
+
+\subsubsection{Đồ thị độ dịch chuyển – thời gian trong chuyển động thẳng}
+\begin{enumerate}
+	\item \textbf{Độ dịch chuyển:}
+	\begin{itemize}
+		\item Biểu thức vectơ: $\vec{d} = \vec{v} \cdot t$.
+		\item Biểu thức đại số: $d = v \cdot t$.
+	\end{itemize}
+	\item Độ thị độ dịch chuyển - thời gian
+	\begin{itemize}
+		\item Đồ thị \textbf{độ dịch chuyển – thời gian} thể hiện \textbf{độ dịch chuyển} của một vật so với một \textbf{gốc cố định} khi nó chuyển động theo một \textbf{đường thẳng}.
+		\item Đồ thị này biểu diễn \textbf{độ dịch chuyển} (trục tung) theo \textbf{thời gian} (trục hoành).
+		\begin{luuy}
+			\begin{itemize}
+				\item Đồ thị độ dịch chuyển – thời gian có thể đi \textbf{xuống dưới trục hoành}, trong khi đồ thị \textbf{quãng đường – thời gian} thì không.
+				\item Quãng đường thì \textbf{không} thể âm, trong khi độ dịch chuyển \textbf{có thể} âm.
+			\end{itemize}
+		\end{luuy}
+	\end{itemize}
+	\item Đặc điểm của đồ thị
+	\begin{itemize}
+		\item \textbf{Độ dốc} của đồ thị chính là \textbf{vận tốc} của vật.
+		\begin{itemize}
+			\item \textbf{Độ dốc dương} nghĩa là vật chuyển động \textbf{theo chiều dương}.
+			\item \textbf{Độ dốc âm} nghĩa là vật chuyển động \textbf{theo chiều âm}.
+			\item Đường càng \textbf{dốc}, thì \textbf{tốc độ} càng lớn.
+		\end{itemize}
+		\item Đường \textbf{thẳng} cho biết vật chuyển động với \textbf{vận tốc không đổi}.
+		\item Đường \textbf{cong} cho biết vật đang \textbf{tăng tốc} hoặc \textbf{giảm tốc}.
+		\item Đường \textbf{nằm ngang} cho biết vật đang \textbf{đứng yên}.
+		\item Nếu đồ thị \textbf{chạm trục hoành} (trục $x$), thì tại thời điểm đó vật \textbf{ở gốc tọa độ}.
+		\begin{center}
+			\begin{tikzpicture}[scale=.9, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+				%Gán số liệu.
+				\def\xmin{0};\def\ymin{-1};\def\xmax{10};\def\ymax{7};
+				%Gán tọa độ.
+				\coordinate (O) at (0,0);
+%				\draw[gray!50,xstep = .5, ystep = .5] (\xmin,\ymin) grid (\xmax,\ymax);
+				%Trục Oxy.
+				\draw[->] (\xmin,0)--(\xmax,0) node[below]{$t$ (s)};
+				\draw[->] (0,\ymin)--(0,\ymax) node[left]{$d$ (m)};
+				\fill (O) node[below left]{$O$} circle(1pt);
+				
+				\draw[thick,orange] (0,1) --++(1,2) to[bend left = -30] (2.5,4) to[bend left = 30] (4,5) --++(1.5,0)--++(4,-6);
+				
+				\draw[stealth-] (0,1)--++(150:1.5) node[text width=3cm,align=center,above] {Độ dịch chuyển ban đầu};
+				\draw[stealth-] (0.5,2)--++(-50:1.5) node[text width=3cm,align=center,below] {Vận tốc không đổi};
+				\draw[stealth-] (2,3.4)--++(-90:0.75) node[text width=3cm,align=center,below] {Chuyển động nhanh dần};
+				\draw[stealth-] (3,4.7)--++(150:0.75) node[text width=3cm,align=center,above] {Chuyển động chậm dần};
+				\draw[stealth-] (5,5)--++(90:0.5) node[text width=3cm,align=center,above] {Vật đứng yên};
+				\draw[stealth-] (7,2.8)--++(60:1.5) node[text width=3cm,align=center,above] {Chuyển động về phía gốc tọa độ};
+				
+				\draw[stealth-] (8.8,0)--++(60:1.5) node[text width=3cm,align=center,above] {Vật ở gốc tọa độ};
+				\draw[stealth-] (9.15,-.5)--++(180:1.5) node[text width=6cm,align=center,xshift=-2cm] {Vật di chuyển về phía âm ra xa gốc tọa độ};
+			\end{tikzpicture}
+			
+			
+			
+		\end{center}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Với một chuyển động: dùng đồ thị với $t = 0$ thì $d_0 = 0$.
+			\item Với hai chuyển động trở lên: dùng đồ thị tọa độ – thời gian:
+			\[
+			x = x_0 + d = x_0 + v \cdot (t - t_0)
+			\]
+			\item Đồ thị trong chuyển động thẳng đều:
+			
+		\end{itemize}
+	\end{luuy}
+\end{enumerate}
+
+\subsubsection{Vận tốc và đồ thị độ dịch chuyển - thời gian trong chuyển động thẳng}
+\begin{itemize}
+	\item Tốc độ trung bình
+	\begin{enumerate}
+		\item Xác định tổng quãng đường di chuyển từ đồ thị trong từng quá trình (chú ý là quãng đường luôn dương).
+		\item Xác định thời gian di chuyển.
+		\item Tính tốc độ trung bình.
+	\end{enumerate}
+	\item Vận tốc bằng độ dốc của đường biểu diễn.
+	\[v=\dfrac{d_2-d_1}{t_2-t_1}=\tan\alpha\]
+	\immini{\begin{enumerate}
+			\item Chọn một đoạn trên đồ thị $d-t$.
+			\item Xác định độ biến thiên của độ dịch chuyển \[\Delta d =d_2-d_1\]
+			\item Xác định khoảng thời gian di chuyển \[\Delta t =t_2-t_1\]
+			\item Tính vận tốc.
+		\end{enumerate}
+		}
+	{
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+			\def\teny{$d$ (m)}
+			\def\tenx{$t$ (s)}
+			\path
+			(0,0) coordinate (1)
+			(6,6) coordinate (2)
+			(2,2) coordinate (3)
+			(5,2) coordinate (4)
+			
+			;
+			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (8,7);
+			\draw[->] (0,0) node[below left]{$O$}--(8,0) node[above right]{\tenx};
+			
+			\foreach \x/\l in {0/,2/t_1,5/t_2} \draw[thin] (\x,2pt)--(\x,-2pt) node[below]{$\l$};
+			\draw[->] (0,0)--(0,7) node[above right]{\teny};
+			
+			\foreach \y/\l in {0/,2/d_1,5/d_2} \draw[thin] (2pt,\y)--(-2pt,\y) node[left]{$\l$};
+			
+			\draw[ultra thick,orange] (1)--(2);
+			\draw[dashed]
+			(0,2)-|(5,0)
+			(0,5)-|(5,0)
+			;
+			\draw[thin] pic[draw, double, cap = butt, angle radius = 16pt, "$\alpha$", angle eccentricity = 1.5]{angle = 4--3--2};
+			
+			\def\r{10} %dieu chinh do cao cua ngoac do
+			\draw [pen colour={black},
+			decorate, decoration = {calligraphic brace, raise=\r pt, amplitude=10pt},thick] (5,2) -- (2,2) node[pos=0.5,midway,below=\r+10pt,black]{$\Delta t=t_2-t_1$};
+			\draw [pen colour={black},
+			decorate, decoration = {calligraphic brace, raise=\r pt, amplitude=10pt},thick] (5,5) -- (5,2) node[pos=0.5,midway,right=\r+10pt,black]{$\Delta d=d_2-d_1$};
+			
+		\end{tikzpicture}
+	}
+	\begin{luuy}
+		\begin{itemize}
+			\item Chú ý đơn vị và tỉ lệ xích trên từng trục.
+			\item Phân biệt với đồ thị quãng đường và thời gian. 
+		\end{itemize}
+	\end{luuy}
+\end{itemize}	
+
+\newpage
+\begin{center}
+	
+	\renewcommand{\arraystretch}{1.5}
+	
+	\begin{longtable}{|m{2cm}|m{7cm}|m{7cm}|}
+		\hline
+		\multirow{6}{2cm}{\centering \textbf{Thời điểm xuất phát $t_0 = 0$}} & \multicolumn{2}{c|}{\textbf{Chuyển động xuất phát từ gốc tọa độ} \quad $d = vt$}\\
+		\cline{2-3}
+		&\centering \textbf{Chuyển động theo chiều $+$}&\centering\textbf{Chuyển động theo chiều $-$}
+		\tabularnewline
+		\cline{2-3}
+		& 
+		\centering
+		\begin{tikzpicture}[scale=0.7]
+			\draw[->] (0,0) -- (3.2,0) node[right] {$t$};
+			\draw[->] (0,0) -- (0,3.2) node[above] {$d$};
+			\draw[orange, thick] (0,0) -- (2.5,2.5);
+		\end{tikzpicture}
+		&
+		\centering
+		\begin{tikzpicture}[scale=0.7]
+			\draw[->] (0,2.5) --++(3.2,0) node[right] {$t$};
+			\draw[->] (0,0) -- (0,3.2) node[above] {$d$};
+			\draw[orange, thick] (0,2.5) -- (2.5,0);
+		\end{tikzpicture}
+		\tabularnewline
+		\cline{2-3}
+		&\multicolumn{2}{>{\centering\arraybackslash}m{14cm}|}{\textbf{Chuyển động tại thời điểm $t = 0$ vật dịch chuyển một đoạn $d_0$ nên $d = d_0 + vt$}}
+		\tabularnewline
+		\cline{2-3}
+		&\centering \textbf{Chuyển động theo chiều $+$}&\centering\textbf{Chuyển động theo chiều $-$}
+		\tabularnewline
+		\cline{2-3}
+		&
+		\centering
+		\begin{tikzpicture}[scale=0.7]
+			\draw[->] (0,0) -- (3.2,0) node[right] {$t$};
+			\draw[->] (0,0) -- (0,3.2) node[above] {$d$};
+			\draw[orange, thick] (0,1) -- (2.5,3);
+		\end{tikzpicture}
+		&
+		\centering
+		\begin{tikzpicture}[scale=0.7]
+			\draw[->] (0,0) -- (3.2,0) node[right] {$t$};
+			\draw[->] (0,0) -- (0,3.2) node[above] {$d$};
+			\draw[orange, thick] (0,2.5) -- (2.5,0);
+		\end{tikzpicture}
+		\tabularnewline
+		\hline
+		
+		\multirow{6}{2cm}{\centering \textbf{Thời điểm xuất phát $t_0 \ne 0$}} & \multicolumn{2}{c|}{\textbf{Chuyển động xuất phát từ gốc tọa độ} $d =v(t-t_0)$}\\
+		\cline{2-3}
+		&\centering \textbf{Chuyển động theo chiều $+$}&\centering\textbf{Chuyển động theo chiều $-$}
+		\tabularnewline
+		\cline{2-3}
+		& 
+		\centering
+		\begin{tikzpicture}[scale=0.7]
+			\draw[->] (0,0) -- (3.2,0) node[right] {$t$};
+			\draw[->] (0,0) -- (0,3.2) node[above] {$d$};
+			%				\draw[dashed] (0.8,0) |- (0,0.8);
+			\draw[orange, thick] (0.8,0) -- (2.5,2.5);
+		\end{tikzpicture}
+		&
+		\centering
+		\begin{tikzpicture}[scale=0.7]
+			\draw[->] (0,0) --++(3.2,0) node[right] {$t$};
+			\draw[->] (0,-2.6) -- (0,.6) node[above] {$d$};
+			%				\draw[dashed] (0,-.8) -| (0.8,0);
+			\draw[orange, thick] (0.8,0) -- (2.5,-2.5);
+		\end{tikzpicture}
+		\tabularnewline
+		\cline{2-3}
+		&\multicolumn{2}{>{\centering\arraybackslash}m{14cm}|}{\textbf{Chuyển động tại thời điểm $t = 0$ vật dịch chuyển một đoạn $d_0$ nên $d = d_0 + v(t-t_0)$}}
+		\tabularnewline
+		\cline{2-3}
+		&\centering \textbf{Chuyển động theo chiều $+$}&\centering\textbf{Chuyển động theo chiều $-$}
+		\tabularnewline
+		\cline{2-3}
+		&
+		\centering
+		\begin{tikzpicture}[scale=0.7]
+			\draw[->] (0,0) -- (3.2,0) node[right] {$t$};
+			\draw[->] (0,0) -- (0,3.2) node[above] {$d$};
+			\draw[dashed] (0.8,0) |- (0,0.8);
+			\draw[orange, thick] (0.8,.8) -- (2.5,2.5);
+		\end{tikzpicture}
+		&
+		\centering
+		\begin{tikzpicture}[scale=0.7]
+			\draw[->] (0,0) --++(3.2,0) node[right] {$t$};
+			\draw[->] (0,-2.6) -- (0,.6) node[above] {$d$};
+			\draw[dashed] (0,-.8) -| (0.8,0);
+			\draw[orange, thick] (0.8,-0.8) -- (2.5,-2.5);
+		\end{tikzpicture}
+		\tabularnewline
+		\hline
+		
+		
+	\end{longtable}
+	
+\end{center}

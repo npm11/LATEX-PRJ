@@ -1,0 +1,280 @@
+\begin{name}
+	{PHIẾU BÀI}
+	{HÌNH THANG}
+	{TOÁN 5}
+	{\namhoc}
+\end{name}
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	Điền các thông tin còn thiếu của hình thang vào các ô trống trong bảng sau:
+	\begin{center}
+		\begin{longtable}{|l|c|c|c|c|}
+			\hline Đáy lớn&$15{,}6$ m&$24{,}12$ cm&&$4{,}5$ cm\\
+			\hline Đáy bé&$12{,}4$ m&$18{,}38$ cm&$14{,}5$ dm&\\
+			\hline Chiều cao&$8{,}4$ m&&$12{,}25$ dm&$3$ cm\\
+			\hline Diện tích&&$212{,}5$ cm$^2$&$367{,}5$ dm$^2$&$10{,}95$ cm$^2$\\
+			\hline 
+		\end{longtable}
+	\end{center}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_2=============%%%
+\begin{ex}
+	\immini{
+	Tính diện tích hình thang $ABCD$ với các số đo như hình vẽ.
+	}
+	{
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \footnotesize, scale = .8]
+			\path 
+			(0:0) coordinate (D)
+			+(0:3) coordinate (C)
+			+(120:6) coordinate (A)
+			($(A)+(0:2)$) coordinate (B)
+			($(D)!(B)!(C)$) coordinate (H)
+			(B)--(H) node[midway,right] { $20{,}4$ cm}
+			(A)--(B) node[midway,above] { $10{,}2$ cm}
+			(C)--(D) node[midway,below] { $15{,}3$ cm}
+			;
+			\draw (A)--(B)--(C)--(D)--cycle (B)--(H)
+			;
+			\draw[dashed] (D)--(H)
+			;
+			
+			\path pic[draw,angle radius=7pt]{right angle= C--H--B};
+			\foreach \x/\g in {D/-90,C/0,A/90,B/90,H/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_3=============%%%
+\begin{ex}
+	Một thửa ruộng hình thang có đáy lớn dài $32$ m, đáy nhỏ dài $26$ m, chiều cao bằng trung bình cộng độ dài hai đáy. Tính diện tích thửa ruộng đó.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_4=============%%%
+\begin{ex}
+	Một hình thang có diện tích là $6{,}3$ cm$^2$, trung bình cộng độ dài hai đáy là $\dfrac{9}{8}$ cm. Tính chiều cao của hình thang đó.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_5=============%%%
+\begin{ex}
+	Một mảnh đất hình thang có đáy lớn dài $25{,}6$ m, đáy lớn hơn đáy bé $8{,}8$ m, chiều cao bằng $\dfrac{1}{4}$ tổng độ dài hai đáy. Tính diện tích mảnh đất đó.\\
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_6=============%%%
+\begin{ex}
+	Một thửa ruộng hình thang có trung bình cộng độ dài hai đáy là $60$ m, chiều cao bằng độ dài cạnh của một hình vuông có chu vi là $120$ m. Người ta cấy lúa trên thửa ruộng đó, cứ $100$ m$^2$ thu hoạch được $2{,}5$ tạ thóc. Hỏi cả thửa ruộng thu hoạch được bao nhiêu tạ thóc?
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_7=============%%%
+\begin{ex}
+	Một mảnh đất hình thang có đáy bé dài $40$ m, đáy lớn bằng $\dfrac{5}{4}$ đáy bé, chiều cao bằng độ dài đáy bé. Người ta sử dụng $25\%$ diện tích mảnh đất để xây nhà và làm đường đi, $42\%$ diện tích mảnh đất để đào ao, phần đất còn lại để trồng cây. Tính diện tích phần đất trồng cây.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_8=============%%%
+\begin{ex}
+	Hình thang $ABCD$ có kích thước như hình vẽ bên. Biết diện tích hình thang $AMCD$ là $24$ cm$^2$. Tính diện tích hình thang $ABCD$.
+		\begin{center}
+			\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(80:3) coordinate (A)
+			($(A)+(0:2.5)$) coordinate (B)
+			($(A)!2/5!(B)$) coordinate (M)
+			
+			;
+			\fill[gray!20] (A)--(M)--(C)--(D)--cycle;
+			\draw (A)--(B)--(C)--(D)--cycle (M)--(C)
+			;
+			
+			\draw[>=stealth,|<->|] ($(M)+(0,.75)$)--($(B)+(0,.75)$) node[fill=white,inner sep=0pt,font=,midway,sloped]{3 cm};
+			
+			\draw[>=stealth,|<->|] ($(A)+(0,1.5)$)--($(B)+(0,1.5)$) node[fill=white,inner sep=0pt,font=,midway,sloped]{5 cm};
+			
+			\draw[>=stealth,|<->|] ($(C)+(0,-.5)$)--($(D)+(0,-0.5)$) node[fill=white,inner sep=0pt,font=,midway,sloped]{10 cm};
+			
+			\foreach \x/\g in {D/180,C/0,A/90,B/90,M/90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+		\end{center}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_9=============%%%
+\begin{ex}
+	Hình thang $ABCD$ có đáy bé $AB=9$ cm, đáy lớn $DC=16$ cm. Biết $DM=7$ cm, $S_{BMC}=37{,}8$ cm$^2$. Tính diện tích hình thang $ABCD$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(80:3) coordinate (A)
+			($(A)+(0:2.5)$) coordinate (B)
+			($(D)!7/16!(C)$) coordinate (M)
+			(A)--(B) node[midway,above] { 9 cm}
+			(D)--(M) node[midway,above] { 7 cm}
+			(C)--(M) node[midway,above=7 mm] { 37,8 $\mathrm{cm^2}$}
+			;
+			
+			\draw (A)--(B)--(C)--(D)--cycle (M)--(B)
+			;
+			
+			\draw[>=stealth,|<->|] ($(C)+(0,-.75)$)--($(D)+(0,-0.75)$) node[fill=white,inner sep=0pt,font=,midway,sloped]{16 cm};
+			
+			\foreach \x/\g in {D/-90,C/-90,A/90,B/90,M/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_10=============%%%
+\begin{ex}
+	Hình thang $ABCD$ có tổng độ dài hai đáy $AB$ và $CD$ là $42$ cm. Nếu mở rộng đáy bé thêm $5$ cm thì diện tích hình thang sẽ tăng thêm $30$ cm$^2$. Tính diện tích hình thang đã cho.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_11=============%%%
+\begin{ex}
+	Một mảnh đất hình thang có tổng độ dài hai đáy là $49$ m. Nếu kéo dài đáy bé thêm $4{,}5$ m và đáy lớn thêm $12{,}5$ m về cùng một phía thì diện tích mảnh đất sẽ tăng thêm $144{,}5$ m$^2$. Tính diện tích mảnh đất hình thang lúc đầu.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_12=============%%%
+\begin{ex}
+	Một mảnh vườn hình thang vuông có đáy bé bằng $\dfrac{3}{5}$ đáy lớn. Để hình thang đó trở thành hình chữ nhật cần kéo dài đáy bé thêm $30$ $m$ và diện tích tăng thêm $675$ m$^2$. Tính diện tích mảnh vườn hình thang lúc đầu.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_13=============%%%
+\begin{ex}
+	Một hình thang có diện tích là $60$ cm$^2$, hiệu hai đáy là $4$ cm. Tính độ dài của mỗi đáy, biết nếu đáy lớn tăng thêm $2$ cm thì diện tích hình thang sẽ tăng thêm $6$ cm$^2$.
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_14=============%%%
+\begin{ex}
+	Một thửa ruộng hình thang có độ dài đáy lớn là $18$ m, chiều cao là $10$ m. Độ dài đáy bé bằng trung bình cộng của chiều cao và độ dài đáy lớn. Nếu kéo dài mỗi cạnh đáy về cùng một phía thêm $4$ m thì diện tích thửa ruộng sẽ tăng lên bao nhiêu phần trăm?
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_15=============%%%
+\begin{ex}
+	Cho hình thang $ABCD$ (như hình vẽ). Hãy so sánh diện tích tam giác $ACD$ với diện tích tam giác $BCD$, diện tích tam giác $AOD$ với diện tích tam giác $BOC$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(80:3) coordinate (A)
+			($(A)+(0:2.5)$) coordinate (B)
+			
+			(intersection of A--C and B--D) coordinate (O)
+			
+			;
+			
+			\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(D)
+			;
+			
+			\foreach \x/\g in {D/-90,C/-90,A/90,B/90,O/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_16=============%%%
+\begin{ex}
+	Cho hình thang $ABCD$ (như hình vẽ). Biết diện tích các tam giác $AED$ là $2$ cm$^2$ và $BFC$ là $3$ cm$^2$. Tính diện tích tứ giác $MENF$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(80:3) coordinate (A)
+			($(A)+(0:2.5)$) coordinate (B)
+			($(A)!.4!(B)$) coordinate (M)
+			
+			($(D)!2/5!(C)$) coordinate (N)
+			
+			(intersection of A--N and M--D) coordinate (E)
+			(intersection of B--N and M--C) coordinate (F)
+			;
+			
+			\draw (A)--(B)--(C)--(D)--cycle (A)--(N)--(B) (D)--(M)--(C)
+			;
+			
+			\foreach \x/\g in {D/-90,C/-90,A/90,B/90,E/180,F/0,M/90,N/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_17=============%%%
+\begin{ex}
+	Cho hình thang $ABCD$ (như hình vẽ). Biết $AO=4$ cm, $OC=16$ cm và diện tích tam giác $AOD$ là $10$ cm$^2$. Tính diện tích hình thang $ABCD$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(80:3) coordinate (A)
+			($(A)+(0:2)$) coordinate (B)
+			
+			(intersection of A--C and B--D) coordinate (O)
+			
+			;
+			
+			\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(D)
+			;
+			
+			\foreach \x/\g in {D/-90,C/-90,A/90,B/90,O/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+%%%=============================%%%
+
+%%%=============EX_18=============%%%
+\begin{ex}
+	Hình thang $ABCD$ có diện tích là $180$ cm$^2$. Trên cạnh bên $AD$ lấy hai điểm $M$ và $N$ sao cho $AM=MN=ND$. Trên cạnh bên $BC$ lấy hai điểm $P$ và $Q$ sao cho $BP=PQ=QC$. Tính diện tích hình $NMPQ$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(80:3) coordinate (A)
+			($(A)+(0:2.5)$) coordinate (B)
+			($(A)!1/3!(D)$) coordinate (M)
+			($(A)!2/3!(D)$) coordinate (N)
+			($(B)!1/3!(C)$) coordinate (P)
+			($(B)!2/3!(C)$) coordinate (Q)
+			
+			;
+			
+			\draw (A)--(B)--(C)--(D)--cycle (M)--(P) (N)--(Q);
+			
+			\foreach \x/\g in {D/180,C/0,A/180,B/0,P/0,Q/0,M/180,N/180}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+%%%=============================%%%

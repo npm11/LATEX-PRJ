@@ -1,0 +1,1439 @@
+\Opensolutionfile{ansbook}[ans/ansbook-goc]
+\Opensolutionfile{ans}[ans/ans-goc]
+
+\begin{ex}%[HSA - đợt 2, Trần Tony]%[1D1H5-6]
+	\immini[thm]{Một viên đạn pháo được bắn từ mặt đất với vận tốc $v_0$ hợp với phương ngang một góc $\theta$ (đơn vị: độ, $0^{\circ}<\theta<45^{\circ}$ ) và tầm bắn được mô hình hóa bởi hàm số $\mathrm{R}(\theta)=\dfrac{v_0^2 \cdot \sin (2\theta)}{g}(\mathrm{~m})$, trong đó $g$ là gia tốc trọng trường lấy xấp xỉ bằng $9{,}8 \mathrm{~m} / \mathrm{s}^2$. Với $v_0=500 \mathrm{~m} / \mathrm{s}$, tính $\theta$ để viên đạn trúng mục tiêu trên mặt đất phẳng cách đó $19500$ $\mathrm{m}$ (nhập đáp án vào ô trống, kết quả làm tròn đến hàng đơn vị).
+		\shortans{25}
+	}{
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\path
+			(0,0) coordinate (O)
+			(4,0) coordinate (A)
+			(2.5,2.5) coordinate (B)
+			;
+			\fill[pattern=north east lines] (0.25,-0.25)rectangle(3.75,0);
+			\draw[very thick] (-0.5,0) -- (4.5,0);
+			\draw[->,very thick] (O)--(B) node [below,pos=1.1] {$v_0$};
+			\draw[dashed,thin] (O) -- (0,-1);
+			\draw[dashed,thin] (4,-1) -- (A);
+			\draw[<->] (0,-1)--(4,-1) node [above ,sloped,pos=0.5] {$R(\theta)$};
+			\draw pic["$\theta$",draw,angle eccentricity=1.3,angle radius=0.5cm]{angle=A--O--B};
+			\draw[very thick]  (O) .. controls (1,1) and (2.75,1) .. (A);
+			\foreach \i in {O,A}{\fill[blue](\i) circle (3pt);}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Để viên đạn trúng mục tiêu trên mặt đất phẳng cách đó $19500$ $\mathrm{m}$ thì
+		$$\dfrac{v_0^2 \cdot \sin (2\theta)}{g}=19500\Leftrightarrow \sin (2\theta)=\dfrac{1911}{2500}\Leftrightarrow \theta\approx 25^\circ.$$
+		Vậy với $\theta=25^\circ$ thì viên đạn trúng mục tiêu trên mặt đất phẳng cách đó $19500$ m.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Trần Tony]%[0D7H1-2]
+	Số giá trị nguyên của tham số $m$ trên đoạn $[-10; 10]$ để bất phương trình $mx^2-2mx+2m-1 \leq 0$ thỏa mãn với mọi số thực $x$ là
+	\choice
+	{$10$}
+	{\True $11$}
+	{$18$}
+	{$20$}
+	\loigiai{
+		Xét bất phương trình $mx^2-2mx+2m-1 \leq 0$. $\qquad (1)$
+		\begin{itemize}
+			\item Nếu $m=0$, bất phương trình $(1)$ trở thành $-1\leq 0$, luôn đúng với mọi số thực $x$.\\
+			Do đó $m=0$ thỏa mãn.
+			\item Nếu $m\neq 0$, $(1)$ đúng với $\forall x\in\mathbb{R}\Leftrightarrow \heva{&m<0\\&\Delta'=m^2-m(2m-1)\leq 0}\Leftrightarrow \heva{&m<0\\&\hoac{&m\geq 1\\&m\leq 0}}\Leftrightarrow m<0$.\\
+			Kết hợp với $m\in\mathbb{Z}, m\in[-10;10]$, ta được $m\in\{-10,-9,\ldots,-2,-1\}$.
+		\end{itemize}
+		Vậy có $11$ giá trị của tham số $m$ thỏa mãn yêu cầu bài toán.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Trần Tony]%[1D2V2-7]
+	Một công ty tuyển dụng nhân viên mới với mức lương là $170$ triệu đồng cho năm đầu tiên. Mỗi năm tiếp theo, tiền lương nhân viên này được tăng thêm $15$ triệu đồng cho đến khi đạt mức tối đa là $320$ triệu đồng/năm. Tính tổng số tiền lương mà người nhân viên nhận được trong $20$ năm đầu (nhập đáp án vào ô trống, đơn vị tính: triệu đồng).
+	\shortans{5575}
+	\loigiai{
+		Mức lương cho năm đầu của nhân viên đó là $170$ triệu đồng và mỗi năm tiếp theo, nhân viên được tăng thêm $15$ triệu đồng cho đến khi đạt mức tối đa là $320$ triệu đồng/năm. Khi đó số tiền lương nhân viên này nhận được trong mỗi năm tiếp theo cho đến khi đạt mức tối đa $320$ triệu đồng/năm là một cấp số cộng $(u_n)$ có số hạng đầu $u_1=170$ và công sai $d=15$.\\	
+		Năm mà tiền lương nhân viên này nhận được $320$ triệu đồng là
+		$$170+15(n-1)=320 \Rightarrow n-1=\dfrac{320-170}{15}=10 \Rightarrow n=11.$$
+		Năm thứ $11$ thì người đó đạt được $320$ triệu đồng. Khi đó $20-11=9$ năm sau, người đó nhận được $320$ triệu đồng/năm.\\
+		Vậy tống số tiền lương mà người nhân viên nhận được trong $20$ năm đầu là
+		$$\dfrac{11(320+170)}{2}+320\cdot 9=5575 \text { (triệu đồng)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Trần Tony]%[1D2V2-6]
+	Có bao nhiêu cấp số cộng có các số hạng là số tự nhiên, số hạng đầu là số chẵn, tổng các số hạng có giá trị lẻ bằng $33$ và tổng các số hạng có giá trị chẵn bằng $44$ (nhập đáp án vào ô trống)?
+	\shortans{5}
+	\loigiai{Vì số hạng đầu $u_1$ chẵn và trong cấp số cộng có số hạng lẻ nên công sai $d$ lẻ.
+		\begin{itemize}
+			\item Trường hợp 1. Dãy số có lẻ số hạng.\\
+			Gọi dãy số tổng quát là: $u_1 ; u_2 ; \ldots ; u_{2 n} ; u_{2 n+1}$
+			$$
+			\heva{&u_1+u_3+ \ldots +u_{2n+1} = 44\\&u_2+u_4+ \ldots +u_{2n}=33}
+			\Leftrightarrow \heva{&\dfrac{\left(u_1+u_{2 n+1}\right) \cdot(n+1)}{2}=44\\&\dfrac{\left(u_2+u_{2 n}\right) \cdot n}{2}=33.}
+			$$
+			Mà $u_1+u_{2n+1}=u_1+u_{2n}+d=u_2+u_{2n}$ nên $\dfrac{n+1}{n}=\dfrac{44}{3} \Rightarrow n=3$. \\
+			$\Rightarrow u_1+u_2+u_3+u_4+u_5+u_6+u_7=77 \Leftrightarrow 7u_4=77 \Leftrightarrow u_4=11$.
+			\begin{itemize}
+				\item Nếu $d>0$ thì:\\
+				Ta có: $u_4=u_1+3 d=11 \Leftrightarrow 3d=11-u_1$.
+				Do $u_1 \geq 2 \Rightarrow 3d \leq 11-2 \Leftrightarrow 3d \leq 9 \Leftrightarrow d \leq 3$.\\
+				Mà $d$ lẻ nên $d=\{1 ; 3\}$.
+				\item Nếu $d<0$ thì:\\
+				Ta có: $u_4=u_7-3 d=11 \Leftrightarrow u_7=3 d+11$.
+				Do $u_7>0 \Rightarrow 3d+11>0 \Leftrightarrow d>-\dfrac{11}{3}\Rightarrow-\dfrac{11}{3}<d<0$.\\
+				Mà $d$ lẻ nên $d=\{-3 ;-1\}$.
+			\end{itemize}
+			\item Trường hợp 2. Dãy số có chẵn số hạng.\\
+			Gọi dãy số tổng quát là: $u_1 ; u_2 ; \ldots ; u_{2 n-1} ; u_{2 n}$.\\
+			Do đó, để tổng số hạng có giá trị chẵn lớn hơn tổng số hạng có giá trị lẻ thì $d<0$.
+			$$
+			\heva{&u_1+u_3+ \ldots +u_{2n-1}=44\\&u_2+u_4+ \ldots +u_{2n}=33}\Leftrightarrow
+			\heva{&\dfrac {(u_1+u_{2n-1})\cdot n}{2}=44\\&\dfrac{(u_2+u_{2n})\cdot n}{2}=33} \Rightarrow
+			\heva{&\dfrac{u_1+u_{2 n-1}}{2}=\dfrac{44}{n}\\&\dfrac{u_2+u_{2 n}}{2}=\dfrac{33}{n}.}
+			$$
+			Mà $u_2+u_{2 n}=u_1+u_{2 n-1}+2 d$ nên $\dfrac{33}{n}=\dfrac{44}{n}+d \Leftrightarrow n d=-11$.\\
+			Do $n$ là số tự nhiên và $d$ lẻ nên 
+			$\hoac{&n=11 ; d=-1 \\& n=1 ; d=-11.}$\\
+			Với $n=11 ; d=-1$ thì $\dfrac{u_1+u_{21}}{2}=\dfrac{44}{11} \Leftrightarrow \dfrac{2 u_1+20 d}{2}=4 \Leftrightarrow u_1=14 \Rightarrow u_{21}=-6$.\\
+			Do các số hạng của cấp số cộng là số tự nhiên nên trường hợp này không thoả mãn.\\
+			Với $n=1 ; d=-11$ cấp số cộng có hai số hạng là $u_1=44 ; u_2=33$.
+		\end{itemize}
+		Vậy có $5$ cấp số cộng thoả mãn yêu cầu bài toán.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Trần Tony]%[1D6H3-5]
+	Nghiên cứu về quá trình tăng trưởng của một quần thể sinh vật trong điều kiện môi trường sống hạn chế cho thấy: ban đầu số lượng cá thể tăng trưởng chậm, sau đó nhanh và cuối cùng khi thời gian đủ dài, số lượng cá thể của quần thể đạt đến trạng thái cân bằng, khi đó số lượng cá thể sinh ra xấp xỉ bằng số lượng chết đi. Số lượng cá thể $N$ trong quần thể theo thời gian $t$ (ngày) được mô hình hóa và xấp xỉ theo hàm số: $N(t)=\dfrac{16398\mathrm{e}^{0{,}5(t-9{,}19)}}{0,12+\mathrm{e}^{0{,}5(t-9{,}19)}}$. Khi quần thể sinh vật trên đạt trạng thái cân bằng, số cá thể của quần thể gần nhất với giá trị nào sau đây?
+	\choice
+	{$9264$}
+	{$136650$}
+	{\True $16398$}
+	{$224630$}
+	\loigiai{
+		Vì số lượng cá thể của quần thể đạt đến trạng thái cân bằng khi thời gian đủ dài nên số cá thế của quần thể khi đó là $$\displaystyle\lim _{t \rightarrow+\infty} N(t)=\displaystyle\lim _{t \rightarrow+\infty} \dfrac{16398 \mathrm{e}^{0{,}5(t-9{,}19)}}{0,12+\mathrm{e}^{0{,}5(t-9{,}19)}}=16398.$$
+	}
+\end{ex}
+%%%%
+\begin{ex}%[HSA - đợt 2, Trang Minh]%[1D7H2-1] 
+	Đạo hàm của hàm số $y=\sin^2 2x$ là
+	\choice
+	{$2\sin 2x$}
+	{\True $2\sin 4x$}
+	{$2\cos 2x$}
+	{$\sin 4x$}
+	\loigiai{
+		$y'=2\sin 2x (\sin 2x)'=2 \sin 2x (2\cos 2x) = 2\sin 4x$.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Trang Minh]%[1D6V5-1]
+	Có bao nhiêu giá trị nguyên của tham số $m$ để bất phương trình $\log^2_2{x}-2(m+2)\log_2{x}+m^2+4m \le 0$ đúng với mọi $x$ thuộc $[2;4]$?
+	\shortans[oly]{4}
+	\loigiai{
+		Đặt $t=\log_2{x}$. Với $x \in [2;4]$ ta có $t\in [1;2]$.\\
+		Xét bất phương trình 
+		\begin{eqnarray*}
+			& & t^2-2(m+2)t+m^2+4m \le 0\\
+			&\Leftrightarrow & t^2-(m+m+4)t+m(m+4) \le 0\\
+			&\Leftrightarrow & m \le t \le m+4 \, (\forall t \in[1;2]).
+		\end{eqnarray*}
+		Suy ra $$ \heva{&m \le 1\\& m+4 \ge 2 } \Leftrightarrow -2\le m \le 1.$$
+		Vậy có $4$ giá trị nguyên của tham số $m$ thỏa yêu cầu bài toán.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Trang Minh]%[2D1H1-1]
+	Cho hàm số $y=f(x)$ có đạo hàm trên $\mathbb{R}$ với $f'(x)=x(x+1)^2(1-x)$. Hàm số đồng biến trên khoảng nào?
+	\choice
+	{$(-1;0)$}
+	{\True $(0;1)$}
+	{$(-\infty;-1)$}
+	{$(1;+\infty)$}
+	\loigiai{
+		Xét phương trình 
+		\begin{eqnarray*}
+			& & f'(x)=0\\
+			&\Leftrightarrow & x(x+1)^2(1-x)=0\\
+			&\Leftrightarrow & \hoac{&x=0\\&x=1\\&x=-1.}
+		\end{eqnarray*}
+		Ta có bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1, espcl=2] 
+				{$x$ /0.7,$y'$ /0.7}
+				{$-\infty$,$-1$,$0$,$1$,$+\infty$}
+				\tkzTabLine{,-,0,-,0,+,0,-,} 
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số $f(x)$ đồng biến trên khoảng $(0;1)$.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Trang Minh]%[2D1V5-5] 
+	Trên mặt phẳng tọa độ $Oxy$, tiếp tuyến của đồ thị hàm số $y=x^3+3x^2-6x+1$ tại điểm có hoành độ bằng $1$ và cắt hai trục tọa độ tại $A$, $B$. Tính diện tích tam giác $OAB$.
+	\shortans[oly]{2,67}
+	\loigiai{
+		Ta có $y'=3x^2+6x-6$.\\
+		Khi đó $\heva{&y(1)=1^3+3\cdot 1^2-6\cdot 1+1=-1\\&y'(1)=3}$.\\
+		Phương trình tiếp tuyến của đồ thị hàm số tại $x=1$ là
+		$$ y=y'(1) (x-1)+y(1) \Leftrightarrow y=3x-4.$$
+		Tiếp tuyến cắt hai trục tọa độ tại $A$, $B$ nên ta có $A\left( \dfrac{4}{3} ;0\right) $ và $B(0;-4)$.\\
+		Khi đó $OA=\dfrac{4}{3}$ và $OB=4$.\\
+		Diện tích tam giác $OAB$ vuông tại $O$ là $S=\dfrac{1}{2}\cdot OA\cdot OB = \dfrac{8}{3} \approx 2,67$.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Trang Minh]%[2D1V1-2] 
+	\immini[thm]{Cho hàm bậc bốn $f(x)$. Đồ thị hàm số $y=f'(x)$ như hình vẽ. Hàm số $$g(x)=f(x)+4x$$ đồng biến trên khoảng nào?
+		\choice
+		{\True $(0;1)$}
+		{$(-\infty;-3)$}
+		{$(-2;0)$}
+		{$(-3;-2)$}
+	}
+	{
+		\begin{tikzpicture}[line cap=round,>=stealth,scale=0.6]
+			\tikzset{every node/.style={scale=0.5}}
+			\draw[->] (-2.5,0)--(5,0) node[below left] {$x$};
+			\draw[->] (0,-5)--(0,3) node[below left] {$y$};
+			\draw (0,0) node [below left] {$O$};
+			\draw[dashed](3,0)--(3,-4)--(0,-4);
+			\begin{scope}
+				\clip (-2.5,-5) rectangle (5,3);
+				\draw[samples=100,domain=-2.5:5,smooth,variable=\x] plot (\x,{1*((\x)^3)-6*((\x)^2)+9*(\x)-4});
+			\end{scope}
+			\foreach \x in {-2,-1,1,2,3,4}
+			\draw (\x,1pt)--(\x,-1pt) node [below] {$\x$};
+			\foreach \y in {-4,-3,-2,-1,1,2}
+			\draw (1pt,\y)--(-1pt,\y) node [left] {$\y$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Ta có $g'(x)=f'(x)+4$.\\
+		Hàm số $g(x)$ đồng biến khi 
+		\begin{eqnarray*}
+			& & g'(x) \ge 0\\
+			&\Leftrightarrow & f'(x)+4 \ge 0\\
+			&\Leftrightarrow & f'(x) \ge -4.
+		\end{eqnarray*}
+		Dựa vào đồ thị hàm số $f'(x)$, $f'(x) \ge -4$ khi $x \ge 0$.\\
+		Vậy $g(x)$ đồng biến trên khoảng $(0;+\infty)$.\\
+		Vì $(0;1) \subset (0;+\infty)$ nên $g(x)$ đồng biến trên $(0;1)$.
+	}
+\end{ex}
+%%%%
+\begin{ex}%[Hoàng Thanh Phương, HSA đợt 2]%[2D1C2-2]
+	Cho hàm số $f(x)$ có đạo hàm liên tục trên $\mathbb{R}$ và bảng xét dấu đạo hàm như sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=2,espcl=2,deltacl=0.6]
+			{$x$ /0.6,$f'(x)$ /0.6}
+			{$-\infty$,$0$,$1$,$+\infty$}
+			\tkzTabLine{,+,$0$,-,$0$,+,}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây về số cực trị của hàm số $g(x)=f(x^2+1)+x^2-x^3+x^4$ là đúng?
+	\choice
+	{Có hai cực đại và chỉ có một cực tiểu}
+	{Có hai cực tiểu và chỉ có một cực đại}
+	{\True Có đúng một cực tiểu và không có cực đại}
+	{Có đúng một cực đại và không có cực tiểu}
+	\loigiai{
+		Ta có $g'(x)=2x\cdot f'(x^2+1)+2x-3x^2+4x^3=2x\left[f'(x^2+1)+2x^2-\dfrac{3}{2}x+1\right]$. \\
+		Ta có $x^2+1\ge 1, \forall x\in \mathbb{R}$. Dựa vào bảng biến thiên, ta có $f'(x)\ge 0~\forall x\in (1;+\infty)$ nên $f'(x^2+1)\ge 0~\forall x\in\mathbb{R}$. \\
+		Mặt khác, ta có $2x^2-\dfrac{3}{2}x+1=2\left(x-\dfrac{3}{8}\right)^2+\dfrac{23}{32}>0,~\forall x\in\mathbb{R}$.  \\
+		Vậy $f'(x^2+1)+2x^2-\dfrac{3}{2}x+1>0~\forall x\in\mathbb{R}$. Suy ra $g'(x)=0\Leftrightarrow 2x=0\Leftrightarrow x=0$. \\
+		Lập bảng biến thiên của hàm số $g(x)$ 
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$x$ /0.6,$y'$ /0.6,$y$ /2}
+				{$-\infty$,$0$,$+\infty$}
+				\tkzTabLine{,-,$0$,+,}
+				\tkzTabVar{+/$+\infty$, -/$g(0)$,+/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy hàm số $g(x)$ có đúng một điểm cực tiểu là $x=0$.
+	}
+\end{ex}
+\begin{ex}%[Hoàng Thanh Phương, HSA đợt 2]%[2D1V3-1]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+			{$x$ /0.6,$y'$ /0.6,$y$ /2}
+			{$-\infty$,$-2$,$0$,$1$,$3$,$+\infty$}
+			\tkzTabLine{,+,$0$,-,$0$,+,$0$,-,$0$,+,}
+			\tkzTabVar{-/$-\infty$, +/$3$,-/$-3$,+/$4$,-/$-2$,+/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Giá trị lớn nhất của hàm số $g(x)=f(\cos x-1)$ bằng
+	\choice
+	{$-2$}
+	{$1$}
+	{\True $3$}
+	{$4$}
+	\loigiai{
+		Ta có $-1\le \cos x\le 1$ nên $-2\le \cos x-1\le 0$. \\
+		Đặt $\cos x-1=t$, với $t\in [-2;0]$ ta có bảng biến thiên 
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$t$/0.6,$y'$/0.6,$f(t)$/2}
+				{$-2$,$0$}
+				\tkzTabLine{,-,}
+				\tkzTabVar{+/$3$,-/$-3$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy giá trị lớn nhất của hàm số $g(x)=f(\cos x-1)$ là $3$.
+	}
+\end{ex}
+\begin{ex}%[Hoàng Thanh Phương, HSA đợt 2]%[2D1V2-1]
+	Tổng tất cả các giá trị nguyên để hàm số $y=3x^4+8mx^3+12(m^2-2m)x^2$ có ba cực trị là
+	\choice
+	{\True $4$}
+	{$10$}
+	{$6$}
+	{$-10$}
+	\loigiai{
+		Ta có $y'=12x^3+24mx^2+24(m^2-2m)x$. \\
+		Hàm số đã cho có ba điểm cực trị khi và chỉ khi phương trình $y'=0$ có ba nghiệm thực phân biệt. \\
+		Ta có $y'=0\Leftrightarrow 12x^3+24mx^2+24(m^2-2m)x=0\Leftrightarrow \hoac{&x=0\\&x^2+2mx+2m^2-4m=0.\quad (*)}$ \\
+		Để thỏa mãn yêu cầu bài toán thì $(*)$ phải có hai nghiệm phân biệt khác $0$. Vậy ta phải có 
+		$$\heva{&\Delta'>0\\&0^2+2m\cdot 0+2m^2-4m\neq 0}\Leftrightarrow \heva{&-m^2+4m>0\\&m\neq 0\\&m\neq 2}\Leftrightarrow \heva{&0<m<4\\&m\neq 2.}$$
+		Vậy có hai giá trị $m$ thỏa mãn yêu cầu bài toán là $m=1$ và $m=3$, nên tổng các giá trị của tham số $m$ thỏa mãn bằng $4$.
+	}
+\end{ex}
+\begin{ex}%[Hoàng Thanh Phương, HSA đợt 2]%[2D4H1-2]
+	Cho hàm số $f(x)=4x^3-2x$. Khẳng định nào sau đây là đúng?
+	\choice
+	{\True $\displaystyle\int\limits f(x)\mathrm{\,d}x=x^4-x^2+C$}
+	{$\displaystyle\int\limits f(x)\mathrm{\,d}x=12x^2-2+C$}
+	{$\displaystyle\int\limits f(x)\mathrm{\,d}x=x^4-2x^2+C$}
+	{$\displaystyle\int\limits f(x)\mathrm{\,d}x=3x^2-2x+C$}
+	\loigiai{
+		Ta có $\displaystyle\int\limits f(x)\mathrm{\,d}x=\displaystyle\int\limits (4x^3-2x)\mathrm{\,d}x=x^4-x^2+C$.
+	}
+\end{ex}
+\begin{ex}%[Hoàng Thanh Phương, HSA đợt 2]%[2D1H4-1]
+	Tiệm cận xiên của đồ thị hàm số $y=\dfrac{x^2-2x+3}{x+1}$ là
+	\choice
+	{$y=x+1$}
+	{$y=x-1$}
+	{\True $y=x-3$}
+	{$y=x+3$}
+	\loigiai{
+		Ta có $y=\dfrac{x^2-2x+3}{x+1}=x-3+\dfrac{6}{x+1}$. \\
+		Vậy đồ thị hàm số $y=\dfrac{x^2-2x+3}{x+1}$ có một đường tiệm cận xiên là $y=x-3$.
+	}
+\end{ex}
+%%%%
+\begin{ex}%[HSA - đợt 2, Dung Phuong]%[ID6]
+	\immini[thm]{Cho hàm số bậc ba $f(x)$ có đồ thị như hình vẽ. Số nghiệm thực của phương trình $f^2(x)-3 f(x)=-2$ là
+		\choice
+		{$3$}
+		{$4$}
+		{\True $5$}
+		{$6$}
+	}{
+		\begin{tikzpicture}
+			\def\a{-1}
+			\def\b{0}
+			\def\c{3}
+			\def\d{0}
+			\def\f(#1){\a*((#1)^3)+\b*((#1)^2)+\c*(#1)+\d}
+			\def\xmin{-2}
+			\def\xmax{2}
+			\def\ymin{-2}
+			\def\ymax{2}
+			\draw[->] (\xmin-0.5,0)--(\xmax+0.5,0) node[below] { $x$};
+			\draw[->] (0,\ymin-0.5)--(0,\ymax+0.5) node[left] { $y$};
+			\draw (0,0) node [below left] { $O$};
+			\foreach \x in {-2,-1,1,2}\draw (\x,0.1)--(\x,-0.1) node [below] { $\x$};
+			\foreach \y in {-2,-1,1,2}\draw (0.1,\y)--(-0.1,\y) node [left] { $\y$};
+			\draw[dashed] (1,0)--(1,2)--(0,2);
+			\draw[dashed] (-1,0)--(-1,-2)--(0,-2);
+			%	\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+			\draw[thick,smooth,samples=200] plot[domain=\xmin:\xmax] (\x,{\f(\x)});
+			\draw (\xmax,{\f(\xmax)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\immini{$f^2(x)-3 f(x)=-2 \Leftrightarrow  f^2(x)-3 f(x)+2=0 \Leftrightarrow \hoac{f(x)=1  \\ f(x)=2}.$ \\
+			Dựa vào đồ thị ta có phương trình $f(x)=1$ có $3$ nghiệm và $f(x)=2$ có $2$ nghiệm.\\
+			Vậy phương trình đã cho có $5$ nghiệm.
+		}{
+			\begin{tikzpicture}
+				\def\a{-1}
+				\def\b{0}
+				\def\c{3}
+				\def\d{0}
+				\def\f(#1){\a*((#1)^3)+\b*((#1)^2)+\c*(#1)+\d}
+				\def\xmin{-2}
+				\def\xmax{2}
+				\def\ymin{-2}
+				\def\ymax{2}
+				\draw[->] (\xmin-0.5,0)--(\xmax+0.5,0) node[below] { $x$};
+				\draw[->] (0,\ymin-0.5)--(0,\ymax+0.5) node[left] { $y$};
+				\draw (0,0) node [below left] { $O$};
+				\foreach \x in {-2,-1,1,2}\draw (\x,0.1)--(\x,-0.1) node [below] { $\x$};
+				\foreach \y in {-2,-1,1,2}\draw (0.1,\y)--(-0.1,\y) node [left] { $\y$};
+				\draw[dashed] (1,0)--(1,2)--(0,2);
+				\draw[dashed] (-1,0)--(-1,-2)--(0,-2);
+				%	\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+				\draw[thick,smooth,samples=200] plot[domain=\xmin:\xmax] (\x,{\f(\x)});
+				\draw (\xmax,{\f(\xmax)});
+				\draw[red] (-2.2,1)--(2,1) (-2.2,2)--(2,2);
+			\end{tikzpicture}
+		}
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Dung Phuong]%[ID6]
+	Một ô tô đang chạy với vận tốc $12 \mathrm{~m} / \mathrm{s}$ thì người lái xe bắt đầu giảm tốc độ. Từ thời điểm đó, ô tô chuyển động chậm dần với vận tốc $v(t)=12-\dfrac{4 t^2}{3}(\mathrm{~m} / \mathrm{s})$, trong đó $t$ là thời gian tính bằng giây kể từ lúc giảm tốc độ. Quãng đường ô tô di chuyển được kể từ lúc giảm tốc độ cho đến khi dừng là
+	\choice
+	{$4$m}
+	{$12$m}
+	{\True $24$m}
+	{$36$m}
+	\loigiai{
+		Khi ô tô dừng $v(t)=0 \Leftrightarrow 12-\dfrac{4 t^2}{3} = 0 \Rightarrow t=3$.\\
+		Quãng đường ô tô di chuyển được kể từ lúc giảm tốc độ cho đến khi dừng là:\\
+		$\displaystyle \int \limits_{0}^{3} (12-\dfrac{4 t^2}{3}) = \left. \left( 12t-\frac{4t^3}{9} \right) \right|_{0}^3=24.$
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Dung Phuong]%[ID6]
+	\immini[thm]{Cho hàm số bậc bốn $f(x)$ có đồ thị hàm số $y=f^{\prime}(x)$ như hình vẽ. Tìm số điểm cực trị của hàm số $f(x)$ (\textit{nhập đáp án vào ô trống})?
+		\shortans{3}
+	}{
+		\begin{tikzpicture}
+			\def\a{1}
+			\def\b{0}
+			\def\c{-3}
+			\def\d{-1}
+			\def\f(#1){\a*((#1)^3)+\b*((#1)^2)+\c*(#1)+\d}
+			\def\xmin{-2}
+			\def\xmax{2}
+			\def\ymin{-3}
+			\def\ymax{1}
+			\draw[->] (\xmin-0.5,0)--(\xmax+0.5,0) node[below] { $x$};
+			\draw[->] (0,\ymin-0.5)--(0,\ymax+0.5) node[left] { $y$};
+			\draw (0,0) node [below left] { $O$};
+			\foreach \x in {-2,-1,1,2}\draw (\x,0.1)--(\x,-0.1) node [below] { $\x$};
+			\foreach \y in {-3,-2,-1,1}\draw (0.1,\y)--(-0.1,\y) node [left] { $\y$};
+			\draw[dashed] (1,0)--(1,-3)--(0,-3);
+			\draw[dashed] (-1,0)--(-1,1)--(0,1);
+			%	\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+			\draw[thick,smooth,samples=200] plot[domain=\xmin:\xmax] (\x,{\f(\x)});
+			\draw (\xmax,{\f(\xmax)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $a,b,c$ là nghiệm của phương trình $f'(x)=0$. \\
+		Từ đồ thị ta có bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}[scale=.8]
+				\tkzTabInit	
+				{$x$/1,$f'(x) $/1,$f(x)$/3}
+				{$-\infty$,$a$,$b$,$c$,$+\infty$}
+				\tkzTabLine{,-,0,+,0,-,0,+,}
+				\tkzTabVar{+/$+\infty$,-/$f(a)$, +/$f(b)$,-/$f(c)$, +/$+\infty$} %dấu mũi tên, + trên, - dưới
+			\end{tikzpicture}
+		\end{center}
+		Do đó hàm số $f(x)$ có $3$ cực trị.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Dung Phuong]%[ID6]
+	\immini[thm]{Cho hàm số bậc ba $f(x)$ có đồ thị như hình vẽ. Hỏi có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $f[f(x)]=m$ có đúng 4 nghiệm phân biệt thuộc đoạn $[-1 ; 2]$?
+		\choice
+		{$1$}
+		{$2$}
+		{\True $3$}
+		{$4$}
+	}{
+		\begin{tikzpicture}
+			\def\a{1}
+			\def\b{0}
+			\def\c{-3}
+			\def\d{1}
+			\def\f(#1){\a*((#1)^3)+\b*((#1)^2)+\c*(#1)+\d}
+			\def\xmin{-2}
+			\def\xmax{2}
+			\def\ymin{-1}
+			\def\ymax{3}
+			\draw[->] (\xmin-0.5,0)--(\xmax+0.5,0) node[below] { $x$};
+			\draw[->] (0,\ymin-0.5)--(0,\ymax+0.5) node[left] { $y$};
+			\draw (0,0) node [below left] { $O$};
+			\foreach \x in {-2,-1,1,2}\draw (\x,0.1)--(\x,-0.1) node [below] { $\x$};
+			\foreach \y in {-1,1,2,3}\draw (0.1,\y)--(-0.1,\y) node [left] { $\y$};
+			\draw[dashed] (-1,0)--(-1,3)--(2,3)--(2,0);
+			\draw[dashed] (1,0)--(1,-1)--(-2,-1)--(-2,0);
+			%	\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+			\draw[thick,blue,smooth,samples=200] plot[domain=\xmin:\xmax] (\x,{\f(\x)});
+			\draw (\xmax,{\f(\xmax)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\a{1}
+				\def\b{0}
+				\def\c{-3}
+				\def\d{1}
+				\def\f(#1){\a*((#1)^3)+\b*((#1)^2)+\c*(#1)+\d}
+				\def\xmin{-2}
+				\def\xmax{2}
+				\def\ymin{-1}
+				\def\ymax{3}
+				\draw[->] (\xmin-0.5,0)--(\xmax+0.5,0) node[below] { $x$};
+				\draw[->] (0,\ymin-0.5)--(0,\ymax+0.5) node[left] { $y$};
+				\draw (0,0) node [below left] { $O$};
+				\foreach \x in {-2,-1,1,2}\draw (\x,0.1)--(\x,-0.1) node [below] { $\x$};
+				\foreach \y in {-1,1,2,3}\draw (0.1,\y)--(-0.1,\y) node [left] { $\y$};
+				\draw[dashed] (-1,0)--(-1,3)--(2,3)--(2,0);
+				\draw[dashed] (1,0)--(1,-1)--(-2,-1)--(-2,0);
+				%	\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+				\draw[thick,blue,smooth,samples=200] plot[domain=\xmin:\xmax] (\x,{\f(\x)});
+				\draw (\xmax,{\f(\xmax)});
+				\draw[red] (-2.2,1)--(2,1) (-2.2,-1)--(2,-1);
+				\draw (-1.7,0) node [above] { $a$};
+				\draw (1.7,0) node [above] { $b$};
+			\end{tikzpicture}
+		\end{center}
+		Đặt $u=f(x)$.\\
+		Xét $y=f(u)$ Khi đó $y'=u'f'(u)$\\
+		$y'=0 \Leftrightarrow \hoac{u'=0 \\f'(u)=0} \Leftrightarrow \hoac{u'&=0 \\u&=-1 \\u&=1} \Leftrightarrow \hoac{&x=-1 \\& x=1 \\&f(x)=-1 \\&f(x)=1} \Leftrightarrow \hoac{x&=-1 \\ x&=1 \\x&=-2 \\x&=a \in \left( -2;-1\right)  \\x&=b \in \left( 1;2\right)  \\x&=0}$
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit	
+				{$x$/1,$y'$/1,$y=f(u)$/3}
+				{$-1$,$0$,$1$,$b$,$2$}
+				\tkzTabLine{,+,0,-,0,+,0,} %
+				\tkzTabVar{+/$f(3)$,-/$-1$,+/$3$,-/$-1$,+/$f(3)$} %dấu mũi tên, + trên, -dưới
+			\end{tikzpicture}
+		\end{center}
+		Vì hàm số $f(x)$ đồng biến trên khoảng $\left(2;+\infty \right) $ nên $f(3)>f(2)=2$.\\
+		Từ bảng biến thiên suy ra $-1<m<3$.
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Dung Phuong]%[ID6]
+	Cho hàm số $f(x)=x^2 \ln x$. Giá trị của $\displaystyle \int \limits_1^2\left(f^{\prime}(x)+\frac{x-4}{x}\right) d x$ là bao nhiêu (\textit{nhập đáp án vào ô trống})?
+	\shortans{1}
+	\loigiai{
+		$$ \int \limits_1^2\left(f^{\prime}(x)+\frac{x-4}{x}\right) d x = \int \limits_1^2\left(f^{\prime}(x)+1-\frac{4}{x}\right) d x =  \left( x^2 \ln x +x -4 \ln x\right)  \Bigg|_{1}^2 =4 \ln 2 +2 -4 \ln 2 - 1 =1.$$ 
+	}
+\end{ex}
+%%%%
+\begin{ex}%[HSA - đợt 2, Trần Văn Hùng]%[2H5N3-1]
+	Trong không gian $Oxyz$, cho mặt cầu $(S)\colon (x-1)^2+(y-2)^2+(z+1)^2=25$. Điểm nào sau đây nằm bên trong mặt cầu $(S)$?
+	\choice
+	{$(-2;1;3)$}
+	{$(1;-2;2)$}
+	{\True $(2;1;-2)$}
+	{$(1;2;4)$}
+	\loigiai{
+		Thay tọa độ các điểm trên vào vế trái của phương trình mặt cầu, ta thấy $(2-1)^2+(1-2)^2+(-2+1)^2=3<25$, suy ra điểm có tọa độ $(2;1;-2)$ nằm bên trong mặt cầu $(S)$.
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Trần Văn Hùng]%[0H4V3-2]
+	Để đo chiều cao tòa tháp người ta dùng dụng cụ đo góc có chiều cao $1{,}2$ m đặt tại hai vị trí trên mặt đất cách nhau một khoảng $AB=30$ m. Tại vị trí $A$ và $B$ góc đo thu được so với phương ngang lần lượt là $\alpha=65^\circ$; $\beta=50^\circ$ (hình minh họa). Chiều cao $h$ của tòa tháp (từ điểm $M$ tới mặt đất) là bao nhiêu (kết quả làm tròn đến hàng phần chục)?
+	\choice
+	{$78{,}2$}
+	{$75{,}6$}
+	{$80{,}1$}
+	{\True $81{,}7$}
+	\begin{center}
+		\begin{tikzpicture}[scale=1,thick,font=\footnotesize,line join=round, line cap=round, >=stealth']
+			\begin{scope}[shift={(1,2.8)},rotate=0, scale=0.626]
+				\draw[fill=violet!70!black](-0.02,1.8)--++(-63:0.6)--++(180:0.6)--cycle;
+				\begin{scope}[shift={(0,1.5)},rotate=0,scale=0.5]
+					\draw[fill=violet!70!black](0,0)--++(-90:6)--++(180:1)--++(90:5.8)--cycle;
+					\draw[fill=violet!30!black](0,0)--++(-90:6)--++(0:0.8)--++(90:5.6)--cycle;
+					\foreach  \y  in  {-0.4,-0.8,...,-5.9}
+					{\fill[white]  (-0.9,\y)  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);
+						\fill[white]  (-0.6,{\y+0.07})  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);
+						\fill[white]  (-0.3,{\y+0.14})  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);}
+					\foreach  \y  in  {-0.4,-0.8,...,-5.9}
+					{\fill[white]  (0.05,{\y+0.14})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);
+						\fill[white]  (0.3,{\y+0.02})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);
+						\fill[white]  (0.55,{\y-0.1})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);}
+				\end{scope}
+				\begin{scope}[shift={(0,0.9)},rotate=0,scale=0.7]
+					\draw[fill=violet!70!black](0,0)--++(-90:6)--++(180:1)--++(90:5.8)--cycle;
+					\draw[fill=violet!30!black](0,0)--++(-90:6)--++(0:0.8)--++(90:5.6)--cycle;
+					\foreach  \y  in  {-0.4,-0.8,...,-5.9}
+					{\fill[white]  (-0.9,\y)  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);
+						\fill[white]  (-0.6,{\y+0.07})  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);
+						\fill[white]  (-0.3,{\y+0.14})  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);}
+					\foreach  \y  in  {-0.4,-0.8,...,-5.9}
+					{\fill[white]  (0.05,{\y+0.14})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);
+						\fill[white]  (0.3,{\y+0.02})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);
+						\fill[white]  (0.55,{\y-0.1})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);}
+				\end{scope}
+				\draw[fill=violet!70!black](0,0)--++(-90:6)--++(180:1)--++(90:5.8)--cycle;
+				\draw[fill=violet!30!black](0,0)--++(-90:6)--++(0:0.8)--++(90:5.6)--cycle;
+				\foreach  \y  in  {-0.4,-0.8,...,-5.9}
+				{\fill[white]  (-0.9,\y)  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);
+					\fill[white]  (-0.6,{\y+0.07})  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);
+					\fill[white]  (-0.3,{\y+0.14})  -- ++(15:0.2) -- ++(-90:0.2)-- ++(-165:0.2);}
+				\foreach  \y  in  {-0.4,-0.8,...,-5.9}
+				{\fill[white]  (0.05,{\y+0.14})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);
+					\fill[white]  (0.3,{\y+0.02})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);
+					\fill[white]  (0.55,{\y-0.1})  -- ++(-25:0.2) -- ++(-90:0.2)-- ++(155:0.2);}
+			\end{scope}
+			
+			
+			\draw[red,<->] (-0.5,-1) -- (-0.5,4);
+			\draw (2.5,4) -- (2.5,-1);
+			\draw[dashed] (-0.5,4) -- (2.5,4);
+			\draw[ 
+			decoration={markings,
+				mark= at position 0.25 with {\arrow{|}},
+				mark= at position 0.5 with {\arrow{|}},
+				mark= at position 0.75 with {\arrow{|}},
+				mark= at position 1 with {\arrow{|}},
+				mark= at position 1.25 with {\arrow{|}},
+			},
+			postaction={decorate}
+			]
+			(2.5,4) node[anchor=west] {} -- (2.5,0);
+			
+			\draw[dashed] (2.5,0) -- (13,0);
+			\draw[dashed] (2.5,4) -- (10,0);
+			\draw[dashed] (2.5,4) -- (12,0);
+			\draw (10,0) -- (10,-1);
+			\draw (12,0) -- (12,-1);
+			\draw (-1,-1) -- (13,-1);
+			\draw[<->, red] (12.5,0) -- (12.5,-1);
+			\node at (13,-0.5) {$1,2\ m$};
+			
+			\node at (10.1,0.3) {$C$};\node at (10.1,-1.25) {$A$};
+			\node at (12,0.3) {$D$};\node at (12.1,-1.25) {$B$};
+			\node at (8.8,0.2) {$\alpha$};
+			\node at (10.9,0.2) {$\beta$};
+			\draw[<->,red] (10,-1.5) -- (12,-1.5);
+			\node at (11,-1.8) {$30\ m$};
+			\node at (-1,1.5) {$h$};\node at (1,4.2) {$M$};
+			\draw[fill=white] (10,-1) circle(.1cm);
+			\draw[fill=white] (12,-1) circle(.1cm);
+			\draw[fill=white] (2.5,4) circle(.05cm);
+			\draw[fill=white] (2.5,-1) circle(.05cm);
+			\tkzDefPoints{2.5/4/a, 2.5/-1/b, 10/0/c, 12/0/d, 2.5/0/e}
+			\tkzMarkAngles[size=0.7cm, fill=green](a,c,e a,d,e)
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Gọi điểm $N$, $H$, $K$ như hình vẽ.
+		\begin{center}
+			\begin{tikzpicture}[scale=0.9, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate (A) at (7,0);\coordinate (B) at (9,0);
+				\coordinate (C) at (7,1); \coordinate (D) at (9,1);
+				\coordinate (M) at (1,6);\coordinate (N) at (2,6);\coordinate (H) at (2,1);
+				\coordinate (K) at (2,0);
+				\draw (0,0)--(0,6)--(2,6)--(2,0) (A)--(C) (B)--(D);
+				\draw (0,0)--(10,0);
+				\draw (8,0) node[below]{$30$ m};\draw (0,3) node[left]{$h$};\draw (9,0.5) node[right]{$1{,}2$ m};
+				\draw[dashed] (C)--(N)--(D)--(H);
+				\foreach \x/\g in {A/-90,B/-90,C/90,D/90,M/90,N/90,H/180,K/-90} \fill[black](\x) circle (1pt) ($(\x)+(\g:3mm)$) node{$\x$};
+				\draw	pic[draw,"$\alpha$",angle eccentricity=0.7]{angle = N--C--H};
+				\draw	pic[draw,"$\beta$",angle eccentricity=1.3]{angle = N--D--H};
+			\end{tikzpicture}
+		\end{center}
+		Xét tam giác vuông $NCH$ vuông tại $H\Rightarrow \tan\alpha=\dfrac{NH}{CH}\Rightarrow CH=\dfrac{NH}{\tan 65^\circ}=\dfrac{h-1{,}2}{\tan65^\circ}$.\\
+		Xét tam giác vuông $NDH$ vuông tại $H\Rightarrow \tan\beta=\dfrac{NH}{DH}\Rightarrow DH=\dfrac{NH}{\tan 50^\circ}=\dfrac{h-1{,}2}{\tan 50^\circ}$.\\
+		Vì $DH=CH+CD$ nên 
+		$$\dfrac{h-1{,}2}{\tan 50^\circ}=\dfrac{h-1{,}2}{\tan65^\circ}+30\Leftrightarrow h\left(\dfrac{1}{\tan50^\circ}-\dfrac{1}{\tan65^\circ}\right)=\dfrac{1{,}2}{\tan50^\circ}-\dfrac{1{,}2}{\tan65^\circ}+30\Leftrightarrow h\approx 81{,}7.$$
+		
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Trần Văn Hùng]%[2D4H3-1]
+	Tính diện tích hình phẳng giới hạn bởi đồ thị của hai hàm số $y=\sqrt{2x}$ và $y=\dfrac{x^2}{2}$ (kết quả làm tròn đến hàng phần chục).
+	\shortans{1,3}
+	\loigiai{
+		Xét phương trình hoành độ giao điểm 
+		$$\sqrt{2x}=\dfrac{x^2}{2}\Leftrightarrow 2x=\dfrac{x^4}{4}\Leftrightarrow x^4-8x=0\Leftrightarrow x(x^3-8)=0\Leftrightarrow \hoac{&x=2\\&x=0.}$$
+		Diện tích hình phẳng giới hạn bởi đồ thị của hai hàm số $y=\sqrt{2x}$ và $y=\dfrac{x^2}{2}$ là
+		\begin{eqnarray*}
+			S&=&\displaystyle\int\limits_0^2 \left|\sqrt{2x}-\dfrac{x^2}{2}\right|\mathrm{\,d}x\\
+			&=&\displaystyle\int\limits_0^2 \left(\sqrt{2x}-\dfrac{x^2}{2}\right)\mathrm{\,d}x\\
+			&=&\left(\sqrt{2}\cdot\dfrac{x^{\tfrac{3}{2}}}{\tfrac{3}{2}}-\dfrac{x^3}{6}\right)\Bigg|_0^2\\
+			&=&\dfrac{2\sqrt{2}}{3}\cdot 2^{\tfrac{3}{2}}-\dfrac{2^3}{6}\\
+			&=&\dfrac{4}{3}\approx 1{,}3.
+		\end{eqnarray*}
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Trần Văn Hùng]%[1H8V5-3]
+	\immini[thm]{
+		Cho tứ diện $ABCD$ có cạnh $AB$ vuông góc với mặt phẳng $(BCD)$ và tam giác $BCD$ vuông tại $C$. Biết rằng $AB=BC=2a$. Khoảng cách từ điểm $B$ tới mặt phẳng $(ACD)$ bằng bao nhiêu?
+		\choice
+		{\True $a\sqrt{2}$}
+		{$a\sqrt{3}$}
+		{$a$}
+		{$\dfrac{3a}{2}$}
+	}
+	{
+		\begin{tikzpicture}[scale=0.6, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\coordinate (B) at (0,0);\coordinate (C) at (1.5,-2); \coordinate (D) at (6,0);
+			\coordinate (A) at ($(B)+(0,4)$);
+			\draw (A)--(B)--(C)--(D)--(A)--(C);
+			\draw[dashed] (B)--(D);
+			\foreach \x/\g in {A/90,B/180,C/-90,D/0} \fill[black](\x) circle (1pt) ($(\x)+(\g:3mm)$) node{$\x$};
+			\pic[draw,thin,angle radius=2mm] {right angle = A--B--C};
+			\pic[draw,thin,angle radius=2mm] {right angle = B--C--D};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\immini{
+			Kẻ $BH\perp AC$ tại $H$.\\
+			Ta có $CD\perp BC$ và $CD\perp AB$ (do $AB\perp (BCD)$)\\
+			$\Rightarrow CD\perp (ABC)\Rightarrow CD\perp BH$ hay $BH\perp CD$.\\
+			Mặt khác $BH\perp AC\Rightarrow BH\perp (ACD)$.\\
+			Suy ra khoảng cách từ điểm $B$ tới mặt phẳng $(ACD)$ là $BH.$\\
+			Vì tam giác $ABC$ vuông cân tại $B$ nên $H$ là trung điểm của $AC$.\\
+			Ta có $AC^2=AB^2+BC^2=4a^2+4a^2=8a^2\Rightarrow AC=2a\sqrt{2}$\\
+			$\Rightarrow BH=\dfrac{1}{2}AC=a\sqrt{2}$.\\
+			Vậy khoảng cách từ điểm $B$ tới mặt phẳng $(ACD)$ bằng $a\sqrt{2}$.
+		}
+		{
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate (B) at (0,0);\coordinate (C) at (1.5,-2); \coordinate (D) at (6,0);
+				\coordinate (A) at ($(B)+(0,4)$);\coordinate (H) at ($(A)!1/2!(C)$); 
+				\draw (A)--(B)--(C)--(D)--(A)--(C) (H)--(B);
+				\draw[dashed] (B)--(D);
+				\foreach \x/\g in {A/90,B/180,C/-90,D/0,H/30} \fill[black](\x) circle (1pt) ($(\x)+(\g:3mm)$) node{$\x$};
+				\pic[draw,thin,angle radius=2mm] {right angle = A--B--C};
+				\pic[draw,thin,angle radius=2mm] {right angle = B--C--D};
+				\pic[draw,thin,angle radius=2mm] {right angle = B--H--C};
+			\end{tikzpicture}
+		}
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Trần Văn Hùng]%[1H8V7-9]
+	\immini[thm]{
+		Một chiếc lều cắm trại được thiết kế có dạng hình chóp tứ giác đều với thể tích là $6$ m$^3$. Bốn mặt bên của lều được may bằng vải bạt (hình minh họa). Để diện tích vải bạt cần dùng là nhỏ nhất, thì độ dài cạnh đáy gần nhất với giá trị nào sau đây?
+		\choice
+		{$2{,}52$ m}
+		{\True $2{,}94$ m}
+		{$3{,}12$ m}
+		{$3{,}26$ m}
+	}
+	{
+		\begin{tikzpicture}[scale=0.6, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (2,-2);
+			\coordinate (D) at (5,0);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (O) at ($(A)!0.5!(C)$);
+			\coordinate (S) at ($(O)+(0,5)$);
+			\coordinate (M) at ($(A)!1/3!(B)$);
+			\coordinate (E) at ($(A)!2/3!(B)$);
+			\coordinate (N) at ($(M)+(1,1)$);
+			\draw(S)--(B) (A)--(S)--(C) (B)--(C) (A)--(M)--(N)--(E)--(B);
+			\draw[dashed](A)--(D)--(C) (S)--(D);
+			% Biểu diễn phần vải mở
+			\draw (E) to[out=40,in=190] (2.2,-0.9) to[out=120,in=200] (2.2,-0.9) to[out=180,in=0] (N);
+			%	\foreach \i/\g in {S/90,A/180,B/-90,C/-90,D/0,M/0,N/0,E/0}{\draw[fill=black](\i) circle (1.5pt) ($(\i)+(\g:3mm)$) node[scale=1]{$\i$};}
+		\end{tikzpicture}
+	}
+	
+	\loigiai{
+		\immini{
+			Gọi $S.ABCD$ là hình chóp đều thỏa mãn bài.\\
+			Gọi $O$ là tâm của $ABCD$, $M$ là trung điểm $AB$ và $x$ (m) là độ dài cạnh đáy.\\
+			Vì $S.ABCD$ là hình chóp đều nên $SO\perp (ABCD)$.\\
+			Thể tích khối chóp là 
+			$$V=\dfrac{1}{3}\cdot x^2\cdot SO\Leftrightarrow 6=\dfrac{1}{3}\cdot x^2\cdot SO\Leftrightarrow SO=\dfrac{18}{x^2}.$$
+			Xét tam giác $SOM$ vuông tại $O$\\
+			$\Rightarrow SM^2=SO^2+OM^2=\dfrac{324}{x^4}+\dfrac{x^2}{4}\Rightarrow SM=\sqrt{\dfrac{324}{x^4}+\dfrac{x^2}{4}}$.
+		}
+		{
+			\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (2,-2);
+				\coordinate (D) at (5,0);
+				\coordinate (C) at ($(B)+(D)-(A)$);
+				\coordinate (O) at ($(A)!0.5!(C)$);	\coordinate (M) at ($(A)!0.5!(B)$);
+				\coordinate (S) at ($(O)+(0,5)$);
+				\draw(S)--(B)--(A)--(S)--(C) (B)--(C) (S)--(M);
+				\draw[dashed](A)--(D)--(C) (O)--(S)--(D)--(B) (A)--(C) (O)--(M);
+				\foreach \i/\g in {S/90,A/180,B/-90,C/-90,D/0,O/-90,M/-120}{\draw[fill=black](\i) circle (1.5pt) ($(\i)+(\g:3mm)$) node[scale=1]{$\i$};}
+				\pic[draw,thin,angle radius=2mm] {right angle = S--O--M};
+				\pic[draw,thin,angle radius=2mm] {right angle = S--M--A};
+			\end{tikzpicture}
+		}
+		\noindent
+		Diện tích vải bạt cần dùng là 
+		$$S=4\cdot S_{\triangle SAB}=4\cdot\dfrac{1}{2}\cdot AB\cdot SM=2x\cdot \sqrt{\dfrac{324}{x^4}+\dfrac{x^2}{4}}=\sqrt{\dfrac{1\,296}{x^2}+x^4}.$$
+		Theo bất đẳng thức AM-GM ta có $$\dfrac{1\,296}{x^2}+x^4=\dfrac{648}{x^2}+\dfrac{648}{x^2}+x^4\ge 3\sqrt[3]{\dfrac{648}{x^2}\cdot \dfrac{648}{x^2}\cdot x^4}=3\sqrt[3]{419\,904}.$$
+		Dấu bằng xảy ra khi $\dfrac{648}{x^2}=x^4\Leftrightarrow x^6=648\Rightarrow x\approx 2{,}94$.\\
+		Vậy để diện tích vải bạt cần dùng là nhỏ nhất thì độ dài cạnh đáy gần nhất với $2{,}94$.
+	}
+\end{ex}
+%%%%
+\begin{ex}%[HSA-Đợt 2, Nguyễn Chiến]%[1H8V5-5]
+	\immini[thm]{
+		Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật tâm $O$, $AB=a$, $BC=a \sqrt{3}$, chân đường cao hình chóp là điểm $H$ thuộc cạnh $AD$ sao cho $DH=2AH$, góc giữa $SD$ và mặt phẳng đáy bằng $60^\circ$. Khoảng cách giữa hai đường thẳng $SB$ và $AC$ bằng bao nhiêu?
+		\choice
+		{\True $\dfrac{3 a}{4}$}
+		{$\dfrac{a}{2}$}
+		{$\dfrac{3 a}{2}$}
+		{$\dfrac{a}{4}$}
+	}{
+		\begin{tikzpicture}[scale=0.4, line join=round, line cap=round, >=stealth]
+			\coordinate [label= above right: $B$](B) at (0,0) ;
+			\coordinate [label= below: $A$](A) at (-2,-3) ;
+			\coordinate [label= right: $C$](C) at (9,0) ;
+			\coordinate [label= below: $D$](D) at ($(A)+(C)-(B)$) ;
+			\coordinate [label= below: $H$](H) at ($(D)!2/3!(A)$) ;
+			\coordinate [label= above: $S$](S) at ($(H)+(0,8)$) ;
+			\draw (S)--(A)--(D)--(C)--(S)--(D) (S)--(H);
+			\draw[dashed] (S)--(B)--(A)--(C)--(B)--(D);
+			\draw pic[draw,angle radius=5]{right angle=S--H--D};
+			\foreach \i in {A,B,C,D,S,H} \draw[fill=black] (\i) circle(1.1pt)  ;
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.7, line join=round, line cap=round, >=stealth]
+				\coordinate [label= above right: $B$](B) at (0,0) ;
+				\coordinate [label= below: $A$](A) at (-2,-3) ;
+				\coordinate [label= right: $C$](C) at (9,0) ;
+				\coordinate [label= below: $D$](D) at ($(A)+(C)-(B)$) ;
+				\coordinate [label= below: $H$](H) at ($(D)!2/3!(A)$) ;
+				\coordinate [label= above: $S$](S) at ($(H)+(0,8)$) ;
+				\coordinate [label= above left: $I$](I) at ($(A)!1/4!(C)$) ;
+				\coordinate [label= below left: $E$](E) at ($(S)!1/3!(B)$) ;
+				\coordinate [label= below left: $K$](K) at ($(B)!3/4!(E)$) ;
+				\draw (S)--(A)--(D)--(C)--(S)--(D) (S)--(H) ;
+				\draw[dashed] (S)--(B)--(A)--(C)--(B)--(D)   (B)--(H) (H)--(E) (I)--(K);
+				\draw pic[draw,angle radius=5]{right angle=S--H--D};
+				\draw pic[draw,angle radius=5]{right angle=A--I--H};
+				\foreach \i in {A,B,C,D,S,H,I,E,K} \draw[fill=black] (\i) circle(1.2pt)  ;
+			\end{tikzpicture}
+		\end{center}
+		Gọi $I$ là giao điểm của $BH$ với $AC$.\\
+		Xét $\triangle ABH$ vuông tại $A$ có $\tan \widehat{AHB}=\dfrac{AB}{AH}=\dfrac{a}{\dfrac{a\sqrt{3}}{3}}=\sqrt{3} \Rightarrow \widehat{AHB}=60^\circ$.\\
+		Xét $\triangle ADC$ vuông tại $D$ có $\tan \widehat{DAC}=\dfrac{CD}{AD}=\dfrac{a}{a\sqrt{3}}=\dfrac{1}{\sqrt{3}} \Rightarrow \widehat{DAC}=30^\circ$.\\
+		$\triangle AIH$ có $\widehat{AHB}+\widehat{DAC}=90^\circ$ nên $\widehat{AIH}=90^\circ \Rightarrow AC \perp BH$.\\
+		Ta có $\heva{&AC \perp BH\\&AC \perp SH} \Rightarrow AC \perp (SBH)$.\\
+		Trong $\triangle SBH$, kẻ $IK \perp SB$, ta có $IK$ là đoạn vuông góc chung của $SB$ và $AC$, do đó $d(SB,AC)=IK$.\\
+		Ta có $\left(SD, (ABCD)\right)=\widehat{SDH}=60^\circ$.\\
+		$\triangle SHD$ vuông tại $H$ nên 
+		$SH=DH \cdot \tan 60^\circ=\dfrac{2a \sqrt{3}}{3} \cdot \sqrt{3}=2a$.\\
+		$\triangle BAH$ vuông tại $A$ nên $BH=\sqrt{AB^2+AH^2}=\sqrt{a^2+\left(\dfrac{a \sqrt{3}}{3}\right)^2}=\dfrac{2a \sqrt{3}}{3}$.\\
+		Trong $\triangle SBH$ kẻ $HE \perp SB$, ta có
+		$\dfrac{1}{HE^2}=\dfrac{1}{HB^2}+\dfrac{1}{HS^2}=\dfrac{1}{\left(\dfrac{2a \sqrt{3}}{3}\right)^2}+\dfrac{1}{(2a)^2}=\dfrac{1}{a^2}$.\\
+		Suy ra $HE=a$.\\
+		$\triangle ABH$ vuông tại $A$, đường cao $AI$ nên $\dfrac{BI}{BH}=\dfrac{BI \cdot BH}{BH^2}=\dfrac{BA^2}{BH^2}=\dfrac{a^2}{\left(\dfrac{2a \sqrt{3}}{3}\right)^2}=\dfrac{3}{4}$.\\
+		$\triangle BIK \backsim \triangle BIE$ nên
+		$\dfrac{IK}{HE}=\dfrac{BI}{BH}=\dfrac{3}{4} \Rightarrow IK=\dfrac{3}{4} HE=\dfrac{3a}{4}$.\\
+		Vậy $d(SB,AC)=IK=\dfrac{3a}{4}$.
+	}
+\end{ex}
+
+\begin{ex}%[HSA-Đợt 2, Nguyễn Chiến]%[2D4H2-3]
+	Cho $\displaystyle\int\limits_{\tfrac{\pi}{6}}^{\tfrac{\pi}{4}}\left(2 \tan x+\cot x\right)^2 \mathrm{\,d}x=a+b \sqrt{3}+c \pi \, \left(*\right)$. Biết rằng, tồn tại duy nhất bộ ba số hữu tỉ $a$, $b$, $c$ thỏa mãn $\left(*\right)$. Tổng $a+b+c$ có giá trị bằng bao nhiêu (nhập đáp án vào ô trống)?
+	\shortans{2,58}
+	\loigiai{
+		Ta có
+		{\allowdisplaybreaks 
+			\begin{eqnarray*}
+				\displaystyle\int\limits_{\tfrac{\pi}{6}}^{\tfrac{\pi}{4}}\left(2 \tan x+\cot x\right)^2 \mathrm{\,d}x&=&\displaystyle\int\limits_{\tfrac{\pi}{6}}^{\tfrac{\pi}{4}}\left(4 \tan^2x+4\tan x \cdot \cot x +\cot^2x\right) \mathrm{\,d}x=\displaystyle\int\limits_{\tfrac{\pi}{6}}^{\tfrac{\pi}{4}}\left(\dfrac{4}{\cos^2 x} +\dfrac{1}{\sin^2 x}-1\right) \mathrm{\,d}x\\
+				&=& \left(4\tan x-\cot x-x\right)\Bigg|_{\tfrac{\pi}{6}}^{\tfrac{\pi}{4}}
+				= 3+\dfrac{-1}{3} \cdot \sqrt{3}+\dfrac{-1}{12} \cdot \pi
+		\end{eqnarray*}  }
+		Vậy $a=3$, $b=\dfrac{-1}{3}$, $c=\dfrac{-1}{12}$. Do đó $a+b+c=\dfrac{31}{12} \approx 2{,}58$. 
+	}
+\end{ex}
+
+
+\begin{ex}%[HSA-Đợt 2, Nguyễn Chiến]%[1H4H3-3]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $P$ là trung điểm của $OD$, điểm $I$ thuộc cạnh $SD$ sao cho đường thẳng $PI$ song song mặt phẳng $\left(SBC\right)$. Tính tỉ số $\dfrac{SI}{ID}$.
+	\choice
+	{$\dfrac{5}{2}$}
+	{$\dfrac{7}{2}$}
+	{\True $3$}
+	{$4$}
+	\loigiai{
+		\immini{
+			Ta có $\heva{&(SBD) \cap (SBC)=SB\\&IP \subset (SBD)\\&IP \parallel (SBC)} \Rightarrow IP \parallel SB$.\\
+			Ta có $\dfrac{SI}{ID}=\dfrac{BP}{PD}=3$.
+		}{
+			\begin{tikzpicture}[scale=0.6, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate [label= above left: $A$](A) at (0,0) ;
+				\coordinate [label= below: $B$](B) at (-3,-2) ;
+				\coordinate [label= right: $D$](D) at (7,0) ;
+				\coordinate [label= below: $C$](C) at ($(B)+(D)-(A)$) ;
+				\coordinate [label= above: $S$](S) at ($(A)+(0,4)$) ;
+				\coordinate [label= below: $O$](O) at ($(A)!0.5!(C)$) ;
+				\coordinate [label= below: $P$](P) at ($(O)!0.5!(D)$) ;
+				\coordinate [label= above right: $I$](I) at ($(S)!0.75!(D)$) ;
+				\draw (S)--(B)--(C)--(D)--(S)--(C) (S)--(B) (S)--(C) ;
+				\draw[dashed] (S)--(A)--(B)--(D)--(A)--(C)  (I)--(P);
+				\foreach \i in {A,B,C,D,S,O,P,I} \draw[fill=black] (\i) circle(1.1pt)  ;
+			\end{tikzpicture}
+		}
+	}
+\end{ex}
+
+\begin{ex}%[HSA-Đợt 2, Nguyễn Chiến]%[0H9H4-2]
+	Trong mặt phẳng tọa độ $Oxy$, đường tròn $\left(C\right)$ đi qua hai điểm $A\left(1; 2\right)$, $B\left(4; 1\right)$ và có tâm thuộc đường thẳng $d \colon 2 x-y-5=0$. Tính bán kính đường tròn $\left(C\right)$ (nhập đáp án vào ô trống).
+	\shortans{5}
+	\loigiai{
+		Vì tâm $I$ của đường tròn thuộc đường thẳng $d \colon 2 x-y-5=0$ nên $I(a;2a-5)$.\\
+		Vì đường tròn $\left(C\right)$ đi qua hai điểm $A\left(1; 2\right)$, $B\left(4; 1\right)$ nên $AI=BI$\\
+		{\allowdisplaybreaks 
+			\begin{eqnarray*}
+				&\Leftrightarrow& \sqrt{(a-1)^2+(2a-5-2)^2}=\sqrt{(a-4)^2+(2a-5-1)^2}\\
+				& \Leftrightarrow& a^2-2a+1+4a^2-28a+49=a^2-8a+16+4a^2-24a+36\\
+				&\Leftrightarrow&2a=2 \Leftrightarrow a=1.
+		\end{eqnarray*}  }
+		Suy ra $I(1;-3)$, $R=IA=\sqrt{(1-1)^2+(2+3)^2}=5$.
+	}
+\end{ex}
+\begin{ex}%[HSA-Đợt 2, Nguyễn Chiến]%[2H2H2-4]
+	Trong không gian $Oxyz$, cho điểm $A\left(0 ;-1 ;-1\right)$, $B\left(-1;2;4\right)$. Điểm $M$ thuộc tia $Ox$ và $MA$ vuông góc với $MB$. Tìm hoành độ điểm $M$ (nhập đáp án vào ô trống).
+	\shortans{2}
+	\loigiai{
+		Vì $M$ thuộc tia $Ox$ nên $M(a;0;0)$, $a>0$.\\
+		Ta có $\overrightarrow{MA}=(-a;-1;-1)$, $\overrightarrow{MB}=(-1-a;2;4)$.\\
+		$MA$ vuông góc với $MB$ khi và chỉ khi $\overrightarrow{MA} \cdot \overrightarrow{MB}=0$\\
+		$ \Leftrightarrow -a(-1-a)-1\cdot 2-1 \cdot 4=0 \Leftrightarrow a^2+a-6=0 \Leftrightarrow \hoac{&a=-3 &\text{(loại)}\\&a=2&\text{(thỏa mãn)}.}$\\
+		Vậy $M(2;0;0)$.
+	}
+\end{ex}
+%%%%
+\begin{ex}%[HSA-Đợt 2, Trần Tuấn Việt]%[2H5G1-3]
+	Trong không gian $Oxyz$, cho điểm $A(2; 5; 3)$ và đường thẳng $d \colon \dfrac{x - 1}{2} = \dfrac{y}{1} = \dfrac{z - 2}{2}$. Gọi $(P)$ là mặt phẳng chứa đường thẳng $d$ sao cho khoảng cách từ điểm $A$ đến mặt phẳng $(P)$ là lớn nhất. Phương trình mặt phẳng $(P)$ có dạng $ax + by + cz + 3 = 0$ với $a, b, c$ là các số thực. Tổng $a + b + c$ là
+	\choice
+	{$-2$}
+	{$-4$}
+	{\True $2$}
+	{$4$}
+	\loigiai{ 
+		Gọi $H$ là hình chiếu của điểm $A$ trên $d$ và  $K$ là hình chiếu của điểm $A$ trên $(P)$.\\
+		Vì $H \in d$ nên ta giả sử $H(1 + 2t; t; 2 + 2t)$.\\
+		Ta có $\overrightarrow{AH} = (2t - 1; t - 5; 2t - 1)$ và $\overrightarrow{n}_P = (a; b; c)$.\\
+		Vì $AK \perp (P)$ nên $AK \perp HK$, do đó $\triangle AKH$ vuông tại $K$. Từ đây suy ra $AK \leq AH$.\\
+		Hơn nữa, vì $AH$ cố định nên khoảng cách từ điểm $A$ đến mặt phẳng $(P)$ là độ dài của đoạn $AK$ đạt GTLN bằng độ dài của $AH$ khi $K$ trùng với $H$. \\
+		Từ giả thiết ta có $\overrightarrow{AH} \perp \overrightarrow{u}_d$ nên 
+		\begin{eqnarray*}
+			\overrightarrow{AH} \cdot \overrightarrow{u}_d = 0 & \Leftrightarrow & 2(2t - 1) + 1(t - 5) + 2(2t - 1) = 0 \\
+			& \Leftrightarrow & t = 1.
+		\end{eqnarray*}
+		Từ đây suy ra $\overrightarrow{AH} = (1; -4; 1)$.\\
+		Khi $K$ trùng $H$ thì $AH \perp (P)$, do đó, mặt phẳng $(P)$ có một véc-tơ pháp tuyến là $\overrightarrow{AH}$ và đi qua điểm $(1; 0; 2) \in d$ nên có phương trình là
+		$$1(x - 1) - 4(y - 0) + 1(z - 2) = 0 \Leftrightarrow x - 4y + z - 3 = 0 \Leftrightarrow -x + 4y - z + 3 = 0.$$ 
+		Đối chiếu với giả thiết ta suy ra $(a; b; c) = (-1; 4; -1)$, do đó $a + b + c = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[HSA-Đợt 2, Trần Tuấn Việt]%[2H5K1-3]
+	Trong không gian $Oxyz$, cho đường thẳng $d\colon \heva{& x = 2-t \\& y = 1 + 2t \\& z = 3t}$ và các điểm $A(-1; 2; 3)$, $B(0; 1; 2)$. Mặt phẳng $(P)$ chứa đường thẳng $d$ và song song với $AB$ có phương trình là
+	\choice{$x + 2y - z = 0$}
+	{$x - y + z - 1 = 0$}
+	{$x + y - z - 3 = 0$}
+	{\True $x + 2y - z - 4 = 0$}
+	\loigiai{Ta có $\overrightarrow{u}_d = (-1; 2; 3)$ và $\overrightarrow{AB} = (1; -1; -1)$.\\
+		Theo giả thiết, mặt phẳng $(P)$ chứa đường thẳng $d$ và song song với $AB$ nên $\heva{& \overrightarrow{n}_P \perp \overrightarrow{u}_d \\& \overrightarrow{n}_P \perp \overrightarrow{AB} }$. \\
+		Do đó, một véc-tơ pháp tuyến của $(P)$ được xác định bởi:
+		$$\overrightarrow{n}_P = \left[ \overrightarrow{u}_d; \overrightarrow{n}_P \right] = \left( 2 \cdot (-1) - 3 \cdot (-1); 3 \cdot 1 - (-1) \cdot (-1); (-1) \cdot (-1) - 2 \cdot 1 \right) = (1; 2; -1).$$
+		Mặt phẳng $(P)$ chứa đường thẳng $d$ nên điểm $M(2; 1; 0)$ trên $d$ cũng thuộc mặt phẳng $(P)$.\\
+		Mặt phẳng $(P)$ đi qua điểm $M(2; 1; 0)$ và có một véc-tơ pháp tuyến $\overrightarrow{n}_P = (1; 2; -1)$ nên có phương trình là
+		$$1 (x - 2) + 2(y - 1) - z = 0 \Leftrightarrow x + 2y - z - 4 = 0.$$ 
+	}
+\end{ex}
+
+\begin{ex}%[HSA-Đợt 2, Trần Tuấn Việt]%[2D4K3-5]
+	Hình elip được ứng dụng nhiều trong thực tiễn, đặc biệt là kiến trúc, xây dựng,  thiết bị nội thất,... Một bồn rửa (lavabo) bằng sứ có hình dạng là một nửa khối tròn  xoay khi elip quay quanh một trục (hình minh họa). Thông số kĩ thuật mặt trên  của bồn rửa: dài $\times$ rộng là $660  \times 380$ mm, giả thiết bồn rửa có độ dày đồng đều $\delta$  là  $20$ mm.
+	\begin{center}
+		\begin{tikzpicture}[scale=.4]
+			% Vẽ elip với bán trục ngang a = 3 và bán trục đứng b = 2
+			\draw[thick] (-6,0) ellipse (6cm and 4cm);
+			\draw[thick] (-6,0) ellipse (5cm and 3cm);
+			\draw[thick, red] (-13,0)--(-6,0)node[above]{\text{trục xoay}}--(1,0);
+			
+			\draw[<->](-6,4)--(-6,3)node[midway, left]{$\delta$};
+			\draw[<->](-12,0)--(-11,0)node[midway, above]{$\delta$};
+			
+			\draw[dashed](-12,0)--(-12,-5.5);
+			\draw[dashed](0,0)--(0,-5.5);
+			\draw[dashed](-6,-4)--(2,-4);
+			\draw[dashed](-6,4)--(2,4);
+			
+			\draw[<->](-12,-5)--(-6,-5)node[below]{$660$ mm}--(0,-5);	
+			\draw[<->](2,4)--(2,-4)node[midway, right]{$380$ mm};	
+		\end{tikzpicture}
+		\begin{tikzpicture}[line join = round, line cap=round,>=stealth,font=\footnotesize,scale=.8]
+			\draw[fill=black!20] (0.7,3.5)--(0.64,5.45) arc (-180:-360:0.23cm and 0.1cm) coordinate (T)
+			--($(T)+(0.02,-1.8)$)--cycle
+			;
+			\draw (T)arc (0:-180:0.23cm and 0.1cm)
+			($(T)+(0,-0.3)$) arc (0:-180:0.23cm and 0.1cm)
+			($(T)+(0,-0.4)$) arc (0:-180:0.23cm and 0.1cm)
+			;
+			\draw[line width=3pt] (1,5.3) --++(0.5,-0.25); 
+			\draw[line width=7pt] (1,4.7) --++(0.8,-0.4); 
+			
+			\draw[fill=black!50] (1.2,1) .. controls +(-90:1.3) and +(-80:1) .. (4.7,1.3) --cycle;
+			\draw[fill=black!30] (5.9,3.2) coordinate (B)
+			.. controls +(-90:3) and +(-80:2.5) .. (0.1,2.3)coordinate (A)--cycle;
+			\draw[black,opacity=1,fill=black!5] 
+			(0.1,2.3) .. controls +(110:2) and +(120:2) .. (5.9,3.2) 
+			.. controls +(-90:2) and +(-50:2) .. (0.1,2.3)
+			;
+			
+			\draw ($(A)!-0.2!(B)$)--($(A)!1.2!(B)$)node[pos=0.5,above,rotate=10]{trục xoay};
+		\end{tikzpicture}
+	\end{center}
+	Thể tích chứa nước của bồn rửa \textbf{gần nhất} với giá trị nào sau đây?
+	\choice
+	{$18{,}66$ dm$^3$}
+	{\True $18{,}76$ dm$^3$}
+	{$18{,}86$ dm$^3$}
+	{$18{,}96$ dm$^3$}
+	\loigiai{ 
+		Đặt hình vẽ trên vào hệ trục tọa độ $Oxy$ như sau.
+		\begin{center}
+			\begin{tikzpicture}[scale=.4, >=stealth]
+				% Vẽ trục Ox
+				\draw[->] (-8,0) -- (8,0) node[above] {$x$};
+				% Vẽ trục Oy
+				\draw[->] (0,-6) -- (0,6) node[right] {$y$};
+				% Vẽ elip với bán trục ngang a = 3 và bán trục đứng b = 2
+				\draw[thick] (0,0) ellipse (6cm and 4cm);
+				\draw[thick] (0,0) ellipse (5cm and 3cm);
+				\draw[thick, red] (-7,0)--(-0,0)node[above]{\text{trục xoay}}--(7,0);
+				
+				\draw[<->](0,4)--(0,3)node[midway, left]{$\delta$};
+				\draw[<->](-6,0)--(-5,0)node[midway, above]{$\delta$};
+				
+				\draw[dashed](-6,0)--(-6,-5.5);
+				\draw[dashed](6,0)--(6,-5.5);
+				\draw[dashed](0,-4)--(9.5,-4);
+				\draw[dashed](0,4)--(9.5,4);
+				
+				\draw[<->](-6,-5)--(0,-5)node[below]{$660$ mm}--(6,-5);	
+				\draw[<->](9,4)--(9,-4)node[midway, right]{$380$ mm};	
+			\end{tikzpicture}
+		\end{center}
+		Khi đó, Elip bên trong có trục lớn bằng $620$ mm và trục bé bằng $340$ mm nên có phương trình
+		$$\dfrac{x^2}{310^2} + \dfrac{y^2}{170^2} = 1 \Leftrightarrow y^2 = 170^2 \cdot \left( 1 - \dfrac{x^2}{310^2} \right). $$
+		Thể tích bồn chứa nước là
+		$$V = \dfrac{1}{2} \cdot \pi \cdot \int\limits_{-310}^{310} \left( 170^2 \cdot \left( 1 - \dfrac{x^2}{310^2} \right) \right) \mathrm{\, d}x = 18763685 \text{ mm}^3 \approx 18,76 \, \text{ dm}^3. $$
+	}
+\end{ex}
+
+\begin{ex}%[HSA-Đợt 2, Trần Tuấn Việt]%[2H5K2-2]
+	Trong không gian $Oxyz$, cho điểm $A(1; 2; 3)$ và hai đường thẳng $d_1 \colon \dfrac{x}{1} = \dfrac{y}{1} = \dfrac{z}{2}$; $d_2 \colon \dfrac{x - 2}{3} = \dfrac{y}{2} = \dfrac{z}{1}$. Đường thẳng $\Delta$ đi qua điểm $A$, vuông góc với $d_1$ và cắt $d_2$. Biết $\Delta$ có một véc-tơ chỉ phương là $\overrightarrow{u} = (a; b; -1)$. Tổng $a^3 + b^3$ bằng
+	\choice
+	{$-8$}
+	{$-7$}
+	{$7$}
+	{\True $8$}
+	\loigiai{ 
+		Phương trình tham số của đường thẳng $d_2$ có dạng: $\heva{& x = 2 + 3t \\& y = 2t \\& z = t}$.\\
+		Gọi $M$ là giao điểm của $\Delta$ với $d_2$.\\
+		Vì $M \in d_2$ nên tọa độ của điểm $M$ có dạng $(2 + 3t; 2t; t)$. \\
+		Đường thẳng $\Delta$ đi qua điểm $A$ và điểm $M$ nên có một véc-tơ chỉ phương là $\overrightarrow{AM}$.\\
+		Theo giả thiết, vì $\Delta$ vuông góc với $d_1$ nên ta có:
+		\begin{eqnarray*}
+			\overrightarrow{AM} \cdot \overrightarrow{u}_{d_1} = 0 & \Leftrightarrow & (3t + 1; 2t - 2; t - 3) \cdot (1; 1; 2) = 0 \\
+			& \Leftrightarrow & 3t + 1 + 2t - 2 + 2t - 6 = 0 \\
+			& \Leftrightarrow & t = 1.
+		\end{eqnarray*}
+		Từ đây suy ra $\overrightarrow{AM} = (4; 0; -2) = 2(2; 0; -1)$.\\
+		Vậy đường thẳng $\Delta$ có một véc-tơ chỉ phương là $(2; 0; -1)$.\\ Đối chiếu với giả thiết ta suy ra $a = 2$, $b = 0$ và $a^3 + b^3 = 8$. 
+	}
+\end{ex}
+
+\begin{ex}%[HSA-Đợt 2, Trần Tuấn Việt]%[2H5K2-2]
+	Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(2; -2; 1)$ và trọng tâm $G$, gọi $M$ là trung điểm của cạnh $BC$. Biết điểm $G$ thuộc đường thẳng $d\colon \dfrac{x - 2}{1} = \dfrac{y + 2}{2} = \dfrac{z + 1}{2}$ và điểm $M$ thuộc mặt phẳng $(P)\colon x + 2y - 3z - 1 = 0$. Đường thẳng $AM$ có một véc-tơ chỉ phương là
+	\choice
+	{$(1; 2; 1)$}
+	{$(2; 1; 1)$}
+	{\True $(1; -2; 1)$}
+	{$(1; 2; 2)$}
+	\loigiai{ 
+		Phương trình tham số của đường thẳng $d$ có dạng: $\heva{& x = 2 + t \\& y = -2 + 2t \\& z = -1 + 2t.}$ \\
+		Vì điểm $G$ thuộc đường thẳng $d$ nên tọa độ điểm $G$ có dạng $(2 + t; -2 + 2t; -1 + 2t)$. \\
+		Giả sử $M(x; y; z)$, theo tính chất trọng tâm tam giác, ta có:
+		\begin{eqnarray*}
+			\overrightarrow{AM} = \dfrac{3}{2} \overrightarrow{AG} & \Leftrightarrow & (x - 2; y + 2; z - 1) = \dfrac{3}{2} (t; 2t; 2t - 2) \\
+			& \Leftrightarrow & (x - 2; y + 2; z - 1) = \left( \dfrac{3}{2} t; 3t; 3t - 3 \right) \\
+			& \Leftrightarrow & \heva{& x = \dfrac{3}{2} t \\& y = 3t - 2 \\& z = 3t - 2.}
+		\end{eqnarray*}
+		Suy ra, tọa độ điểm $M$ có dạng $\left( \dfrac{3}{2}t; 3t - 2; 3t - 2\right)$.\\
+		Vì điểm $M$ thuộc mặt phẳng $(P)$ nên ta có:
+		$$\dfrac{3}{2} t + 2(3t - 2) - 3(3t - 2) - 1 = 0 \Leftrightarrow t = \dfrac{2}{3}.$$
+		Suy ra $M(1; 0; 0)$, do đó $\overrightarrow{AM} = (-1; 2; -1) = - (1; -2; 1)$.
+	}
+\end{ex}
+%%%%%
+\begin{ex}%[HSA - đợt 2,Lê Quân]%[2H5H3-3]
+	Trong không gian $O x y z$, cho điểm $I(3 ; 0 ; 1)$ và mặt phẳng $(P): x+2 y-z+4=0$. Mặt cầu $(S)$ có tâm $I$ và cắt $(P)$ theo giao tuyến là đường tròn có chu vi $6 \pi$. Phương trình mặt cầu $(S)$ là
+	\choice
+	{\True $(x-3)^2+y^2+(z-1)^2=15$}
+	{$(x-3)^2+y^2+(z-1)^2=9$}
+	{$(x+3)^2+y^2+(z+1)^2=15$}
+	{$(x+3)^2+y^2+(z+1)^2=9$}
+	\loigiai{
+		Đường tròn giao tuyến có chu vi bằng $6\pi$ nên có bán kính $r=3$.\\
+		Khoảng cách từ $I$ đến mặt phẳng $(P)$ là
+		\[\mathrm{d\,}(I,(P))=\dfrac{|1\cdot3+2\cdot 0-1\cdot1+4|}{\sqrt{1^2+2^2+1^2}}=\sqrt{6}.\]
+		Giả sử mặt cầu $(S)$ có bán kính $R$, khi đó 
+		\[R^2=\left[\mathrm{d\,}(I,(P))\right]^2+r^2= 15\Rightarrow R=\sqrt{15}.\]
+		Phương trình của $(S)\colon (x-3)^2+y^2+(z-1)^2=15$.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2,Lê Quân]%[2H5C1-5]
+	Trong không gian $O x y z$, cho các điểm $A(1 ; 1 ; 2)$ và $B(4 ; 5 ; 1)$. Các điểm $M, N$ di động trên mặt phẳng $(O x y)$ sao cho độ dài $M N$ bằng 1. Tổng $A M+B N$ có giá trị nhỏ nhất là bao nhiêu?
+	\shortans{5}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize, line join=round, line cap=round]
+				\path
+				(0,0) coordinate (m1)
+				(0:5) coordinate (m2)
+				(-150:2) coordinate (m4)
+				($ (m2)+(m4)-(m1) $) coordinate (m3)
+				($ (m1) +(-90:2) $) coordinate (n1)
+				($ (m2) +(-90:2) $) coordinate (n2)
+				($ (m3) +(-90:2) $) coordinate (n3)
+				($ (m4) +(-90:2) $) coordinate (n4)
+				(intersection of n1--n4 and m3--m4) coordinate (i1)
+				(intersection of n1--n2 and m3--m2) coordinate (i2)
+				(1,1.5) coordinate (A)
+				(1,-2.5) coordinate (A')
+				($ (A)!0.5!(A') $) coordinate (H1)
+				($ (H1)+(0:0.5) $) coordinate (M)
+				(intersection of A'--A and m3--m4) coordinate (i22)
+				($ (M)+(0:1) $) coordinate (N)
+				($ (N)+(60:2) $) coordinate (B)
+				(intersection of M--A' and m3--m4) coordinate (i23)
+				($ (A')+(N)-(M) $) coordinate (A'')
+				(intersection of N--A'' and m3--m4) coordinate (i33)
+				($ (B)+(-90:3.5) $) coordinate (H)
+				(intersection of B--H and m2--m3) coordinate (i44)
+				($ (B)!0.5!(H)$) coordinate (i55)
+				;
+				\draw (m1)--(m2)--(m3)--(m4)--cycle (n1)--(n4)--(n3)--(n2) --cycle  (H1)--(A)--(M) (i22)--(A') (B)--(N)--(M) (i23)--(A') (i33)--(A'')--(A') (B)--(i55) (i44)--(H)  (A')--(H)--(A'');
+				\draw[dashed] (i22)--(H1) (i23)--(M) (i33)--(N) (i44)--(i55);
+				\foreach \p/\g in {A/90,B/90,A'/-90,A''/-90,M/30,N/0,H/-90} \draw[fill] (\p) circle(.5pt)node [shift={(\g:.3)}] {$\p$};
+				\draw (m4)node[shift={(10:1.1))}]{$ (Oxy) $};
+				\draw (n4)node[shift={(10:1))}]{$ (P) $};
+			\end{tikzpicture}
+		\end{center}
+		Dễ thấy $A$ và $B$ nằm cùng phía so với mặt phẳng $(Oxy)$.\\
+		Gọi $A'$ là điểm đối xứng với $A$ qua mặt phẳng $(Oxy)$, suy ra $A'(1; 1; -2)$.\\
+		Dựng hình bình hành $A'MNA''$, ta có $A'A''\parallel MN$ và $A'A''=MN=1$.\\
+		Do $M,N\in (Oxy)$ nên $A'A''$ nằm trên mặt phẳng $(P)\colon z=-2$.\\
+		Gọi $H$ là hình chiếu vuông góc của $B$ trên mặt phẳng $(P)$, suy ra  $H(4; 5; -2)$.\\
+		Ta có $\overrightarrow{A'H}=(3; 4; 0)\Rightarrow A'H=5$ và $\overrightarrow{BH}=(0; 0; -3)\Rightarrow BH=3$.\\
+		Mặt khác $A''H\ge |A'H-A'A''|=A'H-A'A''=4$.\\
+		Ta có
+		\begin{eqnarray*}
+			AM+BN =A'M+BN&=&A''N+BN\\
+			&\ge & A''B =\sqrt{BH^2+A''H^2}\\
+			&\ge & \sqrt{3^2+4^2}=5.
+		\end{eqnarray*}
+		Vậy giá trị nhỏ nhất của $A M+B N$ bằng $5$ khi và chỉ khi
+		\begin{itemize}
+			\item $A', A'', H$ là 3 điểm thẳng hàng; $A''$ nằm giũa $H$ và $A'$;
+			\item $N$ là giao diểm của $A'' B$ và mặt phẳng $(O x y)$;
+			\item $M$ là đỉnh thứ tư của hình bình hành $A' A'' N M$.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2,Lê Quân]%[1D5H1-3]
+	Cho biểu đồ kết quả kiểm tra kết quả kiểm tra môn Toán của một lớp học.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,declare function={ox=-0.5; kc=1.3; rc=0.6; kcy=0.9;}]
+			\foreach[count=\i] \yt in {0, 2, 4, 6, 8, 10, 12}{
+				\draw[gray!35] (0,{\i*kcy}) node[left,text=black]{$\yt$}--+(9,0);
+			}
+			\foreach[count=\i] \yt/\xt/\gt in {2/4/2, 2.5/5/3, 3.5/6/5, 6.5/7/11, 6/8/10, 4/9/6, 2.5/10/3}{
+				\draw[blue,fill=blue!25] ({ox+\i*kc},0) rectangle +(rc,{\yt*kcy});
+				\path ({ox+\i*kc+0.5*rc},0) node[below]{\xt};
+				\path ({ox+\i*kc+0.5*rc},{\yt*kcy}) node[above]{$\gt$};
+			}
+			\draw[->] (0,0)--(10.5,0) node[midway,shift={(0,-25pt)}]{Điểm kiểm tra};
+			\draw[->] (0,0)--(0,6.75) node[inner sep=0pt,midway,sloped,shift={(0,25pt)}]{Số học sinh};
+			
+		\end{tikzpicture}
+	\end{center}
+	Số trung bình của mẫu số liệu ở biểu đồ bằng bao nhiêu? (nhập đáp án vào ô trống).
+	\shortans{7,35}
+	\loigiai{
+		Số trung bình của mẫu số liệu ở biểu đồ là
+		\[\overline{x}=\dfrac{4\cdot2+5\cdot3+6\cdot 5+7\cdot11+8\cdot10+9\cdot6+10\cdot3}{2+3+5+11+10+6+3}=7{,}35.\]
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2,Lê Quân]%[0D0V2-5]
+	Cô giáo có $12$ phần quà gồm $4$ phần loại $\mathbf{I}$ và 8 phần loại $\mathbf{I I}$ được đựng trong $12$ hộp kín giống nhau. Cô chia đều cho $3$ bạn, mỗi bạn $4$ phần quà. Xác suất để mỗi bạn đều nhận được cả hai loại quà là
+	\choice
+	{$\dfrac{19}{3150}$}
+	{$\dfrac{19}{1050}$}
+	{$\dfrac{32}{165}$}
+	{\True $\dfrac{32}{55}$}
+	\loigiai{
+		Số phần tử của không gian mẫu là $n\left(\Omega\right)=\mathrm{C}_{12}^4\cdot\mathrm{C}_{8}^4=34\,650$.\\
+		Số cách chia $12$ phần quà cho $3$ bạn, sao cho bạn nào cũng nhận được cả hai loại quà là 
+		\[(\mathrm{C}_4^2\cdot\mathrm{C}_{8}^2)\cdot (\mathrm{C}_2^1\cdot \mathrm{C}_{6}^3)\cdot\dfrac{3!}{2!}=20\,160\,\, \text{(cách)}.\]
+		Vậy xác suất cần tính là $P=\dfrac{20\,160}{34\,650}=\dfrac{32}{55}$.
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2,Lê Quân]%[1D5H2-2]
+	Thống kê chiều cao các cây bạch đàn trong vườn ươm của một lâm trường theo bảng số liệu sau
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline \begin{tabular}{c}
+				Chiều \\
+				cao $(\mathrm{cm})$
+			\end{tabular}&{$[70 ; 80)$}&{$[80 ; 90)$}&{$[90 ; 100)$}&{$[100 ; 110)$}&{$[110 ; 120)$}&{$[120 ; 130)$}\\
+			\hline Số cây & $150$ & $340$ & $710$ & $750$ & $490$ & $260$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Trung vị của mẫu số liệu là
+	\choice
+	{$100$}
+	{\True $102$}
+	{$105$}
+	{$110$}
+	\loigiai{
+		Cỡ mẫu là $n=2700$.\\
+		Nhóm chứa trung vị là nhóm $[100 ; 110)$.\\
+		Trung vị của mẫu số liệu là
+		\[Q_2=100+\dfrac{\tfrac{2700}{2}-(150+340+710)}{750}\cdot(110-100)=102.\]
+	}
+\end{ex}
+%%%%
+\begin{ex}%[HSA - đợt 2, Đinh Hoàng Tùng]%[1D9V1-3]
+	Hai xạ thủ ${X}$, ${Y}$ độc lập với nhau bắn vào mục tiêu. Biết rằng xác suất bắn trúng mục tiêu của ${X}$, ${Y}$ tương ứng là $0{,}7$; $0{,}8$. Xác suất để có duy nhất một xạ thủ bắn trúng mục tiêu là
+	\choice
+	{$0{,}24$}
+	{\True $0{,}38$}
+	{$0{,}50$}
+	{$0{,}56$}
+	\loigiai{
+		\begin{itemize}
+			\item Ta gọi $P(X)$ là xác suất bắn trúng của xạ thủ $X$ suy ra $P(X)=0{,}7$. Tương tự thì $P(Y)=0{,}8$.
+			\item Gọi $A$ là biến cố chỉ có duy nhất một xạ thủ bắn trúng hay $A=X\bar{Y}+\bar{X}Y$.
+			\item Từ đó ta tính được $P(A)=P(X)\cdot P(\bar{Y})+P(\bar{X}).P(Y)=0{,}7\cdot 0{,}2+0{,}3.0{,}8=0{,}38$.
+		\end{itemize}
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Đinh Hoàng Tùng]%[1D9V2-4]
+	Trong một khu dân cư, tỉ lệ gia đình nuôi chó là $0{,}2$; tỉ lệ gia đình nuôi mèo là $0{,}25$; tỉ lệ gia đình nuôi cả chó và mèo là $0{,}05$. Chọn ngẫu nhiên một gia đình trong khu dân cư đó, xác suất để gia đình được chọn không nuôi con vật nào trong hai con vật chó và mèo \textbf{gần nhất} với giá trị nào sau đây?
+	\choice
+	{$0{,}50$}
+	{$0{,}45$}
+	{$0{,}55$}
+	{\True $0{,}60$}
+	\loigiai{
+		\begin{itemize}
+			\item Gọi $A$ là biến cố: "Hộ gia đình nuôi chó"
+			\item $B$ là biến cố: "Hộ gia đình nuôi mèo"
+			\item Khi đó: $P(A)=0{,}2;\ P(B)=0{,}25;\ P(A \cap B)=0{,}05$.
+			\item Áp dụng quy tắc cộng xác suất, ta có:\\ $P(A \cup B)=P(A)+P(B)-P(A \cap B)=0{,}2+0{,}25-0{,}05=0{,}4$
+			\item Xác suất để gia đình được chọn không nuôi con vật nào trong hai con vật chó và mèo là:\\ $P(\bar{A} \cup \bar{B})=1-P(A \cup B)=1-0{,}4=0{,}6$.
+		\end{itemize}
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Đinh Hoàng Tùng]%[2D3V2-2]
+	Để đánh giá mức độ ổn định của một loại pin điện, người ta thống kê thời gian sử dụng liên tục của pin khi được sạc đầy điện theo bảng mẫu số liệu sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline \begin{tabular}{c} 
+				Thời gian \\
+				sử dụng \\
+				(giờ)
+			\end{tabular} & {$[5{,}0;5{,}5)$} & {$[5{,}5;6{,}0)$} & {$[6{,}0;6{,}5)$} & {$[6{,}5;7{,}0)$} & {$[7{,}0;7{,}5)$} & {$[7{,}5;8{,}0)$} \\
+			\hline Số pin & $4$ & $6$ & $11$ & $14$ & $8$ & $7$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Hãy cho biết độ lệch chuẩn của mẫu số liệu \textbf{gần nhất} với giá trị nào sau đây?
+	\choice
+	{$0{,}518$}
+	{$0{,}529$}
+	{\True $0{,}720$}
+	{$1{,}120$}
+	\loigiai{
+		\begin{itemize}
+			\item Ta có bảng tần số ghép nhóm chứa giá trị đại diện như sau:
+		\end{itemize}
+		\begin{center}
+			\begin{tabular}{|c|c|c|c|c|c|c|}
+				\hline Thời gian sử dụng (giờ) & {$[5{,}0;5{,}5)$} & {$[5{,}5;6{,}0)$} & {$[6{,}0;6{,}5)$} & {$[6{,}5;7{,}0)$} & {$[7{,}0;7{,}5)$} & {$[7{,}5;8{,}0)$} \\
+				\hline Giá trị đại diện & $5{,}25$ & $5{,}75$ & $6{,}25$ & $6{,}75$ & $7{,}25$ & $7{,}75$ \\
+				\hline Số pin & $4$ & $6$ & $11$ & $14$ & $8$ & $7$ \\
+				\hline
+			\end{tabular}
+		\end{center}
+		\begin{itemize}
+			\item Cỡ mẫu là: $n=4+6+11+14+8+7=50$.
+			\item Số trung bình của mẫu số liệu là:\\ $\bar{x}=\dfrac{5{,}25.4+5{,}75.6+6{,}25.11+6{,}75.14+7{,}25.8+7{,}75.7}{50}=6{,}62.$
+			\item Phương sai của mẫu số liệu là:\\ $s^2=\dfrac{m_1\left(x_1-\bar{x}\right)^2+m_2\left(x_2-\bar{x}\right)^2+m_3\left(x_3-\bar{x}\right)^2+m_{4}\left(x_{4}-\bar{x}\right)^2+m_{5}\left(x_{5}-\bar{x}\right)^2+m_{6}\left(x_{6}-\bar{x}\right)^2}{n}=0{,}5181.$
+			\item Vậy độ lệch chuẩn của mẫu số liệu là:\\ $s=\sqrt{s^2} \approx 0{,}720$.
+		\end{itemize}
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Đinh Hoàng Tùng]%[2D6V1-2]
+	Cho các biến cố $A$ và $B$ thỏa mãn $P(A)=0{,}45;\ P(B)=0{,}75$ và $P(A \cap \bar{B})=0{,}3$. Khi đó $P(A \mid B)$ bằng:
+	\choice
+	{\True $\dfrac{1}{5}$}
+	{$\dfrac{1}{4}$}
+	{$\dfrac{1}{3}$}
+	{$\dfrac{1}{2}$}
+	\loigiai{
+		\begin{itemize}
+			\item Vì $A \bar{B}$ và $A B$ là hai biến cố xung khắc và $A \bar{B} \cup A B=A$ nên theo tính chất của xác suất, ta có: \\ $P(A \cap B)=P(A)-P(A \cap \bar{B})=0{,}45-0{,}3=0{,}15.$
+			\item Theo công thức xác suất có điều kiện, ta có:\\ $P(A \mid B)=\dfrac{P(AB)}{P(B)}=\dfrac{0{,}15}{0,75}=\dfrac{1}{5}$.
+		\end{itemize}
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Đinh Hoàng Tùng]%[2D6C2-4]
+	Trong một báo cáo, xét nghiệm Mammography người mắc bệnh ung thư vú cho kết quả dương tính với xác suất là $90\%$, người không mắc bệnh ung thư vú cho kết quả âm tính với xác suất $97\%$. Nghiên cứu dịch tễ học chỉ ra tỉ lệ mắc ung thư vú của phụ nữ trong độ tuổi 55 là $1 \%$. Một phụ nữ 55 tuổi, không có tiền sử ung thư vú thực hiện xét nghiệm Mammography hai lần độc lập nhau đều nhận được kết quả là dương tính. Xác suất người phụ nữ đó mắc bệnh ung thư vú \textbf{gần nhất} với giá trị nào sau đây?
+	\choice
+	{\True $90\%$}
+	{$91\%$}
+	{$98\%$}
+	{$99\%$}
+	\loigiai{
+		\begin{itemize}
+			\item Xét hai biến cố
+			\item $X$: "Người phụ nữ mắc bệnh ung thư vú".
+			\item $Y$: "Kết quả xét nghiệm của người phụ nữ là dương tính".
+			\item Do người phụ nữ đó 55 tuổi nên $P(X)=1\%=0,01 \Rightarrow P(\bar{X})=1-P(X)=0,99$.
+			\item Khi đó:
+			\begin{itemize}
+				\item  $\quad P(X \mid Y)$ là xác suất người phụ nữ bị mắc bệnh ung thư vú khi có kết quả xét nghiệm dương tính.
+				\item  $\quad P(Y \mid X)$ là xác suất người phụ nữ có kết quả xét nghiệm là dương tính với điều kiện có mắc bệnh $\Rightarrow P(Y \mid X)=90\%=0,9$.
+				\item  $\quad P(Y \mid \bar{X})$ là xác suất người phụ nữ có kết quả xét nghiệm là dương tính với điều kiện không mắc bệnh $\Rightarrow P(Y \mid \bar{X})=1-97\%=0,03$.
+			\end{itemize}
+			\item  Áp dụng công thức Bayes, ta có xác suất người phụ nữ bị mắc bệnh ung thư vú khi có kết quả xét nghiệm dương tính lần thứ nhất là:\\
+			$P(X\mid Y)=\dfrac{P(X).P(Y\mid X)}{P(X).P(Y\mid X)+P(\bar{X}).P(Y\mid X)}=\dfrac{0,01.0,9}{0,01.0,9+0,99.0,03}=\dfrac{10}{43}$
+			\item  Vì người phụ nữ xét nghiệm 2 lần đều ra kết quả dương tính nên ở lần thứ hai, tỉ lệ mắc ung thư vú của người phụ nữ này được chuyển thành $P(X)=\dfrac{10}{43}$.
+			\item  Do đó hoàn toàn tương tự thì xác suất người phụ nữ bị mắc bệnh ung thư vú khi có kết quả xét nghiệm dương tính lần thứ hai là:\\
+			$P(X\mid Y)=\dfrac{P(X). P(Y \mid X)}{P(X).P(Y\mid X)+P(\bar{X}).P(Y\mid \bar{X})}=\dfrac{\dfrac{10}{43}.0{,}9}{\dfrac{10}{43}.0{,}9+\left(1-\dfrac{10}{43}\right).0{,}03}=\dfrac{100}{111} \approx 90\%$
+			\item  Vậy xác suất người phụ nữ bị mắc bệnh ung thư vú gần với $90\%$.
+		\end{itemize}
+	}
+\end{ex}
+%%%%
+\begin{ex}%[HSA - đợt 2, Phan Hiền]
+	Trong một trò chơi điện tử có $30$ con cá. Các con cá có thể ăn được nhau, cá được coi là no nếu nó ăn đủ $3$ con cá khác ($3$ con này có thể no hoặc chưa no). Khi có một con cá no thì người chơi được cộng một điểm. Khi đã no thì cá không ăn thêm nữa. Hỏi người chơi có thể được cộng tối đa bao nhiêu điểm?
+	\choice
+	{$7$}
+	{$8$}
+	{\True $9$}
+	{$10$}
+	\loigiai{
+		\begin{itemize}
+			\item Đầu tiên, cứ $3$ con đói thì sẽ có $1$ con cá no. Khi đó người chơi được $1$ điểm và có $4$ con cá không thể ăn thêm.			
+			\item Do vậy, $9$ con cá đói đầu tiên thì tạo ra $1$ bộ $3$ con cá no số $1$. Khi đó người chơi có $3$ điểm và trò chơi còn $18$ con cá đói và $3$ con cá no.
+			\item Lần $2$, bộ $6$ con cái đói tạo $3$ con cá no số $1$ tạo ra $1$ bộ $3$ con cá no số $2$. Khi đó người chơi được thêm $3$ điểm và trò chơi còn $9$ con cá đói và $3$ con cá no.
+			\item Lần $3$, bộ $6$ con cá đói và $3$ con cá no bị $3$ con cá đói ăn thịt thì người choi được thêm $3$ điểm và trong trò chơi chỉ con $3$ con cá no.		
+			\item Vậy người chơi được tối đa $3+3+3=9$ điểm.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Phan Hiền]
+	\immini[thm]{Lúc 6 giờ 00 sáng kim phút và kim giờ của đồng hồ tạo thành hai tia đối nhau. Biết rằng sau ít nhất $x$ phút thì kim phút và kim giờ lại tạo thành hai tia đối nhau. Hỏi $x$ \textbf {gần nhất} với giá trị nào sau đây?
+		\choice
+		{$ 65{,}3$}
+		{\True $ 65{,}5$}
+		{$ 65{,}7$}
+		{$ 65{,}9$}
+	}{
+		\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\draw[fill=black] (0,0) circle(3cm);
+			\draw[fill=white] (0,0) circle(2.85cm);
+			\foreach  \x  in  {6,12,...,360}
+			{\draw[thin]  (0,0)  ++ (\x:2.6)-- ++ (\x:0.1);}
+			\foreach  \x  in  {30,60,...,360}
+			{\draw[line width=2pt]  (0,0)  ++ (\x:2.5)-- ++ (\x:0.2);}
+			\foreach  \x  in  {30,60,120,150,210,240,300,330}
+			{\pgfmathtruncatemacro{\label}{\x/30};
+				\path(0,0)  ++ ({-\x+90}:2.25)node{\label};}
+			\foreach  \x  in  {90,180,...,360}
+			{\pgfmathtruncatemacro{\label}{\x/30};
+				\path(0,0)  ++ ({-\x+90}:2.3)node[red]{\bf\Large\label};}
+			\draw[fill=black, rounded corners=1.3pt] (0,0) -- ++(70:0.05)-- ++(160:1)-- ++(-110:0.1)-- ++(-20:1)--cycle;
+			\draw[fill=black, rounded corners=0.8pt] (0,0) -- ++(150:0.025)-- ++(-120:1.5)-- ++(-30:0.05)-- ++(60:1.5)--cycle;
+			\draw[red,thick] (0,0) -- ++(120:1.8);
+			\draw[fill=black] (0,0) circle(0.13cm);
+			\draw[fill=red] (0,0) circle(0.08cm);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemize}
+			\item Do kim phút di chuyển nhanh hơn kim giờ nên dễ dàng thấy trong khoảng từ $6h - 7h$, $2$ kim phút và kim giờ không thể tạo thành 2 tia đối nhau.\\
+			Ta xét từ thời điểm $7h$, $2$ kim tạo với nhau một góc $150^o$ .
+			Khi kim giờ quay được một góc $a$ độ thì kim phút quay được một góc $12a$ độ.
+			\item Khi đó ta có phương trình $150 - a + 12a = 180 \Leftrightarrow a = \dfrac{30}{11}.$
+			\item Vậy $x=60 +\dfrac{12a}{360}+60 \approx 65{,}5$ 
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[HSA - đợt 2, Phan Hiền]
+	Vào ngày $31$ tháng $12$ hàng năm người ta thực hiện thống kê số lượng chuột túi xám trên một hòn đảo. Năm $2018$ thống kê được số chuột túi xám là $400$ con, năm $2022$ số chuột túi xám là $600$ con. Giả sử, số lượng chuột túi xám tính được xác định xấp xỉ theo hàm số mũ $P=P_0e^{kt}$ , trong đó $k$ là một hằng số, $P_0$ là số chuột túi xám tại thời điểm gốc năm $2018$ ($t=0$), $P$  là số chuột túi xám tại thời điểm $t$ tính từ gốc ( $t$ tính theo đơn vị năm). Số chuột túi xám trên đảo năm $2025$:
+	\choice
+	{$735$}
+	{$800$}
+	{\True$813$}
+	{$900$}
+	\loigiai{
+		\begin{itemize}
+			\item Theo bài ra ta có: $600=400e^{4k}$ $\Rightarrow$ $k=\dfrac{\ln \dfrac{3}{2}}{4}$.
+			\item Do đó, $P=400e^{\tfrac{\ln \tfrac{3}{2}}{4}t}$.
+			\item Vậy Số chuột túi xám trên đảo năm $2025$ là $P_7=400e^{\tfrac{\ln \tfrac{3}{2}}{4}.7} \approx 813 $.
+		\end{itemize}
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Phan Hiền]
+	Vào ngày $31$ tháng $12$ hàng năm người ta thực hiện thống kê số lượng chuột túi xám trên một hòn đảo. Năm $2018$ thống kê được số chuột túi xám là $400$ con, năm $2022$ số chuột túi xám là $600$ con. Giả sử, số lượng chuột túi xám tính được xác định xấp xỉ theo hàm số mũ $P=P_0e^{kt}$ , trong đó $k$ là một hằng số, $P_0$ là số chuột túi xám tại thời điểm gốc năm $2018$ ($t=0$), $P$  là số chuột túi xám tại thời điểm $t$ tính từ gốc ( $t$ tính theo đơn vị năm). Vào năm nào số chuột túi xám ở trên đảo tăng gấp đôi so với năm $2022$?
+	\choice
+	{\True $2028$}
+	{$2029$}
+	{$2034$}
+	{$2033$}
+	\loigiai{
+		\begin{itemize}
+			\item Theo bài ra ta có:  $1200=400e^{kt} \Rightarrow$ $t= \dfrac{\ln{3}}{k}$ mà $k=\dfrac{\ln \dfrac{3}{2}}{4}$.\\
+			Nên $t\approx 10{,}8$.
+			\item Vậy vào năm $ 2018 + 10 = 2028$ số chuột túi xám ở trên đảo tăng gấp đôi so với năm $2022$.
+		\end{itemize}	
+	}
+\end{ex}
+\begin{ex}%[HSA - đợt 2, Phan Hiền]
+	Vào ngày $31$ tháng $12$ hàng năm người ta thực hiện thống kê số lượng chuột túi xám trên một hòn đảo. Năm $2018$ thống kê được số chuột túi xám là $400$ con, năm $2022$ số chuột túi xám là $600$ con. Giả sử, số lượng chuột túi xám tính được xác định xấp xỉ theo hàm số mũ $P=P_0e^{kt}$ , trong đó $k$ là một hằng số, $P_0$ là số chuột túi xám tại thời điểm gốc năm $2018$ ($t=0$), $P$  là số chuột túi xám tại thời điểm $t$ tính từ gốc ( $t$ tính theo đơn vị năm). Trên đảo, ngoài loài chuột túi xám còn có loài chuột túi đỏ sinh sống, theo thống kê ở thời điểm $31$ tháng $12$ năm $2018$ số lượng chuột túi đỏ là $1200$ con. Biết số lượng chuột túi đỏ giảm $5\%$ mỗi năm. Vào năm nào thì số chuột túi xám sẽ gấp đôi số chuột túi đỏ?
+	\choice
+	{$2028$}
+	{\True $2030$}
+	{$2031$}
+	{$2032$}
+	\loigiai{
+		\begin{itemize}
+			\item Theo bài ra ta có:  $2.1200 = (1-5\%)^{t} = 400^{kt}$ mà  $k=\dfrac{\ln \dfrac{3}{2}}{4}$ $\Rightarrow$ $\ln(6\cdot
+			0,95^t)=\dfrac{\ln \dfrac{3}{2}}{4}.t$\\
+			$\Rightarrow \ln(6)+\ln(0,95^t)=\dfrac{\ln \dfrac{3}{2}}{4}.t$
+			$\Rightarrow \ln(6)+t\cdot \ln(0,95)=\dfrac{\ln \dfrac{3}{2}}{4} \cdot t
+			\Rightarrow t \approx 11{,}73$.
+			\item Vậy $2018 +11 \approx 2030$.
+		\end{itemize}
+	}
+\end{ex}
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}

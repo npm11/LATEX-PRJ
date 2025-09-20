@@ -1,0 +1,373 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP NHÂN SỐ TỰ NHIÊN}
+	{TOÁN 6 - CẤP ĐỘ A}
+	{\namhoc}
+\end{name}
+
+
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]
+\vspace*{.5cm}
+\begin{center}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\subsubsection{Phép nhân số tự nhiên}
+\begin{itemize}
+	\item Phép nhân hai số tự nhiên $a$ và $b$ cho ta một số tự nhiên gọi là tích của $a$ và $b$, kí hiệu là $a \times b$ hoặc $a \cdot b$ :
+	\begin{align*}
+		a \cdot b=a\times b=ab=a+a+\cdots+a ~\text {(}b \text { số hạng)}
+	\end{align*}
+		\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\def\a{a} %Số hạng thứ nhất
+			\def\b{b} % Số hạng thứ hai
+			\def\c{c} %Tổng
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (1,2) {$\a$};
+			%Dấu +
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (2) at (3,2) {$\times$};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (3) at (5,2) {$\b$};
+			%Dấu bằng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (4) at (7,2) {$=$};
+			%Tổng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (5) at (9,2) {$\c$};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (6) at (0,0) {Thừa số};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (7) at (4,0) {Thừa số};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (8) at (8,0) {Tích số};
+			%Mũi tên
+			\draw[-stealth] (6.90)--(1.-90);
+			\draw[-stealth] (7.90)--(3.-90);
+			\draw[-stealth] (8.90)--(5.-90);
+			
+		\end{tikzpicture}
+	\end{center}
+\end{itemize}
+\subsubsection{Tính chất của phép nhân hai số tự nhiên}
+\begin{enumerate}
+	\item Giao hoán: $a b=b a$.
+	\item Kết hợp: $(a \cdot b)\cdot  c=a\cdot (b\cdot  c)$.
+	\item Phân phối của phép nhân đối với phép cộng:
+		$a\cdot (b+c)=a \cdot b+a \cdot c$.
+\end{enumerate}
+\begin{luuy}
+	\begin{itemize}
+		\item $a \cdot 1=1 \cdot a=a ; a \cdot 0=0 \cdot a=0$.
+		\item Tích $(a b) c$ hay $a(b c)$ gọi là tích của ba số $a$, $b$, $c$ và viết gọn
+		là $a b c$. 
+	\end{itemize}
+\end{luuy}
+
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP VÍ DỤ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{dang}{0}
+\begin{dang}{Nhân hai số tự nhiên theo cột}
+	\begin{itemize}
+		\item Đặt hai số tự nhiên theo cột.
+		\item Nhân theo cột.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Cần thành thạo bảng cửu chương.
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+\begin{vd}
+	Đặt tính rồi tính:
+	\begin{listEX}[3]
+		\item $25 \times 3$;
+		\item $48 \times 6$;
+		\item $35 \times 12$;
+		\item $76 \times 24$;
+		\item $91 \times 33$;
+		\item $125 \times 8$;
+		\item $145 \times 15$;
+		\item $208 \times 46$;
+		\item $1\,050 \times 23$;
+		\item $2\,145 \times 132$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[3]
+			\item $25 \times 3 = 75$;
+			\item $48 \times 6 = 288$;
+			\item $35 \times 12 = 420$;
+			\item $76 \times 24 = 1\,824$;
+			\item $91 \times 33 = 3\,003$;
+			\item $125 \times 8 = 1\,000$;
+			\item $145 \times 15 = 2\,175$;
+			\item $208 \times 46 = 9\,568$;
+			\item $1\,050 \times 23 = 24\,150$;
+			\item $2\,145 \times 132 = 283\,140$.
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{lt}
+	Đặt tính rồi tính:
+	\begin{listEX}[3]
+		\item $36 \times 4$;
+		\item $57 \times 8$;
+		\item $42 \times 13$;
+		\item $83 \times 25$;
+		\item $95 \times 44$;
+		\item $250 \times 4$;
+		\item $162 \times 18$;
+		\item $307 \times 52$;
+		\item $1\,200 \times 31$;
+		\item $3\,124 \times 123$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[3]
+			\item $36 \times 4 = 144$;
+			\item $57 \times 8 = 456$;
+			\item $42 \times 13 = 546$;
+			\item $83 \times 25 = 2\,075$;
+			\item $95 \times 44 = 4\,180$;
+			\item $250 \times 4 = 1\,000$;
+			\item $162 \times 18 = 2\,916$;
+			\item $307 \times 52 = 15\,964$;
+			\item $1\,200 \times 31 = 37\,200$;
+			\item $3\,124 \times 123 = 384\,252$.
+		\end{listEX}
+	}
+\end{lt}
+
+\begin{dang}{Tính nhẩm}
+	\begin{itemize}
+		\item Vận dụng các tính chất liên quan tới phép nhân để tính nhẩm.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong tính nhẩm chúng ta chú ý 
+			\begin{eqnarray*}
+				2\cdot5&=&10;\\
+				4\cdot 25&=&100;\\
+				8\cdot125&=&1\,000.
+			\end{eqnarray*}
+			\item Tách hoặc thêm bớt để được các số tròn chục, tròn trăm, $\ldots$
+			\begin{eqnarray*}
+				101&=&100+1;\\
+				99&=&100-1;\\
+				49&=&50-1;\ldots
+			\end{eqnarray*}
+			\item Hai tích có thừa số chung thì rút thừa số chung ra ngoài.
+			\begin{eqnarray*}
+				\circled{\textit{a}}\times b +\circled{\textit{a}}\times c&=&\circled{\textit{a}}\times (b+c);\\
+				\circled{\textit{a}}\times b -\circled{\textit{a}}\times c&=&\circled{\textit{a}}\times (b-c).
+			\end{eqnarray*}
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+\begin{vd}
+	Tính nhẩm (hoặc tính nhanh):
+	\begin{listEX}[2]
+		\item $17 \times 2 \times 5$;
+		\item $4 \times 36 \times 25$;
+		\item $8 \times 45 \times 125$;
+		\item $67 \times 11$;
+		\item $52 \times 101$;
+		\item $84 \times 99$;
+		\item $42 \times 25 + 42 \times 75$;
+		\item $123 \times 58 - 123 \times 48$;
+		\item $148 \times 50$;
+		\item $2\,024 \times 15 - 2\,024 \times 5$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item $17 \times 2 \times 5 = 17 \times (2 \times 5) = 17 \times 10 = 170$;
+			\item $4 \times 36 \times 25 = (4 \times 25) \times 36 = 100 \times 36 = 3\,600$;
+			\item $8 \times 45 \times 125 = (8 \times 125) \times 45 = 1\,000 \times 45 = 45\,000$;
+			\item $67 \times 11 = 67 \times (10 + 1) = 670 + 67 = 737$;
+			\item $52 \times 101 = 52 \times (100 + 1) = 5\,200 + 52 = 5\,252$;
+			\item $84 \times 99 = 84 \times (100 - 1) = 8\,400 - 84 = 8\,316$;
+			\item $42 \times 25 + 42 \times 75 = 42 \times (25 + 75) = 42 \times 100 = 4\,200$;
+			\item $123 \times 58 - 123 \times 48 = 123 \times (58 - 48) = 123 \times 10 = 1\,230$;
+			\item $148 \times 50 = 148 \times 100 : 2 = 14\,800 : 2 = 7\,400$;
+			\item $2\,024 \times 15 - 2\,024 \times 5 = 2\,024 \times (15 - 5) = 2\,024 \times 10 = 20\,240$.
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{lt}
+	Tính nhẩm (hoặc tính nhanh):
+	\begin{listEX}[2]
+		\item $31 \times 5 \times 2$;
+		\item $25 \times 18 \times 4$;
+		\item $125 \times 53 \times 8$;
+		\item $82 \times 11$;
+		\item $46 \times 101$;
+		\item $75 \times 99$;
+		\item $58 \times 36 + 58 \times 64$;
+		\item $217 \times 72 - 217 \times 62$;
+		\item $244 \times 50$;
+		\item $315 \times 115 - 315 \times 15$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item $31 \times 5 \times 2 = 31 \times (5 \times 2) = 31 \times 10 = 310$;
+			\item $25 \times 18 \times 4 = (25 \times 4) \times 18 = 100 \times 18 = 1\,800$;
+			\item $125 \times 53 \times 8 = (125 \times 8) \times 53 = 1\,000 \times 53 = 53\,000$;
+			\item $82 \times 11 = 82 \times (10 + 1) = 820 + 82 = 902$;
+			\item $46 \times 101 = 46 \times (100 + 1) = 4\,600 + 46 = 4\,646$;
+			\item $75 \times 99 = 75 \times (100 - 1) = 7\,500 - 75 = 7\,425$;
+			\item $58 \times 36 + 58 \times 64 = 58 \times (36 + 64) = 58 \times 100 = 5\,800$;
+			\item $217 \times 72 - 217 \times 62 = 217 \times (72 - 62) = 217 \times 10 = 2\,170$;
+			\item $244 \times 50 = 244 \times 100 : 2 = 24\,400 : 2 = 12\,200$;
+			\item $315 \times 115 - 315 \times 15 = 315 \times (115 - 15) = 315 \times 100 = 31\,500$.
+		\end{listEX}
+	}
+\end{lt}
+
+\begin{vd}
+	Áp dụng tính chất phân phối của phép nhân (rút thừa số chung) để tính nhanh:
+	\begin{listEX}[2]
+		\item $35 \times 18 + 35 \times 82$;
+		\item $127 \times 54 - 127 \times 44$;
+		\item $24 \times 67 + 33 \times 24$;
+		\item $2\,025 \times 115 - 2\,025 \times 15$;
+		\item $48 \times 19 + 48 \times 115 + 48 \times 66$;
+		\item $78 \times 31 + 78 \times 24 - 78 \times 55$;
+		\item $53 \times 128 - 43 \times 128$;
+		\item $36 \times 28 + 36 \times 82 - 36 \times 10$;
+		\item $101 \times 65 - 65$;
+		\item $25 \times 148 - 48 \times 25$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item \begin{eqnarray*} 35 \times 18 + 35 \times 82 &=& 35 \times (18 + 82) \\ &=& 35 \times 100 \\ &=& 3\,500. \end{eqnarray*}
+			\item \begin{eqnarray*} 127 \times 54 - 127 \times 44 &=& 127 \times (54 - 44) \\ &=& 127 \times 10 \\ &=& 1\,270. \end{eqnarray*}
+			\item \begin{eqnarray*} 24 \times 67 + 33 \times 24 &=& 24 \times (67 + 33) \\ &=& 24 \times 100 \\ &=& 2\,400. \end{eqnarray*}
+			\item \begin{eqnarray*} 2\,025 \times 115 - 2\,025 \times 15 &=& 2\,025 \times (115 - 15) \\ &=& 2\,025 \times 100 \\ &=& 202\,500. \end{eqnarray*}
+			\item \begin{eqnarray*} 48 \times 19 + 48 \times 115 + 48 \times 66 &=& 48 \times (19 + 115 + 66) \\ &=& 48 \times 200 \\ &=& 9\,600. \end{eqnarray*}
+			\item \begin{eqnarray*} 78 \times 31 + 78 \times 24 - 78 \times 55 &=& 78 \times (31 + 24 - 55) \\ &=& 78 \times (55 - 55) \\ &=& 78 \times 0 = 0. \end{eqnarray*}
+			\item \begin{eqnarray*} 53 \times 128 - 43 \times 128 &=& (53 - 43) \times 128 \\ &=& 10 \times 128 \\ &=& 1\,280. \end{eqnarray*}
+			\item \begin{eqnarray*} 36 \times 28 + 36 \times 82 - 36 \times 10 &=& 36 \times (28 + 82 - 10) \\ &=& 36 \times (110 - 10) \\ &=& 36 \times 100 = 3\,600. \end{eqnarray*}
+			\item \begin{eqnarray*} 101 \times 65 - 65 &=& 101 \times 65 - 1 \times 65 \\ &=& (101 - 1) \times 65 \\ &=& 100 \times 65 = 6\,500. \end{eqnarray*}
+			\item \begin{eqnarray*} 25 \times 148 - 48 \times 25 &=& 25 \times (148 - 48) \\ &=& 25 \times 100 \\ &=& 2\,500. \end{eqnarray*}
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{lt}
+	Áp dụng tính chất phân phối của phép nhân (rút thừa số chung) để tính nhanh:
+	\begin{listEX}[2]
+		\item $42 \times 67 + 42 \times 33$;
+		\item $158 \times 89 - 158 \times 79$;
+		\item $73 \times 19 + 81 \times 73$;
+		\item $3\,145 \times 125 - 3\,145 \times 25$;
+		\item $52 \times 25 + 52 \times 15 + 52 \times 60$;
+		\item $94 \times 42 + 94 \times 68 - 94 \times 10$;
+		\item $67 \times 246 - 57 \times 246$;
+		\item $12 \times 45 + 12 \times 55 - 12 \times 90$;
+		\item $99 \times 48 + 48$;
+		\item $50 \times 184 - 84 \times 50$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item \begin{eqnarray*} 42 \times 67 + 42 \times 33 &=& 42 \times (67 + 33) \\ &=& 42 \times 100 \\ &=& 4\,200. \end{eqnarray*}
+			\item \begin{eqnarray*} 158 \times 89 - 158 \times 79 &=& 158 \times (89 - 79) \\ &=& 158 \times 10 \\ &=& 1\,580. \end{eqnarray*}
+			\item \begin{eqnarray*} 73 \times 19 + 81 \times 73 &=& 73 \times (19 + 81) \\ &=& 73 \times 100 \\ &=& 7\,300. \end{eqnarray*}
+			\item \begin{eqnarray*} 3\,145 \times 125 - 3\,145 \times 25 &=& 3\,145 \times (125 - 25) \\ &=& 3\,145 \times 100 \\ &=& 314\,500. \end{eqnarray*}
+			\item \begin{eqnarray*} 52 \times 25 + 52 \times 15 + 52 \times 60 &=& 52 \times (25 + 15 + 60) \\ &=& 52 \times 100 \\ &=& 5\,200. \end{eqnarray*}
+			\item \begin{eqnarray*} 94 \times 42 + 94 \times 68 - 94 \times 10 &=& 94 \times (42 + 68 - 10) \\ &=& 94 \times (110 - 10) \\ &=& 94 \times 100 = 9\,400. \end{eqnarray*}
+			\item \begin{eqnarray*} 67 \times 246 - 57 \times 246 &=& (67 - 57) \times 246 \\ &=& 10 \times 246 \\ &=& 2\,460. \end{eqnarray*}
+			\item \begin{eqnarray*} 12 \times 45 + 12 \times 55 - 12 \times 90 &=& 12 \times (45 + 55 - 90) \\ &=& 12 \times (100 - 90) \\ &=& 12 \times 10 = 120. \end{eqnarray*}
+			\item \begin{eqnarray*} 99 \times 48 + 48 &=& 99 \times 48 + 1 \times 48 \\ &=& (99 + 1) \times 48 \\ &=& 100 \times 48 = 4\,800. \end{eqnarray*}
+			\item \begin{eqnarray*} 50 \times 184 - 84 \times 50 &=& 50 \times (184 - 84) \\ &=& 50 \times 100 \\ &=& 5\,000. \end{eqnarray*}
+		\end{listEX}
+	}
+\end{lt}
+
+\begin{dang}{Bài toán có lời văn}
+	\begin{itemize}
+		\item Tóm tắt bài toán.
+		\item Lựa chọn phép nhân phù hợp.
+		\item Giải bài toán.
+	\end{itemize}
+\end{dang}
+\begin{vd}
+	Để hưởng ứng phong trào phủ xanh đồi trọc, một đội thanh niên tình nguyện dự định trồng một rừng cây. Họ đã lên kế hoạch trồng cây thành $28$ hàng, và mỗi hàng trồng đều nhau $150$ cây. Hỏi đội thanh niên đó dự định trồng tất cả bao nhiêu cây?
+	\loigiai{
+		\textbf{Tóm tắt}
+		\begin{itemize}
+			\item Số hàng cây: $28$ hàng
+			\item Số cây trong mỗi hàng: $150$ cây
+			\item Tổng số cây cần tìm: ? cây
+		\end{itemize}
+		\textbf{Bài giải}
+		\\ Tổng số cây mà đội thanh niên dự định trồng là:
+		\[28 \times 150 = 4\,200 \text{ (cây)}\]
+		\textbf{Đáp số:} $4\,200$ cây.
+	}
+\end{vd}
+
+\begin{lt}
+	Một tổ chức từ thiện chuẩn bị các phần quà tặng học sinh vùng cao. Họ đã đóng gói số vở chuẩn bị được vào $45$ thùng, mỗi thùng chứa $120$ quyển vở. Hỏi tổ chức từ thiện đó đã chuẩn bị được tất cả bao nhiêu quyển vở?
+	\loigiai{
+		\textbf{Tóm tắt}
+		\begin{itemize}
+			\item Số thùng vở: $45$ thùng
+			\item Số vở trong mỗi thùng: $120$ quyển
+			\item Tổng số vở cần tìm: ? quyển
+		\end{itemize}
+		\textbf{Bài giải}
+		\\ Tổng số quyển vở mà tổ chức từ thiện đã chuẩn bị là:
+		\[45 \times 120 = 5\,400 \text{ (quyển)}\]
+		\textbf{Đáp số:} $5\,400$ quyển vở.
+	}
+\end{lt}
+
+\begin{vd}
+	Một trường học lên kế hoạch thay tất cả các bóng đèn sợi đốt bình thường bằng bóng đèn LED cho $32$ phòng học, mỗi phòng $8$ bóng. Nếu mỗi bóng đèn LED có giá $96\,000$ đồng thì nhà trường phải trả bao nhiêu tiền mua số bóng đèn LED để thay đủ cho tất cả các phòng học?
+	\loigiai{
+		\textbf{Tóm tắt}
+		\begin{itemize}
+			\item Số phòng học: $32$ phòng
+			\item Số bóng đèn mỗi phòng: $8$ bóng
+			\item Giá mỗi bóng đèn: $96\,000$ đồng
+			\item Tổng số tiền: ? đồng
+		\end{itemize}
+		\textbf{Bài giải}
+		\\ Tổng số bóng đèn LED cần mua là:
+		\[32 \times 8 = 256 \text{ (bóng)}\]
+		Tổng số tiền nhà trường phải trả là:
+		\[256 \times 96\,000 = 24\,576\,000 \text{ (đồng)}\]
+		\textbf{Đáp số:} $24\,576\,000$ đồng.
+	}
+\end{vd}
+
+\begin{lt}
+	Một nhà thầu xây dựng nhận lát gạch cho vỉa hè của $15$ khu vườn giống hệt nhau. Biết rằng mỗi khu vườn cần dùng $250$ viên gạch. Nếu giá của mỗi viên gạch là $1\,500$ đồng, hỏi nhà thầu cần trả bao nhiêu tiền để mua đủ gạch cho tất cả các khu vườn?
+	\loigiai{
+		\textbf{Tóm tắt}
+		\begin{itemize}
+			\item Số khu vườn: $15$ khu
+			\item Số gạch mỗi khu: $250$ viên
+			\item Giá mỗi viên gạch: $1\,500$ đồng
+			\item Tổng số tiền: ? đồng
+		\end{itemize}
+		\textbf{Bài giải}
+		\\ Tổng số viên gạch cần thiết là:
+		\[15 \times 250 = 3\,750 \text{ (viên)}\]
+		Tổng số tiền nhà thầu cần trả là:
+		\[3\,750 \times 1\,500 = 5\,625\,000 \text{ (đồng)}\]
+		\textbf{Đáp số:} $5\,625\,000$ đồng.
+	}
+\end{lt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}
+	
+	

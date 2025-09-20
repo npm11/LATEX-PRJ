@@ -1,0 +1,323 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{VÉCTƠ TRONG KHÔNG GIAN}
+	{\chuyende}
+	{1.4.3.5}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Véctơ trong không gian}
+	\begin{kttt}
+		\begin{itemize}
+			\item Véctơ trong không gian là một đoạn thẳng có hướng.
+			\item Độ dài của véctơ trong không gian là khoảng cách giữa điểm đầu và điểm cuối của véctơ đó.
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Ký hiệu $\overrightarrow{AB}$ chỉ véctơ có điểm đầu $A$, điểm cuối $B$.
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%\draw[gray,xstep = 1, ystep = 1] (0,0) grid (5,5);
+					\draw[-{Stealth[length=2.5mm]},ultra thick,mauchuong] (2,0) node[above] {$A$}--++(3,0) node[above] {$B$} node[above,midway] {$\vec{AB}$};
+				\end{tikzpicture}
+			\end{center}
+			\item Nếu không cần chỉ rõ điểm đầu và điểm cuối thì véctơ còn được ký hiệu là $\overrightarrow{u}$, $\overrightarrow{v}$, $\overrightarrow{x}$, $\overrightarrow{y}$, $\overrightarrow{z}$, $\ldots$
+			\item Độ dài của véctơ $\vec{AB}$ được kí hiệu là $|\vec{AB}|$, độ dài của véctơ $\vec{a}$ được kí hiệu là $|\vec{a}|$.
+			\item Đường thẳng đi qua điểm đầu và điểm cuối của một véctơ được gọi là giá của véctơ đó.
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					%\draw[gray,xstep = 1, ystep = 1] (0,0) grid (5,5);
+					\draw (0,0) node[below] {giá của véctơ $\vec{a}$} --++(5,0);
+					\draw[-{Stealth[length=2.5mm]},ultra thick,mauchuong] (2,0)--++(2,0) node[above] {$\vec{a}$};
+				\end{tikzpicture}
+			\end{center}
+		\end{itemize}
+	\end{luuy}
+	\begin{kttt}
+		\begin{itemize}
+			\item Hai véctơ được gọi là cùng phương nếu chúng có giá song song hoặc trùng nhau.
+			\item Nếu hai véctơ cùng phương thì chúng cùng hướng hoặc ngược hướng.
+			\item Hai véctơ $\vec{a}$ và $\vec{b}$ được gọi là bằng nhau, kí hiệu $\vec{a}=\vec{b}$, nếu chúng có cùng độ dài và cùng hướng.
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong không gian, cho điểm $O$ và véctơ $\overrightarrow{a}$, tồn tại duy nhất điểm $M$ để $\overrightarrow{OM}=\overrightarrow{a}$.
+			\item Các véctơ có điểm đầu và điểm cuối trùng nhau, ví dụ như $\vec{AA}$, $\vec{BB}$, $\dots$ gọi là các véctơ-không.
+			\item Ta quy ước véctơ-không có độ dài là $0$, cùng hướng (và vì vậy cùng phương) với mọi véctơ. Do đó, các véctơ-không đều bằng nhau và được kí hiệu chung là $\vec{0}$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Tổng và hiệu của hai véctơ}
+	\immini{
+		\begin{kttt}
+			\begin{itemize}
+				\item Trong không gian, cho hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$. Lấy ba điểm $O$, $A$, $B$ sao cho $\overrightarrow{OA}=\overrightarrow{a}$, $\overrightarrow{AB}=\overrightarrow{b}$. Ta gọi $\overrightarrow{OB}$ là \emph{tổng của hai véctơ} $\overrightarrow{a}$ và $\overrightarrow{b}$, ký hiệu $\overrightarrow{a}+\overrightarrow{b}$.
+				\item Phép lấy tổng của hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ được gọi là \emph{phép cộng véctơ}.
+			\end{itemize}
+	\end{kttt}}
+	{\begin{tikzpicture}[>=stealth,scale=.6]
+			\foreach \x\y\t in {3/0.4/A1,4./4.4/A2,9.5/4.3/B1,14.5/1.3/B2,5/0/O}
+			\coordinate (\t) at (\x,\y);
+			\coordinate (A) at ($(A2)-(A1)+(O)$);
+			\coordinate (B) at ($(B2)-(B1)+(A)$);
+			\foreach \a/\b in {A1/A2,B1/B2,O/A,A/B,O/B}
+			{\draw[-{Stealth[length=2.5mm]},mauchuong](\a)--(\b);}
+			\node at ($(A1)!1/2!(A2)$)[left=-2pt]{$\overrightarrow{a}$};
+			\node at ($(B1)!1/2!(B2)$)[above right=-2pt]{$\overrightarrow{b}$};
+			\node at ($(O)!1/2!(A)$)[left=-2pt]{$\overrightarrow{a}$};
+			\node at ($(A)!1/2!(B)$)[above right=-2pt]{$\overrightarrow{b}$};
+			\node at ($(O)!1/2!(B)$)[rotate=7,above=-2pt]{$\overrightarrow{a}+\overrightarrow{b}$};
+			\foreach \t/\g in {O/-140,A/90,B/0}
+			\draw[fill=black] (\t)circle(1.2pt) +(\g:12pt)node{$\t$};
+	\end{tikzpicture}}
+	\begin{nx}
+		\begin{itemize}
+			\item Phép cộng véctơ trong không gian cũng có các tính chất như phép cộng véctơ trong mặt phẳng.
+			\begin{itemize}
+				\item Tính chất giao hoán: $\overrightarrow{a}+\overrightarrow{b}=\overrightarrow{b}+\overrightarrow{a}$;
+				\item Tính chất kết hợp: $\left(\overrightarrow{a}+\overrightarrow{b}\right)+\overrightarrow{c}=\overrightarrow{a}+\left(\overrightarrow{b}+\overrightarrow{c}\right)$;
+				\item Với mọi véctơ $\overrightarrow{a}$, ta luôn có: $\overrightarrow{a}+\overrightarrow{0}=\overrightarrow{0}+\overrightarrow{a}=\overrightarrow{a}$.
+			\end{itemize}
+		\end{itemize}
+	\end{nx}
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Từ tính chất kết hợp, ta có thể xác định được tổng của ba véctơ $\overrightarrow{a}$, $\overrightarrow{b}$, $\overrightarrow{c}$ là
+			\[\overrightarrow{a}+\overrightarrow{b}+\overrightarrow{c}=\left(\overrightarrow{a}+\overrightarrow{b}\right)+\overrightarrow{c}.\]
+		\end{itemize}
+	\end{luuy}
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Quy tắc ba điểm, quy tắc hình bình hành vẫn đúng với các véctơ trong không gian.
+				\begin{itemize}
+					\item Với ba điểm $A$, $B$, $C$ ta luôn có $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$.
+					\item Nếu $ABCD$ là hình bình hành thì ta có $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$.
+				\end{itemize}
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round]
+				\begin{scope}
+					\foreach \x\y\t in {0/0/A, -2/-2/B, 2.5/-1.5/C}
+					\coordinate (\t) at (\x,\y);
+					\foreach \a\b in {A/B, B/C,A/C}
+					\draw[-{Stealth[length=2mm]},mauchuong] (\a)--(\b);
+					\foreach \t\g in {A/90, B/-100, C/-80}
+					\draw[fill=black] (\t)circle(0.6pt) +(\g:8pt)node{$\t$};
+				\end{scope}
+				\begin{scope}[yshift=-3cm]
+					\foreach \x\y\t in {0/0/A, -1.5/-2/B, 2.5/-2/C,4/0/D}
+					\coordinate (\t) at (\x,\y);
+					\foreach \a\b in {A/B, A/D,A/C}
+					\draw[-{Stealth[length=2mm]},mauchuong] (\a)--(\b);
+					\draw[dashed,mauchuong] (B)--(C)--(D);
+					\foreach \t\g in {A/90, B/-90, C/-45,D/50}
+					\draw[fill=black] (\t)circle(0.6pt) +(\g:8pt)node{$\t$};
+				\end{scope}
+			\end{tikzpicture}
+			
+		}
+	\end{kttt}
+	
+	
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Cho hình hộp $ABCD.A'B'C'D'$ ta luôn có 
+				\[\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}.\]
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round]
+				\def\h{4}
+				\foreach \x\y\t in {0/0/A',-1/-1.1/B',2.6/-1.1/C'}
+				\coordinate (\t) at (\x,\y);
+				\coordinate (D') at ($(A')+(C')-(B')$);
+				\coordinate (A) at ($(A')+(0,2.5)$);
+				\coordinate (B) at ($(B')+(0,2.5)$);
+				\coordinate (C) at ($(C')+(0,2.5)$);
+				\coordinate (D) at ($(D')+(0,2.5)$);
+				\foreach \a\b in {A/B, A/D}
+				\draw[-{Stealth[length=2mm]},mauchuong] (\a)--(\b);
+				\foreach \a\b in {A/A', A/C'}
+				\draw[-{Stealth[length=2mm]},dashed] (\a)--(\b);
+				\draw (D)--(C)--(B)--(B')--(C')--(D')--(D) (C')--(C);
+				\draw[dashed](B')--(A')--(D');
+				\foreach \t/\g in {A'/170,B'/-150,C'/-70,D'/0,A/100,B/170,C/-20,D/50}
+				\draw[fill=black] (\t) circle(1pt)
+				node[shift={(\g:7pt)}]{$\t$};
+			\end{tikzpicture}
+			
+		}
+	\end{kttt}
+	
+	\begin{kttt}
+		\begin{itemize}
+			\item Trong không gian, véctơ có cùng độ dài và ngược hướng với véctơ $\vec{a}$ được gọi là véctơ đối của véctơ $\vec{a}$, kí hiệu là $-\vec{a}$.\\
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\immini{
+			\begin{itemize}
+				\item Hai véctơ là đối nhau nếu và chỉ nếu tổng của chúng bằng $\vec{0}$.
+				\item Véctơ $\vec{BA}$ là một véctơ đối của véctơ $\vec{AB}$.
+				\item Véctơ $\vec{0}$ được coi là véctơ đối của chính nó.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\draw[-{Stealth[length=2.5mm]},thick,mauchuong] (2,0)--++(2,0) node[above] {$\vec{a}$};
+				\draw[-{Stealth[length=2.5mm]},thick,mauchuong] (4,1)--++(-2,0) node[above] {$-\vec{a}$};
+			\end{tikzpicture}
+		}
+	\end{luuy}
+	
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Trong không gian, cho hai véctơ $\overrightarrow{a}$, $\overrightarrow{b}$.
+				\item Ta gọi $\overrightarrow{a}+\left(-\overrightarrow{b}\right)$ là \textbf{\textit{hiệu của hai véctơ}} $\overrightarrow{a}$ và $\overrightarrow{b}$, ký hiệu $\overrightarrow{a}-\overrightarrow{b}$.
+				\item Phép lấy hiệu của hai véctơ được gọi là \textbf{\textit{phép trừ véctơ}}.
+			\end{itemize}
+			
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round]
+				\foreach \x\y\t in {0/0/O,1.5/1/A,3.1/-0.4/B,-0.3/1/a1,1.1/1.6/b1}
+				\coordinate (\t) at (\x,\y);
+				\coordinate (a2) at ($(a1)+(A)$);
+				\coordinate (b2) at ($(b1)+(B)$);
+				\foreach \a\b in {a1/a2, b1/b2,O/A,O/B,B/A}
+				\draw[-{Stealth[length=2mm]},mauchuong] (\a)--(\b);
+				\path (a1)--(a2)node[pos=0.5,above left]{$\overrightarrow{a}$}
+				(b1)--(b2)node[pos=0.5,above]{$\overrightarrow{b}$}
+				(O)--(A)node[pos=0.5,above left]{$\overrightarrow{a}$}
+				(O)--(B)node[pos=0.5,below]{$\overrightarrow{b}$}
+				(B)--(A)node[pos=0.5,right]{$\overrightarrow{a}-\overrightarrow{b}$};
+				\foreach \t\g in {A/90, O/180, B/0}
+				\draw[fill=black] (\t)circle(0.2pt) +(\g:3mm)node{$\t$};
+			\end{tikzpicture}
+			
+		}
+	\end{kttt}
+	
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Trong không gian, với ba điểm $A$, $B$, $C$ ta có 
+				\[\overrightarrow{AB}-\overrightarrow{AC}=\overrightarrow{CB}.\]
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round]
+				\foreach \x\y\t in {0/0/A,1.5/1/B,3.1/-0.4/C}
+				\coordinate (\t) at (\x,\y);
+				\foreach \a\b in {A/B,A/C,C/B}
+				\draw[-{Stealth[length=2mm]},mauchuong] (\a)--(\b);
+				\foreach \t\g in {B/90, A/180, C/0}
+				\draw[fill=black] (\t)circle(0.2pt) +(\g:3mm)node{$\t$};
+			\end{tikzpicture}
+			
+		}
+	\end{kttt}
+	\subsubsection{Tích của một số với một véctơ}
+	
+	\begin{kttt}
+		\begin{itemize}
+			\item Trong không gian, cho số $k \neq 0$ và véctơ $\overrightarrow{a} \neq \overrightarrow{0}$.
+			\item Tích của số $k$ với véctơ $\overrightarrow{a}$ là một véctơ, ký hiệu $k\overrightarrow{a}$, cùng hướng với $\overrightarrow{a}$ nếu $k>0$, ngược hướng với $\overrightarrow{a}$ nếu $k<0$ và có độ dài bằng $|k|\cdot \left|\overrightarrow{a}\right|$.
+			\item Phép lấy tích của một số với một véctơ được gọi là phép nhân một số với một véctơ.
+		\end{itemize}
+	\end{kttt}
+	
+	
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Quy ước: $0\cdot \overrightarrow{a}=\overrightarrow{0}$ và $k\cdot \overrightarrow{0}=\overrightarrow{0}$.
+			\item Với hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ bất kỳ, với mọi số $h$ và $k$, ta luôn có
+			\begin{itemize}
+				\item $k\left(\overrightarrow{a}+\overrightarrow{b}\right)=k\overrightarrow{a}+k\overrightarrow{b}$;
+				\item $\left(h+k\right)\overrightarrow{a}=h\overrightarrow{a}+k\overrightarrow{a}$;
+				\item $h\left(k\overrightarrow{a}\right)=\left(hk\right)\overrightarrow{a}$;
+				\item $1\cdot \overrightarrow{a}=\overrightarrow{a}$;
+				\item $\left(-1\right)\cdot\overrightarrow{a}=-\overrightarrow{a}$.
+			\end{itemize}
+			\item $k\overrightarrow{a}=\overrightarrow{0} \Leftrightarrow \overrightarrow{a}=\overrightarrow{0}$ hoặc $k=0$.
+			\item Hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ ($\overrightarrow{b}$ khác $\overrightarrow{0}$) cùng phương khi và chỉ khi có số $k$ sao cho $\overrightarrow{a}=k\overrightarrow{b}$.
+			\item Ba điểm phân biệt $A$, $B$, $C$ thẳng hàng khi và chỉ khi có số thực $k \neq 0$ để $\overrightarrow{AB}=k\overrightarrow{AC}$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Tích vô hướng của hai véctơ}
+	
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Trong không gian, cho $\overrightarrow{u}$ và $\overrightarrow{v}$ là hai véctơ khác $\overrightarrow{0}$. Lấy một điểm $A$ bất kỳ, gọi $B$ và $C$ là hai điểm sao cho $\overrightarrow{AB}=\overrightarrow{u}$, $\overrightarrow{AC}=\overrightarrow{v}$. 
+				\item Khi đó, ta gọi $\widehat{BAC}$ là góc giữa hai véctơ $\overrightarrow{u}$ và $\overrightarrow{v}$, ký hiệu $\left(\overrightarrow{u}, \overrightarrow{v}\right)$.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round]
+				\foreach \x\y\t in {0/0/A,2/0.8/B,3.2/-1./C,-1/1/u1,-0.5/-1.5/v1}
+				\coordinate (\t) at (\x,\y);
+				\coordinate (u2) at ($(u1)+(B)$);
+				\coordinate (v2) at ($(v1)+(C)$);
+				\draw[mauchuong] (-1.5,-1.2)--(3.5,-1.2)--(4.5,1)--(-0.5,1)--cycle;
+				\draw[dashed,mauchuong] (A)--(u1) (B)--(u2) (A)--(v1) (C)--(v2);
+				\foreach \a\b in {A/B, A/C,u1/u2,v1/v2}
+				\draw[-{Stealth[length=2mm]},mauchuong] (\a)--(\b);
+				\foreach \t\g in {A/-170, B/0, C/50}
+				\draw[fill=black] (\t)circle(0.6pt) +(\g:8pt)node{$\t$};
+				\path (A) pic[draw,angle radius=9,mauchuong]{angle=C--A--B};
+				\path 
+				(u1)--(u2)node[pos=0.5,above]{$\overrightarrow{u}$}
+				(v1)--(v2)node[pos=0.5,above]{$\overrightarrow{v}$};
+		\end{tikzpicture}}
+	\end{kttt}
+	
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item $0^{\circ} \leq \left(\overrightarrow{u},\overrightarrow{v}\right) \leq 180^{\circ}$;
+			\item Nếu $\left(\overrightarrow{u},\overrightarrow{v}\right)=90^{\circ}$ thì ta nói $\overrightarrow{u}$ và $\overrightarrow{v}$ vuông góc với nhau, ký hiệu $\overrightarrow{u} \perp \overrightarrow{v}$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Tích vô hướng của hai véctơ}
+	\begin{kttt}
+		\begin{itemize}
+			\item Trong không gian, cho hai véctơ $\overrightarrow{u}$ và $\overrightarrow{v}$ khác $\overrightarrow{0}$.
+			\item Tích vô hướng của hai véctơ $\overrightarrow{u}$ và $\overrightarrow{v}$ là một số, kí hiệu $\overrightarrow{u} \cdot \overrightarrow{v}$, được xác định bởi công thức
+			\[\overrightarrow{u} \cdot \overrightarrow{v}=|\overrightarrow{u}| \cdot |\overrightarrow{v}| \cdot \cos (\overrightarrow{u}, \overrightarrow{v}).\]
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong trường hợp $\overrightarrow{u}=0$ hoặc $\overrightarrow{v}=0$, ta quy ước $\overrightarrow{u} \cdot \overrightarrow{v}=0$.
+			\item $\overrightarrow{u} \cdot \overrightarrow{u}=|\overrightarrow{u}|^2$; $\overrightarrow{u}^2 \geqslant 0, \overrightarrow{u}^2 = 0 \Leftrightarrow \overrightarrow{u}=\overrightarrow{0}$.
+			\item Với hai véctơ $\overrightarrow{u}$, $\overrightarrow{v}$ khác $\overrightarrow{0}$, ta có $\cos (\overrightarrow{u},\overrightarrow{v}) = \dfrac{\overrightarrow{u} \cdot \overrightarrow{v}}{|\overrightarrow{u}| \cdot |\overrightarrow{v}|}$.
+			\item Với hai véctơ $\overrightarrow{u}$, $\overrightarrow{v}$ khác $\overrightarrow{0}$, ta có $\overrightarrow{u} \perp \overrightarrow{v}  \Leftrightarrow \overrightarrow{u} \cdot \overrightarrow{v}= \overrightarrow{0}$.
+		\end{itemize}
+	\end{luuy}
+	\begin{nx}
+		\begin{itemize}
+			\item Tương tự như trong mặt phẳng, tích vô hướng của hai véctơ trong không gian cũng có các tính chất sau
+			\item Với ba véctơ $\overrightarrow{a}$, $\overrightarrow{b}$, $\overrightarrow{c}$ và số $k$, ta có:
+			\begin{itemize}
+				\item $\overrightarrow{a}  \cdot \overrightarrow{b}= \overrightarrow{b} \cdot \overrightarrow{a}$;
+				\item $\overrightarrow{a} \cdot \left( {\overrightarrow{b} + \overrightarrow{c}} \right) = \overrightarrow{a}  \cdot \overrightarrow{b} + \overrightarrow{a} \cdot \overrightarrow{c}$;
+				\item $(k\overrightarrow{a}) \cdot \overrightarrow{b}= k(\overrightarrow{a}  \cdot \overrightarrow{b}) = \overrightarrow{a} \cdot (k\overrightarrow{b})$.
+			\end{itemize}
+		\end{itemize}
+	\end{nx}
+	
+	
+\end{tomtat}

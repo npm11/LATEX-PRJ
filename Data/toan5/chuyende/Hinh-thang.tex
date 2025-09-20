@@ -1,0 +1,247 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÌNH THANG}
+	{TOÁN 5}
+	{\namhoc}
+\end{name}
+
+\subsection{TÓM TẮT KIẾN THỨC}
+\begin{enumEX}[1)]{1} %Số cột
+	\item Hình thang
+	\begin{itemize}
+		\item Hình thang là hình tứ giác có hai cạnh đối song song.
+		\item Hai cạnh song song gọi là hai cạnh đáy (đáy lớn, đáy bé). 
+		\item Hai cạnh còn lại gọi là hai cạnh bên.
+		\item Chiều cao hình thang là đoạn thẳng vuông góc với hai cạnh đáy của hình thang
+		\begin{vd*}
+			\immini{
+				Hình thang $ABCD$ có hai cạnh đáy là $AB$ và $DC$, hai cạnh bên là $AD$ và $BC$. $AH$ là đường cao.
+			}
+			{
+				\begin{tikzpicture}[line join = round, line cap = round, thick, font = \footnotesize, scale = .8]
+					\path 
+					(0:0) coordinate (D)
+					+(0:6) coordinate (C)
+					+(70:3) coordinate (A)
+					($(A)+(0:2)$) coordinate (B)
+					($(D)!(A)!(C)$) coordinate (H)
+					;
+					\draw (A)--(B)--(C)--(D)--cycle (A)--(H)
+					;
+					\path pic[draw,angle radius=7pt]{right angle= C--H--A};
+					\foreach \x/\g in {D/180,C/0,A/90,B/90,H/-90}
+					\fill (\x) circle (1pt)
+					+(\g:3mm) node{$\x$};
+				\end{tikzpicture}
+			}
+		\end{vd*}
+	\end{itemize}
+	\item Các dạng hình thang\\
+	\begin{minipage}[t]{0.4\textwidth}
+		\begin{center}
+			\begin{tikzpicture}[line join = round, line cap = round, thick, font = \footnotesize, scale = .8]
+				%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\path 
+				(0:0) coordinate (D)
+				+(0:5) coordinate (C)
+				+(70:3) coordinate (A)
+				($(A)+(0:3)$) coordinate (B)
+				(C)--(D) node[midway,below=5mm] {Hình thang thường}
+				;
+				\draw (A)--(B)--(C)--(D)--cycle
+				;
+				\foreach \x/\g in {D/180,C/0,A/90,B/90}
+				\fill (\x) circle (1pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+		\end{center}
+	\end{minipage}
+	\hspace{0.1\textwidth}
+	\begin{minipage}[t]{0.4\textwidth}
+		\begin{center}
+			\begin{tikzpicture}[line join = round,  line cap = round, thick, font = \footnotesize, scale = .8]
+				\path 
+				(0:0) coordinate (D)
+				+(0:5) coordinate (C)
+				+(65:3) coordinate (A)
+				($(C)!3cm!-65:(D)$) coordinate (B)
+				(C)--(D) node[midway,below=5mm] {Hình thang cân}
+				;
+				\draw 
+				(A)--(B)--(C)--(D)--cycle
+				;
+				\foreach \x/\g in {D/180,C/0,A/90,B/90}
+				\fill (\x) circle (1pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+		\end{center}
+	\end{minipage}
+	\begin{center}
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \footnotesize, scale = .8]
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(90:3) coordinate (A)
+			($(A)+(0:2.8)$) coordinate (B)
+			(C)--(D) node[midway,below=5mm] {Hình thang vuông}
+			;
+			\draw 
+			(A)--(B)--(C)--(D)--cycle
+			pic[draw, angle radius = 8pt]{right angle = A--D--C}
+			pic[draw, angle radius = 8pt]{right angle = D--A--B}
+			;
+			\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\item Diện tích hình thang\\
+	\immini{
+		Cho $S$ là diện tích; $a$, $b$ là độ dài các cạnh đáy; $h$ là chiều cao tương ứng
+		$$\begin{aligned}
+			&S=\dfrac{(a+b) \times h}{2}\\
+			&a+b=\dfrac{S \times 2}{~h}\\
+			&h=\dfrac{S \times 2}{a+b}\\
+		\end{aligned}$$
+		($a,b,h$ cùng đơn vị đo)
+	}
+	{
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \footnotesize, scale = .8]
+			\path 
+			(0:0) coordinate (D)
+			+(0:6) coordinate (C)
+			+(70:3) coordinate (A)
+			($(A)+(0:2)$) coordinate (B)
+			($(D)!(A)!(C)$) coordinate (H)
+			(A)--(H) node[midway,right] {$h$}
+			(A)--(B) node[midway,above] {$a$}
+			(C)--(D) node[midway,below] {$b$}
+			;
+			\draw (A)--(B)--(C)--(D)--cycle (A)--(H)
+			;
+			\path pic[draw,angle radius=7pt]{right angle= C--H--A};
+			\foreach \x/\g in {D/180,C/0,A/90,B/90,H/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+\end{enumEX}
+
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Tính diện tích hình thang khi biết hai đáy và đường cao}
+	\textbf{\textit{Phương pháp chung:}}\vspace*{6pt}
+	\begin{listEX}[1]
+		\item Xác định độ lớn đáy bé, đáy lớn, chiều cao (quy đổi về cùng đơn vị)
+		\item Áp dụng công thức tính diện tích hình thang.
+	\end{listEX}\vspace*{6pt}
+	\begin{note}
+	Diện tích hình thang có thể được tính bằng tích chiều cao và trung bình cộng đáy lớn và đáy nhỏ.
+	\end{note}
+\end{dang}
+
+\begin{vd}
+	Tính diện tích mỗi hình thang đã cho dưới đây với số đo trên hình vẽ
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0:0) coordinate (D)
+			+(0:6) coordinate (C)
+			+(70:3) coordinate (A)
+			($(A)+(0:3)$) coordinate (B)
+			($(D)!(A)!(C)$) coordinate (H)
+			(A)--(H) node[midway,right] {$12{,}4$ cm}
+			(A)--(B) node[midway,above] {$18{,}5$ cm}
+			(C)--(D) node[midway,below] {$25$ cm}
+			;
+			\draw (A)--(B)--(C)--(D)--cycle 
+			(A)--(H)
+			pic[draw, thin, angle radius = 9pt]{right angle = C--H--A}
+			;
+			\foreach \x/\g in {D/180,C/0,A/90,B/90,H/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $a$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0:0) coordinate (D)
+			+(0:6) coordinate (C)
+			+(70:3) coordinate (A)
+			($(A)+(0:3)$) coordinate (B)
+			($(D)!(A)!(C)$) coordinate (H)
+			(A)--(H) node[midway,left] {$10$ cm}
+			(A)--(B) node[midway,above] {$10{,}25$ cm}
+			(C)--(D) node[midway,below] {$15{,}5$ cm}
+			;
+			\draw (A)--(H)--(C)--(B)--cycle 
+			pic[draw, thin, angle radius = 9pt]{right angle = C--H--A}
+			;
+			\foreach \x/\g in {C/0,A/90,B/90,H/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $b$};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+	\begin{enumerate}[a)]
+		\item Diện tích hình thang là 
+		$$(18{,}5+25) \times 12{,}4:2\SP=269{,}7~\left(\mathrm{cm}^2\right)$$
+		\UP\dapso{$269{,}7$ cm$^2$}\\
+		\item Diện tích hình thang là 
+		$$(10{,}25+15{,}5) \times 10:2\SP=128{,}75~\left(\mathrm{cm^2}\right)$$
+		\UP\dapso{$128{,}75$ cm$^2$}
+	\end{enumerate}
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Diện tích thay đổi khi thay đổi hai đáy}
+	\textbf{\textit{Phương pháp chung:}}\vspace*{6pt}
+	\begin{listEX}[1]
+		\item Xác định phần diện tích tăng thêm (giảm đi)
+		\item Xác định chiều cao phần hình tăng thêm (đây chính là chiều cao của hình ban đầu)
+		\item Xác định các đại lượng theo yêu cầu đề bài.
+	\end{listEX}
+\end{dang}
+
+\begin{vd}
+	Một hình thang có diện tích $22{,}5$ cm$^2$. Nếu kéo dài đáy bé thêm $2$ cm và đáy lớn thêm $2{,}5$ cm vể cùng một phía thì diện tích mảnh đất sē tăng thêm $6{,}75$ cm$^2$. Tính độ dài đáy bé của hình thang, biết đáy lớn dài $10$ cm.
+	\loigiai{
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0:0) coordinate (D)
+			+(0:6) coordinate (C)
+			+(70:3) coordinate (A)
+			($(A)+(0:3)$) coordinate (B)
+			($(A)!1.4!(B)$) coordinate (M)
+			($(D)!1.4!(C)$) coordinate (N)
+			($(D)!(B)!(C)$) coordinate (H)
+			(N)--(C) node[midway,xshift=-1.4 cm, yshift=1.5 cm] {$6{,}75$ cm$^2$}
+			(B)--(M) node[midway,above] {$2$ cm}
+			(C)--(N) node[midway,below] {$3$ cm}
+			;
+			\fill[gray,opacity=.3] (B)--(M)--(N)--(C)--cycle
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			pic[draw, thin, angle radius = 9pt]{right angle = C--H--B}
+			(B)--(H)
+			(B)--(M)--(N)--(C)
+			;
+			\foreach \x/\g in {D/180,C/-90,A/90,B/90,M/90,N/-90,H/-90}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node{};
+		\end{tikzpicture}
+	\end{center}
+	Chiểu cao phần hình thang tăng lên hay hình thang đã cho là 
+	\[6{,}75 \times 2: (2+2{,}5)=3~(\mathrm{cm})\]
+	Tổng độ dài hai đáy là \[22{,}5\times 2:3=15~\mathrm{(cm)}.\]
+	Độ dài đáy bé là \[15-10\SP=5~\mathrm{(cm)}.\]
+	\UP\dapso{$5$ cm}
+	
+	}
+\end{vd}
+

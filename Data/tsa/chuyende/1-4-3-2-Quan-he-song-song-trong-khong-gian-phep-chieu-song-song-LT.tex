@@ -1,0 +1,707 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{QUAN HỆ SONG SONG TRONG KHÔNG GIAN - PHÉP CHIẾU SONG SONG}
+	{\chuyende}
+	{1.4.3.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Vị trí tương đối của hai đường thẳng}
+\begin{itemize}
+	\item Cho hai đường thẳng $a$ và $b$ trong không gian.
+	\begin{itemize}
+		\item Nếu $a$ và $b$ cùng nằm trong một mặt phẳng thì ta nói $a$ và $b$ đồng phẳng. Khi đó, $a$ và $b$ có thể cắt nhau, song song với nhau hoặc trùng nhau.
+		\item Nếu $a$ và $b$ không cùng nằm trong bất kì mặt phẳng nào thì ta nói $a$ và $b$ chéo nhau. Khi đó, ta cũng nói $a$ chéo với $b$, hoặc $b$ chéo với $a$.
+	\end{itemize}
+\end{itemize}
+	
+\begin{center}
+	\begin{tikzpicture}[scale=0.3, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\path 
+		(0,0) coordinate (t1)
+		(3,5) coordinate (t2)
+		(11,5) coordinate (t3)
+		(8,0) coordinate (t4) 
+		(3,4) coordinate (x1)
+		(9,2) coordinate (x2)
+		(2,1) coordinate (y1)
+		(8,4) coordinate (y2)
+		(intersection of x1--x2 and y1--y2) coordinate (M)
+		;
+		\draw[mauchuong](t1)--(t2)--(t3)--(t4)--cycle;
+		\draw[mauchuong](x1)--(x2) node[above left] {$a$} (y1)--(y2) node[shift={(180:0.3)}] {$b$};
+		\draw[mauchuong](M) node[below] {$M$};
+		\foreach \x/\y/\z in {t4/t1/t2}{
+			\path pic[draw,angle radius=16pt,angle eccentricity=0.7]{angle= \x--\y--\z};
+			\draw[mauchuong](3,-3) node[above] {$a \cap b =\{M\}$ };
+			\draw[mauchuong](3,-4.5) node[above] {$a \ \text{cắt} \ b \ \text{tại $M$}$};
+		}
+	\end{tikzpicture}\hspace*{5mm}
+	\begin{tikzpicture}[scale=0.6, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\bc{5} % cạnh BC
+		\def\ba{3} % cạnh BA
+		\def\gocB{60} % góc B của đáy
+		\coordinate (B) at (0,0);
+		\coordinate (A) at (\gocB:\ba);
+		\coordinate (C) at (\bc,0);
+		\coordinate (D) at ($(C)-(B)+(A)$);
+		\coordinate (M) at (2,1);
+		\coordinate (N) at (4.5,1.7);
+		\coordinate (P) at (2.5,2);
+		\coordinate (Q) at (4,0.7);
+		\node at (N)[above right]{$a$};
+		\node at (M)[below]{$b$};
+		\draw[mauchuong](A)--(B)--(C)--(D)--(A) ($(N)!1.2!(P)$)--($(P)!1.2!(N)$) ($(M)!1.2!(Q)$)--($(Q)!1.2!(M)$);
+		\foreach \x/\y/\z in {C/B/A}{
+			\path pic[draw,angle radius=16pt,angle eccentricity=0.7]{angle= \x--\y--\z};
+			\draw[mauchuong](3,-1) node[above] {$a \parallel b$ };
+			\draw[mauchuong](3,-2) node[above] {$a \ \text{song song với} \ b $};
+		}
+	\end{tikzpicture}\hspace*{5mm}
+	\begin{tikzpicture}[scale=0.6, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\bc{5} % cạnh BC
+		\def\ba{3} % cạnh BA
+		\def\gocB{60} % góc B của đáy
+		\coordinate (B) at (0,0);
+		\coordinate (A) at (\gocB:\ba);
+		\coordinate (C) at (\bc,0);
+		\coordinate (D) at ($(C)-(B)+(A)$);
+		\coordinate (M) at (2,1);
+		\coordinate (N) at (4.5,1.7);
+		\coordinate (P) at (2.5,2);
+		\coordinate (Q) at (4,0.7);
+		\node at (N)[above right]{$a \equiv b$};
+		\draw[mauchuong](A)--(B)--(C)--(D)--(A) ($(N)!1.2!(P)$)--($(P)!1.2!(N)$) ;
+		\foreach \x/\y/\z in {C/B/A}{
+			\path pic[draw,angle radius=16pt,angle eccentricity=0.7]{angle= \x--\y--\z};
+			\draw[mauchuong](3,-1) node[above] {$a \equiv b$ };
+			\draw[mauchuong](3,-2) node[above] {$a \ \text{trùng với} \ b$};
+		}
+	\end{tikzpicture}
+	\begin{tikzpicture}[scale=0.3, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\path 
+		(0,0) coordinate (t1)
+		(3,5) coordinate (t2)
+		(11,5) coordinate (t3)
+		(8,0) coordinate (t4) 
+		(5,3) coordinate (I) 
+		(3,1) coordinate (x1)
+		(8,2) coordinate (x2) 
+		;
+		\draw[mauchuong](t1)--(t2)--(t3)--(t4)--cycle;
+		\draw[mauchuong](x1)--(x2) node[above left] {$b$};
+		\draw[fill=black] (I) circle (1pt) node[shift={(180:0.4)}] {$M$};
+		\draw[mauchuong](6,6)--(I) node[midway, right] {$a$} (4,0)--(3.67,-0.99);
+		\draw[mauchuong][dashed] (I)--(4,0);
+		\foreach \x/\y/\z in {t4/t1/t2}{
+			\path pic[draw,angle radius=16pt,angle eccentricity=0.7]{angle= \x--\y--\z};
+			\draw[mauchuong](3,-4) node[above] {$a \text{ và } b \text{ chéo nhau}$};
+		}
+	\end{tikzpicture}
+\end{center}
+\begin{nx}
+	\begin{itemize}
+		\item Hai đường thẳng song song là hai đường thẳng đồng phẳng và không có điểm chung.
+		\item Có đúng một mặt phẳng chứa hai đường thẳng song song.
+		\item Hai đường thẳng không có điểm chung thì có thể song song hoặc chéo nhau.
+	\end{itemize}
+\end{nx}
+
+
+\subsubsection{Tính chất của hai đường thẳng song song}
+\begin{listEX}[1]
+	\item Trong không gian, qua một điểm không nằm trên đường thẳng cho trước, có đúng một đường thẳng song song với đường thẳng đã cho.
+	\item Trong không gian, hai đường thẳng phân biệt cùng song song với đường thẳng thứ ba thì song song với nhau.
+	\item Nếu ba mặt phẳng đôi một cắt nhau theo ba giao tuyến phân biệt thì ba giao tuyến đó đồng quy hoặc đôi một song song với nhau.
+\end{listEX}
+\begin{note}
+	Từ kết quả trên ta có thể suy ra rằng: Nếu hai mặt phẳng chứa hai đường thẳng song song với nhau thì giao tuyến của chúng (nếu có) song song với hai đường thẳng đó hoặc trùng với một trong hai đường thẳng đó.
+\end{note}
+
+\subsubsection{Nhắc lại một số tính chất của hình học phẳng}
+\begin{listEX}[1]
+	\item Đường trung bình\\
+	\begin{minipage}{0.3 \textwidth}
+		\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,scale=1]
+			\def \bc{4.5}
+			\def \gocB{70}
+			\def \ba{2.7}
+			\path
+			(0,0) coordinate (B)
+			(\bc,0) coordinate (C)
+			(\gocB:\ba) coordinate (A)
+			($(A)!.5!(B)$) coordinate (M)
+			($(A)!.5!(C)$) coordinate (N)
+			;
+			\draw[mauchuong](A)--(M)node[pos=.5,sloped]{$/$}--(B)node[pos=.5,sloped]{$/$} (A)--(N)node[pos=.5,sloped]{$/$}node[pos=.53,sloped]{$/$} (N)--(C)node[pos=.5,sloped]{$/$}node[pos=.53,sloped]{$/$} (M)--(N) (B)--(C);
+			\foreach \x/\gm in {A/90,B/-100,C/-80,M/180,N/0} \fill (\x) circle (1.5pt) ($(\x)+(\gm:3mm)$)node{$\x$};
+		\end{tikzpicture}	
+	\end{minipage}
+	\begin{minipage}{0.7 \textwidth}
+		$MN$ là đường trung bình của tam giác $ABC$ thì
+		\begin{itemize}
+			\item  $MN\parallel BC$.
+			\item  $MN=\dfrac{1}{2}BC$.
+		\end{itemize}
+	\end{minipage}
+	\item Trọng tâm\\
+	\begin{minipage}{0.3 \textwidth}
+		\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,scale=1]
+			\def \bc{4.5}
+			\def \gocB{70}
+			\def \ba{2.7}
+			\path
+			(0,0) coordinate (B)
+			(\bc,0) coordinate (C)
+			(\gocB:\ba) coordinate (A)
+			($(A)!.5!(B)$) coordinate (M)
+			($(A)!.5!(C)$) coordinate (N)
+			($(B)!.5!(C)$) coordinate (P)
+			(intersection of A--P and B--N) coordinate (G)
+			;
+			\draw[mauchuong](A)--(M)node[pos=.5,sloped]{$/$}--(B)node[pos=.5,sloped]{$/$} (A)--(N)node[pos=.5,sloped]{$/$}node[pos=.5,rotate=45,sloped]{$/$} (N)--(C)node[pos=.5,sloped]{$/$}node[pos=.5,rotate=45,sloped]{$/$} (B)--(P)node[pos=.5,sloped]{$/$}node[pos=.53,sloped]{$/$}--(C)node[pos=.5,sloped]{$/$}node[pos=.53,sloped]{$/$} (A)--(P) (B)--(N) (C)--(M);
+			\foreach \x/\gm in {A/90,B/-100,C/-80,M/180,N/0,G/80} \fill (\x) circle (1.5pt) ($(\x)+(\gm:3mm)$)node{$\x$};
+		\end{tikzpicture}	
+	\end{minipage}
+	\begin{minipage}{0.7 \textwidth}
+		Trọng tâm là giao điểm của ba đường trung tuyến.\\ Nếu $G$ là trọng tâm tam giác $ABC$ thì $CG=\dfrac{2}{3}CM$.
+	\end{minipage}
+	\item Định lý Thales\\
+	\begin{minipage}{0.3 \textwidth}
+		\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,scale=1]
+			\def \bc{4.5}
+			\def \gocB{70}
+			\def \ba{2.7}
+			\path
+			(0,0) coordinate (B)
+			(\bc,0) coordinate (C)
+			(\gocB:\ba) coordinate (A)
+			($(A)!.4!(B)$) coordinate (M)
+			($(A)!.4!(C)$) coordinate (N)
+			;
+			\draw[mauchuong](A)--(M)--(B) (A)--(N) (N)--(C) (M)--(N) (B)--(C);
+			\foreach \x/\gm in {A/90,B/-100,C/-80,M/180,N/10} \fill (\x) circle (1.5pt) ($(\x)+(\gm:3mm)$)node{$\x$};
+		\end{tikzpicture}
+	\end{minipage}
+	\begin{minipage}{0.7 \textwidth}
+		$MN\parallel BC\Leftrightarrow\dfrac{AM}{AB}=\dfrac{AN}{AC}=\dfrac{MN}{BC}$.
+	\end{minipage}
+	\item Đồng dạng (đồng hồ cát)\\
+	\begin{minipage}{0.3 \textwidth}
+		\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,scale=1]
+			\def \cd{5}
+			\def \ci{3}
+			\def \gocC{30}
+			\path
+			(0,0) coordinate (C)
+			(\cd,0) coordinate (D)
+			(\gocC:\ci) coordinate (I)
+			($(C)!1.5!(I)$) coordinate (B)
+			($(D)!1.5!(I)$) coordinate (A)
+			;
+			\draw[mauchuong](C)--(D)--(A)--(B)--cycle;
+			\foreach \x/\gm in {C/180,D/0,I/-90,B/0,A/180} \fill (\x) circle (1.5pt) ($(\x)+(\gm:3mm)$)node{$\x$};
+		\end{tikzpicture}
+	\end{minipage}
+	\begin{minipage}{0.7 \textwidth}
+		$AB\parallel CD\Leftrightarrow\dfrac{IA}{ID}=\dfrac{IB}{IC}=\dfrac{AB}{CD}$.
+	\end{minipage}
+\end{listEX}
+\subsubsection{Đường thẳng song song với mặt phẳng}
+\begin{itemize}
+	\item Cho đường thẳng $d$ và mặt phẳng $(\alpha)$. Nếu $d$ và mặt phẳng $\alpha$ không có điểm chung thì ta nói $d$ song song với $(\alpha)$ hay $(\alpha)$ song song $d$. Kí hiệu là $d \parallel (\alpha)$ hay $(\alpha)\parallel d$.
+\end{itemize}
+\begin{nx}
+	\begin{itemize}
+		\item  Nếu $d$ và $(\alpha)$ có một điểm chung duy nhất $M$ thì ta nói $d$ và $(\alpha)$ cắt nhau tại điểm $M$ và kí hiệu $d \cap(\alpha)=\{M\}$ hay $d \cap(\alpha)=M$.
+		\item Nếu $d$ và $(\alpha)$ có nhiều hơn một điểm chung thì ta nói $d$ nằm trong $(\alpha)$ hay $(\alpha)$ chứa $d$ và kí hiệu $d \subset(\alpha)$ hay $(\alpha) \supset d$.
+	\end{itemize}
+\end{nx}
+\begin{center}
+	\begin{tabular}{ccc}
+		\begin{tikzpicture}[scale=0.85]
+			\tkzDefPoints{0/0/A', 4/0/B', 1/2/D', 0/2.5/M}
+			\coordinate (C') at ($(B')+(D')-(A')$);
+			\tkzDefPointBy[translation = from A' to B'](M) \tkzGetPoint{N}
+			\tkzLabelSegment[pos=.1](M,N){ $d$}
+			\tkzDrawPolygon[mauchuong](A',B',C',D')
+			\tkzDrawSegments[mauchuong](M,N)
+			\draw
+			pic[draw,angle radius=6mm]{angle=B'--A'--D'};
+			\path (A')+(35:4mm)node{$\alpha$};
+		\end{tikzpicture}
+		&\begin{tikzpicture}[scale=.8]
+			\tkzDefPoints{0/0/A', 4/0/B', 1/2/D', 2/1/M, 0/2.5/B}
+			\coordinate (C') at ($(B')+(D')-(A')$);
+			\tkzLabelSegment[pos=.8,below](M,B){$d$}
+			\tkzInterLL(M,B)(A',B')\tkzGetPoint{I}
+			\tkzInterLL(M,B)(C',B')\tkzGetPoint{J}
+			\tkzDrawPolygon[mauchuong](A',B',C',D')
+			\tkzDrawSegments[mauchuong](M,B I,J)
+			\tkzLabelPoints[above](M)
+			\tkzDrawSegments[dashed,mauchuong](M,I)
+			%				\tkzDrawSegments(M,N)
+			\draw
+			pic[draw,angle radius=6mm]{angle=B'--A'--D'};
+			\path (A')+(35:5mm)node{$\alpha$};
+			\tkzDrawPoints[size=2pt](M)
+		\end{tikzpicture}
+		&\begin{tikzpicture}[scale=1]
+			\tkzDefPoints{0/0/A', 4/0/B', 1/2/D', 1/1/A, 4/1/B}
+			\coordinate (C') at ($(B')+(D')-(A')$);
+			\tkzLabelSegment[pos=.6](A,B){$d$}
+			\tkzDrawPolygon[mauchuong](A',B',C',D')
+			\tkzDrawSegments[mauchuong](A,B)
+			\tkzLabelPoints[above](A,B)
+			%				\tkzDrawSegments(M,N)
+			\draw
+			pic[draw,angle radius=6mm]{angle=B'--A'--D'};
+			\path (A')+(35:4mm)node{$\alpha$};
+		\end{tikzpicture}\\
+		\small  $d\parallel(\alpha)$  & \small  $d \cap(\alpha)=M$ & \small  $d \subset(\alpha)$
+	\end{tabular}
+\end{center}
+\subsubsection{Điều kiện và tính chất của đường thẳng song song với mặt phẳng}
+\begin{listEX}[1]
+	\item Nếu đường thẳng $a$ không nằm trong mặt phẳng $(P)$ và song song với một đường thẳng nằm trong mặt phẳng $(P)$ thì $a$ song song với $(P)$.
+	\begin{center}
+		\begin{tikzpicture}[scale=.8,font=\footnotesize,line join=round,line cap=round,>=stealth]
+			\path 
+			(0,0)coordinate(A) 
+			(7,0)coordinate(B) 
+			(60:3.5)coordinate(C) 
+			($(B)+(C)-(A)$) coordinate(D)
+			(3,4) coordinate(M) 
+			(6,4) coordinate(N)
+			(4,3.8) coordinate(I) 
+			(5.8,3.8) coordinate(J)
+			(6.5,1.5) coordinate(P)
+			($(M)+(P)-(N)$) coordinate(Q)
+			($(P)!1.1!(Q)$)coordinate(T)
+			($(Q)!1.1!(P)$)coordinate(S)
+			(intersection of M--Q and C--D) coordinate(O1)
+			(intersection of N--P and C--D) coordinate(O2)			 
+			;
+			\draw[mauchuong](C)--(A)--(B)--(D)  (C)--(O1) (D)--(O2)
+			(M)--(N)--(P)--(Q)--cycle (T)--(S) (I)--(J)
+			pic[draw,angle radius=6mm]{angle=B--A--C}
+			pic[draw,angle radius=6mm]{angle=Q--M--N}
+			;	
+			\draw[dashed] (O1)--(O2);	
+			\path (A)+(30:4.5mm)node{$P$}
+			(M)+(-30:4.5mm)node{$Q$}
+			(I)--(J)node[midway,below]{$a$}
+			(P)--(Q)node[midway,above]{$b$}
+			;
+			%		\foreach \x/\g in {A/180,B/0,C/90,D/90,M/0,N/0,P/0,Q/0,T/0,I/0,J/0,S/0}\fill[black] (\x) circle (1pt) +(\g:.3)node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{note}
+		\begin{itemize}
+			\item Cho trước hai đường thẳng chéo nhau, có duy nhất một mặt phẳng chứa đường thẳng này và song song với đường thẳng kia.
+		\end{itemize}
+	\end{note}
+	\item Cho đường thẳng $ a $ song song với mặt phằng $(P)$. Nếu mặt phẳng $(Q)$ chứa $a$ và cắt $(P)$ theo giao tuyến $b$ thì $b$ song song với $a$.
+\end{listEX}
+\subsubsection{Hai mặt phẳng song song}
+	\immini{
+		\begin{itemize}
+			\item Hai mặt phẳng $(\alpha)$ và $(\beta)$ được gọi là \textbf{song song} với nhau nếu chúng không có điểm chung.
+			\item Kí hiệu $(\alpha) \parallel (\beta)$ hay $(\beta) \parallel (\alpha)$
+		\end{itemize}
+	}{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.5]
+			\begin{scope}[yshift=0cm]
+				\path
+				(0,0) coordinate (O)
+				(1.5,3) coordinate (A)
+				(6,0) coordinate (B)
+				($(A)+(B)-(O)$) coordinate (C)
+				;
+				\draw[mauchuong](O)--(A)--(C)--(B)--cycle;
+				\draw[mauchuong](2,2)--++(-10:4cm) node[above left] {$d$};
+				\begin{scope}
+					\clip (A)--(O)--(B);
+					\draw[mauchuong](O) circle (1cm);
+					\draw[mauchuong]($(O)+(30:18pt)$) node{$\alpha$};
+				\end{scope}
+			\end{scope}
+			\begin{scope}[xshift=7cm]
+				\path
+				(0,0) coordinate (O)
+				(1.5,3) coordinate (A)
+				(6,0) coordinate (B)
+				($(A)+(B)-(O)$) coordinate (C)
+				;
+				\draw[mauchuong](O)--(A)--(C)--(B)--cycle;
+				\begin{scope}
+					\clip (A)--(O)--(B);
+					\draw[mauchuong](O) circle (1cm);
+					\draw[mauchuong]($(O)+(30:18pt)$) node{$\beta$};
+				\end{scope}
+			\end{scope}
+		\end{tikzpicture}
+	}
+\begin{nx}
+	\begin{itemize}
+		\item Nếu hai mặt phẳng $(\alpha)$ và $(\beta)$ song song với nhau và đường thẳng $d$ nằm trong $(\alpha)$ thì $d$ và $(\beta)$ không có điểm chung, tức là $d$ song song với $(\beta)$. 
+		\item Như vậy, nếu một đường thẳng nằm trong một trong hai mặt phẳng song song thì đường thẳng đó song song với mặt phẳng còn lại.
+	\end{itemize}
+
+\end{nx}
+\subsubsection{Điều kiện và tính chất hai mặt phẳng song song}
+	\immini{
+	\begin{itemize}
+		\item Nếu mặt phẳng $(\alpha)$ chứa hai đường thẳng cắt nhau và hai đường thẳng này song song với mặt phẳng $(\beta)$ thì $(\alpha)$ và $(\beta)$ song song với nhau.
+		\item Qua một điểm nằm ngoài một mặt phẳng cho trước có một và chỉ một mặt phẳng song song với mặt phẳng đã cho.
+	\end{itemize}
+	}{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.5]
+			\begin{scope}[yshift=0cm]
+				\path
+				(0,0) coordinate (O)
+				(1.5,3) coordinate (A)
+				(6,0) coordinate (B)
+				($(A)+(B)-(O)$) coordinate (C)
+				;
+				\draw[mauchuong](O)--(A)--(C)--(B)--cycle;
+				\draw[mauchuong](2,2)--++(-20:4cm) node[above left] {$a$};
+				\draw[mauchuong](2,1)--++(20:4cm) node[right] {$b$};
+				\begin{scope}
+					\clip (A)--(O)--(B);
+					\draw[mauchuong](O) circle (1cm);
+					\draw[mauchuong]($(O)+(30:18pt)$) node{$\alpha$};
+				\end{scope}
+			\end{scope}
+			\begin{scope}[yshift=-35mm]
+				\path
+				(0,0) coordinate (O)
+				(1.5,3) coordinate (A)
+				(6,0) coordinate (B)
+				($(A)+(B)-(O)$) coordinate (C)
+				;
+				\draw[mauchuong](O)--(A)--(C)--(B)--cycle;
+				\begin{scope}
+					\clip (A)--(O)--(B);
+					\draw[mauchuong](O) circle (1cm);
+					\draw[mauchuong]($(O)+(30:18pt)$) node{$\beta$};
+				\end{scope}
+			\end{scope}
+		\end{tikzpicture}
+	}
+\immini{
+	\begin{itemize}
+		\item Cho hai mặt phẳng song song. Nếu một mặt phẳng cắt mặt phẳng này thì cũng cắt mặt phẳng kia và hai giao tuyến song song với nhau.
+	\end{itemize}
+	}{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.85]
+			\path 
+			(4,0) coordinate (u)
+			(1,1.5) coordinate (v)
+			(0,0) coordinate (q)
+			(0,2) coordinate (p)
+			($(q)+(u)$) coordinate (q1)
+			($(q)+(v)$) coordinate (q2)
+			($(q1)+(q2)-(q)$) coordinate (q3)
+			($(p)+(u)$) coordinate (p1)
+			($(p)+(v)$) coordinate (p2)
+			($(p1)+(p2)-(p)$) coordinate (p3)
+			(4,5) coordinate (r)
+			($(r)+(200:2)$) coordinate (r1)
+			($(r)+(-100:5.5)$) coordinate (r2)
+			($(r1)+(r2)-(r)$) coordinate (r3)
+			(intersection of r1--r3 and p2--p3) coordinate (a2)
+			(intersection of r1--r3 and p--p1) coordinate (a)
+			(intersection of r1--r3 and q2--q3) coordinate (b2)
+			(intersection of r1--r3 and q--q1) coordinate (b)
+			(intersection of r--r2 and p2--p3) coordinate (a3)
+			(intersection of r--r2 and p--p1) coordinate (a1)
+			(intersection of r--r2 and q2--q3) coordinate (b3)
+			(intersection of r--r2 and q--q1) coordinate (b1)
+			;
+			\draw[mauchuong]
+			(q)--(q1)--(q3)--(b3)(b2)--(q2)--(q)
+			(p)--(p1)--(p3)--(a3) (a2)--(p2)--(p)
+			(r)--(r1)--(r3)--(r2)--(b1) (b3)--(a1) (a3)--(r)
+			(a)--(a3) (b)--(b3)
+			;
+			\draw[dashed] 
+			(b1)--(b3)--(b2)
+			(a1)--(a3)--(a2)
+			;
+			\draw[mauchuong]
+			($(a)+(60:.5cm)$) node[above right] {$a$}
+			($(b)+(60:.5cm)$) node[above right] {$b$}
+			;
+			\begin{scope}
+				\clip (q1)--(q)--(q2);
+				\draw[mauchuong](q) circle (.8cm);
+				\draw[mauchuong]($(q)+(30:.5cm)$) node{$Q$};
+			\end{scope}
+			\begin{scope}
+				\clip (p1)--(p)--(p2);
+				\draw[mauchuong](p) circle (.8cm);
+				\draw[mauchuong]($(p)+(30:.5cm)$) node{$P$};
+			\end{scope}
+			\begin{scope}
+				\clip (r1)--(r)--(r2);
+				\draw[mauchuong](r) circle (.8cm);
+				\draw[mauchuong]($(r)+(230:.5cm)$) node{$R$};
+			\end{scope}
+		\end{tikzpicture}
+	}
+\subsubsection{Định lí Thalès trong không gian}
+	\immini{
+		\begin{itemize}
+			\item Ba mặt phẳng đôi một song song chắn trên hai cát tuyến phân biệt bất kì những đoạn thẳng tương ứng tỉ lệ.
+			\item Trong hình vẽ bên, ta có $\dfrac{AB}{A'B'}= \dfrac{BC}{B'C'}= \dfrac{AC}{A'C'}$.
+		\end{itemize}
+		
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.85]
+			\path
+			(4,0) coordinate (uq)
+			(3.2,0) coordinate (up)
+			(4.8,0) coordinate (ur)
+			(1,1.4) coordinate (vq)
+			(0.8,1.2) coordinate (vp)
+			(1.2,1.5) coordinate (vr)
+			(0,0) coordinate (q)
+			(0.75,2) coordinate (p)
+			(-0.75,-2) coordinate (r)
+			($(q)+(uq)$) coordinate (q1)
+			($(q)+(vq)$) coordinate (q2)
+			($(q1)+(q2)-(q)$) coordinate (q3)
+			($(p)+(up)$) coordinate (p1)
+			($(p)+(vp)$) coordinate (p2)
+			($(p1)+(p2)-(p)$) coordinate (p3)
+			($(r)+(ur)$) coordinate (r1)
+			($(r)+(vr)$) coordinate (r2)
+			($(r1)+(r2)-(r)$) coordinate (r3)
+			(2.5,4) coordinate (x)
+			(1,-3) coordinate (x4)
+			(3,4) coordinate (y)
+			(4,-3) coordinate (y4)
+			(intersection of x--x4 and p--p1) coordinate (x1) 
+			(intersection of x--x4 and q--q1) coordinate (x2) 
+			(intersection of x--x4 and r--r1) coordinate (x3) 
+			(intersection of y--y4 and p--p1) coordinate (y1) 
+			(intersection of y--y4 and q--q1) coordinate (y2) 
+			(intersection of y--y4 and r--r1) coordinate (y3) 
+			($(x)!.7!(x1)$) coordinate (A)
+			($(x)!.81!(x2)$) coordinate (B)
+			($(x)!.8!(x3)$) coordinate (C)
+			($(y)!.6!(y1)$) coordinate (A')
+			($(y)!.85!(y2)$) coordinate (B')
+			($(y)!.93!(y3)$) coordinate (C')
+			;
+			\draw[mauchuong]
+			(p)--(p1)--(p3)--(p2)--cycle
+			(q)--(q1)--(q3)--(q2)--cycle
+			(r)--(r1)--(r3)--(r2)--cycle
+			(x)--(A) (x1)--(B) (x2)--(C) (x3)--(x4)
+			(y)--(A') (y1)--(B') (y2)--(C') (y3)--(y4)
+			(A)--(A') (B)--(B') (C)--(C')
+			;
+			\draw[dashed] 
+			(A)--(x1) (B)--(x2) (C)--(x3)
+			(A')--(y1) (B')--(y2) (C')--(y3)
+			;
+			\begin{scope}
+				\clip (q1)--(q)--(q2);
+				\draw[mauchuong](q) circle (.8cm);
+				\draw[mauchuong]($(q)+(30:.5cm)$) node{$Q$};
+			\end{scope}
+			\begin{scope}
+				\clip (p1)--(p)--(p2);
+				\draw[mauchuong](p) circle (.8cm);
+				\draw[mauchuong]($(p)+(30:.5cm)$) node{$P$};
+			\end{scope}
+			\begin{scope}
+				\clip (r1)--(r)--(r2);
+				\draw[mauchuong](r) circle (.8cm);
+				\draw[mauchuong]($(r)+(30:.5cm)$) node{$R$};
+			\end{scope}
+			\foreach \p/\g in {A/180, B/180, C/180, A'/0, B'/0, C'/0}
+			\draw[fill=black] (\p) circle (1pt) node[shift=(\g:3mm)] {$\p$};
+			\draw[mauchuong](x) node[below left] {$d$};
+			\draw[mauchuong](y) node[below right] {$d'$};
+		\end{tikzpicture}
+	}
+\subsubsection{Hình lăng trụ và hình hộp}
+	\immini
+	{
+		\begin{itemize}
+			\item Cho hai mặt phẳng song song $(\alpha)$ và $(\alpha')$. Trên $(\alpha)$ cho đa giác lồi $A_1A_2\ldots A_n$. Qua các đỉnh $A_1$, $A_2$, $\ldots$, $A_n$ vẽ các đường thẳng đôi một song song và cắt mặt phẳng $(\alpha')$ tại $A'_1$, $A'_2$, $\ldots$, $A'_n$. Hình gồm hai đa giác $A_1A_2\ldots A_n$, $A'_1A'_2\ldots A'_n$ và các tứ giác $A_1A'_1A_2A'_2$, $A_2A'_2A_3A'_3$, $\ldots$, $A_nA'_nA_1A'_1$ được gọi là \emph{hình lăng trụ} và kí hiệu là $A_1A_2\ldots A_n.A'_1A'_2\ldots A'_n$.
+			\begin{itemize}
+				\item Các điểm $A_1$, $A_2$, $\ldots$, $A_n$ và $A'_1$, $A'_2$, $\ldots$, $A'_n$ được gọi là các \textit{đỉnh}, các đoạn thẳng $A_1A'_1$, $A_2A'_2$, $\ldots$, $A_nA'_n$ được gọi là các \textit{cạnh bên}, các đoạn thẳng $A_1A_2$, $A_2A_3$, $\ldots$, $A_nA_1$ và $A'_1A'_2$, $A'_2A'_3$, $\ldots$, $A'_nA'_1$ được gọi là các \textit{cạnh đáy} của hình lăng trụ.
+				
+			\end{itemize}
+		\end{itemize}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\path 
+			(0,0) coordinate (p)
+			(5.5,0) coordinate (p1)
+			(1,2) coordinate (p2)
+			($(p1)+(p2)-(p)$) coordinate (p3)
+			(0,-4) coordinate (h)
+			($(p)+(h)$) coordinate (q)
+			($(p1)+(h)$) coordinate (q1)
+			($(p2)+(h)$) coordinate (q2)
+			($(p3)+(h)$) coordinate (q3)
+			(1.5,1) coordinate (a1)
+			(2.2,.3) coordinate (a2)
+			(4,.5) coordinate (a3)
+			(5,1.2) coordinate (a4)
+			(2.7,1.5) coordinate (a5)
+			(0.7,-4) coordinate (u)
+			($(a1)+(u)$) coordinate (b1)
+			($(a2)+(u)$) coordinate (b2)
+			($(a3)+(u)$) coordinate (b3)
+			($(a4)+(u)$) coordinate (b4)
+			($(a5)+(u)$) coordinate (b5)
+			(intersection of q--q1 and a1--b1) coordinate (x1)
+			(intersection of q--q1 and a2--b2) coordinate (x2)
+			(intersection of q--q1 and a3--b3) coordinate (x3)
+			(intersection of q3--q1 and a4--b4) coordinate (x4)
+			(intersection of q--q1 and a5--b5) coordinate (x5)
+			(intersection of p--p1 and a1--b1) coordinate (y1)
+			(intersection of p--p1 and a2--b2) coordinate (y2)
+			(intersection of p--p1 and a3--b3) coordinate (y3)
+			(intersection of p--p1 and a4--b4) coordinate (y4)
+			(intersection of p--p1 and a5--b5) coordinate (y5)
+			($(a1)!-.3!(b1)$) coordinate (a1t)
+			($(a2)!-.3!(b2)$) coordinate (a2t)
+			($(a3)!-.3!(b3)$) coordinate (a3t)
+			($(a4)!-.3!(b4)$) coordinate (a4t)
+			($(a5)!-.3!(b5)$) coordinate (a5t)
+			($(a1)!1.5!(b1)$) coordinate (b1d)
+			($(a2)!1.3!(b2)$) coordinate (b2d)
+			($(a3)!1.3!(b3)$) coordinate (b3d)
+			($(a4)!1.3!(b4)$) coordinate (b4d)
+			($(a5)!1.7!(b5)$) coordinate (b5d)
+			;
+			\fill[gray!10] 
+			(a1)--(a2)--(a3)--(a4)--(a5)--cycle
+			(b1)--(b2)--(b3)--(b4)--(b5)--cycle
+			;
+			\draw[mauchuong]
+			(p)--(p1)--(p3)--(p2)--cycle
+			(q)--(q1)--(q3)--(q2)--cycle
+			(a1)--(a2)--(a3)--(a4)--(a5)--cycle
+			(b1)--(b2)--(b3)--(b4)
+			(y1)--(b1) (y2)--(b2) (y3)--(b3) (y4)--(b4)
+			(a1)--(a1t) (a2)--(a2t) (a3)--(a3t) (a4)--(a4t) (a5)--(a5t)
+			(x1)--(b1d) (x2)--(b2d) (x3)--(b3d) (x4)--(b4d) (x5)--(b5d)
+			;
+			\draw[mauchuong][dashed]
+			(a5)--(b5) (b1)--(b5)--(b4)
+			(b1)--(x1) (b2)--(x2) (b3)--(x3) (b4)--(x4) (b5)--(x5)
+			(a1)--(y1) (a2)--(y2) (a3)--(y3) (a4)--(y4)
+			;
+			\begin{scope}
+				\clip (q1)--(q)--(q2);
+				\draw[mauchuong](q) circle (.8cm);
+				\draw[mauchuong]($(q)+(30:.5cm)$) node{$\alpha'$};
+			\end{scope}
+			\begin{scope}
+				\clip (p1)--(p)--(p2);
+				\draw[mauchuong](p) circle (.8cm);
+				\draw[mauchuong]($(p)+(30:.5cm)$) node{$\alpha$};
+			\end{scope}
+			\draw[fill=black] 
+			(a1) circle (1pt) node[shift=(180:3mm)] {$A_1$}
+			(a2) circle (1pt) node[shift=(200:3mm)] {$A_2$}
+			(a3) circle (1pt) node[shift=(-30:3mm)] {$A_3$}
+			(a4) circle (1pt) node[shift=(0:3mm)] {$A_4$}
+			(a5) circle (1pt) node[shift=(45:3mm)] {$A_5$}
+			(b1) circle (1pt) node[shift=(180:3mm)] {$A'_1$}
+			(b2) circle (1pt) node[shift=(200:3mm)] {$A'_2$}
+			(b3) circle (1pt) node[shift=(-30:3mm)] {$A'_3$}
+			(b4) circle (1pt) node[shift=(45:3mm)] {$A'_4$}
+			(b5) circle (1pt) node[shift=(45:3mm)] {$A'_5$}
+			;
+		\end{tikzpicture}
+	}
+\begin{itemize}
+	\item[]
+	\begin{itemize}
+		\item Hai đa giác $A_1A_2\ldots A_n$, $A'_1A'_2\ldots A'_n$ được gọi là \textit{mặt đáy} của hình lăng trụ.
+		\item Các tứ giác $A_1A'_1A_2A'_2$, $A_2A'_2A_3A'_3$, $\ldots$, $A_nA'_nA_1A'_1$ được gọi là các \emph{mặt bên} của hình lăng trụ.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Tên của hình lăng trụ được gọi dựa theo tên của đa giác đáy.
+		\end{itemize}
+	\end{luuy}
+	\item Hình lăng trụ tứ giác $ABCD.A'B'C'D'$ có hai đáy là hình bình hành được gọi là \emph{hình hộp}.
+	\begin{itemize}
+		\item Các cặp điểm $A$ và $C'$, $B$ và $D'$, $C$ và $A'$, $D$ và $B'$ được gọi là các đỉnh đối diện của hình hộp.
+		\item Các đoạn thẳng $AC'$, $BD'$, $CA'$ và $DB'$ được gọi là các đường chéo của hình hộp.
+		\item Các cặp tứ giác $ABCD$, $A'B'C'D'$, $ADD'A'$ và $BCC'B'$, $ABB'A'$ và $CDD'C'$ được gọi là hai mặt đối diện của hình hộp.
+	\end{itemize}
+\end{itemize}
+\subsubsection{Phép chiếu song song}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\tkzDefPoints{-3/0/A, 3/0/B, 4/2/C, -2/2/D, 0/1/Q, -1/2/P, -0.2/4/M, 3/1/x}
+		\tkzDefLine[parallel=through M,K=1](P,Q)\tkzGetPoint{N}
+		\tkzInterLL(M,N)(Q,x) \tkzGetPoint{M'}
+		\tkzInterLL(A,D)(P,Q) \tkzGetPoint{y}
+		\tkzInterLL(A,B)(P,Q) \tkzGetPoint{y'}
+		\tkzInterLL(M,M')(B,C) \tkzGetPoint{t}
+		\tkzDefLine[parallel=through y',K=1](P,Q)\tkzGetPoint{z}
+		\tkzDefLine[parallel=through t,K=1](P,Q)\tkzGetPoint{t'}
+		\tkzDrawSegments[mauchuong](A,B B,C C,D D,A P,Q M,N P,y N,M' y',z t,t')
+		\tkzDrawSegments[dashed,mauchuong](Q,y' M',t)
+		\coordinate (i) at ($(M')!1.2!(M)$);
+		\tkzDrawSegment[mauchuong](M,i)
+		\tkzDrawPoints(M,M')
+		\tkzLabelSegment[above left=0.4](P,y){$\Delta$}
+		\tkzLabelPoints[above](M',M)
+		\tkzMarkAngle[size=0.8cm,opacity=.5,mark=,mauchuong](B,A,D)
+		\tkzLabelAngle[pos=-0.5](D,A,B){$\alpha$}
+	\end{tikzpicture}
+\end{center}
+\begin{itemize}
+	\item Cho mặt phẳng $(\alpha)$ và đường thẳng $\Delta$ cắt $(\alpha)$. Với mỗi điểm $M$ trong không gian, ta xác định điểm $M'$ như sau:
+	\begin{itemize}
+		\item Nếu $M$ thuộc $\Delta$ thì $M'$ là giao điểm của $(\alpha)$ và $\Delta$.
+		\item Nếu $M$ không thuộc $\Delta$ thì $M'$ là giao điểm của $(\alpha)$ và đường thẳng qua $M$ song song với $\Delta$.
+	\end{itemize}
+	\item Điểm $M'$ được gọi là hình chiếu song song của điểm $M$ trên mặt phẳng $(\alpha)$ theo phương $\Delta$. Phép đặt tương ứng mỗi điểm $M$ với hình chiếu $M'$ của nó được gọi là phép chiếu song song lên $(\alpha)$ theo phương $\Delta$.
+	\item Mặt phẳng $(\alpha)$ được gọi là \emph{mặt phẳng chiếu}, phương $\Delta$ được gọi là \emph{phương chiếu}.
+\end{itemize}
+\begin{itemize}
+	\item Cho hình $\mathcal{H}$. Tập hợp $\mathcal{H}'$ các hình chiếu $M'$ của các điểm $M$ thuộc $\mathcal{H}$ qua phép chiếu song song được gọi là hình chiếu của $\mathcal{H}$ qua phép chiếu song song đó.
+\end{itemize}
+\begin{note}
+	\begin{itemize}
+		\item Nếu một đường thẳng song song với phương chiếu thì hình chiếu của đường thẳng đó là một điểm.
+		\item Kể từ đây, nếu không nói gì thêm ta chỉ xét các phép chiếu mà phương chiếu không song song với mặt phẳng chiếu.
+	\end{itemize}
+\end{note}
+\subsubsection{Tính chất của phép chiếu song song}
+	\begin{itemize}
+		\item Phép chiếu song song biến ba điểm thẳng hàng thành ba điểm thẳng hàng và không làm thay đổi thứ tự ba điểm đó. Phép chiếu song song biến đường thẳng thành đường thẳng, tia thành tia, đoạn thẳng thành đoạn thẳng.
+		\item Phép chiếu song song biến hai đường thẳng song song thành hai đường thẳng song song hoặc trùng nhau.
+		\item Phép chiếu song song giữ nguyên tỉ số độ dài của hai đoạn thẳng cùng nằm trên một đường thẳng hoặc nằm trên hai đường thẳng song song.
+	\end{itemize}
+\subsubsection{Hình biểu diễn của một hình không gian}
+\begin{itemize}
+	\item Hình biểu diễn của một hình trong không gian là hình chiếu song song của hình đó trên một mặt phẳng theo một phương chiếu nào đó hoặc hình đồng dạng với hình chiếu đó.
+	Khi hình phẳng nằm trong mặt phẳng không song song với phương chiếu thì hình biểu diễn của hình phẳng đó có các tính chất sau:	
+	\begin{itemize}
+		\item Hình biểu diễn của một tam giác (cân, đều, vuông) là một tam giác.
+		\item Hình biểu diễn của hình vuông, hình chữ nhật, hình thoi, hình bình hành là hình bình hành.
+		\item Hình biểu diễn của hình thang $ABCD$ với $AB\parallel CD$ là một hình thang $A'B'C'D'$ với $A'B'\parallel C'D'$ thoả mãn $\dfrac{AB}{CD}=\dfrac{A'B'}{C'D'}$.
+	\end{itemize}
+\end{itemize}
+\end{tomtat}

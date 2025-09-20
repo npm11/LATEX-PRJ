@@ -1,0 +1,289 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{BÀI TOÁN VỀ SỐ, CHỮ SỐ}
+	{LỚP 3}
+	%	{}
+	{Năm học: \namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\subsection{KIẾN THỨC, KĨ NĂNG CẦN CÓ}
+\begin{enumerate}[$\bullet$]
+	\item Cấu tạo số, vị trí các hàng, giá trị của các chữ số tại các hàng.
+	\item So sánh, sắp xếp các số có nhiều chữ số.
+\end{enumerate}
+
+\subsection{KIẾN THỨC CẦN NHỚ}
+\begin{enumerate}[$\bullet$]
+	\item Từ điều kiện lập số để đưa ra số lựa chọn chữ số cho các hàng.
+	\item Các số có $1$; $2$; $3$; $\dots $ chữ số viết liên tiếp sử dụng số chữ số khác nhau để viết.
+\end{enumerate}
+
+
+
+
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Lập số}
+	\begin{pp}[LIỆT KÊ]
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Phân tích đặc điểm số cần lập, chú ý các từ khóa quan trọng.
+			\item Liệt kê các số thỏa mãn điều kiện.
+			\item Đếm các số thỏa mãn điều kiện.
+			\item Kết luận.
+		\end{enumerate}
+	\end{pp}
+	\begin{pp}[SƠ ĐỒ HÌNH CÂY]
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Phân tích đặc điểm số cần lập, chú ý các từ khóa quan trọng.
+			\item Sử dụng sơ đồ hình cây để minh họa các số thỏa mãn điều kiện.
+			\item Đếm các số thỏa mãn điều kiện.
+			\item Kết luận.
+		\end{enumerate}
+	\end{pp}
+	\begin{pp}[CHỌN TỪNG SỐ]
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Phân tích đặc điểm số cần lập, chú ý các từ khóa quan trọng.
+			\item Xác định số cách chọn từng số.
+			\begin{enumerate}[\color{mautuongphan}$+$]
+				\item Chọn số thứ nhất có $a_1$ cách.
+				\item Chọn số thứ hai có $a_2$ cách.
+				\item $\ldots$
+				\item Chọn số thứ $n$ có $a_n$ cách.
+			\end{enumerate}
+			\item Các số thỏa mãn điều kiện là $a_1\times a_2\times\cdots\times a_n$.
+			\item Kết luận.
+		\end{enumerate}
+	\end{pp}
+	\begin{note}
+		\begin{enumerate}[$\bullet$]
+			\item Số có các chữ số khác nhau (số có các chữ số đôi một khác nhau) có nghĩa là mỗi chữ số chỉ được xuất hiện một lần.
+			\item Chữ số $0$ không thể ở chữ số hàng lớn nhất.
+			\item Khi tính tổng phải nhận xét giá trị mỗi chữ số đứng ở mỗi hàng.
+		\end{enumerate}
+	\end{note}
+\end{dang}
+
+
+\begin{vd}
+	Từ ba chữ số $3$; $4$; $5$, viết được tất cả bao nhiêu số:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item có ba chữ số (các chữ số có thể lặp lại)?
+		\item có ba chữ số khác nhau? 
+	\end{enumerate}
+	\loigiai{
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Có $3$ cách chọn chữ số hàng trăm là $3$; $4$ hoặc $5$.\\
+		Với mỗi cách chọn chữ số hàng trăm, có $3$ cách chọn chữ số hàng chục.\\
+		Với mỗi cách chọn chữ số hàng chục, có $3$ cách chọn chữ số hàng đơn vị.\\
+		Vậy viết được tất cả \[3\times 3\times 3\SP=27~\text{(số)}.\]
+		\UP\dapso{$27$ số}
+		\item Có $3$ cách chọn chữ số hàng trăm là $3$; $4$ hoặc $5$.\\
+			Với mỗi cách chọn chữ số hàng trăm, có $2$ cách chọn chữ số hàng chục.\\
+			Với mỗi cách chọn chữ số hàng chục, chỉ còn $1$ cách chọn chữ số hàng đơn vị.\\
+			Vậy viết được tất cả \[3\times 2\times 1\SP=6~\text{(số)}.\]
+			\UP\dapso{$6$ số}
+	\end{enumerate}
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Đếm số chữ số}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}1)]
+			 \item Xác định số các số có $1$ chữ số, số có $2$ chữ số, $\ldots$, có $n$ chữ số. 
+			\item Đếm số chữ số
+			\begin{enumerate}[\color{mautuongphan}$+$]
+				\item Số chữ số của số có $1$ chữ số là $1$.
+				\item Số chữ số của số có $2$ chữ số là $2$.
+				\item $\ldots$
+				\item Số chữ số của số có $n$ chữ số là $n$.
+			\end{enumerate}
+			\item Tính tổng các chữ số cần dùng.
+			\item Kết luận.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Để viết liền nhau các số liên tiếp từ $1$ đến $18$ cần dùng bao nhiêu chữ số?
+	\loigiai{
+	Từ $1$ đến $9$ có $9$ số có một chữ số. \\
+	Số chữ số cần dùng là: \[9\times 1=9~\text{(chữ số)}.\]
+	Từ $10$ đến $18$ có $9$ số có hai chữ số. \\
+	Số chữ số cần dùng là: \[9\times 2=18~\text{(chữ số)}.\]
+	Để viết từ $1$ đến $18$ cẩn số chữ số là: \[9+18\SP=27~\text{(chữ số)}.\]
+	\UP\dapso{$27$ chữ số}
+
+	}
+	
+\end{vd}
+
+
+
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+
+%%==========Bài 1
+\begin{bt}
+	Cho ba chữ số $3$; $7$; $8$. Hỏi lập được bao nhiêu số có ba chữ số (có thế giống nhau) từ các chữ số trên?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Cho ba chữ số $1$; $4$; $5$. Hỏi lập được bao nhiêu số có ba chữ số khác nhau từ các chữ số trên?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Cho bốn chữ số $1$; $3$; $5$; $6$. Hỏi lập được bao nhiêu số có ba chữ số (có thế giống nhau) từ các chữ số trên?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Cho bốn chữ số $2$; $5$; $8$. Hỏi lập được bao nhiêu số có ba chữ số khác nhau từ các chữ số trên?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	Cho bốn chữ số $0$; $2$; $3$; $4$.
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Lập được bao nhiêu số có ba chữ số từ bốn chữ số trên?
+		\item Lập được bao nhiêu số có bốn chữ số khác nhau từ bốn chữ số trên? 
+	\end{enumerate}
+	
+\oli{12}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Cho bốn chữ số $4$; $5$; $7$; $9$.
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Lập được bao nhiêu số chẵn có ba chữ số khác nhau từ các chữ số trên?
+		\item Lập được bao nhiêu số lẻ có ba chữ số từ các số trên? 
+	\end{enumerate}
+	
+\oli{12}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Cho các chữ số $2$; $7$; $8$; $9$.
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Lập được bao nhiêu số chẵn có ba chữ số khác nhau từ các số trên?
+		\item Lập được bao nhiêu số lẻ có ba chữ số khác nhau từ các số trên? 
+	\end{enumerate}
+\oli{12}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Cho bốn chữ số $0$; $3$; $5$; $8$.
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Lập được bao nhiêu số có hai chữ số khác nhau lớn hơn $50$?
+		\item Lập được bao nhiêu số có ba chữ số khác nhau nhỏ hơn $385$?
+	\end{enumerate}
+\oli{12}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Có bao nhiêu số có ba chữ số, biết rằng chữ số hàng trăm gấp $2$ lần chữ số hàng chục và hơn chữ số hàng đơn vị là $1$?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	Để viết liền nhau các số liên tiếp từ $1$ đến $20$ cần dùng bao nhiêu chữ số?
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+	Để viết liền nhau các số liên tiếp từ $91$ đến $110$ cần dùng bao nhiêu chữ số?
+\oli{10}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Để viết liền nhau các số lẻ liên tiếp từ $1$ đến $31$ cần dùng bao nhiêu chữ số?
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	Để viết liền nhau các số chẵn liên tiếp từ $2$ đến $100$ cần dùng bao nhiêu chữ số lẻ?
+\oli{10}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+	(\faStar) Nam viết các số liên tiếp từ $1$ đến một số nào đó lên bảng. Sau khi viết xong, Nam nhận thấy mình đã sử dụng $29$ chữ số. Hỏi số cuối cùng Nam viết lên bảng là số nào?
+\oli{10}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+	(\faStar\faStar) Số $121$; $343$; $575$ khi đọc xuôi hay đọc ngược đều được một số giống nhau. Có bao nhiêu số có ba chữ số có tính chất như vậy?
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

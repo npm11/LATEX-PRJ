@@ -1,0 +1,321 @@
+\begin{dang}{Tính xác suất theo công thức xác suất toàn phần} 
+	Với hai biến cố $A$ và $B$ tùy ý thì
+	$$\mathrm{P}(A)=\mathrm{P}(B)\cdot\mathrm{P}(A|B)+\mathrm{P}(\overline{B})\cdot\mathrm{P}(A|\overline{B}).$$
+\end{dang}
+
+\subsubsection{Ví dụ mẫu}
+
+\begin{vd}[CD, Mức độ 1]%[Trần Ngọc Thành]%[2D5H2-2]
+	Cho hai biến cố $A$, $B$ với $\mathrm{P}(B)=0{,}6$; $\mathrm{P}(A|B) =0{,}7$ và $\mathrm{P}\left(A|\overline{B}\right)=0{,}4$. Tính $\mathrm{P}(A)$
+	\loigiai{
+		Ta có $\mathrm{P}\left(\overline{B}\right)= 1- \mathrm{P}(B) = 1-0{,}6 = 0{,}4$.\\
+		Áp dụng công thức xác suất toàn phần, ta có
+		\[\mathrm{P}(A) = \mathrm{P}(A|B)\cdot \mathrm{P}(B) + \mathrm{P}\left(A|\overline{B}\right)\cdot \mathrm{P}\left(\overline{B}\right)= 0{,}7\cdot 0{,}6 + 0{,}4\cdot 0{,}4=0{,}58.\]
+	}
+\end{vd}
+%\begin{vd}[KNTT, Mức độ 2]%[Trần Ngọc Thành]%[2D5H2-2]
+%	\immini{
+%		Số khán giả đến xem buổi biểu diễn ca nhạc ngoài trời phụ thuộc vào thời tiết. Giả sử, nếu trời không mưa thì xác suất để bán hết vé là $0{,}9$; còn nếu trời mưa thì xác suất để bán hết vé chỉ là $0{,}4$. Dự báo thời tiết cho thấy xác suất để trời mưa vào buổi biểu diễn là $0{,}75$. Nhà tổ chức sự kiện quan tâm đến xác suất để bán được hết vé là bao nhiêu.
+%		
+%	}{		\includegraphics[scale=0.35]{images/im2D5-2-1.png}}
+%	Gọi $A$ là biến cố \lq \lq Trời mưa\rq \rq~và $B$ là biến cố \lq \lq Bán hết vé\rq \rq~trong tình huống.
+%	\begin{enumerate}[a)]
+%		\item Tính $\mathrm{P}(A), \mathrm{P}(\overline{A}), \mathrm{P}(B \mid A), \mathrm{P}(B \mid \overline{A})$.
+%		\item Tính xác suất để nhà tổ chức sự kiện bán hết vé.
+%	\end{enumerate}
+%	\loigiai{
+%		\begin{enumerate}[a)]
+%			\item $\mathrm{P}(A)=0{,}75$; $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=0{,}25$; $\mathrm{P}(B\mid A)=0{,}4$; $\mathrm{P}(B\mid \overline{A})=0{,}9$.
+%			\item 	Ta có $\mathrm{P}(B)= \mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A}) = 0{,}75\cdot 0{,}4 +0{,}25\cdot 0{,}9=0{,}525$.
+%	\end{enumerate}}
+%\end{vd}
+\begin{vd}[KNTT, Mức độ 2]%[Trần Ngọc Thành]%[2D5H2-2]
+	Trong một kì thi tốt nghiệp trung học phổ thông, một tỉnh X có $80 \%$ học sinh lựa chọn tổ hợp A00 (gồm các môn Toán, Vật lí, Hoá học). Biết rằng, nếu một học sinh chọn tổ hợp A00 thì xác suất để học sinh đó đỗ đại học là 0{,}6; còn nếu một học sinh không chọn tổ hợp A00 thì xác suất để học sinh đó đỗ đại học là 0{,}7. Chọn ngẫu nhiên một học sinh của tỉnh X đã tốt nghiệp trung học phổ thông trong kì thi trên. Tính xác suất để học sinh đó đỗ đại học.
+	\loigiai{Gọi $A$ là biến cố: \lq \lq Học sinh đó chọn tổ hợp A00\rq \rq~; $B$ là biến cố: \lq \lq Học sinh đó đỗ đại học\rq \rq.\\
+		Ta cần tính $\mathrm{P}(B)$. Theo công thức xác suất toàn phần, ta cần biết: $\mathrm{P}(A), \mathrm{P}(\overline{A}), \mathrm{P}(B \mid A)$ và $\mathrm{P}(B \mid \overline{A})$.\\
+		Ta có: $\mathrm{P}(A)=0{,}8; \mathrm{P}(\overline{A})=1-\mathrm{P}(A)=1-0{,}8=0{,}2$.\\
+		$\mathrm{P}(B \mid A)$ là xác suất để một học sinh đỗ đại học với điều kiện học sinh đó chọn tổ hợp $A 00$ \\$\Rightarrow \mathrm{P}(B \mid A)=0{,}6$.\\
+		$\mathrm{P}(B \mid \overline{A})$ là xác suất để một học sinh đỗ đại học với điều kiện học sinh đó không chọn tổ hợp $\mathrm{A} 00$\\$ \Rightarrow \mathrm{P}(B \mid \overline{A})=0{,}7$.\\
+		Thay vào công thức xác suất toàn phần ta được:$$\mathrm{P}( B)={\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})}={0{,}8 \cdot 0{,}6+0{,}2 \cdot 0{,}7} = 0{,}62.$$}
+\end{vd}
+\begin{vd}[CD, Mức độ 3]%[Trần Ngọc Thành]%[2D5H2-2]
+	Một hộp có $60$ viên bi màu xanh và $40$ viên bi màu đỏ; các viên bi có kích thước và khối lượng như nhau. Sau khi thống kê, người ta thấy: có $50\%$ số viên bi màu xanh có dán nhãn và $75\%$ số viên bi màu đỏ có dán nhãn; những viên bi còn lại không có dán nhãn.
+	\begin{enumerate}
+		\item Chọn số thích hợp cho $\boxed{?}$ trong bảng (đơn vị: viên bi).
+		\begin{center}
+			\begin{tabular}{|c|C{3cm}|C{3cm}|}
+				\hline 
+				\diaghead{Dán nhãn Màu bi}{\normalsize Màu bi}{\normalsize Dán nhãn} & Có dán nhãn & Không dán nhãn \\
+				\hline 
+				Đỏ & $\boxed{?}$ & $\boxed{?}$ \\
+				\hline
+				Xanh & $\boxed{?}$ & $\boxed{?}$\\
+				\hline
+			\end{tabular}
+		\end{center}
+		\item Lấy ra ngẫu nhiên một viên bi trong hộp. Sử dụng công thức xác suất toàn phần, tính xác suất để viên bi được lấy ra có dán nhãn.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Số viên bi màu đỏ có dán nhãn là $75\%\cdot 40 = 30$ (viên bi).\\
+			Số viên bi màu xanh có dãn nhẫn là $50\%\cdot 60 = 30$ (viên bi).\\
+			\begin{center}
+				\begin{tabular}{|c|C{2.75cm}|C{2.75cm}|}
+					\hline 
+					\diaghead{Dán nhãn Màu bi}{\normalsize Dán nhãn}{\normalsize Màu bi} & Có dán nhãn & Không dán nhãn \\
+					\hline 
+					Đỏ & $30$ & $10$ \\
+					\hline
+					Xanh & $30$ & $30$\\
+					\hline
+				\end{tabular}
+			\end{center}
+			Sau khi hoàn thiện bảng $3$ ta được bảng $4$ (đơn vị: viên bi).
+			\item Xét hai biến cố sau
+			\begin{itemize}
+				\item[] $A$: \lq\lq Viên bi được chọn ra có dãn nhãn\rq\rq.
+				\item[] $B$: \lq\lq Viên bi được chọn ra có màu đỏ\rq\rq. 
+			\end{itemize} 
+			Khi đó, ta có
+			\begin{listEX}[3]
+				\item[] $\mathrm{P}(B)=\dfrac{40}{100} = \dfrac{2}{5}$;
+				\item*[] $\mathrm{P}\left(\overline{B}\right)= 1 - \mathrm{P}(B)=1-\dfrac{2}{5}=\dfrac{3}{5}$;
+				\item[] $\mathrm{P}(A|B) = \dfrac{30}{40}=\dfrac{3}{4}$;
+				\item*[] $\mathrm{P}\left(A|\overline{B}\right)=\dfrac{30}{60}=\dfrac{1}{2}$.
+			\end{listEX}
+			Áp dụng công thức tính xác suất toàn phần, ta có 
+			\[\mathrm{P}(A) = \mathrm{P}(B)\cdot\mathrm{P}\left(A|B\right) + \mathrm{P}\left(\overline{B}\right)\cdot\mathrm{P}\left(A|\overline{B}\right) = \dfrac{2}{3}\cdot \dfrac{3}{4} + \dfrac{3}{5}\cdot \dfrac{1}{2}=\dfrac{4}{5}.\]
+			Vậy xác suất để viên bi được lấy ra có dãn nhãn bằng $\dfrac{4}{5}$.
+		\end{enumerate}
+	}
+\end{vd}
+%Ví dụ 3
+\begin{vd}[CD, Mức độ 3]%[Trần Ngọc Thành]%[2D5H2-2]
+	Trong trò chơi hái hoa có thưởng của lớp 12A, cô giáo treo $10$ bông hoa trên cành cây, trong đó có $5$ bông hoa chưa phiếu có thưởng. Bạn Bình hái bông hoa đầu tiên, sau đó bạn An hái bông hoa thứ hai.
+	\begin{enumerate}
+		\item Vẽ sơ đồ cây biểu thị tình huống trên.
+		\item Từ đó, tính xác suất bạn An hái được bông hoa chứa phiếu có thưởng.
+	\end{enumerate}
+	\loigiai{
+		Xét hai biến cố
+		\begin{itemize}
+			\item[] $A$: \lq\lq Bông hoa bạn An hái được chứa phiếu có thưởng\rq\rq.
+			\item[] $B$: \lq\lq Bông hoa bạn Bình hái được chứa phiếu có thưởng\rq\rq. 
+		\end{itemize}
+		Khi đó, ta có
+		\begin{listEX}[3]
+			\item[] $\mathrm{P}(B)=\dfrac{5}{10}=\dfrac{1}{2}$
+			\item*[] $\mathrm{P}\left(\overline{B}\right) = 1 - \mathrm{P}(B)=1-\dfrac{1}{2}=\dfrac{1}{2}$
+			\item[] $\mathrm{P}(A|B)=\dfrac{4}{9}$
+			\item*[] $\mathrm{P}\left(A|\overline{B}\right)=\dfrac{5}{9}$.
+		\end{listEX}
+		\begin{enumerate}
+			\item Sơ đồ hình cây biểu thị tình huống đã cho là
+			\begin{center}
+				\begin{tikzpicture}[->,>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+					\def\xmot{3}
+					\def\xhai{8}
+					\node (O) at (0,0){};
+					\node (B) at (\xmot,1){$B$};
+					\node (B1) at (\xmot,-1){$\overline{B}$};
+					\node (BA) at (\xhai,2){$A$};
+					\node (BA1) at (\xhai,0.3){$\overline{A}$};
+					\node (B1A) at (\xhai,-0.3){$A$};
+					\node (B1A1) at (\xhai,-1.75){$\overline{A}$};
+					
+					\foreach \x/\y/\p/\l in 
+					{
+						O/B/above/$\mathrm{P}(B)=\dfrac{1}{2}$,
+						B/BA/above/$\mathrm{P}(A|B)=\dfrac{4}{9}$,
+						B/BA1//,
+						O/B1/below/$\mathrm{P}\left(\overline{B}\right)=\dfrac{1}{2}$,
+						B1/B1A/above/$\mathrm{P}\left(A|\overline{B}\right)=\dfrac{5}{9}$,
+						B1/B1A1//
+					}
+					{
+						\draw[->] (\x)--(\y)node[midway,\p,scale=0.8,sloped]{\l};
+					}
+					\node (mot) at (\xmot,4) {Bông hoa bạn Bình hái ra};
+					\node (hai) at (\xhai,4) {Bông hoa bạn An hái ra};
+					\draw[->,thick,orange] (mot)--(B);
+					\draw[->,thick,orange] (hai)--(BA);
+				\end{tikzpicture}
+			\end{center}
+			\item Áp dụng công thức tính xác suất toàn phần, ta có:
+			\[\mathrm{P}(A) = \mathrm{P}(B)\cdot\mathrm{P}\left(A|B\right) + \mathrm{P}\left(\overline{B}\right)\cdot\mathrm{P}\left(A|\overline{B}\right) = \dfrac{1}{2}\cdot \dfrac{4}{9} + \dfrac{1}{2}\cdot\dfrac{5}{9}=\dfrac{1}{2}.\]
+			Vậy xác suất bạn An hái được bông hoa chứa phiếu có thưởng bằng $\dfrac{1}{2}$.
+		\end{enumerate}
+	}
+\end{vd}
+\begin{vd}[KNTT, Mức độ 2]%[Trần Ngọc Thành]%[2D5H2-2]%[2D5H2-2]
+	Trong quân sự, một máy bay chiến đấu của đối phương có thể xuất hiện ở vị trí X với xác suất 0{,}55. Nếu máy bay đó không xuất hiện ở vị trí X thì nó xuât hiện ở vị trí Y. Để phòng thủ, các bệ phóng tên lửa được bố trí tại các vị trí X và Y. Khi máy bay đối phương xuất hiện ở vị trí X hoặc Y thì tên lửa sẽ được phóng để hạ máy bay đó.\\
+	Xét phương án tác chiến sau: Nếu máy bay xuất hiện tại X thì bắn 2 quả tên lửa và nếu máy bay xuất hiện tại Y thì bắn 1 quả tên lửa.\\
+	Biết rằng, xác suất bắn trúng máy bay của mỗi quả tên lửa là 0{,}8 và các bệ phóng tên lửa hoạt động độc lập. Máy bay bị bắn hạ nếu nó trúng ít nhất 1 quả tên lửa. Xác suất bắn hạ máy bay đối phương trong phương án tác chiến nêu trên là
+	\choice
+	{\True $0{,}888$}
+	{$0{,}808$}
+	{$0{,}96$}
+	{$0{,}8$}
+	\loigiai{Xét biến cố $A$: \lq \lq Máy bay xuất hiện ở vị trí X\rq \rq, điều đó có nghĩa là biến cố $\overline{A}$: \lq \lq Máy bay xuất hiện ở vị trí Y\rq \rq. Xét biến cố $B$: \lq \lq Máy bay bị bắn hạ\rq \rq. \\
+		Ta có $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$.
+		\begin{itemize}
+			\item Tính $\mathrm{P}(A)$, $\mathrm{P}(\overline{A})$: $\mathrm{P}(A)=0{,}55$ và $\mathrm{P}(\overline{A})=0{,}45$.
+			\item Tính $\mathrm{P}(B\mid A)$: Đây là xác suất để máy bay bị bắn hạ tại vị trí X. Máy bay bị bắn hạ nếu nó trúng ít nhất một 1 quả tên lửa (trong 2 quả tên lửa đối với máy bay ở vị trí X), mà xác suất bắn trúng máy bay của mỗi quả tên lửa là $0{,}8$, vậy $\mathrm{P}(B\mid A)=1-\left(1-0{,}8\right)\left(1-0{,}8\right)=0{,}96$.
+			\item Tính $\mathrm{P}(B\mid \overline{A})$: Đây là xác suất để máy bay bị bắn hạ tại vị trí Y. Máy bay bị bắn hạ nếu nó trúng ít nhất một 1 quả tên lửa (trong 1 quả tên lửa đối với máy bay ở vị trí Y), mà xác suất bắn trúng máy bay của mỗi quả tên lửa là $0{,}8$, vậy $\mathrm{P}(B\mid \overline{A})=0{,}8$.
+		\end{itemize}
+		Vậy $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})=0{,}55\cdot 0{,}96+0{,}45\cdot 0{,}8=0{,}888$. \\
+		Vậy xác suất để máy bay bị bắn hạ là $0{,}888$.
+	}
+\end{vd}
+\begin{vd}[CKP, Mức độ 3]%[Trần Ngọc Thành]%[2D5H2-2]
+	Một hộp có $5$ quả cầu trắng và $10$ quả cầu đen cùng kích thước và khối lượng. Lấy ngẫu nhiên lần lượt hai quả cầu (không hoàn lại) từ hộp. Xác suất để lần thứ hai lấy được quả cầu trắng là
+	\choice
+	{$\dfrac{2}{3}$}
+	{$\dfrac{2}{7}$}
+	{$\dfrac{5}{7}$}
+	{\True $\dfrac{1}{3}$}
+	\loigiai{
+		Xét phép thử lấy ngẫu nhiên lần lượt hai quả cầu (không hoàn lại) từ hộp. Gọi:
+		\begin{itemize}
+			\item $A$ là biến cố \lq \lq Lần thứ hai lấy được quả cầu trắng\rq \rq~;
+			\item $B$ là biến cố \lq \lq Lần thứ nhất lấy được quả cầu trắng\rq \rq~;
+			\item$\overline{B}$ là biến cố \lq \lq Lần thứ nhất lấy được quả cầu đen\rq \rq~.
+		\end{itemize}
+		Ta có: 
+		$$\mathrm{P}(B)=\dfrac{5}{15}=\dfrac{1}{3};\quad \mathrm{P}(\overline{B})=\dfrac{10}{15}=\dfrac{2}{3}.$$
+		Nếu lần thứ nhất lấy được quả cầu trắng thì trong hộp còn $4$ quả cầu trắng và $10$ quả cầu đen. Do đó $\mathrm{P}(A|B)=\dfrac{4}{14}=\dfrac{2}{7}$.\\
+		Nếu lần thứ nhất lấy được quả cầu đen thì trong hộp còn $5$ quả cầu trắng và $9$ quả cầu đen. Do đó $\mathrm{P}(A|\overline{B})=\dfrac{5}{14}$.\\
+		Áp dụng công thức xác suất toàn phần, ta có:
+		$$\mathrm{P}(A) = \mathrm{P}(B)\cdot \mathrm{P}(A|B) + \mathrm{P}(\overline{B})\cdot \mathrm{P}(A|\overline{B}) =\dfrac{1}{3}\cdot \dfrac{2}{7}+\dfrac{2}{3}\cdot \dfrac{5}{14}=\dfrac{1}{3}.$$
+		Vậy xác suất để lần thứ hai lấy được quả cầu trắng bằng $\dfrac{1}{3}$.
+	}
+\end{vd}
+
+\begin{vd}[CTST, Mức độ 2]%[Trần Ngọc Thành]%[ID6]
+	\immini{Cho sơ đồ hình cây như hình bên. Mỗi khẳng định dưới đây \textbf{đúng} hay \textbf{sai}?
+		\choiceTF[t]
+		{\True  $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$}
+		{$\mathrm{P}(B\mid A)=0\text{,}6$}
+		{\True $\mathrm{P}(B)=0\text{,}62$}
+		{ $\mathrm{P}(\overline{B})=0\text{,}4$}
+	}{\begin{tikzpicture}[scale=0.2,>=stealth]
+			\tikzstyle{block} = [rectangle, draw, fill=blue!10\text{,} rounded corners, text centered, text width = 10em, minimum height = 2em]
+			\node (c1) {};
+			\node (c2)[above right = 1.5cm of c1] {$A$};
+			\node at (0.5,5){\fbox{$0\text{,}2$}};
+			\node at (0.5,-5){\fbox{$0\text{,}8$}};
+			\node (c3) [below right= 1.5cm of c1]{$\overline{A}$};
+			\node at (12,11.5){\fbox{$0\text{,}7$}};
+			\node (c4) at (21.5, 12){$B$};
+			\node (c5) at (21.5, 2){$\overline{B}$};
+			\node at (12,3){\fbox{$0\text{,}3$}};
+			\node (c6) at (21.5, -4){$B$};
+			\node at (12,-4){\fbox{$0\text{,}6$}};
+			\node (c7) at (21.5, -14){$\overline{B}$};
+			\node at (12,-13){\fbox{$0\text{,}4$}};
+			\draw[->] (c1.east) -- (c2.west);
+			\draw[->] (c1.east) -- (c3.west);
+			\draw[->] (c2.east) -- (c4.west);
+			\draw[->] (c2.east) -- (c5.west);
+			\draw[->] (c3.east) -- (c6.west);
+			\draw[->] (c3.east) -- (c7.west);
+	\end{tikzpicture}}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch 
+			Công thức xác xuất toàn phần\\
+			$\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$.
+			\itemch Dựa vào sơ đồ cây ta có\\
+			$\mathrm{P}(B\mid A)={0\text{,}7}$.
+			\itemch 	Xác suất của biến cố $B$ là $\mathrm{P}(B)=0\text{,}2\cdot 0\text{,}7+0\text{,}8\cdot 0\text{,}6=0\text{,}62$.	
+			\itemch 			
+			Ta có  $\mathrm{P}(\overline{B})=1-\mathrm{P}(B)=0\text{,}38$.
+		\end{itemchoice}
+	}
+\end{vd}
+
+\begin{vd}[Mức độ 3]%[Trần Ngọc Thành]%[2D5H2-2]
+	Hình dạng hạt của đậu Hà Lan có hai kiểu hình: hạt trơn và hạt nhăn, có hai gene ứng với hai kiểu hình này là gene trội B và gene lặn b.\\
+	Khi cho lai hai cây đậu Hà Lan, cây con lấy ngẫu nhiên một cách độc lập một gene từ cây bố và một gene từ cây mẹ để hình thành một cặp gene. Giả sử cây bố và cây mẹ được chọn ngẫu nhiên từ một quần thể các cây đậu Hà Lan, ở đó tỉ lệ cây mang kiểu gene bb, Bb tương ưng là $40 \%$ và $60 \%$.
+	\choiceTF[t]
+	{Xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có kiểu gene bb là $ 0{,}5 $}
+	{\True Xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có kiểu gene Bb là $ 0{,}5 $}
+	{ Xác suất để cây con lấy gene b từ cây bố là $ 0{,}6 $}
+	{\True Xác suất để cây con có kiểu gene bb là $ 0{,}49 $ }
+	\loigiai{Gọi $A$ là biến cố: \lq \lq Cây bố có kiểu gene bb\rq \rq;\\
+		$M$ là biến cố: \lq \lq Cây con lấy gene b từ cây bố\rq \rq;\\
+		$N$ là biến cố: \lq \lq Cây con lấy gene b từ cây mẹ\rq \rq;\\
+		$E$ là biến cố: \lq \lq Cây con có kiểu gene bb\rq \rq.\\
+		Theo giả thiết, $M$ và $N$ độc lập nên $\mathrm{P}(E)=\mathrm{P}(M) \cdot \mathrm{P}(N)$.\\
+		Tính $\mathrm{P}(M)$: Ta áp dụng công thức xác suất toàn phần:$$\mathrm{P}(M)=\mathrm{P}(A) \cdot \mathrm{P}(M \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(M \mid \overline{A}). \qquad \left(*\right)$$\\
+		Ta có $\mathrm{P}(A)=0{,}4; \mathrm{P}(\overline{A})=0{,}6$.\\
+		\begin{itemchoice}
+			\itemch 
+			$\mathrm{P}(M \mid A)$ là xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có kiểu gene bb.\\
+			Do đó $\mathrm{P}(M \mid A)=1$.
+			\itemch $\mathrm{P}(M \mid \overline{A})$ là xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có kiểu gene Bb.\\
+			Do đó $\mathrm{P}(M \mid \overline{A})=\dfrac{1}{2}$.		
+			\itemch 
+			Thay vào $\left(*\right)$ ta được: $\mathrm{P}(M)=0{,}4+0{,}3=0{,}7$.\\		
+			\itemch 	Tương tự tính được $\mathrm{P}(N)=0{,}7$.\\
+			Vậy $\mathrm{P}(E)=\mathrm{P}(M) \cdot \mathrm{P}(N)=0{,}7 \cdot 0{,}7=0{,}49$.\\
+			Từ kết quả trên suy ra trong một quần thể các cây đậu Hà Lan, mà ở đó tỉ lệ cây bố và cây mẹ mang kiểu gene bb, Bb tương ứng là $40 \%$ và $60 \%$, thì tỉ lệ cây con có kiểu gene bb là khoảng $49 \%$.
+		\end{itemchoice}	
+	}
+\end{vd}
+
+
+\begin{vd}[CTST, Mức độ 2]%[BG12-4in1, Trần Ngọc Thành]%[ID6]
+	%	\immini{
+		Vào mỗi buổi sáng ở tuyến phố H, xác suất xảy ra
+		tắc đường khi trời mưa và không mưa lần lượt là $0{,}7$
+		và $0{,}2$. Xác suất có mưa vào một buổi sáng là $0{,}1$.
+		Tính xác suất để sáng đó tuyến phố H bị tắc đường.(Làm tròn đến hàng phần trăm)\shortans{$0{,}25$}
+		%}{	\includegraphics[scale=0.1]{Images/12-SGK-CTST-6-2-3.png}		
+		\loigiai{Gọi $ A $ là biến cố \lq \lq Trời mưa vào một buổi sáng\rq \rq~và $ B $ là biến cố \lq \lq Tuyến phố H tắc đường\rq \rq .\\
+			Do xác suất xảy ra tắc đường khi trời mưa  là $ 0{,}7 $ nên $ \mathrm{P}(B|A)=0{,}7 $.\\
+			Do xác suất xảy ra tắc đường khi trời không mưa là $ 0{,}2 $ nên $ \mathrm{P}(B|\overline{A}) =0{,}2$.\\
+			Do xác suất có mưa vào một buổi sáng là $ 0{,}1 $ nên $ \mathrm{P}(A)=0{,}1 $ và $ \mathrm{P}(\overline{A})=0{,}9 $.\\
+			Áp dụng công thức xác suất toàn phần, ta có xác suất để sáng đó tuyến phố H bị tắc đường là
+			$$ \mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=0{,}1 \cdot 0{,}7+0{,}9 \cdot 0{,}2= 0{,}25.$$}
+	\end{vd}
+	
+	\begin{vd}[CTST, Mức độ 2]%[BG12-4in1, Trần Ngọc Thành]%[ID6]
+		Trong một trường học, tỉ lệ học sinh nữ là $52\%$. Tỉ lệ học sinh nữ và tỉ lệ học sinh nam
+		tham gia câu lạc bộ nghệ thuật lần lượt là $18\%$ và $15\%$. Gặp ngẫu nhiên 1 học sinh của trường.
+		Tính xác suất học sinh đó có tham gia câu lạc bộ nghệ thuật. (Làm tròn đến hàng phần trăm)
+		\shortans{$0{,}17$}
+		\loigiai{
+			\begin{listEX}
+				\item Gọi $A$ là biến cố \lq \lq Học sinh đó là nữ\rq \rq  và $B$ là biến cố \lq \lq Học sinh đó tham gia câu lạc bộ nghệ thuật\rq \rq .\\
+				Do tỉ lệ học sinh nữ là $52\%$ nên
+				\begin{center}
+					$\mathrm{P}(A)=0{,}52$ và $\mathrm{P}(\overline{A})=1-0{,}52=0{,}48$.
+				\end{center}
+				Do tỉ lệ học sinh nữ và tỉ lệ học sinh nam tham gia câu lạc bộ nghệ thuật lần lượt là $18\%$ và $15\%$ nên
+				\begin{center}
+					$\mathrm{P}(B|A)=0{,}18$ và $\mathrm{P}(B|\overline{A})=0{,}15$.
+				\end{center}
+				Xác suất để học sinh đó có tham gia câu lạc bộ nghệ thuật là
+				$$\mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=0{,}52\cdot0{,}18+0{,}48\cdot0{,}15\approx0{,}1656.$$
+		\end{listEX}}
+	\end{vd}
+	\begin{vd}[CD, Mức độ 2]%[Trần Ngọc Thành]%[2D5H2-2]
+		Theo một số liệu thống kê, năm $2004$ ở Canada có $64\%$ nam giới là thừa cân và $53{,}4\%$ nữ giới là thừa cân. Nam giới và nữ giới ở Canada đều chiếm $50\%$ dân số cả nước (\emph{Nguồn: F.M Dekking et al., A modern introduction to probability and statistics - Understanding why and how, Springer, 2005}). Hỏi rằng, trong năm $2004$, xác suất để một người Canada được chọn ngẫu nhiên là thừa cân bằng bao nhiêu phần trăm? \shortans{$58{,}7$}
+		\loigiai{
+			Xét hai biến cố sau:
+			\begin{itemize}
+				\item[] $A$: \lq\lq Người được chọn ra là người thừa cân\rq\rq.
+				\item[] $B$: \lq\lq Người được chọn ra là nam giới\rq\rq\, (biến cố $\overline{B}$: \lq\lq Người được chọn ra là nữ giới\rq\rq). 
+			\end{itemize}
+			Từ giả thiết ta có
+			\begin{align*}
+				&\mathrm{P}(B) = \mathrm{P}\left(\overline{B}\right)=50\%=0{,}5\\
+				&\mathrm{P}(A|B) = 65\%=0{,}64\\
+				&\mathrm{P}\left(A|\overline{B}\right) = 53{,}4\% = 0{,}534.
+			\end{align*}
+			Theo công thức xác suất toàn phần, ta có
+			\[\mathrm{P}(A) = \mathrm{P}(B)\cdot\mathrm{P}\left(A|B\right) + \mathrm{P}\left(\overline{B}\right)\cdot\mathrm{P}\left(A|\overline{B}\right) = 0{,}5 \cdot 0{,}64 + 0{,}5\cdot 0{,}534=0{,}592.\]
+			Vậy xác suất để một người Canada được ngẫu nhiên là người thừa cân bằng $0{,}587$. Nói cách khác, tỉ lệ người Canada thừa cân là $58{,}7\%$.
+		}
+	\end{vd}

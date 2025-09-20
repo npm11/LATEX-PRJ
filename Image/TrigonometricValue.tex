@@ -1,0 +1,42 @@
+\documentclass{article}
+%\usepackage[margin=1in]{geometry}
+\usepackage{fourier}
+\usepackage{tikz}
+\usepackage[active,tightpage]{preview}
+\PreviewEnvironment{tikzpicture}
+\setlength\PreviewBorder{5pt}%
+\usetikzlibrary{calc,angles}
+\begin{document}
+\begin{tikzpicture}[scale=2.5,cap = round,>= stealth,
+lbl/.style ={fill=white,sloped,inner sep=1.25pt}]
+ \path (60:1) coordinate (A)
+ 		(1,1) coordinate (B)
+ 		(0,0) coordinate (O)
+ 		(1,0) coordinate (C)
+ 		(0,1) coordinate (D)
+ 		(intersection of O--A and C--B) coordinate (At)
+ 		(intersection of O--A and D--B) coordinate (Act)
+ 		($(O)!(A)!(C)$) coordinate (Ac)
+ 		($(O)!(A)!(D)$) coordinate (As);
+% draw the coordinates
+\path pic[draw,angle radius=11pt]{angle= C--O--A} (25:9pt) node{$60^\circ$};
+\draw[->] (-1.25,0) -- (1.35,0) node[shift={(-95:6pt)}] {$x$};
+\draw[->] (0,-1.25) -- (0,1.35) node[shift={(190:6pt)}] {$y$};
+% draw the unit circle
+\draw(0,0) circle[radius=1]
+ (1,-1.25)--+(0,2.5)
+ (-1.25,1)--+(2.5,0)
+ (O)--(At)--(Act)
+  (A)--(C);
+\draw[dashed] (As) -| (Ac);
+\begin{scope}[thick]
+	\draw[blue] (O)--(Ac) node[below,pos=0.65]{$\cos60^\circ=\frac{1}{2}$};
+	\draw[violet] (O)--(As) node[pos=0.5,above,sloped]{$\sin60^\circ=\frac{\sqrt3}{2}$};
+	\draw[purple] (C)--(At) node[pos=0.3,below,sloped]{$\tan60^\circ=\sqrt{3}$};
+	\draw[teal] (D)--(Act) node[pos=0.75,above=0.65cm,rotate=60]{$\cot60^\circ=\frac{1}{\sqrt{3}}$};
+\end{scope}
+\foreach \t in {O,A,Ac,As,At,Act,C,D}{
+	\fill (\t) circle (0.25pt);
+}
+\end{tikzpicture}
+\end{document}

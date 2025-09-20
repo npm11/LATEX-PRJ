@@ -1,0 +1,1210 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{PHÓNG XẠ}
+	{3.1.7.4}
+	{\namhoc}
+\end{name}
+\subsection{KIẾN THỨC CẦN NHỚ}
+\begin{tomtat}
+\subsubsection{Định nghĩa}
+\begin{itemize}
+	\item \textbf{Phóng xạ} là hiện tượng một hạt nhân không bền vững (\textbf{hạt nhân mẹ}) tự phát biến đổi thành một hạt nhân khác (\textbf{hạt nhân con}) đồng thời phát ra tia phóng xạ. 
+	\item Phóng xạ là quá trình xảy ra một cách \textbf{ngẫu nhiên}. Với một hạt nhân phóng xạ cho trước, thời điểm phân rã của nó là không xác định. 
+\end{itemize}
+\subsubsection{Các dạng phóng xạ}
+\begin{listEX}[1]
+	\item Phóng xạ alpha
+	\begin{itemize}
+		\item Tia phóng xạ $\alpha$ là hạt nhân $^{4}_{2}\text{He}$ phóng ra từ hạt nhân mẹ.
+		\item Có tốc độ khoảng $2\cdot 10^7$ m/s.
+		\item Ion hóa mạnh môi trường vật chất, do đó nó chỉ đi được khoảng vài cm trong không khí và dễ dàng bị chặn lại bởi tờ giấy dày $1$ mm.
+		\item Phương trình phóng xạ alpha
+		\[
+		^{A}_{Z}\text{X} \to ^{A-4}_{Z-2}\text{Y} + ^{4}_{2}\text{He}
+		\]
+	\end{itemize}
+	\item Phóng xạ beta
+	\begin{itemize}
+		\item Phóng xạ beta gồm hai loại
+		\begin{itemize}
+			\item \textbf{Phóng xạ beta dương ($\beta^+$)}: phát ra positron ($^{0}_{+1}\text{e}$).
+			\item \textbf{Phóng xạ beta âm ($\beta^-$)}: phát ra electron ($^{0}_{-1}\text{e}$).
+		\end{itemize}
+		\item \textbf{Đặc điểm:}
+		\begin{itemize}
+			\item Tốc độ của tia beta xấp xỉ tốc độ ánh sáng trong chân không.
+			\item Ion hóa môi trường vật chất ở mức trung bình, có thể xuyên qua tờ giấy khoảng $1$ mm nhưng bị chặn bởi tấm nhôm dày khoảng $1$ mm.
+			\item Phương trình phóng xạ beta:
+			\begin{itemize}
+				\item \textbf{Phóng xạ beta âm ($\beta^-$)}:
+				\[
+				^{A}_{Z}\text{X} \to ^{A}_{Z+1}\text{Y} + ^{0}_{-1}\text{e} + \bar{\nu}
+				\]
+				\item \textbf{Phóng xạ beta dương ($\beta^+$)}:
+				\[
+				^{A}_{Z}\text{X} \to ^{A}_{Z-1}\text{Y} + ^{0}_{+1}\text{e} + \nu
+				\]
+			\end{itemize}
+		\end{itemize}
+	\end{itemize}
+	\item Phóng xạ gamma
+	\begin{itemize}
+		\item Một số hạt nhân con sau quá trình phóng xạ $\alpha$ hay $\beta$ được tạo ra trong trạng thái kích thích $^{A}_{Z}\text{X}^*$. Khi đó, xảy ra tiếp quá trình hạt nhân đó chuyển từ trạng thái kích thích về trạng thái có mức năng lượng thấp hơn $^{A}_{Z}\text{X}$ và phát ra bức xạ điện từ $\gamma$ (tia gamma).
+		\item \textbf{Đặc điểm:}
+		\begin{itemize}
+			\item Tia gamma có bản chất là bức xạ điện từ không mang điện, có bước sóng rất ngắn cỡ nhỏ hơn $10^{-11}$\,m. 
+			\item Các tia $\gamma$ có năng lượng cao, dễ dàng xuyên qua các vật liệu thông thường.
+		\end{itemize}
+		\item \textbf{Phương trình của phân rã phóng xạ gamma có dạng:}
+		\[
+		^{A}_{Z}\text{X}^* \to ^{A}_{Z}\text{X} + \gamma
+		\]
+		\item Sự lệch của các tia phóng xạ trong điện trường và từ trường\\
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				
+				\draw[red,thick,-stealth] (0,0) --++(0:5) node[right] {$\gamma$};
+				
+				\draw[green,thick,-stealth] (0,0) to[out = 0, in = -130] ++(5,2) node[below right] {$\beta^-$};
+				\draw[blue,thick,-stealth] (0,0) to[out = 0, in = 130] ++(5,-2) node[above right] {$\beta^+$};
+				\draw[brown,thick,-stealth] (0,0) .. controls ++(0:3) and ++(130:.5) ..  (5,-1) node[right] {$\alpha$};
+				\fill[gray!30] (-0.5,2) rectangle +(6,.5);
+				\fill[gray!30] (-0.5,-2) rectangle +(6,-.5);
+				\foreach \x in {0,1,2,3,4,5}
+				{
+					\path (\x,2.25) node {$+$};
+					\path (\x,-2.25) node {$-$};
+					\draw[thin,-stealth, dashed] (\x,2)--(\x,-2);
+				}
+				\path (0,0) node[left] {$\overrightarrow{E}$};
+				\path ($(current bounding box.south)+(0,-.5)$) node {Điện trường};
+				
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\foreach \x in {0,1,...,5}
+				\foreach \y in {-2,-1,...,2}
+				{
+					\path (\x,\y) node[text = cyan,opacity=.5] {\huge$\odot$};
+				}
+				\draw[red,thick,-stealth] (0,0) --++(0:5.5) node[right] {$\gamma$};
+				\draw[green,thick,-stealth] (0,0) to[out = 0, in = -130] ++(5.5,2) node[below right] {$\beta^-$};
+				\draw[blue,thick,-stealth] (0,0) to[out = 0, in = 130] ++(5.5,-2) node[above right] {$\beta^+$};
+				\draw[brown,thick,-stealth] (0,0) .. controls ++(0:3) and ++(130:.5) ..  (5.5,-1) node[right] {$\alpha$};
+				\path (0,0) node[left=5mm] {$\overrightarrow{B}$};
+				\path ($(current bounding box.south)+(0,-.5)$) node {Từ trường};
+			\end{tikzpicture}
+		\end{center}
+		\item Khả năng đâm xuyên của các tia phóng xạ
+		\begin{center}
+			\includegraphics[width=12cm]{image/tsa/3.1.7.4.01.pdf}
+		\end{center}
+	\end{itemize}
+\end{listEX}
+\subsubsection{Định luật phóng xạ. Độ phóng xạ}
+\begin{listEX}[1]
+	\item Định luật phóng xạ
+	\begin{itemize}
+		\item Chu kì bán rã $T$ là khoảng thời gian mà một nửa số hạt nhân hiện có sẽ bị phân rã, biến đổi thành hạt nhân khác
+		\item Số hạt nhân (số nguyên tử) $N_t$ chưa phân rã (còn lại) sau khoảng thời gian $t$ là
+		\[
+		N_t = N_0 2^{-\dfrac{t}{T}} = N_0 \mathrm{e}^{-\lambda t}
+		\]
+		Trong đó, $N_0$ là số hạt nhân ban đầu ($t = 0$). Số hạt nhân chất phóng xạ còn lại giảm theo thời gian theo định luật hàm số mũ.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{0}     \def\xmax{4.5}
+				\def\ymin{0}       \def\ymax{4.5}
+				\def\f(#1){4*2^(-(#1))}
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[below]{$O$}--(\xmax,0) node[below]{$x$};
+				\draw[->] (0,\ymin)--(0,\ymax) node[right]{$y$};
+				%Vẽ hàm số
+				\begin{scope}
+					\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+					\draw[smooth, thick, mauchuong] plot[domain = \xmin:\xmax, samples = 200, variable=\x]({\x},{\f(\x)});
+				\end{scope}
+				%Vẽ các điểm gióng
+				\foreach \x in {}{
+					\pgfmathsetmacro\fx{\f(\x)}
+					\draw[dashed,thin] (\x,0) |- (0,{\fx});
+				}
+				%Vẽ các điểm trên trục Ox
+				\foreach \x/\g/\l in {1/-90/T,2/-90/2T,3/-90/3T,4/-90/4T}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (\g:3mm) node {$\l$};
+				%Vẽ các điểm trên trục Oy
+				\foreach \y/\g/\l in {.5/210/\dfrac{N_0}{8},1/150/\dfrac{N_0}{4},2/180/\dfrac{N_0}{2},4/180/N_0}
+				\draw[thin] (2pt,\y)--(-2pt,\y) + (\g:3mm) node {$\l$};
+				\fill[red] (0,4) circle (1.5pt)
+				(1,2) circle (1.5pt)
+				(2,1) circle (1.5pt)
+				(3,.5) circle (1.5pt)
+				;
+				\draw[dashed,thin] 
+				(0,2)-|(1,0)
+				(0,1)-|(2,0)
+				(0,.5)-|(3,0)
+				;
+				
+			\end{tikzpicture}
+		\end{center}
+		\item Số hạt nhân bị phân rã là
+		\[
+		\Delta N = N_0 - N_t = N_0 \left(1 - 2^{-\dfrac{t}{T}}\right) = N_0 \left(1 - \mathrm{e}^{-\lambda t}\right) = N_t \left(2^{\dfrac{t}{T}} - 1\right) = N_t \left(\mathrm{e}^{\lambda t} - 1\right)
+		\]
+		\item Liên hệ giữa khối lượng hạt nhân $(m)$ và số hạt nhân $(N)$ là
+		\[
+		N = \dfrac{m}{A} N_A \Leftrightarrow m = \dfrac{N\cdot A}{N_A}
+		\]
+		\item Khối lượng hạt nhân còn lại
+		\[
+		m = m_0 2^{-\dfrac{t}{T}} = m_0 \mathrm{e}^{-\lambda t}
+		\]
+		\item Khối lượng hạt nhân đã phân rã
+		\[
+		\Delta m = m_0 - m = m_0 \left(1 - 2^{-\dfrac{t}{T}}\right) = m_0 \left(1 - \mathrm{e}^{-\lambda t}\right)
+		\]
+	\end{itemize}
+	\begin{center}
+		\renewcommand{\arraystretch}{2}
+		\begin{tabular}{|>{\centering\arraybackslash}m{3.5cm}|>{\centering\arraybackslash}m{1.8cm}|>{\centering\arraybackslash}m{1.8cm}|>{\centering\arraybackslash}m{1.8cm}|>{\centering\arraybackslash}m{1.8cm}|>{\centering\arraybackslash}m{1.8cm}|}
+			\hline Thời gian $t$&$1T$&$2T$&$3T$&$4T$&$5T$\\
+			\hline Số hạt còn lại&$\dfrac{N_0}{2}$&$\dfrac{N_0}{4}$&$\dfrac{N_0}{8}$&$\dfrac{N_0}{16}$&$\dfrac{N_0}{32}$\\
+			\hline Số hạt đã phân rã &$\dfrac{N_0}{2}$&$\dfrac{3N_0}{4}$&$\dfrac{7N_0}{8}$&$\dfrac{15N_0}{16}$&$\dfrac{31N_0}{32}$\\
+			\hline Tỉ lệ \% đã phân rã &$50\%$&$75\%$&$87{,}5\%$&$93{,}75\%$&$96{,}875\%$\\
+			\hline
+			\renewcommand{\arraystretch}{1}\begin{tabular}{c}
+				Tỉ lệ đã phân\\
+				rã và còn lại 
+			\end{tabular}&$1$&$3$&$7$&$15$&$31$\\
+			\hline 
+		\end{tabular}
+	\end{center}
+	\item Độ phóng xạ
+	\begin{itemize}
+		\item Đặc trưng cho tính phóng xạ mạnh hay yếu của một lượng chất phóng xạ, kí hiệu là $H$, có giá bằng số hạt nhân phân rã trong một giây. 
+		\item Đơn vị độ phóng xạ là becquerel (được lấy theo tên nhà bác học Becquerel), kí hiệu là Bq.
+		\[
+		1\,\text{Bq} = 1 \text{ phân rã}/1 \text{ giây}
+		\]
+		\item Hằng số phóng xạ $\lambda$ được xác định bởi công thức
+		\[
+		\lambda = \dfrac{\ln 2}{T}
+		\]
+		đặc trưng cho chất phóng xạ đang xét. 
+		\item Đơn vị của $\lambda$ là s$^{-1}$.
+		\item Độ phóng xạ sau khoảng thời gian $t$ là
+		\[
+		H_t = \lambda N_t =H_0 2^{-\tfrac{t}{T}}= H_0 \mathrm{e}^{-\lambda t}
+		\]
+		Trong đó $H_0$ là độ phóng xạ tại thời điểm ban đầu $t = 0$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi tính độ phóng xạ thì chu ký bán rã $T$ phải đổi về đơn vị (s);
+			\item Đơn vị độ phóng xạ có thể là Ci và $1$ Ci $=$ $3{,}7\cdot 10^{10}$ Bq
+		\end{itemize}
+	\end{luuy}
+\end{listEX}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, anchor = south west, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (1) at (0,0) {$X_0$};
+		
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, anchor = south west, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (2) at (3,0) {$X$};
+		
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, anchor = south west, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (3) at (6,0) {$\Delta X$};
+		
+		\path
+		(2.5,.5) node {$-$}
+		(5.5,.5) node {$=$}
+		;
+		\draw[-stealth] (1.90) to[bend left = 60] node[above,midway] {$\times \left(1-2^{-{\tfrac{t}{T}}}\right)$} (3.90);
+		
+		\draw[-stealth] (1.90) to[bend left = 30] node[above,midway] {$\times 2^{-{\tfrac{t}{T}}}$} (2.90);
+		
+		\draw[-stealth] (1.-90) to[bend left =- 30] node[below,midway] {$\times\mathrm{e}^{-\lambda t}$} (2.-90);
+		
+		\draw[-stealth] (1.-90) to[bend left =- 60] node[below,midway] {$\times\left(1-\mathrm{e}^{-\lambda t}\right)$} (3.-90);
+		\path ($(current bounding box.south)+(0,-.5)$) node {$X$ là $m$; $N$, $n$, $H$};
+		
+	\end{tikzpicture}
+	
+\end{center}
+
+\subsubsection{Ảnh hưởng của tia phóng xạ, biển cảnh báo phóng xạ}
+\begin{listEX}[1]
+	\item Ảnh hưởng của tia phóng xạ
+	\begin{itemize}
+		\item Các tia phóng xạ có thể gây tác động mạnh tới tế bào của con người cũng như sinh vật. 
+		\item Vì vậy khi bị phơi nhiễm tia phóng xạ với liều lượng lớn trong một khoảng thời gian dài, có thể ảnh hưởng nghiêm trọng tới sức khỏe cũng như di truyền.
+	\end{itemize}
+	\item Biển cảnh báo phóng xạ
+	\begin{itemize}
+		\item Mục đích cảnh báo mọi người không nên tiếp cận hoặc làm hỏng thiết bị hoặc vật chứa thiết bị phóng xạ, vì điều này rất nguy hiểm.
+	\end{itemize}
+	\begin{center}
+		\includegraphics[width=5.8cm]{image/tsa/3.1.7.4.02.pdf}\hspace*{1 cm}
+		\includegraphics[width=6cm]{image/tsa/3.1.7.4.03.pdf}
+	\end{center}
+	\item Nguyên tắc an toàn phóng xạ
+	\begin{center}
+		\includegraphics[width=12cm]{image/tsa/3.1.7.4.04.pdf}
+	\end{center}
+	\begin{itemize}
+		\item Cần giảm thiểu thời gian phơi nhiễm phóng xạ.
+		\item Giữ khoảng cách đủ xa đối với nguồn phóng xạ. Nếu tăng gấp đôi khoảng cách từ chúng ta đến nguồn phóng xạ thì liều hấp thụ phóng xạ giảm đi $4$ lần.
+		\item Cần sử dụng các tấm chắn nguồn phóng xạ đủ tốt. Tấm chắn càng dày và có khối lượng riêng càng lớn sẽ càng cản trở mạnh tia phóng xạ.
+	\end{itemize}
+\end{listEX}
+
+
+
+
+
+	
+\end{tomtat}
+\newpage\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}{Câu hỏi lý thuyết liên quan chủ đề phản ứng hạt nhân}
+	\begin{pp}
+		\begin{itemize}
+			\item Sử dụng phần tóm tắt kiến thức để trả lời các câu hỏi.
+		\end{itemize}
+	\end{pp}
+\end{dang}
+\begin{vd}\textbf{[3.1.7.3.2.1]}
+	Xét tính đúng sai của các mệnh đề sau
+	\begin{listEX}[1]
+		\item Trong phản ứng hạt nhân, tổng số proton và neutron được bảo toàn.
+		\item Phản ứng hạt nhân luôn bảo toàn tổng điện tích.
+		\item Phản ứng nhiệt hạch tỏa năng lượng nhiều hơn phản ứng phân hạch.
+		\item Phản ứng nhiệt hạch dễ thực hiện hơn phản ứng phân hạch trên Trái Đất.
+		\item Phản ứng nhiệt hạch thường xảy ra ở nhiệt độ thấp.
+		\item Năng lượng từ Mặt trời là kết quả của phản ứng nhiệt hạch giữa các hạt nhân hidro.
+		\item Hiện nay con người đã kiểm soát được phản ứng phân hạch và phản ứng nhiệt hạch.
+		\item Phần lớn năng lượng giải phóng trong phản ứng phân hạch là động năng của các mảnh.
+		\item Phản ứng nhiệt hạch là phản ứng trong đó một hạt nhân nặng vỡ thành các hạt nhân nhẹ hơn.
+		\item Điều kiện cần phải có để tạo ra phản ứng hạt nhân dây chuyền là nhiệt độ phải được đưa lên cao.
+		\item Phản ứng phân hạch và phản ứng nhiệt hạch đều là phản ứng hạt nhân tỏa năng lượng.
+		\item Để xảy ra phản ứng phân hạch kích thích của hạt nhân X cần truyền cho X một năng lượng đủ lớn vào cỡ vài MeV.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[5]
+			\item Sai
+			\item Đúng
+			\item Đúng
+			\item Sai
+			\item Sai
+			\item Đúng
+			\item Sai
+			\item Đúng
+			\item Sai
+			\item Sai
+			\item Đúng
+			\item Đúng
+		\end{listEX}
+		
+	}
+\end{vd}
+
+\begin{dang}{Định luật phóng xạ}
+	\begin{pp}
+		\begin{itemize}
+			\item Tóm tắt bài toán
+			\item Đổi đơn vị của $t$ và chu kì bán rã $T$ về cùng đơn vị (nếu cần)
+			\item Áp dụng các công thức liên quan đến định luật phóng xạ để tính toán giải bài toán.
+		\end{itemize}
+	\end{pp}
+\end{dang}
+\begin{vd}
+	Ban đầu có $1$ kg chất phóng xạ Coban $^{60}\text{Co}$, chu kì bán rã $T = 5{,}33$ năm
+	\begin{enumerate}
+		\item Sau $15$ năm, lượng chất Coban còn lại bao nhiêu?
+		\item Sau bao lâu khối lượng Coban chỉ còn bằng $10$\,g.
+		\item Sau bao lâu khối lượng Coban chỉ còn bằng $62{,}5$\,g.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Tính lượng Coban còn lại sau $t = 15$ năm
+			\[
+			m(t) = m_0 \mathrm{e}^{-\lambda t} = 1000\,\text{g} \cdot \mathrm{e}^{-\lambda 15} = 1000\,\text{g} \cdot \mathrm{e}^{\frac{\ln 2}{5{,}33} \cdot 15} = 142{,}175\,\text{g}
+			\]
+			\item Tìm thời gian $t$ khi $m = 10$\,g
+			\[
+			m(t) = m_0 \mathrm{e}^{-\lambda t} \Rightarrow 10 = 1000\,\text{g} \cdot \mathrm{e}^{-\lambda t} \Rightarrow \mathrm{e}^{-\lambda t} = \dfrac{1}{100}
+			\]
+			\[
+			\Rightarrow \lambda t = -\ln \left(\dfrac{1}{100}\right) = 4{,}6
+			\]
+			Từ đó ta có
+			\[
+			t = \dfrac{4{,}6}{\lambda} = \dfrac{4{,}6T}{\ln 2} = \dfrac{4{,}6 \cdot 5{,}33}{0{,}693} = 35{,}38\,\text{năm}
+			\]
+			Vậy sau $35{,}38$\,năm thì lượng Coban chỉ còn lại $10$\,g
+			\item Tìm thời gian $t$ khi $m = 62{,}5$\,g
+			\[
+			m(t) = 62{,}5 = 1000\,\text{g} \cdot 2^{-\dfrac{t}{T}} \Rightarrow 2^{\dfrac{t}{T}} = \dfrac{1}{16}
+			\]
+			\[
+			\Rightarrow t = 4T = 4 \cdot 5{,}33 = 21{,}32\,\text{năm}
+			\]
+			Vậy sau $21{,}32$\,năm thì lượng Coban chỉ còn lại $62{,}5$\,g.
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{vd}
+	Một chất phóng xạ có hằng số phóng xạ $\lambda$. Sau một khoảng thời gian bằng $1/\lambda$ thì tỉ lệ số hạt nhân của chất phóng xạ bị phân rã so với số hạt nhân ban đầu xấp xỉ bằng bao nhiêu phần trăm
+	\loigiai{
+		Theo công thức phân rã phóng xạ, ta có tỉ lệ
+		\[
+		\dfrac{\Delta N}{N_0} = \dfrac{N_0 - N}{N_0} = \dfrac{N_0 (1 - \mathrm{e}^{-\lambda t})}{N_0} = 1 - \mathrm{e}^{-\lambda t}
+		\]
+		Với $t = \dfrac{1}{\lambda}$, ta có
+		\[
+		1 - \mathrm{e}^{-1} = 1 - \dfrac{1}{\mathrm{e}} \approx 0{,}632 = 63{,}2\%
+		\]
+		Vậy sau một khoảng thời gian $1/\lambda$, số hạt nhân bị phân rã chiếm khoảng $63{,}2\%$ tổng số hạt nhân ban đầu
+	}
+\end{vd}
+
+\begin{vd}
+	Pôlôni $^{210}_{84}\text{Po}$ là chất phóng xạ $\alpha$. Ban đầu có một mẫu $^{210}_{84}\text{Po}$ nguyên chất. Khối lượng $^{210}_{84}\text{Po}$ trong mẫu ở các thời điểm $t = t_0$, $t = t_0 + 2\Delta t$ và $t = t_0 + 3\Delta t$ $(\Delta t > 0)$ có giá trị lần lượt là $m_0$, $8$ g và $1$ g. Tính $m_0$
+	\loigiai{
+		Gọi $M$ là khối lượng ban đầu của pôlôni $^{210}_{84}\text{Po}$, ta có
+		\[
+		m_0 = M \cdot 2^{-\dfrac{t_0}{T}}
+		\]
+		\[
+		m_1 = M \cdot 2^{-\dfrac{t_0 + 2\Delta t}{T}} = 8\,\text{g}
+		\]
+		\[
+		\Rightarrow \dfrac{m_1}{m_2} = 2^{\dfrac{\Delta t}{T}} = 8 \Rightarrow \Delta t = 3T
+		\]
+		\[
+		m_2 = M \cdot 2^{-\dfrac{t_0 + 3\Delta t}{T}} = 1\,\text{g}
+		\]
+		Nên ta có
+		\[
+		\dfrac{m_0}{m_2} = 2^{\frac{3\Delta t}{T}} = 2^9 = 512
+		\]
+		Vậy $m_0 = 512$ g
+	}
+\end{vd}
+
+
+
+\begin{dang}{Độ phóng xạ}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Tóm tắt bài toán.
+			\item Xác định hằng số phóng xạ
+			\item Xác định độ phóng xạ
+		\end{listEX}
+	\end{pp}
+\end{dang}
+\begin{vd}
+	Ban đầu có $5$ (g) $^{222}\text{Rn}$ là chất phóng xạ với chu kì bán rã $T = 3{,}8$ (ngày). Tính
+	\begin{enumerate}
+		\item Số nguyên tử có trong $5$ (g) Radon
+		\item Số nguyên tử còn lại sau thời gian $9{,}5$ (ngày)
+		\item Độ phóng xạ của lượng Radon nói trên lúc đầu và sau thời gian trên
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Số nguyên tử ban đầu của $^{222}\text{Rn}$
+			\[
+			n = \dfrac{m}{A} = \dfrac{5}{222}
+			\]
+			Số nguyên tử ban đầu của $^{222}\text{Rn}$ là
+			\[
+			N_0 = n \cdot N_A = \dfrac{5}{222} \times 6{,}02 \times 10^{23} = 1{,}356 \times 10^{22} \text{ (nguyên tử)}
+			\]
+			\item Số nguyên tử còn lại sau $9{,}5$ ngày
+			\[
+			N(t) = N_0 \cdot 2^{-\tfrac{t}{T}} = 1{,}356 \times 10^{22} \cdot e^{\frac{\ln2}{3{,}8} \cdot 9{,}5} = 2{,}93 \times 10^{21} \text{ (nguyên tử)}
+			\]
+			\item Độ phóng xạ của Radon.\\
+			Để tính độ phóng xạ, cần đổi chu kì bán rã về giây
+			\[
+			1 \text{ (ngày)} = 24 \times 60 \times 60 \text{ (giây)}
+			\]
+			Độ phóng xạ lúc đầu
+			\[
+			H_0 = \lambda N_0 = \dfrac{\ln 2}{T} \cdot N_0 = \dfrac{0{,}693 \times 1{,}356 \times 10^{22}}{3{,}8 \times 24 \times 60 \times 60} = 2{,}86 \times 10^{16} \text{ (Bq)}
+			\]
+			Độ phóng xạ sau $9{,}5$ ngày
+			\[
+			H = \lambda N = \dfrac{\ln 2}{T} \cdot N = \dfrac{0{,}693 \times 2{,}93 \times 10^{21}}{3{,}8 \times 24 \times 60 \times 60} = 5{,}04 \times 10^{15} \text{ (Bq)}
+			\]
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{vd}
+	Chất phóng xạ $^{25}\text{Na}$ có chu kì bán rã $T = 62$ (s). Tính
+	\begin{enumerate}[a)]
+		\item Độ phóng xạ của $0{,}248$ (mg) Na
+		\item Độ phóng xạ sau $10$ phút
+		\item Sau bao lâu chất phóng xạ chỉ còn $\dfrac{1}{5}$ độ phóng xạ ban đầu
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Số nguyên tử Na ban đầu có trong $0{,}248$ mg Na
+			\[
+			N_0 = n N_A = \dfrac{0{,}248 \times 10^{-3}}{23} \times 6{,}02 \times 10^{23} = 6{,}49 \times 10^{18}
+			\]
+			Độ phóng xạ tương ứng
+			\[
+			H_0 = \lambda N_0 = \dfrac{\ln 2}{T} \cdot N_0 = \dfrac{0{,}693 \times 6{,}49 \times 10^{18}}{62} = 7{,}254 \times 10^{16} \text{ (Bq)}
+			\]
+			\item Số nguyên tử Na còn lại sau $10$ phút
+			\[
+			N(t) = N_0 \mathrm{e}^{-\lambda t} = 6{,}49 \times 10^{18} \cdot \mathrm{e}^{\tfrac{\ln 2}{62} \cdot 10{,}60} = 7{,}94 \times 10^{15} \text{ (nguyên tử)}
+			\]
+			Độ phóng xạ
+			\[
+			H = \lambda N = \dfrac{\ln 2}{T} \cdot N = \dfrac{0{,}693 \times 7{,}94 \times 10^{15}}{10{,}60} = 9{,}17 \times 10^{12} \text{ (Bq)}
+			\]
+			\item Theo bài toán
+			\[
+			\dfrac{H}{H_0} = \dfrac{1}{5} \Rightarrow \dfrac{\lambda N}{\lambda N_0} = \dfrac{1}{5} \Rightarrow N = \dfrac{N_0}{5}
+			\]
+			\[
+			N_0 \mathrm{e}^{-\lambda t} = \dfrac{N_0}{5} \Rightarrow \mathrm{e}^{\lambda t} = 5 \Rightarrow \lambda t = \ln 5
+			\]
+			Từ đó ta tìm được
+			\[
+			\dfrac{\ln 2}{T} t = \ln 5 \Rightarrow t = \dfrac{\ln 5}{\ln 2} T = 143{,}96 \text{ (s)}
+			\]
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{dang}{Bài toán thực tế}
+\begin{listEX}[1]
+	\item Xác định tuổi 
+	\begin{itemize}
+		\item Ta có: $H=\dfrac{H_0}{2^k}\Rightarrow 2^k=\dfrac{H_0}{H}\Rightarrow k=\log_2^{\left(\tfrac{H_0}{H}\right)}=\dfrac{t}{T}$.
+		\item Suy ra $t=T\log_2^{\left(\tfrac{H_0}{H}\right)}$ 
+		\item Tổng quát $t=T\log_2^{\left(\tfrac{X_0}{X}\right)}$, trong đó $X$ là $N$; $m$; $n$.
+	\end{itemize}
+\end{listEX}
+	\begin{pp}
+		\begin{itemize}
+			\item Xác định tỉ số độ phóng xạ ban đầu và độ phóng xạ tại thời điểm đang xét $k=\dfrac{H_0}{H}$
+			\item Xác định chu kỳ bán rã của chất phóng xạ.
+			\item Xác định độ tuổi của mẫu vật bằng công thức $t=T\log_2^{\left(\tfrac{X_0}{X}\right)}$.
+		\end{itemize}
+	\end{pp}
+%\item Bài toán chiếu xạ
+
+\end{dang}
+
+\begin{vd}
+	Tính tuổi một cổ vật bằng gỗ biết độ phóng xạ $H$ của nó bằng $\dfrac{3}{5}$ độ phóng xạ của khối lượng gỗ cùng loại vừa mới chặt. Chu kỳ bán rã của $^{14}\text{C}$ là $5\,730$ năm
+	\loigiai{
+		Gọi $H_0$ là độ phóng xạ ban đầu của mẫu gỗ mới chặt, $H$ là độ phóng xạ hiện tại của cổ vật sau $t$ năm. Theo đề bài
+		\[
+		H = \dfrac{3}{5} H_0
+		\]
+		Công thức tính độ phóng xạ theo thời gian
+		\[
+		H = H_0 \mathrm{e}^{-\lambda t}
+		\]
+		với $\lambda$ là hằng số phân rã
+		\[
+		\lambda = \dfrac{\ln 2}{T} = \dfrac{\ln 2}{5\,730}
+		\]
+		Thay vào phương trình
+		\[
+		\dfrac{3}{5} H_0 = H_0 \mathrm{e}^{-\lambda t}
+		\]
+		Chia cả hai vế cho $H_0$
+		\[
+		\dfrac{3}{5} = \mathrm{e}^{-\lambda t}
+		\]
+		Lấy $\ln$ hai vế
+		\[
+		\ln \dfrac{3}{5} = -\lambda t
+		\]
+		Thay $\lambda = \dfrac{\ln 2}{5\,730}$ vào
+		\[
+		\ln \dfrac{3}{5} = -\dfrac{\ln 2}{5\,730} t
+		\]
+		Giải $t$
+		\[
+		t = \dfrac{-\ln \dfrac{3}{5} \cdot 5\,730}{\ln 2}\approx 4\,223 \text{ (năm)}
+		\]
+		Vậy tuổi của cổ vật là khoảng $4\,223$ năm
+	}
+\end{vd}
+
+\begin{vd}
+	\immini{
+	Chiếu xạ thực phẩm có thể tiêu diệt vi khuẩn và côn trùng, làm cho thực phẩm có thời hạn sử dụng lâu hơn. Ví dụ, thời gian sử dụng của dâu tây có thể tăng lên từ $4$ ngày thành $20$ ngày bằng cách chiếu tia $\gamma$ vào quả táo sau khi hái. Không chỉ vi khuẩn mà cả côn trùng và trứng côn trùng cũng bị tiêu diệt khi bị chiếu xạ. Hình bên mô tả các trái cây được vận chuyển nhờ băng truyền qua máy chiếu xạ. Nguồn phóng xạ của máy là cobalt $^{60}_{27}\text{Co}$, phát ra bức xạ $\beta$ và $\gamma$. Cho biết chu kì bán rã của $^{60}_{27}\text{Co}$ là $5{,}72$ năm.
+	}
+	{
+	\begin{tikzpicture}
+		\path (0,0) pic[scale=.3]{chieuxahoaqua};
+	\end{tikzpicture}
+	}
+	\begin{enumerate}
+		\item Viết phương trình phân rã của $^{60}_{27}\text{Co}$.
+		\item Bức xạ $\beta$ mà $^{60}_{27}\text{Co}$ phát ra có góp phần tiêu diệt vi khuẩn và côn trùng trong trái cây không? Giải thích vì sao.
+		\item Từ đồ thị dưới đây, xác định độ dày của trái cây để cường độ bức xạ $\gamma$ giảm còn $10\%$.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\draw[gray!60,xstep = .625, ystep = .25] (0,0) grid (7.5,5);
+			\path[draw=mauchuong,line width=0.05cm] (7.5,0.19) .. controls (5.73,0.31) and (4.07,0.57) ..(2.68,1.43) .. controls (1.45,2.26) and (0.58,3.39) ..(0,5);
+			%Vẽ các điểm trên trục Ox
+			\foreach \x/\g/\l in {1.25/-90/10,2.5/-90/20,3.75/-90/30,5/-90/40,6.25/-90/50,7.5/-90/60}
+			\draw[thin] (\x,2pt)--(\x,-2pt) + (\g:3mm) node {$\l$};
+			%Vẽ các điểm trên trục Oy
+			\foreach \y/\g/\l in {.5/180/10,1/180/20,1.5/180/30,2/180/40,2.5/180/50,3/180/60,3.5/180/70,4/180/80,4.5/180/90,5/180/100}
+			\draw[thin] (2pt,\y)--(-2pt,\y) + (\g:3mm) node {$\l$};
+			\path
+			(-1,2.5) node[rotate=90] {Bức xạ $\gamma \%$}
+			(3.75,-1) node[rotate=0] {Độ dày của trái cây (cm)}
+			;
+		\end{tikzpicture}
+		\end{center}
+		\item Theo thời gian, độ phóng xạ của nguồn $^{60}_{27}\text{Co}$ giảm dần. Nếu nguồn phóng xạ vẫn có thể sử dụng được cho đến khi độ phóng xạ của nó giảm xuống còn $12{,}5\%$ giá trị ban đầu thì sau khoảng bao nhiêu năm sẽ phải thay nguồn phóng xạ $^{60}_{27}\text{Co}$.
+	\end{enumerate}
+	
+	\loigiai{
+		\begin{enumerate}
+			\item Phương trình phân rã của $^{60}_{27}\text{Co}$:
+			\[
+			^{60}_{27}\text{Co} \rightarrow ^{60}_{28}\text{Ni} + \beta^- + \gamma
+			\]
+			\item Bức xạ $\beta$ có khả năng xuyên kém, chủ yếu bị hấp thụ trong lớp vỏ ngoài của trái cây và không có tác dụng lớn trong việc tiêu diệt vi khuẩn và côn trùng. Trong khi đó, bức xạ $\gamma$ có năng lượng cao, có thể xuyên sâu vào thực phẩm và tiêu diệt vi khuẩn, côn trùng hiệu quả hơn
+			
+			\item Từ đồ thị ta thấy, sau khi đi qua $40$ cm khi cường độ bức xạ $\gamma$ giảm xuống còn $10\%$.
+			\item Độ phóng xạ của nguồn $^{60}_{27}\text{Co}$ tuân theo công thức phân rã phóng xạ:
+			\[
+			H = H_0 \mathrm{e}^{-\lambda t}
+			\]
+			với $\lambda = \dfrac{\ln 2}{T}$ và $T = 5{,}72$ năm. Khi $H = 0{,}125 H_0$:
+			\[
+			0{,}125 = \mathrm{e}^{-\lambda t}
+			\]
+			Lấy $\ln$ hai vế:
+			\[
+			\ln 0{,}125 = -\lambda t
+			\]
+			Thay $\lambda = \dfrac{\ln 2}{5{,}72}$:
+			\[
+			\ln 0{,}125 = -\dfrac{\ln 2}{5{,}72} t
+			\]
+			Giải $t$:
+			\[
+			t = \dfrac{-\ln 0{,}125 \times 5{,}72}{\ln 2} \approx 17{,}16 \text{ năm}
+			\]
+			Vậy sau khoảng $17$ năm cần thay thế nguồn phóng xạ.
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{vd}
+	Trong các vụ thử hạt nhân, người ta thấy các đồng vị phóng xạ $^{131}_{53}\text{I}$ (có chu kỳ bán rã là$ 8{,}02$ ngày đêm) lan ra trong khí quyển. Mưa sẽ làm các đồng vị phóng xạ này có trong sữa bò. Giả sử sau một vụ thử hạt nhân, người ta đo được độ phóng xạ của  $^{131}_{53}\text{I}$ trong sữa bò tại một trang trại là $2\,900$ Bq/L. Biết mức trần an toàn phóng xạ là $185$ Bq/L. Trả lời các câu hỏi sau:
+	\begin{enumerate}[a)]
+		\item Xác định số hạt neutron của đồng vị phóng xạ $^{131}_{53}\text{I}$.
+		\item Viết phương trình phân rã beta trừ của đồng vị $^{131}_{53}\text{I}$.
+		\item Tính thời gian tối thiểu để sữa bò tại trang trại đạt mức an toàn cho phép.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Số hạt neutron của đồng vị phóng xạ $^{131}_{53}\text{I}$ là $131 - 53 = 78$.
+			\item Phương trình phân rã beta trừ:
+			\[
+			^{131}_{53}\text{I} \rightarrow ^{130}_{54}\text{Xe} +^{0}_{-1}\beta.
+			\]
+			\item Thời gian tối thiểu để sữa bò đạt mức an toàn là
+			\[
+			t = T\cdot \dfrac{\log \left(\dfrac{2\,900}{185} \right)}{\log 2} \approx 32 \text{ ngày đêm}.
+			\]
+		\end{enumerate}
+	}
+\end{vd}
+
+
+
+
+\Opensolutionfile{ans}[Ans/3173-TN]
+
+\newpage\subsection{BÀI TẬP LUYỆN TẬP}
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Phát biểu nào sau đây là \textbf{đúng} khi nói về phản ứng hạt nhân?
+	\choice
+	{Phản ứng hạt nhân là sự va chạm giữa các hạt nhân}
+	{Phản ứng hạt nhân là sự tác động từ bên ngoài vào hạt nhân làm hạt nhân đó bị vỡ ra}
+	{\True Phản ứng hạt nhân là mọi quá trình dẫn đến sự biến đổi của chúng thành các hạt nhân khác}
+	{Phản ứng hạt nhân luôn tỏa ra năng lượng}
+	\loigiai{
+		Phản ứng hạt nhân có thể là phân rã tự nhiên hoặc do sự tương tác giữa các hạt nhân, không nhất thiết phải là sự tác động từ bên ngoài hay chỉ là sự va chạm giữa các hạt nhân. Nó là quá trình dẫn đến sự biến đổi của các hạt nhân thành hạt nhân khác.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Hãy chỉ ra câu \textbf{sai}. Trong một phản ứng hạt nhân có định luật bảo toàn:
+	\choice
+	{năng lượng toàn phần}
+	{điện tích}
+	{\True động năng}
+	{số nucleon}
+	\loigiai{
+		Trong một phản ứng hạt nhân, năng lượng toàn phần luôn được bảo toàn, nhưng động năng không phải lúc nào cũng được bảo toàn do có thể có sự chuyển hóa giữa động năng và năng lượng liên kết.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Khi nói về phản ứng hạt nhân, phát biểu nào sau đây là \textbf{đúng}?
+	\choice
+	{Tổng động năng của các hạt trước và sau phản ứng hạt nhân luôn được bảo toàn}
+	{Tất cả các phản ứng hạt nhân đều thu năng lượng}
+	{Tổng khối lượng nghỉ (tĩnh) của các hạt trước và sau phản ứng hạt nhân luôn được bảo toàn}
+	{\True Năng lượng toàn phần trong phản ứng hạt nhân luôn được bảo toàn}
+	\loigiai{
+		Trong phản ứng hạt nhân, tổng động năng có thể thay đổi do sự chuyển đổi giữa năng lượng liên kết và động năng, nhưng năng lượng toàn phần (bao gồm cả động năng và năng lượng liên kết) luôn được bảo toàn.
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Trong một phản ứng hạt nhân tỏa năng lượng, gọi tổng khối lượng nghỉ của các hạt trước phản ứng là $m$ và tổng khối lượng nghỉ của các hạt sau phản ứng là $m_s$. Hệ thức nào sau đây đúng?
+	\choice
+	{$m_t < m_s$}
+	{$m_t \geq m_s$}
+	{\True $m_t > m_s$}
+	{$m_t \leq m_s$}
+	\loigiai{
+		Trong phản ứng hạt nhân tỏa năng lượng, một phần khối lượng nghỉ được chuyển hóa thành năng lượng theo phương trình Einstein $E = mc^2$, do đó tổng khối lượng nghỉ sau phản ứng sẽ nhỏ hơn trước phản ứng.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.4]}
+	Cho phản ứng hạt nhân $\text{A} \rightarrow \text{B} + \text{C}$. Biết hạt nhân mẹ A ban đầu đứng yên. Có thể kết luận gì về hướng và trị số của vận tốc các hạt sau phản ứng?
+	\choice
+	{Cùng phương, cùng chiều, độ lớn tỉ lệ với khối lượng}
+	{Cùng phương, cùng chiều, độ lớn tỉ lệ nghịch với khối lượng}
+	{\True Cùng phương, ngược chiều, độ lớn tỉ lệ nghịch với khối lượng}
+	{Cùng phương, ngược chiều, độ lớn tỉ lệ với khối lượng}
+	\loigiai{
+		Theo định luật bảo toàn động lượng, khi hạt nhân mẹ đứng yên phân rã thành hai hạt, hai hạt này sẽ có động lượng bằng nhau nhưng ngược chiều nhau. Vận tốc của mỗi hạt sẽ tỉ lệ nghịch với khối lượng của nó theo công thức $m_B v_B = m_C v_C$.
+	}
+\end{ex}
+%%%=============EX_6=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Hạt nhân nào sau đây \textbf{không} thể phân hạch?
+	\choice
+	{$^{239}_{92}\text{U}$}
+	{$^{238}_{92}\text{U}$}
+	{\True $^{12}_{6}\text{C}$}
+	{$^{235}_{92}\text{U}$}
+	\loigiai{
+		Các hạt nhân có số khối lớn như $^{239}_{92}\text{U}$, $^{238}_{92}\text{U}$, và $^{235}_{92}\text{U}$ có thể xảy ra phân hạch khi hấp thụ neutron. Tuy nhiên, $^{12}_{6}\text{C}$ là một hạt nhân nhẹ, rất bền vững và không thể phân hạch.
+	}
+\end{ex}
+%%%=============EX_7=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Phát biểu nào sau đây là \textbf{sai} khi nói về phản ứng phân hạch?
+	\choice
+	{Phản ứng phân hạch là phản ứng trong đó hạt nhân vỡ thành hai mảnh nhẹ hơn}
+	{Phản ứng phân hạch kích thích là phản ứng trong đó hạt nhân hấp thụ một neutron rồi chuyển sang trạng thái kích thích, sau đó phân hạch hoàn toàn và kèm một vài neutron}
+	{\True Phản ứng phân hạch xảy ra khi hạt nhân nặng được truyền một năng lượng kích hoạt cỡ vài MeV}
+	{Phản ứng phân hạch là phản ứng tỏa năng lượng}
+	\loigiai{
+		Phản ứng phân hạch không tự xảy ra mà cần một neutron kích thích, nhưng năng lượng kích hoạt cần thiết thường rất nhỏ (chỉ vài eV), không cần đến vài MeV như trong phát biểu sai.
+	}
+\end{ex}
+%%%=============EX_8=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.3.3]}
+	Gọi $k$ là số neutron trung bình còn lại sau mỗi phân hạch, thì điều kiện để phản ứng dây chuyền xảy ra là
+	\choice
+	{$k < 1$}
+	{$k = 1$}
+	{$k > 1$}
+	{\True $k \geq 1$}
+	\loigiai{
+		Phản ứng dây chuyền chỉ xảy ra khi số neutron còn lại sau mỗi lần phân hạch ít nhất bằng $1$ để tiếp tục kích thích phân hạch tiếp theo.
+	}
+\end{ex}
+%%%=============EX_9=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Chọn câu \textbf{sai} khi nói về phân ứng phân hạch?
+	\choice
+	{Phản ứng phân hạch là phản ứng tỏa năng lượng}
+	{Phản ứng phân hạch là một hạt nhân nặng vỡ thành hai mảnh nhẹ hơn}
+	{\True Phản ứng phân hạch con người chưa thể kiểm soát được}
+	{Phản ứng phân hạch con người có thể kiểm soát được}
+	\loigiai{
+		Phản ứng phân hạch đã được con người kiểm soát trong lò phản ứng hạt nhân để tạo ra điện năng, không phải là một quá trình ngoài tầm kiểm soát.
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Hạt nhân $^{235}_{92}\text{U}$ hấp thụ một neutron thì vỡ ra thành hai hạt nhân nhẹ hơn. Đây là
+	\choice
+	{quá trình phóng xạ}
+	{phản ứng nhiệt hạch}
+	{\True phản ứng phân hạch}
+	{phản ứng thu năng lượng}
+	\loigiai{
+		Phản ứng phân hạch là quá trình một hạt nhân nặng như $^{235}_{92}\text{U}$ hấp thụ neutron và vỡ thành các mảnh nhẹ hơn, giải phóng năng lượng và các neutron khác.
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Phản ứng nhiệt hạch là sự
+	\choice
+	{phân chia một hạt nhân nặng thành hai hạt nhân nhẹ hơn kèm theo sự tỏa nhiệt}
+	{kết hợp hai hạt nhân có số khối trung bình thành một hạt nhân rất nặng ở nhiệt độ rất cao}
+	{phân chia một hạt nhân rất nặng thành các hạt nhân nhẹ hơn}
+	{\True kết hợp hai hạt nhân rất nhẹ thành một hạt nhân nặng hơn trong điều kiện nhiệt độ rất cao}
+	\loigiai{
+		Phản ứng nhiệt hạch là quá trình hai hạt nhân rất nhẹ (như hạt nhân hydro) kết hợp lại để tạo thành một hạt nhân nặng hơn (như heli) trong điều kiện nhiệt độ rất cao, như xảy ra trong Mặt Trời.
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Chọn câu \textbf{sai} khi nói về phản ứng nhiệt hạch?
+	\choice
+	{Phản ứng nhiệt hạch là phản ứng tỏa năng lượng}
+	{Phản ứng nhiệt hạch chỉ xảy ra ở nhiệt độ rất cao}
+	{\True Phản ứng nhiệt hạch xảy ra ở nhiệt độ cao nên gọi là phản ứng thu năng lượng}
+	{Phản ứng nhiệt hạch con người chưa thể kiểm soát được}
+	\loigiai{
+		Phản ứng nhiệt hạch tỏa năng lượng chứ không thu năng lượng, bởi năng lượng giải phóng từ phản ứng nhiệt hạch rất lớn do sự chuyển đổi khối lượng thành năng lượng theo phương trình Einstein $E=mc^2$.
+	}
+\end{ex}
+%%%=============EX_13=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Cho phản ứng hạt nhân $^{2}_{1}\text{H} + ^{2}_{1}\text{H} \rightarrow ^{4}_{2}\text{He}$. Đây là
+	\choice
+	{\True phản ứng nhiệt hạch}
+	{phản ứng phân hạch}
+	{phóng xạ $\beta$}
+	{phóng xạ $\alpha$}
+	\loigiai{
+		Phản ứng này là phản ứng nhiệt hạch vì hai hạt nhân hydro ($^{2}_{1}\text{H}$) kết hợp lại tạo thành hạt nhân heli ($^{4}_{2}\text{He}$) và giải phóng năng lượng.
+	}
+\end{ex}
+%%%=============EX_14=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Các hạt nhân nào sau đây được dùng làm nhiên liệu cho phản ứng phân hạch?
+	\choice
+	{$^{1}_{1}\text{H}$ và $^{12}_{6}\text{C}$}
+	{\True $^{235}_{92}\text{U}$ và $^{239}_{94}\text{Pu}$}
+	{$^{235}_{92}\text{U}$ và $^{2}_{1}\text{H}$}
+	{$^{1}_{1}\text{H}$ và $^{12}_{6}\text{C}$}
+	\loigiai{
+		Nhiên liệu phân hạch phổ biến nhất là các hạt nhân nặng như $^{235}_{92}\text{U}$ và $^{239}_{94}\text{Pu}$, vì chúng dễ hấp thụ neutron và trải qua quá trình phân hạch.
+	}
+\end{ex}
+%%%=============EX_15=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Cho các hạt nhân: $^{235}_{92}\text{U}$, $^{238}_{92}\text{U}$, $^{4}_{2}\text{He}$ và $^{239}_{94}\text{Pu}$. Hạt nhân \textbf{không thể} phân hạch là
+	\choice
+	{$^{238}_{92}\text{U}$}
+	{$^{239}_{94}\text{Pu}$}
+	{\True $^{4}_{2}\text{He}$}
+	{$^{235}_{92}\text{U}$}
+	\loigiai{
+		Hạt nhân $^{4}_{2}\text{He}$ (hạt alpha) là một hạt nhân rất bền và không thể phân hạch. \\
+		Ngược lại, các hạt nhân $^{235}_{92}\text{U}$, $^{238}_{92}\text{U}$, và $^{239}_{94}\text{Pu}$ là những hạt nhân nặng, có khả năng tham gia vào phản ứng phân hạch khi hấp thụ neutron.
+	}
+\end{ex}
+%%%=============EX_16=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Phản ứng hạt nhân nào sau đây \textbf{không phải} là phản ứng nhiệt hạch?
+	\choice
+	{$^{2}_{1}\text{H} + ^{3}_{1}\text{H} \rightarrow ^{4}_{2}\text{He} + ^{0}_{1}\text{n}$}
+	{$^{1}_{1}\text{H} + ^{3}_{1}\text{H} \rightarrow ^{4}_{2}\text{He}$}
+	{$^{2}_{1}\text{H} + ^{2}_{1}\text{H} \rightarrow ^{4}_{2}\text{He}$}
+	{\True $^{210}_{82}\text{Po} \rightarrow ^{4}_{2}\text{He} + ^{206}_{82}\text{Pb}$}
+	\loigiai{
+		Phản ứng nhiệt hạch là quá trình hai hạt nhân nhẹ hợp nhất thành một hạt nhân nặng hơn. \\
+		Phản ứng $^{210}_{82}\text{Po} \rightarrow ^{4}_{2}\text{He} + ^{206}_{82}\text{Pb}$ là một quá trình phân rã alpha, không phải phản ứng nhiệt hạch.
+	}
+\end{ex}
+%%%=============EX_17=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Khi bắn phá hạt nhân $^{14}_{7}\text{N}$ bằng hạt $\alpha$, người ta thu được một hạt proton và một hạt nhân X. Hạt nhân X là
+	\choice
+	{$^{12}_{6}\text{C}$}
+	{$^{16}_{8}\text{O}$}
+	{\True $^{17}_{8}\text{O}$}
+	{$^{14}_{6}\text{C}$}
+	\loigiai{
+		Phương trình phản ứng hạt nhân
+		\[
+		^{14}_{7}\text{N} + ^{4}_{2}\text{He} \rightarrow ^{1}_{1}p + ^{17}_{8}\text{O}
+		\]
+		Từ phương trình trên, ta xác định được hạt nhân X là $^{17}_{8}\text{O}$.
+	}
+\end{ex}
+%%%=============EX_18=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Cho phản ứng hạt nhân: $^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + \text{X}$. Số proton và neutron của hạt nhân X lần lượt là
+	\choice
+	{$9$ và $17$}
+	{$8$ và $17$}
+	{$9$ và $8$}
+	{\True $8$ và $9$}
+	\loigiai{
+		Phương trình phản ứng hạt nhân
+		\[
+		^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + \text{X}
+		\]
+		Tổng số proton trước phản ứng: $2 + 7 = 9$, sau phản ứng: $1 + Z_\text{X} \Rightarrow Z_\text{X} = 8$.\\
+		Tổng số nucleon trước phản ứng: $4 + 14 = 18$, sau phản ứng: $1 + A_X \Rightarrow A_\text{X} = 17$.\\
+		Số neutron của X: $A_\text{X} - Z_\text{X} = 17 - 8 = 9$.\\
+		Vậy hạt nhân X có $8$ proton và $9$ neutron.
+	}
+\end{ex}
+%%%=============EX_19=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Xác định ký hiệu hạt nhân nguyên tử $\text{X}$ của phương trình
+	\[
+	^{4}_{2}\text{He} + ^{27}_{13}\text{Al} \rightarrow ^{30}_{15}\text{P} + \text{X}
+	\]
+	\choice
+	{\True $^{1}_{0}n$}
+	{$^{24}_{11}\text{Na}$}
+	{$^{23}_{11}\text{Na}$}
+	{$^{24}_{10}\text{Ne}$}
+	\loigiai{
+		Áp dụng bảo toàn số proton và số nucleon
+		\[
+		A_{\text{X}} = 4 + 27 - 30 = 1, Z_{\text{X}} = 2 + 13 - 15 = 0
+		\]
+		Do đó, hạt nhân $\text{X}$ chính là neutron $^{1}_{0}n$
+	}
+\end{ex}
+%%%=============EX_20=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Chọn câu trả lời \textbf{đúng}. Phương trình phóng xạ
+	\[
+	^{37}_{17}\text{Cl} + ^{A}_{Z}\text{X} \rightarrow n + ^{37}_{18}\text{Ar}
+	\]
+	Trong đó $Z$, $A$ là
+	\choice
+	{\True $Z = 1$, $A = 1$}
+	{$Z = 2$, $A = 3$}
+	{$Z = 1$, $A = 3$}
+	{$Z = 2$, $A = 4$}
+	\loigiai{
+		Áp dụng bảo toàn số proton và số nucleon
+		\[
+		A_{\text{X}} = 37 + A - 1 - 37 = 1, \quad Z_{\text{X}} = 17 + Z - 0 - 18 = 1
+		\]
+		Do đó, hạt nhân $\text{X}$ chính là proton $^{1}_{1}p$
+	}
+\end{ex}
+%%%=============EX_21=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Cho phản ứng hạt nhân $^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + \text{X}$. Số proton và neutron của hạt nhân $\text{X}$ lần lượt là
+	\choice
+	{$9$ và $17$}
+	{$8$ và $17$}
+	{$9$ và $8$}
+	{\True $8$ và $9$}
+	\loigiai{
+		Phương trình phản ứng hạt nhân
+		\[
+		^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + \text{X}.
+		\]
+		Tổng số proton trước phản ứng
+		$2 + 7 = 9$, sau phản ứng $1 + Z_{\text{X}} \Rightarrow Z_{\text{X}} = 8$.\\
+		Tổng số nucleon trước phản ứng $4 + 14 = 18$, sau phản ứng $1 + A_{\text{X}} \Rightarrow A_{\text{X}} = 17$.\\
+		Số neutron của $\text{X}$ là $A_{\text{X}} - Z_{\text{X}} = 17 - 8 = 9$.\\
+		Vậy hạt nhân $\text{X}$ có $8$ proton và $9$ neutron.
+	}
+\end{ex}
+%%%=============EX_22=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.4]}
+	Bắn một proton vào hạt nhân $^{7}_{3}\text{Li}$ đứng yên. Phản ứng tạo ra hai hạt nhân $\text{X}$ giống nhau bay ra với cùng tốc độ và theo các phương hợp với phương tới của proton các góc bằng nhau là $60^\circ$. Lấy khối lượng của mỗi hạt nhân tính theo đơn vị u bằng số khối của nó. Tỉ số giữa tốc độ của proton và tốc độ của hạt nhân $\text{X}$ là
+	\choice
+	{$\dfrac{1}{4}$}
+	{$2$}
+	{$\dfrac{1}{2}$}
+	{\True $4$}
+	\loigiai{
+		Theo định luật bảo toàn động lượng, vì hai hạt nhân $\text{X}$ có cùng tốc độ và bay theo hai phương hợp góc $60^\circ$, ta có
+		\[
+		p_p = 2 p_{\text{X}} \cos 60^\circ
+		\]
+		Với $p = m v$, ta thay vào
+		\[
+		m_p v_p = 2 m_{\text{X}} v_{\text{X}} \cos 60^\circ
+		\]
+		Vì $\cos 60^\circ = \dfrac{1}{2}$, nên
+		\[
+		m_p v_p = m_{\text{X}} v_{\text{X}}
+		\]
+		Do $m_p = 1$ và $m_{\text{X}} = 4$, ta suy ra
+		\[
+		v_p = 4 v_{\text{X}}
+		\]
+	}
+\end{ex}
+%%%=============EX_23=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.3]}
+	Pôlôni phóng xạ biến thành chì theo phản ứng
+	\[
+	^{210}_{84}\text{Po} \rightarrow \alpha + ^{206}_{82}\text{Pb}
+	\]
+	Biết $m_{\text{He}} = 4{,}0015$\,u, $m_{\text{Po}} = 209{,}9373$\,u, $m_{\text{Pb}} = 205{,}9294$\,u.
+	Năng lượng tỏa ra ở phản ứng trên là
+	\choice
+	{\True $Q = 95{,}4 \times 10^{-14}$\,J}
+	{$Q = 86{,}7 \times 10^{-14}$\,J}
+	{$Q = 5{,}93 \times 10^{-14}$\,J}
+	{$Q = 106{,}5 \times 10^{-14}$\,J}
+	\loigiai{
+		Năng lượng tỏa ra của phản ứng được tính theo công thức
+		\[
+		Q = \Delta m \cdot 931{,}5\,\text{MeV}
+		\]
+		Trong đó, $\Delta m$ là độ hụt khối
+		\[
+		\Delta m = m_{\text{Po}} - m_{\text{He}} - m_{\text{Pb}}
+		\]
+		Thay số:
+		\[
+		\Delta m = 209{,}9373 - 4{,}0015 - 205{,}9294
+		\]
+		\[
+		\Delta m = 0{,}0064\,\text{u}
+		\]
+		Đổi sang năng lượng
+		\[
+		Q = 0{,}0064 \times 931{,}5 = 5{,}96\,\text{MeV}
+		\]
+		Chuyển đổi sang đơn vị Joule
+		\[
+		1\,\text{MeV} = 1{,}602 \times 10^{-13}\,\text{J}
+		\]
+		\[
+		Q = 5{,}96 \times 1{,}602 \times 10^{-13} = 95{,}4 \times 10^{-14}\,\text{J}
+		\]
+	}
+\end{ex}
+
+\begin{ex}[3.1.7.3.1.3]
+	Độ hụt khối khi tạo thành các hạt nhân $^{2}_{1}\text{D}$, $^{3}_{1}\text{T}$, $^{4}_{2}\text{He}$ lần lượt là $\Delta m_{\text{D}} = 0{,}0024$\,u, $\Delta m_{\text{T}} = 0{,}0087$\,u, $\Delta m_{\text{He}} = 0{,}0305$\,u$ $  
+	Phản ứng hạt nhân
+	\[
+	^{2}_{1}\text{D} + {}^{3}_{1}\text{T} \to {}^{4}_{2}\text{He} + {}^{1}_{0}\text{n}
+	\]
+	tỏa hay thu bao nhiêu năng lượng
+	\choice
+	{$18{,}0614$\,eV}
+	{$\text{Thu }18{,}0614$\,MeV}
+	{\True $\text{Tỏa }18{,}0711$\,MeV}
+	{$\text{Thu }18{,}0614$\,MeV}
+	\loigiai{
+		Năng lượng của phản ứng hạt nhân được tính theo công thức Einstein  
+		\[
+		\Delta E = \Delta m \cdot c^2
+		\]
+		Với $\Delta m = \Delta m_{\text{D}} + \Delta m_{\text{T}} - \Delta m_{\text{He}} - m_{\text{n}}$  
+		Thay số vào ta được  
+		\[
+		\Delta E = 18{,}0711\,\text{MeV}
+		\]
+	}
+\end{ex}
+
+\begin{ex}[3.1.7.3.1.3]
+	Polonium $^{210}_{84}\text{Po}$ phóng xạ $\alpha$ và biến đổi thành lead (Pb). Biết khối lượng các hạt nhân $\text{Po}$, $\alpha$, $\text{Pb}$ lần lượt là $209{,}937303$\,u, $4{,}001506$\,u, $205{,}929442$\,u và $1$\,u$c^2 = 931{,}5$\,MeV  
+	Năng lượng tỏa ra khi một hạt nhân polonium phân rã xấp xỉ bằng
+	\choice
+	{\True $5{,}92$\,MeV}
+	{$2{,}96$\,MeV}
+	{$29{,}60$\,MeV}
+	{$59{,}20$\,MeV}
+	\loigiai{
+		Năng lượng tỏa ra được tính theo công thức
+		\[
+		\Delta E = \Delta m \cdot c^2
+		\]
+		Với $\Delta m = m_{\text{Po}} - (m_{\alpha} + m_{\text{Pb}})$  
+		Thay số vào ta được
+		\[
+		\Delta E \approx 5{,}92\,\text{MeV}
+		\]
+	}
+\end{ex}
+
+
+%%%=============EX_24=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.4]}
+	Một hạt nhân $\text{X}$ đứng yên, phóng xạ $\alpha$ và biến thành hạt nhân $\text{Y}$. Gọi $m_1$ và $m_2$, $v_1$ và $v_2$, $K_1$ và $K_2$ tương ứng là khối lượng, tốc độ, động năng của hạt $\alpha$ và hạt nhân $\text{Y}$. Hệ thức nào sau đây là \textbf{đúng}?
+	\choice
+	{$\dfrac{v_1}{v_2} = \dfrac{m_2}{m_1} = \dfrac{K_2}{K_1}$}
+	{\True $\dfrac{v_1}{v_2} = \dfrac{m_1}{m_2} = \dfrac{K_1}{K_2}$}
+	{$\dfrac{v_2}{v_1} = \dfrac{m_1}{m_2} = \dfrac{K_1}{K_2}$}
+	{$\dfrac{v_2}{v_1} = \dfrac{m_2}{m_1} = \dfrac{K_1}{K_2}$}
+\end{ex}
+%%%=============EX_25=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.4]}
+	Hạt nhân $\text{A}$ đang đứng yên thì phân rã thành hạt nhân $\text{B}$ có khối lượng $m_{\text{B}}$ và hạt $\alpha$ có khối lượng $m_{\alpha}$. Tỉ số giữa động năng của hạt nhân $\text{B}$ và động năng của hạt $\alpha$ ngay sau phân rã bằng
+	\choice
+	{$\dfrac{m_{\text{B}}}{m_{\alpha}}$}
+	{$\left(\dfrac{m_{\text{B}}}{m_{\alpha}}\right)^2$}
+	{\True $\dfrac{m_{\alpha}}{m_{\text{B}}}$}
+	{$\left(\dfrac{m_{\alpha}}{m_{\text{B}}}\right)^2$}
+	\loigiai{
+		Theo định luật bảo toàn động lượng, vì hạt nhân $\text{A}$ đứng yên trước phân rã, nên
+		\[
+		m_{\text{B}} v_{\text{B}} = m_{\alpha} v_{\alpha}
+		\]
+		Động năng của hạt nhân $\text{B}$ và hạt $\alpha$ được tính bằng
+		\[
+		K_{\text{B}} = \dfrac{1}{2} m_{\text{B}} v_{\text{B}}^2, \quad K_{\alpha} = \dfrac{1}{2} m_{\alpha} v_{\alpha}^2
+		\]
+		Lấy tỉ số:
+		\[
+		\dfrac{K_{\text{B}}}{K_{\alpha}} = \dfrac{\dfrac{1}{2} m_{\text{B}} v_{\text{B}}^2}{\dfrac{1}{2} m_{\alpha} v_{\alpha}^2} = \dfrac{m_{\text{B}} v_{\text{B}}^2}{m_{\alpha} v_{\alpha}^2}
+		\]
+		Vì từ bảo toàn động lượng ta có
+		\[
+		\dfrac{v_{\alpha}}{v_{\text{B}}} = \dfrac{m_{\text{B}}}{m_{\alpha}}
+		\]
+		Nên:
+		\[
+		\dfrac{K_{\text{B}}}{K_{\alpha}} = \dfrac{m_{\alpha}}{m_{\text{B}}}
+		\]
+	}
+\end{ex}
+%%%=============EX_26=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.3.4]}
+	Hạt $^{210}_{82}\text{Po}$ phóng xạ $\alpha$ giải phóng $10$\,MeV. Tính tốc độ của hạt $\alpha$ và hạt nhân con.
+	\choice
+	{$2{,}18 \times 10^7$\,m/s và $0{,}24 \times 10^6$\,m/s}
+	{\True $2{,}17 \times 10^7$\,m/s và $0{,}42 \times 10^6$\,m/s}
+	{$2{,}10 \times 10^7$\,m/s và $0{,}24 \times 10^6$\,m/s}
+	{$2{,}18 \times 10^7$\,m/s và $0{,}54 \times 10^6$\,m/s}
+	\loigiai{
+		Theo định luật bảo toàn động lượng, vì hạt nhân $^{210}_{82}\text{Po}$ đứng yên trước khi phân rã, nên động lượng của hạt $\alpha$ và hạt nhân con phải bằng nhau về độ lớn
+		\[
+		m_{\alpha} v_{\alpha} = m_{\text{Pb}} v_{\text{Pb}}
+		\]
+		Động năng của hạt $\alpha$ và hạt nhân con được tính bằng
+		\[
+		K_{\alpha} + K_{\text{Pb}} = Q
+		\]
+		Trong đó $Q = 10$\,MeV là năng lượng phân rã, $m_{\alpha} = 4$\,u, $m_{\text{Pb}} = 206$\,u.
+		Vì động năng tỉ lệ nghịch với khối lượng, ta có
+		\[
+		K_{\text{Pb}} = \dfrac{m_{\alpha}}{m_{\text{Pb}}} K_{\alpha}
+		\]
+		\[
+		K_{\alpha} + \dfrac{4}{206} K_{\alpha} = 10
+		\]
+		\[
+		K_{\alpha} \left(1 + \dfrac{4}{206}\right) = 10
+		\]
+		\[
+		K_{\alpha} = \dfrac{10}{1 + \dfrac{4}{206}} \approx 9{,}8\,\text{MeV}
+		\]
+		Từ động năng, ta tính tốc độ
+		\[
+		v = \sqrt{\dfrac{2K}{m}}
+		\]
+		Thay số, ta được
+		\[
+		v_{\alpha} \approx 2{,}17 \times 10^7\,\text{m/s}, \quad v_{\text{Pb}} \approx 0{,}42 \times 10^6\,\text{m/s}
+		\]
+	}
+\end{ex}
+%%%=============EX_27=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.3.4]}
+	Hạt nhân $^{226}_{88}\text{Ra}$ ban đầu đang đứng yên thì phóng ra hạt $\alpha$ có động năng $4{,}80$\,MeV. Coi khối lượng mỗi hạt nhân xấp xỉ với số khối của nó. Năng lượng toàn phần tỏa ra trong sự phân rã này là
+	\choice
+	{\True $4{,}89$\,MeV}
+	{$4{,}92$\,MeV}
+	{$4{,}97$\,MeV}
+	{$5{,}12$\,MeV}
+	\loigiai{
+		Theo định luật bảo toàn động lượng
+		\[
+		m_{\alpha} v_{\alpha} = m_{\text{Rn}} v_{\text{Rn}}
+		\]
+		Động năng của hạt $\alpha$ và hạt nhân con được tính bằng
+		\[
+		K_{\alpha} + K_{\text{Rn}} = \Delta E
+		\]
+		Với $K_{\alpha} = 4{,}80$\,MeV, ta có
+		\[
+		K_{\text{Rn}} = \dfrac{m_{\alpha}}{m_{\text{Rn}}} K_{\alpha}
+		\]
+		Khối lượng xấp xỉ của hạt nhân
+		\[
+		m_{\alpha} = 4, \quad m_{\text{Rn}} = 222
+		\]
+		\[
+		K_{\text{Rn}} = \dfrac{4}{222} \times 4{,}80
+		\]
+		\[
+		K_{\text{Rn}} \approx 0{,}09\,\text{MeV}
+		\]
+		Do đó $\Delta E = 4{,}80 + 0{,}09 = 4{,}89\,\text{MeV}$
+	}
+\end{ex}
+
+
+\begin{vd}
+	Trong các vụ thử hạt nhân, người ta thấy các đồng vị phóng xạ $^{131}_{53}\text{I}$ (có chu kỳ bán rã là 8,02 ngày đêm) lan ra trong khí quyển. Mưa sẽ làm các đồng vị phóng xạ này có trong sữa bò. Giả sử sau một vụ thử hạt nhân, người ta đo được độ phóng xạ của $^{131}_{53}\text{I}$ trong sữa bò tại một trang trại là $2900$ Bq/L. Biết mức trần an toàn phóng xạ là $185$ Bq/L. Trả lời các câu hỏi sau:
+	\begin{enumerate}[a)]
+		\item Xác định số hạt neutron của đồng vị phóng xạ $^{131}_{53}\text{I}$.
+		\item Viết phương trình phân rã beta trừ của đồng vị $^{131}_{53}\text{I}$.
+		\item Giải thích tại sao đồng vị $^{131}_{53}\text{I}$ có thể được "nhìn thấy" bởi các kĩ thuật hình ảnh y học hạt nhân.
+		\item Tính thời gian tối thiểu để sữa bò tại trang trại đạt mức an toàn cho phép.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Số hạt neutron của đồng vị phóng xạ $^{131}_{53}\text{I}$ là $131 - 53 = 78$.
+			\item Phương trình phân rã beta trừ:
+			\[
+			^{131}_{53}\text{I} \rightarrow ^{130}_{54}\text{Xe} + e^- + \bar{\nu}_e.
+			\]
+			\item Đồng vị $^{131}_{53}\text{I}$ còn phát tia phóng xạ gamma nên có thể được "nhìn thấy" bởi các kĩ thuật hình ảnh y học hạt nhân.
+			\item Thời gian tối thiểu để sữa bò đạt mức an toàn là:
+			\[
+			t = T_{\frac{1}{2}} \cdot \dfrac{\log \left(\dfrac{2900}{185} \right)}{\log 2} \approx 32 \text{ ngày đêm}.
+			\]
+		\end{enumerate}
+	}
+\end{vd}
+
+\Closesolutionfile{ans}

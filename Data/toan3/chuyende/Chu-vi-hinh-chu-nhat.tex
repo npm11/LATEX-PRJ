@@ -1,0 +1,306 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{CHU VI HÌNH CHỮ NHẬT}
+	{TOÁN 3 (2023$-$2024)}
+	{Tuần \thedeso}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\subsection{TÓM TẮT KIẾN THỨC}
+\subsubsection{Hình chữ nhật}
+\begin{center}
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+		\path 
+		(0:0) coordinate (D)
+		+(0:5) coordinate (C)
+		+(90:3) coordinate (A)
+		($(A)+(C)-(D)$) coordinate (B)
+		;
+		\draw 
+		(A)--(B)--(C)--(D)--cycle
+		\foreach \x/\y/\z in {D/A/B,A/B/C,C/D/A,B/C/D}{
+			pic[draw, angle radius = 8pt]{right angle = \x--\y--\z}
+		}
+		
+		;
+		
+		\draw[stealth-stealth]
+		($(D)+(0,-1)$)--($(C)+(0,-1)$) node[midway,below] {$b$}
+		;
+		
+		\draw[stealth-stealth]
+		($(B)+(1,0)$)--($(C)+(1,0)$) node[midway,right] {$a$}
+		;
+		
+		\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+\end{center}
+\begin{enumerate}[\color{mautuongphan}$-$]
+	\item Hình chữ nhật là hình tứ giác có 4 góc vuông;
+	\item Hình chữ nhật có hai chiều dài bằng nhau và hai chiều rộng bằng nhau.
+\end{enumerate}
+
+\subsubsection{Chu vi hình chữ nhật}
+\begin{enumerate}[\color{mautuongphan}$-$]
+	\item Công thức tính chu vi $(P)$
+	$$P=(a+b) \times 2$$
+	trong đó $a$ là chiều dài, $b$ là chiều rộng ($a,b$ cùng đơn vị đo)
+\end{enumerate}
+\begin{note}
+	Chú ý:
+	\begin{enumerate}[\color{mautuongphan}$-$]
+		\item Nửa chu vi hình chữ nhật là $a+b$.
+	\end{enumerate}
+\end{note}
+
+\newpage
+\subsection{MỘT SỐ DẠNG TOÁN}
+\setcounter{dang}{0}
+\setcounter{vd}{0}
+\begin{dang}{Vận dụng công thức để tính chu vi hình chữ nhật}
+	\textbf{\textit{Phương pháp chung: }}
+	\begin{enumerate}[\color{mautuongphan}$-$]
+		\item Xác định chiều dài, chiều rộng.
+		\item Áp dụng công thức tính chu vi hình chữ nhật
+		$$
+		P=(a+b)\times 2
+		$$
+	\end{enumerate}
+\end{dang}
+
+\begin{dang}
+	{Tính chu vi hình chữ nhật (ẩn chiều dài hoặc chiều rộng)}
+	\textbf{\textit{Phương pháp chung:}} Dựa vào dữ kiện của đề bài để xác định chiều dài (chiều rộng) bị ẩn.
+\end{dang}
+
+\begin{vidu}
+	Tính chu vi của một hình chữ nhật có chiều rộng là $12\mathrm{~cm}$ và chiều dài gấp đôi chiều rộng
+	\loigiai{
+		Chiều dài hình chữ nhật là 
+		$$12 \times 2=24~\mathrm{(cm)}$$
+		Chu vi hình chữ nhật là 
+		$$(12+24) \times 2=72~~\mathrm{(cm)}$$
+		Đáp số:  $72\mathrm{~cm}$.}
+\end{vidu}
+
+\begin{vidu}
+	Một mảnh vườn hình chữ nhật có chiều rộng là $19\mathrm{~m}$. Chiều dài kém 3 lần chiều rộng là $24\mathrm{~m}$. Tính chu vi mảnh vườn
+	\loigiai{
+		Chiều dài mảnh vườn hình chữnhật là 
+		$$(19 \times 3)-24=33~\mathrm{(cm)}$$
+		Chu vi mảnh vườn hình chữ nhật là 
+		$$(19+33) \times 2=104~\mathrm{(cm)}$$
+		Đáp số:  $104\mathrm{~cm}$.
+	}
+\end{vidu}
+
+\begin{dang}
+	{Cho chu vi hình chữ nhật; tính chiều dài, chiều rộng hình chữ nhật}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{enumerate}[\color{mautuongphan}$-$]
+		\item Từ chu vi ta xác định tổng chiều dài và chiều rộng.
+		$$
+		a+b=2\times P
+		$$
+		\item Xác định chiều dài và chiều rộng.
+	\end{enumerate}
+\end{dang}
+\begin{vidu}
+	Một hình chữ nhật có chu vi là $68\mathrm{~cm}$, biết chiều dài bằng $23\mathrm{~cm}$. Tính chiều rộng hình chữ nhật đó
+	\loigiai{
+		Nửa chu vi hình chữ nhật là 
+		$$68:2=34~\mathrm{(cm)}$$
+		Chiều dài hình chữ nhật là 
+		$$34-23=11~\mathrm{(cm)}$$
+		Đáp số:  $11\mathrm{~cm}$.}
+\end{vidu}
+
+\begin{vidu}
+	Một hình chữ nhật có chu vi bằng 6 lần chiều rộng. Tìm chiều dài, chiều rộng, biết chiều dài hơn chiều rộng $15\mathrm{~m}$
+	\loigiai{
+		Nửa chu vi gấp chiều rộng:
+		$$6:2=3~\text{(lần)}$$
+		Nhận xét: Nửa chu vi bằng 3 lần chiều rộng nên chiều dài bằng 2 lần chiều rộng.\\
+		Ta có sơ đồ:
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\def\tixich{2}
+			\pgfmathsetmacro\a{\tixich*1} %3 là số đoạn,2 là độ dài đoạn.
+			\pgfmathsetmacro\b{\tixich*2}%4 là số đoạn,2 là độ dài đoạn.
+			\def\tenA{Chiều rộng:}
+			\def\tenB{Chiều dài:}
+			\foreach \x in {0,\tixich,...,\a}
+			{
+				\fill  (\x,1) circle (2pt);
+				\draw[thick] (0,1)--++(\a,0);
+				\node[left=2mm] (A) at (0,1) {\tenA};
+			}
+			\foreach \x in {0,\tixich,...,\b}
+			{
+				\fill  (\x,0) circle (2pt);
+				\draw[thick] (0,0)--++(\b,0);
+				\node[left=2mm] (B) at (0,0) {\tenB};
+			}
+			\draw[dashed] (2,0) to[bend right = -15] node[midway,above] {15 m} (\b,0);
+			\def\r{10} %dieu chinh do cao cua ngoac do
+			\draw [pen colour={black},
+			decorate, decoration = {calligraphic brace, raise=\r pt, amplitude=10pt},thick] (\b,1.5) -- ++ (0,-2) node[pos=0.5,midway,right=\r+10pt,black]{Nửa chu vi};
+		\end{tikzpicture}
+		\end{center}
+		Chiều rộng hình chữnhật là 
+		$$15 \times 1=15~\mathrm{(cm)}$$
+		Chiều dài hình chữ nhật là 
+		$$15 \times 2=30~~\mathrm{(cm)}$$
+		Đáp số:  Chiều dài: $30\mathrm{~cm}$. 
+		Chiều rộng: $15\mathrm{~cm}$
+		
+	}
+\end{vidu}
+
+
+
+\newpage\subsection{BÀI TẬP VẬN DỤNG}
+\setcounter{bt}{0}
+%%==========Bài 1
+\begin{bt}
+	Hoàn thành bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|}
+		\hline Chiều dài&$5\mathrm{~cm}$&$9\mathrm{~m}$&&$15\mathrm{~dm}$&$3\mathrm{~dm}$&$32\mathrm{~cm}$\\
+		\hline Chiều rộng&$4\mathrm{~cm}$&$7\mathrm{~m}$&$4\mathrm{~m}$&&$24\mathrm{~cm}$&\\
+		\hline Chu vi HCN&&&$36\mathrm{~m}$&$42\mathrm{~dm}$&&$82\mathrm{~cm}$\\
+		\hline 
+	\end{tabular}
+	\end{center}
+%\oli{7}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Tính chu vi hình chữ nhật biết:
+	\begin{enumEXV}[\color{mautuongphan}a)]{2} %Số cột
+		\item Chiều dài $30\mathrm{~cm}$, chiều rộng $10\mathrm{~cm}$;
+		\item Chiều dài $40\mathrm{~cm}$, chiều rộng $2\mathrm{~dm}$. 
+	\end{enumEXV}
+\oli{4}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Một sân bóng hình chữ nhật có chu vi $300\mathrm{~m}$, biết chiều dài sân bóng là $95\mathrm{~m}$. Hỏi chiều rộng sân bóng là bao nhiêu mét?
+\oli{5}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Một hình chữ nhật có chiều rộng $12\mathrm{~cm}$. Biết chu vi gấp 6 lần chiều rộng. Tính chiều dài hình chữ nhật đó.
+\oli{6}
+%\oli{6}
+\end{bt}
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+
+%%==========Bài 5
+\begin{bt}
+	Tính chu vi hình chữ nhật có chiều rộng là $15\mathrm{~cm}$ và chiều dài hơn chiều rộng $10\mathrm{~cm}$.
+\oli{6}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Một sân bóng rổ hình chữ nhật có chiều dài $54\mathrm{~m}$, chiều rộng kém chiều dài $14\mathrm{~m}$. Tính chu vi sân bóng rổ đó.
+\oli{6}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Người ta ghép 4 viên gạch men hình vuông cạnh $15\mathrm{~cm}$ (như hình dưới). Tính chu vi của hình đó.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\draw (0,0) grid (4,1);
+			
+			\def\r{10} %dieu chinh do cao cua ngoac do
+			\draw [pen colour={black},
+			decorate, decoration = {calligraphic brace, raise=\r pt, amplitude=3pt},thick] (1,0) -- (0,0) node[pos=0.5,midway,below=\r+5pt,black]{15 m};
+			
+		\end{tikzpicture}
+	\end{center}
+\oli{5}
+\oli{2}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Một hình chữ nhật có chiều dài $60\mathrm{~cm}$, chiều rộng bằng $\dfrac{1}{3}$ chiều dài
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Tính chu vi hình chữ nhật đó.
+		\item Chu vi hình chữ nhật đó gấp mấy lần chiều rộng? 
+	\end{enumerate}
+	
+\oli{6}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Người ta uốn một đoạn dây đồng thành một hình chữ nhật có chiều dài là $25\mathrm{~cm}$ và chiều rộng là $11\mathrm{~cm}$ thì thừa ra $18\mathrm{~cm}$. Tính độ dài đoạn dây đồng đó.
+\oli{6}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	Một mảnh vườn hình chữ nhật có chiều rộng là $54\mathrm{~m}$. Chiều dài hơn 2 lần chiều rộng là $29\mathrm{~m}$. Tính chu vi mảnh vườn đó.
+\oli{3}
+\oli{4}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+	Một mảnh vườn hình chữ nhật có chu vi $44\mathrm{~m}$. Chiều rộng của mảnh vườn là $7\mathrm{~m}$. Tính chiều dài mảnh vườn đó.
+\oli{7}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Một mảnh vườn hình chữ nhật có chiều rộng 30 m, chiều dài gấp 2 lần chiều rộng. Người ta muốn làm một hàng rào xung quanh mảnh vườn đó có để hai cửa ra vào, mỗi cửa rộng $3\mathrm{~m}$. Hỏi hàng rào đó dài bao nhiêu mét?
+\oli{9}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	Một hình chữ nhật có chu vi gấp 8 lần chiều rộng. Tìm chiều dài, chiều rộng, biết chiều dài hơn chiều rộng $14\mathrm{~m}$.
+\oli{5}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+	Biết $\dfrac{1}{3}$ chu vi của mảnh vườn hình chữ nhật là $64\mathrm{~m}$. Chiều rộng của mảnh vườn là $36\mathrm{~m}$. Tính chiều dài của mảnh vườn đó.
+\oli{5}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+	Có một miếng bìa hình chữ nhật có chiều rộng $10\mathrm{~cm}$, chiều dài $15\mathrm{~cm}$. Bạn Minh cắt đi ở mỗi góc hình chữ nhật một hình vuông cạnh $2 \mathrm{~cm}$ (như hình vẽ). Tính chu vi hình còn lại của miếng bìa.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			
+			
+			\draw (0,0) rectangle +(4,3);
+			\draw[fill=mautuongphan!10] (0,0) rectangle +(1,1);
+			\draw[fill=mautuongphan!10] (0,2) rectangle +(1,1);
+			\draw[fill=mautuongphan!10]  (3,2) rectangle +(1,1);
+			\draw[fill=mautuongphan!10]  (3,0) rectangle +(1,1);
+			
+		\end{tikzpicture}
+		
+	\end{center}
+\oli{5}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

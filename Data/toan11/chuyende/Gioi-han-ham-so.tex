@@ -1,0 +1,1447 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{GIỚI HẠN CỦA HÀM SỐ}
+	{ĐẠI SỐ 11}
+	{Năm học: 2023-2024}
+\end{name}
+\subsection{TRỌNG TÂM KIẾN THỨC}
+\begin{tomtat}
+	\subsubsection{Giới hạn hữu hạn của hàm số tại một điểm}
+	\paragraph{Nhận biết khái niệm giới hạn tại một điểm}
+	\begin{boxdn}
+		Giả sử $(a ; b)$ là một khoảng chứa điểm $x_{0}$ và hàm số $y=f(x)$ xác định trên khoảng $(a ; b)$, có thể trừ điểm $x_{0}$. Ta nói hàm số $f(x)$ có giới hạn là số $L$ khi $x$ dần tới $x_{0}$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n} \in(a ; b)$, $x_{n} \neq x_{0}$ và $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow L$, kí hiệu $\lim \limits_{x \rightarrow x_{0}} f(x)=L$ hay $f(x) \rightarrow L$ khi $x \rightarrow x_{0}$.
+	\end{boxdn}
+	\begin{boxdn}
+		Tương tự đối với dãy số, ta có các quy tắc tính giới hạn của hàm số tại một điểm như sau:
+		\begin{enumerate}[\itemKN]
+			\item Nếu $\lim \limits_{x \rightarrow x_{0}} f(x)=L$ và $\lim \limits_{x \rightarrow x_{0}} g(x)=M $ thì
+			$$
+			\begin{aligned}
+				& \lim \limits_{x \rightarrow x_{0}}[f(x)+g(x)]=L+M; \\
+				& \lim \limits_{x \rightarrow x_{0}}[f(x)-g(x)]=L-M; \\
+				& \lim \limits_{x \rightarrow x_{0}}[f(x) \cdot g(x)]=L \cdot M; \\
+				& \lim \limits_{x \rightarrow x_{0}} \dfrac{f(x)}{g(x)}=\dfrac{L}{M} \text {, nếu } M \neq 0 .
+			\end{aligned}
+			$$
+			\item Nếu $f(x) \geq 0$ với mọi $x \in(a ; b) \backslash\left\{x_{0}\right\}$ và $\lim \limits_{x \rightarrow x_{0}} f(x)=L$ thì $L \geq 0$ và $\lim \limits_{x \rightarrow x_{0}} \sqrt{f(x)}=\sqrt{L}$.
+		\end{enumerate}
+	\end{boxdn}
+	\paragraph{Nhận biết giới hạn một bên}
+	\begin{boxdn}
+		\begin{itemize}
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $\left(x_{0} ; b\right)$. Ta nói số $L$ là giới hạn bên phải của $f(x)$ khi $x \rightarrow x_{0}$ nếu với dãy số $\left(x_{n}\right)$ bất kì thoả mãn $x_{0}<x_{n}<b$ và $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow L$, kí hiệu $\lim \limits_{x \rightarrow x_{0}^{+}} f(x)=L$.
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $\left(a ; x_{0}\right)$. Ta nói số $L$ là giới hạn bên trái của $f(x)$ khi $x \rightarrow x_{0}$ nếu với dãy số $\left(x_{n}\right)$ bất kì thoả mãn $\mathrm{a}<x_{n}<x_{0}$ và $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow L$, kí hiệu $\lim \limits_{x \rightarrow x_{0}^{-}} f(x)=L$.
+		\end{itemize}
+	\end{boxdn}
+	\begin{boxdn}
+		$\lim \limits_{x \rightarrow x_0} f(x)=L$ khi và chỉ khi $\lim \limits_{x \rightarrow x_0^+} f(x)=L$ và $\lim \limits_{x \rightarrow x_0^-} f(x)=L$.
+	\end{boxdn}
+	\subsubsection{Giới hạn hữu hạn của hàm số tại vô cực}
+	\begin{boxdn}
+		\begin{itemize}
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $(a ;+\infty)$. Ta nói hàm số $f(x)$ có giới hạn là số $L$ khi $x \rightarrow+\infty$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n}>$ a và $x_{n} \rightarrow+\infty$, ta có $f\left(x_{n}\right) \rightarrow L$, kí hiệu $\lim \limits_{x \rightarrow+\infty} f(x)=L$ hay $f(x) \rightarrow L$ khi $x \rightarrow+\infty$.
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $(-\infty ; b)$. Ta nói hàm số $f(x)$ có giới hạn là số $L$ khi $x \rightarrow-\infty$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n}<b$ và $x_{n} \rightarrow-\infty$, ta có $f\left(x_{n}\right) \rightarrow L$, kí hiệu $\lim \limits_{x \rightarrow-\infty} f(x)=L$ hay $f(x) \rightarrow L$ khi $x \rightarrow-\infty$.	
+		\end{itemize}
+	\end{boxdn}
+	%%==========Ví dụ 5
+	\begin{boxdn}
+		\begin{itemize}
+			\item Các quy tắc tính giới hạn hữu hạn tại một điểm cũng đúng cho giới hạn hữu hạn tại vô cực.	
+			\item Với $c$ là hằng số, ta có: $\lim \limits_{x \rightarrow+\infty} c=c, \lim \limits_{x \rightarrow-\infty} c=c$.
+			\item Với $k$ là một số nguyên dương, ta có: $\lim \limits_{x \rightarrow+\infty} \dfrac{1}{x^{k}}=0, \lim \limits_{x \rightarrow-\infty} \dfrac{1}{x^{k}}=0$.
+		\end{itemize}
+	\end{boxdn}
+	\subsubsection{Giới hạn vô cực của hàm số tại một điểm}
+	\paragraph{Giới hạn vô cực}
+	\begin{boxdn}
+		Giả sử khoảng $(a ; b)$ chứa $x_{0}$ và hàm số $y=f(x)$ xác định trên $(a ; b) \backslash\left\{x_{0}\right\}$. Ta nói hàm số $f(x)$ có giới hạn $+\infty$ khi $x \rightarrow x_{0}$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n} \in(a ; b) \backslash\left\{x_{0}\right\}$, $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow+\infty$, kí hiệu $\lim \limits_{x \rightarrow x_{0}} f(x)=+\infty$.\\
+		Ta nói hàm số $f(x)$ có giới hạn $-\infty$ khi $x \rightarrow x_{0}$, kí hiệu $\lim \limits_{x \rightarrow x_{0}} f(x)=-\infty$, hếu $\lim \limits_{x \rightarrow x_{0}}[-f(x)]=+\infty$.
+	\end{boxdn}
+	\begin{boxdn}
+		\begin{itemize}
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $\left(x_{0} ; b\right)$. Ta nói hàm số $f(x)$ có giới hạn $+\infty$ khi $x \rightarrow x_{0}$ về bên phải nếu với dãy số $\left(x_{n}\right)$ bất kì thoả mãn $x_{0}<x_{n}<b$, $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow+\infty$, kí hiệu $\lim \limits_{x \rightarrow x_{0}^{+}} f(x)=+\infty$.
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $\left(a ; x_{0}\right)$. Ta nói hàm số $f(x)$ có giới hạn $+\infty$ khi $x \rightarrow x_{0}$ về bên trái nếu với dãy số $\left(x_{n}\right)$ bất kì thoả mãn $a<x_{n}<x_{0}$, $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow+\infty$, kí hiệu $\lim \limits_{x \rightarrow x_{0}^{-}} f(x)=+\infty$.
+			\item Các giới hạn một bên $\lim \limits_{x \rightarrow x_{0}^{+}} f(x)=-\infty$ và $\lim \limits_{x \rightarrow x_{0}^{-}} f(x)=-\infty$ được định nghĩa tương tự.	
+		\end{itemize}
+	\end{boxdn}
+	%%==========Ví dụ 8
+	\begin{note}
+		Các giới hạn $\lim \limits_{x \rightarrow+\infty} f(x)=+\infty, \lim \limits_{x \rightarrow-\infty} f(x)=+\infty, \lim \limits_{x \rightarrow+\infty} f(x)=-\infty$ và $\lim \limits_{x \rightarrow-\infty} f(x)=-\infty$ được định nghĩa tương tự như giới hạn của hàm số $f(x)$ tại vô cực. \\
+		Chẳng hạn: Ta nói hàm số $y=f(x)$, xác định trên khoảng $(a ;+\infty)$, có giới hạn là $-\infty$ khi $x \rightarrow+\infty$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n}>$ a và $x_{n} \rightarrow+\infty$, ta có $f\left(x_{n}\right) \rightarrow-\infty$, kí hiệu $\lim \limits_{x \rightarrow+\infty} f(x)=-\infty$ hay $f(x) \rightarrow-\infty$ khi $x \rightarrow+\infty$. \\
+		Một số giới hạn đặc biệt:
+		\begin{itemize}
+			\item $\lim \limits_{x \rightarrow+\infty} x^{k}=+\infty$ với $k$ nguyên dương;
+			\item $\lim \limits_{x \rightarrow-\infty} x^{k}=+\infty$ với $k$ là số chẵn;
+			\item $\lim \limits_{x \rightarrow-\infty} x^{k}=-\infty$ với $k$ là số lẻ.
+		\end{itemize}
+	\end{note}
+	\paragraph{Một số quy tắc tính giới hạn vô cực}
+	\begin{boxdn}
+		\begin{note}
+			Chú ý các quy tắc tính giới hạn hữu hạn không còn đúng cho giới hạn vô cực.
+		\end{note}
+		Ta có một số quy tắc tính giới hạn của tích và thương hai hàm số khi một trong hai hàm số đó có giới hạn vô cực.
+		\begin{itemize}
+			\item Quy tắc tìm giới hạn của tích $f(x) \cdot g(x)$.
+		\end{itemize}
+		Giả sử $\lim \limits_{x \rightarrow x_{0}} f(x)=L \neq 0$ và $\lim \limits_{x \rightarrow x_{0}} g(x)=+\infty$ (hoặc $\left.-\infty\right)$. Khi đó $\lim \limits_{x \rightarrow x_{0}} f(x) g(x)$ được tính theo quy tắc cho trong bảng sau:
+		\begin{center}
+			\begin{tabular}{|c|c|c|}
+				\hline
+				$\lim \limits_{x \rightarrow x_{0}} f(x)$ & $\lim \limits_{x \rightarrow x_{0}} g(x)$ & $\lim \limits_{x \rightarrow x_{0}} f(x) g(x)$ \\
+				\hline
+				\multirow{2}{*}{$L>0$} & $+\infty$ & $+\infty$ \\
+				\cline { 2 - 3 } & $-\infty$ & $-\infty$ \\
+				\hline
+				\multirow{2}{*}{$L<0$} & $+\infty$ & $-\infty$ \\
+				\cline { 2 - 3 }
+				& $-\infty$ & $+\infty$ \\
+				\hline
+			\end{tabular}
+		\end{center}
+		\begin{itemize}
+			\item Quy tắc tìm giới hạn của thương $\dfrac{f(x)}{g(x)}$.
+		\end{itemize}
+		\begin{center}
+			\begin{tabular}{|c|c|c|c|}
+				\hline
+				$\lim \limits_{x \rightarrow x_{0}} f(x)$ & $\lim \limits_{x \rightarrow x_{0}} g(x)$ & Dấu của $g(x)$ & $\lim \limits_{x \rightarrow x_{0}} \dfrac{f(x)}{g(x)}$ \\
+				\hline
+				$L$ & $\pm \infty$ & Tuỳ ý & 0 \\
+				\hline
+				\multirow{2}{*}{$L>0$} & 0 & $+$ & $+\infty$ \\
+				\cline { 2 - 4 }
+				& 0 & $-$ & $-\infty$ \\
+				\hline
+				\multirow{2}{*}{$L<0$} & 0 & $+$ & $-\infty$ \\
+				\cline { 2 - 4 }
+				& 0 & $-$ & $+\infty$ \\
+				\hline
+			\end{tabular}
+		\end{center}
+		Các quy tắc trên vẫn đúng cho các trường hợp $x \rightarrow x_{0}^{+}$, $x \rightarrow x_{0}^{-}$.
+	\end{boxdn}
+\end{tomtat}
+%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\subsection{CÁC DẠNG BÀI TẬP}
+\begin{dang}{Giới hạn của hàm số dạng vô định $0/0$}
+	* Biểu thức có dạng $\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}$ trong đó $f(x), g(x)$ là các đa thức và $f(x_0)=g(x_0)=0$.\\
+	Khử dạng vô định bằng cách phân tích cả tử và mẫu thành nhân tử với nhân tử chung là $x-x_0$.\\
+	Giả sử $f(x)=(x-x_0) \cdot f_1(x)$ và $g(x)=(x-x_0) \cdot g_1(x)$. Khi đó:
+	$$\lim\limits_{x\to x_0}\frac{f(x)}{g(x)}=\lim\limits_{x\to x_0}\frac{f_1(x)}{g_1(x)}$$
+	Nếu giới hạn $\lim\limits_{x\to x_0}\dfrac{f_1(x)}{g_1(x)}$ vẫn ở dạng vô định $\displaystyle\frac{0}{0}$ thì ta lặp lại quá trình khử đến khi không còn dạng vô định.\\
+	Việc phân tích thành nhân tử ở trên được thực hiện bằng phương pháp chia Horner.\\
+	* Biểu thức có dạng $\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}$ trong đó $f(x)$, $g(x)$ là các biểu thức có chứa căn thức và $f(x_0)=g(x_0)=0$.\\
+	Khử dạng vô định bằng cách nhân cả tử và mẫu với biểu thức liên hợp tương ứng của biểu thức chứa căn thức để trục các nhân tử $x-x_0$ ra khỏi các căn thức, nhằm khử các thành phần có giới hạn bằng 0. Lưu ý có thể nhân liên hợp một hay nhiều lần để khử dạng vô định.\\
+	\begin{note}Các hằng đẳng thức
+		\begin{itemize}
+			\item $A^2-B^2=(A-B)(A+B)$.
+			\item $A^3-B^3=(A-B)(A^2+AB+B^2)$.
+			\item $A^3+B^3=(A+B)(A^2-AB+B^2)$.
+		\end{itemize}
+	\end{note}
+\end{dang}
+\begin{center}
+	{\bf VÍ DỤ MINH HỌA}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Ví dụ 1
+\begin{vd}%[1D4B2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $\lim\limits_{x\to -4}\dfrac{x^2+2x-8}{x^2+4x}$.
+		\item $\lim\limits_{x\to \frac{1}{2}}\dfrac{2x^2-5x+2}{1-2x}$.
+		\item $\lim\limits_{x\to 2}\dfrac{2x^2-5x+2}{x^2+x-6}$.
+		\item $\lim\limits_{x\to -1}\dfrac{1+x^3}{1-x^2}$.
+	\end{listEX}
+	\loigiai
+	{
+		\begin{enumerate}
+			\item $\lim\limits_{x\to -4}\dfrac{x^2+2x-8}{x^2+4x} = \lim\limits_{x\to -4}\dfrac{(x+4)(x-2)}{x(x+4)} = \lim\limits_{x\to -4}\dfrac{x-2}{x} = \dfrac{-4-2}{-4} = \dfrac{3}{2}$.
+			\item $\lim\limits_{x\to \frac{1}{2}}\dfrac{2x^2-5x+2}{1-2x} = \lim\limits_{x\to \frac{1}{2}}\dfrac{(2x-1)(x-2)}{1-2x} = \lim\limits_{x\to \frac{1}{2}}(2-x)= 2 - \dfrac{1}{2} = \dfrac{3}{2}$.
+			\item $\lim\limits_{x\to 2}\dfrac{2x^2-5x+2}{x^2+x-6} = \lim\limits_{x\to 2}\dfrac{(x-2)(2x-1)}{(x-2)(x+3)} = \lim\limits_{x\to 2}\dfrac{2x-1}{x+3} = \dfrac{2 \cdot 2-1}{2+3} = \dfrac{3}{5}$.
+			\item $\begin{aligned}
+				\lim\limits_{x\to -1}\dfrac{1+x^3}{1-x^2} &= \lim\limits_{x\to -1}\dfrac{(1+x)(1-x+x^2)}{(1+x)(1-x)}\\&= \lim\limits_{x\to -1}\dfrac{1-x+x^2}{1-x} = \dfrac{1-(-1)+(-1)^2}{1-(-1)} = \dfrac{3}{2}.
+			\end{aligned}$
+		\end{enumerate}
+	}
+\end{vd}
+%%==========Ví dụ 2
+\begin{vd}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x\to -1}\dfrac{x^2-1}{2x+\sqrt{3x^2+1}}$.
+	\loigiai
+	{
+		$\begin{aligned}
+			\lim\limits_{x\to -1}\dfrac{x^2-1}{2x+\sqrt{3x^2+1}}&= \lim\limits_{x\to -1}\dfrac{(x^2-1)\left(2x-\sqrt{3x^2+1}\right)}{4x^2-(3x^2+1)} \\&= \lim\limits_{x\to -1}\dfrac{(x^2-1)\left(2x-\sqrt{3x^2+1}\right)}{x^2-1}\\
+			&= \lim\limits_{x\to -1}\left(2x-\sqrt{3x^2+1}\right) = 2 \cdot (-1)-\sqrt{3 \cdot (-1)^2+1} = -4.
+		\end{aligned}$
+	}
+\end{vd}
+%%==========Ví dụ 3
+\begin{vd}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x\to 5}\dfrac{2x-5\sqrt{x-1}}{3-\sqrt{x+4}}$.
+	\loigiai
+	{
+		$\begin{aligned}
+			\lim\limits_{x\to 5}\dfrac{2x-5\sqrt{x-1}}{3-\sqrt{x+4}}&= \lim\limits_{x\to 5}\dfrac{\left[4x^2-25(x-1)\right]\left(3+\sqrt{x+4}\right)}{\left[9-(x+4)\right]\left(2x+5\sqrt{x-1}\right)} \\&= \lim\limits_{x\to 5}\dfrac{(4x^2-25x+25)\left(3+\sqrt{x+4}\right)}{(5-x)\left(2x+5\sqrt{x-1}\right)}\\&= \lim\limits_{x\to 5}\dfrac{(x-5)(4x-5)\left(3+\sqrt{x+4}\right)}{(5-x)\left(2x+5\sqrt{x-1}\right)}\\&= \lim\limits_{x\to 5}\dfrac{(5-4x)\left(3+\sqrt{x+4}\right)}{2x+5\sqrt{x-1}}\\
+			&= \dfrac{(5-4 \cdot 5)(3+\sqrt{5+4})}{2 \cdot 5+5\sqrt{5-1}} = -\dfrac{9}{2}.
+		\end{aligned}$	
+	}
+\end{vd}
+%%==========Ví dụ 4
+\begin{vd}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x\to 0}\dfrac{1-\sqrt[3]{12x+1}}{4x}$.
+	\loigiai
+	{
+		$\begin{aligned}
+			&\lim\limits_{x\to 0}\dfrac{1-\sqrt[3]{12x+1}}{4x} \\&= \lim\limits_{x\to 0}\dfrac{1-(12x+1)}{4x\left[1+\sqrt[3]{12x+1}+\sqrt[3]{(12x+1)^2}\right]}\\& = \lim\limits_{x\to 0}\dfrac{-12x}{4x\left[1+\sqrt[3]{12x+1}+\sqrt[3]{(12x+1)^2}\right]}\\
+			&= \lim\limits_{x\to 0}\dfrac{-3}{1+\sqrt[3]{12x+1} + \sqrt[3]{(12x+1)^2}}\\&= \dfrac{-3}{1+\sqrt[3]{12 \cdot 0+1}+\sqrt[2]{(12 \cdot 0+1)^2}} = -1.
+		\end{aligned}$
+	}
+\end{vd}
+%%==========Ví dụ 5
+\begin{vd}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x\to -4}\dfrac{\sqrt{2x+9}-x-5}{\sqrt[3]{x+5}+\sqrt[3]{x+3}}$.
+	\loigiai
+	{
+		$
+		\begin{aligned}
+			&\lim\limits_{x\to -4}\dfrac{\sqrt{2x+9}-x-5}{\sqrt[3]{x+5}+\sqrt[3]{x+3}}\\&= \lim\limits_{x\to -4}\dfrac{\left[2x+9-(x+5)^2\right]\left[\sqrt[3]{(x+5)^2}-\sqrt[3]{(x+5)(x+3)}+\sqrt[3]{(x+3)^2}\right]}{(x+5+x+3)\left(\sqrt{2x+9}+x+5\right)}\\
+			&= \lim\limits_{x\to -4}\dfrac{\left(-x^2-8x-16\right)\left[\sqrt[3]{(x+5)^2}-\sqrt[3]{(x+5)(x+3)}+\sqrt[3]{(x+3)^2}\right]}{(2x+8)\left(\sqrt{2x+9}+x+5\right)}\\
+			&= \lim\limits_{x\to -4}\dfrac{-(x+4)^2\left[\sqrt[3]{(x+5)^2}-\sqrt[3]{(x+5)(x+3)}+\sqrt[3]{(x+3)^2}\right]}{2(x+4)\left(\sqrt{2x+9}+x+5\right)}\\
+			&= \lim\limits_{x\to -4}\dfrac{-(x+4)\left[\sqrt[3]{(x+5)^2}-\sqrt[3]{(x+5)(x+3)}+\sqrt[3]{(x+3)^2}\right]}{2\left(\sqrt{2x+9}+x+5\right)}=0.
+		\end{aligned}
+		$
+	}
+\end{vd}
+%%==========Ví dụ 6
+\begin{vd}%[1D4K2]
+	Tính giới hạn $I = \lim\limits_{x \to 0} \dfrac{(1+x)^{n} - 1}{x}$ với $n$ là số nguyên dương.
+	\loigiai
+	{
+		Đặt $t = 1 + x$. \\
+		Suy ra $x = t - 1$. \\
+		Khi $x \to 0$ thì $t \to 1$.\\
+		Do đó:\\
+		$I = \lim\limits_{t \to 1} \dfrac{t^n - 1}{t - 1} = \lim\limits_{t \to 1} \dfrac{(t -1)\left(t^{n-1} + t^{n-2} + t^{n-3} + \cdots + t + 1\right)}{t - 1} $\\
+		$= \lim\limits_{t \to 1} \left(t^{n-1} + t^{n-2} + t^{n-3} + \cdots + t + 1\right) = n$.
+	}
+\end{vd}
+%%==========Ví dụ 7
+\begin{vd}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x \to 0} \dfrac{\sqrt{1 + ax} - 1}{x}$ với $a \neq 0$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 0} \dfrac{\sqrt{1 + ax} - 1}{x} = \lim\limits_{x \to 0} \dfrac{ax}{x \left(\sqrt{1 + ax} + 1\right)} = \lim\limits_{x \to 0} \dfrac{a}{\sqrt{1 + ax} + 1} = \dfrac{a}{2}$.
+	}
+\end{vd}
+%%==========Ví dụ 8
+\begin{vd}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 0} \dfrac{\sqrt[3]{1 + ax} - 1}{x}$ với $a \neq 0$.
+	\loigiai
+	{
+		$\begin{aligned}
+			\lim\limits_{x \to 0} \dfrac{\sqrt[3]{1 + ax} - 1}{x} &= \lim\limits_{x \to 0} \dfrac{ax}{x\left[\sqrt[3]{(1 + ax)^2} + \sqrt[3]{1 + ax} +1\right]}\\& = \lim\limits_{x \to 0} \dfrac{a}{\sqrt[3]{(1 + ax)^2} + \sqrt[3]{1 + ax} + 1} = \dfrac{a}{3}.
+		\end{aligned}$
+	}
+\end{vd}
+%%==========Ví dụ 9
+\begin{vd}%[1D4G2]
+	Tính giới hạn $J = \lim\limits_{x \to 0} \dfrac{\sqrt[n]{1 + ax} - 1}{x}$ với $a\neq 0$, $n$ là số nguyên và $n \geq 2$.
+	\loigiai
+	{
+		Đặt $t = \sqrt[n]{1 + ax}$. \\
+		Suy ra $t^n = 1 + ax \Leftrightarrow x = \dfrac{t^n - 1}{a}$. \\
+		Khi $x \to 0$ thì $t \to 1$. Do đó:\\
+		$J = \lim\limits_{t \to 1} \dfrac{t - 1}{\dfrac{t^n - 1}{a}} = \lim\limits_{t \to 1} \dfrac{a(t-1)}{t^n - 1} = \lim\limits_{t \to 1} \dfrac{a(t - 1)}{(t - 1)\left(t^{n-1} + t^{n-2} + t^{n-3} + \cdots + t + 1\right)}$\\
+		$= \lim\limits_{t \to 1} \dfrac{a}{t^{n-1} + t^{n-2} + t^{n-3} + \cdots + t + 1} = \dfrac{a}{n}$.
+	}
+\end{vd}
+\begin{note}
+	\textbf{\textit{Chú ý:}} Các giới hạn $I = \lim\limits_{x \to 0} \dfrac{(1+x)^{n} - 1}{x} = n$ với $n \in \mathbb{N}$; và $J = \lim\limits_{x \to 0} \dfrac{\sqrt[n]{1 + ax} - 1}{x} = \dfrac{a}{n}$ với $a\neq 0$, $n$ là số nguyên và $n \geq 2$ được gọi là các ``giới hạn cơ bản''.
+\end{note}
+%%==========Ví dụ 10
+\begin{vd}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x\to 1}\dfrac{\sqrt{5-x^3}-\sqrt[3]{x^2+7}}{x^2-1}$.
+	\loigiai
+	{
+		$\begin{aligned}
+			&\lim\limits_{x\to 1}\dfrac{\sqrt{5-x^3}-\sqrt[3]{x^2+7}}{x^2-1} \\&= \lim\limits_{x\to 1}\dfrac{\sqrt{5-x^3}-2+2-\sqrt[3]{x^2+7}}{x^2-1} \\&= \lim\limits_{x\to 1}\left(\dfrac{\sqrt{5-x^3}-2}{x^2-1}+\dfrac{2-\sqrt[3]{x^2+7}}{x^2-1}\right)\\
+			&= \lim\limits_{x\to 1}\left\{\dfrac{1-x^3}{(x^2-1)\left(\sqrt{5-x^3}+2\right)}+\dfrac{1-x^2}{(x^2-1)\left[\sqrt[3]{(x^2+7)^2}+2\sqrt[3]{x^2+7}+4\right]}\right\}\\
+			&= \lim\limits_{x\to 1}\left[\dfrac{-(x^2+x+1)}{(x+1)\left(\sqrt{5-x^3}+2\right)}-\dfrac{1}{\sqrt[3]{(x^2+7)^2}+2\sqrt[3]{x^2+7}+4}\right]\\
+			&= \dfrac{-(1^2+1+1)}{(1+1) \cdot \left(\sqrt{5-1^3}+2\right)}-\dfrac{1}{\sqrt[3]{(1^2+7)^2}+2\sqrt[3]{1^2+7}+4} = -\dfrac{11}{24}.
+		\end{aligned}$
+	}
+\end{vd}
+%%==========Ví dụ 11
+\begin{vd}%[1D4B2]
+	Tính các giới hạn sau:
+	\begin{enumerate}
+		\begin{multicols}{2}
+			\item $\lim\limits_{x\to 3}\dfrac{x^3 - 4x^2 + 4x -3}{x^2 - 3x}$.
+			\item $\lim\limits_{x\to \frac1{2}}\dfrac{8x^3 -1}{6x^2 - 5x +1}$.
+			\item $\lim\limits_{x\to 0}\dfrac{(1+x)^3 - (1+3x)}{x^2 + x^3}$.
+			\item $\lim\limits_{x\to -1}\dfrac{x^{2017}+1}{x^{2018}+1}$.
+		\end{multicols}
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $\lim\limits_{x\to 3}\dfrac{x^3 - 4x^2 + 4x -3}{x^2 - 3x}=\lim\limits_{x\to 3}\dfrac{(x-3)(x^2-x+1)}{x(x-3)}=\lim\limits_{x\to 3}\dfrac{x^2-x+1}{x}=\dfrac{7}{3}$.
+			\item $\lim\limits_{x\to \frac1{2}}\dfrac{8x^3 -1}{6x^2 - 5x +1}=\lim\limits_{x\to \frac1{2}}\dfrac{\left(x-\dfrac{1}{2}\right)\left(8x^2+4x+2\right)}{\left(x-\dfrac{1}{2}\right)\left(6x-2\right)}=\lim\limits_{x\to \frac1{2}}\dfrac{8x^2+4x+2}{6x-2}=6$.
+			\item $\lim\limits_{x\to 0}\dfrac{(1+x)^3 - (1+3x)}{x^2 + x^3}=\lim\limits_{x\to 0}\dfrac{x^3+3x^2}{x^2 + x^3}=\lim\limits_{x\to 0}\dfrac{x+3}{x+1}=3$.
+			\item $\lim\limits_{x\to -1}\dfrac{x^{2017}+1}{x^{2018}+1}=\lim\limits_{x\to 1}\dfrac{1-x^{2017}}{1-x^{2018}}=\lim\limits_{x\to 1}\dfrac{1+x+x^2+\cdots+x^{2016}}{1+x+x^2+\cdots+x^{2017}}=\dfrac{2017}{2018}$.
+		\end{enumerate}
+	}
+\end{vd}
+%%==========Ví dụ 12
+\begin{vd}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x\to 1}\dfrac{2x - \sqrt{3x+1}}{x^2 -1}$.
+	\loigiai{
+		\begin{align*}
+			\lim\limits_{x\to 1}\dfrac{2x - \sqrt{3x+1}}{x^2 -1}&=\lim\limits_{x\to 1}\dfrac{4x^2 - (3x+1)}{\left(x^2 -1\right)\left(2x+ \sqrt{3x+1}\right)}\\
+			&=\lim\limits_{x\to 1}\dfrac{(x-1)(4x+1)}{\left(x -1\right)\left(x +1\right)\left(2x+ \sqrt{3x+1}\right)}\\
+			&=\lim\limits_{x\to 1}\dfrac{4x+1}{\left(x +1\right)\left(2x+ \sqrt{3x+1}\right)}\\
+			&=\dfrac{5}{8}.
+		\end{align*}
+	}
+\end{vd}
+%%==========Ví dụ 13
+\begin{vd}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x\to 2}\dfrac{\sqrt{x^2-x}-\sqrt{2x-2}}{x^2-2x}$.
+	\loigiai{
+		\begin{align*}
+			\lim\limits_{x\to 2}\dfrac{\sqrt{x^2-x}-\sqrt{2x-2}}{x^2-2x}&=\lim\limits_{x\to 2}\dfrac{(x^2-x) - (2x-2)}{\left(x^2 -2x\right)\left(\sqrt{x^2-x}+\sqrt{2x-2}\right)}\\
+			&=\lim\limits_{x\to 2}\dfrac{(x-1)(x-2)}{x\left(x-2\right)\left(\sqrt{x^2-x}+\sqrt{2x-2}\right)}\\
+			&=\lim\limits_{x\to 2}\dfrac{x-1}{x\left(\sqrt{x^2-x}+\sqrt{2x-2}\right)}\\
+			&=\dfrac{1}{4\sqrt{2}}\\
+			&=\dfrac{\sqrt{2}}{8}.
+		\end{align*}
+	}
+\end{vd}
+%%==========Ví dụ 14
+\begin{vd}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x\to 1}\dfrac{\sqrt[3]{2x-1} -\sqrt[3]{x}}{\sqrt{x} -1}$.
+	\loigiai{
+		\begin{align*}
+			\lim\limits_{x\to 1}\dfrac{\sqrt[3]{2x-1} -\sqrt[3]{x}}{\sqrt{x} -1}&=\lim\limits_{x\to 1}\dfrac{\left[(2x-1) - x\right]\left(\sqrt{x}+1\right)}{\left(x-1\right)\left[\sqrt[3]{(2x-1)^2}+ \sqrt[3]{2x-1}\cdot \sqrt[3]{x}+\sqrt[3]{x^2}\right]}\\
+			&=\lim\limits_{x\to 1}\dfrac{\sqrt{x}+1}{\sqrt[3]{(2x-1)^2}+ \sqrt[3]{2x-1}\cdot \sqrt[3]{x}+\sqrt[3]{x^2}}\\
+			&=\dfrac{2}{3}.
+		\end{align*}
+	}
+\end{vd}
+%%==========Ví dụ 15
+\begin{vd}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x\to -2}\dfrac{\sqrt[3]{x^2-2x}-\sqrt{2-x}}{x^2+5x+6}$.
+	\loigiai{
+		\begin{align*}
+			&\lim\limits_{x\to -2}\dfrac{\sqrt[3]{x^2-2x}-\sqrt{2-x}}{x^2+5x+6}\\
+			=&\lim\limits_{x\to -2}\dfrac{(\sqrt[3]{x^2-2x}-2)+(2-\sqrt{2-x})}{(x+2)(x+3)}&&\\
+			=&\lim\limits_{x\to -2}\left[\dfrac{\sqrt[3]{x^2-2x}-2}{(x+2)(x+3)}+ \dfrac{2-\sqrt{2-x}}{(x+2)(x+3)}\right]&&\\
+			=&\lim\limits_{x\to -2}\left[\dfrac{x^2-2x-8}{(x+2)(x+3)(\sqrt[3]{(x^2-2x)^2}+2\sqrt[3]{x^2-2x}+4)}+ \dfrac{2+x}{(x+2)(x+3)( 2+\sqrt{2-x})}\right]
+			&&\\
+			=&\lim\limits_{x\to -2}\left[\dfrac{x-4}{(x+3)(\sqrt[3]{(x^2-2x)^2}+2\sqrt[3]{x^2-2x}+4)}+ \dfrac{1}{(x+3)( 2+\sqrt{2-x})}\right]&&\\
+			=&-\dfrac{1}{2}+\dfrac{1}{4}=-\dfrac{1}{4}.
+		\end{align*}
+	}
+\end{vd}
+%%==========Ví dụ 16
+\begin{vd}%[1D4G2]
+	Tính giới hạn $\lim \limits_{x \to 1} \dfrac{\left( 1 - \sqrt x \right)\left( 1 - \sqrt[3]{x} \right)\cdots\left( 1 - \sqrt[n]{x} \right)}{\left( {1 - x} \right)^{n - 1}}$.
+	\loigiai{
+		Ta có $\lim \limits_{x \to 1} \dfrac{\left( 1 - \sqrt x \right)\left( 1 - \sqrt[3]{x} \right)\cdots\left( 1 - \sqrt[n]{x} \right)}{\left( {1 - x} \right)^{n - 1}}=\lim \limits_{x \to 1}\left[\dfrac{1 - \sqrt{x}}{1 - x}\cdot\dfrac{1 - \sqrt[3]{x}}{1 - x}\cdots\dfrac{1 - \sqrt[n]{x}}{1 - x}\right]$.\\
+		Với $n$ là số tự nhiên không bé hơn $2$, ta sẽ chứng minh $\lim \limits_{x \to 1} \dfrac{1 - \sqrt[n]{x}}{1 - x} = \dfrac{1}{n}$. Thật vậy, đặt $t=\sqrt[n]{x} \Rightarrow x=t^n$ và khi $x \to 1$ thì $t \to 1$.\\
+		Khi đó ta có
+		\begin{align*}
+			\lim \limits_{x \to 1} \dfrac{1 - \sqrt[n]{x}}{1 - x}&=\lim \limits_{t \to 1} \dfrac{1 - t}{1 - t^n}\\
+			&=\lim \limits_{t \to 1} \dfrac{1 - t}{(1 - t)\left(1+t+t^2+\cdots+t^{n-1}\right)}\\
+			&=\lim \limits_{t \to 1} \dfrac{1}{1+t+t^2+\cdots+t^{n-1}}\\
+			&=\dfrac{1}{n}
+		\end{align*}
+		Từ đó suy ra $\lim\limits_{x \to 1}\left[\dfrac{1 - \sqrt{x}}{1 - x}\cdot\dfrac{1 - \sqrt[3]{x}}{1 - x}\cdots\dfrac{1 - \sqrt[n]{x}}{1 - x}\right]=\dfrac{1}{2}\cdot\dfrac{1}{3}\cdots\dfrac{1}{n}=\dfrac{1}{n!}$.
+	}
+\end{vd}
+%%==========Ví dụ 17
+\begin{vd}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x\to 0}\dfrac{(x^2+1998)\sqrt[7]{1-2x}-1998}{x}$.
+	\loigiai
+	{
+		$\lim\limits_{x\to 0}\dfrac{(x^2+1998)\sqrt[7]{1-2x}-1998}{x}$\\
+		$= \lim\limits_{x\to 0}\dfrac{(x^2+1998)\sqrt[7]{1-2x}-(x^2+1998)+(x^2+1998)-1998}{x}$\\
+		$= \lim\limits_{x\to 0}\left[\dfrac{(x^2+1998)\sqrt[7]{1-2x}-(x^2+1998)}{x}+\dfrac{x^2}{x}\right]$\\
+		$= \lim\limits_{x\to 0}\left[(x^2+1998) \cdot \dfrac{\sqrt[7]{1-2x}-1}{x}+x\right]$\\
+		$= (0^2+1998) \cdot \left(-\dfrac{2}{7}\right)+0=-\dfrac{3996}{7}$.
+	}
+\end{vd}
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Bài 1
+\begin{bt}%[1D4B2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $\lim\limits_{x \to -1}\dfrac{4x^2-x-5}{7x^2+5x-2}$.
+		\item $\lim\limits_{x \to -2}\dfrac{4-x^2}{x+2}$.
+		\item $\lim\limits_{x \to 3}\dfrac{x^2+2x-15}{x-3}$.
+		\item $\lim\limits_{x \to 2}\dfrac{2x^2-5x+2}{x^2-4}$.
+	\end{listEX}
+	\loigiai
+	{
+		\begin{enumerate}
+			\item $\lim\limits_{x \to -1}\dfrac{4x^2-x-5}{7x^2+5x-2}$\\
+			$= \lim\limits_{x\to -1}\dfrac{(x+1)(4x-5)}{(x+1)(7x-2)} = \lim\limits_{x\to -1}\dfrac{4x-5}{7x-2} = \dfrac{4 \cdot (-1)-5}{7 \cdot (-1)-2} = 1$.
+			\item $\lim\limits_{x \to -2}\dfrac{4-x^2}{x+2} = \lim\limits_{x \to -2} \dfrac{(2-x)(2+x)}{x+2} = \lim\limits_{x \to -2} (2-x) = 4$.
+			\item $\lim\limits_{x \to 3}\dfrac{x^2+2x-15}{x-3} = \lim\limits_{x \to 3} \dfrac{(x-3)(x+5)}{x-3} = \lim\limits_{x \to 3} (x + 5) = 8$.
+			\item $\lim\limits_{x \to 2}\dfrac{2x^2-5x+2}{x^2-4} = \lim\limits_{x \to 2}\dfrac{(x-2)(2x-1)}{(x-2)(x+2)} = \lim\limits_{x \to 2}\dfrac{2x-1}{x+2} = \dfrac{3}{4}$.
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 2
+\begin{bt}%[1D4K2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $\lim\limits_{x \to 1}\dfrac{x^3-x^2-x+1}{x^2-3x+2}$.
+		\item $\lim\limits_{x \to 1}\dfrac{x^4-1}{x^3-2x^2+1}$.
+		\item $\lim\limits_{x \to -1}\dfrac{x^5+1}{x^3+1}$.
+		\item $\lim\limits_{x \to 3}\dfrac{x^3-5x^2+3x+9}{x^4-8x^2-9}$.
+	\end{listEX}
+	\loigiai
+	{
+		\begin{enumerate}
+			\item $\lim\limits_{x \to 1}\dfrac{x^3-x^2-x+1}{x^2-3x+2} = \lim\limits_{x \to 1}\dfrac{(x-1)(x^2-1)}{(x-1)(x-2)} = \lim\limits_{x \to 1}\dfrac{x^2-1}{x-2} = 0$.
+			\item $\lim\limits_{x \to 1}\dfrac{x^4-1}{x^3-2x^2+1}$\\
+			$= \lim\limits_{x \to 1}\dfrac{(x-1)(x^3+x^2+x+1)}{(x-1)(x^2-x-1} = \lim\limits_{x \to 1}\dfrac{x^3+x^2+x+1}{x^2-x-1} = -4$.
+			\item $\lim\limits_{x \to -1}\dfrac{x^5+1}{x^3+1}$\\$= \lim\limits_{x \to -1}\dfrac{(x+1)(x^4-x^3+x^2-x+1)}{(x+1)(x^2-x+1)} = \lim\limits_{x \to -1}\dfrac{x^4-x^3+x^2-x+1}{x^2-x+1} = \dfrac{5}{3}$.
+			\item $\lim\limits_{x \to 3}\dfrac{x^3-5x^2+3x+9}{x^4-8x^2-9}$\\$= \lim\limits_{x \to 3}\dfrac{(x-3)(x^2-2x-3)}{(x-3)(x^3+3x^2+x+3)} = \lim\limits_{x \to 3}\dfrac{x^2-2x-3}{x^3+3x^2+x+3} = 0$.
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 3
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{\sqrt{1+2x} - 1}{2x}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 0}\dfrac{\sqrt{1+2x} - 1}{2x} = \lim\limits_{x \to 0}\dfrac{2x}{2x\left(\sqrt{1+2x}+1\right)} = \lim\limits_{x \to 0}\dfrac{1}{\sqrt{1+2x}+1} = \dfrac{1}{2}$.
+	}
+\end{bt}
+%%==========Bài 4
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x \to 2} \dfrac{x - \sqrt{3x-2}}{x^2 - 4}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 2} \dfrac{x - \sqrt{3x-2}}{x^2 - 4} = \lim\limits_{x \to 2}\dfrac{x^2 - 3x + 2}{(x^2 - 4) \left(x + \sqrt{3x-2}\right)} = \lim\limits_{x \to 2}\dfrac{(x-2)(x-1)}{(x-2)(x+2)\left(x+\sqrt{3x-2}\right)}$\\
+		$= \lim\limits_{x \to 2}\dfrac{x-1}{(x+2)\left(x + \sqrt{3x-2}\right)} = \dfrac{1}{16}$.
+	}
+\end{bt}
+%%==========Bài 5
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{\sqrt{1+x^2} - 1}{2x^3 - 3x^2}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 0}\dfrac{\sqrt{1+x^2} - 1}{2x^3 - 3x^2}$\\$= \lim\limits_{x \to 0}\dfrac{x^2}{(2x^3 - 3x^2) \left(\sqrt{1+x^2} + 1\right)} = \lim\limits_{x \to 0}\dfrac{1}{(2x - 3) \left(\sqrt{1+x^2} + 1\right)} = -\dfrac{1}{6}$.
+	}
+\end{bt}
+%%==========Bài 6
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{\sqrt{2x+7} - x - 2}{x^3 - 4x + 3}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 1}\dfrac{\sqrt{2x+7} - x - 2}{x^3 - 4x + 3}$\\ 
+		$= \lim\limits_{x \to 1}\dfrac{2x+7-(x+2)^2}{(x^3-4x+3)\left(\sqrt{2x+7}+x+2\right)}$\\
+		$= \lim\limits_{x \to 1}\dfrac{-x^2 - 2x + 3}{(x^3-4x+3)\left(\sqrt{2x+7}+x+2\right)}$\\
+		$= \lim\limits_{x \to 1}\dfrac{-(x-1)(x+3)}{(x-1)(x^2+x-3)\left(\sqrt{2x+7}+x+2\right)}$\\
+		$= \lim\limits_{x \to 1}\dfrac{-(x+3)}{(x^2+x-3)\left(\sqrt{2x+7}+x+2\right)} = \dfrac{2}{3}$.
+	}
+\end{bt}
+%%==========Bài 7
+\begin{bt}%[Cao Thành Thái]%[1D42]
+	Tính giới hạn $\lim\limits_{x \to -1}\dfrac{x^2 - 8x - 9}{\sqrt{4-3x^2} - 2x - 3}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to -1}\dfrac{x^2 - 8x - 9}{\sqrt{4-3x^2} - 2x - 3}$\\$= \lim\limits_{x \to -1}\dfrac{(x^2 - 8x - 9)\left(\sqrt{4-3x^2} + 2x + 3\right)}{4 - 3x^2 - (2x + 3)^2}$\\
+		$= \lim\limits_{x \to -1}\dfrac{(x^2 - 8x - 9)\left(\sqrt{4 - 3x^2} + 2x + 3\right)}{-7x^2 - 12x - 5}$\\
+		$= \lim\limits_{x \to -1}\dfrac{(x+1)(x-9)\left(\sqrt{4-3x^2} + 2x + 3\right)}{(x+1)(-7x - 5)}$\\
+		$= \lim\limits_{x \to -1}\dfrac{(x - 9) \left(\sqrt{4 - 3x^2} + 2x + 3\right)}{-7x - 5} = -10$.
+	}
+\end{bt}
+%%==========Bài 8
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{1 - \sqrt[3]{x+1}}{3x}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 0}\dfrac{1 - \sqrt[3]{x+1}}{3x}$\\
+		$= \lim\limits_{x \to 0}\dfrac{-x}{3x\left[1 + \sqrt[3]{x+1} + \sqrt[3]{(x+1)^2}\right]} = \lim\limits_{x \to 0}\dfrac{-1}{3 + 3\sqrt[3]{x+1} + 3\sqrt[3]{(x+1)^2}} = -\dfrac{1}{9}$.
+	}
+\end{bt}
+%%==========Bài 9
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{\sqrt[3]{x-2} + \sqrt[3]{1-x+x^2}}{x^2-1}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 1}\dfrac{\sqrt[3]{x-2} + \sqrt[3]{1-x+x^2}}{x^2-1}$\\
+		$= \lim\limits_{x \to 1}\dfrac{x^2 - 1}{(x^2 - 1)\left[\sqrt[3]{(x-2)^2} - \sqrt[3]{(x-2)(1-x+x^2)} + \sqrt[3]{(1-x+x^2)^2}\right]}$\\
+		$= \lim\limits_{x \to 1}\dfrac{1}{\sqrt[3]{(x-2)^2} - \sqrt[3]{(x-2)(1-x+x^2)} + \sqrt[3]{(1-x+x^2)^2}} = \dfrac{1}{3}$.
+	}
+\end{bt}
+%%==========Bài 10
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{\sqrt[3]{3x-2} - \sqrt[3]{4x^2-x-2}}{x^2 - 3x +2}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 1}\dfrac{\sqrt[3]{3x-2} - \sqrt[3]{4x^2-x-2}}{x^2 - 3x +2}$\\
+		$= \lim\limits_{x \to 1}\dfrac{-4x^2+4x}{(x^2-3x+2)\left[\sqrt[3]{(3x-2)^2} + \sqrt[3]{(3x-2)(4x^2-x-2)} + \sqrt[3]{(4x^2-x-2)^2}\right]}$\\
+		$= \lim\limits_{x \to 1}\dfrac{-4x(x-1)}{(x-1)(x-2)\left[\sqrt[3]{(3x-2)^2} + \sqrt[3]{(3x-2)(4x^2-x-2)} + \sqrt[3]{(4x^2-x-2)^2}\right]}$\\
+		$= \lim\limits_{x \to 1}\dfrac{-4x}{(x-2)\left[\sqrt[3]{(3x-2)^2} + \sqrt[3]{(3x-2)(4x^2-x-2)} + \sqrt[3]{(4x^2-x-2)^2}\right]}$\\
+		$= \dfrac{4}{3}$.
+	}
+\end{bt}
+%%==========Bài 11
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x \to 2}\dfrac{\sqrt[3]{3x+2} + x - 4}{x^2 - 3x + 2}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 2}\dfrac{\sqrt[3]{3x+2} + x - 4}{x^2 - 3x + 2} = \lim\limits_{x \to 2}\dfrac{3x + 2 + (x-4)^3}{(x^2 - 3x + 2)\left[\sqrt[3]{(3x+2)^2} - (x-4)\sqrt[3]{3x+2} + (x-4)^2\right]}$\\
+		$= \lim\limits_{x \to 2}\dfrac{x^3 - 12x^2 + 51x - 62}{(x^2 - 3x + 2)\left[\sqrt[3]{(3x+2)^2} - (x-4)\sqrt[3]{3x+2} + (x-4)^2\right]}$\\
+		$= \lim\limits_{x \to 2}\dfrac{(x-2)(x^2 - 10x + 31)}{(x-2)(x-1)\left[\sqrt[3]{(3x+2)^2} - (x-4)\sqrt[3]{3x+2} + (x-4)^2\right]}$\\
+		$= \lim\limits_{x \to 2}\dfrac{x^2 - 10x + 31}{(x-1)\left[\sqrt[3]{(3x+2)^2} - (x-4)\sqrt[3]{3x+2} + (x-4)^2\right]}$\\
+		$= \dfrac{5}{4}$.
+	}
+\end{bt}
+%%==========Bài 12
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 4}\dfrac{\sqrt[3]{x+4} + \sqrt[3]{4-3x}}{\sqrt{x^2+9} - \sqrt{x + 21}}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 4}\dfrac{\sqrt[3]{x+4} + \sqrt[3]{4-3x}}{\sqrt{x^2+9} - \sqrt{x + 21}}$
+		\\$= \lim\limits_{x \to 4}\dfrac{(8-2x)\left(\sqrt{x^2+9} + \sqrt{x + 21}\right)}{(x^2-x-12)\left[\sqrt[3]{(x+4)^2} - \sqrt[3]{(x+4)(4-3x)} + \sqrt[3]{(4-3x)^2}\right]}$\\
+		$= \lim\limits_{x \to 4}\dfrac{-2(x-4)\left(\sqrt{x^2+9} + \sqrt{x + 21}\right)}{(x-4)(x+3)\left[\sqrt[3]{(x+4)^2} - \sqrt[3]{(x+4)(4-3x)} + \sqrt[3]{(4-3x)^2}\right]}$\\
+		$= \lim\limits_{x \to 4}\dfrac{-2\left(\sqrt{x^2+9} + \sqrt{x + 21}\right)}{(x+3)\left[\sqrt[3]{(x+4)^2} - \sqrt[3]{(x+4)(4-3x)} + \sqrt[3]{(4-3x)^2}\right]}$\\
+		$= -\dfrac{5}{3}$.
+	}
+\end{bt}
+%%==========Bài 13
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x\to 0}\displaystyle\frac{\sqrt{8x^3+x^2+6x+9}-\sqrt[3]{9x^2+27x+27}}{x^3}$.
+	\loigiai
+	{
+		Ta có: $\dfrac{\sqrt{8x^3+x^2+6x+9}-\sqrt[3]{9x^2+27x+27}}{x^3}$\\
+		$= \dfrac{\sqrt{8x^3+x^2+6x+9}-(x+3)+(x+3)-\sqrt[3]{9x^2+27x+27}}{x^3}$\\
+		$= \dfrac{\sqrt{8x^3+x^2+6x+9}-(x+3)}{x^3}+\dfrac{(x+3)-\sqrt[3]{9x^2+27x+27}}{x^3}$\\
+		$= \dfrac{8x^3}{x^3\left(\sqrt{8x^3+x^2+6x+9}+x+3\right)}+\dfrac{x^3}{x^3\left[(x+3)^2+(x+3)\sqrt[3]{9x^2+27x+27}+\sqrt[3]{(9x^2+27x+27)^2}\right]}$\\
+		$= \dfrac{8}{\sqrt{8x^3+x^2+6x+9}+x+3}+\dfrac{1}{(x+3)^2+(x+3)\sqrt[3]{9x^2+27x+27}+\sqrt[3]{(9x^2+27x+27)^2}}$\\
+		Do đó:\\
+		$\lim\limits_{x\to 0}\displaystyle\frac{\sqrt{8x^3+x^2+6x+9}-\sqrt[3]{9x^2+27x+27}}{x^3}$\\
+		$= \dfrac{8}{\sqrt{8 \cdot 0^3+0^2+6 \cdot 0+9}+0+3}+\dfrac{1}{(0+3)^2+(0+3)\sqrt[3]{9 \cdot 0^2+27 \cdot 0+27}+\sqrt[3]{(9 \cdot 0^2+27 \cdot 0+27)^2}}$\\
+		$= \dfrac{37}{27}$.
+	}
+\end{bt}
+%%==========Bài 14
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{\sqrt{5 - x^3} - \sqrt[3]{x^2 + 7}}{x^2 -1}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt{5 - x^3} - \sqrt[3]{x^2 + 7}}{x^2 -1} = \dfrac{\sqrt{5-x^3}-2}{x^2-1} + \dfrac{2 - \sqrt[3]{x^2+7}}{x^2-1}$\\
+		$= \dfrac{-(x^3-1)}{(x^2-1)\left(\sqrt{5-x^3} + 2\right)} + \dfrac{1-x^2}{(x^2-1)\left[4 + 2 \sqrt[3]{x^2+7} + \sqrt[3]{(x^2+7)^2}\right]}$\\
+		$= \dfrac{-(x^2+x+1)}{(x+1)\left(\sqrt{5-x^3} + 2\right)} - \dfrac{1}{4 + 2 \sqrt[3]{x^2+7} + \sqrt[3]{(x^2+7)^2}}$.\\
+		Do đó: $\lim\limits_{x \to 1}\dfrac{\sqrt{5 - x^3} - \sqrt[3]{x^2 + 7}}{x^2 -1} = -\dfrac{3}{8} - \dfrac{1}{12} = -\dfrac{11}{24}$.
+	}
+\end{bt}
+%%==========Bài 15
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 2}\dfrac{\sqrt[3]{8x+11} - \sqrt{x+7}}{x^2 - 3x +2}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt[3]{8x+11} - \sqrt{x+7}}{x^2 - 3x +2} = \dfrac{\sqrt[3]{5x+11}-3}{x^2 - 3x +2} + \dfrac{3-\sqrt{x+7}}{x^2 - 3x + 2}$\\
+		$= \dfrac{8x-16}{(x-2)(x-1)\left[\sqrt[3]{(8x+11)^2}+3\sqrt[3]{8x+11}+9\right]} - \dfrac{x-2}{(x-2)(x-1)\left(3+\sqrt{x+7}\right)}$\\
+		$= \dfrac{8}{(x-1)\left[\sqrt[3]{(8x+11)^2}+3\sqrt[3]{8x+11}+9\right]} - \dfrac{1}{(x-1)\left(3+\sqrt{x+7}\right)}$.\\
+		Do đó: $\lim\limits_{x \to 2}\dfrac{\sqrt[3]{8x+11} - \sqrt{x+7}}{x^2 - 3x +2} = \dfrac{8}{27} - \dfrac{1}{6} = \dfrac{7}{54}$.
+	}
+\end{bt}
+%%==========Bài 16
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{\sqrt{3x+1} + \sqrt{x^2+8} - 5}{x^2 - 3x + 2}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt{3x+1} + \sqrt{x^2+8} - 5}{x^2 - 3x + 2} = \dfrac{\sqrt{3x+1}-2}{x^2-3x+2} + \dfrac{\sqrt{x^2+8}-3}{x^2-3x+2}$\\
+		$= \dfrac{3x-3}{(x-1)(x-2)\left(\sqrt{3x+1}+2\right)} + \dfrac{(x-1)(x+1)}{(x-1)(x-2)\left(\sqrt{x^2+8}+3\right)}$\\
+		$= \dfrac{3}{(x-2)\left(\sqrt{3x+1}+2\right)} + \dfrac{x+1}{(x-2)\left(\sqrt{x^2+8}+3\right)}$.\\
+		Do đó: $\lim\limits_{x \to 1}\dfrac{\sqrt{3x+1} + \sqrt{x^2+8} - 5}{x^2 - 3x + 2} = -\dfrac{3}{4} - \dfrac{2}{6} = -\dfrac{13}{12}$.
+	}
+\end{bt}
+%%==========Bài 17
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 2}\dfrac{4x - \sqrt{x+2} - \sqrt{5x+26}}{x - 2}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{4x - \sqrt{x+2} - \sqrt{5x+26}}{x - 2} = \dfrac{x - \sqrt{x+2}}{x-2} + \dfrac{3x - \sqrt{5x+26}}{x-2}$\\
+		$= \dfrac{x^2-x-2}{(x-2)\left(x+\sqrt{x+2}\right)} + \dfrac{9x^2-5x-26}{(x-2)\left(3x+\sqrt{5x+26}\right)}$\\
+		$= \dfrac{x+1}{x+\sqrt{x+2}} + \dfrac{9x+13}{3x+\sqrt{5x+26}}$.\\
+		Do đó: $\lim\limits_{x \to 2}\dfrac{4x - \sqrt{x+2} - \sqrt{5x+26}}{x - 2} = \dfrac{3}{4} + \dfrac{31}{12} = \dfrac{10}{3}$.
+	}
+\end{bt}
+%%==========Bài 18
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to -2}\dfrac{\sqrt[3]{x^2 - x + 2} + \sqrt{x + 3} - 3}{2x^2 + 5x + 2}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt[3]{x^2 - x + 2} + \sqrt{x + 3} - 3}{2x^2 + 5x + 2} = \dfrac{\sqrt[3]{x^2-x+2}-2}{2x^2+5x+2} + \dfrac{\sqrt{x+3}-1}{2x^2+5x+2}$\\
+		$= \dfrac{x^2-x-6}{(x+2)(2x+1)\left[\sqrt[3]{(x^2-x+2)^2} + 2\sqrt[3]{x^2-x+2} + 4\right]} + \dfrac{x+2}{(x+2)(2x+1)\left(\sqrt{x+3} + 1\right)}$\\
+		$= \dfrac{x-3}{(2x+1)\left[\sqrt[3]{(x^2-x+2)^2} + 2\sqrt[3]{x^2-x+2} + 4\right]} + \dfrac{1}{(2x+1)\left(\sqrt{x+3} + 1\right)}$.\\
+		Do đó: $\lim\limits_{x \to -2}\dfrac{\sqrt[3]{x^2 - x + 2} + \sqrt{x + 3} - 3}{2x^2 + 5x + 2} = \dfrac{5}{36} - \dfrac{1}{6} = -\dfrac{1}{36}$.
+	}
+\end{bt}
+\begin{dang}{Giới hạn dạng vô định $\infty\setminus\infty$; $\infty-\infty$; $0\cdot\infty$}
+	\begin{enumerate}[$\bullet$]
+		\item \textbf{Dạng 1:} $I=\lim\limits_{x\to \infty}\dfrac{P(x)}{Q(x)}$ với $P(x),Q(x)$ là đa thức hoặc các hàm đại số .\\
+		Phương pháp: Gọi $p=\deg P(x),q=\deg Q(x)$ và $m=\min(p,q)$. Chia cả tử và mẫu cho $x^m$ ta có kết luận. ($\deg P(x)$ là bậc cao nhất của đa thức $P(x)$).
+		\begin{enumerate}[+]
+			\item Nếu $p\leq q$ thì tồn tại giới hạn.
+			\item Nếu $p>q$ thì không tồn tại giới hạn.
+		\end{enumerate}
+		\item \textbf{Dạng 2:} Giới hạn $\infty -\infty$.\\
+		Phương pháp sử dụng các biểu thức liên hợp đưa về dạng $\dfrac{\infty}{\infty}$
+		\item \textbf{Dạng 3:} Giới hạn $0\cdot\infty $.\\
+		Phương pháp sử dụng các biểu thức liên hợp đưa về dạng $\dfrac{\infty }{\infty }$.
+	\end{enumerate}
+\end{dang}
+\begin{center}
+	{\bf VÍ DỤ MINH HỌA}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Ví dụ 18
+\begin{vd}%[1H3K4]
+	Tính $D=\lim\limits_{x\to +\infty}\dfrac{2x^3-3x^2+4x+1}{x^4-5x^3+2x^2-x+3}$
+	\loigiai{
+		Ta có $D=\lim\limits_{x\to +\infty}\dfrac{2x^3-3x^2+4x+1}{x^4-5x^3+2x^2-x+3}\\
+		=\lim\limits_{x\to +\infty}\dfrac{x^4\left(\dfrac{2}{x}-\dfrac{3}{x^2}+\dfrac{4}{x^3}+\dfrac{1}{x^4}\right)}{x^4\left(1-\dfrac{5}{x}+\dfrac{2}{x^2}-\dfrac{1}{x^3}+\dfrac{3}{x^4}\right)}=\lim\limits_{x\to +\infty}\dfrac{\dfrac{2}{x}-\dfrac{3}{x^2}+\dfrac{4}{x^3}+\dfrac{1}{x^4}}{1-\dfrac{5}{x}+\dfrac{2}{x^2}-\dfrac{1}{x^3}+\dfrac{3}{x^4}}=\dfrac{0}{1}=0$
+	}
+\end{vd}
+%%==========Ví dụ 19
+\begin{vd}%[1D4Y2]
+	Tính $D=\lim\limits_{x\to -\infty}\dfrac{x+\sqrt{x^2+2}}{\sqrt[3]{8x^3+x^2+1}}$
+	\loigiai{
+		Ta có:\\
+		$D=\lim\limits_{x\to -\infty}\dfrac{x+\sqrt{x^2+2}}{\sqrt[3]{8x^3+x^2+1}}=\lim\limits_{x\to -\infty}\dfrac{x+|x|\sqrt{1+\dfrac{2}{x^2}}}{x\sqrt[3]{8+\dfrac{1}{x}+\dfrac{1}{x^3}}}=\lim\limits_{x\to -\infty}\dfrac{1-\sqrt{1+\dfrac{2}{x^2}}}{\sqrt[3]{8+\dfrac{1}{x}+\dfrac{1}{x^3}}}=\dfrac{0}{\sqrt[3]{8}}=0$.
+	}
+\end{vd}
+%%==========Ví dụ 20
+\begin{vd}%[1D4B2]
+	Tìm giới hạn $D=\lim\limits_{x\to +\infty}\left(\sqrt{x+\sqrt{x}}-\sqrt{x}\right)$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to +\infty}\dfrac{x+\sqrt{x}-x}{\sqrt{x+\sqrt{x}}+\sqrt{x}}=\lim\limits_{x\to +\infty}\dfrac{\sqrt{x}}{\sqrt{x}\left(\sqrt{1+\dfrac{1}{\sqrt{x}}}+1\right)}=\lim\limits_{x\to +\infty}\dfrac{1}{\sqrt{1+\dfrac{1}{\sqrt{x}}}+1}=\dfrac{1}{2}$.
+	}
+\end{vd}
+%%==========Ví dụ 21
+\begin{vd}%[1D4B2]
+	Tìm giới hạn $D=\lim\limits_{x\to +\infty}x\left(\sqrt{x^2+1}-x\right)$.
+	\loigiai{
+		Ta có:\\
+		$D=\lim\limits_{x\to +\infty}\dfrac{x(x^2+1-x^2)}{\sqrt{x^2+1}+x}=\lim\limits_{x\to +\infty}\dfrac{x}{x\left(\sqrt{1+\dfrac{1}{x^2}}+1\right)}=\lim\limits_{x\to +\infty}\dfrac{1}{\sqrt{1+\dfrac{1}{x^2}}+1}=\dfrac{1}{2}$.
+	}
+\end{vd}
+%%==========Ví dụ 22
+\begin{vd}%[1D4K2]
+	Tìm giới hạn $D=\lim\limits_{x\to \infty}x^2\left(\sqrt{9x^4+7}-\sqrt[3]{27x^6-5}\right)$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to \infty}\left[x^2\left(\sqrt{9x^4+7}-3x^2\right)+x^2\left(3x^2-\sqrt[3]{27x^6-5}\right)\right]\\
+		=\lim\limits_{x\to \infty}\left[\dfrac{x^2(9x^4+7-9x^4)}{\sqrt{9x^4+7}+3x^2}+\dfrac{x^2(27x^6+5-27x^6)}{\sqrt[3]{(27x^6-5)^2}+3x^2\sqrt[3]{27x^6-5}+9x^4}\right]\\
+		=\lim\limits_{x\to \infty}\left[\dfrac{7x^2}{\sqrt{9x^4+7}+3x^2}+\dfrac{5x^2}{\sqrt[3]{(27x^6-5)^2}+3x^2\sqrt[3]{27x^6-5}+9x^4}\right]\\
+		=\lim\limits_{x\to \infty}\left[\dfrac{7}{\sqrt{9+\dfrac{7}{x^4}}+3}+\dfrac{\dfrac{5}{x^2}}{\sqrt[3]{\left(27-\dfrac{5}{x^6}\right)^2}+3\sqrt[3]{27-\dfrac{5}{x^6}}+9}\right]=\dfrac{7}{6}$.
+	}
+\end{vd}
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Bài 19
+\begin{bt}%[1H3K4]
+	Tính $D=\lim\limits_{x\to -\infty}\dfrac{2x^3-3x^2+4x+1}{x^4-5x^3+2x^2-x+3}$
+	\loigiai{
+		Ta có $D=\lim\limits_{x\to -\infty}\dfrac{2x^3-3x^2+4x+1}{x^4-5x^3+2x^2-x+3}\\
+		=\lim\limits_{x\to -\infty}\dfrac{x^4\left(\dfrac{2}{x}-\dfrac{3}{x^2}+\dfrac{4}{x^3}+\dfrac{1}{x^4}\right)}{x^4\left(1-\dfrac{5}{x}+\dfrac{2}{x^2}-\dfrac{1}{x^3}+\dfrac{3}{x^4}\right)}=\lim\limits_{x\to -\infty}\dfrac{\dfrac{2}{x}-\dfrac{3}{x^2}+\dfrac{4}{x^3}+\dfrac{1}{x^4}}{1-\dfrac{5}{x}+\dfrac{2}{x^2}-\dfrac{1}{x^3}+\dfrac{3}{x^4}}=\dfrac{0}{1}=0$
+	}
+\end{bt}
+%%==========Bài 20
+\begin{bt}%[1D4Y2]
+	Tính $D=\lim\limits_{x\to +\infty}\dfrac{x+\sqrt{x^2+2}}{\sqrt[3]{8x^3+x^2+1}}$
+	\loigiai{
+		Ta có:\\
+		$\begin{aligned}
+			D&=\lim\limits_{x\to +\infty}\dfrac{x+\sqrt{x^2+2}}{\sqrt[3]{8x^3+x^2+1}}\\&=\lim\limits_{x\to +\infty}\dfrac{x+|x|\sqrt{1+\dfrac{2}{x^2}}}{x\sqrt[3]{8+\dfrac{1}{x}+\dfrac{1}{x^3}}}\\&=\lim\limits_{x\to +\infty}\dfrac{1+\sqrt{1+\dfrac{2}{x^2}}}{\sqrt[3]{8+\dfrac{1}{x}+\dfrac{1}{x^3}}}=\dfrac{2}{\sqrt[3]{8}}=1.\end{aligned}$
+	}
+\end{bt}
+%%==========Bài 21
+\begin{bt}%[1D4B2]
+	Tính $D=\lim\limits_{x\to -\infty}\dfrac{-6x^5+7x^3-4x+3}{8x^5-5x^4+2x^2-1}$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to -\infty}\dfrac{-6+\dfrac{7}{x^2}-\dfrac{4}{x^4}+\dfrac{3}{x^5}}{8-\dfrac{5}{x}+\dfrac{2}{x^3}-\dfrac{1}{x^5}}=\dfrac{-6}{8}=-\dfrac{3}{4}$.
+	}
+\end{bt}
+%%==========Bài 22
+\begin{bt}%[1D4B2]
+	Tính $D=\lim\limits_{x\to +\infty}\dfrac{-6x^5+7x^3-4x+3}{8x^5-5x^4+2x^2-1}$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to +\infty}\dfrac{-6+\dfrac{7}{x^2}-\dfrac{4}{x^4}+\dfrac{3}{x^5}}{8-\dfrac{5}{x}+\dfrac{2}{x^3}-\dfrac{1}{x^5}}=\dfrac{-6}{8}=-\dfrac{3}{4}$.
+	}
+\end{bt}
+%%==========Bài 23
+\begin{bt}%[1D4K2]
+	Tính $D=\lim\limits_{x\to +\infty}\dfrac{\sqrt{9x^2+2}-\sqrt[3]{6x^2+5}}{\sqrt[4]{16x^4+3}-\sqrt[5]{8x^4+7}}$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to +\infty}\dfrac{|x|\sqrt{9+\dfrac{2}{x^2}}-x\sqrt[3]{\dfrac{6}{x}+\dfrac{5}{x^3}}}{|x|\sqrt[4]{16+\dfrac{3}{x^4}}-x\sqrt[5]{\dfrac{8}{x}+\dfrac{7}{x^5}}}=\lim\limits_{x\to +\infty}\dfrac{x\sqrt{9+\dfrac{2}{x^2}}-x\sqrt[3]{\dfrac{6}{x}+\dfrac{5}{x^3}}}{x\sqrt[4]{16+\dfrac{3}{x^4}}-x\sqrt[5]{\dfrac{8}{x}+\dfrac{7}{x^5}}}\\
+		=\lim\limits_{x\to +\infty}\dfrac{\sqrt{9+\dfrac{2}{x^2}}-\sqrt[3]{\dfrac{6}{x}+\dfrac{5}{x^3}}}{\sqrt[4]{16+\dfrac{3}{x^4}}-\sqrt[5]{\dfrac{8}{x}+\dfrac{7}{x^5}}}=\dfrac{3}{2}$.\\
+		Suy ra $D=\dfrac{3}{2}$.
+	}
+\end{bt}
+%%==========Bài 24
+\begin{bt}%[1D4K2]
+	Tính $D=\lim\limits_{x\to -\infty}\dfrac{\sqrt{9x^2+2}-\sqrt[3]{6x^2+5}}{\sqrt[4]{16x^4+3}-\sqrt[5]{8x^4+7}}$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to -\infty}\dfrac{|x|\sqrt{9+\dfrac{2}{x^2}}-x\sqrt[3]{\dfrac{6}{x}+\dfrac{5}{x^3}}}{|x|\sqrt[4]{16+\dfrac{3}{x^4}}-x\sqrt[5]{\dfrac{8}{x}+\dfrac{7}{x^5}}}=\lim\limits_{x\to -\infty}\dfrac{-x\sqrt{9+\dfrac{2}{x^2}}-x\sqrt[3]{\dfrac{6}{x}+\dfrac{5}{x^3}}}{-x\sqrt[4]{16+\dfrac{3}{x^4}}-x\sqrt[5]{\dfrac{8}{x}+\dfrac{7}{x^5}}}\\
+		=\lim\limits_{x\to -\infty}\dfrac{-\sqrt{9+\dfrac{2}{x^2}}-\sqrt[3]{\dfrac{6}{x}+\dfrac{5}{x^3}}}{-\sqrt[4]{16+\dfrac{3}{x^4}}-\sqrt[5]{\dfrac{8}{x}+\dfrac{7}{x^5}}}=\dfrac{3}{2}$.
+	}
+\end{bt}
+%%==========Bài 25
+\begin{bt}%[1D4B2]
+	Tính giới hạn $D=\lim\limits_{x\to -\infty}\dfrac{(2x-3)^{20}(3x+2)^{30}}{(2x+1)^{50}}$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to -\infty}\dfrac{x^{50}\left(2-\dfrac{3}{x}\right)^{20}\left(3+\dfrac{2}{x}\right)^{30}}{x^{50}\left(2+\dfrac{1}{x}\right)^{50}}=\lim\limits_{x\to -\infty}\dfrac{\left(2-\dfrac{3}{x}\right)^{20}\left(3+\dfrac{2}{x}\right)^{30}}{\left(2+\dfrac{1}{x}\right)^{50}}=\left(\dfrac{3}{2}\right)^{30}$.
+	}
+\end{bt}
+%%==========Bài 26
+\begin{bt}%[1D4K2]
+	Tính giới hạn $D=\lim\limits_{x\to +\infty}\dfrac{\sqrt{x^2+2x}+3x}{\sqrt{4x^2+1}-x+2}$.
+	\loigiai{
+		Ta có\\
+		$\begin{aligned}
+			D&=\lim\limits_{x\to \infty}\dfrac{|x|\sqrt{1+\dfrac{2}{x}}+3x}{|x|\sqrt{4+\dfrac{1}{x^2}}-x+2}\\&=\lim\limits_{x\to +\infty}\dfrac{x\sqrt{1+\dfrac{2}{x}}+3x}{x\sqrt{4+\dfrac{1}{x^2}}-x+2}\\&=\lim\limits_{x\to +\infty}\dfrac{\sqrt{1+\dfrac{2}{x}}+3}{\sqrt{4+\dfrac{1}{x^2}}-1+\dfrac{2}{x}}=4\end{aligned}$.
+	}
+\end{bt}
+%%==========Bài 27
+\begin{bt}%[1D4K2]
+	Tính giới hạn $D=\lim\limits_{x\to -\infty}\dfrac{\sqrt{x^2+2x}+3x}{\sqrt{4x^2+1}-x+2}$.
+	\loigiai{
+		Ta có\\
+		$\begin{aligned}
+			D&=\lim\limits_{x\to -\infty}\dfrac{|x|\sqrt{1+\dfrac{2}{x}}+3x}{|x|\sqrt{4+\dfrac{1}{x^2}}-x+2}\\&=\lim\limits_{x\to -\infty}\dfrac{-x\sqrt{1+\dfrac{2}{x}}+3x}{-x\sqrt{4+\dfrac{1}{x^2}}-x+2}\\&=\lim\limits_{x\to -\infty}\dfrac{-\sqrt{1+\dfrac{2}{x}}+3}{-\sqrt{4+\dfrac{1}{x^2}}-1+\dfrac{2}{x}}=-\dfrac{2}{3}\end{aligned}$.
+	}
+\end{bt}
+%%==========Bài 28
+\begin{bt}
+	Tính giới hạn $D=\lim\limits_{x\to +\infty}\left(\sqrt{(x+a)(x+b)}-x\right)$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to +\infty}\dfrac{(x+a)(x+b)-x^2}{\sqrt{(x+a)(x+b)}+x}=\lim\limits_{x\to +\infty}\dfrac{(a+b)x+ab}{x\sqrt{\left(1+\dfrac{a}{x}\right)\left(1+\dfrac{b}{x}\right)}+x}\\
+		=\lim\limits_{x\to +\infty}\dfrac{a+b+\dfrac{ab}{x}}{\sqrt{\left(1+\dfrac{a}{x}\right)\left(1+\dfrac{b}{x}\right)}+1}=\dfrac{a+b}{2}$.
+	}
+\end{bt}
+%%==========Bài 29
+\begin{bt}
+	Tính giới hạn $D=\lim\limits_{x\to +\infty}\left(2x-5-\sqrt{4x^2-4x-1}\right)$.
+	\loigiai{
+		Ta có\\
+		$D=\lim\limits_{x\to +\infty}\dfrac{(2x-5)^2-(4x^2-4x-1)}{2x-5+\sqrt{4x^2-4x-1}}=\dfrac{-16x+26}{2x-5+x\sqrt{4-\dfrac{4}{x}-\dfrac{1}{x^2}}}\\
+		=\dfrac{-16+\dfrac{26}{x}}{2-\dfrac{5}{x}+\sqrt{4-\dfrac{4}{x}-\dfrac{1}{x^2}}}=-4$.
+	}
+\end{bt}
+%%==========Bài 30
+\begin{bt}
+	Tính giới hạn $D=\lim\limits_{x\to +\infty}\left(\sqrt[3]{x^3+2}-\sqrt{x^2+1} \right)$.
+	\loigiai{
+		Ta có\\
+		$\begin{aligned}
+			D&=\lim\limits_{x\to +\infty}\left(\sqrt[3]{x^3+2}-x+x-\sqrt{x^2+1}\right)\\&=\lim\limits_{x\to +\infty}\left(\dfrac{x^3+2-x^3}{\sqrt[3]{(x^3+2)^2}+x\sqrt[3]{x^3+2}+x^2}+\dfrac{x^2-(x^2+1)}{x+\sqrt{x^2+1}} \right)\\
+			&=\lim\limits_{x\to +\infty}\left(\dfrac{\dfrac{2}{x^2}}{\sqrt[3]{\left(1+\dfrac{2}{x^3}\right)^2}+\sqrt[3]{1+\dfrac{2}{x^3}}+1}-\dfrac{\dfrac{1}{x}}{1+\sqrt{1+\dfrac{1}{x^2}}} \right)=0\end{aligned}$.
+	}
+\end{bt}
+%%==========Bài 31
+\begin{bt}
+	Tính giới hạn $D=\lim\limits_{x\to +\infty}x^{\frac{3}{2}}\left(\sqrt{x^3+1}-\sqrt{x^3-1}\right)$.
+	\loigiai{
+		Ta có:\\
+		$D=\lim\limits_{x\to +\infty}\dfrac{x^{\frac{3}{2}}\left(x^3+1-(x^3-1)\right)}{\sqrt{x^3+1}+\sqrt{x^3-1}}=\lim\limits_{x\to +\infty}\dfrac{2x^{\frac{3}{2}}}{x^{\frac{3}{2}}\left(\sqrt{1+\dfrac{1}{x^3}}+\sqrt{1-\dfrac{1}{x^3}}\right)}\\
+		=\lim\limits_{x\to +\infty}\dfrac{2}{\sqrt{1+\dfrac{1}{x^3}}+\sqrt{1-\dfrac{1}{x^3}}}=1$.
+	}
+\end{bt}
+%%==========Bài 32
+\begin{bt}
+	Tìm giới hạn $D=\lim\limits_{x\to +\infty}x\left( \sqrt{4x^2+5}-\sqrt[3]{8x^3-1}\right)$.
+	\loigiai{
+		Ta có:\\
+		$D=\lim\limits_{x\to +\infty}x\left( \sqrt{4x^2+5}-2x+2x-\sqrt[3]{8x^3-1}\right)\\
+		=\lim\limits_{x\to +\infty}x\left(\dfrac{4x^2+5-4x^2}{\sqrt{4x^2+5}+2x}+\dfrac{8x^3-(8x^3-1)}{\sqrt[3]{(8x^3-1)^2}+2x\sqrt[3]{8x^3-1}+4x^2} \right)\\
+		=\lim\limits_{x\to +\infty}\left(\dfrac{5x}{|x|\sqrt{4+\dfrac{5}{x^2}}+2x}+\dfrac{x}{x\sqrt[3]{\left(8-\dfrac{1}{x^3}\right)^2}+2x^2\sqrt[3]{8-\dfrac{1}{x^3}}+4x^2} \right)\\
+		=\lim\limits_{x\to +\infty}\left(\dfrac{5}{\sqrt{4+\dfrac{5}{x^2}}+2}+\dfrac{\dfrac{1}{x}}{\sqrt[3]{\left(8-\dfrac{1}{x^3}\right)^2}+2\sqrt[3]{8-\dfrac{1}{x^3}}+4}\right)=\dfrac{5}{4}+\dfrac{0}{12}=\dfrac{5}{4}$.
+	}
+\end{bt}
+\begin{dang}{Tính giới hạn hàm đa thức, hàm phân thức và giới hạn một bên.}
+	$\bullet$ Nếu $\lim\limits_{x\to x_0}f(x)=L\ne 0$ và $\lim\limits_{x\to x_0}g(x)=\pm\infty$ thì:
+	\begin{enumerate}
+		\item $\lim\limits_{x\to x_0}f(x)\cdot g(x)=\heva{&+\infty\textrm{ nếu }L\textrm{ và }\lim\limits_{x\to x_0}g(x)\textrm{ cùng dấu}\\ &-\infty\textrm{ nếu }L\textrm{ và }\lim\limits_{x\to x_0}g(x)\textrm{ trái dấu}.}$
+		\item $\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}=\heva{&0&\textrm{ nếu }&\lim\limits_{x\to x_0} g(x)=\pm\infty\\ &+\infty&\textrm{ nếu }&\lim\limits_{x\to x_0} g(x)=0\textrm{ và }L\cdot g(x)>0\\& -\infty&\textrm{ nếu }&\lim\limits_{x\to x_0} g(x)=0\textrm{ và }L\cdot g(x)<0.}$
+	\end{enumerate}
+	$\bullet$ $\lim\limits_{x\to x_0} f(x)=L\Leftrightarrow \lim\limits_{x\to x_0^-}f(x)=\lim\limits_{x\to x_0^+}f(x)=L$.
+\end{dang}
+\begin{center}
+	{\bf VÍ DỤ MINH HỌA}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Ví dụ 23
+\begin{vd}%[1D4B2]
+	Tính giới hạn của các hàm số sau:
+	\begin{listEX}[2]
+		\item $I_1=\lim\limits_{x\to \sqrt[3]{2}}\left(x^3-2x^6+1\right)$;
+		\item $I_2=\lim\limits_{x\to +\infty}\left(2x^5-x^4+4x^3-3\right)$;
+		\item $I_3=\lim\limits_{x\to -\infty}\left(2x^5-x^4+4x^3-3\right)$;
+		\item $I_4=\lim\limits_{x\to +\infty}\left(-x^3-x^2+4x+2\right)$;
+		\item $I_5=\lim\limits_{x\to -\infty}\left(-x^3-x^2+4x+2\right)$;
+		\item $I_6=\lim\limits_{x\to -\infty}\left(x^6+2x^3-4x^2+4x\right)$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item $I_1=\lim\limits_{x\to \sqrt[3]{2}}\left(x^3-2x^6+1\right)=(\sqrt[3]{2})^3-2(\sqrt[3]{2})^6=2-2\cdot 2^2+1=-5$;
+			\item $I_2=\lim\limits_{x\to +\infty}\left(2x^5-x^4+4x^3-3\right)=\lim\limits_{x\to +\infty}x^5\left(2-\dfrac{1}{x}+\dfrac{4}{x^2}-\dfrac{3}{x^5}\right)$.\\
+			Do $\lim\limits_{x\to +\infty}x^5=+\infty$ và $\lim\limits_{x\to +\infty} \left(2-\dfrac{1}{x}+\dfrac{4}{x^2}-\dfrac{3}{x^5}\right)=2>0$ nên
+			$$I_2=\lim\limits_{x\to +\infty}\left(2x^5-x^4+4x^3-3\right)=+\infty.$$
+			\item $I_3=\lim\limits_{x\to -\infty}\left(2x^5-x^4+4x^3-3\right)=-\infty$;
+			\item $I_4=\lim\limits_{x\to +\infty}\left(-x^3-x^2+4x+2\right)=-\infty$;
+			\item $I_5=\lim\limits_{x\to -\infty}\left(-x^3-x^2+4x+2\right)=+\infty$;
+			\item $I_6=\lim\limits_{x\to -\infty}\left(x^6+2x^3-4x^2+4x\right)=+\infty$.
+		\end{enumerate}
+	}
+\end{vd}
+%%==========Ví dụ 24
+\begin{vd}%[1D4B2]
+	Tính giới hạn của các hàm số sau:
+	\begin{listEX}[2]
+		\item $I_1=\lim\limits_{x\to +\infty}\dfrac{3}{x^2-2x+6}$;
+		\item $I_2=\lim\limits_{x\to 3^+}\dfrac{-x^2+5}{x-3}$;
+		\item $I_3=\lim\limits_{x\to 3^-}\dfrac{2x^2+\sqrt{3-x}}{x-3}$;
+		\item $I_4=\lim\limits_{x\to -2^+}\dfrac{|x^2-4|}{x+2}$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item $I_1=\lim\limits_{x\to +\infty}\dfrac{3}{x^2-2x+6}=0$ vì $\lim\limits_{x\to +\infty}(x^2-2x+6)=+\infty$;
+			\item Ta có $\lim\limits_{x\to 3^+}(-x^2+5)=-4<0,\ \lim\limits_{x\to 3^+}(x-3)=0$ và $x-3>0,\forall x>3$.\\ Do đó $I_2=\lim\limits_{x\to 3^+}\dfrac{-x^2+5}{x-3}=-\infty$.
+			\item $I_3=\lim\limits_{x\to 3^-}\dfrac{2x^2+\sqrt{3-x}}{x-3}=-\infty$.
+			\item Ta có $\lim\limits_{x\to -2^+}\dfrac{|x^2-4|}{x+2}=\lim\limits_{x\to -2^+}\dfrac{4-x^2}{x+2}=\lim\limits_{x\to -2^+}(2-x)=4$.
+		\end{enumerate}
+	}
+\end{vd}
+%%==========Ví dụ 25
+\begin{vd}%[1D4B2]
+	Tính giới hạn một bên của các hàm số sau tại điểm được chỉ ra:
+	\begin{enumerate}
+		\item $f(x)=\heva{&\dfrac{x^2-3x+2}{x-1}&\textrm{ khi }&x<1\\&x&\textrm{ khi }&x\ge 1}\textrm{ tại }x=1$;
+		\item $g(x)=\heva{&\dfrac{\sqrt{x+7}-3}{x-2}&\textrm{ khi }&x>2\\&\dfrac{x-1}{6}&\textrm{ khi }&x\le 2}\textrm{ tại }x=2$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $\lim\limits_{x\to 1^-}f(x)=\lim\limits_{x\to 1^-}\dfrac{x^2-3x+2}{x-1}=\lim\limits_{x\to 1^-}(x-2)=-1$ và $\lim\limits_{x\to 1^+}f(x)=\lim\limits_{x\to 1^+}x=1$.
+			\item Ta có $\lim\limits_{x\to 2^+}g(x)=\lim\limits_{x\to 2^+}\dfrac{\sqrt{x+7}-3}{x-2}=\lim\limits_{x\to 2^+}\dfrac{1}{\sqrt{x+7}+3}=\dfrac{1}{6}$ và $\lim\limits_{x\to 2^-}g(x)=\lim\limits_{x\to 2^-}\dfrac{x-1}{6}=\dfrac{1}{6}$.\\
+			Từ đó suy ra $\lim\limits_{x\to 2}g(x)=\dfrac{1}{6}$.
+		\end{enumerate}
+	}
+\end{vd}
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Bài 33
+\begin{bt}%[1D4B2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $I_1=\lim\limits_{x\to +\infty} (-6x^4+2x^3-x+5)$;
+		\item $I_2=\lim\limits_{x\to +\infty}\left(\sqrt{4x^2-3}+2x\right)$;
+		\item $I_3=\lim\limits_{x\to -\infty}\left(\sqrt{4x^2-3}-2x\right)$;
+		\item $I_4=\lim\limits_{x\to -\infty}\left(x+\sqrt[3]{x^3-1}\right)$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $I_1=\lim\limits_{x\to +\infty}x^4\left(-6+\dfrac{2}{x}-\dfrac{1}{x^3}+\dfrac{5}{x^4}\right)$\\
+			$=-\infty$.
+			\item $I_2=\lim\limits_{x\to +\infty}x\left(\sqrt{4-\dfrac{3}{x^2}}+2\right)=+\infty$.
+			\item $I_3=\lim\limits_{x\to -\infty}x\left(-\sqrt{4-\dfrac{3}{x^2}}-2\right)=-\infty$.
+			\item $I_4=\lim\limits_{x\to -\infty}x\left(1+\sqrt[3]{1-\dfrac{1}{x^3}}\right)=-\infty$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 34
+\begin{bt}%[1D4B2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $I_1=\lim\limits_{x\to -1^-} \dfrac{\sqrt{-4-4x}+3x^2}{x+1}$;
+		\item $I_2=\lim\limits_{x\to 2^-}\dfrac{3x+1}{2-x}$;
+		\item $I_3=\lim\limits_{x\to 2^+}\dfrac{2x^2-5x+2}{(x-2)^2}$;
+		\item $I_4=\lim\limits_{x\to -3^+}\dfrac{\sqrt{x+7}-2}{|x^2-9|}$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $\lim\limits_{x\to -1^-}\left(\sqrt{-4-4x}+3x^2\right)=3>0, \lim\limits_{x\to -1^-}(x+1)=$ và $x+1<0,\ \forall x<-1$.\\
+			Do đó $I_1=-\infty$.
+			\item $I_2=\lim\limits_{x\to 2^-}\dfrac{3x+1}{2-x}=+\infty$.
+			\item $I_3=\lim\limits_{x\to 2^+}\dfrac{2x-1}{x-2}=+\infty$.
+			\item $I_4=\lim\limits_{x\to -3^+}\dfrac{x+3}{(9-x^2)(\sqrt{x+7}+2)}=\lim\limits_{x\to -3^+}\dfrac{1}{(3-x)(\sqrt{x+7}+2)}=\dfrac{1}{24}$.
+	\end{enumerate}}
+\end{bt}
+%%==========Bài 35
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x\to 3} \dfrac{x^2-4x+3}{(x-3)^2}$.
+	\loigiai{
+		Xét các giới hạn một bên:\\
+		$\lim\limits_{x\to 3^-} \dfrac{x^2-4x+3}{(x-3)^2}=\lim\limits_{x\to 3^-} \dfrac{x-1}{x-3}=-\infty$ và $\lim\limits_{x\to 3^+} \dfrac{x^2-4x+3}{(x-3)^2}=\lim\limits_{x\to 3^+} \dfrac{x-1}{x-3}=+\infty$.\\
+		Từ đó suy ra $\lim\limits_{x\to 3} \dfrac{x^2-4x+3}{(x-3)^2}$ không tồn tại.}
+\end{bt}
+%%==========Bài 36
+\begin{bt}%[1D4K2]
+	Cho hàm số $f(x)=\heva{&\dfrac{2-\sqrt{x+3}}{x^2-1}&\textrm{ khi }&x>1\\&m-2x&\textrm{ khi }&x\le 1}$. Xác định các giá trị của tham số $m$ để $f(x)$ có giới hạn tại điểm $x=1$.
+	\loigiai{
+		Ta có $\lim\limits_{x\to 1^+}f(x)=\lim\limits_{x\to 1^+}\dfrac{2-\sqrt{x+3}}{x^2-1}=\lim\limits_{x\to 1^+}\dfrac{-1}{x+1}=-\dfrac{1}{2}$. Để tồn tại $\lim\limits_{x\to 1}f(x)$ thì điều kiện cần và đủ là $\lim\limits_{x\to 1^-}f(x)=-\dfrac{1}{2}\Leftrightarrow m-2=-\dfrac{1}{2}\Leftrightarrow m=\dfrac{3}{2}$.}
+\end{bt}
+%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\subsection{BÀI TẬP RÈN LUYỆN}
+
+%%==========Bài 37
+\begin{bt}%[1K5BF-3]
+	Cho hai hàm số $f(x)=\dfrac{x^{2}-1}{x-1}$ và $g(x)=x+1$. Khẳng định nào sau đây là đúng?
+	\begin{enumerate}
+		\item $f(x)=g(x)$.
+		\item $\lim \limits_{x \rightarrow 1} f(x)=\lim \limits_{x \rightarrow 1} g(x)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $\mathscr{D}_f=\mathbb{R}\setminus \{1\}$ và $\mathscr{D}_g=\mathbb{R}$.\\
+			Do tập xác định của hai hàm số $f(x)$ và $g(x)$ khác nhau nên $f(x)\ne g(x)$.\\
+			\underline{Cách khác:} Do $f(x)$ không xác định, $g(1)=2$ nên $f(x)\ne g(x)$.
+			\item Ta có $\lim \limits_{x \rightarrow 1} f(x)=\lim \limits_{x \rightarrow 1} \dfrac{(x-1)(x+1)}{x-1}=\lim \limits_{x \rightarrow 1} (x+1)=\lim \limits_{x \rightarrow 1} g(x)$.
+		\end{enumerate}
+	}
+\end{bt}
+
+%%==========Bài 38
+\begin{bt}%[1K5BF-3]
+	Tính các giới hạn sau:
+	\begin{enumerate}
+		\item $\lim \limits_{x \rightarrow 0} \dfrac{(x+2)^{2}-4}{x}$.
+		\item $\lim \limits_{x \rightarrow 0} \dfrac{\sqrt{x^{2}+9}-3}{x^{2}}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $\lim \limits_{x \rightarrow 0} \dfrac{(x+2)^{2}-4}{x}=\lim \limits_{x \rightarrow 0} \dfrac{x^2+4x}{x}=\lim \limits_{x \rightarrow 0} (x+4)=4$.
+			\item $\lim \limits_{x \rightarrow 0} \dfrac{\sqrt{x^{2}+9}-3}{x^{2}}=\lim \limits_{x \rightarrow 0} \dfrac{x^2}{x^{2}\cdot \left(\sqrt{x^{2}+9}+3 \right) }=\lim \limits_{x \rightarrow 0} \dfrac{1}{\sqrt{x^{2}+9}+3}=\dfrac{1}{6}$.
+		\end{enumerate}
+	}
+\end{bt}
+
+%%==========Bài 39
+\begin{bt}%[1K5YF-8]
+	Cho hàm số $H(t)=\begin{cases}
+		0 & \text{nếu }t<0\\ 
+		1 & \text{nếu }t \geq 0
+	\end{cases}$ (hàm Heaviside, thường được dùng để mô tả việc chuyển trạng thái tắt/mở của dòng điện tại thời điểm $t=0$ ). Tính $\lim \limits_{t \rightarrow 0^{+}} H(t)$ và $\lim \limits_{t \rightarrow 0^{-}} H(t)$.
+	\loigiai{
+		Ta có $\lim \limits_{t \rightarrow 0^{+}} H(t)=1$ và $\lim \limits_{t \rightarrow 0^{-}} H(t)=0$.	
+	}
+\end{bt}
+
+%%==========Bài 40
+\begin{bt}%[1K5BF-7]
+	Tính các giới hạn một bên:
+	\begin{enumerate}
+		\item $\lim \limits_{x \rightarrow 1^{+}} \dfrac{x-2}{x-1}$.
+		\item $\lim \limits_{x \rightarrow 4^{-}} \dfrac{x^{2}-x+1}{4-x}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $\lim \limits_{x \rightarrow 1^{+}} (x-2)=-1<0$. \\
+			Hơn nữa $\lim \limits_{x \rightarrow 1^{+}} (x-1)=0$, và $x-1>0$ khi $x>1$.\\	
+			Áp dụng quy tắc tìm giới hạn của thương, ta được $\lim \limits_{x \rightarrow 1^{+}} \dfrac{x-2}{x-1}=-\infty$.
+			\item Ta có $\lim \limits_{x \rightarrow 4^{-}} (x^{2}-x+1)=13>0$. \\
+			Hơn nữa $\lim \limits_{x \rightarrow 4^{-}} (4-x)=0$, và $4-x>0$ khi $x<4$.\\	
+			Áp dụng quy tắc tìm giới hạn của thương, ta được $\lim \limits_{x \rightarrow 4^{-}} \dfrac{x^{2}-x+1}{4-x}=+\infty$.
+		\end{enumerate}	
+	}
+\end{bt}
+
+%%==========Bài 41
+\begin{bt}%[1K5KF-7]
+	Cho hàm số $g(x)=\dfrac{x^{2}-5 x+6}{|x-2|}$. Tìm $\lim \limits_{x \rightarrow 2^{+}} g(x)$ và $\lim \limits_{x \rightarrow 2^{-}} g(x)$.
+	\loigiai{
+		Ta có $\lim \limits_{x \rightarrow 2^{+}} g(x)=\lim \limits_{x \rightarrow 2^{+}}\dfrac{(x-2)(x-3)}{x-2}\,\,(\text{do } x>2)=\lim \limits_{x \rightarrow 2^{+}} (x-3)=-1$.\\
+		Tương tự $\lim \limits_{x \rightarrow 2^{-}} g(x)=\lim \limits_{x \rightarrow 2^{-}}-\dfrac{(x-2)(x-3)}{x-2}\,\,(\text{do } x<2)=-\lim \limits_{x \rightarrow 2^{-}} (x-3)=1$.
+	}
+\end{bt}
+
+%%==========Bài 42
+\begin{bt}%[1K5KF-5]
+	Tính các giới hạn sau:
+	\begin{enumerate}
+		\item $\lim \limits_{x \rightarrow+\infty} \dfrac{1-2 x}{\sqrt{x^{2}+1}}$.
+		\item $\lim \limits_{x \rightarrow+\infty}\left(\sqrt{x^{2}+x+2}-x\right)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có
+			\allowdisplaybreaks
+			\begin{eqnarray*}
+				\lim \limits_{x \rightarrow+\infty} \dfrac{1-2 x}{\sqrt{x^{2}+1}}&=& -\lim \limits_{x \rightarrow+\infty}\sqrt{\dfrac{4x^2-4x+1}{x^2+1}}\\
+				&=& -\lim \limits_{x \rightarrow+\infty}\sqrt{4-\dfrac{4x}{x^2+1}+\dfrac{1}{x^2+1}}\\
+				&=& -\sqrt{4-\lim \limits_{x \rightarrow+\infty} \dfrac{4x}{x^2+1}+ \lim \limits_{x \rightarrow+\infty}\dfrac{1}{x^2+1}}\\
+				&=& -\sqrt{4-\lim \limits_{x \rightarrow+\infty} \dfrac{\dfrac{4}{x}}{1+\dfrac{1}{x^2}}+ \lim \limits_{x \rightarrow+\infty}\dfrac{\dfrac{1}{x^2}}{1+\dfrac{1}{x^2}}}\\
+				&=& -2.
+			\end{eqnarray*}
+			\item Ta có 
+			\allowdisplaybreaks
+			\begin{eqnarray*}
+				\sqrt{x^{2}+x+2}-x&=& \dfrac{\left(\sqrt{x^{2}+x+2} \right)^2-x^2 }{\sqrt{x^{2}+x+2}+x}=\dfrac{x+2 }{\sqrt{x^{2}+x+2}+x}\\
+				&=& \dfrac{x\cdot\left(1+\dfrac{2}{x} \right) }{x\cdot \left(\sqrt{1+\dfrac{1}{x}+\dfrac{2}{x^2}}+1 \right) }=\dfrac{1+\dfrac{2}{x}}{\sqrt{1+\dfrac{1}{x}+\dfrac{2}{x^2}}+1 }.
+			\end{eqnarray*}
+			Khi đó $\lim \limits_{x \rightarrow+\infty}\left(\sqrt{x^{2}+x+2}-x\right)=\lim \limits_{x \rightarrow+\infty} \dfrac{1+\dfrac{2}{x}}{\sqrt{1+\dfrac{1}{x}+\dfrac{2}{x^2}}+1 }=\dfrac{1}{1+1}=\dfrac{1}{2}$.
+		\end{enumerate}	
+	}
+\end{bt}
+
+%%==========Bài 43
+\begin{bt}%[1K5KF-7]
+	Cho hàm số $f(x)=\dfrac{2}{(x-1)(x-2)}$. Tìm $\lim \limits_{x \rightarrow 2^{+}} f(x)$ và $\lim \limits_{x \rightarrow 2^{-}} f(x)$.
+	\loigiai{Viết $\dfrac{2}{(x-1)(x-2)}=\dfrac{2}{x-1} \cdot \dfrac{1}{x-2}$, ta có $\lim \limits_{x \rightarrow 2^{+}} \dfrac{2}{x-1}=2>0$. \\
+		Hơn nữa $\lim \limits_{x \rightarrow 2^{+}} \dfrac{1}{x-2}=+\infty$ do $x-2>0$ khi $x>2$.\\	
+		Áp dụng quy tắc tìm giới hạn của tích, ta được $\lim \limits_{x \rightarrow 2^{+}} \dfrac{2}{(x-1)(x-2)}=+\infty$.\\
+		Lí luận tương tự, ta có $\lim \limits_{x \rightarrow 2^-} \dfrac{1}{x(1-x)}=-\infty$.}
+\end{bt} 
+
+%%==========Bài 44
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 2}\dfrac{(x^2 - x - 2)^{20}}{(x^3 - 12x + 16)^{10}}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 2}\dfrac{(x^2 - x - 2)^{20}}{(x^3 - 12x + 16)^{10}} = \lim\limits_{x \to 2}\dfrac{(x+1)^{20} \cdot (x-2)^{20}}{(x-2)^{20} \cdot (x+4)^{10}} = \lim\limits_{x \to 2}\dfrac{(x+1)^{20}}{(x+4)^{10}} = \dfrac{3^{20}}{6^{10}} = \left(\dfrac{3}{2}\right)^{10}$.
+	}
+\end{bt}
+%%==========Bài 45
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{x^{100} - 2x + 1}{x^{50} - 2x + 1}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 1}\dfrac{x^{100} - 2x + 1}{x^{50} - 2x + 1} = \lim\limits_{x \to 1}\dfrac{(x^{100}-1)-2(x-1)}{(x^{50}-1)-2(x-1)} = \lim\limits_{x \to 1}\dfrac{(x-1)(x^{99}+x^{98}+ \cdots + x +1 - 2)}{(x-1)(x^{49}+x^{48}+ \cdots + x +1 - 2)}$\\
+		$= \lim\limits_{x \to 1}\dfrac{x^{99}+x^{98}+ \cdots + x - 1}{x^{49}+x^{48}+ \cdots + x - 1} = \dfrac{98}{48} = \dfrac{49}{24}$.
+	}
+\end{bt}
+%%==========Bài 46
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 1} \dfrac{\sqrt{x^5} - 1}{1 - x^4}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt{x^5} - 1}{1 - x^4} = \dfrac{x^5 - 1}{-(x^4 - 1)\left(\sqrt{x^5} + 1\right)} = \dfrac{x^4 + x^3 + x^2 + x + 1}{-(x^3 + x^2 + x + 1)\left(\sqrt{x^5} + 1\right)}$.\\
+		Do đó: $\lim\limits_{x \to 1} \dfrac{\sqrt{x^5} - 1}{1 - x^4} = -\dfrac{5}{8}$.
+	}
+\end{bt}
+%%==========Bài 47
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{3\sqrt[3]{x^2} + 2\sqrt{x} - 5}{x - 1}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{3\sqrt[3]{x^2} + 2\sqrt{x} - 5}{x - 1} = \dfrac{3\sqrt[3]{x^2} - 3}{x - 1} + \dfrac{2\sqrt{x} - 2}{x - 1} = \dfrac{3(x^2 - 1)}{(x - 1)\left(\sqrt[3]{x^4} + \sqrt[3]{x^2} + 1\right)} + \dfrac{2(x-1)}{(x - 1)\left(\sqrt{x} - 1\right)}$\\
+		$= \dfrac{3(x+1)}{\sqrt[3]{x^4} + \sqrt[3]{x^2} + 1} + \dfrac{2}{\sqrt{x} + 1}$.\\
+		Do đó: $\lim\limits_{x \to 1}\dfrac{3\sqrt[3]{x^2} + 2\sqrt{x} - 5}{x - 1} = \dfrac{6}{3} + 1 = 3$.
+	}
+\end{bt}
+%%==========Bài 48
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to -1}\dfrac{\sqrt[3]{x} + x^2 + x + 1}{x + 1}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt[3]{x} + x^2 + x + 1}{x + 1} = \dfrac{\sqrt[3]{x} + 1}{x + 1} + \dfrac{x^2 + x}{x + 1} = \dfrac{x + 1}{(x + 1)\left(\sqrt[3]{x^2} - \sqrt[3]{x} + 1\right)} + \dfrac{x(x+1)}{x+1}$\\
+		$= \dfrac{1}{\sqrt[3]{x^2} - \sqrt[3]{x} + 1} + x$.\\
+		Do đó: $\lim\limits_{x \to -1}\dfrac{\sqrt[3]{x} + x^2 + x + 1}{x + 1} = \dfrac{1}{3} - 1 = -\dfrac{2}{3}$.
+	}
+\end{bt}
+%%==========Bài 49
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 2}\dfrac{\sqrt{x-1}+x^4 - 3x^3 + x^2 + 3}{\sqrt{2x} - 2}$.
+	\loigiai
+	{
+		$\dfrac{\sqrt{x-1}+x^4 - 3x^3 + x^2 + 3}{\sqrt{2x} - 2} = \dfrac{\sqrt{x-1} - 1}{\sqrt{2x} - 2} + \dfrac{x^4-3x^3+x^2 +4}{\sqrt{2x}-2} $\\
+		$= \dfrac{(x-2)\left(\sqrt{2x}+2\right)}{(2x-4)(\sqrt{x-1}+1)} + \dfrac{(x-2)(x^3-x^2-x-2)\left(\sqrt{2x}+2\right)}{2x-4}$\\
+		$= \dfrac{\sqrt{2x}+2}{2(\sqrt{x-1}+1)} + \dfrac{(x^3-x^2-x-2)\left(\sqrt{2x}+2\right)}{2}$.\\
+		Do đó: $\lim\limits_{x \to -1}\dfrac{\sqrt[3]{x} + x^2 + x + 1}{x + 1} = 1 + 0 = 1$.
+	}
+\end{bt}
+%%==========Bài 50
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{\sqrt{1+4x} \cdot \sqrt{1 + 6x} - 1}{x}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt{1+4x} \cdot \sqrt{1 + 6x} - 1}{x} = \dfrac{\sqrt{1+4x} \cdot \sqrt{1+6x} - \sqrt{1+4x}}{x} + \dfrac{\sqrt{1+4x}-1}{x}$\\
+		$= \sqrt{1+4x} \cdot \dfrac{\sqrt{1+6x} - 1}{x} + \dfrac{\sqrt{1+4x} - 1}{x}$.\\
+		Do đó: $\lim\limits_{x \to 0}\dfrac{\sqrt{1+4x} \cdot \sqrt{1 + 6x} - 1}{x} = 1 \cdot \dfrac{6}{2} + \dfrac{4}{2} = 5$.
+	}
+\end{bt}
+%%==========Bài 51
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{\sqrt{1+2x} \cdot \sqrt[3]{1+4x} - 1}{x}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt{1+2x} \cdot \sqrt[3]{1 + 4x} - 1}{x} = \dfrac{\sqrt{1+2x} \cdot \sqrt[3]{1+4x} - \sqrt{1+2x}}{x} + \dfrac{\sqrt{1+2x}-1}{x}$\\
+		$= \sqrt{1+2x} \cdot \dfrac{\sqrt[3]{1+4x} - 1}{x} + \dfrac{\sqrt{1+2x} - 1}{x}$.\\
+		Do đó: $\lim\limits_{x \to 0}\dfrac{\sqrt{1+2x} \cdot \sqrt[3]{1 + 4x} - 1}{x} = 1 \cdot \dfrac{4}{3} + \dfrac{2}{2} = \dfrac{7}{3}$.
+	}
+\end{bt}
+%%==========Bài 52
+\begin{bt}%[1D4B2]
+	Cho $I=\lim\limits_{x\to 0}\dfrac{\sqrt{2x + 1} - 1}{x}$ và $J=\lim\limits_{x\to 1}\dfrac{x^2+x-2}{x-1}$. Tính $I+J$.
+	\loigiai{
+		Ta có
+		\begin{align*}
+			I &=\lim\limits_{x\to 0}\dfrac{\sqrt{2x + 1} - 1}{x}\\
+			& =\lim\limits_{x\to 0}\dfrac{\left(\sqrt{2x + 1} - 1\right)\left(\sqrt{2x + 1} + 1\right)}{x\left(\sqrt{2x + 1} + 1\right)} \\
+			& =\lim\limits_{x\to 0}\dfrac{2 x}{x\left(\sqrt{2x + 1} + 1\right)} \\
+			& =\lim\limits_{x\to 0}\dfrac{2}{\sqrt{2x + 1} + 1} = 1
+		\end{align*}
+		$$J =\lim\limits_{x\to 1}\dfrac{x^2 + x - 2}{x - 1} =\lim\limits_{x\to 1}\dfrac{(x - 1)(x + 2)}{x - 1} =\lim\limits_{x\to 1}(x + 2) = 3$$
+		Vậy $I + J = 4$.
+	}
+\end{bt}
+%%==========Bài 53
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim \limits_{x \to 0} \dfrac{\sqrt {x + 9} + \sqrt {x + 16} - 7}{x}$.
+	\loigiai{
+		Ta có
+		\begin{align*}
+			\lim \limits_{x \to 0} \dfrac{\sqrt {x + 9} + \sqrt {x + 16} - 7}{x}&=\lim \limits_{x \to 0} \dfrac{\left(\sqrt {x + 9}-3\right)+\left(\sqrt {x + 16} - 4\right)}{x} \\
+			&=\lim \limits_{x \to 0}\left[\dfrac{\sqrt {x + 9}-3}{x}+\dfrac{\sqrt{x+16}-4}{x}\right]\\
+			&=\lim \limits_{x \to 0}\left[\dfrac{x}{x\left(\sqrt {x + 9}+3\right)}+\dfrac{x}{x\left(\sqrt{x+16}+4\right)}\right]\\
+			&=\lim \limits_{x \to 0}\left[\dfrac{1}{\sqrt {x + 9}+3}+\dfrac{1}{\sqrt{x+16}+4}\right]\\
+			&=\dfrac{1}{6}+\dfrac{1}{8}\\
+			&=\dfrac{7}{24}.
+		\end{align*}
+	}
+\end{bt}
+%%==========Bài 54
+\begin{bt}%[1D4B2]
+	Tìm giới hạn $\lim \limits_{x \to 7} \dfrac{\sqrt[4]{x+9}-2}{x-7}$.
+	\loigiai{
+		Đặt $t=\sqrt[4]{x+9} \Rightarrow x=t^4-9,$ và khi $x\rightarrow 7$ thì $t \rightarrow 2$. Khi đó:
+		$$\lim \limits_{x \to 7} \dfrac{\sqrt[4]{x+9}-2}{x-7}=\lim \limits_{t \to 2} \dfrac{t-2}{t^4-16}=\lim \limits_{t \to 2} \dfrac{t-2}{(t-2)(t^3+2t^2+4t+8)}=\lim \limits_{t \to 2} \dfrac{1}{t^3+2t^2+4t+8}=\dfrac{1}{32}.$$
+	}
+\end{bt}
+%%==========Bài 55
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x\to 0}\dfrac{2\sqrt{x+1}-\sqrt[3]{8-x}}{x}$.
+	\loigiai{
+		Ta có
+		\begin{align*}
+			\lim\limits_{x\to 0}\dfrac{2\sqrt{x+1}-\sqrt[3]{8-x}}{x}&=\lim\limits_{x\to 0}\left[\dfrac{2\sqrt{x+1}-2}{x}+\dfrac{2-\sqrt[3]{8-x}}{x}\right]\\
+			&=\lim\limits_{x\to 0}\left[\dfrac{2(1+x-1)}{x\left(\sqrt{1+x}+1\right)}+\dfrac{8-(8-x)}{x\left(4+2\sqrt[3]{8-x}+\sqrt[3]{(8-x)^2}\right)}\right]\\
+			&=\lim\limits_{x\to 0}\left[\dfrac{2}{\sqrt{1+x}+1}+\dfrac{1}{4+2\sqrt[3]{8-x}+\sqrt[3]{(8-x)^2}}\right] \\
+			&=1+\dfrac{1}{12}=\dfrac{13}{12}.
+		\end{align*}
+	}
+\end{bt}
+%%==========Bài 56
+\begin{bt}%[1D4B2]
+	Tính giới hạn $\lim\limits_{x\to 1}\dfrac{\sqrt[5]{2x-1}-\sqrt[6]{3x-2}}{x-1}$.
+	\loigiai{
+		Ta có $\lim\limits_{x\to 1}\dfrac{\sqrt[5]{2x-1}-\sqrt[6]{3x-2}}{x-1}=\lim\limits_{x\to 1}\left[\dfrac{\sqrt[5]{2x-1}-1}{x-1}+\dfrac{1-\sqrt[6]{3x-2}}{x-1}\right]=\dfrac{2}{5}-\dfrac{1}{2}=-\dfrac{1}{10}$.
+	}
+\end{bt}
+%%==========Bài 57
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x\to 0}\dfrac{\sqrt{1+2x}\sqrt[3]{1+3x}\sqrt[4]{1+4x}-1}{x}$.
+	\loigiai{
+		Ta có
+		\begin{align*}
+			&\lim\limits_{x\to 0}\dfrac{\sqrt{1+2x}\sqrt[3]{1+3x}\sqrt[4]{1+4x}-1}{x}\\
+			=&\lim\limits_{x\to 0}\dfrac{\sqrt{1+2x}\sqrt[3]{1+3x}(\sqrt[4]{1+4x}-1)+\sqrt{1+2x}(\sqrt[3]{1+3x}-1)+\sqrt{1+4x}-1}{x}
+			\\
+			= &\lim\limits_{x\to 0}\dfrac{\sqrt{1+2x}\sqrt[3]{1+3x}(\sqrt[4]{1+4x}-1)}{x}+ \lim\limits_{x\to 0}\dfrac{\sqrt{1+2x}(\sqrt[3]{1+3x}-1)}{x}+ \lim\limits_{x\to 0}\dfrac{\sqrt{1+2x}-1}{x}\\
+			=&3.
+		\end{align*}
+	}
+\end{bt}
+%%==========Bài 58
+\begin{bt}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x\to 0}\dfrac{\sqrt{2x +1} -\sqrt[3]{3x+1}}{x^2}$.
+	\loigiai{
+		Ta có
+		\begin{align*}
+			&\lim\limits_{x\to 0}\dfrac{\sqrt{2x +1} -\sqrt[3]{3x+1}}{x^2}\\
+			=&\lim\limits_{x\to 0}\left[\dfrac{\sqrt{2x +1}-(1+x)}{x^2} -\dfrac{\sqrt[3]{3x+1}-(1+x)}{x^2}\right]\\
+			=&\lim\limits_{x\to 0}\left[\dfrac{2x +1-x^2-2x-1}{x^2\left(\sqrt{2x +1}+(1+x)\right)} -\dfrac{{3x+1}-x^3-3x^2-3x-1}{x^2\left(\sqrt[3]{(3x+1)^2}+(1+x)\sqrt[3]{3x+1}+(x+1)^2\right)}\right]\\
+			=&\lim\limits_{x\to 0}\left[\dfrac{-x^2}{x^2\left(\sqrt{2x +1}+(1+x)\right)} +\dfrac{x^3+3x^2}{x^2\left(\sqrt[3]{(3x+1)^2}+(1+x)\sqrt[3]{3x+1}+(x+1)^2\right)}\right]\\
+			=&\lim\limits_{x\to 0}\left[\dfrac{-1}{\sqrt{2x +1}+(1+x)} +\dfrac{x+3}{\sqrt[3]{(3x+1)^2}+(1+x)\sqrt[3]{3x+1}+(x+1)^2}\right]\\
+			=&1-\dfrac{1}{2}=\dfrac{1}{2}.
+		\end{align*}
+	}
+\end{bt}
+%%==========Bài 59
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{\sqrt[m]{1 + \alpha x} \cdot \sqrt[n]{1 + \beta x} - 1}{x}$ với $\alpha \cdot \beta \neq 0$ và $m$, $n$ là các số nguyên dương.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt[m]{1 + \alpha x} \cdot \sqrt[n]{1 + \beta x} - 1}{x} = \dfrac{\sqrt[m]{1 + \alpha x} \cdot \sqrt[n]{1 + \beta x} - \sqrt[m]{1 + \alpha x}}{x} + \dfrac{\sqrt[m]{1 + \alpha x}-1}{x}$\\
+		$= \sqrt[m]{1 + \alpha x} \cdot \dfrac{\sqrt[n]{1 + \beta x }- 1}{x} + \dfrac{\sqrt[m]{1 + \alpha x} - 1}{x}$.\\
+		Do đó: $\lim\limits_{x \to 0}\dfrac{\sqrt[m]{1 + \alpha x} \cdot \sqrt[n]{1 + \beta x} - 1}{x} = 1 \cdot \dfrac{\beta}{n} + \dfrac{\alpha}{m} = \dfrac{\alpha}{m} + \dfrac{\beta}{n}$.
+	}
+\end{bt}
+%%==========Bài 60
+\begin{bt}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x\to a}\dfrac{x^{\alpha}- a^{\alpha}}{x^{\beta}-a^{\beta}}$ với $a \neq 0$ và $\alpha$, $\beta$ là các số nguyên dương.
+	\loigiai
+	{
+		$\lim\limits_{x\to a}\dfrac{x^{\alpha}-a^{\alpha}}{x^{\beta}-a^{\beta}} = \lim\limits_{x\to a}\dfrac{a^{\alpha}\left[\left(\dfrac{x}{a}\right)^{\alpha}-1\right]}{a^{\beta}\left[\left(\dfrac{x}{a}\right)^{\beta}-1\right]}=\lim\limits_{x\to a}\left[a^{\alpha-\beta} \cdot \dfrac{\left(1+\dfrac{x}{a}-1\right)^{\alpha}-1}{\dfrac{x}{a}-1} \cdot \dfrac{\dfrac{x}{a}-1}{\left(1+\dfrac{x}{a}-1\right)^{\beta}-1}\right]$\\
+		$=a^{\alpha-\beta} \cdot \dfrac{\alpha}{\beta}$.
+	}
+\end{bt}
+%%==========Bài 61
+\begin{bt}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{x + x^2 + \cdots + x^n - n}{x - 1}$ với $n$ là số nguyên dương.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{x + x^2 + \cdots + x^n - n}{x - 1} = \dfrac{x-1}{x-1} + \dfrac{x^2-1}{x-1} + \cdots + \dfrac{x^n - 1}{x-1}$\\
+		$= 1 + (x+1) + \cdots + \left(x^{n-1} + x^{n-2} + \cdots + x + 1\right)$.\\
+		Do đó: $\lim\limits_{x \to 1}\dfrac{x + x^2 + \cdots + x^n - n}{x - 1} = 1 + 2 + \cdots + n = \dfrac{n(n+1)}{2}$.
+	}
+\end{bt}
+%%==========Bài 62
+\begin{bt}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{x^{n+1} - (n+1)x + n}{(x-1)^2}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{x^{n+1} - (n+1)x + n}{(x-1)^2} = \dfrac{x^{n+1} - nx - x + n}{(x-1)^2} = \dfrac{\left(x^{n+1} - x\right) - n(x - 1)}{(x-1)^2}$\\
+		$= \dfrac{x(x^n - n) - n(x - 1)}{(x-1)^2} = \dfrac{x(x-1)(x^{n-1}+x^{n-2}+ \cdots + 1) - n(x-1)}{(x-1)^2}$\\
+		$= \dfrac{x^n - x^{n-1} + \cdots + x - n}{x-1} = = 1 + (x+1) + \cdots + \left(x^{n-1} + x^{n-2} + \cdots + x + 1\right)$.\\
+		Do đó: $\lim\limits_{x \to 1}\dfrac{x^{n+1} - (n+1)x + n}{(x-1)^2} = 1 + 2 + \cdots + n = \dfrac{n(n+1)}{2}$.
+	}
+\end{bt}
+%%==========Bài 63
+\begin{bt}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x \to a}\dfrac{(x^n - a^n) - na^{n-1}(x-a)}{(x-a)^2}$.
+	\loigiai
+	{
+		Ta có: $\dfrac{(x^n - a^n) - na^{n-1}(x-a)}{(x-a)^2} $\\
+		$= \dfrac{(x-a)\left(x^{n-1} + ax^{n-2} + a^2x^{n-3} + \cdots + a^{n-2}x + a^{n-1}\right) - na^{n-1}(x-a)}{(x-a)^2}$\\
+		$= \dfrac{x^{n-1} + ax^{n-2} + a^2x^{n-3} + \cdots + a^{n-2}x + a^{n-1} - na^{n-1}}{x-a}$\\
+		$= \dfrac{x^{n-1} + ax^{n-2} + a^2x^{n-3} + \cdots + a^{n-2}x - (n-1)a^{n-1}}{x-a}$\\
+		$= \dfrac{x^{n-1} - a^{n-1} + ax^{n-2} - a^{n-1} + a^2x^{n-3} - a^{n-1} + \cdots + a^{n-2}x - a^{n-1}}{x-a}$\\
+		$= \dfrac{(x-a)\left(x^{n-2}+ax^{n-3}+ \cdots + a^{n-3}x + a^{n-2}\right)}{x-a} + \dfrac{a(x-a)\left(x^{n-3}+ax^{n-4}+ \cdots + a^{n-4}x + a^{n-3}\right)}{x-a}$\\
+		$+ \dfrac{a^2(x-a)\left(x^{n-4}+ax^{n-5}+ \cdots + a^{n-5}x + a^{n-4}\right)}{x-a} + \cdots + \dfrac{a^{n-2}(x-a)}{x-a}$\\
+		$= \left(x^{n-2}+ax^{n-3}+ \cdots + a^{n-3}x + a^{n-2}\right) + a\left(x^{n-3}+ax^{n-4}+ \cdots + a^{n-4}x + a^{n-3}\right)$\\
+		$+ a^2\left(x^{n-4}+ax^{n-5}+ \cdots + a^{n-5}x + a^{n-4}\right) + \cdots + a^{n-2}$.\\
+		Do đó: $\lim\limits_{x \to a}\dfrac{(x^n - a^n) - na^{n-1}(x-a)}{(x-a)^2} = (n-1)a^{n-2} + (n-2)a^{n-2} + (n-3)a^{n-2} + \cdots + a^{n-2} = a^{n-2}\left[1+ 2 + \cdots + (n-1)\right] = \dfrac{n(n-1)a^{n-2}}{2}$.
+	}
+\end{bt}
+%%==========Bài 64
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to a} \dfrac{\sqrt{x} - \sqrt{a} + \sqrt{x-a}}{\sqrt{x^2-a^2}}$.
+	\loigiai
+	{
+		Ta có:\\
+		$\dfrac{\sqrt{x} - \sqrt{a} + \sqrt{x-a}}{\sqrt{x^2-a^2}} = \dfrac{\sqrt{x} - \sqrt{a}}{\sqrt{x^2 - a^2}} + \dfrac{\sqrt{x - a}}{\sqrt{x^2 - a^2}} = \dfrac{x - a}{\sqrt{(x-a)(x+a)}} + \dfrac{\sqrt{x-a}}{\sqrt{(x-a)(x+a)}}$\\
+		$= \dfrac{\sqrt{x - a}}{\sqrt{x + a}} + \dfrac{1}{\sqrt{x + a}}$.\\
+		Do đó: $\lim\limits_{x \to a} \dfrac{\sqrt{x} - \sqrt{a} + \sqrt{x-a}}{\sqrt{x^2-a^2}} = \dfrac{1}{\sqrt{2a}}$.
+	}
+\end{bt}
+%%==========Bài 65
+\begin{bt}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{\sqrt[m]{1 + \alpha x} - \sqrt[n]{1 + \beta x}}{x}$.
+	\loigiai
+	{
+		$\lim\limits_{x \to 0}\dfrac{\sqrt[m]{1 + \alpha x} - \sqrt[n]{1 + \beta x}}{x} = \lim\limits_{x \to 0}\left(\dfrac{\sqrt[m]{1 + \alpha x} - 1}{x} - \dfrac{\sqrt[n]{1 + \beta x} - 1}{x}\right) = \dfrac{\alpha}{m} - \dfrac{\beta}{n}$.
+	}
+\end{bt}
+%%==========Bài 66
+\begin{bt}%[1D4K2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{\sqrt[3]{1 + \dfrac{x}{3}} - \sqrt[4]{1 + \dfrac{x}{4}}}{1 - \sqrt{1 - \dfrac{x}{2}}}$.
+	\loigiai
+	{
+		$\dfrac{\sqrt[3]{1 + \dfrac{x}{3}} - \sqrt[4]{1 + \dfrac{x}{4}}}{1 - \sqrt{1 - \dfrac{x}{2}}} = \dfrac{\sqrt[3]{1 + \dfrac{x}{3}} - 1}{1 - \sqrt{1 - \dfrac{x}{2}}} + \dfrac{1 - \sqrt[4]{1 + \dfrac{x}{4}}}{1 - \sqrt{1 - \dfrac{x}{2}}}$\\
+		$= \dfrac{\dfrac{x}{3} \cdot \left(1 + \sqrt{1 - \dfrac{x}{2}}\right)}{\dfrac{x}{2} \cdot \left[\sqrt[3]{\left(1 + \dfrac{x}{3}\right)^2} + \sqrt[3]{1 + \dfrac{x}{3}} + 1\right]} - \dfrac{\dfrac{x}{4} \cdot \left(1 + \sqrt{1 - \dfrac{x}{2}}\right)}{\dfrac{x}{2} \cdot \left[\sqrt[4]{\left(1 + \dfrac{x}{4}\right)^3} + \sqrt[4]{\left(1 + \dfrac{x}{4}\right)^2} + \sqrt[4]{1 + \dfrac{x}{4}} + 1\right]}$\\
+		$= \dfrac{2}{3} \cdot \dfrac{1 + \sqrt{1 - \dfrac{x}{2}}}{\sqrt[3]{\left(1 + \dfrac{x}{3}\right)^2} + \sqrt[3]{1 + \dfrac{x}{3}} + 1} - \dfrac{1}{2} \cdot \dfrac{1 + \sqrt{1 - \dfrac{x}{2}}}{\sqrt[4]{\left(1 + \dfrac{x}{4}\right)^3} + \sqrt[4]{\left(1 + \dfrac{x}{4}\right)^2} + \sqrt[4]{1 + \dfrac{x}{4}} + 1}$\\
+		Do đó: $\lim\limits_{x \to 0}\dfrac{\sqrt[3]{1 + \dfrac{x}{3}} - \sqrt[4]{1 + \dfrac{x}{4}}}{1 - \sqrt{1 - \dfrac{x}{2}}} = \dfrac{2}{3} \cdot \dfrac{2}{3} - \dfrac{1}{2} \cdot \dfrac{1}{2} = \dfrac{7}{36}$.
+	}
+\end{bt}
+%%==========Bài 67
+\begin{bt}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x \to 1}\dfrac{(1 - \sqrt{x})(1 - \sqrt[3]{x}) \cdots (1 - \sqrt[n]{x})}{(1-x)^{n-1}}$.
+	\loigiai
+	{
+		Nhận xét: $\dfrac{1 - \sqrt[n]{x}}{1-x} = \dfrac{1-x}{(1-x)\left(1 + \sqrt[n]{x} + \cdots + \sqrt[n]{x^{n-1}}\right)}$.\\
+		Khi đó: $\dfrac{(1 - \sqrt{x})(1 - \sqrt[3]{x}) \cdots (1 - \sqrt[n]{x})}{(1-x)^{n-1}} = \dfrac{1 - \sqrt{x}}{1-x} \cdot \dfrac{1 - \sqrt[3]{x}}{1-x} \cdots \dfrac{1 - \sqrt[n]{x}}{1-x}$\\
+		$= \dfrac{1}{1 + \sqrt{x}} \cdot \dfrac{1}{1 + \sqrt[3]{x} + \sqrt[3]{x^2}} \cdots \dfrac{1}{1 + \sqrt[n]{x} + \cdots + \sqrt[n]{x^{n-1}}}$.\\
+		Do đó: $\lim\limits_{x \to 1}\dfrac{(1 - \sqrt{x})(1 - \sqrt[3]{x}) \cdots (1 - \sqrt[n]{x})}{(1-x)^{n-1}} = \dfrac{1}{2} \cdot \dfrac{1}{3} \cdots \dfrac{1}{n} = \dfrac{1}{n!}$.
+	}
+\end{bt}
+%%==========Bài 68
+\begin{bt}%[1D4G2]
+	Tính giới hạn $\lim\limits_{x \to 0}\dfrac{(\sqrt{1+x^2}+x)^n - (\sqrt{1+x^2}-x)^n}{x}$.
+	\loigiai
+	{
+		Ta có:\\ 
+		$\dfrac{(\sqrt{1+x^2}+x)^n - (\sqrt{1+x^2}-x)^n}{x} $\\
+		$= \dfrac{2x\left[\left(\sqrt{1+x^2}+x\right)^{n-1}+\left(\sqrt{1+x^2}+x\right)^{n-2}\left(\sqrt{1+x^2}-x\right)+\cdots + \left(\sqrt{1+x^2}-x\right)^{n-1}\right]}{x}$\\
+		$= 2\left[\left(\sqrt{1+x^2}+x\right)^{n-1}+\left(\sqrt{1+x^2}+x\right)^{n-2}\left(\sqrt{1+x^2}-x\right)+\cdots + \left(\sqrt{1+x^2}-x\right)^{n-1}\right]$.\\
+		Do đó: $\lim\limits_{x \to 0}\dfrac{(\sqrt{1+x^2}+x)^n - (\sqrt{1+x^2}-x)^n}{x} = 2n$.
+	}
+\end{bt}
+
+%%==========Bài 69
+\begin{bt}%[1D4K2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $I_1=\lim\limits_{x\to +\infty} (4x^3-\sqrt{x^2+2})$;
+		\item $I_2=\lim\limits_{x\to -\infty} \dfrac{2x-\sqrt[3]{2x^6+x^4-1}}{x^2+\sqrt{x}}$;
+		\item $I_3=\lim\limits_{x\to +\infty} \dfrac{\sqrt[3]{2x^6+x^4-1}}{1-x^2}$;
+		\item $I_4=\lim\limits_{x\to +\infty} \dfrac{\sqrt{16x^8+3}-x^2}{x(x+2)(x+4)(x+6)}$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[4]
+			\item $I_1=+\infty$.
+			\item $I_2=-\sqrt[3]{2}$.
+			\item $I_3=\sqrt[3]{2}$.
+			\item $I_4=4$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 70
+\begin{bt}%[1D4K2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $I_1=\lim\limits_{x\to -4^+} \dfrac{x^3-16x}{|x+4|}$;
+		\item $I_2=\lim\limits_{x\to -4^-} \dfrac{\sqrt{x^2-16}}{|x+4|}$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item $I_1=\lim\limits_{x\to -4^+} \dfrac{x(x^2-16)}{x+4}=\lim\limits_{x\to -4^+} x(x-4)=32$.
+			\item $I_2=\lim\limits_{x\to -4^-} \dfrac{\sqrt{x^2-16}}{-(x+4)}=\lim\limits_{x\to -4^-} \dfrac{\sqrt{4-x}}{\sqrt{-x-4}}=+\infty$.
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 71
+\begin{bt}%[1D4K2]
+	Cho hàm số $f(x)=\heva{&\dfrac{ax^2+3ax-4a}{x-1}&\textrm{ khi }&x<1\\&2bx+1&\textrm{ khi }&x\ge 1}$. Biết rằng $a,b$ là các số thực thỏa mãn hàm số $f(x)$ có giới hạn tại $x=1$.
+	\begin{enumerate}
+		\item Tìm mối quan hệ giữa $a$ và $b$.
+		\item Tìm giá trị nhỏ nhất của biểu thức $P=a^2+b^2$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $\lim\limits_{x\to 1^-}f(x)=\lim\limits_{x\to 1^-}a(x-4)=-3a$, $\lim\limits_{x\to 1^+}f(x)=2b+1$.\\
+			Hàm số $f(x)$ có giới hạn tại $x=1$ khi và chỉ khi $-3a=2b+1$.
+			\item Từ câu a) ta có $1=(3a+2b)^2\le (9+4)(a^2+b^2)\Rightarrow P=a^2+b^2\ge \dfrac{1}{13}$. Đẳng thức có được khi và chỉ khi $a=-\dfrac{3}{13}$ và $b=-\dfrac{2}{13}$. Vậy $\min P=\dfrac{1}{13}$.
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 72
+\begin{bt}%[1D4K2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $I_1=\lim\limits_{x\to 1} \dfrac{2x^5+x^4-4x^2+1}{x^3-1}$;
+		\item $I_2=\lim\limits_{x\to -2} \dfrac{2x^4+9x^3+11x^2-4}{(x+2)^2}$;
+		\item $I_3=\lim\limits_{x\to -1} \dfrac{x^{11}+1}{x^7+1}$;
+		\item $I_4=\lim\limits_{x\to 1} \dfrac{x+x^2+\cdots+x^{2018}-2018}{x^2-1}$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $\begin{aligned}[t]
+				I_1&=\lim\limits_{x\to 1} \dfrac{(x-1)(2x^4+3x^3+3x^2-x-1)}{(x-1)(x^2+x+1)}\\&=\lim\limits_{x\to 1} \dfrac{2x^4+3x^3+3x^2-x-1}{x^2+x+1}=2\end{aligned}$.
+			\item Ta có $2x^4+9x^3+11x^2-4=(x+2)^2(2x^2+x-1)$.\\ suy ra $I_2=\lim\limits_{x\to -2}(2x^2+x-1)=5$.
+			\item $\begin{aligned}[t]I_3&=\lim\limits_{x\to -1} \dfrac{(x+1)(x^{10}-x^9+x^8-\cdots-x+1)}{(x+1)(x^6-x^5+\cdots-x+1)}\\&=\lim\limits_{x\to -1}\dfrac{x^{10}-x^9+x^8-\cdots-x+1}{x^6-x^5+\cdots-x+1}=\dfrac{11}{7}\end{aligned}$.
+			\item Ta có\\
+			$\begin{aligned}
+				&x+x^2+\cdots+x^{2018}-2018\\&=(x-1)+(x^2-1)+\cdots+(x^{2018}-1)\\
+				&=(x-1)\left[1+(1+x)+\cdots+(1+x+x^2+\cdots+x^{2017})\right].
+			\end{aligned}$\\
+			Do đó\\
+			$\begin{aligned}I_4&=\lim\limits_{x\to 1}\dfrac{1+(1+x)+\cdots+(1+x+x^2+\cdots+x^{2017})}{x+1}\\
+				&=\dfrac{1+2+\cdots+2018}{2}=\dfrac{2037171}{2}.\end{aligned}$
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 73
+\begin{bt}%[1D4G2]
+	Tìm các giá trị của $a,b$ sao cho $\lim\limits_{x\to +\infty}(\sqrt{x^2+x+1}-ax-b)=0$.
+	\loigiai{
+		Nếu $a\le 0$ thì $\lim\limits_{x\to +\infty}(\sqrt{x^2+x+1}-ax-b)=+\infty$. \\
+		Do đó, ta chỉ xét với $a>0$. \\
+		Khi đó, ta có\\
+		$\lim\limits_{x\to +\infty}(\sqrt{x^2+x+1}-ax-b)=\lim\limits_{x\to +\infty}\dfrac{(1-a^2)x^2+(1-2ab)x+1-b^2}{\sqrt{x^2+x+1}+ax+b}$.\\
+		Suy ra $1-a^2=0\Leftrightarrow a=\pm 1$.\\
+		$\bullet$ Với $a=1$ thì $\lim\limits_{x\to +\infty}(\sqrt{x^2+x+1}-ax-b)=\lim\limits_{x\to +\infty}\dfrac{1-2b+\dfrac{1-b^2}{x}}{\sqrt{1+\dfrac{1}{x}+\dfrac{1}{x^2}}+1+\dfrac{b}{x}}=0$ khi $b=\dfrac{1}{2}$.\\
+		$\bullet$ Với $a=-1$ tương tự ta tìm được $b=-\dfrac{1}{2}$.
+	}
+\end{bt}
+%%==========Bài 74
+\begin{bt}%[1D4G2]
+	Tính các giới hạn sau:
+	\begin{listEX}[1]
+		\item $I_1=\lim\limits_{x\to -2} \dfrac{x-1+\sqrt{5-2x}}{x^2+x-2}$;
+		\item $I_2=\lim\limits_{x\to 1} \dfrac{2\sqrt{2-x}-\sqrt[3]{9-x}}{1-x}$;
+		\item $I_3=\lim\limits_{x\to -1} \dfrac{\sqrt[3]{7+6x}-\sqrt{5+4x}}{(x+1)^2}$;
+		\item $I_4=\lim\limits_{x\to 0} \dfrac{\sqrt{1+2017x}\cdot\sqrt[3]{1+2018x}-1}{x}$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $\begin{aligned}
+				I_1&=\lim\limits_{x\to -2}\dfrac{x^2-4}{(x+2)(x-1)(x-1-\sqrt{5-2x})}\\&=\lim\limits_{x\to -2}\dfrac{x-2}{(x-1)(x-1-\sqrt{5-2x})}=-\dfrac{2}{9}
+			\end{aligned}$.
+			\item Ta có\\
+			$\begin{aligned}I_2&=\lim\limits_{x\to 1} \dfrac{2(\sqrt{2-x}-1)+(2-\sqrt[3]{9-x})}{1-x}\\
+				&=\lim\limits_{x\to 1} \dfrac{2}{\sqrt{2-x}+1}+\lim\limits_{x\to 1} \dfrac{-1}{4+2\sqrt[3]{9-x}+\sqrt[3]{(9-x)^2}}=1-\dfrac{1}{12}=\dfrac{11}{12}.\end{aligned}$
+			\item Ta có\\
+			$\begin{aligned}
+				I_3&=\lim\limits_{x\to -1}\dfrac{\sqrt[3]{7+6x}-(2x+3)+[(2x+3)-\sqrt{5+4x}]}{(x+1)^2}\\
+				&=\lim\limits_{x\to -1}\dfrac{\sqrt[3]{7+6x}-(2x+3)}{(x+1)^2}
+				+\lim\limits_{x\to -1}\dfrac{(2x+3)-\sqrt{5+4x}}{(x+1)^2}=-4+2=-2.\end{aligned}$
+			\item Ta có\\
+			$\begin{aligned}I_4&=\lim\limits_{x\to 0} \dfrac{\sqrt{1+2017x}(\sqrt[3]{1+2018x}-1)+\sqrt{1+2017x}-1}{x}\\
+				&=\lim\limits_{x\to 0}\dfrac{2018\sqrt{1+2017x}}{\sqrt[3]{(1+2018x)^2}+\sqrt[3]{1+2018x}+1}+\lim\limits_{x\to 0}\dfrac{2017}{\sqrt{1+2017x}+1}=\dfrac{10087}{6}.\end{aligned}$
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 75
+\begin{bt}%[1D4G2]
+	Tính các giới hạn sau:
+	\begin{listEX}[2]
+		\item $I_1=\lim\limits_{x\to +\infty} (\sqrt{x^2+2x-1}-x-1)$;
+		\item $I_2=\lim\limits_{x\to -\infty} (\sqrt{x^2-2x-1}+x-1)$;
+		\item $I_3=\lim\limits_{x\to +\infty} (\sqrt{4x^2-x}-\sqrt[3]{8x^3+3x^2})$;
+		\item $I_4=\lim\limits_{x\to 1} \left(\dfrac{2017}{1-x^{2017}}-\dfrac{2018}{1-x^{2018}}\right)$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $I_1=\lim\limits_{x\to +\infty} \dfrac{-2}{\sqrt{x^2+2x-1}+x+1}=0$.
+			\item $I_2=\lim\limits_{x\to -\infty}\dfrac{-2}{\sqrt{x^2-2x-1}-x+1}=0$.
+			\item $I_3=\lim\limits_{x\to +\infty} (\sqrt{4x^2-x}-2x)+\lim\limits_{x\to +\infty} (2x-\sqrt[3]{8x^3+3x^2})=-\dfrac{1}{4}-\dfrac{1}{4}=-\dfrac{1}{2}$.
+			\item Ta có\\
+			$\begin{aligned}\lim\limits_{x\to 1}\left(\dfrac{2017}{1-x^{2017}}-\dfrac{1}{1-x}\right)&=\lim\limits_{x\to 1}\dfrac{(1-x^{2016})+(1-x^{2015})+\cdots+(1-x)}{1-x^{2017}}\\
+				&=\dfrac{2016+2015+\cdots+1}{2017}=1008\end{aligned}$\\
+			và\\ $\begin{aligned}\lim\limits_{x\to 1}\left(\dfrac{2018}{1-x^{2018}}-\dfrac{1}{1-x}\right)&=\lim\limits_{x\to 1}\dfrac{(1-x^{2017})+(1-x^{2016}+\cdots+(1-x))}{1-x^{2018}}\\
+				&=\dfrac{2017+2016+\cdots+1}{2018}=\dfrac{2017}{2}.\end{aligned}$\\
+			Vậy $I_4=1008-\dfrac{2017}{2}=-\dfrac{1}{2}$.
+		\end{enumerate}
+	}
+\end{bt}
+

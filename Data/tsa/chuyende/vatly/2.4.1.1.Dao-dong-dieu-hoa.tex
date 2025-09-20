@@ -1,0 +1,467 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{DAO ĐỘNG ĐIỀU HÒA}
+	{2.4.1.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\subsubsection{Dao động cơ}
+\begin{itemize}
+	\item Dao động cơ là chuyển động qua lại xung quanh một vị trí đặc biệt gọi là vị trí cân bằng.
+	\item Vị trí cân bằng là vị trí mà vật không chịu lực tác dụng hoặc hợp lực tác dụng lên vật bằng không (trạng thái đứng yên)
+	\item Dao động tuần hoàn là dao động mà sau những khoảng thời gian bằng nhau, vật trở lại vị trí cũ theo hướng cũ.
+	\item Dao động tuần hoàn có chu kì và tần số
+	\begin{enumerate}
+		\item Chu kì dao động 
+		\begin{itemize}
+			\item Chu kì dao động ($T$) là khoảng thời gian ngắn nhất để vật thực hiện một dao động toàn phần. 	
+			\[T=\dfrac{t}{N}\]
+			trong đó, $N$ là số dao động thực hiện được trong khoảng thời gian $t$
+			\item Đơn vị của chu kì là giây (s).
+		\end{itemize}
+		\item Tần số dao động 
+		\begin{itemize}
+			\item Tần số dao động (f) là số dao động toàn phần vật thực hiện được trong một đơn vị thời gian.
+			\[f=\dfrac{N}{t}=\dfrac{1}{T}\]
+			\item Đơn vị của tần số là Hert (Hz).
+		\end{itemize}
+	\end{enumerate}
+\end{itemize}
+\subsubsection{Phương trình dao động điều hòa}
+\begin{itemize}
+	\item Phương trình dao động điều hòa:
+	\[
+	x=A\cos \left(\omega t+\varphi \right)
+	\]
+	trong đó:
+	\begin{itemize}
+		\item $x$ là li độ của dao động (độ lệch khỏi vị trí cân bằng).
+		\item $A$ là biên độ (li độ cực đại).
+		\item $\omega$ là tần số góc của dao động (rad/s).
+		\item $\varphi$ là pha ban đầu của dao động (rad).
+		\begin{itemize}
+			\item Nếu chất điểm đi theo chiều dương ($+$) thì $v>0 \Rightarrow \varphi <0$.
+			\item Nếu chất điểm đi theo chiều âm ($-$) thì $v<0 \Rightarrow \varphi >0$.
+		\end{itemize}
+		\item $\omega t+\varphi$ là pha của dao động tại thời điểm $t$ (rad).
+	\end{itemize}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Vật dao động điều hòa có quỹ đạo là một đoạn thẳng dài: $L = 2A$.
+		\item Quãng đường vật dao động đi được sau 1 dao động là $S = 4A$
+	\end{itemize}
+\end{luuy}
+
+\subsubsection{Đồ thị của dao động điều hòa}
+\begin{center}
+	
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\fill[pattern = north east lines] (0,0)rectangle++(1,.25);
+		\draw[thick] (0,0)--(1,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=1.2mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (.5,0) --++ (-90:4) coordinate (1);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C1) at (1) {};
+		
+		\fill[pattern = north east lines] (1,0)rectangle++(1,.25);
+		\draw[thick] (1,0)--(2,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=1mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (1.5,0) --++ (-90:3) coordinate (2);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C2) at (2) {};
+		
+		\fill[pattern = north east lines] (2,0)rectangle++(1,.25);
+		\draw[thick] (2,0)--(3,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=.8mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (2.5,0) --++ (-90:2) coordinate (3);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C3) at (3) {};
+		
+		\fill[pattern = north east lines] (3,0)rectangle++(1,.25);
+		\draw[thick] (3,0)--(4,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=1mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (3.5,0) --++ (-90:3) coordinate (4);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C4) at (4) {};
+		
+		\fill[pattern = north east lines] (4,0)rectangle++(1,.25);
+		\draw[thick] (4,0)--(5,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=1.2mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (4.5,0) --++ (-90:4) coordinate (5);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C5) at (5) {};
+		
+		
+		\fill[pattern = north east lines] (5,0)rectangle++(1,.25);
+		\draw[thick] (5,0)--(6,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=1mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (5.5,0) --++ (-90:3) coordinate (6);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C6) at (6) {};
+		
+		
+		\fill[pattern = north east lines] (6,0)rectangle++(1,.25);
+		\draw[thick] (6,0)--(7,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=.8mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (6.5,0) --++ (-90:2) coordinate (7);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C7) at (7) {};
+		%lò xo 8
+		\fill[pattern = north east lines] (7,0)rectangle++(1,.25);
+		\draw[thick] (7,0)--(8,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=1mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (7.5,0) --++ (-90:3) coordinate (8);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C8) at (8) {};
+		
+		\fill[pattern = north east lines] (8,0)rectangle++(1,.25);
+		\draw[thick] (8,0)--(9,0);
+		\draw[decorate, decoration={coil, aspect=0.3, segment length=1.2mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (8.5,0) --++ (-90:4) coordinate (9);
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .5cm] (C9) at (9) {};
+		
+		%Hệ trục tọa độ
+		\draw[-stealth] (.5,-3)--++(9,0) node[above] {$t$\,(s)};
+		\draw[-stealth] (.5,-6) node[below] {$t=0$}--++(0,7) node[right] {$x$\,(cm)};
+		\fill (.5,-3) circle (1.5pt);
+		%%%sin
+		\draw[thick,orange,domain=0.5:8.5,samples=100]
+		plot (\x, {1*sin(90*(\x-0.5) - 90) - 3});
+		
+		
+		
+		\draw[dashed,thin] (C2.center) --++(0,-2) node[below] {$t_1$};
+		\draw[dashed,thin] (C3.center) --++(0,-4) node[below] {$t_2=2t_1$};
+		\draw[dashed,thin] (C4.center) --++(0,-2) node[below] {$t_3=3t_1$};
+		\draw[dashed,thin] (C5.center) --++(0,-2) node[below] {$t_4=4t_1$};
+		\draw[dashed,thin] (C6.center) --++(0,-2) node[below] {$t_5=5t_1$};
+		\draw[dashed,thin] (C7.center) --++(0,-4) node[below] {$t_6=6t_1$};
+		\draw[dashed,thin] (C8.center) --++(0,-2) node[below] {$t_7=7t_1$};
+		\draw[dashed,thin] (C9.center) --++(0,-2) node[below] {$t_8=8t_1$};
+		
+		\draw[stealth-stealth,blue] (C1.center)--(C5.center) node[midway,fill=white] {$T$};
+		\draw[stealth-stealth,blue] (C5.center)--(C9.center) node[midway,fill=white] {$T$};
+		%%
+		\draw[stealth-stealth,thick,orange] (.5,-3)--++(0,1) node[midway,left] {$A$};
+		\draw[stealth-stealth,thick,orange] (2.5,-3)--++(0,1) node[midway,left] {$A$};
+		
+		
+	\end{tikzpicture}
+	
+	
+\end{center}
+\begin{itemize}
+	\item Đồ thị dao động điều hòa (đồ thị li độ - thời gian) là một đường hình sin.
+	\item Đồ thị cho biết vị trí của vật tại thời điểm $t$.
+	\item Các thông số có thể thu được từ đồ thị của dao động điều hòa là
+	\begin{enumerate}
+		\item Biên độ dao động.
+		\item Chu kì dao động (Tần số dao động).
+		\item Pha ban đầu.
+		\item Vị trí của vật tại thời điểm $t$.
+	\end{enumerate}
+\end{itemize}
+
+\subsubsection{Mối liên hệ giữa dao động điều hòa và chuyển động tròn đều}
+\immini{
+	\begin{itemize}
+		\item Xét một chất điểm đang chuyển động tròn đều trên đường tròn tâm $O$, bán kính $A$ ngược chiều kim đồng hồ với tốc độ góc là $\omega$. 
+		\item Chọn trục tọa độ $Ox$, góc $O$ tại tâm đường tròn, cắt đường tròn tại hai điểm có tọa độ $+A$ và $-A$.
+	\end{itemize}
+}
+{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		
+		\def \R{2}
+		\path 
+		(0:0) coordinate (O)
+		+(0:\R) coordinate (A)
+		+(180:\R) coordinate (A')
+		+(180:\R+1) coordinate (1)
+		+(0:\R+1) coordinate (2)
+		+(30:\R) coordinate (M0)
+		+(30:\R+1) coordinate (C)
+		+(60:\R) coordinate (M)
+		($(O)!(M0)!(A)$) coordinate (x0)
+		($(O)!(M)!(A)$) coordinate (x)
+		
+		;
+		\draw (O) circle (\R)
+		(O)--(A)
+		(O)--(M)
+		(O)--(M0)
+		pic[draw, thin, angle radius = 12pt, "$\varphi$", angle eccentricity = 1.5]{ angle = A--O--M0}
+		pic[double,draw, thin, angle radius = 16pt, "$\omega t$", angle eccentricity = 1.5]{ angle = M0--O--M}
+		;
+		
+		\draw[-stealth] (C) arc (30:45:\R+1) node[above] {$+$};
+		
+		\draw[dashed,thin] (M)--(x) node[below] {$x$} (M0)--(x0) node[below] {$x_0$};
+		
+		\draw[-stealth] (1)--(2) node[above] {$x$};
+		\foreach \x/\g in {O/-90,A/-45,M/60}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node {$\x$};
+		\fill (M0) circle (1.5pt)
+		+(30:3mm) node {$M_0$};
+		\fill (A') circle (1.5pt)
+		+(225:5mm) node {$-A$};
+		
+	\end{tikzpicture}
+}
+\begin{itemize}
+	\item Thời điểm ban đầu $(t=0)$, chất điểm có mặt tại vị trí $M_0$ tạo với trục $Ox$ một góc $\varphi$ như hình vẽ. Hình chiếu của chất điểm lên trục $Ox$ có li độ $x_0$.
+	\item Thời điểm ban đầu $t$, chất điểm chuyển động đến vị trí $M$. Vị trí này được xác định bởi góc quay $\alpha = \omega t + \varphi$ so với trục $Ox$. Khi đó hình chiếu của chất điểm lên trục $Ox$ có li độ:
+	\[
+	x = A\cos(\omega t + \varphi)
+	\]
+	\item Biểu thức trên là biểu thức li độ của một dao động điều hòa. Do vậy ta có thể kết luận: Hình chiếu của một điểm chuyển động tròn đều xuống một đường thẳng đi qua tâm và nằm trong mặt phẳng quỹ đạo là một dao động điều hòa.
+	Trong đó:
+	\begin{itemize}
+		\item Bán kính quỹ đạo tròn có độ lớn bằng biên độ dao động.
+		\item Vận tốc góc của chuyển động tròn có độ lớn bằng tần số góc của dao động.
+	\end{itemize}
+\end{itemize}
+\subsubsection{Các đại lượng đặc trưng của dao động điều hòa}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		% Định nghĩa các biến
+		\def\A{1}         % Biên độ
+		\def\w{2*pi/5}    % Tần số góc (rad/s)
+		\def\p{0}         % Pha ban đầu (rad)
+		\def\T{5}         % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+		
+		% Grid
+		\draw[very thin,gray!30] (0,-1.5*\A) grid[xstep=1,ystep=0.5] (7,1.5*\A);
+		
+		% Trục
+		\draw[->,thick] (0,0) -- (7,0) node[right] {$t$};
+		\draw[->,thick] (0,-1.5*\A) -- (0,1.5*\A) node[above] {$x$};
+		
+		% Đồ thị li độ với biến
+		\draw[domain=0:6.28,samples=100,blue,thick]
+		plot (\x,{\A*cos(deg(\w*\x+\p))});
+		
+		% Nhãn A và -A
+		\draw[dashed] (0,\A) -- (6.5,\A);
+		\node[left] at (0,\A) {$A$};
+		\draw[dashed] (0,-\A) -- (6.5,-\A);
+		\node[left] at (0,-\A) {$-A$};
+		
+		% Nhãn chu kỳ T
+		\draw[dashed] (\T,0.12*\A) -- (\T,0);
+		\node[below] at (\T,0) {$T$};
+		
+		% Nhãn phương trình
+		\node[above right] at (2.5,1.2*\A) {$x = A\cos(\omega t + \varphi)$};
+	\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}
+	\item Li độ: $x$ là độ dịch chuyển từ vị trí cân bằng đến vị trí của vật tại thời điểm $t$.
+	\item Biên độ: $A$ là độ dịch chuyển cực đại của vật tính từ vị trí cân bằng.
+	\item Chu kì: là khoảng thời gian để vật thực hiện được một dao động, kí hiệu là $T$. Đơn vị của chu kì: giây (s).
+	\item Tần số: là số dao động mà vật thực hiện được trong một giây, kí hiệu là $f$. Đơn vị của tần số là Hert ($Hz$)
+\end{enumerate}
+
+
+\subsubsection{Pha ban đầu. Độ lệch pha}
+
+\begin{enumerate}
+	\item Pha ban đầu 
+	\begin{itemize}
+		\item Pha ban đầu cho biết trạng thái ban đầu của vật ($t=0$).
+		\item Trạng thái của vật gồm hai thông tin là hướng dịch và vị trí.
+		\item Pha ban đầu có giá trị trong khoảng từ $-\pi$ đến $\pi$.
+		\item Đơn vị của pha ban đầu là rad.
+		\item Pha ban đầu có thể xác định dựa trên
+		\begin{enumerate}
+			\item Phương trình dao động điều hòa
+			\[x=A\cos(\omega t + \varphi)\]
+			\item Đồ thị li độ - thời gian
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					% Định nghĩa các biến
+					\def\A{1}         % Biên độ
+					\def\w{2*pi/5}    % Tần số góc (rad/s)
+					\def\p{0}         % Pha ban đầu (rad)
+					\def\T{5}         % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+					
+					% Grid
+					\draw[very thin,gray!30] (0,-1.5*\A) grid[xstep=1,ystep=0.5] (7,1.5*\A);
+					
+					% Trục
+					\draw[->,thick] (0,0) -- (7,0) node[right] {$t$};
+					\draw[->,thick] (0,-1.5*\A) -- (0,1.5*\A) node[above] {$x$};
+					
+					% Đồ thị li độ với biến
+					\draw[domain=0:6.28,samples=100,blue,thick]
+					plot (\x,{\A*cos(deg(\w*\x+\p))}) node[below] {$(1)$};
+					\draw[domain=0:6.28,samples=100,orange,thick]
+					plot (\x,{\A*cos(deg(\w*\x-pi/2))}) node[above] {$(2)$};
+					
+					% Nhãn A và -A
+					\draw[dashed] (0,\A) -- (6.5,\A);
+					\node[left] at (0,\A) {$A$};
+					\draw[dashed] (0,-\A) -- (6.5,-\A);
+					\node[left] at (0,-\A) {$-A$};
+					
+					% Nhãn chu kỳ T
+					\draw[dashed] (\T,0.12*\A) -- (\T,0);
+					\node[below] at (\T,0) {$T$};
+					
+				\end{tikzpicture}
+			\end{center}
+			\begin{itemize}
+				\item Đồ thị $(1)$: tại $(t=0)$ vật đang ở vị trí biên $x=A$ và sẽ dịch chuyển về vị trí cân bằng nên pha dao động ban đầu bằng $0$. 
+				\item Đồ thị $(2)$: tại $(t=0)$ vật đang ở vị trí cân bằng và di chuyên ra biên dương dương nên pha ban đầu bằng $-\dfrac{\pi}{2}$.
+			\end{itemize}
+			\begin{luuy}
+				\begin{itemize}
+					\item Mẹo: Dao động nào lên đỉnh sớm hơn thì sẽ sớm pha hơn.
+				\end{itemize}
+			\end{luuy}
+		\end{enumerate}
+	\end{itemize}
+	\item Độ lệch pha
+	\begin{itemize}
+		\item Độ lệch pha quan trọng hơn pha vì nó là đại lượng không đổi, và không phụ thuộc vào thời điểm quan sát.
+		\item Nếu $\varphi_1 > \varphi_2$ thì dao động $1$ sớm pha hơn dao động $2$.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				% Định nghĩa các biến
+				\def\A{1}         % Biên độ
+				\def\w{2*pi/5}    % Tần số góc (rad/s)
+				\def\p{0}         % Pha ban đầu (rad)
+				\def\T{5}         % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+				
+				% Grid
+				\draw[very thin,gray!30] (0,-1.5*\A) grid[xstep=1,ystep=0.5] (7,1.5*\A);
+				
+				% Trục
+				\draw[->,thick] (0,0) -- (7,0) node[right] {$t$};
+				\draw[->,thick] (0,-1.5*\A) -- (0,1.5*\A) node[above] {$x$};
+				
+				% Đồ thị li độ với biến
+				\draw[domain=0:6.28,samples=100,blue,thick]
+				plot (\x,{\A*cos(deg(\w*\x+\p))}) node[below] {$(1)$};
+				\draw[domain=0:6.28,samples=100,orange,thick]
+				plot (\x,{\A*cos(deg(\w*\x-pi/3))}) node[above] {$(2)$};
+				
+				% Nhãn A và -A
+				\draw[dashed] (0,\A) -- (6.5,\A);
+				\node[left] at (0,\A) {$A$};
+				\draw[dashed] (0,-\A) -- (6.5,-\A);
+				\node[left] at (0,-\A) {$-A$};
+				
+				% Nhãn chu kỳ T
+				\draw[dashed] (\T,0.12*\A) -- (\T,0);
+				\node[below] at (\T,0) {$T$};
+				
+			\end{tikzpicture}
+		\end{center}
+		\item Nếu $\varphi_1 < \varphi_2$ thì dao động $1$ trễ pha hơn dao động $2$.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				% Định nghĩa các biến
+				\def\A{1}         % Biên độ
+				\def\w{2*pi/5}    % Tần số góc (rad/s)
+				\def\p{0}         % Pha ban đầu (rad)
+				\def\T{5}         % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+				
+				% Grid
+				\draw[very thin,gray!30] (0,-1.5*\A) grid[xstep=1,ystep=0.5] (7,1.5*\A);
+				
+				% Trục
+				\draw[->,thick] (0,0) -- (7,0) node[right] {$t$};
+				\draw[->,thick] (0,-1.5*\A) -- (0,1.5*\A) node[above] {$x$};
+				
+				% Đồ thị li độ với biến
+				\draw[domain=0:6.28,samples=100,blue,thick]
+				plot (\x,{\A*cos(deg(\w*\x+\p))}) node[above] {$(1)$};
+				\draw[domain=0:6.28,samples=100,orange,thick]
+				plot (\x,{\A*cos(deg(\w*\x+pi/3))}) node[below] {$(2)$};
+				
+				% Nhãn A và -A
+				\draw[dashed] (0,\A) -- (6.5,\A);
+				\node[left] at (0,\A) {$A$};
+				\draw[dashed] (0,-\A) -- (6.5,-\A);
+				\node[left] at (0,-\A) {$-A$};
+				
+				% Nhãn chu kỳ T
+				\draw[dashed] (\T,0.12*\A) -- (\T,0);
+				\node[below] at (\T,0) {$T$};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		\item Nếu $\varphi_1 = \varphi_2$ thì dao động $1$ cùng (đồng) pha với dao động $2$.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				% Định nghĩa các biến
+				\def\A{1}         % Biên độ
+				\def\w{2*pi/5}    % Tần số góc (rad/s)
+				\def\p{0}         % Pha ban đầu (rad)
+				\def\T{5}         % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+				
+				% Grid
+				\draw[very thin,gray!30] (0,-1.5*\A) grid[xstep=1,ystep=0.5] (7,1.5*\A);
+				
+				% Trục
+				\draw[->,thick] (0,0) -- (7,0) node[right] {$t$};
+				\draw[->,thick] (0,-1.5*\A) -- (0,1.5*\A) node[above] {$x$};
+				
+				% Đồ thị li độ với biến
+				\draw[domain=0:6.28,samples=100,blue,thick]
+				plot (\x,{\A*cos(deg(\w*\x+\p))}) node[below] {$(1)$};
+				\draw[domain=0:6.28,samples=100,orange,thick]
+				plot (\x,{\A*1.3*cos(deg(\w*\x))}) node[above] {$(2)$};
+				
+				% Nhãn A và -A
+				\draw[dashed] (0,\A) -- (6.5,\A);
+				\node[left] at (0,\A) {$A$};
+				\draw[dashed] (0,-\A) -- (6.5,-\A);
+				\node[left] at (0,-\A) {$-A$};
+				
+				% Nhãn chu kỳ T
+				\draw[dashed] (\T,0.12*\A) -- (\T,0);
+				\node[below] at (\T,0) {$T$};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		\item Nếu $\varphi_1 = \varphi_2 \pm \pi$ thì dao động $1$ ngược pha với dao động $2$. 
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				% Định nghĩa các biến
+				\def\A{1}         % Biên độ
+				\def\w{2*pi/5}    % Tần số góc (rad/s)
+				\def\p{0}         % Pha ban đầu (rad)
+				\def\T{5}         % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+				
+				% Grid
+				\draw[very thin,gray!30] (0,-1.5*\A) grid[xstep=1,ystep=0.5] (7,1.5*\A);
+				
+				% Trục
+				\draw[->,thick] (0,0) -- (7,0) node[right] {$t$};
+				\draw[->,thick] (0,-1.5*\A) -- (0,1.5*\A) node[above] {$x$};
+				
+				% Đồ thị li độ với biến
+				\draw[domain=0:6.28,samples=100,blue,thick]
+				plot (\x,{\A*cos(deg(\w*\x+\p))}) node[below] {$(1)$};
+				\draw[domain=0:6.28,samples=100,orange,thick]
+				plot (\x,{\A*cos(deg(\w*\x+pi))}) node[above] {$(2)$};
+				
+				% Nhãn A và -A
+				\draw[dashed] (0,\A) -- (6.5,\A);
+				\node[left] at (0,\A) {$A$};
+				\draw[dashed] (0,-\A) -- (6.5,-\A);
+				\node[left] at (0,-\A) {$-A$};
+				
+				% Nhãn chu kỳ T
+				\draw[dashed] (\T,0.12*\A) -- (\T,0);
+				\node[below] at (\T,0) {$T$};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Ta có thể quan sát hai đỉnh sát nhau của đồ thị để đánh giá xem dao động nào sớm pha hơn
+			\begin{itemize}
+				\item Đỉnh của dao động nào xuất hiện trước thì dao động đấy sẽ sớm pha hơn.
+				\item Đỉnh cùng vị trí thì hai dao động cùng pha.
+				\item Đỉnh dao động này cùng vị trí với đáy của dao động kia thì hai dao động ngược pha nhau. 
+			\end{itemize}
+			\item Nếu đề bài cho độ lệch về thời gian giữa hai dao động là $\Delta t$ thì độ lệch pha giữa hai dao động là $\Delta \varphi =\omega \Delta t$.
+		\end{itemize}
+	\end{luuy}
+\end{enumerate}

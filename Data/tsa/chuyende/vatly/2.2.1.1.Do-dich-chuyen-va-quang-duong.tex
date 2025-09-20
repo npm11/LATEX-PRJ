@@ -1,0 +1,300 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{ĐỘ DỊCH CHUYỂN VÀ QUÃNG ĐƯỜNG}
+	{2.2.1.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\subsubsection{Vị trí của vật chuyển động tại các thời điểm}
+\begin{itemize}
+	\item Chuyển động là sự thay đổi vị trí của vật so với vật được chọn làm mốc theo thời gian.
+	\item Để xác định vị trí của vật người ta dùng hệ tọa độ. Trong đó, gồm trục hoành $Ox$ và trục tung $Oy$ và gốc tọa độ trùng với vị trí vật mốc. Các giá trị trên các trục tọa độ được xác định theo một tỉ lệ xác định.
+	\item Trong thực tế người ta thường chọn hệ tọa độ trùng với hệ tọa độ địa lí, có gốc là vị trí của vật mốc, trục hoành là đường nối hai hướng địa lí Tây – Đông, trục tung là đường nối hai hướng địa lí Bắc – Nam.
+	\item Để xác định thời điểm, người ta phải chọn một mốc thời gian, dùng đồng hồ đo khoảng thời gian từ thời điểm gốc đến thời điểm cần xác định.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+				%Gán số liệu.
+				\def\xmin{-2};\def\ymin{0};\def\xmax{2};\def\ymax{3};
+				%Gán tọa độ.
+				\coordinate (O) at (0,0);
+				%			\draw[gray!50,xstep = .5, ystep = .5] (\xmin,\ymin) grid (\xmax,\ymax);
+				%Trục Oxy.
+				\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+				\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+				\fill (O) node[below]{$O$} circle(1.5pt);
+				\path 
+				(1,2) coordinate (A)
+				(-1,2) coordinate (B)
+				;
+				\foreach \x/\l in {-1/-1,1/1} \draw[thin] (\x,2pt)--(\x,-2pt) node[below]{$\l$};
+				
+				\foreach \y/\l in {1/1,2/2} \draw[thin] (2pt,\y)--(-2pt,\y) node[above left]{$\l$};
+				
+				%Giới hạn đồ thị.
+				%			\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+				%Vẽ đồ thị.
+				\foreach \x/\g in {A/45,B/135}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+				\draw[dashed,thin] (-1,0)--++(0,2)--++(2,0)--(1,0);
+				
+				\path ($(current bounding box.south)+(0,-.5)$) node {\textit{Tỉ xích $1$ cm ứng với $10$ m}};
+				\path ($(current bounding box.south)+(0,-0.55)$) node {\large Hệ tọa độ};
+			\end{tikzpicture}\hspace*{1cm}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+				
+				\path 
+				(0:0) coordinate (O)
+				+(45:2) coordinate (A)
+				+(0:2) coordinate (B)
+				;
+				\def\r{2}
+				\draw[-{Stealth[length=12pt, width=5pt]}] (O)--++(\r,0) node[right] {Đ};
+				\draw[-{Stealth[length=12pt, width=5pt]}] (O)--++(-\r,0) node[left] {T};
+				\draw[-{Stealth[length=12pt, width=5pt]}] (O)--++(0,\r) node[above] {B};
+				\draw[-{Stealth[length=12pt, width=5pt]}] (O)--++(0,-\r) node[below] {N};
+				\draw[thin] pic[draw, angle radius = 16pt, "$45^\circ$", angle eccentricity = 1.6]{ angle = B--O--A};
+				\draw[thick,orange] (O)--(A);
+				
+				\foreach \x/\g in {O/-45,A/45}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{$\x$};
+				\path ($(current bounding box.south)+(0,-.5)$) node {\textit{Tỉ xích $1$ cm ứng với $10$ m}};
+				\path ($(current bounding box.south)+(0,-.55)$) node {\large Hệ tọa độ địa lý};
+			\end{tikzpicture}\hspace*{1cm}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\tikzset{shaded/.style args={#1:#2:#3 @ #4}{
+						left color=#1, right color=#3, middle color=#2, shading angle=#4
+					}}
+			\tikzset{pics/.cd, clock/.style args={#1:#2:#3}{code={
+			\tikzset{x=0.75ex, y=0.75ex, every path/.style={line cap=round}} 
+			\shade [shaded=black!75:black!50:black!25 @ 225] circle [radius=13];
+			\shade [shaded=black!75:black!50:black!25 @ 45]  circle [radius=12.5];
+			\fill [black!90] circle [radius=12];
+			\foreach \i [evaluate={\j=90-\i*30; \k=mod(\i,3)==0;\m=int(\i*5);}] in {1,...,12}
+			\draw [white, line width=\k ? .4ex : .2ex] (\j:11.5) -- (\j:11-\k) 
+			(\j:10) node [anchor=\j, text=black!20, font=\sffamily] {$\i$}; %{\expandafter\uppercase\expandafter{\romannumeral\i}};% Số La Mã
+			\shade [inner color=white, outer color=black, opacity=0.25] circle [radius=12];
+			\fill [gray!50, rotate=90-#1*30-#2/2-#3/120, 
+			rounded corners=.5ex, drop shadow={fill=black, opacity=0.5}]
+			(-3/2,3/4) -- (-3/2,-3/4) -- (7,0) -- cycle;%Kim giờ
+			\fill  [gray!50, rotate=90-#2*6-#3/60, 
+			rounded corners=0.5ex, drop shadow={fill=black, opacity=0.5}]
+			(-3/2,3/4) -- (-3/2,-3/4) -- (11,0) -- cycle;%Kim phút
+			
+			fill [red!75!black, drop shadow={fill=black, opacity=0.5}, rotate=90-#3*6] (0,-.1ex) rectangle (11,.1ex);%Kim giây
+			\shade [shaded=black!50:black!25:black!10 @ 225] circle [radius=1];%Nút tròn
+			\shade [shaded=black!50:black!25:black!10 @ 45] circle [radius=3/4];%Nút tròn nhỏ
+			\fill [rotate=90,white, opacity=1/16] (0:11) arc (0:180:11) 
+		.. controls ++(-45:10) and ++(135:10) .. cycle;% Hình bát quái
+			}}}
+			
+			\pic at (0,0) {clock={5:50:0}};
+		\end{tikzpicture}
+	\end{center}
+	\item Để xác định vị trí của một vật tại một thời điểm xác định người ta dùng hệ quy chiếu bao gồm:
+	\begin{itemize}
+		\item Hệ tọa độ gắn với vật mốc.
+		\item Gốc thời gian và đồng hồ.
+	\end{itemize}
+	\item Một vật chuyển động được coi là chất điểm nếu kích thước của nó rất nhỏ so với quãng đường đi được hoặc so với (phạm vi) mà ta khảo sát.
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi vật chuyển động trên đường thẳng thì chỉ cần dùng hệ tọa độ có điểm gốc $O$ (ứng với vị trí vật mốc) và trục Ox trùng với quỹ đạo chuyển động của vật. 
+		\end{itemize}
+	\end{luuy}
+	\item Quỹ đạo của vật chuyển động là đường nối những vị trí liên tiếp của vật theo thời gian trong quá trình chuyển động.
+	\item Một số khái niệm liên quan đến thời gian
+	\begin{center}
+		\begin{longtable}{|l|c|c|c|c|}
+			\hline
+			\textbf{GA} & \textbf{SE2} & \textbf{SE4} & \textbf{SE6} & \textbf{SE8} \\
+			\hline
+			% Nội dung của bảng
+			SÀI GÒN    & $21$:$10$ & $19$:$00$ & $16$:$00$ & $6$:$00$  \\ \hline
+			DĨ AN      & $21$:$40$ & $19$:$32$ & $16$:$37$ & $6$:$32$  \\ \hline
+			BIÊN HÒA   & $21$:$54$ & $19$:$47$ & $16$:$52$ & $6$:$47$  \\ \hline
+			LONG KHÁNH &           & $20$:$49$ & $17$:$54$ & $7$:$49$  \\ \hline
+			SUỐI KIẾT  &           &           & $18$:$42$ & $8$:$37$  \\ \hline
+			BÌNH THUẬN & $0$:$30$  & $22$:$35$ & $19$:$45$ & $9$:$40$  \\ \hline
+			SÔNG MAO   &           &           & $20$:$48$ &           \\ \hline
+			THÁP CHÀM  & $2$:$40$  &           & $22$:$05$ & $12$:$11$ \\ \hline
+			NHA TRANG  & $4$:$15$  & $2$:$23$  & $0$:$17$  & $13$:$49$ \\
+			\hline
+		\end{longtable}
+	\end{center}
+	\begin{itemize}
+		\item \textbf{Thời điểm:} là một mốc cụ thể trên trục thời gian, dùng để xác định khi nào một sự kiện xảy ra. \\
+		\textbf{Ví dụ:} Tàu xuất phát từ Ga Sài Gòn lúc $21:10$; $19:00$; $\ldots$
+		\item \textbf{Khoảng thời gian:} là thời gian từ thời điểm này đến thời điểm kia (độ dài của một quá trình diễn ra).\\ 
+		\textbf{Ví dụ:} Tàu xuất phát từ Ga Sài Gòn lúc $21:10$ đến Dĩ An lúc $21:40$. Vậy khoảng thời gian tàu đã đi được là $30$ phút.
+		\item \textbf{Mốc thời gian:} là thời điểm được chọn để bắt đầu đo thời gian chuyển động của một vật ($t=0$). Khi đó thời điểm xét bất kỳ sẽ trùng với khoảng thời gian chuyển động.
+		\item \textbf{Trục thời gian:} là một đường thẳng (tương tự trục số) được dùng để biểu diễn các thời điểm của một sự kiện theo một trật tự nhất định. 
+		\textbf{Ví dụ:} Trong bảng giờ tàu ở trên. Nếu chọn mốc thời gian là lúc $21:10$ ($t_{0}=0$) thì mọi điểm khác trên trục thời gian gọi là thời điểm. Thời điểm tàu đến ga Dĩ An là $t_1=0{,}5$\,h bằng khoảng thời gian tàu chuyển động từ Ga Sài Gòn đến ga Dĩ An $\Delta t_1=(t_1-t_0)=30$ phút.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{-1}     \def\xmax{8}
+				\def\tenx{$t$\,(h)}
+%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[below]{$t_0=0$}--(\xmax,0) node[below]{\tenx};
+				
+				%Vẽ các điểm trên trục Ox
+				\foreach \x/\g/\l in {0/-90/,3/-90/t_1=0{,}5,7/-90/t_7=\dfrac{7}{3}}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (\g:4mm) node {$\l$};
+				\path
+				(0,0) node[above] {SG}
+				(3,0) node[above] {DA}
+				(7,0) node[above] {BT}
+				;
+			\end{tikzpicture}
+		\end{center}
+	\end{itemize}
+\end{itemize}
+
+
+\subsubsection{Độ dịch chuyển (Kí hiệu: $d$)}
+\begin{itemize}
+	\item Độ dịch chuyển là một đại lượng vectơ, có hướng và độ lớn. \item Độ dịch chuyển được biểu diễn dưới dạng một mũi tên chỉ từ vị trí bắt đầu đến vị trí kết thúc (Kí hiệu: $\vec{d}$). 
+	\item Độ lớn của độ dịch chuyển là khoảng cách từ điểm đầu đến điểm cuối.
+	\hinhphai{
+	\textbf{Ví dụ:} Một học sinh bắt đầu di chuyển từ $A$ đến $C$ như Hình vẽ, thì $\overrightarrow{AC}=\vec{d}$ gọi là độ dịch chuyển của bạn học sinh. Độ lớn độ dịch chuyển của bạn học sinh này là $d=5$\,m.
+	}
+	{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		%Hệ trục Oxy và hàm số cần vẽ
+		\def\xmin{-1}     \def\xmax{8}
+		\def\tenx{$t$\,(h)}
+		%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+		\path 
+		(0,0) coordinate (A)
+		+(70:3) coordinate (B)
+		+(40:5) coordinate (C)
+		;
+		\draw[postaction={decorate},
+		decoration={markings, mark=at position 0.5 with {\arrow{>}}}
+		] (A) -- (C) node[midway,below right] {$5$\,m};
+		\draw[postaction={decorate},
+		decoration={markings, mark=at position 0.5 with {\arrow{>}}}
+		] (A) -- (B) node[midway,left] {$4$\,m};
+		\draw[postaction={decorate},
+		decoration={markings, mark=at position 0.5 with {\arrow{>}}}
+		] (B) -- (C)node[midway,above] {$3$\,m};
+		\foreach \x/\g in {A/180,B/90,C/-90}\fill (\x) circle (1.5pt)+(\g:8mm) node{$\x$};
+		\node at (A) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.12.png}};
+		\node at (C) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.06.png}};
+		\node at (B) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.11.png}};
+	\end{tikzpicture}
+	}
+	% \hinhve{4}
+	\begin{luuy}
+		\immini{
+		\begin{itemize}
+			\item Nếu điểm cuối trùng với điểm đầu thì độ dịch chuyển bằng không. \\
+			\textbf{Ví dụ:} Một học sinh di chuyển như Hình vẽ. Độ dịch chuyển của học sinh là $d=0$.
+			% \hinhve{5}
+		\end{itemize}
+		}
+		{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Hệ trục Oxy và hàm số cần vẽ
+			\def\xmin{-1}     \def\xmax{8}
+			\def\tenx{$t$\,(h)}
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path 
+			(0,0) coordinate (A)
+			+(70:3) coordinate (B)
+			+(40:5) coordinate (C)
+			;
+			\draw[postaction={decorate},
+			decoration={markings, mark=at position 0.5 with {\arrow{>}}}
+			] (A) -- (C) node[midway,below right] {$5$\,m};
+			\draw[postaction={decorate},
+			decoration={markings, mark=at position 0.5 with {\arrow{>}}}
+			] (B) -- (A) node[midway,left] {$4$\,m};
+			\draw[postaction={decorate},
+			decoration={markings, mark=at position 0.5 with {\arrow{>}}}
+			] (C) -- (B)node[midway,above] {$3$\,m};
+			\foreach \x/\g in {A/180,B/90,C/-90}\fill (\x) circle (1.5pt)+(\g:8mm) node{$\x$};
+			\node at (A) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.12.png}};
+			\node at (C) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.06.png}};
+			\node at (B) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.11.png}};
+		\end{tikzpicture}
+		}
+		\begin{itemize}
+			\item Cách xác định độ dịch chuyển của vật chuyển động giữa $2$ vị trí bất kỳ trong chuyển động thẳng: $d_{12}=x_2-x_1$:
+			\begin{itemize}
+				\item Nếu $d_{12}>0$: Vật không đổi chiều.
+				\item Nếu $d_{12}<0$: Vật đổi chiều. 
+			\end{itemize} 
+		\end{itemize}
+	\end{luuy}
+\end{itemize}
+
+\subsubsection{Quãng đường (Kí hiệu: $s$)}
+\begin{itemize}
+	\item Quãng đường là độ dài của vật thực hiện được trong suốt quá trình chuyển động. 
+	\item Quãng đường là đại lượng vô hướng, không âm, chỉ được đặc trưng bởi độ lớn.
+	\hinhphai{
+		\textbf{Ví dụ:} Một học sinh bắt đầu di chuyển từ $A$ đến $C$ như Hình vẽ, thì quãng đường mà học sinh đã đi được là $s=AB+AC=7$\,m.
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Hệ trục Oxy và hàm số cần vẽ
+			\def\xmin{-1}     \def\xmax{8}
+			\def\tenx{$t$\,(h)}
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path 
+			(0,0) coordinate (A)
+			+(70:3) coordinate (B)
+			+(40:5) coordinate (C)
+			;
+			\draw[postaction={decorate},
+			decoration={markings, mark=at position 0.5 with {\arrow{>}}}
+			] (A) -- (B) node[midway,left] {$4$\,m};
+			\draw[postaction={decorate},
+			decoration={markings, mark=at position 0.5 with {\arrow{>}}}
+			] (B) -- (C)node[midway,above] {$3$\,m};
+			\foreach \x/\g in {A/180,B/90,C/-90}\fill (\x) circle (1.5pt)+(\g:8mm) node{$\x$};
+			\node at (A) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.12.png}};
+			\node at (C) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.06.png}};
+			\node at (B) {\includegraphics[width=1cm]{image/tsa/2.2.1.1.11.png}};
+		\end{tikzpicture}
+	}
+\end{itemize}
+\subsubsection{Phân biệt giữa độ dịch chuyển và quãng đường}
+\begin{itemize}
+	\item Khi vật chuyển động thẳng \textbf{không đổi chiều} thì độ lớn của độ dịch chuyển và quãng đường đi được \textbf{bằng nhau} ($d=s$).
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Hệ trục Oxy và hàm số cần vẽ
+			\def\xmin{-1}     \def\xmax{8}
+			\def\tenx{$t$\,(h)}
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path 
+			(0,0) coordinate (A)
+			+(0:9) coordinate (B)
+			+(0:5) coordinate (C)
+			(A)--(C) node[midway,above] {$50$\,m}
+			(B)--(C) node[midway,above] {$40$\,m}
+			
+			;
+			\draw[cyan,-stealth] (0,1)--++(9,0) node[midway,above] {$(1)$};
+			\draw[red,-stealth] (0,-1)--++(9,0)--++(0,.25)--++(-4,0) node[midway,below=5mm] {$(2)$};
+			\draw[thick,orange] (A)--(B);
+			
+			\foreach \x/\g in {A/90,B/90,C/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\textbf{Ví dụ:} Một vận động viên trượt tuyết bắt đầu chuyển động từ $A$ ($d_{A}=0$) đến $B$ (đường $(1)$) như Hình vẽ. Độ dịch chuyển và quãng đường của vận động viên đi được là $d=s=50+40=90$\,m.\\
+	\textbf{Ví dụ:} Một vận động viên trượt tuyết bắt đầu chuyển động từ $A$ ($d_{A}=0$) đến $B$ rồi về điểm $C$ (đường $(2)$).
+	\begin{itemize}
+		\item Độ dịch chuyển của vận động viên là $d=50$\,m.
+		\item Quãng đường của vận động viên đi được là $s=90+40=130$\,m.
+	\end{itemize}
+\end{itemize}

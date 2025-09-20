@@ -1,0 +1,546 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHƯƠNG TRÌNH ĐƯỜNG THẲNG}
+	{\chuyende}
+	{1.4.4.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Vectơ chỉ phương của đường thẳng}
+		\immini{
+			\begin{itemize}
+				\item Vectơ $\overrightarrow{u}$ khác $\overrightarrow{0}$ có giá song song hoặc trùng với đường thẳng $d$ được gọi là vectơ chỉ phương của $d$.
+			\end{itemize}
+			\begin{nx}
+				\begin{itemize}
+					\item Một đường thẳng hoàn toàn xác định khi biết một vectơ chỉ phương và một điểm của nó.
+				\end{itemize}
+			\end{nx}
+			}{\begin{tikzpicture}[xscale=0.8,yscale=0.8]
+				\path
+				(0,0) coordinate (A)
+				(3,1) coordinate (B)
+				(-0.5,-2) coordinate (C)
+				(4,-0.5) coordinate (O)
+				;
+				\draw[mauchuong,->,thick] (A)--(B)
+				;
+				\draw (C)--(O) node[above] {$d$}
+				;
+				\node [mauchuong, above] at ($(A)!.5!(B)$) {$\overrightarrow{u}$}
+				;
+				\draw[fill=black] ($(C)!.2!(O)$) circle (.05) +(-45:.3)
+				;
+				\node [below right] at ($(C)!.2!(O)$) {$M$}
+				;
+		\end{tikzpicture}}
+		\begin{itemize}
+			\item Nếu $\overrightarrow{u}$ là vectơ chỉ phương của đường thẳng $d$ thì $k\overrightarrow{u}$ (với $k\ne 0$) cũng là vectơ chỉ phương của $d$. Như vậy, một đường thẳng có vô số các véctơ chỉ phương.
+		\end{itemize}
+	
+	\subsubsection{Phương trình tham số của đường thẳng}
+	\begin{itemize}
+		\item Trong không gian $Oxyz$, phương trình tham số của đường thẳng $d$ đi qua điểm $M \left( x_0;y_0;z_0\right)$ và nhận $\overrightarrow{u}=\left( a; b; c\right)$ làm vectơ chỉ phương có dạng
+		\begin{center}
+			\fbox{$\heva{&x=x_0+at\\
+				&y=y_0+bt\\
+				&z=z_0+ct
+			}$ với $t \in \mathbb{R}$ ($t$ được gọi là tham số).}
+		\end{center}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong phương trình tham số của đường thẳng $d\colon\heva{&x=x_0+at\\
+				&y=y_0+bt\\
+				&z=z_0+ct
+			}$, mỗi giá trị của tham số $t$ xác định duy nhất một điểm $M$ trên $d$ và ngược lại.
+			\item Thông thường khi cho phương trình tham số $d\colon\heva{&x=x_0+at\\
+				&y=y_0+bt\\
+				&z=z_0+ct
+			}$, ta có thể xác định ngay điểm đi qua $M(x_0;y_0;z_0)$ và một véctơ chỉ phương $\overrightarrow{u}=\left(a;b;c\right)$.
+			\item Để cho gọn, trong phương trình tham số của đường thẳng, ta không viết $t \in \mathbb{R}$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Phương trình chính tắc của đường thẳng}
+	\begin{itemize}
+		\item Trong không gian $Oxyz$, cho đường thẳng $d$ đi qua $M \left( x_0; y_0; z_0\right)$ và có vectơ chỉ phương $\overrightarrow{u} = \left( a; b; c\right)$. Nếu $a$, $b$, $c$ đều khác $0$ thì hệ phương trình
+		\begin{center}
+			\fbox{$\dfrac{x-x_0}{a}=\dfrac{y-y_0}{b}=\dfrac{z-z_0}{c}.$}
+		\end{center} gọi là phương trình chính tắc của đường thẳng $d$.
+	\end{itemize}
+		
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong không gian $Oxyz$, đường thẳng $d$ đi qua hai điểm phân biệt $A \left( x_A; y_A; z_A\right), B \left( x_B; y_B; z_B\right)$ có vectơ chỉ phương là $\overrightarrow{AB}= \left( x_B -x_A; y_B - y_A; z_B - z_A\right)$ và có phương trình tham số
+			\begin{center}
+				\fbox{$\heva{&x=x_A+(x_B-x_A)t\\
+				&y=y_A+(y_B-y_A)t\\
+				&z=z_A+(z_B-z_A)t.
+			}$}
+			\end{center}
+			\item Nếu $x_A \neq x_B$, $y_A \neq y_B$, $z_A \neq z_B$ thì $d$ có phương trình chính tắc:
+			\begin{center}
+				\fbox{$\dfrac{x-x_A}{x_B-x_A}=\dfrac{y-y_A}{y_B-y_A}=\dfrac{z-z_A}{z_B-z_A}.$}
+			\end{center}
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Hai đường thẳng vuông góc}
+	\begin{itemize}
+		\item Trong không gian $Oxyz$, cho hai đường thẳng $d_1$, $d_2$ tương ứng có vectơ chỉ phương $\vec{u_1}=(a_1;b_1;c_1)$, $\vec{u_2}=(a_2;b_2;c_2)$. Khi đó
+		\begin{center}
+			\fbox{$d_1\perp d_2\Leftrightarrow\vec{u_1} \cdot\vec{u_2}=0 \Leftrightarrow a_1\cdot a_2+b_1\cdot b_2+c_1\cdot c_2=0.$}
+		\end{center}
+	\end{itemize}
+	\subsubsection{Vị trí tương đối giữa hai đường thẳng}
+	\begin{itemize}
+		\item Gọi $\overrightarrow{u_1}=\left( a_1;b_1;c_1\right)$ và $\overrightarrow{u_2}=\left( a_2;b_2;c_2\right)$ lần lượt là vectơ chỉ phương của hai đường thẳng $d_1$ và $d_2$. 
+		\item Gọi $M_1$ và $M_2$ lần lượt là hai điểm thuộc $d_1$ và $d_2$. Khi đó
+		\begin{listEX}[1]
+			\item \fbox{$d_1\parallel  d_2\Leftrightarrow\heva{&\vec{u_1}=k\vec{u_2},k\in\mathbb{R} \text{~\color{black}hay~} \vec{u_1}\text{ \color{black}cùng phương với }\vec{u_2}\\
+				&M_1\notin d_2.
+			}$}
+			\item \fbox{$d_1\equiv d_2\Leftrightarrow\heva{&\vec{u_1}=k\vec{u_2},k\in\mathbb{R} \text{~\color{black}hay~} \vec{u_1}\text{ \color{black}cùng phương với }\vec{u_2}\\&
+				M_1\in d_2.
+			}$}
+			\begin{center}
+				\begin{tikzpicture}[xscale=0.7,yscale=0.7]
+					\path
+					(0,0) coordinate (A)
+					(6,0) coordinate (B)
+					(0,-1) coordinate (C)
+					(6,-1) coordinate (D)
+					($(A)!.1!(B)$) coordinate (M_1)
+					($(C)!.2!(D)$) coordinate (M_2)
+					($(A)!.4!(B)$) coordinate (N)
+					($(A)!.6!(B)$) coordinate (K)
+					($(C)!.3!(D)$) coordinate (P)
+					($(C)!.6!(D)$) coordinate (Q)
+					;
+					\draw (A)--(B) (C)--(D) 
+					;
+					\draw[->,thick,color=mauchuong] (N)--(K)
+					;
+					\draw[->,thick,color=mauchuong] (P)--(Q) 
+					;
+					\node [above] at ($(A)!.5!(B)$) {$\overrightarrow{u_1}$}
+					;
+					\node [below] at ($(C)!.45!(D)$) {$\overrightarrow{u_2}$}
+					;
+					\node [above] at (B) {$d_1$}
+					;
+					\node [below] at (D) {$d_2$}
+					;
+					\node [above] at (M_1) {$M_1$}
+					;
+					\node [below] at (M_2) {$M_2$}
+					;
+					\foreach \x/\g in {N/90, P/0, M_1/90,M_2/-90} \draw[fill=black] (\x) circle (.05) +(\g:.3) node {}
+					;
+				\end{tikzpicture}\hspace*{2cm}
+				\begin{tikzpicture}[xscale=0.7,yscale=0.7]
+					\path
+					(0,0) coordinate (A)
+					(6,0) coordinate (B)
+					(0,-1) coordinate (C)
+					(6,-1) coordinate (D)
+					($(A)!.1!(B)$) coordinate (M_1)
+					($(A)!.2!(B)$) coordinate (M_2)
+					($(A)!.4!(B)$) coordinate (N)
+					($(A)!.6!(B)$) coordinate (K)
+					($(A)!.7!(B)$) coordinate (P)
+					($(A)!.9!(B)$) coordinate (Q)
+					;
+					\draw (A)--(B)
+					;
+					\draw[->,thick,color=mauchuong] (N)--(K)
+					;
+					\draw[->,thick,color=mauchuong] (P)--(Q) 
+					;
+					\node [above] at ($(A)!.5!(B)$) {$\overrightarrow{u_1}$}
+					;
+					\node [above] at ($(A)!.8!(B)$) {$\overrightarrow{u_2}$}
+					;
+					\node [below] at (B) {$d_1\equiv d_2$}
+					;
+					\node [above] at (M_1) {$M_1$}
+					;
+					\node [below] at (M_2) {$M_2$}
+					;
+					\foreach \x/\g in {N/90, P/0, M_1/90,M_2/-90} \draw[fill=black] (\x) circle (.05) +(\g:.3) node {}
+					;
+				\end{tikzpicture}
+			\end{center}
+			\item \fbox{$d_1$ và $d_2$ cắt nhau $\Leftrightarrow\heva{&{\left[\vec{u_1},\vec{u_2}\right]\ne\vec{0}}\\&\vec{M_1M_2}\perp\left[\vec{u_1},\vec{u_2}\right]}\Leftrightarrow\heva{&{\left[\vec{u_1},\vec{u_2}\right]\ne\vec{0}}\\&\vec{M_1M_2}\cdot\left[\vec{u_1},\vec{u_2}\right]=0.}$}
+			\item \fbox{$d_1$ và $d_2$ chéo nhau $\Leftrightarrow\vec{M_1M_2}\cdot\left[\vec{u_1},\vec{u_2}\right]\ne 0.$}
+		\end{listEX}
+	\end{itemize}
+	
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu hai đường thẳng $d_1$ và $d_2$ có phương trình tham số lần lượt là:
+			\immini{$$d_1\colon\left\{\begin{array}{l}
+					x=x_1+at_1\\
+					y=y_1+b_1t_1\\
+					z=z_1+c_1t_1
+				\end{array}\right. \text{ \color{black}và } d_2:\left\{\begin{array}{l}
+					x={x_2}+{b}t_2\\
+					y={y_2}+{b_2}t_2\\
+					z={z_2}+{c_2}t_2
+				\end{array}\right.$$ 
+				Gọi $\overrightarrow{u_1}=\left( a;b_1;c_1\right)$ và $\overrightarrow{u_2}=\left({b};{b_2};{c_2}\right)$.\\
+				Xét hệ phương trình ẩn $t$ và $t'$:$\left\{ \begin{array}{l}
+					x_1+at_1={x_2}+{b}t_2\\
+					y_1+bt_1={y_2}+{b_2}t_2\\
+					z_1+ct_1={z_2}+{c_2}t_2
+				\end{array}\right.$
+			}{\begin{tikzpicture}[xscale=0.7,yscale=0.7]
+					\path
+					(0,0) coordinate (A)
+					(6,2) coordinate (B)
+					(0.5,-1) coordinate (C)
+					(6.5,-3) coordinate (D)
+					($(A)!.3!(B)$) coordinate (M)
+					($(A)!.7!(B)$) coordinate (N)
+					($(C)!.3!(D)$) coordinate (P)
+					($(C)!.7!(D)$) coordinate (Q)
+					;
+					\draw (A)--(B) (C)--(D) 
+					;
+					\draw[->,thick,color=mauchuong] (M)--(N)
+					;
+					\draw[->,thick,color=mauchuong] (P)--(Q) 
+					;
+					\node [above] at ($(A)!.5!(B)$) {$\overrightarrow{u_1}$}
+					;
+					\node [below] at ($(C)!.5!(D)$) {$\overrightarrow{a'}$}
+					;
+					\node [above] at (B) {$d_1$}
+					;
+					\node [below] at (D) {$d_2$}
+					;
+					\foreach \x/\g in {M/90, P/0} \draw[fill=black] (\x) circle (.05) +(\g:.3) node {}
+					;
+					%			\draw (3,-4.5) node{\textit{Hình 7}}
+					%			;
+			\end{tikzpicture}}
+			\begin{itemize}
+				\item $d_1$ trùng với $d_2$ $\Leftrightarrow$ hệ trên có vô số nghiệm.
+				\item $d_1$ song song với $d_2$ $\Leftrightarrow$ hệ trên vô nghiệm và $\vec{u_1}$ cùng phương với $\vec{u_2}$.
+				\item $d_1$ và $d_2$ cắt nhau $\Leftrightarrow$ hệ trên có đúng $1$ nghiệm.
+				\item $d_1$ và $d_2$ chéo nhau $\Leftrightarrow$ $\overrightarrow{u_1}$, $\overrightarrow{u_2}$ không cùng phương và hệ trên vô nghiệm.
+			\end{itemize}
+			\item Để xét vị trí tương đối của $d_1$ và $d_1$, trước hết ta kiểm tra tính cùng phương của hai vectơ chỉ phương của $d_1$ và $d_2$.
+			\begin{itemize}
+				\item Nếu $\overrightarrow{u_1}$ và $\overrightarrow{u_2}$ cùng phương thì $d_1$ và $d_2$ hoặc song song hoặc trùng nhau.
+				\item Nếu $\overrightarrow{u_1}$ và $\overrightarrow{u_2}$ không cùng phương thì $d_1$ và $d_2$ hoặc cắt nhau hoặc chéo nhau.
+			\end{itemize}
+			\item Nếu ba vectơ $\overrightarrow{u_1}$, $ \overrightarrow{u_2}$, $\overrightarrow{M_1M_2}$ cùng phương trình $d_1 \equiv d_2$.
+			\item Nếu hai vectơ $\overrightarrow{u_1}$,  $\overrightarrow{u_2}$ cùng phương và hai vectơ $\overrightarrow{u_1}$, $\overrightarrow{M_1M_2}$ không cùng phương thì $d_1 \parallel d_2$.
+			
+		\end{itemize}
+		
+	\end{luuy}
+\subsubsection{Vị trí tương đối giữa đường thẳng và mặt phẳng}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\path 
+		(0:0) coordinate (D)
+		+(0:5) coordinate (C)
+		+(45:3) coordinate (A)
+		($(A)+(C)-(D)$) coordinate (B)
+		($(A)!.5!(C)$) coordinate (O)
+		(O)+(90:3) coordinate (1) node[right] {$d$}
+		(intersection of O--1 and C--D) coordinate (2)
+		(2)+(-90:1) coordinate (3)
+		(O)+(0:1) coordinate (4)
+		(O)+(0:2) coordinate (5)
+		(4)+(90:1) coordinate (6)
+		
+		;
+		\draw 
+		(A)--(B)--(C)--(D)--cycle
+		pic[draw, thin, angle radius = 20pt, "$P$", angle eccentricity = 0.6]{ angle = C--D--A}
+		(1)--(O)
+		(3)--(2)
+		\foreach \x/\y/\z in {4/O/1,5/4/6}{
+			pic[draw, thin, angle radius = 6pt]{right angle = \x--\y--\z}
+		}
+		;
+		\draw[thick,color=mauchuong,-stealth] (O)--++(90:1.5) node[right] {$\vec{u}$};
+		\draw[thick,color=mauchuong,-stealth] (4)--++(90:2) node[right] {$\vec{n}$};
+		\draw[dashed] (O)--(2);
+		\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+		\fill (\x) circle (0pt)
+		+(\g:3mm) node{};
+	\end{tikzpicture}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\path 
+		(0:0) coordinate (D)
+		+(0:5) coordinate (C)
+		+(45:3) coordinate (A)
+		($(A)+(C)-(D)$) coordinate (B)
+		($(A)!.5!(C)$) coordinate (O)
+		(A)+(90:1) coordinate (1) 
+		(B)+(90:1) coordinate (2) node[above] {$d$}
+		(1)+(0:1) coordinate (3)
+		(O)+(0:1) coordinate (4)
+		(O)+(0:2) coordinate (5)
+		(4)+(90:1) coordinate (6)
+		
+		;
+		\draw 
+		(A)--(B)--(C)--(D)--cycle
+		pic[draw, thin, angle radius = 20pt, "$P$", angle eccentricity = 0.6]{ angle = C--D--A}
+		(1)--(2)
+		
+		\foreach \x/\y/\z in {5/4/6}{
+			pic[draw, thin, angle radius = 6pt]{right angle = \x--\y--\z}
+		}
+		;
+		\draw[thick,color=mauchuong,-stealth] (3)--++(0:1.5) node[above] {$\vec{u}$};
+		\draw[thick,color=mauchuong,-stealth] (4)--++(90:1.5) node[right] {$\vec{n}$};
+		
+		\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+		\fill (\x) circle (0pt)
+		+(\g:3mm) node{};
+	\end{tikzpicture}
+	
+\end{center}
+
+\begin{itemize}
+	\item Cho đường thẳng $d$ đi qua điểm $M$ và có véc tơ chỉ phương $\vec{u}$ và mặt phẳng $(P)$ có véc tơ pháp tuyến $\vec{n}$.
+	\begin{listEX}[1]
+		\item \fbox{$d \subset (P) \Leftrightarrow \heva{&\vec{u}\cdot \vec{n}=0\\& M \in (P).}$}
+		\item \fbox{$d \parallel (P) \Leftrightarrow \heva{&\vec{u}\cdot \vec{n}=0\\& M \notin (P).}$}
+		\item \fbox{$d\cap (P) \Leftrightarrow \vec{u}\cdot \vec{n}\neq 0.$}
+	\end{listEX}
+	\item Cho đường thẳng $d:\heva{&x=x_0+at\\&y=y_0+bt\\&z=z_0+ct}$ và mặt phẳng 
+	$(\alpha): Ax+By+Cz+D=0$. \\
+	Xét hệ phương trình $$\heva{&x=x_0+at\\&y=y_0+bt\\&z=z_0+ct\\&A x+B y+C z+D=0.}~(*)$$
+	Giải hệ phương trình $(*)$ bằng phương pháp thế ta có
+	\begin{itemize}
+		\item Nếu $(*)$ có nghiệm duy nhất $\Leftrightarrow d$ cắt $(\alpha)$.
+		\item Nếu $(*)$ có vô nghiệm $\Leftrightarrow d\parallel (\alpha)$.
+		\item Nếu $(*)$ vô số nghiệm $\Leftrightarrow d\subset(\alpha)$.
+	\end{itemize}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item $d\perp (P) \Leftrightarrow \vec{u} \parallel \vec{n} \Leftrightarrow \vec{u}=k\vec{n}\,(k\neq 0).$
+	\end{itemize}
+\end{luuy}
+
+\subsubsection{Góc giữa hai đường thẳng}
+		\immini{
+			\begin{itemize}
+				\item Góc giữa hai đường thẳng $d_1$ và $d_2$ có vectơ chỉ phương lần lượt là $\overrightarrow{u_1}=\left (a_1;b_1;c_1 \right )$ và $\overrightarrow{u_2}=\left (a_2;b_2;c_2 \right )$ được tính bởi công thức
+				\begin{center}
+					\fbox{$\begin{aligned}
+					\cos (d_1,d_2)&=\left |\cos\left (\overrightarrow{u_1},\overrightarrow{u_2} \right ) \right |=\dfrac{\left |\overrightarrow{u_1}\cdot\overrightarrow{u_2} \right |}{\left |\overrightarrow{u_1} \right|\cdot\left |\overrightarrow{u_2} \right|}\\
+					&=\dfrac{\left |a_1\cdot a_2+b_1\cdot b_2+c_1\cdot c_2 \right |}{\sqrt{{a_1}^2+{b_1}^2+{c_1}^2}\cdot\sqrt{{a_2}^2+{b_2}^2+{c_2}^2}}.
+				\end{aligned}$}
+				\end{center}
+			\end{itemize}
+	}{
+			\begin{tikzpicture}[line cap=round,line join=round,scale=0.6,>=stealth,font=\footnotesize ]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (4,3);
+				\coordinate (A') at ($(A)+(-2,1.5)$);
+				\coordinate (B') at ($(B)+(-2,1.5)$);
+				\coordinate (C) at (1,2);
+				\coordinate (D) at (5,1.3);
+				\coordinate (C') at ($(C)+(-1.5,-2.5)$);
+				\coordinate (D') at ($(D)+(-1.5,-2.5)$);
+				\coordinate (M) at (intersection of A--B and C--D);
+				\coordinate (F) at ($(M)!0.5!(B)$);%trung điểm
+				\coordinate (E) at ($(F)!2!(M)$);%trung điểm
+				\coordinate (G) at ($(M)!0.6!(D)$);%trung điểm
+				\draw (A')--(B')node[above]{$d_1$} (C')--(D')node[below]{$d_2$} (A)--(B) (C)--(D);
+				\foreach \x/\g in {M/90}
+				\fill[black](\x) circle (1pt)
+				($(\x)+(\g:4mm)$) node{$\x$};
+				\draw[->,color=mauchuong](M)--(E)node[above left]{$-\overrightarrow{u_1}$};
+				\draw[->,color=mauchuong](M)--(F)node[above]{$\overrightarrow{u_1}$};
+				\draw[->,color=mauchuong](M)--(G)node[below]{$\overrightarrow{u_2}$};
+			\end{tikzpicture}
+		}
+\subsubsection{Góc giữa đường thẳng và mặt phẳng}
+		\immini{
+			Góc giữa đường thẳng $d$ có vectơ chỉ phương $\overrightarrow{u}=\left (a;b;c \right )$ và mặt phẳng $(P)$ có vectơ pháp tuyến $\overrightarrow{n}=\left (A;B;C \right )$ được tính bởi công thức
+			\begin{center}
+				\fbox{$\begin{aligned}\sin (d,(P))&=\left |\cos\left (\overrightarrow{u},\overrightarrow{n} \right ) \right |=\dfrac{\left |\overrightarrow{u}\cdot\overrightarrow{n} \right |}{\left |\overrightarrow{u} \right |\cdot\left |\overrightarrow{n} \right |}\\&=\dfrac{\left |a\cdot A+b\cdot B+c\cdot C \right |}{\sqrt{{a}^2+{b}^2+{c}^2}\cdot\sqrt{{A}^2+{B}^2+{C}^2}}.
+			\end{aligned}
+			$}
+				\end{center}}{\begin{tikzpicture}[line cap=round,line join=round,scale=0.6,>=stealth,font=\footnotesize ]
+				\coordinate (A) at (0,0);
+				\coordinate (P) at (-2,-2);
+				\coordinate (B) at (4.5,0);
+				\coordinate (C) at (2.5,-2);
+				\coordinate (K) at ($(A)!0.5!(P)$);%trung điểm
+				\coordinate (H) at ($(B)!0.5!(C)$);%trung điểm
+				\coordinate (N) at ($(H)!0.5!(K)$);%trung điểm
+				\coordinate (D) at ($(N)+(0,3.4)$);
+				\coordinate (d) at ($(B)+(0,1.5)$);
+				\coordinate (a) at ($(N)!0.5!(d)$);%trung điểm
+				\coordinate (n) at ($(N)!0.6!(D)$);%trung điểm
+				\coordinate (E) at (intersection of N--d and P--C);
+				\draw (A)--(B)--(C)--(P)--(A)(d)node[above]{$d$}--(N)--(D)node[left]{$\Delta$} (H)--(K);
+				\draw[dashed](N)--(E);
+				\draw[->,color=mauchuong,thick](N)--(a)node[above]{$\overrightarrow{u}$};
+				\draw[->,color=mauchuong,thick](N)--(n)node[left]{$\overrightarrow{n}$};
+				\foreach \x/\g in {N/-90}
+				\fill[black](\x) circle (1pt)
+				($(\x)+(\g:4mm)$) node{$\x$};
+				\draw ($(P)+(0.5,-.1)$)node[above right]{$P$};
+				\draw (H)node[above]{$d'$};
+				\draw ($(N)+(.3,.5)$)node[above]{$\beta$};
+				\draw ($(N)+(1,0)$)node[above]{$\alpha$};
+				\begin{scope} %Vẽ kí hiệu góc
+					\clip (A)--(P)--(C);
+					\draw[] (P) circle (7mm);
+				\end{scope}
+				\begin{scope} %Vẽ kí hiệu góc
+					\clip (D)--(N)--(d);
+					\draw[color=mauchuong] (N) circle (4mm);
+					\draw[color=mauchuong] (N) circle (5mm);
+				\end{scope}
+				\begin{scope} %Vẽ kí hiệu góc
+					\clip (d)--(N)--(H);
+					\draw[] (N) circle (6mm);
+				\end{scope}
+		\end{tikzpicture}}
+	\subsubsection{Góc giữa hai mặt phẳng}
+		\immini{
+			\begin{itemize}
+				\item Cho hai mặt phẳng $(P_1)$ và $(P_2)$ có vectơ pháp tuyến lần lượt là $\overrightarrow{n_1}=\left (A_1;B_1;C_1 \right )$, $\overrightarrow{n_2}=\left (A_2;B_2;C_2 \right )$.
+				\item Gọi $d_1$ và $d_2$ là hai đường thẳng lần lượt vuông góc với $(P_1)$ và $(P_2)$. Góc giữa hai mặt phẳng $(P_1)$ và $(P_2)$ là góc giữa hai đường thẳng $d_1$ và $d_2$.
+			\end{itemize}
+			}{
+			\begin{tikzpicture}[line cap=round,line join=round,scale=.8,>=stealth,font=\footnotesize ]
+				\coordinate (A) at (-1,0);
+				\coordinate (P) at (-3,-2);
+				\coordinate (B) at (4.5,0);
+				\coordinate (C) at (2.5,-2);
+				\coordinate (M) at ($(P)!0.7!(C)$);%trung điểm
+				\coordinate (N) at ($(B)!0.35!(A)$);%trung điểm
+				\coordinate (P') at ($(M)+(-2,3.4)$);
+				\coordinate (E) at ($(N)+(-2,3.4)$);
+				\coordinate (H) at ($(B)!0.5!(C)$);%trung điểm
+				\coordinate (H1) at ($(M)!0.5!(N)$);%trung điểm
+				\coordinate (H2) at (intersection of H--H1 and M--P');
+				\coordinate (H3) at ($(H1)!2!(H2)$);%trung điểm
+				\coordinate (I) at ($(H)!0.3!(H1)$);%trung điểm
+				\coordinate (n) at ($(I)+(0,3.5)$);
+				\coordinate (d) at ($(I)+(0,4.5)$);
+				\coordinate (E1) at ($(H1)+(-2,3.4)$);
+				\coordinate (E2) at ($(H1)!0.3!(E1)$);%trung điểm
+				\coordinate (E3) at ($(E2)!1!90:(H1)$);%Phép quay
+				\coordinate (n') at ($(E2)!2.5!(E3)$);%trung điểm
+				\coordinate (d') at ($(E2)!3.5!(E3)$);%trung điểm
+				\coordinate (A1) at (intersection of A--B and M--P');
+				\draw (A)--(A1)(N)--(B)--(C)--(P)--(A)(M)--(P')--(E)--(N)--(M)(H)--(H1)(H2)--(H3)(E2)--(d')node[below right]{$d_2$}(I)--(d)node[above right]{$d_1$}(E1)--(H1);
+				\draw[dashed](H1)--(H2)(A1)--(N);
+				\draw[->,color=mauchuong,thick](I)--(n)node[above left]{$\overrightarrow{n_1}$};
+				\draw[->,color=mauchuong,thick](E2)--(n')node[below right]{$\overrightarrow{n_2}$};
+				\begin{scope} %Vẽ kí hiệu góc
+					\clip (E1)--(H1)--(H2);
+					\draw[] (H1) circle (4mm);
+				\end{scope}
+				\def\khvuong(#1,#2,#3){
+					\path
+					($(#2)!2mm!(#1)$) coordinate (#2#1)
+					($(#2)!2mm!(#3)$) coordinate (#2#3)
+					;
+					\draw (#2#1)
+					--($(#2#1)+(#2#3)-(#2)$)--(#2#3);
+				}
+				\khvuong(E1,E2,n');
+				\khvuong(d,I,H);
+				\draw (P')node[right]{$P_2$};
+				\draw ($(P)+(.8,0)$)node[above]{$P_1$};
+				\begin{scope} %Vẽ kí hiệu góc
+					\clip (E)--(P')--(M);
+					\draw[] (P') circle (8mm);
+				\end{scope}
+				\begin{scope} %Vẽ kí hiệu góc
+					\clip (A)--(P)--(M);
+					\draw[] (P) circle (12mm);
+				\end{scope}
+			\end{tikzpicture}
+		}
+		\begin{itemize}
+			\item Góc giữa hai mặt phẳng $(P_1)$ và $(P_2)$ có vectơ pháp tuyến lần lượt là $\overrightarrow{n_1}=\left (A_1;B_1;C_1 \right )$ và $\overrightarrow{n_2}=\left (A_2;B_2;C_2 \right )$ được tính bởi công thức
+			\begin{center}
+				\fbox{$\cos ((P_1),(P_2))=\left |\cos\left (\overrightarrow{n_1},\overrightarrow{n_2} \right ) \right |=\dfrac{\left |\overrightarrow{n_1}\cdot\overrightarrow{n_2} \right |}{\left |\overrightarrow{n} \right |\cdot\left |\overrightarrow{n}' \right |}=\dfrac{\left |A_1\cdot A_2+B_1\cdot B_2+C_1\cdot C_2 \right |}{\sqrt{{A_1}^2+{B_1}^2+{C_1}^2}\cdot\sqrt{{A_2}^2+{B_2}^2+{C_2}^2}}.$}
+			\end{center}
+		\end{itemize}
+		
+\subsubsection{Khoảng cách}
+\begin{listEX}[1]
+	\item Khoảng cách từ một điểm đến đường thẳng
+	\begin{itemize}
+		\item Khoảng cách từ một điểm $M$ đến một đường thẳng $d$ qua điểm $M_0$ có vectơ chỉ phương $\vec{u}$.
+		\begin{center}
+			\fbox{$\mathrm{d}(M,d)=\dfrac{\left|\left[\vec{MM_0},\vec{u}\right]\right|}{\left|\vec{u}\right|}.$}
+		\end{center}
+	\end{itemize}
+	\item Khoảng cách giữa hai đường thẳng
+	\begin{itemize}
+		\item \emph{Khoảng cách giữa hai đường thẳng song song} là khoảng cách từ một điểm thuộc đường thẳng này đến đường thẳng kia.
+		\item \emph{Khoảng cách giữa hai đường thẳng chéo nhau}$\colon$ Cho $d_1$ và $d_2$ là hai đường thẳng chéo nhau có hai véctơ chỉ phương lần lượt là $\vec{u_1}$; $\vec{u_2}$ và lần lượt đi qua hai điểm $M_1$; $M_2$. Khi đó
+		\begin{center}
+			\fbox{$\mathrm{d}\left(d_1,d_2\right)=\dfrac{\left|\left[\vec{u_1},\vec{u_2}\right]\cdot\vec{M_1M_2}\right|}{\left|\left[\vec{u_1},\vec{u_2}\right]\right|}.$}
+		\end{center}
+	\end{itemize}
+\end{listEX}
+\subsubsection{Một số công thức tính nhanh quan trọng}
+\begin{listEX}[1]
+	\item Véctơ chỉ phương của đường phân giác của hai đường thẳng cắt nhau $(d_1)$ và $(d_2)$ có hai véctơ chỉ phương lần lượt là $\vec{u_1}\left(a_1;b_1;c_1\right)$ và $\vec{u_2}\left(a_2;b_2;c_2\right)$.
+	\begin{center}
+		\fbox{$\vec{u}=\dfrac{1}{|u_1|}\cdot\vec{u_1}\pm\dfrac{1}{|u_2|}\cdot\vec{u_2}=\dfrac{1}{\sqrt{a_1^2+b_1^2+c_1^2}}(a_1;b_1;c_1)\pm\dfrac{1}{\sqrt{a_2^2+b_2^2+c_2^2}}(a_2;b_2;c_2).$}
+	\end{center}
+	\begin{itemize}
+		\item $\vec{u_1}\cdot \vec{u_2} > 0 \Rightarrow \vec{u}=\dfrac{1}{|u_1|}\cdot\vec{u_1}+\dfrac{1}{|u_2|}\cdot\vec{u_2}$ là véctơ chỉ phương của đường phân giác góc nhọn.
+		\item $\vec{u_1}\cdot \vec{u_2} < 0 \Rightarrow \vec{u}=\dfrac{1}{|u_1|}\cdot\vec{u_1}-\dfrac{1}{|u_2|}\cdot\vec{u_2}$ là véctơ chỉ phương của đường phân giác góc nhọn.
+		\begin{luuy}
+			\begin{itemize}
+				\item \emph{Dương $(>0)$ Dương $(+)$ Nhọn}
+				\item \emph{Âm $(<0)$ Âm $(-)$ Nhọn}
+			\end{itemize}
+		\end{luuy}
+	\end{itemize}
+	\item Phương trình đường cao $AH$ của tam giác $ABC$
+	\begin{center}
+		\fbox{$AH\colon \heva{&A\in AH\\&\vec{u_d}=\left[\vec{BC},\left[\vec{BC},\vec{BA}\right]\right].}$}
+	\end{center}
+	\item Phương trình đường trung trực đi qua điểm $M$ là trung điểm cạnh $BC$ của tam giác $ABC$
+	\begin{center}
+		\fbox{$d\colon \heva{&M\in BC\\&\vec{u_d}=\left[\vec{BC},\left[\vec{BC},\vec{BA}\right]\right].}$}
+	\end{center}
+	\item Đường thẳng $\Delta$ nằm trong mặt phẳng $(P)$ song song với đường thẳng $d$ ($d\parallel (P)$) và cách $d$ một khoảng nhỏ nhất
+	\begin{center}
+		\fbox{$\heva{&A\in d\\&A'\in (P)\\&AA'\perp (P)}\Rightarrow \Delta\colon \heva{&A'\in \Delta\\&\vec{u_\Delta}=\vec{u_d}.}$}
+	\end{center}
+	\item Đường thẳng $d$ thuộc mặt phẳng $(P)$ đi qua một điểm $A$ nằm trong mặt phẳng $(P)$ và cách điểm $M\notin (P)$ một khoảng lớn nhất.
+	\begin{center}
+		\fbox{$d\colon \heva{&A\in d\\&\vec{u_d}=\left[\vec{n_P},\vec{AM}\right].}$}
+	\end{center}
+	\item Đường thẳng $\Delta$ nằm trong mặt phẳng $(P)$ và cách một đường thẳng $d$ ($d$ cắt $(P)$) một khoảng lớn nhất
+	\begin{center}
+		\fbox{$M\in d \Rightarrow \Delta\colon \heva{&A\in \Delta\\&\vec{u_\Delta}=\left[\vec{n_P},\left[\vec{u_d},\left[\vec{u_d},\vec{AM}\right] \right] \right].}$}
+	\end{center}
+	\item Đường thẳng $d$ thuộc mặt phẳng $(P)$ đi qua một điểm $A$ nằm trong mặt phẳng $(P)$ và cách điểm $M\notin (P)$ một khoảng nhỏ nhất.
+	\begin{center}
+		\fbox{$\heva{&H\in d\\&MH\perp (P)}\Rightarrow d\colon \heva{&A\in d\\&\hoac{&\vec{u_d}=\vec{AH}\\&\vec{u_d}=\left[\vec{n_P},\left[\vec{n_P},\vec{AM}\right]\right].}}$}
+	\end{center}
+	\item Đường thẳng $\Delta$ thuộc mặt phẳng $(P)$ đi qua một điểm $A$ nằm trong mặt phẳng $(P)$ và tạo với $d$ ($d$ cắt $(P)$) một góc nhỏ nhất.
+	\begin{center}
+		\fbox{$\Delta\colon \heva{&A\in \Delta\\&\vec{u_\Delta}=\left[\vec{n_P},\left[\vec{n_P},\vec{u_d}\right] \right].}$}
+	\end{center}
+\end{listEX}
+\end{tomtat}

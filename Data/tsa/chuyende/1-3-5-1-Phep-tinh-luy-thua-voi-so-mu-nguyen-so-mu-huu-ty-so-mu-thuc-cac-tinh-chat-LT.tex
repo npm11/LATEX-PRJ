@@ -1,0 +1,122 @@
+
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP TÍNH LŨY THỪA VỚI SỐ MŨ NGUYÊN, SỐ MŨ HỮU TỶ, SỐ MŨ THỰC - CÁC TÍNH CHẤT}
+	{\chuyende}
+	{1.3.5.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Lũy thừa với số mũ nguyên}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho $n$ là một số nguyên dương. Ta định nghĩa
+			\begin{itemize}
+				\item Với $a$ là số thực tùy ý \[a^n=\underbrace{a\cdot a \cdots a}_{n \text { thừa số } a}.\]
+				\item Với $a$ là số thực khác $0$ \[a^0=1; a^{-n}=\dfrac{1}{a^n}.\]
+			\end{itemize}
+			\item Trong biểu thức $a^n$, $a$ gọi là cơ số, \emph{$n$} gọi là \emph{số mũ}. 
+		\end{itemize}
+		
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Lũy thừa với số mũ nguyên có đầy đủ các tính chất như lũy thừa với số mũ nguyên dương.
+		\end{itemize}
+	\end{luuy}
+	\begin{kttt}[Tính chất của lũy thừa với số mũ nguyên]
+		\begin{itemize}
+			\item Với $a\ne 0$, $b\ne 0$ và $m$, $n$ là các số nguyên, ta có
+			\begin{multicols}{2}
+				\begin{itemize}
+					\item $a^m\cdot a^n=a^{m+n}$;
+					\item $\dfrac{a^m}{a^n}=a^{m-n}$;
+					\item $(a^m)^n=a^{mn}$;
+					\item $(ab)^n=a^nb^n$;
+					\item $\left(\dfrac{a}{b}\right)^n=\dfrac{a^n}{b^n}$.
+				\end{itemize}
+			\end{multicols}
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu $a>1$ thì $a^m>a^n$ khi và chỉ khi $m>n$.
+			\item Nếu $0<a<1$ thì $a^m>a^n$ khi và chỉ khi $m<n$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Lũy thừa với số mũ hữu tỉ}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho số thực $a$ và số nguyên dương $n$. Số $b$ được gọi là \emph{căn bậc $n$} của số $a$ nếu $b^n=a$.
+		\end{itemize}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Khi $n$ là số lẻ, mỗi số thực $a$ chỉ có một căn bậc $n$ và kí hiệu là $\sqrt[n]{a}$. Căn bậc $1$ của số $a$ chính là $a$.
+			\item Khi $n$ là số chẵn, mỗi số thực dương có đúng hai căn bậc $n$ là hai số đối nhau, giá trị dương kí hiệu là $\sqrt[n]{a}$ (gọi là \emph{căn số học bậc $n$} của $a$), giá trị âm kí hiệu là $-\sqrt[n]{a}$. 
+		\end{itemize}
+	\end{nx}
+	\begin{kttt}
+		\begin{itemize}
+			\item Giả sử $n$, $k$ là các số nguyên dương, $m$ là số nguyên. Khi đó
+			\begin{multicols}{2}
+				\begin{itemize}
+					\item $\sqrt[n]{a}\cdot\sqrt[n]{b}=\sqrt[n]{ab}$;
+					\item $\dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}=\sqrt[n]{\dfrac{a}{b}}$;
+					\item $\left(\sqrt[n]{a}\right)^m=\sqrt[n]{a^m}$;
+					\item $\sqrt[n]{a^n}=\heva{&a&\text{khi } n \text{ lẻ}\\&|a|&\text{khi } n \text{ chẵn}}$;
+					\item $\sqrt[n]{\sqrt[k]{a}}=\sqrt[nk]{a}$.
+				\end{itemize}
+			\end{multicols}
+			\item Giả thiết các biểu thức ở trên đều có nghĩa.
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho số thực $a$ dương và số hữu tỉ $r=\dfrac{m}{n}$, trong đó $m$ là một số nguyên và $n$ là số nguyên dương. Lũy thừa của $a$ với số mũ $r$, kí hiệu $a^r$, xác định bởi \[a^r=a^{\tfrac{m}{n}}=\sqrt[n]{a^m}.\]
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Lũy thừa với số mũ hữu tỉ (của một số thực dương) có đầy đủ các tính chất như lũy thừa với số mũ nguyên.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Lũy thừa với số mũ thực}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho $a$ là số thực dương và $\alpha$ là một số vô tỉ. Xét dãy số hữu tỉ $(r_n)$ mà $\lim\limits_{n\to +\infty}r_n=\alpha$. Khi đó, dãy số $\left(a^{r_n}\right)$ có giới hạn xác định và không phụ thuộc vào dãy số hữu tỉ $(r_n)$ đã chọn. Giới hạn đó gọi là \emph{lũy thừa của $a$ với số mũ $\alpha$}, kí hiệu là $a^{\alpha}$.
+			\[a^{\alpha}=\lim\limits_{n\to +\infty}a^{r_n}.\]
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Lũy thừa với số mũ thực (của một số dương) có đầy đủ tính chất như lũy thừa với số mũ nguyên.
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Ứng dụng thực tiễn}
+	\begin{listEX}[1]
+		\item Bài toán lãi kép
+		\[A=P \cdot(1+r)^n\]
+		trong đó
+		\begin{itemize}
+			\item $A$: Số tiền sau $n$ năm.
+			\item $P$: Số tiền gốc.
+			\item $r$: Lãi suất.
+			\item $n$: Số kỳ hạn.
+		\end{itemize}
+		\item Bài toán tăng trưởng dân số
+		\[P=P_0\cdot r^t\] 
+		trong đó
+		\begin{itemize}
+			\item $P_0$: Dân số ban đầu.
+			\item $r$: Tỷ lệ tăng trưởng.
+			\item $t$: Thời gian.
+		\end{itemize}
+	\end{listEX}
+	
+\end{tomtat}

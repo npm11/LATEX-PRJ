@@ -1,0 +1,197 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{TAM GIÁC ĐỀU}
+	{HÌNH HỌC 6}
+	{Tiết 1-2}
+\end{name}
+\vspace*{.5cm}
+\subsection{TÓM TẮT KIẾN THỨC}
+\begin{itemize}
+	\item Trong tam giác đều
+	\begin{itemize}
+		\item Ba cạnh bằng nhau.
+		\item Ba góc bằng nhau và bằng $60^\circ$.
+	\end{itemize}
+	\item Cách vẽ tam giác đều.
+	\begin{enumerate}
+		\item Sử dụng êke.
+		\begin{itemize}
+			\item Bước 1: Vẽ cạnh $AB = a$\,cm.
+			\item Bước 2: Dùng ê ke vẽ góc $xAB$ có số đo bằng $60^\circ$.
+			\item Bước 3: Dùng ê ke vẽ góc $yBA$ có số đo bằng $60^\circ$. Hai tia $Ax$ và $By$ cắt nhau tại $C$. Ta được tam giác đều $ABC$. 
+		\end{itemize}
+		\item Sử dụng compa.
+		\begin{itemize}
+			\item Bước 1: Vẽ đoạn thẳng $AB = a$\,cm.
+			\item Bước 2: Dùng compa vẽ hai đường tròn tâm $A$ và $B$, mỗi đường bán kính $a$\,cm.
+			\item Bước 3: Hai đường tròn cắt nhau tại hai điểm, chọn một điểm là $C$. Nối $AC$, $BC$ ta được tam giác đều $ABC$.
+		\end{itemize}
+		\item Sử dụng thước đo độ.
+		\begin{itemize}
+			\item Bước 1: Vẽ cạnh $AB = a$\,cm.
+			\item Bước 2: Dùng thước đo độ vẽ góc $xAB$ có số đo bằng $60^\circ$.
+			\item Bước 3: Dùng thước đo độ vẽ góc $yBA$ có số đo bằng $60^\circ$. Hai tia $Ax$ và $By$ cắt nhau tại $C$. Ta được tam giác đều $ABC$. 
+		\end{itemize}
+	\end{enumerate}
+\end{itemize}
+
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{vd}
+	Hình nào sau đây là hình tam giác đều
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0:0) coordinate (B)
+			+(0:4) coordinate (C)
+			+(70:3) coordinate (A)
+			;
+			\draw (A)--(B)--(C)--cycle
+			;
+			\foreach \x/\g in {B/180,C/0,A/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $a$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\canh{3}
+			\path 
+			(0:0) coordinate (B)
+			+(0:\canh) coordinate (C)
+			++([turn]120:\canh) coordinate (A)
+			;
+			\draw (A)--(B)--(C)--cycle
+			;
+			\foreach \x/\g in {A/90,B/180,C/0}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $b$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0,0) coordinate (A)
+			+(0:4) coordinate (B)
+			+(90:3) coordinate (C)
+			;
+			\draw (A)--(B)--(C)--cycle
+			pic[draw,angle radius = 8pt]{right angle = B--A--C}
+			;
+			\foreach \x/\g in {A/180,B/0,C/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $c$};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+	}
+\end{vd}
+
+\begin{vd}
+	\immini{
+	Cho tam giác đều $MNP$.
+	\begin{enumerate}
+		\item Gọi tên các đỉnh, cạnh và góc của tam giác đều $MNP$.
+		\item Sử dụng thước thẳng để đo và so sánh các cạnh của tam giác $MNP$.
+		\item Sử dụng thước đo góc để đo và so sánh các góc của tam giác $MNP$.
+	\end{enumerate}
+	}
+	{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\def\canh{3}
+		\path 
+		(0:0) coordinate (N)
+		+(0:\canh) coordinate (P)
+		++([turn]120:\canh) coordinate (M)
+		;
+		\draw (M)--(N)--(P)--cycle
+		;
+		\foreach \x/\g in {M/90,N/180,P/0}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+	
+	}
+	\loigiai{
+	}
+\end{vd}
+
+\begin{vd}
+	Vẽ tam giác đều $ABC$ cạnh bằng $3$\,cm bằng cách sử dụng các dụng cụ học tập sau.
+	\begin{enumerate}
+		\item Thước thẳng và ê ke có góc $60^\circ$.
+		\item Thước thẳng và thước đo góc.
+		\item Thước thẳng và compa.
+	\end{enumerate}
+	\loigiai{
+	}
+\end{vd}
+
+
+\subsection{BÀI LUYỆN TẬP TRÊN LỚP}
+
+\begin{bt}
+	Cho tam giác $KLM$ có các cạnh $KL = 6$\,cm, $LM = 6$\,cm, $MK = 6$\,cm. Hỏi tam giác $KLM$ là tam giác gì? Giải thích.
+	\loigiai{
+		Tam giác $KLM$ có ba cạnh bằng nhau nên là tam giác đều.
+	}
+\end{bt}
+
+\begin{bt}
+	Vẽ tam giác đều $PQR$ cạnh $5$\,cm bằng compa và thước thẳng. Trình bày các bước vẽ.
+	\loigiai{
+		- Vẽ đoạn thẳng $PQ = 5$\,cm.\\
+		- Dùng compa vẽ hai đường tròn tâm $P$ và $Q$, bán kính $5$\,cm.\\
+		- Giao điểm hai đường tròn là $R$. Nối $PR$, $QR$ ta được tam giác đều $PQR$.
+	}
+\end{bt}
+
+\begin{bt}
+	Cho tam giác đều $XYZ$. Hãy gọi tên tất cả các đỉnh, các cạnh và các góc của tam giác này.
+	\loigiai{
+		Các đỉnh: $X$, $Y$, $Z$.\\
+		Các cạnh: $XY$, $YZ$, $ZX$.\\
+		Các góc: $\angle XYZ$, $\angle YZX$, $\angle ZXY$.
+	}
+\end{bt}
+
+\subsection{BÀI TẬP VỀ NHÀ}
+\setcounter{bt}{0}
+\begin{bt}
+	Hãy kể tên một số vật dụng, họa tiết, công trình kiến trúc, $\ldots$ có hình ảnh của hình tam giác đều.
+	\loigiai{}
+\end{bt}
+
+
+\begin{bt}
+	Cho các tam giác $KLM$, $NPQ$, $UVW$ có số đo các cạnh như sau:
+	\begin{itemize}
+		\item $KLM$: $KL = 5$\,cm, $LM = 5$\,cm, $MK = 5$\,cm.
+		\item $NPQ$: $NP = 4$\,cm, $PQ = 5$\,cm, $QN = 4$\,cm.
+		\item $UVW$: $UV = 6$\,cm, $VW = 6$\,cm, $WU = 6$\,cm.
+	\end{itemize}
+	Hãy xác định tam giác nào là tam giác đều và giải thích lý do.
+	\loigiai{}
+\end{bt}
+
+\begin{bt}
+	Nêu đặc điểm về cạnh và góc của một tam giác đều.
+	\loigiai{}
+\end{bt}
+
+\begin{bt}
+	Cho tam giác đều $RST$ cạnh $a$. Em hãy cho biết:
+	\begin{enumerate}
+		\item Ba cạnh của tam giác này có quan hệ gì với nhau?
+		\item Mỗi góc trong tam giác này bằng bao nhiêu độ?
+	\end{enumerate}
+	\loigiai{}
+\end{bt}
+
+\begin{bt}
+	Vẽ tam giác đều $XYZ$ cạnh $5$\,cm bằng thước thẳng và compa. Ghi lại các bước em thực hiện.
+	\loigiai{}
+\end{bt}
+
+\begin{bt}
+	Một tam giác đều có cạnh $7$\,cm. Hãy vẽ và đo các góc để kiểm tra xem mỗi góc có đúng là $60^\circ$ không.
+	\loigiai{}
+\end{bt}
+
+

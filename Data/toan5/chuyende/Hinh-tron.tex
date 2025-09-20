@@ -1,0 +1,368 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÌNH TRÒN}
+	{TOÁN 5}
+	{\namhoc}
+\end{name}
+%\setcounter{section}{1}
+%\section{HÌNH TRÒN}
+\subsection{TÓM TẮT KIẾN THỨC}
+\begin{enumEX}[\color{\maubullet}$-$]{1} %Số cột
+	\item Đường tròn tâm $O$ có:
+	\immini{
+		\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+			\item $OA,O B,OC$ là bán kính: $$OA=OB=OC=r$$
+			\item $AB$ là đường kính: $$d=r\times 2$$
+			\item Diện tích hình tròn: $$S=r\times r\times 3,14$$
+			\item Chu vi hình tròn: $$C=r\times 2\times 3,14=d\times 3,14$$
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def \R{2}
+			\path 
+			(0:0) coordinate (O)
+			+(180:\R) coordinate (A)
+			+(0:\R) coordinate (B)
+			+(-120:\R) coordinate (C)
+			;
+			\draw (O) circle (\R)
+			(O)--(A) node[above,midway]{$r$}
+			(O)--(C) (O)--(B)
+			;
+			\foreach \x/\g in {O/90,A/180,B/0,C/-120}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	}
+	\item Mở rộng: Mối liên hệ giữa hình vuông và hình tròn
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def\canh{4}
+			\path 
+			(0:0) coordinate (A)
+			++(0:\canh) coordinate (B)
+			++(-90:\canh) coordinate (C)
+			($(A)+(C)-(B)$) coordinate (D)
+			(A)+(0:\canh/2) coordinate (M)
+			($(A)!.5!(C)$) coordinate (O)
+			($(B)!.5!(C)$) coordinate (N)
+			;
+			\draw (A)--(B)--(C)--(D)--cycle 
+			(O)--(N) node[midway,above] {$r$}
+			;
+			\draw (O) circle (2);
+			\foreach \x/\g in {A,B,C,D,O,N}
+			\fill (\x) circle (1.5pt);
+		\end{tikzpicture}
+		\hspace{2 cm}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def \R{2}
+			\path 
+			(0:0) coordinate (O)
+			+(0:\R) coordinate (A)
+			+(45:\R) coordinate (1)
+			+(135:\R) coordinate (2)
+			+(-135:\R) coordinate (3)
+			+(-45:\R) coordinate (4)
+			(O)--(1) node[left,midway] {$r$}
+			;
+			\draw (O) circle (\R)
+			(1)--(3) (2)--(4)
+			(1)--(2)--(3)--(4)--cycle
+			;
+			\foreach \x in {O,1,2,3,4}
+			\fill (\x) circle (1.5pt);
+		\end{tikzpicture}
+	\end{center}
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Cạnh hình vuông là đường kính của đường tròn.
+		$$S_{\text{hình vuông}}=r\times r\times 4$$
+		$$S_{\text{hình tròn}}=r\times r\times 3,14$$
+		\item Đường chéo hình vuông là đường kính của đường tròn.
+		$$S_{\text{hình vuông}}=r\times r\times 2$$
+		$$S_{\text{hinhtròn}}=r\times r\times 3,14$$
+	\end{enumEX}
+\end{enumEX}
+
+
+\subsection{BÀI TẬP VÍ DỤ}
+
+
+
+
+\subsection{BÀI TẬP LUYỆN TẬP}
+\begin{ex}
+	Điền kết quả vào ô trống:
+	\begin{center}
+		\begin{tabular}{|c|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|}
+			\hline Hình tròn&$(1)$&$(2)$&(3)\\
+			\hline $r$&$5\mathrm{~cm}$&$0,8\mathrm{~cm}$&$5,2\mathrm{~cm}$\\
+			\hline $d$&&&\\
+			\hline $C$&&&\\
+			\hline $S$&&&\\
+			\hline 
+		\end{tabular}
+	\end{center}
+\end{ex}
+
+\begin{ex}
+	Điền kết quả vào ô trống:
+	\begin{center}
+		\begin{tabular}{|c|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|}
+			\hline Hình tròn&$(1)$&$(2)$&(3)\\
+			\hline $C$&$12,56\mathrm{~cm}$&$18,84\mathrm{~dm}$&$2,826\mathrm{~m}$\\
+			\hline $r$&&&\\
+			\hline $d$&&&\\
+			\hline $S$&&&\\
+			\hline 
+		\end{tabular}
+	\end{center}
+\end{ex}
+
+\begin{ex}
+	Tính diện tích hình tròn có chu vi là 
+	\begin{enumEX}[a)]{1} %Số cột
+		\item $C=6,908\mathrm{~m}$
+		\item $C=25,12\mathrm{~dm}$. 
+	\end{enumEX}
+	
+\end{ex}
+
+\begin{ex}
+	Cho hình vẽ, biết $OF=10~\mathrm{cm},EF=4,5\mathrm{~cm}$. Tính diện tích phần tô đậm.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def \R{2}
+			\path 
+			(0:0) coordinate (O)
+			+(0:\R) coordinate (F)
+			+(0:\R-.8) coordinate (E)
+			;
+			\fill[gray!20] (O) circle (\R);
+			\draw (O) circle (\R);
+			\fill[white] (O) circle (\R-.8);
+			\draw (O) circle (\R-.8) (O)--(F);
+			\foreach \x/\g in {O/-90,F/0,E/-135}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	\end{center}
+	
+\end{ex}
+
+\begin{ex}
+	Cho hình vẽ:
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tính diện tích hình tròn tâm $O$
+		\item Tính diện tích hình tròn tâm $O'$
+		\item Tính diện tích hình vuông $ABCD$. 
+	\end{enumEX}
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def \R{2}
+			\path 
+			(2,2) coordinate (O)
+			+(0:\R) coordinate (F)
+			+(0:\R-.8) coordinate (E)
+			(5,5) coordinate (O')
+			(0,0) coordinate (D)
+			+(90:6) coordinate (A)
+			+(0:6) coordinate (C)
+			(C)+(90:6) coordinate (B)
+			(4,4) coordinate (I)
+			(0,4) coordinate (E)
+			(6,4) coordinate (F)
+			(4,6) coordinate (G)
+			(4,0) coordinate (H)
+			(I)--(H) node[right,midway] {\scriptsize 8 cm}
+			(G)--(B) node[above,midway] {\scriptsize 4 cm}
+			;
+			\draw 
+			(O) circle (\R)
+			(O') circle (\R-1)
+			(0,0) rectangle (6,6)
+			(0,0) rectangle (4,4)
+			(4,4) rectangle ++(2,2)
+			;
+			\foreach \x/\g in {O/-90,A/90,B/90,C/-90,D/-90,E/180,F/0,I/135,G/90,H/-90,O'/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+		
+		
+	\end{center}
+	
+	
+\end{ex}
+
+\begin{ex}
+	Cho hình tròn tâm $O$, đường kính $AB=8\mathrm{~cm}$ (như hình vẽ)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tính chu vi hình tròn tâm $O$, đường kính $AB$, hình tròn tâm $M$, đường kính $OA$ và hình tròn tâm $N$, đường kính $OB$
+		\item So sánh tổng chu vi của hình tròn tâm $M$ và hình tròn tâm $N$ với chu vi hình tròn tâm $O$. 
+	\end{enumEX}
+	\begin{center}
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+			\def \R{4}
+			\path 
+			(0:0) coordinate (O)
+			+(180:\R) coordinate (A)
+			+(0:\R) coordinate (B)
+			($(A)!.5!(O)$) coordinate (M)
+			($(B)!.5!(O)$) coordinate (N)
+			
+			
+			;
+			\draw (O) circle (\R)
+			(M) circle (\R/2)
+			(N) circle (\R/2)
+			(A)--(B)
+			
+			;
+			\foreach \x/\g in {O/-135,A/180,B/0,M/-90,N/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+
+\begin{ex}
+	Tính diện tích hình tròn đường kính $AB$, biết tam giác $MAB$ có diện tích là $6\mathrm{~cm^2}$ và $MH=2\mathrm{~cm}$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round, line cap = round, thick, font = \small, scale = 1]
+			\def \R{2}
+			\path 
+			(0:0) coordinate (O)
+			+(180:\R) coordinate (A)
+			+(0:\R) coordinate (B)
+			+(60:\R) coordinate (M)
+			($(B)!(M)!(A)$) coordinate (H)
+			;
+			\draw (O) circle (\R)
+			(A)--(M)--(B)--cycle (M)--(H)
+			;
+			\path pic[draw,angle radius=5pt]{right angle= B--H--M};
+			\foreach \x/\g in {O/-135,A/180,B/0,M/60,H/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+
+\begin{ex}
+	Hai hình tròn có tổng hai bán kính là $3,9\mathrm{~dm}$ và có hiệu hai chu vi là $6,908\mathrm{~dm}$. Tính diện tích mỗi hình tròn.
+\end{ex}
+
+\begin{ex}
+	Cho hình vẽ dưới đây. Biết bán kính hình tròn là $6\mathrm{~cm}$, tính diện tích phần tô đậm.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def\canh{4}
+			\path 
+			(0:0) coordinate (A)
+			++(0:\canh) coordinate (B)
+			++(-90:\canh) coordinate (C)
+			($(A)+(C)-(B)$) coordinate (D)
+			($(A)!.5!(C)$) coordinate (O)
+			
+			;
+			\fill[gray!20] (A)--(B)--(C)--(D)--cycle;
+			\fill[white] (O) circle (\canh/2);
+			\draw (A)--(B)--(C)--(D)--cycle
+			(O) circle (\canh/2)
+			;
+			\foreach \x/\g in {A/90,B/90,C/-90,D/-90,O/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+
+\begin{ex}
+	Cho hình vẽ dưới đây. Tính diện tích hình tròn biết đường chéo hình vuông có độ dài là $16\mathrm{~cm}$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def\canh{4}
+			\path 
+			(0:0) coordinate (A)
+			++(0:\canh) coordinate (B)
+			++(-90:\canh) coordinate (C)
+			($(A)+(C)-(B)$) coordinate (D)
+			($(A)!.5!(C)$) coordinate (O)
+			
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			(O) circle (\canh/2)
+			(A)--(C) (B)--(D)
+			;
+			%			\foreach \x/\g in {A/90,B/90,C/-90,D/-90,O/90}
+			%			\fill (\x) circle (1.5pt)
+			%			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+
+\begin{ex}
+	Cho hình vẽ dưới đây. Tính diện tích hình tròn biết đường chéo hình vuông có độ dài là $16\mathrm{~cm}$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def \R{2}
+			\path 
+			(0:0) coordinate (O)
+			+(0:\R) coordinate (A)
+			+(45:\R) coordinate (1)
+			+(135:\R) coordinate (2)
+			+(-135:\R) coordinate (3)
+			+(-45:\R) coordinate (4)
+			(O)--(1) node[left,midway] {}
+			;
+			\draw (O) circle (\R)
+			(1)--(3) (2)--(4)
+			(1)--(2)--(3)--(4)--cycle
+			;
+			\foreach \x in {O,1,2,3,4}
+			\fill (\x) circle (1.5pt);
+		\end{tikzpicture}
+	\end{center}
+	
+	
+\end{ex}
+
+\begin{ex}
+	Cho hình vẽ dưới đây. Tính diện tích hình tròn biết đường chéo hình vuông có độ dài là $16\mathrm{~cm}$.
+	
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def\canh{4}
+			\path 
+			(0:0) coordinate (A)
+			++(0:\canh) coordinate (B)
+			++(-90:\canh) coordinate (C)
+			($(A)+(C)-(B)$) coordinate (D)
+			($(A)!.5!(C)$) coordinate (O)
+			($(A)!.5!(D)$) coordinate (1)
+			($(A)!.5!(B)$) coordinate (2)
+			($(B)!.5!(C)$) coordinate (3)
+			($(C)!.5!(D)$) coordinate (4)
+			;
+			\fill[gray!20]
+			(1) arc (-90:0:\canh/2) arc (90:180:\canh/2)
+			(2) arc (180:270:\canh/2) arc (0:90:\canh/2)
+			(3) arc (90:180:\canh/2) arc (-90:0:\canh/2)
+			(4) arc (0:90:\canh/2) arc (180:270:\canh/2)
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			(O) circle (\canh/2)
+			(1) arc (-90:0:\canh/2)
+			(2) arc (180:270:\canh/2)
+			(3) arc (90:180:\canh/2)
+			(4) arc (0:90:\canh/2)
+			;
+			\foreach \x/\g in {A/90,B/90,C/-90,D/-90,O/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+

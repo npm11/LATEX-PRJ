@@ -1,0 +1,911 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP LŨY THỪA VỚI SỐ MŨ SỐ TỰ NHIÊN}
+	{TOÁN 6 - CẤP ĐỘ A}
+	{\namhoc}
+\end{name}
+
+
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]
+\vspace*{.5cm}
+\begin{center}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\subsubsection{Lũy thừa với số mũ tự nhiên}
+\begin{itemize}
+	\item  Luỹ thừa bậc $n$ của số tự nhiên $a$ là tích của $n$ thừa số 
+	bằng nhau, mỗi thừa số bằng $a$:
+	\[a^n \underbrace{=a \cdot a \cdot a \cdot \ldots \cdot a}_{n \text { 
+			thừa số }}~\left(n \in \mathbb{N}^{*}\right)\]
+	\item  Cách đọc: $a^n$ đọc là~\lq\lq $a$ mũ $n$\rq\rq~hoặc~\lq\lq  $a$ lũy thừa $n$\rq\rq, trong 
+	đó $a$ là cơ số, $n$ là số mũ.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item $a^1=a$.
+		\item $a^0=1$ với $a\ne 0$.
+		\item $a^2$ cũng được gọi là $a$ \textbf{bình phương}. (hay bình phương của $a$).
+		\item Các số $0; 1; 4; 9; 16; \ldots$ được gọi là các \textbf{số chính phương}.
+		\item $a^3$ cũng được gọi là $a$ \textbf{lập phương}. (hay lập phương của $a$).
+	\end{itemize}
+\end{luuy}
+\subsubsection{Nhân và chia hai lũy thừa cùng cơ số}
+\begin{enumerate}
+	\item \textbf{\textit{Nhân hai luỹ thừa cùng cơ số:}} Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ.
+		\[a^m \cdot a^n=a^{m+n}\] 
+	\item \textbf{\textit{Chia hai lũy thừa cùng cơ số:}} Khi chia hai lũy thừa cùng cơ số (khác $0$), ta giữ nguyên cơ số và lấy số mũ của số bị chia trừ số mũ của số chia.
+		\[a^m: a^n=a^{m-n} \text { (với } a \neq 0; m \geq n \text {)}\]
+\end{enumerate}
+
+\subsubsection{Lũy thừa của 10}
+\begin{itemize}
+	\item  Luỹ thừa bậc $n$ của số tự nhiên $10$ là tích của $n$ thừa số 
+	bằng nhau, mỗi thừa số bằng $10$:
+	\[10^n=1\,\underbrace{00\ldots0}_{n \text { 
+			chữ số 0}}~\left(n \in \mathbb{N}^{*}\right)\]
+\end{itemize}
+\subsubsection{Bảng bình phương, lập phương}
+\begin{enumerate}
+	\item Bảng bình phương từ $1$ đến $20$.
+	\begin{longtable}{|>{\raggedright\arraybackslash}m{3cm}|>{\raggedright\arraybackslash}m{3cm}|>{\raggedright\arraybackslash}m{3cm}|>{\raggedright\arraybackslash}m{3cm}|}
+		\hline
+		$1^2 = 1$ & $6^2 = 36$ & $11^2 = 121$ & $16^2 = 256$ \\
+		$2^2 = 4$ & $7^2 = 49$ & $12^2 = 144$ & $17^2 = 289$ \\
+		$3^2 = 9$ & $8^2 = 64$ & $13^2 = 169$ & $18^2 = 324$ \\
+		$4^2 = 16$ & $9^2 = 81$ & $14^2 = 196$ & $19^2 = 361$ \\
+		$5^2 = 25$ & $10^2 = 100$ & $15^2 = 225$ & $20^2 = 400$ \\
+		\hline
+	\end{longtable}
+	\item Bảng lập phương từ $1$ đến $10$.
+	\begin{longtable}{|>{\raggedright\arraybackslash}m{3cm}|>{\raggedright\arraybackslash}m{3cm}|>{\raggedright\arraybackslash}m{3cm}|>{\raggedright\arraybackslash}m{3cm}|}
+		\hline
+		$1^3 = 1$ & $2^3 = 8$ & $3^3 = 27$ & $4^3 = 64$ \\
+		$5^3 = 125$ & $6^3 = 216$ & $7^3 = 343$ & $8^3 = 512$ \\
+		$9^3 = 729$ & $10^3 = 1\,000$ & & \\
+		\hline
+	\end{longtable}
+\end{enumerate}
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP VÍ DỤ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{dang}{0}
+
+%
+\begin{dang}{Xác định cơ số và số mũ lũy thừa}
+	\begin{itemize}
+		\item Lũy thừa bậc $n$ của một số tự nhiên $a$ là $a^n$, trong đó
+		\begin{itemize}
+			\item $a$ là cơ số.
+			\item $n$ là số mũ.
+		\end{itemize}
+	\end{itemize}
+\end{dang}
+\begin{vd}
+	Xác định cơ số và số mũ của các lũy thừa sau:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $7^3$
+			\item $x^5$
+			\item $1^{20}$
+			\item $15^1$
+			\item $(a+b)^2$ với $a, b$ là số tự nhiên.
+			\item $23^0$
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		\begin{enumerate}
+			\item Lũy thừa $7^3$: Cơ số là $7$, số mũ là $3$.
+			\item Lũy thừa $x^5$: Cơ số là $x$, số mũ là $5$.
+			\item Lũy thừa $1^{20}$: Cơ số là $1$, số mũ là $20$.
+			\item Lũy thừa $15^1$: Cơ số là $15$, số mũ là $1$.
+			\item Lũy thừa $(a+b)^2$: Cơ số là $(a+b)$, số mũ là $2$.
+			\item Lũy thừa $23^0$: Cơ số là $23$, số mũ là $0$.
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{lt}
+	Xác định cơ số và số mũ của các lũy thừa sau:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $5^4$
+			\item $y^7$ với $y$ là số tự nhiên
+			\item $1^{50}$
+			\item $21^1$
+			\item $(x+y)^3$ với $x$ và $y$ là các số tự nhiên.
+			\item $45^0$
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		\begin{enumerate}
+			\item Lũy thừa $5^4$: Cơ số là $5$, số mũ là $4$.
+			\item Lũy thừa $y^7$: Cơ số là $y$, số mũ là $7$.
+			\item Lũy thừa $1^{50}$: Cơ số là $1$, số mũ là $50$.
+			\item Lũy thừa $21^1$: Cơ số là $21$, số mũ là $1$.
+			\item Lũy thừa $(x+y)^3$: Cơ số là $(x+y)$, số mũ là $3$.
+			\item Lũy thừa $45^0$: Cơ số là $45$, số mũ là $0$.
+		\end{enumerate}
+	}
+\end{lt}
+
+
+%%==========Ví dụ 3
+\begin{vd}
+	Hoàn thành bảng sau:
+	\begin{center}
+		\begin{longtable}{|c|c|c|c|}
+			\hline Luỹ thừa & Cơ số & Số mũ & Giá trị của luỹ thừa \\
+			\hline $5^2$ & & & \\
+			\hline & $9$ & $3$ & \\
+			\hline & $4$ & & $64$ \\
+			\hline & $a\left(a \notin \mathbb{N}^{*}\right)$ & $0$ & \\
+			\hline
+		\end{longtable}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{longtable}{|c|c|c|c|}
+				\hline Luỹ thừa & Cơ số & Số mũ & Giá trị của luỹ thừa \\
+				\hline $5^2$ &$5$ &$2$ &$25$ \\
+				\hline $9^3$& $9$ & $3$ & $729$\\
+				\hline $4^3$& $4$ &$3$ & $64$ \\
+				\hline $a^0$& $a\left(a \notin \mathbb{N}^{*}\right)$ & $0$ &$1$ \\
+				\hline
+			\end{longtable}
+		\end{center}
+	}
+\end{vd}
+
+
+%%==========Ví dụ 4
+\begin{lt}
+	Hoàn thành bảng sau:
+	\begin{center}
+		\begin{longtable}{|c|c|c|c|}
+			\hline Luỹ thừa & Cơ số & Số mũ & Giá trị của luỹ thừa \\
+			\hline $8^3$ & & & \\
+			\hline & $10$ & $4$ & \\
+			\hline & $2$ & & $32$ \\
+			\hline & $b$ & $1$ & \\
+			\hline
+		\end{longtable}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{longtable}{|c|c|c|c|}
+				\hline Luỹ thừa & Cơ số & Số mũ & Giá trị của luỹ thừa \\
+				\hline $8^3$ &$8$ &$3$ &$512$ \\
+				\hline $10^4$& $10$ & $4$ &$10\,000$ \\
+				\hline $2^5$& $2$ &$5$ & $32$ \\
+				\hline $b^1$& $b$ & $1$ &$b$ \\
+				\hline
+			\end{longtable}
+		\end{center}
+	}
+\end{lt}
+
+\begin{dang}{Phép nhân hai lũy thừa cùng cơ số tự nhiên}
+\begin{itemize}
+	\item Khi nhân hai lũy thừa cùng cơ số ta giữ nguyên cơ số và cộng các số mũ
+		\[a^m \cdot a^n=a^{m+n}\] 
+\end{itemize}
+\end{dang}
+\begin{vd}
+	Viết các tích sau dưới dạng một lũy thừa:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $3^2 \cdot 3^4$
+			\item $x^4 \cdot x^7$
+			\item $7^5 \cdot 7$
+			\item $6^2 \cdot 6^3 \cdot 6^4$
+			\item $(a+b)^2 \cdot (a+b)^5$
+			\item $9^4 \cdot 9^0$
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Áp dụng quy tắc nhân hai lũy thừa cùng cơ số: $a^m \cdot a^n = a^{m+n}$.
+		\begin{enumerate}
+			\item $3^2 \cdot 3^4 = 3^{2+4} = 3^6$
+			\item $x^4 \cdot x^7 = x^{4+7} = x^{11}$
+			\item $7^5 \cdot 7 = 7^5 \cdot 7^1 = 7^{5+1} = 7^6$
+			\item $6^2 \cdot 6^3 \cdot 6^4 = 6^{2+3+4} = 6^9$
+			\item $(a+b)^2 \cdot (a+b)^5 = (a+b)^{2+5} = (a+b)^7$
+			\item $9^4 \cdot 9^0 = 9^{4+0} = 9^4$
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{lt}
+	Viết các tích sau dưới dạng một lũy thừa:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $4^3 \cdot 4^5$
+			\item $y^5 \cdot y^2$
+			\item $9^6 \cdot 9$
+			\item $5^1 \cdot 5^2 \cdot 5^3$
+			\item $(x+y)^4 \cdot (x+y)^6$
+			\item $11^5 \cdot 11^0$
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Áp dụng quy tắc nhân hai lũy thừa cùng cơ số: $a^m \cdot a^n = a^{m+n}$.
+		\begin{enumerate}
+			\item $4^3 \cdot 4^5 = 4^{3+5} = 4^8$
+			\item $y^5 \cdot y^2 = y^{5+2} = y^7$
+			\item $9^6 \cdot 9 = 9^6 \cdot 9^1 = 9^{6+1} = 9^7$
+			\item $5^1 \cdot 5^2 \cdot 5^3 = 5^{1+2+3} = 5^6$
+			\item $(x+y)^4 \cdot (x+y)^6 = (x+y)^{4+6} = (x+y)^{10}$
+			\item $11^5 \cdot 11^0 = 11^{5+0} = 11^5$
+		\end{enumerate}
+	}
+\end{lt}
+
+\begin{dang}{Phép chia hai lũy thừa cùng cơ số tự nhiên}
+\begin{itemize}
+	\item Khi chia hai lũy thừa cùng cơ số (khác $0$) ta giữ nguyên cơ số và lấy số mũ của số bị chia trừ số mũ số chia
+	\[a^m: a^n=a^{m-n} \text { (với } a \neq 0; m \geq n \text {)}\]
+\end{itemize}
+\end{dang}
+\begin{vd}
+	Viết các thương sau dưới dạng một lũy thừa:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $7^5 : 7^2$
+			\item $x^9 : x^3$
+			\item $5^6 : 5^5$
+			\item $3^4 : 3^4$
+			\item $8^5 : 8$
+			\item $(x+y)^8 : (x+y)^5$
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Áp dụng quy tắc chia hai lũy thừa cùng cơ số: $a^m : a^n = a^{m-n}$ (với $a \ne 0, m \ge n$).
+		\begin{enumerate}
+			\item $7^5 : 7^2 = 7^{5-2} = 7^3$
+			\item $x^9 : x^3 = x^{9-3} = x^6$
+			\item $5^6 : 5^5 = 5^{6-5} = 5^1 = 5$
+			\item $3^4 : 3^4 = 3^{4-4} = 3^0 = 1$
+			\item $8^5 : 8 = 8^5 : 8^1 = 8^{5-1} = 8^4$
+			\item $(x+y)^8 : (x+y)^5 = (x+y)^{8-5} = (x+y)^3$
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{lt}
+	Viết các thương sau dưới dạng một lũy thừa:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $6^8 : 6^3$
+			\item $z^{10} : z^4$
+			\item $9^4 : 9^3$
+			\item $8^6 : 8^6$
+			\item $4^7 : 4$
+			\item $(m+n)^{10} : (m+n)^4$
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Áp dụng quy tắc chia hai lũy thừa cùng cơ số: $a^m : a^n = a^{m-n}$ (với $a \ne 0, m \ge n$).
+		\begin{enumerate}
+			\item $6^8 : 6^3 = 6^{8-3} = 6^5$
+			\item $z^{10} : z^4 = z^{10-4} = z^6$
+			\item $9^4 : 9^3 = 9^{4-3} = 9^1 = 9$
+			\item $8^6 : 8^6 = 8^{6-6} = 8^0 = 1$
+			\item $4^7 : 4 = 4^7 : 4^1 = 4^{7-1} = 4^6$
+			\item $(m+n)^{10} : (m+n)^4 = (m+n)^{10-4} = (m+n)^6$
+		\end{enumerate}
+	}
+\end{lt}
+
+
+\begin{dang}{Viết một tích dưới dạng lũy thừa}
+	\begin{itemize}
+			\item $a^n \underbrace{=a \cdot a \cdot a \cdot \ldots \cdot a}_{n \text { thừa số }}\,\left(n \in \mathbb{N}^{*}\right)$
+	\end{itemize}
+	\begin{pp}
+		\begin{enumerate}
+			\item Đếm số lần xuất hiện của mỗi thừa số để xác định số mũ.
+			\item Thừa số chính là cơ số.
+			\item Viết kết quả dưới dạng lũy thừa.
+		\end{enumerate}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Một tích có nhiều thừa số khác nhau thì ta biến đổi về cùng một thừa số (nếu có thể) 
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+\begin{vd}
+	Viết các tích sau dưới dạng một lũy thừa:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $6 \cdot 6 \cdot 6 \cdot 6$;
+			\item $a \cdot a \cdot a \cdot a \cdot a$;
+			\item $13 \cdot 13$;
+			\item $100 \cdot 100 \cdot 100$;
+			\item $7$;
+			\item $(m-n) \cdot (m-n)$.
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Ta đếm số lần xuất hiện của mỗi thừa số để xác định số mũ, thừa số đó chính là cơ số.
+		\begin{enumerate}
+			\item $6 \cdot 6 \cdot 6 \cdot 6 = 6^4$
+			\item $a \cdot a \cdot a \cdot a \cdot a = a^5$
+			\item $13 \cdot 13 = 13^2$
+			\item $100 \cdot 100 \cdot 100 = 100^3$
+			\item $7 = 7^1$
+			\item $(m-n) \cdot (m-n) = (m-n)^2$
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{lt}
+	Viết các tích sau dưới dạng một lũy thừa:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $5 \cdot 5 \cdot 5 \cdot 5$;
+			\item $x \cdot x \cdot x \cdot x$;
+			\item $17 \cdot 17$;
+			\item $20 \cdot 20 \cdot 20 \cdot 20$;
+			\item $11$;
+			\item $(p+q) \cdot (p+q) \cdot (p+q)$.
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Ta đếm số lần xuất hiện của mỗi thừa số để xác định số mũ, thừa số đó chính là cơ số.
+		\begin{enumerate}
+			\item $5 \cdot 5 \cdot 5 \cdot 5 = 5^4$
+			\item $x \cdot x \cdot x \cdot x = x^4$
+			\item $17 \cdot 17 = 17^2$
+			\item $20 \cdot 20 \cdot 20 \cdot 20 = 20^4$
+			\item $11 = 11^1$
+			\item $(p+q) \cdot (p+q) \cdot (p+q) = (p+q)^3$
+		\end{enumerate}
+	}
+\end{lt}
+
+\begin{vd}
+	Viết các tích sau dưới dạng một lũy thừa:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $4 \cdot 2^3$;
+			\item $8 \cdot 2^4$;
+			\item $25 \cdot 5^2$;
+			\item $4^2 \cdot 2^5$;
+			\item $8^2 \cdot 4^3$;
+			\item $1\,000 \cdot 100^2$.
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Để viết các tích dưới dạng một lũy thừa, trước hết ta cần biến đổi các thừa số về cùng một cơ số, sau đó áp dụng quy tắc $a^m \cdot a^n = a^{m+n}$.
+		\begin{enumerate}
+			\item $4 \cdot 2^3 = 2^2 \cdot 2^3 = 2^{2+3} = 2^5$
+			\item $8 \cdot 2^4 = 2^3 \cdot 2^4 = 2^{3+4} = 2^7$
+			\item $25 \cdot 5^2 = 5^2 \cdot 5^2 = 5^{2+2} = 5^4$
+			\item $4^2 \cdot 2^5 = (2^2)^2 \cdot 2^5 = 2^4 \cdot 2^5 = 2^{4+5} = 2^9$
+			\item $8^2 \cdot 4^3 = (2^3)^2 \cdot (2^2)^3 = 2^6 \cdot 2^6 = 2^{6+6} = 2^{12}$
+			\item $1\,000 \cdot 100^2 = 10^3 \cdot (10^2)^2 = 10^3 \cdot 10^4 = 10^{3+4} = 10^7$
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{lt}
+	Viết các tích sau dưới dạng một lũy thừa:
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $9 \cdot 3^2$;
+			\item $27 \cdot 3^3$;
+			\item $49 \cdot 7^3$;
+			\item $9^2 \cdot 3^4$;
+			\item $27^2 \cdot 9^2$;
+			\item $100^3 \cdot 10^4$.
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		Để viết các tích dưới dạng một lũy thừa, trước hết ta cần biến đổi các thừa số về cùng một cơ số, sau đó áp dụng quy tắc $a^m \cdot a^n = a^{m+n}$.
+		\begin{enumerate}
+			\item $9 \cdot 3^2 = 3^2 \cdot 3^2 = 3^{2+2} = 3^4$
+			\item $27 \cdot 3^3 = 3^3 \cdot 3^3 = 3^{3+3} = 3^6$
+			\item $49 \cdot 7^3 = 7^2 \cdot 7^3 = 7^{2+3} = 7^5$
+			\item $9^2 \cdot 3^4 = (3^2)^2 \cdot 3^4 = 3^4 \cdot 3^4 = 3^{4+4} = 3^8$
+			\item $27^2 \cdot 9^2 = (3^3)^2 \cdot (3^2)^2 = 3^6 \cdot 3^4 = 3^{6+4} = 3^{10}$
+			\item $100^3 \cdot 10^4 = (10^2)^3 \cdot 10^4 = 10^6 \cdot 10^4 = 10^{6+4} = 10^{10}$
+		\end{enumerate}
+	}
+\end{lt}
+
+
+
+\begin{dang}{Bài tập liên quan đến a bình phương, a lập phương}
+\begin{itemize}
+	\item Ta sử dụng các kiến thức:
+	\begin{itemize}
+		\item $a^2$ cũng được gọi là $a$ bình phương (hay bình phương của $a$).
+		\item Các số $0$; $1$; $4$; $9$; $16$; $\ldots$ được gọi là các số chính phương.
+		\item $a^3$ cũng được gọi là $a$ lập phương (hay lập phương của $a$).
+	\end{itemize}
+\end{itemize}
+
+\end{dang}
+
+
+
+
+
+\begin{vd}
+	\begin{enumerate}
+		\item Tính giá trị của các luỹ thừa sau (đọc là $a$ bình phương hoặc $a$ lập phương):
+		\begin{listEX}[4]
+			\item $3^2$;
+			\item $2^3$;
+			\item $5^2$;
+			\item $4^3$;
+			\item $8^2$;
+			\item $5^3$;
+			\item $10^2$;
+			\item $1^3$.
+		\end{listEX}
+		\item Trong dãy số sau, những số nào là số chính phương? \\
+		$2$; $4$; $8$; $9$; $12$; $16$; $20$; $25$; $30$; $36$; $49$; $50$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item 
+			\begin{multicols}{2}
+				\begin{itemize}
+					\item $3^2$ (ba bình phương) $= 3 \cdot 3 = 9$;
+					\item $2^3$ (hai lập phương) $= 2 \cdot 2 \cdot 2 = 8$;
+					\item $5^2$ (năm bình phương) $= 5 \cdot 5 = 25$;
+					\item $4^3$ (bốn lập phương) $= 4 \cdot 4 \cdot 4 = 64$;
+					\item $8^2$ (tám bình phương) $= 8 \cdot 8 = 64$;
+					\item $5^3$ (năm lập phương) $= 5 \cdot 5 \cdot 5 = 125$;
+					\item $10^2$ (mười bình phương) $= 10 \cdot 10 = 100$;
+					\item $1^3$ (một lập phương) $= 1 \cdot 1 \cdot 1 = 1$.
+				\end{itemize}
+			\end{multicols}
+			\item Các số chính phương là các số bằng bình phương của một số tự nhiên. Các số chính phương trong dãy số đã cho là:
+			\begin{itemize}
+				\item $4$ (vì $4 = 2^2$)
+				\item $9$ (vì $9 = 3^2$)
+				\item $16$ (vì $16 = 4^2$)
+				\item $25$ (vì $25 = 5^2$)
+				\item $36$ (vì $36 = 6^2$)
+				\item $49$ (vì $49 = 7^2$)
+			\end{itemize}
+			Vậy, các số chính phương cần tìm là: $4$; $9$; $16$; $25$; $36$; $49$.
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{lt}
+	\begin{enumerate}
+		\item Tính giá trị của các luỹ thừa sau (đọc là $a$ bình phương hoặc $a$ lập phương):
+		\begin{listEX}[4]
+			\item $6^2$;
+			\item $3^3$;
+			\item $7^2$;
+			\item $6^3$;
+			\item $9^2$;
+			\item $10^3$;
+			\item $12^2$;
+			\item $0^2$.
+		\end{listEX}
+		\item Trong dãy số sau, những số nào là số chính phương? \\
+		$1$; $5$; $10$; $16$; $24$; $32$; $49$; $60$; $64$; $81$; $90$; $100$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item 
+			\begin{multicols}{2}
+				\begin{itemize}
+					\item $6^2$ (sáu bình phương) $= 6 \cdot 6 = 36$;
+					\item $3^3$ (ba lập phương) $= 3 \cdot 3 \cdot 3 = 27$;
+					\item $7^2$ (bảy bình phương) $= 7 \cdot 7 = 49$;
+					\item $6^3$ (sáu lập phương) $= 6 \cdot 6 \cdot 6 = 216$;
+					\item $9^2$ (chín bình phương) $= 9 \cdot 9 = 81$;
+					\item $10^3$ (mười lập phương) $= 10 \cdot 10 \cdot 10 = 1000$;
+					\item $12^2$ (mười hai bình phương) $= 12 \cdot 12 = 144$;
+					\item $0^2$ (không bình phương) $= 0 \cdot 0 = 0$.
+				\end{itemize}
+			\end{multicols}
+			\item Các số chính phương là các số bằng bình phương của một số tự nhiên. Các số chính phương trong dãy số đã cho là:
+			\begin{itemize}
+				\item $1$ (vì $1 = 1^2$)
+				\item $16$ (vì $16 = 4^2$)
+				\item $49$ (vì $49 = 7^2$)
+				\item $64$ (vì $64 = 8^2$)
+				\item $81$ (vì $81 = 9^2$)
+				\item $100$ (vì $100 = 10^2$)
+			\end{itemize}
+			Vậy, các số chính phương cần tìm là: $1$; $16$; $49$; $64$; $81$; $100$.
+		\end{enumerate}
+	}
+\end{lt}
+
+
+
+%%==========Ví dụ 11
+\begin{vd}
+	Hoàn thành bảng sau:
+	\begin{center}
+		\begin{longtable}{|c|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|}
+			\hline$a$ & $1$ & $3$ & & \\
+			\hline$a^2$ & & & $0$ & \\
+			\hline$a^3$ & & & & $64$ \\
+			\hline
+		\end{longtable}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{longtable}{|c|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|}
+				\hline$a$ & $1$ & $3$ &$0$ &$4$ \\
+				\hline$a^2$ &$1$ &$9$ & $0$ &$16$ \\
+				\hline$a^3$ & $1$&$27$ &$0$ & $64$ \\
+				\hline
+			\end{longtable}
+		\end{center}
+	}
+\end{vd}
+
+%%==========Ví dụ 12
+\begin{lt}
+	Hoàn thành bảng sau:
+	\begin{center}
+		\begin{longtable}{|c|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|}
+			\hline$a~(a \in \mathbb{N})$ & $4$ & $6$ & & \\
+			\hline$a^2$ & & &$49$ & \\
+			\hline$a^3$ & & & & $125$ \\
+			\hline
+		\end{longtable}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{longtable}{|c|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|}
+				\hline$a~(a \in \mathbb{N})$ & $4$ & $6$ &$7$ &$5$ \\
+				\hline$a^2$ &$16$ &$36$ &$49$ & $25$\\
+				\hline$a^3$ & $64$& $216$&$343$ & $125$ \\
+				\hline
+			\end{longtable}
+		\end{center}
+	}
+\end{lt}
+
+%%==========Ví dụ 13
+\begin{vd}~
+	\begin{enumerate}
+		\item Trong các số tự nhiên từ $1$ đến $40$, có bao nhiêu số chính phương?
+		\item Tìm các số tự nhiên có ba chữ số là lập phương của một số tự nhiên.
+	\end{enumerate}
+	
+	\loigiai{
+		\begin{enumerate}
+			\item $1,4,9,16,25,36$.
+			\item $125,216,343,512,729$.
+		\end{enumerate}
+	}
+\end{vd}
+
+%%==========Ví dụ 14
+\begin{lt}~
+	\begin{enumerate}
+		\item Tìm tất cả các số chính phương có hai chữ số;
+		\item Trong các số tự nhiên từ $101$ đến $400$, có bao nhiêu số là lập 
+		phương của một số tự nhiên? 
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $16$, $25$, $36$, $49$, $84$, $81$.
+			\item $125$, $216$, $343$, $512$, $729$. 
+		\end{enumerate}
+	}
+	
+\end{lt}
+
+%%==========Ví dụ 15
+\begin{vd}
+	Viết các tổng sau thành bình phương của một số tự nhiên:
+	\begin{listEX}[2]
+		\item $1+3+5+7$;
+		\item $1^3+2^3+3^3+4^3$. 
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item $1+3+5+7 = 16=4^2$;
+			\item $1^3+2^3+3^3+4^3 =100 =10^2$. 
+		\end{enumerate}
+	}
+\end{vd}
+
+%%==========Ví dụ 16
+\begin{lt}
+	Viết các tổng sau thành bình phương của một số tự nhiên:
+	\begin{listEX}[2]
+		\item $1+3+5+\cdots+11$;
+		\item $1^3+2^3+3^3+4^3+5^3$.  
+	\end{listEX}
+	
+	\loigiai{
+		\begin{enumerate}
+			\item $1+3+5+\cdots+11 = 36 =6^2$.
+			\item $1^3+2^3+3^3+4^3+5^3 =225=15^2$.  
+		\end{enumerate}
+	}
+\end{lt}
+
+\begin{dang}{Viết số tự nhiên theo lũy thừa của $10$}
+\begin{itemize}
+	\item Để viết một số tự nhiên dưới dạng tổng các lũy thừa của $10$ ta làm như sau:
+	\begin{enumerate}
+		\item Viết số tự nhiên đã cho thành tổng theo từng hàng (hàng đơn vị, hàng chục, hàng trăm, $\ldots$).
+		\item Đưa các thừa số $1$; $10$; $100$; $\ldots$ đã viết về các luỹ thừa 
+		của $10$ và hoàn thiện kết quả.
+	\end{enumerate}
+\end{itemize}
+\end{dang}
+
+%%==========Ví dụ 17
+\begin{vd}
+	Viết mỗi số tự nhiên sau thành tổng các giá trị chữ số của nó bằng cách dùng các luỹ thừa của $10$:
+	\begin{listEX}[3]
+		\item $17\,120$;
+		\item $917\,111$;
+		\item $\overline{a b c}~(a \neq 0)$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item $17\,120 = 1\cdot10^4 + 7\cdot10^3 +1\cdot10^2 +2\cdot10 + 0$.
+			\item $917\,111 =9\cdot10^5 + 1\cdot10^4 + 7\cdot10^3 
+			+1\cdot10^2+1\cdot10 + 1$.
+			\item $\overline{a b c} ~(a \neq 0) = a\cdot10^2 +b\cdot10 +c$.
+		\end{enumerate}
+	}
+\end{vd}
+
+%%==========Ví dụ 18
+\begin{lt}
+	Viết mỗi số tự nhiên sau thành tổng các giá trị chữ số của nó bằng cách dùng 
+	các luỹ thừa của $10$:
+	\begin{listEX}[3]
+		\item $30\,981$;
+		\item $123\,012$;
+		\item $\overline{a b c d}$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item $30\,981 =3\cdot10^4 +0\cdot10^3 +9\cdot10^2 +8\cdot10 +1$.
+			\item $123\,012 = 1\cdot10^5 +2\cdot10^4 +3\cdot10^3 +0\cdot10^2 
+			+1\cdot10 +2$.
+			\item $\overline{a b c d} =a\cdot10^3 + b\cdot10^2 + c\cdot10 
+			+ d$.
+		\end{enumerate}
+	}
+\end{lt}
+
+\begin{dang}{Tìm $x$ liên quan đến lũy thừa}
+	Để tìm cơ số hoặc số mũ của một lũy thừa, ta thường làm theo các bước:
+	\begin{itemize}
+		\item Đưa về hai lũy thừa có cùng cơ số hoặc có cùng số mũ.
+		\item Sử dụng tính chất:
+		\begin{itemize}
+			\item Nếu $a^m=a^n~(a \in \mathbb{N}; a>1; m, n \in \mathbb{N})$ 
+			thì $m=n$.
+			\item Nếu $a^n=b^n\left(a, b, n \in \mathbb{N}^{*}\right)$ thì 
+			$a=b$.
+		\end{itemize}
+	\end{itemize}
+\end{dang}
+\begin{vd}
+	Tìm số tự nhiên $x$ biết:
+	\begin{listEX}[4]
+		\item $2^x=2^5$;
+		\item $3^{x+1}=3^4$;
+		\item $7^{x-2}=7^6$;
+		\item $5^{2x}=5^{10}$.
+	\end{listEX}
+	\loigiai{
+			\begin{listEX}[4]
+				\item 
+				$2^x = 2^5$ \\
+				$x = 5$.\\
+				\item 
+				$3^{x+1} = 3^4$ \\
+				$x+1 = 4$ \\
+				$x = 4-1$ \\
+				$x = 3$.
+				\item
+				$7^{x-2} = 7^6$ \\
+				$x-2 = 6$ \\
+				$x = 6+2$ \\
+				$x = 8$.
+				\item
+				$5^{2x} = 5^{10}$ \\
+				$2x = 10$ \\
+				$x = 10:2$ \\
+				$x = 5$.
+			\end{listEX}
+	}
+\end{vd}
+
+\begin{lt}
+	Tìm số tự nhiên $x$ biết:
+	\begin{listEX}[4]
+		\item $6^x=6^3$;
+		\item $5^{x+2}=5^7$;
+		\item $8^{x-3}=8^2$;
+		\item $4^{3x}=4^{12}$.
+	\end{listEX}
+	\loigiai{
+		\begin{multicols}{4}
+			\begin{enumerate}
+				\item 
+				$6^x = 6^3$ \\
+				$x = 3$.\\
+				\item 
+				$5^{x+2} = 5^7$ \\
+				$x+2 = 7$ \\
+				$x = 7-2$ \\
+				$x = 5$.
+				\item
+				$8^{x-3} = 8^2$ \\
+				$x-3 = 2$ \\
+				$x = 2+3$ \\
+				$x = 5$.
+				\item
+				$4^{3x} = 4^{12}$ \\
+				$3x = 12$ \\
+				$x = 12:3$ \\
+				$x = 4$.
+			\end{enumerate}
+		\end{multicols}
+	}
+\end{lt}
+
+
+
+%%==========Ví dụ 19
+\begin{vd}
+	Tìm số tự nhiên $n$ biết:
+	\begin{listEX}[4]
+		\item $2^n=8$;
+		\item $5^{2 n-3}=125$;
+		\item $8^n: 4=128$;
+		\item $7^{n-2} \cdot 7^4=7^4$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[4]
+			\item $2^n=8$\\
+			$2^n =2^3$ \\ $n =3$.\columnbreak
+			\item $5^{2 n-3}=125$\\
+			$5^{2 n-3}=5^3$\\ $2n-3= 3$ \\ $2n =6$\\$n =6\colon2$ \\$n =3$.
+			\item $8^n: 4=128$\\
+			$8^n =128\cdot4$ \\$8^n = 512$\\$8^n =8^3$\\$n =3$.
+			\item $7^{n-2} \cdot 7^4=7^4$\\
+			$7^{n-2} = 7^4\colon7^4$\\ $n-2 =1$\\ $n =2 +1$\\ $n =3$.
+		\end{listEX}
+	}
+\end{vd}
+
+%%==========Ví dụ 20
+\begin{lt}
+	Tìm số tự nhiên $n$ biết:
+	\begin{listEX}[2]
+		\item $3^n=81$;
+		\item $10^{3-n}=100$;
+		\item $5\cdot9^n=405$;
+		\item $11^5\colon 11^{n-4}=11^5$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $3^n=81$\\
+			$3^n =3^4$\\ $n =4$.\columnbreak
+			\item $10^{3-n}=100$\\
+			$10^{3-n}=10^3$\\ $3-n =3$\\ $n = 3-3$\\$n =0$.\columnbreak
+			\item $5\cdot9^n=405$\\
+			$9^n = 405\colon5$\\$9^n =81$\\$9^n =9^2$\\$n=2$.\columnbreak
+			\item $11^5\colon 11^{n-4}=11^5$\\
+			$11^{n-4} =11^5\colon 11^5$\\$11^{n-4} =11^0$\\$n-4 =0$\\$n=4$.
+		\end{listEX}
+	}
+\end{lt}
+
+%%==========Ví dụ 21
+\begin{vd}
+	Tìm số tự nhiên $x$ biết:
+	\begin{listEX}[2]
+		\item $8 x^2-5=67$;
+		\item $(x+1)^3=8$;
+		\item $(4 x-2)^4=16$;
+		\item $(x+3)^3=(2x)^3$. 
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $8 x^2-5=67$\\
+			$8x^2 = 67+5$\\$8x^2 = 72$\\$x^2 = 72\colon8$\\$x^2 =9$\\$x^2 =3^2$\\
+			$x=3$.
+			\item $(x+1)^3=8$\\
+			$(x+1)^3 = 2^3$\\ $x+1 =2$\\ $x =2-1$\\$x=1$.\columnbreak
+			\item $(4 x-2)^4=16$\\
+			$(4 x-2)^4=2^4$\\$4x-2 =2$\\$4x =2+2$\\$4x =4$\\ $x =1$.
+			\item $(x+3)^3=(2x)^3$\\
+			$x+3 =2x$\\$x =3$.
+		\end{listEX}
+	}
+\end{vd}
+
+%%==========Ví dụ 22
+\begin{lt}
+	Tìm số tự nhiên $x$ biết:
+	\begin{listEX}[2]
+		\item $2 x^3+4=58$;
+		\item $(5-x)^5=32$;
+		\item $(5x-6)^3=64$;
+		\item $(3 x)^3=(2 x+1)^3$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $2 x^3+4=58$\\
+			$2x^3 =58-4$\\$2x^3 =54$\\$x^3 =27$\\$x^3 =3^3$\\$x=3$.
+			\item $(5-x)^5=32$\\
+			$(5-x)^5 =2^5$\\$5-x =2$\\$x =5-2$\\$x=3$.\columnbreak
+			\item $(5x-6)^3=64$\\
+			$(5x-6)^3 =4^3$\\$5x-6 =4$\\$5x =10$\\$x =2$.
+			\item $(3 x)^3=(2 x+1)^3$\\
+			$3x =2x+1$ \\$x =1$.
+		\end{listEX}
+	}
+\end{lt}
+
+\begin{dang}{Các bài toán thực tế sử dụng lũy thừa}
+\begin{itemize}
+	\item Để giải các bài toán có lời văn, ta thường làm theo các bước sau:
+	\begin{enumerate}
+		\item Tóm tắt bài toán.
+		\item Phân tích đề bài, lý luận để đưa ra phép toán phù hợp.
+		\item Thực hiện phép tính rồi tìm ra kết quả.
+		\item Kết luận.
+	\end{enumerate}
+\end{itemize}
+	
+\end{dang}
+
+
+%%==========Ví dụ 23
+\begin{vd}
+	Vận tốc của ánh sáng trong không khí được các nhà khoa học ghi nhận khoảng $3 
+	\cdot 10^8$ m/s. Một máy bay không người lái có thể di 
+	chuyển với vận tốc cực đại là $10^4$ m/s. Hỏi vận tốc ánh 
+	sáng trong không khí gấp bao nhiêu lần vận tốc cực đại của máy bay không người 
+	lái đó?
+	\loigiai{
+		Vận tốc ánh sáng trong không khí gấp vận tốc cực đại của máy bay không người 
+		lái là:
+		\begin{center}
+			$3\cdot10^8\colon 10^4 = 3\cdot10^4 = 30\,000$ (lần)
+		\end{center}
+	}
+\end{vd}
+
+
+%%==========Ví dụ 24
+\begin{lt}
+	Trong tin học và khoa học máy tính, người ta dùng đơn vị Byte (viết tắt là B) 
+	để tính độ lớn của các dữ liệu. Các đơn vị lớn hơn Byte lân lượt là Kilobyte 
+	(kB) và Megabyte (MB). Biết $1$ kB$=2^{10}$ B và $1$ MB$=2^{10}$ kB. Vậy một dữ liệu có độ lớn $5$ MB sẽ có độ lớn bằng bao nhiêu B?
+	\loigiai{
+		Một dữ liệu có độ lớn $5$ MB sẽ có độ lớn bằng:
+		\begin{center}
+			$5\cdot2^{10}\cdot2^{10} =5\cdot2^{20}$B
+		\end{center}
+	}
+\end{lt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}

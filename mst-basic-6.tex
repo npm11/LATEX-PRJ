@@ -1,0 +1,164 @@
+\documentclass[12pt,a4paper,openany,twoside]{book}
+\usepackage[utf8]{vietnam}
+\usepackage{xcolor}
+\usepackage{diagbox}
+\usepackage[shortlabels]{enumitem}
+\usepackage[a4paper,left=2cm, right=1.35cm, top=1.75cm, bottom=1.75cm]{geometry}
+\usepackage{setspace}
+\usepackage{miama}
+\usepackage{fontawesome}
+\setstretch{1.1}
+\def\trentrai{Hệ thống học và luyện thi CodeMath}
+\def\trentrai{\huge \fmmfamily Lớp toán cô Hạnh Dung}
+\def\trentrai{\Large \fmmfamily Học cùng Châu Nhi}
+%\def\trenphai{\faGlobe~ mst.edu.vn}
+\def\trenphai{\fmmfamily \Large Hoàng Đức Nam - Trần Thiên Đức}
+
+%\def\trentrai{\Large \fmmfamily Thầy Đức HUST - CLB MST}
+%\def\trentrai{Thầy Nam - CLB MST}
+%\def\trenphai{0902468000}
+%\def\trenphai{0988624083}
+%\def\trenphai{\faMobile\,\,\fmmfamily \Large 0933691052}
+\def\chantrang{\includegraphics[width=3cm]{image/Logo_DGNL.pdf}}
+\def\chantrang{\fmmfamily \large Hotline: 0975912207 - 0902468000}
+%\def\chantrang{\fmmfamily \large 20H1 Tôn Thất Tùng, phường Tam thắng thành phố Hồ Chí Minh}
+%\def\chantrang{\faGlobe~\fmmfamily\Huge mst.edu.vn - \Large B5 Lô 19 Khu Đô Thị Định Công, Hoàng Mai, Hà Nội}
+
+
+\def\logo{mst_b.pdf}
+%\def\logo{cm-facon.png}
+\def\namhoc{$2024-2025$}
+\everymath{\color{magenta}}
+%\everydisplay{\color{magenta}}
+
+%
+%
+%\def\logo{cm.pdf}
+%\def\namhoc{$2024-2025$}
+
+
+%\def\trentrai{Thầy Đức HUST - CLB MST}
+%\def\trenphai{0902468000}
+%\def\logo{mst.pdf}
+
+
+
+\setlength{\parskip}{6pt}
+\input{Khaibao/Zalo}
+\input{Khaibao/KhaibaoToan}
+\input{Khaibao/Khaibao}
+\input{Khaibao/HeaderAndFooter}
+\input{Khaibao/MucLuc}
+\input{Khaibao/CacHop}
+\input{Khaibao/CacHopThem}%Thêm các môi trường từ dự án ngoài
+\input{Khaibao/PackageThem}%Thêm các gói bổ sung
+
+
+%\input{Khaibao/background}
+\input{Khaibao/nhanxet}
+\input{Khaibao/phuongphapchung}
+\input{Khaibao/khungdang}
+
+%\input{Khaibao/tikz-collection}
+
+\usepackage{ex_test}
+\newcommand{\smartspacing}{\ifnum\prevgraf>0 \vspace*{0pt} \else \vspace*{-12pt} \fi}
+\renewcommand{\[}{\begin{equation*}\color{magenta}}%really really not recommended
+	%	%%	\renewcommand{\]}{\end{equation*}}
+\renewcommand{\]}{\end{equation*}\smartspacing}
+
+\def\footerinfo{LaTeX Theme and Related Topics}
+\setlist[enumerate,1]{label*=\circlenum{\arabic*},itemsep=-1pt,topsep=0pt}
+\setlist[enumerate,2]{itemsep=0pt,topsep=0pt,label=\circlenumH{\alph*},wide=0cm,leftmargin=!}
+\setlist[enumerate,3]{itemsep=0pt,topsep=0pt,label=\protect{\textcolor{teal}{\roman*)}},wide=1cm,leftmargin=1cm}
+\setlist[itemize,1]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\rhombusdot}}
+\setlist[itemize,2]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\starletdot},wide=0.35cm,
+leftmargin=0.35cm}
+\setlist[itemize,3]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\faAngellist},wide=0.5cm,leftmargin=.5cm}
+
+\input{Khaibao/PhanTracNghiem}
+
+\usepackage{tkz-euclide,tkz-tab}
+\usetikzlibrary{angles,intersections,shapes.geometric,arrows,decorations.markings,arrows.meta,patterns.meta}
+\usetikzlibrary{shadows.blur,patterns,quotes}
+\raggedbottom
+\tikzset{>=stealth,line join=round,line cap=butt}
+\newcommand{\khungct}[1]{\tcboxmath[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\newcommand{\khung}[1]{\tcbox[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\usetikzlibrary{bending,matrix}%Mũi tên chỗ vòng cung
+\tikzset{line cap=round,line join=round,>=stealth}
+\def\chongbang{\rule[-14pt]{0pt}{33pt}}
+\usepackage{tasks}
+\usepackage{bm}
+\usepackage{paracol}
+\usepackage{casio580x}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{3}
+%\tableofcontents %bậc và tắt mục lục
+\hienthiloigiai%bậc lời giải
+\anloigiai
+\newpage
+%\chapter{abc}
+%	\input{Data/Bai1Chuong1}
+%	\input{Data/Bai2Chuong1}
+%	\input{Data/Bai3Chuong1}
+
+%\input{Data/vatli12/dethi/gk1/GK1-LTV-01}
+
+
+\fontsize{14}{20}\selectfont
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Tap-hop}
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Cach-ghi-so-tu-nhien}
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Cach-ghi-so-tu-nhien-PBT}
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Thu-tu-trong-tap-hop-so-tu-nhien}
+
+%\newpage\setcounter{subsubsection}{0}\input{Data/toan6/chuyende/beginner/0-Phep-cong-so-tu-nhien}
+%\newpage\setcounter{subsubsection}{0}\input{Data/toan6/chuyende/beginner/0-Phep-cong-so-tu-nhien-PBT}
+%\newpage\setcounter{subsubsection}{0}\input{Data/toan6/chuyende/beginner/0-Phep-tru-so-tu-nhien}
+%\newpage\setcounter{subsubsection}{0}\input{Data/toan6/chuyende/beginner/0-Phep-tru-so-tu-nhien-PBT}
+
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Phep-nhan-so-tu-nhien}
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Phep-nhan-so-tu-nhien-PBT}
+
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Phep-chia-so-tu-nhien}
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Phep-chia-so-tu-nhien-PBT}
+%
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Phep-luy-thua-voi-so-mu-tu-nhien}
+
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Phep-luy-thua-voi-so-mu-tu-nhien-PBT}
+
+\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Thu-tu-thuc-hien-phep-tinh}
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Phep-luy-thua-voi-so-mu-tu-nhien-PBT}
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/6.1.2-PCT-C}
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/6.1.2-PBT-C}
+
+
+%
+%\newpage\setcounter{subsubsection}{0}\input{Data/toan6/chuyende/beginner/0-Hinh-tam-giac-deu}
+%\newpage\setcounter{subsubsection}{0}\input{Data/toan6/chuyende/beginner/0-Hinh-tam-giac-deu-PBT}
+
+
+
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Phep-nhan-so-tu-nhien}
+
+
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Thu-tu-trong-tap-hop-so-tu-nhien-PBT-01}
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan5/chuyende/beginner/0-OT-Phan-so-So-thap-phan-Hon-so-PBT-01}
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan4/dethi/4-KTDV-2025}
+%\newpage\setcounter{section}{20}\input{Data/toan7/chuyende/beginner/0-Goc-o-vi-tri-dac-biet-tia-phan-giac-cua-mot-goc}
+
+\end{document}

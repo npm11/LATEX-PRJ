@@ -1,0 +1,113 @@
+%%14:14:23 18/7/2018 -VieTeX creates E:\vietex\sty\K\kbcalculator\kbcalculator.sty
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{kbcalculator}[2016/10/27 v1.0 (Nguyen Huu Dien)]
+\RequirePackage{ifthen}
+\RequirePackage{fancybox}
+\RequirePackage{xspace}
+
+\newcommand{\@kbox}[1]{%
+\cornersize{0.5}\Ovalbox{\scriptsize\sf #1}
+}
+
+\DeclareRobustCommand{\keyb}[1]{%%%%
+\cornersize{0.5}\Ovalbox{{\scriptsize\sf #1}}\xspace}
+
+\DeclareRobustCommand{\keyc}[1]{%%%%
+{\footnotesize \sf (#1)}\xspace}
+% 
+%\def\tdbox{\raisebox{0.2ex}{\rule{1ex}{0.7ex}}}
+\def\tdbox{\rule{1ex}{0.7ex}}
+\def\tbox{\makebox[1.2ex]{\rule{0.4pt}{2pt}\hrulefill\rule{0.4pt}{2pt}}\kern-1.2ex\raisebox{2pt}{\makebox[1.2ex]{\hrulefill}}}
+\def\kint{\scriptsize $\pmb \int_{\kern-0.5ex\tbox}^{\kern-0.2ex\tbox}\kern-1ex \raisebox{0.2ex}{\rule{1.5ex}{0.5ex}}$}
+\def\kfrac{$\frac{\rule{1.5ex}{0.5ex}}{\raisebox{0.3ex}{\tbox}}$}
+
+\def\kbon{\keyb{ON}}
+\def\kbac{\keyb{AC}}
+\def\kbshift{\keyb{SHIFT}}
+\def\kbalpha{\keyb{ALPHA}}
+\def\kbmenu{\keyb{MENU}}
+\def\kbdel{\keyb{DEL}}
+\def\kbcalc{\keyb{CALC}}
+\def\kbeng{\keyb{ENG}}
+\def\kboptn{\keyb{OPTN}}
+\def\kbsto{\keyb{STO}}
+\def\kbzero{\keyb{ 0 }}
+\def\kbone{\keyb{ 1 }}
+\def\kbtwo{\keyb{ 2 }}
+\def\kbtree{\keyb{ 3 }}
+\def\kbfour{\keyb{ 4 }}
+\def\kbfive{\keyb{ 5 }}
+\def\kbsix{\keyb{ 6 }}
+\def\kbseven{\keyb{ 7 }}
+\def\kbeight{\keyb{ 8 }}
+\def\kbnine{\keyb{ 9 }}
+\def\kbsd{\keyb{S$\blacklozenge$D}}
+\def\kbdot{\keyb{\phantom{I}\raisebox{0.2ex}{$\bullet$}\phantom{I}}}
+\def\kbmplus{\keyb{M+}}
+\def\kbmul10power{\keyb{x10$^{\pmb x}$}}
+\def\kbans{\keyb{Ans}}
+
+\def\kbleft{\keyb{$\,\blacktriangleleft\,$}}
+\def\kbright{\keyb{$\,\blacktriangleright\,$}}
+\def\kbabove{\keyb{$\,\blacktriangle\,$}}
+\def\kbdown{\keyb{$\,\blacktriangledown\,$}}
+\def\kbint{\keyb{\kint}}
+\def\kbfrac{\keyb{\kfrac}}
+\def\kbx{\keyb{\phantom{I}\raisebox{0.2ex}{\footnotesize$\pmb x$}\phantom{I}}}
+\def\kbxfactor{\keyb{\phantom{I}\raisebox{0.2ex}{\footnotesize$\pmb x!$}}}
+\def\kbsqrt{\keyb{\pmb{\scriptsize  $\sqrt{\tdbox}$}}}
+\def\kbxsquare{\keyb{$\pmb x^{\pmb 2}$}}
+\def\kbxcubic{\keyb{$\pmb x^{\pmb 3}$}}
+\def\kbxpower{\keyb{$\pmb x^{\tdbox}$}}
+\def\kbinvers{\keyb{$\pmb x^{\mbox{-}\pmb 1}$}}
+\def\kbfrac{\keyb{\kfrac}}
+\def\kbloga{\keyb{{\tiny log}$_{\tdbox}{\tiny []}$}}
+\def\kblog{\keyb{{\scriptsize log}}}
+\def\kbln{\keyb{ ln }}
+\def\kbtan{\keyb{\footnotesize tan}}
+\def\kbcos{\keyb{\footnotesize cos}}
+\def\kbsin{\keyb{\footnotesize sin}}
+\def\kbcirc{\keyb{\raisebox{0.4ex}{$\circ\pmb,\pmb,\pmb,$}}}
+\def\kbsign{\keyb{\tiny  \raisebox{0.2ex}{\pmb{(-)}}}}
+\def\kbclose{\keyb{ \tiny \raisebox{0.2ex}{$\pmb )$} }}
+\def\kbopen{\keyb{ \tiny \raisebox{0.2ex}{$\pmb ($} }}
+\def\kbplus{\keyb{$\pmb +$}}
+\def\kbminus{\keyb{$\pmb -$}}
+\def\kbtimes{\keyb{$\pmb \times$}}
+\def\kbdiv{\keyb{$\pmb \div$}}
+\def\kbeq{\keyb{\footnotesize $\pmb =$}}
+\def\kbdivr{\keyb{$\pmb{\div}$R}}
+\def\kbabs{\keyb{Abs}}
+\def\kby{\keyb{\phantom{I}\raisebox{0.2ex}{\footnotesize$\pmb y$}\phantom{I}}}
+\def\kbcomma{\keyb{\phantom{I}\raisebox{0.6ex}{$\pmb ,$}\phantom{I}}}
+\def\kbpi{\keyb{{\large$\pi$}}}
+\def\kbper{\keyb{$\pmb\%$}}
+\def\kbsen{\keyb{\footnotesize sen}}
+\def\kbexe{\keyb{EXE}}
+
+\def\kcsetup{\keyc{SETUP}}
+\def\kcdiff{\keyc{$\frac{\mbox{d}}{\mbox{d}x}\tdbox$}}
+\def\kcsum{\keyc{$\tiny\pmb{\sum\limits_{\tbox}^{\tbox}\tdbox}$}}
+\def\kcprod{\keyc{$\tiny\pmb{\prod\limits_{\tbox}^{\tbox}\tdbox}$}}
+\def\kcfrac{\keyc{$\tiny\pmb{\tdbox\frac{\tbox}{\tbox}}$}}
+\def\kccubicroot{\keyc{$\pmb{\sqrt[3]{\tdbox}}$}}
+\def\kccirclebar{\keyc{$\pmb{\overline{\blacksquare}}$}}
+\def\kcroot{\keyc{$\pmb{\sqrt[\tdbox]{\tbox}}$}}
+\def\kctenpower{\keyc{10$^{\tdbox}$}}
+\def\kceexp{\keyc{e$^{\tdbox}$}}
+\def\kclog{\keyc{log}}
+\def\kcinvers{\keyc{$\pmb x^{\mbox{-}\pmb 1}$}}
+\def\kctan{\keyc{tan$^{\mbox{-}\pmb 1}$}}
+\def\kccos{\keyc{cos$^{\mbox{-}\pmb 1}$}}
+\def\kcsin{\keyc{sin$^{\mbox{-}\pmb 1}$}}
+\def\kcleftarrow{\keyc{$\pmb{\leftarrow}$}}
+\def\kci{\keyc{$\pmb i$}}
+\def\kcangle{\keyc{$\pmb \angle$}}
+\def\kcabs{\keyc{Abs}}
+\def\kccomma{\keyc{,}}
+\def\kcpi{\keyc{{\large$\pmb\pi$}}}
+\def\kcper{\keyc{$\pmb\%$}}
+\def\kccircle{\keyc{$\blacksquare$}}
+\def\kccircledot{\keyc{$\dot\blacksquare$}}
+
+\endinput

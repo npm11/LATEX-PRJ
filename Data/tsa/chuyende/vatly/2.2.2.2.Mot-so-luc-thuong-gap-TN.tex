@@ -1,0 +1,4094 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{MỘT SỐ LỰC THƯỜNG GẶP}
+	{2.2.2.2}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\bf TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\[12pt]
+	(\textit{Mỗi câu hỏi thí sinh chỉ chọn một đáp án})\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2222-TN]
+\setcounter{ex}{0}
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	Chọn phát biểu sai khi nói về lực căng dây?
+	\choice
+	{Luôn là lực kéo}
+	{Có bản chất là lực đàn hồi}
+	{\True Chỉ xuất hiện ở $1$ đầu sợi dây}
+	{Có phương nằm dọc theo sợi dây}
+	\loigiai{
+		Lực căng dây xuất hiện ở cả hai đầu của sợi dây và tác dụng lên các vật mà nó nối. Do đó, phát biểu \lq\lq Chỉ xuất hiện ở $1$ đầu sợi dây \rq\rq\, là sai.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}
+	Nếu bỏ qua sức cản không khí. Vật nào sau đây ở trạng thái không trọng lượng?
+	\choice
+	{Quyển sách đặt nằm yên trên bàn nằm ngang}
+	{Quyển sách chuyển động thẳng đều trên mặt bàn nằm ngang}
+	{Quyển sách đặt trong thang máy kéo lên thẳng đều}
+	{\True Quyển sách được thả rơi tự do từ tầng lầu xuống mặt đất}
+	\loigiai{
+		Trạng thái không trọng lượng xảy ra khi vật chỉ chịu tác dụng của trọng lực, tức là khi vật rơi tự do.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}
+	Ở gần Trái Đất, trọng lực có phương
+	\choice
+	{\True thẳng đứng}
+	{nằm ngang}
+	{bất kỳ}
+	{lệch góc $45^{\circ}$}
+	\loigiai{
+		Phương của trọng lực là phương của dây dọi, tức là phương thẳng đứng, hướng về tâm Trái Đất.
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}
+	Công thức của trọng lực
+	\choice
+	{$P=mg$}
+	{$P=m\overrightarrow{g}$}
+	{$\overrightarrow{P}=mg$}
+	{\True $\overrightarrow{P}=m\overrightarrow{g}$}
+	\loigiai{
+		Trọng lực là một đại lượng vectơ, được xác định bởi công thức $\overrightarrow{P}=m\overrightarrow{g}$, trong đó $\overrightarrow{P}$ và $\overrightarrow{g}$ là các vectơ. Độ lớn của trọng lực là $P=mg$.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}
+	\hinhphai{
+	Dùng một lực kế như hình vẽ, biết rằng khi treo vật vào phía dưới thì số chỉ lực kế cho biết
+	\choice
+	{khối lượng vật là $0{,}5$\,kg}
+	{\True trọng lượng của vật là $0{,}5$\,N}
+	{khối lượng vật là $0{,}5$\,N}
+	{trọng lượng tác dụng vào vật là $0{,}5$\,N}
+	}{
+	\begin{center}
+		\tikzset{
+			pics/dynamometer/.style={
+				code={
+					\tikzset{dynamometer/.cd, #1}
+					
+					%% Ring
+					\draw[dynamometer/ring] (2,24) circle[radius=1.5];
+					\draw[dynamometer/ring connection] (2,22.5) -- ++(0,-3);
+					\coordinate (-ring-top) at (2,25.5);
+					
+					%% Hook
+					\draw[dynamometer/hook] (2,{10+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}}) -- ++(0,-11.5) arc[start angle=90, end angle=360, radius=1.7];
+					\coordinate (-hook-top) at (2,{-1.5+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}});
+					\coordinate (-hook-center) at (2,{-3.2+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}});
+					\coordinate (-hook-bottom) at (2,{-4.9+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}});
+					
+					%% Shape of the dynamometer
+					\draw[dynamometer/meter] (3.5,21) rectangle ++(-3,-12); 
+					
+					%% Scale
+					% Vertical line
+					\draw[dynamometer/scale] (2,20) -- ++(0,-10); 
+					
+					% Graduation with red marker
+					\foreach \i in {0,...,20} {
+						\draw[dynamometer/tick] (1.5,{10+0.5*\i}) -- ++(1,0);
+					}
+					\coordinate (-marker) at (2,{10+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}});
+					\draw[dynamometer/marker] (1.5,{10+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}}) -- ++(1,0);
+					\node[dynamometer/marker label] at (-marker) (-marker-label) {\pgfkeysvalueof{/tikz/dynamometer/marker label content}};
+				}
+			},
+			dynamometer/marker position/.initial={5},
+			dynamometer/ring/.style={line width=6pt},
+			dynamometer/ring connection/.style={line width=3pt},
+			dynamometer/hook/.style={line width=2pt, gray, rounded corners},
+			dynamometer/meter/.style={line width=3pt, fill=lightgray, rounded corners},
+			dynamometer/scale/.style={line width=3pt},
+			dynamometer/tick/.style={line width=0.5pt},
+			dynamometer/marker/.style={line width=1pt, red},
+			dynamometer/marker label/.style={right=0.5cm},
+			dynamometer/marker label content/.initial={},
+		}
+		\begin{tikzpicture}
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			%%
+			%%  Key wanted :    - Newton value to label the red marker.
+			%%                  - Option to use the rectangle or circle boundaries shape.
+			%%                  - Node wanted :     - red marker node
+			%%                                      - bottom of the hook
+			%%                                      - Upper part of the hook
+			%%                                      - center of the hook
+			%%                                      - upper part of the ring
+			%%                                      
+			
+			\pic[scale=.2,transform shape] (mymeter) at (0,0) {dynamometer={marker label content={\Huge $0{,}5$\,N}, marker label/.append style={circle, fill=yellow}}};
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = north, outer sep = 0pt, minimum size = 1cm] (c) at (0.4,.3) {};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	}
+	
+	\loigiai{
+		Lực kế dùng để đo lực. Số chỉ của lực kế cho biết độ lớn của lực tác dụng vào nó. Trong trường hợp này, đó là trọng lượng của vật. Đơn vị của lực là Newton (N).
+	}
+\end{ex}
+%%%=============EX_6=============%%%
+\begin{ex}
+	Đơn vị của trọng lực là
+	\choice
+	{\True Niu tơn (N)}
+	{Kilogam (kg)}
+	{Mét (m)}
+	{Niu tơn trên mét (N/m)}
+	\loigiai{
+		Trọng lực là một loại lực, do đó đơn vị của nó trong hệ SI là Newton (N).
+	}
+\end{ex}
+%%%=============EX_7=============%%%
+\begin{ex}
+	Lực căng dây tác dụng vào vật có phương
+	\choice
+	{vuông góc với sợi dây, có chiều ngược chiều với lực tác dụng làm dãn dây}
+	{trùng với sợi dây, có chiều cùng chiều với lực tác dụng làm dãn dây}
+	{\True trùng với sợi dây, có chiều ngược chiều với lực tác dụng làm dãn dây}
+	{vuông góc với sợi dây, có chiều cùng chiều với lực tác dụng làm dãn dây}
+	\loigiai{
+		Lực căng dây luôn có phương trùng với sợi dây và có chiều ngược với chiều của lực làm dãn dây.
+	}
+\end{ex}
+%%%=============EX_8=============%%%
+\begin{ex}
+	\hinhphai{
+	Dùng tay kéo một vật nặng như hình dưới dây. Lực căng dây tác dụng vào vật nào?
+	\choice
+	{Tác dụng lên tay người}
+	{Tác dụng lên vật nặng}
+	{\True Tác dụng lên cả tay và vật nặng}
+	{Tác dụng lên điểm giữa của sợi dây}
+	}{
+	\begin{center}
+		\includegraphics[width=4cm]{image/tsa/2.2.2.2.09.png}
+	\end{center}
+	}
+	\loigiai{
+		Lực căng dây xuất hiện tại mọi điểm trên dây, tác dụng lên các vật mà dây nối. Trong trường hợp này, dây nối tay người và vật nặng, nên lực căng tác dụng lên cả hai.
+	}
+\end{ex}
+%%%=============EX_9=============%%%
+\begin{ex}
+	Chọn phát biểu đúng trong các phát biểu sau.
+	\choice
+	{\True Điểm đặt của trọng lực là trọng tâm của vật}
+	{Điểm đặt của trọng lực là vị trí bất kỳ của vật}
+	{Điểm đặt của trọng lực là trọng tâm của vật nên luôn luôn ở bên trong vật}
+	{Điểm đặt của trọng lực là trọng tâm của vật nên luôn luôn ở bên ngoài vật}
+	\loigiai{
+		Điểm đặt của trọng lực là trọng tâm của vật. Trọng tâm có thể nằm bên trong hoặc bên ngoài vật (ví dụ: chiếc nhẫn).
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}
+	Lực căng dây có phương
+	\choice
+	{trùng với sợi dây và chỉ xuất hiện ở $1$ đầu của sợi dây}
+	{vuông góc với sợi dây và chỉ xuất hiện ở $1$ đầu của sợi dây}
+	{vuông góc với sợi dây và xuất hiện ở $2$ đầu của sợi dây}
+	{\True trùng với sợi dây và xuất hiện ở $2$ đầu của sợi dây}
+	\loigiai{
+		Lực căng dây có phương trùng với sợi dây và xuất hiện ở cả hai đầu của sợi dây, tác dụng lên các vật được nối bởi dây.
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}
+	Vật nào sau đây có trọng tâm nằm bên trong khối vật liệu cấu tạo nên vật?
+	\choice
+	{Một chiếc nhẫn bằng vàng}
+	{Một cái kiềng ba chân}
+	{\True Cục rubik hình lập phương}
+	{Một cái chén ăn cơm}
+	\loigiai{
+		Đối với các vật rỗng hoặc có hình dạng đặc biệt như nhẫn, kiềng, chén, trọng tâm có thể nằm bên ngoài khối vật liệu. Cục rubik là một khối đặc, đồng chất nên trọng tâm nằm bên trong.
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}
+	Khi $1$ vật được treo vào sợi dây và ở trạng thái cân bằng thì trọng lực và lực căng dây tác dụng
+	\choice
+	{\True vào vật cân bằng nhau}
+	{vào vật không cân bằng nhau và trọng lực lớn hơn lực căng dây}
+	{vào vật không cân bằng nhau và trọng lực nhỏ hơn lực căng dây}
+	{luôn không cân bằng nhau}
+	\loigiai{
+		Khi vật ở trạng thái cân bằng, tổng hợp các lực tác dụng lên vật bằng không. Do đó, trọng lực và lực căng dây là hai lực cân bằng (cùng giá, ngược chiều, cùng độ lớn).
+	}
+\end{ex}
+%%%=============EX_13=============%%%
+\begin{ex}
+	Một vật có khối lượng $2{,}5$\,kg được treo vào sợi dây và đứng yên. Trọng lượng của vật bằng (lấy $g=9{,}8$\,m/s$^2$)
+	\choice
+	{$2{,}45$\,N}
+	{$3{,}92$\,N}
+	{\True $24{,}5$\,N}
+	{$25$\,N}
+	\loigiai{
+		Trọng lượng của vật được tính bằng công thức $P=mg=2{,}5 \cdot 9{,}8 = 24{,}5$\,(N).
+	}
+\end{ex}
+%%%=============EX_14=============%%%
+\begin{ex}
+	Phát biểu nào sau đây là đúng khi nói về phương, chiều của trọng lực?
+	\choice
+	{Trọng lực có phương nằm ngang và có chiều hướng về phía Trái Đất}
+	{Trọng lực có phương thẳng đứng và có chiều hướng ra xa Trái Đất}
+	{Trọng lực có phương nằm ngang và có chiều hướng ra xa Trái Đất}
+	{\True Trọng lực có phương thẳng đứng và có chiều hướng về phía tâm Trái Đất}
+	\loigiai{
+		Trọng lực luôn có phương thẳng đứng và chiều hướng về tâm của Trái Đất.
+	}
+\end{ex}
+%%%=============EX_15=============%%%
+\begin{ex}
+	Một vật có khối lượng $m$ đặt ở nơi có gia tốc trọng trường $g$. Phát biểu nào sau đây sai?
+	\choice
+	{Trọng lực còn độ lớn được xác định bới biểu thức $P=mg$}
+	{Điểm đặt của trọng lực là trọng tâm của vật}
+	{\True Trọng lực tỉ lệ nghịch với khối lượng của vật}
+	{Trọng lực là lực hút của Trái Đất tác dụng lên vật}
+	\loigiai{
+		Theo công thức $P=mg$, trọng lực $P$ tỉ lệ thuận với khối lượng $m$ của vật (khi $g$ không đổi).
+	}
+\end{ex}
+%%%=============EX_16=============%%%
+\begin{ex}
+	Tại cùng một điểm, hai vật có khối lượng $m_1<m_2$, trọng lực tác dụng lên hai vật lần lượt là $P_1$ và $P_2$ luôn thỏa mãn điều kiện
+	\choice
+	{$P_1=P_2$}
+	{$\dfrac{P_1}{P_2}<\dfrac{m_1}{m_2}$}
+	{$P_1>P_2$}
+	{\True $\dfrac{P_1}{P_2}=\dfrac{m_1}{m_2}$}
+	\loigiai{
+		Tại cùng một điểm, gia tốc trọng trường $g$ là như nhau. Ta có $P_1=m_1g$ và $P_2=m_2g$.
+		Lập tỉ số $\dfrac{P_1}{P_2}=\dfrac{m_1g}{m_2g}=\dfrac{m_1}{m_2}$.
+	}
+\end{ex}
+%%%=============EX_17=============%%%
+\begin{ex}
+	Cho hai vật ở cùng độ cao so với mặt đất có khối lượng lần lượt là $m_1$ và $m_2$ với $m_1>m_2$. Trọng lực tác dụng vào hai vật là $P_1$ và $P_2$ luôn có
+	\choice
+	{$P_1=P_2$}
+	{\True $P_1>P_2$}
+	{$P_1<P_2$}
+	{$P_1=2P_2$}
+	\loigiai{
+		Ở cùng một độ cao, gia tốc trọng trường $g$ là như nhau.
+		Vì $m_1>m_2$ nên $P_1=m_1g > m_2g=P_2$.
+	}
+\end{ex}
+%%%=============EX_18=============%%%
+\begin{ex}
+	\hinhphai{
+	Một chiếc nhẫn đồng chất tiết diện đều như hình vẽ $13$. Trọng tâm của chiếc nhẫn nằm tại vị trí\\
+	\textbf{(HÌNH VẼ)}
+	\choice
+	{vị trí $1$}
+	{\True vị trí $2$}
+	{vị trí $3$}
+	{vị trí $4$}
+	}{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		
+		\def \R{2}
+		\path 
+		(0:0) coordinate (2)
+		+(0:1) coordinate (3)
+		+(90:\R) coordinate (1)
+		+(-90:\R) coordinate (4)
+		;
+		\draw[line width=.5cm,opacity=.5] (2) circle (\R)
+		;
+		\foreach \x/\g in {1/0,2/180,3/0,4/0}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node {$\x$};
+	\end{tikzpicture}
+	}
+	\loigiai{
+		Trọng tâm của một vật đối xứng tròn, đồng chất (như chiếc nhẫn) nằm ở tâm hình học của vật. Do đó trọng tâm nằm tại vị trí $2$.
+	}
+\end{ex}
+%%%=============EX_19=============%%%
+\begin{ex}
+	Trong các trường hợp sau trường hợp nào cho ta biết trọng lượng lớn hơn trọng lực?
+	\begin{enumerate}[I.]
+		\item Vật nằm yên trên mặt phẳng ngang.
+		\item Vật nằm yên trên mặt phẳng nghiêng.
+		\item Vật treo vào sợi dây kéo lên nhanh dần đều theo phương thẳng đứng.
+		\item Vật treo vào sợi dây kéo lên chậm dần đều theo phương thẳng đứng.
+	\end{enumerate}
+	\choice
+	{I}
+	{II}
+	{\True III}
+	{IV}
+	\loigiai{
+		Trọng lượng của vật bằng độ lớn áp lực của vật lên giá đỡ (hoặc lực căng của dây treo).
+		Chọn chiều dương hướng lên.
+		Khi kéo vật lên nhanh dần đều, gia tốc $a>0$.
+		Áp dụng định luật II Newton cho vật $T-P=ma \Rightarrow T=P+ma$.
+		Vì $T>P$ nên trọng lượng lớn hơn trọng lực.
+	}
+\end{ex}
+%%%=============EX_20=============%%%
+\begin{ex}
+	Một vật có khối lượng 200 g được treo thẳng đứng vào sợi dây và đang ở trạng thái cân bằng. Lấy $g=9{,}8$\,m/s$^2$. Lực căng dây có độ lớn bằng
+	\choice
+	{\True $1{,}96$\,N}
+	{$19{,}6$\,N}
+	{$16{,}9$\,N}
+	{$1{,}69$\,N}
+	\loigiai{
+		Đổi khối lượng $m=200$\,g $=0{,}2$\,kg.
+		Vật chịu tác dụng của $2$ lực là trọng lực $\overrightarrow{P}$ và lực căng dây $\overrightarrow{T}$.
+		Khi vật cân bằng $\overrightarrow{T}+\overrightarrow{P}=\overrightarrow{0}$, suy ra về độ lớn $T=P=mg=0{,}2 \cdot 9{,}8 = 1{,}96$\,(N).
+	}
+\end{ex}
+%%%=============EX_21=============%%%
+\begin{ex}
+	Một vật nằm yên trên mặt bàn nằm ngang. Gọi $\overrightarrow{P}$ là trọng lực tác dụng lên vật, $\overrightarrow{N}$ là lực nâng của mặt bàn tác dụng lên vật và $\overrightarrow{Q}$ là áp lực của vật lên mặt bàn. Phát biểu nào sau đây đúng?
+	\choice
+	{$\overrightarrow{P}$ và $\overrightarrow{N}$ là cặp lực trực đối}
+	{$\overrightarrow{P}$ và $\overrightarrow{Q}$ là cặp lực trực đối}
+	{\True $\overrightarrow{Q}$ và $\overrightarrow{N}$ là cặp lực trực đối}
+	{Không có cặp lực trực đối}
+	\loigiai{
+		Các lực tác dụng vào vật và lên bàn được biểu diễn như hình vẽ
+			\begin{center}
+				\includegraphics[width=3cm]{image/tsa/2.2.2.3.02.png}
+			\end{center}
+		Cặp lực trực đối là cặp lực cùng phương, ngược chiều, cùng độ lớn và tác dụng vào hai vật khác nhau.
+		Lực nâng $\overrightarrow{N}$ do bàn tác dụng lên vật.
+		Áp lực $\overrightarrow{Q}$ do vật tác dụng lên bàn.
+		Vậy $\overrightarrow{Q}$ và $\overrightarrow{N}$ là cặp lực trực đối.
+	}
+\end{ex}
+%%%=============EX_22=============%%%
+\begin{ex}
+	Một vật khối lượng $m=5{,}0$\,kg nằm yên trên một mặt phẳng nghiêng nhờ một sợi dây song song với mặt phẳng nghiêng. Góc nghiêng $\alpha=30^{\circ}$. Bỏ qua ma sát giữa vật và mặt phẳng nghiêng; lấy $g=10$\,m/s$^2$. Xác định lực căng của dây.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\x{0}
+			\def\y{0}
+			\def\l{7}
+			\def\goc{30} %goc nghieng
+			\def\trongluc{1.5}
+			\pgfmathsetmacro\px{\trongluc*sin(\goc)}
+			\pgfmathsetmacro\py{\trongluc*cos(\goc)}
+			\path
+			(\x,\y) coordinate (0)
+			+(\goc:\l) coordinate (1)
+			+(0:1) coordinate (2')
+			($(0)!(1)!(2')$) coordinate (2)
+			($(0)!.4!(1)$) coordinate (M)
+			(1)+(90+\goc:1) coordinate (T)
+			;
+			
+%			%Hệ quy chiếu
+%			\fill (4,4) node[right] {$O$} circle (1pt);
+%			\draw[-stealth] (4,4)--++(180+\goc:1) node[below] {$x$};
+%			\draw[-stealth] (4,4)--++(90+\goc:1) node[above] {$y$};
+			
+			
+			\draw[fill=gray!10] (0)--(1)--(2)--cycle;
+			\node[rounded corners=1pt, text=white,rotate=\goc,anchor=south west,fill=gray!40,minimum size=1 cm] (m) at (M) {};
+			\path
+			(m.center)+(0,-\trongluc) coordinate (P)
+			($(m.center)!1mm!\goc:(P)$) coordinate (3)
+			($(m.center)!1mm!\goc-90:(P)$) coordinate (4)
+			($(m.center)!(P)!(3)$) coordinate (Py)
+			($(m.center)!(P)!(4)$) coordinate (Px)
+			;
+			
+			%\draw[dashed] (Px)--(P)--(Py);
+			
+			\draw[ultra thick] (1)--(T);
+			\draw[thick] (m.center)--($(1)!.5!(T)$); 
+			%%Luc
+%			\draw[line width=.4 mm,-stealth,cyan]
+%			(m.center)--(P)  node[below] {$\vec{P}$}
+%			;
+%			\draw[line width=.2 mm,-stealth,orange]
+%			(m.center)--(Px)  node[left] {$\vec{P_x}$}
+%			;
+%			\draw[line width=.2 mm,-stealth,orange]
+%			(m.center)--(Py)  node[below] {$\vec{P_y}$}
+%			;
+%			\draw[line width=.4 mm,-stealth,cyan]
+%			(m.center)--++(90+\goc:\py)  node[above] {$\vec{N}$}
+%			;
+%			\draw[line width=.4 mm,-stealth,cyan]
+%			(m.center)--++(\goc:\px)  node[above] {$\vec{T}$}
+%			;
+			\fill
+			(m.center) circle (2pt)
+			;
+			\draw[thin] pic[draw, angle radius = 20pt, "$\goc^\circ$", angle eccentricity = 1.5]{ angle = 2--0--1};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $T=25$\,(N)}
+	{$T=50$\,(N)}
+	{$T=43$\,(N)}
+	{$T=25$\,(N)}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				
+				\def\x{0}
+				\def\y{0}
+				\def\l{7}
+				\def\goc{30} %goc nghieng
+				\def\trongluc{1.5}
+				\pgfmathsetmacro\px{\trongluc*sin(\goc)}
+				\pgfmathsetmacro\py{\trongluc*cos(\goc)}
+				\path
+				(\x,\y) coordinate (0)
+				+(\goc:\l) coordinate (1)
+				+(0:1) coordinate (2')
+				($(0)!(1)!(2')$) coordinate (2)
+				($(0)!.4!(1)$) coordinate (M)
+				(1)+(90+\goc:1) coordinate (T)
+				;
+				
+				%Hệ quy chiếu
+				\fill (4,4) node[right] {$O$} circle (1pt);
+				\draw[-stealth] (4,4)--++(180+\goc:1) node[below] {$x$};
+				\draw[-stealth] (4,4)--++(90+\goc:1) node[above] {$y$};
+				
+				
+				\draw[fill=gray!10] (0)--(1)--(2)--cycle;
+				\node[rounded corners=1pt, text=white,rotate=\goc,anchor=south west,fill=gray!40,minimum size=1 cm] (m) at (M) {};
+				\path
+				(m.center)+(0,-\trongluc) coordinate (P)
+				($(m.center)!1mm!\goc:(P)$) coordinate (3)
+				($(m.center)!1mm!\goc-90:(P)$) coordinate (4)
+				($(m.center)!(P)!(3)$) coordinate (Py)
+				($(m.center)!(P)!(4)$) coordinate (Px)
+				;
+				
+				%\draw[dashed] (Px)--(P)--(Py);
+				
+				\draw[ultra thick] (1)--(T);
+				\draw[thick] (m.center)--($(1)!.5!(T)$); 
+				%%Luc
+				\draw[line width=.4 mm,-stealth,cyan]
+				(m.center)--(P)  node[below] {$\vec{P}$}
+				;
+				\draw[line width=.2 mm,-stealth,orange]
+				(m.center)--(Px)  node[left] {$\vec{P_x}$}
+				;
+				\draw[line width=.2 mm,-stealth,orange]
+				(m.center)--(Py)  node[below] {$\vec{P_y}$}
+				;
+				\draw[line width=.4 mm,-stealth,cyan]
+				(m.center)--++(90+\goc:\py)  node[above] {$\vec{N}$}
+				;
+				\draw[line width=.4 mm,-stealth,cyan]
+				(m.center)--++(\goc:\px)  node[above] {$\vec{T}$}
+				;
+				\fill
+				(m.center) circle (2pt)
+				;
+				\draw[thin] pic[draw, angle radius = 20pt, "$\goc^\circ$", angle eccentricity = 1.5]{ angle = 2--0--1};
+			\end{tikzpicture}
+		\end{center}
+		Các lực tác dụng lên vật gồm trọng lực $\overrightarrow{P}$, phản lực $\overrightarrow{N}$ và lực căng dây $\overrightarrow{T}$.\\
+		Vật cân bằng nên $\overrightarrow{P}+\overrightarrow{N}+\overrightarrow{T}=\overrightarrow{0}$.\\
+		Chiếu lên phương song song với mặt phẳng nghiêng (chiều dương hướng lên), ta có $T-P\sin\alpha=0$.\\
+		Vậy $T=P\sin\alpha=mg\sin30^{\circ}=5 \cdot 10 \cdot \dfrac{1}{2}=25$\,(N).
+	}
+\end{ex}
+%%%=============EX_23=============%%%
+\begin{ex}
+	Một vật khối lượng $m$ được treo vào trần một thang máy bằng một dây mảnh, nhẹ không có khối lượng. Độ lớn lực căng dây treo lớn hơn trọng lực tác dụng lên vật trong trường hợp thang máy chuyển động thẳng
+	\choice
+	{\True nhanh dần đều lên cao}
+	{nhanh dần đều đi xuống}
+	{đều đi lên}
+	{đều đi xuống}
+	\loigiai{
+		Chọn chiều dương hướng lên.
+		Áp dụng định luật II Newton $T-P=ma \Rightarrow T=m(g+a)$.
+		Để $T>P \Rightarrow m(g+a)>mg \Rightarrow a>0$.
+		Gia tốc $a$ cùng chiều dương (hướng lên), vậy thang máy chuyển động nhanh dần đều lên cao hoặc chậm dần đều đi xuống.
+	}
+\end{ex}
+%%%=============EX_24=============%%%
+\begin{ex}
+	Cho cơ hệ ròng rọc như hình vẽ $16$, các ròng rọc và dây nối nhẹ có khối lượng không đáng kể, đây nối không co giãn. Vật đang chuyển động thẳng đều hướng lên trên. Phát biểu nào sau đây là sai?
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			%Vi tri va kich thuoc cua tam rong rong
+			\def\x{0}
+			\def\y{0}
+			\def\r{1}
+			\def\daytrai{3} %Chieu dai day trai
+			%\def\dayphai{2} %Chieu dai day phai
+			\def\maubullet{black}
+			%%Ròng rọc cố định
+			\node[circle,
+			draw=\maubullet, ultra thick,
+			fill=none,
+			minimum size=\r cm,
+			] 
+			(R) at (\x,\y) {}; 
+			%%Ròng rọc động
+			\node[circle,
+			draw=\maubullet, ultra thick,
+			fill=none,
+			minimum size=\r cm,
+			] 
+			(R1) at (\x+\r,\y-2) {}; 
+			
+			%Ve day mac
+			\draw[\maubullet,thin] (R.west)--++(0,-\daytrai) coordinate (m1);
+			%Moc treo
+			\node[
+			trapezium,
+			rounded corners=4pt,
+			draw = \maubullet!80,
+			text = brown,
+			fill = \maubullet!20,
+			opacity=0.5,
+			trapezium stretches = true,
+			minimum width = 0 cm, anchor=south,
+			outer sep = -5 pt,
+			trapezium angle = 135,
+			minimum height = \r cm] (t) at (\x,\y) {};
+			%Gia treo
+			\fill[pattern= north west lines,pattern color=\maubullet,yshift=-5pt] ($(t.north)+(-2,0)+(0,5pt)$) rectangle ($(t.north)+(4,0.3)+(0,5pt)$);
+			\draw[ultra thick,yshift=5pt] ($(t.north)+(-2,0)+(0,5pt)$) -- ($(t.north)+(4,0)+(0,5pt)$);
+			% Tam rong roc
+			\fill[\maubullet]
+			(\x,\y) circle (2pt)
+			(R1.center) circle (2pt)
+			;
+			%Vật treo
+			\node[draw=\maubullet,trapezium,rounded corners=1pt,fill=\maubullet!20,text=white, minimum height=0.7cm,anchor=north] (v) at ($(R1.center)+(0,-3)$) {};
+			%Dây treo
+			\draw[thin] 
+			(R.0)--(R1.180)
+			(R1.0)--++(0,\y+2.8)
+			(v.90)--(R1.center)
+			;
+			\path
+			(R.180)+(0,-3) coordinate (diem1)
+			(R.180)+(0,-4) coordinate (diem2)
+			;
+			\draw[decorate, decoration={coil, aspect=0.3, segment length=.5mm, amplitude=1 mm, pre length=2mm, post length=2mm}] (diem1) -- (diem2)
+			;
+			\draw[thick] ($(diem1)+(-.2,0)$) rectangle ($(diem2)+(.2,0)$) ;
+			
+			%Lực
+			\draw[line width=.5 mm,-stealth]
+			(diem2)--++(0,-1) node[right] {};
+			
+			\draw[ultra thick,-stealth]
+			(v.center)--++(0,-1) node[right] {$\overrightarrow{P}$};
+			\draw[ultra thick,-stealth]
+			(v.90)--++(0,1) node[right] {$\overrightarrow{T'}$};
+			\draw[ultra thick,-stealth]
+			(R1.center)--++(0,-1) node[right] {$\overrightarrow{T}$};
+			\draw[ultra thick,-stealth]
+			(R1.0)--++(0,1) node[right] {$\overrightarrow{T_2}$};
+			\draw[ultra thick,-stealth]
+			(R1.180)--++(0,1) node[right] {$\overrightarrow{T_1}$};
+			
+			
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{$T=P$}
+	{$T=T'$}
+	{$T'=P$}
+	{\True $T_1=P$}
+	\loigiai{
+		Xét sự cân bằng của vật $P$, ta có $T=P$.
+		Vì dây vắt qua ròng rọc động nên $T=T'$.
+		Xét sự cân bằng của ròng rọc động, ta có $T'=2T_1$.
+		Từ đó suy ra $P=2T_1$, vậy phát biểu $T_1=P$ là sai.
+	}
+\end{ex}
+%%%=============EX_25=============%%%
+\begin{ex}
+	Một vật khối lượng $m$ đặt trên mặt đất, Trong các vĩ độ sau $10^{\circ}$; $21^{\circ}$; $60^{\circ}$; $80^{\circ}$. Trọng lực tác dụng lên vật lớn nhất khi vật ở vĩ độ
+	\choice
+	{$10^{\circ}$}
+	{$21^{\circ}$}
+	{$60^{\circ}$}
+	{\True $80^{\circ}$}
+	\loigiai{
+		Gia tốc trọng trường $g$ phụ thuộc vào vĩ độ địa lí, tăng dần từ xích đạo về hai cực. Vĩ độ càng lớn thì $g$ càng lớn.
+		Do đó, ở vĩ độ $80^{\circ}$, $g$ là lớn nhất, dẫn đến trọng lực $P=mg$ là lớn nhất.
+	}
+\end{ex}
+%%%=============EX_26=============%%%
+\begin{ex}
+	Một người ngồi trên một ô tô chuyển động qua một gò đất thì thấy cơ thể mình như rời khỏi mặt ghế. Nhận xét nào sau đây đúng khi người và xe di chuyển qua gò đất?
+	\choice
+	{Trọng lực tác dụng lên xe giảm}
+	{Trọng lực tác dụng lên người giảm}
+	{\True Trọng lượng của người giảm}
+	{Khối lượng của người giảm}
+	\loigiai{
+		Khi đi qua gò đất, cơ thể người có xu hướng chuyển động thẳng trong khi ghế đi theo quỹ đạo cong, làm giảm áp lực của người lên ghế. Trọng lượng biểu kiến (áp lực lên ghế) giảm, gây ra cảm giác nhẹ bổng. Trọng lực và khối lượng của người không đổi.
+	}
+\end{ex}
+%\textbf{C. Mức độ vận dụng}
+
+%%%=============EX_27=============%%%
+\begin{ex}
+	Cho cơ hệ ròng rọc như hình vẽ $17$, các ròng rọc và dây nối nhẹ có khối lượng không đáng kể, đây nối không co giãn. Vật có khối lượng $2$\,kg và đang chuyển động thẳng đều hướng lên. Lấy $g=10$\,m/s$^2$. Lực căng các sợi dây có giá trị là
+	\begin{center}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				%Vi tri va kich thuoc cua tam rong rong
+				\def\x{0}
+				\def\y{0}
+				\def\r{1}
+				\def\daytrai{3} %Chieu dai day trai
+				%\def\dayphai{2} %Chieu dai day phai
+				\def\maubullet{black}
+				%%Ròng rọc cố định
+				\node[circle,
+				draw=\maubullet, ultra thick,
+				fill=none,
+				minimum size=\r cm,
+				] 
+				(R) at (\x,\y) {}; 
+				%%Ròng rọc động
+				\node[circle,
+				draw=\maubullet, ultra thick,
+				fill=none,
+				minimum size=\r cm,
+				] 
+				(R1) at (\x+\r,\y-2) {}; 
+				
+				%Ve day mac
+				\draw[\maubullet,thin] (R.west)--++(0,-\daytrai) coordinate (m1);
+				%Moc treo
+				\node[
+				trapezium,
+				rounded corners=4pt,
+				draw = \maubullet!80,
+				text = brown,
+				fill = \maubullet!20,
+				opacity=0.5,
+				trapezium stretches = true,
+				minimum width = 0 cm, anchor=south,
+				outer sep = -5 pt,
+				trapezium angle = 135,
+				minimum height = \r cm] (t) at (\x,\y) {};
+				%Gia treo
+				\fill[pattern= north west lines,pattern color=\maubullet,yshift=-5pt] ($(t.north)+(-2,0)+(0,5pt)$) rectangle ($(t.north)+(4,0.3)+(0,5pt)$);
+				\draw[ultra thick,yshift=5pt] ($(t.north)+(-2,0)+(0,5pt)$) -- ($(t.north)+(4,0)+(0,5pt)$);
+				% Tam rong roc
+				\fill[\maubullet]
+				(\x,\y) circle (2pt)
+				(R1.center) circle (2pt)
+				;
+				%Vật treo
+				\node[draw=\maubullet,trapezium,rounded corners=1pt,fill=\maubullet!20,text=white, minimum height=0.7cm,anchor=north] (v) at ($(R1.center)+(0,-3)$) {};
+				%Dây treo
+				\draw[thin] 
+				(R.0)--(R1.180)
+				(R1.0)--++(0,\y+2.8)
+				(v.90)--(R1.center)
+				;
+				\path
+				(R.180)+(0,-3) coordinate (diem1)
+				(R.180)+(0,-4) coordinate (diem2)
+				;
+				\draw[decorate, decoration={coil, aspect=0.3, segment length=.5mm, amplitude=1 mm, pre length=2mm, post length=2mm}] (diem1) -- (diem2)
+				;
+				\draw[thick] ($(diem1)+(-.2,0)$) rectangle ($(diem2)+(.2,0)$) ;
+				
+				%Lực
+				\draw[line width=.5 mm,-stealth]
+				(diem2)--++(0,-1) node[right] {};
+				
+				\draw[ultra thick,-stealth]
+				(v.center)--++(0,-1) node[right] {$\overrightarrow{P}$};
+				\draw[ultra thick,-stealth]
+				(v.90)--++(0,1) node[right] {$\overrightarrow{T'}$};
+				\draw[ultra thick,-stealth]
+				(R1.center)--++(0,-1) node[right] {$\overrightarrow{T}$};
+				\draw[ultra thick,-stealth]
+				(R1.0)--++(0,1) node[right] {$\overrightarrow{T_2}$};
+				\draw[ultra thick,-stealth]
+				(R1.180)--++(0,1) node[right] {$\overrightarrow{T_1}$};
+				
+				
+				
+			\end{tikzpicture}
+			
+		\end{center}
+	\end{center}
+	\choice
+	{\True $T_1=10$\,N}
+	{$T=10$\,N}
+	{$T'=10$\,N}
+	{$T_2=20$\,N}
+	\loigiai{
+		Vật chuyển động thẳng đều nên gia tốc $a=0$. Các lực tác dụng lên vật cân bằng nhau.\\
+		Ta có $T'=P=mg=2 \cdot 10 = 20$\,(N).\\
+		Dây không dãn nên $T=T'=20$\,N.\\
+		Ròng rọc động được giữ cân bằng bởi lực $T_2$ và hai lực căng $T_1$.
+		Do đó, $T = T_1 + T_1 = 2T_1 \Rightarrow T_1=\dfrac{T}{2}=\dfrac{20}{2}=10$\,(N).
+	}
+\end{ex}
+%%%=============EX_28=============%%%
+\begin{ex}
+	Một vật khối lượng $0{,}5$\,kg nằm trên mặt phẳng nghiêng góc $40^{\circ}$. Lấy $g=10$\,m/s$^2$. Áp lực mà vật tác dụng lên mặt phẳng nghiêng xấp xỉ là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			%Mặt phẳng nghiêng dốc về phía phải
+			\def\l{5}
+			\def\gocnghieng{40}
+			\path
+			(0,0) coordinate (T0)
+			+(180-\gocnghieng:\l) coordinate (T1)
+			+(180-\gocnghieng:3) coordinate (V)
+			+(180:1mm) coordinate (T2')
+			($(T0)!(T1)!(T2')$) coordinate (T2)
+			
+			;
+			\shade[top color = gray!50, bottom color=gray!10] (T0)--(T1)--(T2)--cycle;
+			\draw[thick] (T1)--(T0)--(T2)--cycle;
+			%Vật
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = -\gocnghieng] (1) at (V) {};
+			
+			
+			%Lực tác dụng lên vật
+			\def\p{1.5}
+			\draw[-stealth,thick,cyan] (1.center)--++(180-\gocnghieng:1) node[above] {$\overrightarrow{F_\text{ms}}$}; 
+			\draw[-stealth,thick,cyan] (1.center)--++(90:-\p) node[right] {$\overrightarrow{P}$}; 
+			\draw[-stealth,thick,cyan] (1.center)--++(90-\gocnghieng:{\p*cos(\gocnghieng)}) node[above] {$\overrightarrow{N}$};
+			\draw[-stealth,thick,orange] (1.center)--++(-90-\gocnghieng:{\p*cos(\gocnghieng)}) node[below] {$\overrightarrow{P_y}$};
+			\draw[-stealth,thick,orange] (1.center)--++(-\gocnghieng:{\p*sin(\gocnghieng)}) node[right] {$\overrightarrow{P_x}$};
+			
+			
+			%%Đường dóng
+			\draw[dashed,thin] ($(1.center)+(-90-\gocnghieng:{\p*cos(\gocnghieng)})$)--($(1.center)+(90:-\p)$)--($(1.center)+(-\gocnghieng:{\p*sin(\gocnghieng)})$); 
+			
+			%%Hệ quy chiếu Oxy
+			\def\gOxy{-\gocnghieng}
+			\path 
+			(-1,3) coordinate (O) node[below] {$O$}
+			+(0+\gOxy:1) coordinate (x)
+			+(90+\gOxy:1) coordinate (y)
+			;
+			\draw[-stealth] (O)--(x) node[below] {$x$};
+			\draw[-stealth] (O)--(y) node[left] {$y$};
+			%Kí hiệu góc nghiêng
+			\draw[thin] pic[draw, angle radius = 30pt, "$\gocnghieng^\circ$", angle eccentricity = 1.3]{ angle = T1--T0--T2};
+			
+			\foreach \x/\g in {1.center/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$N=3{,}83$\,N}
+	{\True $Q=3{,}83$\,N}
+	{$P=5$\,N}
+	{$P_y=3{,}83$\,N}
+	\loigiai{
+		Áp lực $Q$ của vật lên mặt phẳng nghiêng có độ lớn bằng thành phần của trọng lực vuông góc với mặt phẳng nghiêng.
+		$Q=P_y=P\cos40^{\circ}=mg\cos40^{\circ}=0{,}5 \cdot 10 \cdot \cos40^{\circ} \approx 3{,}83$\,(N).
+	}
+\end{ex}
+%%%=============EX_29=============%%%
+\begin{ex}
+	Một vật khối lượng $m$ trượt không vận tốc đầu từ đỉnh mặt phẳng nghiêng không ma sát. Biết góc nghiêng là $60^{\circ}$ và gia tốc trọng trường $g=10$\,m/s$^2$. Gia tốc của vật khi di chuyển trên mặt phẳng nghiêng là
+	\choice
+	{$5$\,m/s$^2$}
+	{$5\sqrt{2}$\,m/s$^2$}
+	{\True $5\sqrt{3}$\,m/s$^2$}
+	{$\dfrac{5}{\sqrt{2}}$\,m/s$^2$}
+	\loigiai{
+		Hợp lực gây ra gia tốc cho vật là thành phần của trọng lực song song với mặt phẳng nghiêng $P_x$.
+		Theo định luật II Newton $P_x=ma$.
+		$mg\sin60^{\circ}=ma \Rightarrow a=g\sin60^{\circ}=10 \cdot \dfrac{\sqrt{3}}{2}=5\sqrt{3}$\,(m/s$^2$).
+	}
+\end{ex}
+%%%=============EX_30=============%%%
+\begin{ex}
+	Một cần cẩu kéo một cái tủ gỗ khối lượng $500$\,kg lên cao. Biết rằng trên nửa quãng đường đầu tủ được kéo lên thẳng nhanh dần đều với gia tốc $a$ và trên nửa quãng đường sau tủ được kéo lên thẳng chậm dần đều với gia tốc có cùng độ lớn. Biết lực căng dây trên nửa quãng đường đầu gấp $1{,}5$ lần lực căng dây trên nửa quãng đường sau. Lấy $g=10$\,m/s$^2$. Bỏ qua khối lượng dây nối. Gia tốc trên nửa quãng đường đầu là
+	\choice
+	{\True $2$\,m/s$^2$}
+	{$4$\,m/s$^2$}
+	{$0{,}5$\,m/s$^2$}
+	{$1$\,m/s$^2$}
+	\loigiai{
+		Chọn chiều dương hướng lên.
+		\begin{itemize}
+			\item Nửa quãng đường đầu (nhanh dần đều) $a_1=a>0$. Lực căng $T_1-P=ma_1 \Rightarrow T_1=m(g+a)$.
+			\item Nửa quãng đường sau (chậm dần đều) $a_2=-a<0$. Lực căng $T_2-P=ma_2 \Rightarrow T_2=m(g-a)$.
+		\end{itemize}
+		Theo đề bài $T_1=1{,}5T_2$.
+		\begin{eqnarray*}
+			m(g+a) &=& 1{,}5 \cdot m(g-a)\\
+			\Leftrightarrow g+a &=& 1{,}5g-1{,}5a\\
+			\Leftrightarrow 2{,}5a &=& 0{,}5g\\
+			\Leftrightarrow a &=& \dfrac{0{,}5g}{2{,}5} = \dfrac{g}{5} = \dfrac{10}{5} = 2\,\text{(m/s}^2\text{)}.
+		\end{eqnarray*}
+	}
+\end{ex}
+%%%=============EX_31=============%%%
+\begin{ex}
+	Một người đứng trong một thang máy đang di chuyển đi lên biến đổi đều. Hỏi thang chuyển động như thế nào và với gia tốc bao nhiêu để trọng lượng của người này bằng $0{,}8$ lần trọng lực của họ?
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \footnotesize, scale = 1]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 2 cm, minimum height = 3cm, rotate = 0] (1) at (0,0) {};
+			
+			\path (1.south) node[above,yshift=-1.5mm] {\Huge \faMale};
+			
+			%\path
+			%(1.90) node[above] {Vật $1$}
+			%(2.90) node[above] {Vật $2$}
+			%(3.90) node[above] {Vật $3$}
+			%;
+			%\foreach \x in {1,2,3}
+			%{
+				%\fill (\x.center) circle (2pt);
+				\draw[-stealth,cyan,thick] (0,.5)--++(0,-1.5) node[right] {$\overrightarrow{P}$};
+				\draw[-stealth,orange,thick] (0,.5)--++(0,2) node[right] {$\overrightarrow{N}$};
+				
+				\draw[-stealth] (1.90)--++(0,1) node[right] {$\overrightarrow{v}$};
+				\draw[-stealth] (2,2)--++(0,1) node[right] {$+$};
+				
+				%\draw[-stealth,cyan,thick] (2.center)--++(0,-3) node[right] {$\overrightarrow{P}$};
+			\end{tikzpicture}
+	\end{center}
+	\choice
+	{Đi lên nhanh dần đều với gia tốc có độ lớn $2$\,m/s$^2$}
+	{\True Đi lên chậm dần đều với gia tốc có độ lớn $2$\,m/s$^2$}
+	{Đi lên nhanh dần đều với gia tốc có độ lớn $1$\,m/s$^2$}
+	{Đi lên chậm dần đều với gia tốc có độ lớn $1$\,m/s$^2$}
+	\loigiai{
+		Trọng lượng của người bằng áp lực $N$ người đó tác dụng lên sàn thang máy.\\
+		Chọn chiều dương hướng lên. \\
+		Theo định luật II Newton $N-P=ma \Rightarrow N=m(g+a)$.\\
+		Theo đề bài $N=0{,}8P=0{,}8mg$.
+		\begin{eqnarray*}
+			m(g+a) &=& 0{,}8mg\\
+			\Leftrightarrow g+a &=& 0{,}8g\\
+			\Leftrightarrow a &=& 0{,}8g-g = -0{,}2g = -0{,}2 \cdot 10 = -2\,\text{(m/s}^2\text{)}.
+		\end{eqnarray*}
+		Vì $a<0$ và ngược chiều với chiều chuyển động đi lên nên thang máy đi lên chậm dần đều với gia tốc độ lớn $2$\,m/s$^2$.
+	}
+\end{ex}
+%%%=============EX_32=============%%%
+\begin{ex}
+	Một chú khỉ diễn xiếc treo mình cân bằng trên dây thừng như hình vẽ 20. Biết chú khỉ có khối lượng $7$\,kg. Lấy $g=9{,}8$\,m/s$^2$. Lực căng xuất hiện trên đoạn dây $OA$ là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(4,4) coordinate (3) node[above] {$O$}
+			(0,5) coordinate (1) node[above] {$A$}
+			(6,5) coordinate (2) node[above] {$B$}
+			(1,4) coordinate (4)
+			(5,4) coordinate (5)
+			;
+			\draw[ultra thick] 
+			(0,0) --++ (0,5)
+			(6,0)--++(0,5)
+			;
+			\draw[dashed,thin] (4)--(5);
+			\node[rectangle,anchor = center, outer sep = 0pt, minimum width = .5cm, minimum height = 1.2cm, rotate = 0] (r) at (4,3) {};
+			\draw[thick] (1)--(3)--(2);
+			\draw[thin] (3)--(r.90);
+			\draw[thin] pic[draw, angle radius = 30pt, "$18^\circ$", angle eccentricity = 1.5]{ angle = 1--3--4};
+			\draw[thin] pic[draw, angle radius = 20pt, "$26^\circ$", angle eccentricity = 1.5]{ angle = 5--3--2};
+			\tikzset{tenpic/.pic={
+					\begin{scope}[line cap=round,line join=round]
+						\path[fill=black] (-0.18, -0.3) .. controls +(-145:0.01) and +(128:0.01) .. (-0.18, -0.32) .. controls +(-52:0.01) and +(-142:0.01) .. (-0.17, -0.32) .. controls +(38:0.01) and +(-52:0.01) .. (-0.17, -0.3) .. controls +(125:0.01) and +(38:0.01) .. (-0.18, -0.3) -- cycle;
+						\path[fill=black] (-0.13, -0.26) .. controls +(-140:0.01) and +(128:0.01) .. (-0.13, -0.28) .. controls +(-52:0.01) and +(-142:0.01) .. (-0.11, -0.28) .. controls +(38:0.01) and +(-55:0.01) .. (-0.11, -0.26) .. controls +(128:0.01) and +(38:0.01) .. (-0.13, -0.26) -- cycle;
+						\path[fill=black] (-0.12, -0.35) .. controls +(-142:0) and +(125:0) .. (-0.13, -0.36) .. controls +(-48:0) and +(-145:0) .. (-0.11, -0.36) .. controls +(38:0) and +(-52:0) .. (-0.11, -0.35) .. controls +(125:0) and +(39:0) .. (-0.12, -0.35) -- cycle;
+						\path[fill=black] (-0.08, -0.33) .. controls +(129:0) and +(39:0) .. (-0.09, -0.33) .. controls +(-142:0) and +(128:0) .. (-0.1, -0.34) .. controls +(-52:0) and +(-145:0) .. (-0.08, -0.34) .. controls +(38:0) and +(-52:0) .. (-0.08, -0.33) -- cycle;
+						\path[fill=black] (0.34, -0.49) -- (0.34, -0.48) .. controls +(135:0.01) and +(25:0.01) .. (0.31, -0.48) -- (0.29, -0.49) .. controls +(-153:0.01) and +(-28:0) .. (0.27, -0.49) -- (0.21, -0.45) .. controls +(153:0) and +(0:0) .. (0.21, -0.45) -- (0.13, -0.45) .. controls +(180:0) and +(-45:0) .. (0.12, -0.45) -- (0, -0.33) .. controls +(135:0.01) and +(-100:0.01) .. (-0, -0.31) -- (0.04, -0.13) .. controls +(72:0) and +(-90:0) .. (0.04, -0.12) -- (0.04, -0.02) .. controls +(90:0.01) and +(0:0.01) .. (0.02, 0) -- (0, 0) .. controls +(180:0.01) and +(90:0.01) .. (-0.02, -0.02) -- (-0.02, -0.12) .. controls +(-90:0) and +(76:0) .. (-0.02, -0.12) -- (-0.03, -0.16) .. controls +(124:0) and +(-56:0) .. (-0.03, -0.16) .. controls +(127:0.03) and +(37:0.03) .. (-0.12, -0.14) .. controls +(-142:0.01) and +(75:0.01) .. (-0.14, -0.18) .. controls +(175:0.03) and +(37:0.03) .. (-0.22, -0.2) .. controls +(-142:0.03) and +(80:0.03) .. (-0.26, -0.27) .. controls +(180:0.01) and +(38:0.01) .. (-0.3, -0.28) .. controls +(-142:0.03) and +(127:0.03) .. (-0.31, -0.37) .. controls +(-53:0.04) and +(-143:0.03) .. (-0.22, -0.38) .. controls +(45:0) and +(-90:0) .. (-0.22, -0.38) .. controls +(-40:0.02) and +(169:0.02) .. (-0.17, -0.4) .. controls +(-63:0) and +(135:0) .. (-0.17, -0.41) .. controls +(-53:0) and +(135:0) .. (-0.16, -0.41) -- (-0.2, -0.56) .. controls +(-101:0) and +(63:0) .. (-0.2, -0.56) -- (-0.25, -0.65) .. controls +(-118:0.01) and +(146:0.01) .. (-0.24, -0.68) -- (-0.23, -0.69) .. controls +(-32:0) and +(-168:0) .. (-0.21, -0.69) .. controls +(13:0) and +(-122:0) .. (-0.2, -0.68) -- (-0.15, -0.6) .. controls +(63:0) and +(-108:0) .. (-0.15, -0.6) -- (-0.12, -0.53) .. controls +(69:0.01) and +(-170:0.01) .. (-0.1, -0.52) .. controls +(10:0.01) and +(133:0.01) .. (-0.09, -0.52) -- (-0.05, -0.57) .. controls +(-47:0.01) and +(72:0.01) .. (-0.04, -0.59) -- (-0.05, -0.66) .. controls +(-106:0) and +(98:0) .. (-0.06, -0.67) -- (-0.05, -0.76) .. controls +(-86:0) and +(48:0) .. (-0.05, -0.77) -- (-0.07, -0.79) .. controls +(-129:0) and +(101:0.01) .. (-0.07, -0.81) .. controls +(-82:0) and +(148:0.01) .. (-0.06, -0.82) -- (-0.04, -0.83) .. controls +(-31:0.01) and +(-133:0.01) .. (-0.02, -0.83) -- (0.01, -0.8) .. controls +(45:0) and +(-90:0) .. (0.02, -0.78) -- (0.02, -0.68) .. controls +(90:0) and +(-108:0) .. (0.02, -0.68) -- (0.05, -0.58) .. controls +(69:0.01) and +(-169:0.01) .. (0.09, -0.54) -- (0.17, -0.53) .. controls +(11:0) and +(158:0) .. (0.19, -0.53) -- (0.26, -0.56) .. controls +(-21:0.01) and +(-142:0.01) .. (0.28, -0.56) -- (0.33, -0.51) .. controls +(39:0) and +(-94:0) .. (0.34, -0.5) .. controls +(86:0.01) and +(-42:0) .. (0.34, -0.49) -- cycle
+						(-0.28, -0.35) .. controls +(128:0.02) and +(-143:0.02) .. (-0.28, -0.31) .. controls +(38:0.01) and +(-176:0) .. (-0.26, -0.3) .. controls +(-85:0.02) and +(125:0.02) .. (-0.24, -0.36) .. controls +(-144:0.02) and +(-54:0.02) .. (-0.28, -0.35) -- cycle
+						(-0.1, -0.17) .. controls +(38:0.02) and +(128:0.02) .. (-0.05, -0.17) .. controls +(-53:0.02) and +(39:0.02) .. (-0.06, -0.22) .. controls +(130:0.02) and +(-20:0.02) .. (-0.11, -0.18) .. controls +(70:0) and +(-140:0.01) .. (-0.1, -0.17) -- cycle
+						(-0.14, -0.4) .. controls +(149:0.02) and +(-80:0.02) .. (-0.17, -0.36) .. controls +(-167:0.02) and +(-53:0.02) .. (-0.21, -0.34) .. controls +(127:0.02) and +(-143:0.02) .. (-0.2, -0.28) .. controls +(37:0.02) and +(166:0.01) .. (-0.17, -0.27) .. controls +(87:0.01) and +(-143:0.02) .. (-0.15, -0.23) .. controls +(37:0.03) and +(127:0.02) .. (-0.08, -0.24) .. controls +(-53:0.02) and +(63:0.02) .. (-0.08, -0.29) .. controls +(-24:0.02) and +(106:0.02) .. (-0.04, -0.33) -- (-0.09, -0.37) -- (-0.09, -0.37) -- (-0.14, -0.4) -- cycle
+						(-0.06, -0.4) .. controls +(-142:0.02) and +(-17:0.02) .. (-0.12, -0.41) -- (-0.04, -0.35) .. controls +(-90:0.02) and +(37:0.02) .. (-0.06, -0.4) -- cycle;
+						
+						\foreach \diem/\goc in {}{
+							\fill (\diem) circle (1pt) node[shift={(\goc:7pt)}, font=\scriptsize, red]{\diem};
+						}
+					\end{scope}     
+			}}
+			\pic[scale=1,xshift=0 cm,yshift=0 cm] at (4,3.6) {tenpic};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $88{,}6$\,N}
+	{$93{,}9$\,N}
+	{$50$\,N}
+	{$173{,}2$\,N}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\path
+				(4,4) coordinate (3)
+				(0,5) coordinate (1)
+				(6,5) coordinate (2)
+				(1,4) coordinate (4)
+				(5,4) coordinate (5)
+				($(3)!.5!(1)$) coordinate (6)
+				($(3)!.6!(2)$) coordinate (7)
+				
+				;
+				\draw[ultra thick] 
+				(0,0) --++ (0,5)
+				(6,0)--++(0,5)
+				;
+				\draw[dashed,thin] (4)--(5);
+				\node[rectangle,anchor = center, outer sep = 0pt, minimum width = .5cm, minimum height = 1.2cm, rotate = 0] (r) at (4,3) {};
+				\draw[thick] (1)--(3)--(2);
+				\draw[thin] (3)--(r.90);
+				\draw[thin] pic[draw, angle radius = 30pt, "$18^\circ$", angle eccentricity = 1.5]{ angle = 1--3--4};
+				\draw[thin] pic[draw, angle radius = 20pt, "$26^\circ$", angle eccentricity = 1.5]{ angle = 5--3--2};
+				\tikzset{tenpic/.pic={
+						\begin{scope}[line cap=round,line join=round]
+							\path[fill=black] (-0.18, -0.3) .. controls +(-145:0.01) and +(128:0.01) .. (-0.18, -0.32) .. controls +(-52:0.01) and +(-142:0.01) .. (-0.17, -0.32) .. controls +(38:0.01) and +(-52:0.01) .. (-0.17, -0.3) .. controls +(125:0.01) and +(38:0.01) .. (-0.18, -0.3) -- cycle;
+							\path[fill=black] (-0.13, -0.26) .. controls +(-140:0.01) and +(128:0.01) .. (-0.13, -0.28) .. controls +(-52:0.01) and +(-142:0.01) .. (-0.11, -0.28) .. controls +(38:0.01) and +(-55:0.01) .. (-0.11, -0.26) .. controls +(128:0.01) and +(38:0.01) .. (-0.13, -0.26) -- cycle;
+							\path[fill=black] (-0.12, -0.35) .. controls +(-142:0) and +(125:0) .. (-0.13, -0.36) .. controls +(-48:0) and +(-145:0) .. (-0.11, -0.36) .. controls +(38:0) and +(-52:0) .. (-0.11, -0.35) .. controls +(125:0) and +(39:0) .. (-0.12, -0.35) -- cycle;
+							\path[fill=black] (-0.08, -0.33) .. controls +(129:0) and +(39:0) .. (-0.09, -0.33) .. controls +(-142:0) and +(128:0) .. (-0.1, -0.34) .. controls +(-52:0) and +(-145:0) .. (-0.08, -0.34) .. controls +(38:0) and +(-52:0) .. (-0.08, -0.33) -- cycle;
+							\path[fill=black] (0.34, -0.49) -- (0.34, -0.48) .. controls +(135:0.01) and +(25:0.01) .. (0.31, -0.48) -- (0.29, -0.49) .. controls +(-153:0.01) and +(-28:0) .. (0.27, -0.49) -- (0.21, -0.45) .. controls +(153:0) and +(0:0) .. (0.21, -0.45) -- (0.13, -0.45) .. controls +(180:0) and +(-45:0) .. (0.12, -0.45) -- (0, -0.33) .. controls +(135:0.01) and +(-100:0.01) .. (-0, -0.31) -- (0.04, -0.13) .. controls +(72:0) and +(-90:0) .. (0.04, -0.12) -- (0.04, -0.02) .. controls +(90:0.01) and +(0:0.01) .. (0.02, 0) -- (0, 0) .. controls +(180:0.01) and +(90:0.01) .. (-0.02, -0.02) -- (-0.02, -0.12) .. controls +(-90:0) and +(76:0) .. (-0.02, -0.12) -- (-0.03, -0.16) .. controls +(124:0) and +(-56:0) .. (-0.03, -0.16) .. controls +(127:0.03) and +(37:0.03) .. (-0.12, -0.14) .. controls +(-142:0.01) and +(75:0.01) .. (-0.14, -0.18) .. controls +(175:0.03) and +(37:0.03) .. (-0.22, -0.2) .. controls +(-142:0.03) and +(80:0.03) .. (-0.26, -0.27) .. controls +(180:0.01) and +(38:0.01) .. (-0.3, -0.28) .. controls +(-142:0.03) and +(127:0.03) .. (-0.31, -0.37) .. controls +(-53:0.04) and +(-143:0.03) .. (-0.22, -0.38) .. controls +(45:0) and +(-90:0) .. (-0.22, -0.38) .. controls +(-40:0.02) and +(169:0.02) .. (-0.17, -0.4) .. controls +(-63:0) and +(135:0) .. (-0.17, -0.41) .. controls +(-53:0) and +(135:0) .. (-0.16, -0.41) -- (-0.2, -0.56) .. controls +(-101:0) and +(63:0) .. (-0.2, -0.56) -- (-0.25, -0.65) .. controls +(-118:0.01) and +(146:0.01) .. (-0.24, -0.68) -- (-0.23, -0.69) .. controls +(-32:0) and +(-168:0) .. (-0.21, -0.69) .. controls +(13:0) and +(-122:0) .. (-0.2, -0.68) -- (-0.15, -0.6) .. controls +(63:0) and +(-108:0) .. (-0.15, -0.6) -- (-0.12, -0.53) .. controls +(69:0.01) and +(-170:0.01) .. (-0.1, -0.52) .. controls +(10:0.01) and +(133:0.01) .. (-0.09, -0.52) -- (-0.05, -0.57) .. controls +(-47:0.01) and +(72:0.01) .. (-0.04, -0.59) -- (-0.05, -0.66) .. controls +(-106:0) and +(98:0) .. (-0.06, -0.67) -- (-0.05, -0.76) .. controls +(-86:0) and +(48:0) .. (-0.05, -0.77) -- (-0.07, -0.79) .. controls +(-129:0) and +(101:0.01) .. (-0.07, -0.81) .. controls +(-82:0) and +(148:0.01) .. (-0.06, -0.82) -- (-0.04, -0.83) .. controls +(-31:0.01) and +(-133:0.01) .. (-0.02, -0.83) -- (0.01, -0.8) .. controls +(45:0) and +(-90:0) .. (0.02, -0.78) -- (0.02, -0.68) .. controls +(90:0) and +(-108:0) .. (0.02, -0.68) -- (0.05, -0.58) .. controls +(69:0.01) and +(-169:0.01) .. (0.09, -0.54) -- (0.17, -0.53) .. controls +(11:0) and +(158:0) .. (0.19, -0.53) -- (0.26, -0.56) .. controls +(-21:0.01) and +(-142:0.01) .. (0.28, -0.56) -- (0.33, -0.51) .. controls +(39:0) and +(-94:0) .. (0.34, -0.5) .. controls +(86:0.01) and +(-42:0) .. (0.34, -0.49) -- cycle
+							(-0.28, -0.35) .. controls +(128:0.02) and +(-143:0.02) .. (-0.28, -0.31) .. controls +(38:0.01) and +(-176:0) .. (-0.26, -0.3) .. controls +(-85:0.02) and +(125:0.02) .. (-0.24, -0.36) .. controls +(-144:0.02) and +(-54:0.02) .. (-0.28, -0.35) -- cycle
+							(-0.1, -0.17) .. controls +(38:0.02) and +(128:0.02) .. (-0.05, -0.17) .. controls +(-53:0.02) and +(39:0.02) .. (-0.06, -0.22) .. controls +(130:0.02) and +(-20:0.02) .. (-0.11, -0.18) .. controls +(70:0) and +(-140:0.01) .. (-0.1, -0.17) -- cycle
+							(-0.14, -0.4) .. controls +(149:0.02) and +(-80:0.02) .. (-0.17, -0.36) .. controls +(-167:0.02) and +(-53:0.02) .. (-0.21, -0.34) .. controls +(127:0.02) and +(-143:0.02) .. (-0.2, -0.28) .. controls +(37:0.02) and +(166:0.01) .. (-0.17, -0.27) .. controls +(87:0.01) and +(-143:0.02) .. (-0.15, -0.23) .. controls +(37:0.03) and +(127:0.02) .. (-0.08, -0.24) .. controls +(-53:0.02) and +(63:0.02) .. (-0.08, -0.29) .. controls +(-24:0.02) and +(106:0.02) .. (-0.04, -0.33) -- (-0.09, -0.37) -- (-0.09, -0.37) -- (-0.14, -0.4) -- cycle
+							(-0.06, -0.4) .. controls +(-142:0.02) and +(-17:0.02) .. (-0.12, -0.41) -- (-0.04, -0.35) .. controls +(-90:0.02) and +(37:0.02) .. (-0.06, -0.4) -- cycle;
+							
+							\foreach \diem/\goc in {}{
+								\fill (\diem) circle (1pt) node[shift={(\goc:7pt)}, font=\scriptsize, red]{\diem};
+							}
+						\end{scope}     
+				}}
+				\pic[scale=1,xshift=0 cm,yshift=0 cm] at (4,3.6) {tenpic};
+				\draw[-stealth,cyan,ultra thick] (3)--(6) node[above] {$\overrightarrow{T_1}$};
+				\draw[-stealth,cyan,ultra thick] (3)--(7) node[above] {$\overrightarrow{T_2}$};
+				\draw[-stealth,cyan,ultra thick] (r.center)--++(0,-1) node[below] {$\overrightarrow{P}$};
+				%Hệ quy chiếu Oxy
+				\def\gOxy{0}
+				\path 
+				(2,2) coordinate (O) node[below] {$O$}
+				+(0+\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[below] {$x$};
+				\draw[-stealth] (O)--(y) node[left] {$y$};
+				
+			\end{tikzpicture}
+		\end{center}
+		Trọng lượng của con khỉ là $P=mg=7 \cdot 9{,}8=68{,}6$\,(N).\\
+		Khi vật cân bằng, ta có $\overrightarrow{T}_1+\overrightarrow{T}_2+\overrightarrow{P}=\overrightarrow{0}$.\\
+		Chiếu lên các trục tọa độ, ta có hệ phương trình
+		\[
+		\heva{
+			& T_1\sin18^{\circ}+T_2\sin26^{\circ}-P=0 \quad (1) \\
+			& T_1\cos18^{\circ}=T_2\cos26^{\circ} \quad (2)
+		}
+		\]
+		Từ $(1)$ và $(2)$ suy ra $T_1=88{,}6$\,N và $T_2=93{,}9$\,N.
+	}
+\end{ex}
+%\textbf{II. BÀI TẬP LUYỆN TẬP}\\
+%\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án}\\
+%\setcounter{ex}{0}
+
+%%%=============EX_33=============%%%
+\begin{ex}
+	Trọng lực là
+	\choice
+	{lực nâng do Trái Đất tác dụng lên vật}
+	{\True lực hấp dẫn do Trái Đất tác dụng lên vật gây ra cho vật gia tốc rơi tự do}
+	{lực do vật nén do vật tác dụng lên lên Trái Đất ở vị trí ngay bề mặt Trái Đất}
+	{lực do vật hút Trái Đất ở vị trí ngay bề mặt Trái Đất}
+	\loigiai{
+		Trọng lực là trường hợp riêng của lực hấp dẫn, là lực hút của Trái Đất tác dụng lên vật, làm cho vật rơi tự do với gia tốc $g$.
+	}
+\end{ex}
+%%%=============EX_34=============%%%
+\begin{ex}
+	Ở gần Trái Đất, trọng lực có chiều
+	\choice
+	{từ trái qua phải}
+	{từ phải qua trái}
+	{\True từ trên xuống dưới}
+	{từ dưới lên trên}
+	\loigiai{
+		Theo quy ước, chiều của trọng lực là chiều từ trên xuống dưới, hướng về tâm Trái Đất.
+	}
+\end{ex}
+%%%=============EX_35=============%%%
+\begin{ex}
+	Trọng lượng của một vật nằm yên trên mặt đất là
+	\choice
+	{\True độ lớn của trọng lực tác dụng lên vật và có công thức $P=mg$}
+	{trọng lực tác dụng lên vật và có công thức $P=mg$}
+	{độ lớn của trọng lực tác dụng lên vật và có công thức $\overrightarrow{P}=mg$}
+	{trọng lực tác dụng lên vật và có công thức $\overrightarrow{P}=mg$}
+	\loigiai{
+		Trọng lượng là độ lớn của trọng lực, là một đại lượng vô hướng, được tính bằng công thức $P=mg$.
+	}
+\end{ex}
+%%%=============EX_36=============%%%
+\begin{ex}
+	\hinhphai{
+	Dùng một lực kế như hình bên, biết rằng khi treo vật vào phía dưới thì số chỉ lực kế cho biết
+	\choice
+	{\True trọng lượng vật là $2$\,N}
+	{khối lượng của vật là $2$\,kg}
+	{khối lượng vật là $3$\,N}
+	{trọng lượng tác dụng vào vật là $3$\,N}
+	}{
+	\begin{center}
+		\tikzset{
+			pics/dynamometer/.style={
+				code={
+					\tikzset{dynamometer/.cd, #1}
+					
+					%% Ring
+					\draw[dynamometer/ring] (2,24) circle[radius=1.5];
+					\draw[dynamometer/ring connection] (2,22.5) -- ++(0,-3);
+					\coordinate (-ring-top) at (2,25.5);
+					
+					%% Hook
+					\draw[dynamometer/hook] (2,{10+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}}) -- ++(0,-11.5) arc[start angle=90, end angle=360, radius=1.7];
+					\coordinate (-hook-top) at (2,{-1.5+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}});
+					\coordinate (-hook-center) at (2,{-3.2+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}});
+					\coordinate (-hook-bottom) at (2,{-4.9+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}});
+					
+					%% Shape of the dynamometer
+					\draw[dynamometer/meter] (3.5,21) rectangle ++(-3,-12); 
+					
+					%% Scale
+					% Vertical line
+					\draw[dynamometer/scale] (2,20) -- ++(0,-10); 
+					
+					% Graduation with red marker
+					\foreach \i in {0,...,20} {
+						\draw[dynamometer/tick] (1.5,{10+0.5*\i}) -- ++(1,0);
+					}
+					\coordinate (-marker) at (2,{10+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}});
+					\draw[dynamometer/marker] (1.5,{10+0.5*\pgfkeysvalueof{/tikz/dynamometer/marker position}}) -- ++(1,0);
+					\node[dynamometer/marker label] at (-marker) (-marker-label) {\pgfkeysvalueof{/tikz/dynamometer/marker label content}};
+				}
+			},
+			dynamometer/marker position/.initial={5},
+			dynamometer/ring/.style={line width=6pt},
+			dynamometer/ring connection/.style={line width=3pt},
+			dynamometer/hook/.style={line width=2pt, gray, rounded corners},
+			dynamometer/meter/.style={line width=3pt, fill=lightgray, rounded corners},
+			dynamometer/scale/.style={line width=3pt},
+			dynamometer/tick/.style={line width=0.5pt},
+			dynamometer/marker/.style={line width=1pt, red},
+			dynamometer/marker label/.style={right=0.5cm},
+			dynamometer/marker label content/.initial={},
+		}
+		\begin{tikzpicture}
+			
+			\pic[scale=.2,transform shape] (mymeter) at (0,0) {dynamometer={marker label content={\Huge $2$\,N}, marker label/.append style={circle, fill=gray!10}}};
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = north, outer sep = 0pt, minimum size = 1cm] (c) at (0.4,.3) {};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	}
+
+	
+	\loigiai{
+		Lực kế đo độ lớn của lực. Khi treo vật, lực kế chỉ giá trị trọng lượng của vật. Đơn vị đo là Newton (N).
+	}
+\end{ex}
+%%%=============EX_37=============%%%
+\begin{ex}
+	Chọn phát biểu đúng khi nói về trọng lượng và khối lượng?
+	\choice
+	{Khi đem vật từ nơi này đến nơi khác thì cả trọng lượng và khối lượng đều không đổi}
+	{Khi đem vật từ nơi này đến nơi khác thì cả trọng lượng và khối lượng đều thay đổi}
+	{Khi đem vật từ nơi này đến nơi khác thì trọng lượng không đổi, khối lượng thay đổi}
+	{\True Khi đem vật từ nơi này đến nơi khác thì trọng lượng thay đổi, khối lượng không đổi}
+	\loigiai{
+		Khối lượng là lượng chất chứa trong vật, là một hằng số. Trọng lượng $P=mg$ phụ thuộc vào gia tốc trọng trường $g$, mà $g$ thay đổi theo vị trí địa lý, do đó trọng lượng thay đổi.
+	}
+\end{ex}
+%%%=============EX_38=============%%%
+\begin{ex}
+	Lực căng dây
+	\choice
+	{cùng chiều với lực do vật kéo dãn dây}
+	{\True ngược chiều với lực do vật kéo dãn dây}
+	{vuông góc với lực do vật kéo dãn dây và hướng lên trên}
+	{vuông góc với lực do vật kéo dãn dây và hướng xuống dưới}
+	\loigiai{
+		Lực căng dây có bản chất là lực đàn hồi, xuất hiện để chống lại sự kéo dãn, do đó nó ngược chiều với lực làm dãn dây.
+	}
+\end{ex}
+%%%=============EX_39=============%%%
+\begin{ex}
+	Một vật có khối lượng $4$\,kg được treo vào sợi dây và đứng yên. Lấy $g=9{,}8$\,m/s$^2$. Lực căng dây của vật bằng
+	\choice
+	{$2{,}45$\,N}
+	{\True $39{,}2$\,N}
+	{$3{,}92$\,N}
+	{$24{,}5$\,N}
+	\loigiai{
+		Khi vật đứng yên, lực căng dây cân bằng với trọng lực tác dụng lên vật.
+		$T=P=mg=4 \cdot 9{,}8 = 39{,}2$\,(N).
+	}
+\end{ex}
+%%%=============EX_40=============%%%
+\begin{ex}
+	Một vật có khối lượng $m$ đặt ở nơi có gia tốc trọng trường $g$. Phát biểu nào sau đây sai?
+	\choice
+	{Trọng lực có độ lớn được xác định bởi biểu thức $P=mg$}
+	{Điểm đặt của trọng lực là trọng tâm của vật}
+	{\True Trọng lực tỉ lệ nghịch với khối lượng của vật}
+	{Trọng lực là lực hút của Trái Đất tác dụng lên vật}
+	\loigiai{
+		Từ biểu thức $P=mg$, ta thấy trọng lực $P$ tỉ lệ thuận với khối lượng $m$ của vật.
+	}
+\end{ex}
+%%%=============EX_41=============%%%
+\begin{ex}
+	Trong các trường hợp sau nào cho ta biết trọng lượng nhỏ hơn trọng lực
+	\begin{enumerate}[I.]
+		\item Vật nằm yên trên mặt phẳng ngang.
+		\item Vật nằm yên trên mặt phẳng nghiêng.
+		\item Vật treo vào sợi dây kéo lên nhậnh dần đều theo phương thẳng đứng.
+		\item Vật treo vào sợi dây kéo lên chậm dần đều theo phương thẳng đứng.
+	\end{enumerate}
+	\choice
+	{I, II}
+	{II, III}
+	{III, IV}
+	{\True II, IV}
+	\loigiai{
+		II. Vật nằm yên trên mặt phẳng nghiêng, áp lực lên mặt phẳng là $N=P\cos\alpha < P$. Trọng lượng nhỏ hơn trọng lực.
+		IV. Vật kéo lên chậm dần đều, gia tốc $a<0$. Lực căng $T=m(g+a) < mg=P$. Trọng lượng nhỏ hơn trọng lực.
+	}
+\end{ex}
+%%%=============EX_42=============%%%
+\begin{ex}
+	Một sợi dây chỉ chịu được lực căng tối đa $5{,}8$\,N. Hỏi khi treo vật có khối lượng 5 kg theo phương thẳng đứng vào sợi dây trên thì dây có đứt không? (lấy $g=9{,}8$\,m/s$^2$)
+	\choice
+	{\True Dây có bị đứt}
+	{Nếu vật kích thước nhỏ thì dây không đứt}
+	{Dây không bị đứt}
+	{Nếu vật kích thước lớn thì dây sẽ đứt}
+	\loigiai{
+		Khi vật cân bằng, lực căng dây bằng trọng lượng của vật $T=P=mg=5 \cdot 9{,}8 = 49$\,(N).
+		Vì $T=49$\,N $> T_{\max}=5{,}8$\,N nên dây sẽ bị đứt.
+	}
+\end{ex}
+%%%=============EX_43=============%%%
+\begin{ex}
+	Một quyển sách nằm trên mặt bàn nằm ngang như hình vẽ. Trọng lượng của vật là số đo độ lớn của lực
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\l{4}
+			\path
+			(0,0) coordinate (T0)
+			+(\l,0) coordinate (T1)
+			;
+			\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+			\draw[thick] (T1)--(T0);
+			
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = orange!10, anchor = south, outer sep = 0pt, minimum width = 2cm, minimum height = .5cm, rotate = 0] (1) at (2.5,0) {};
+			\draw[-stealth,cyan,thick] (1.center)--++(0,-1.5) node[right] {$\overrightarrow{P_1}$};
+			\draw[-stealth,cyan,thick] (1.center)--++(0,1.5) node[right] {$\overrightarrow{N_1}$};
+			
+			\draw[-stealth,cyan,thick] (2,-.1)--++(0,-2) node[left] {$\overrightarrow{P_2}$};
+			\draw[-stealth,cyan,thick] (2,-.1)--++(0,2) node[left] {$\overrightarrow{N_2}$};
+			\draw[-stealth,cyan,thick] (2.25,-.1)--++(0,-1.5) node[below] {$\overrightarrow{Q}$};
+			\draw[ultra thick] (T0)--++(0,-2)
+			(T1)--++(0,-2)
+			;
+			\fill (1.center) circle (2pt)
+			(2,-.1) circle (2pt)
+			;
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{lực $N_2$}
+	{lực $P_1$}
+	{\True lực $Q$}
+	{lực $P_2$}
+	\loigiai{
+		Trọng lượng của vật là độ lớn áp lực mà vật đè lên mặt đỡ (mặt bàn). Trong hình vẽ, đó là lực $\overrightarrow{Q}$.
+	}
+\end{ex}
+%%%=============EX_44=============%%%
+\begin{ex}
+	Đặt thanh $AB$ có khối lượng không đáng kể nằm ngang, đầu $A$ gắn vào tường như một bản lề, đầu $B$ nối với tường bằng dây $BC$. Treo vào $B$ một vật có khối lượng $3$\,kg, cho $AB=40$\,cm, $AC=30$\,cm như hình vẽ $27$. Lấy $g=10$\,m/s$^2$. Lực căng trên dây $BC$ là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\h{5}
+			\path
+			(0,0) coordinate (T0)
+			+(0,\h) coordinate (T1)
+			;
+			\fill[pattern = north east lines] (T0) rectangle ++(-.2,\h);
+			\draw[thick] (T1)--(T0);
+			
+			\path
+			(3,3) coordinate (0)
+			(0,3) coordinate (1)
+			(0,5) coordinate (2)
+			;
+			
+			\draw (1)--(0)--(2);
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (v) at (3,2) {};
+			\draw (v.90)--(0);
+			
+			\foreach \x/\g/\l in {0/0/B,2/90/C,1/45/A}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$30$\,N}
+	{$40$\,N}
+	{\True $50$\,N}
+	{$50\sqrt{3}$\,N}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\h{5}
+				\path
+				(0,0) coordinate (T0)
+				+(0,\h) coordinate (T1)
+				;
+				\fill[pattern = north east lines] (T0) rectangle ++(-.2,\h);
+				\draw[thick] (T1)--(T0);
+				
+				\path
+				(3,3) coordinate (0)
+				(0,3) coordinate (1)
+				(0,5) coordinate (2)
+				;
+				
+				\draw (1)--(0)--(2);
+				%\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (v) at (3,2) {};
+				%\draw (v.90)--(0);
+				
+				
+				%%%Lực
+				\path
+				(0)+(180:2) coordinate (3)
+				($(3)!1mm!90:(0)$) coordinate (0')
+				(intersection of 3--0' and 2--0) coordinate (4)
+				($(3)+(0)-(4)$) coordinate (5)
+				
+				
+				;
+				
+				\draw[-stealth,cyan,ultra thick] (0)--(4) node[above] {$\overrightarrow{T_{BC}}$};
+				\draw[-stealth,cyan,ultra thick] (0)--(5) node[below] {$\overrightarrow{P}$};
+				\draw[-stealth,cyan,ultra thick] (0)--++(2,0) node[below] {$\overrightarrow{N}$};
+				\draw[-stealth,orange,ultra thick] (0)--(3) node[above left] {$\overrightarrow{F}$};
+				\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 4--0--3};
+				
+				
+				
+				\draw[dashed,thin] (4)--(3)--(5);
+				\foreach \x/\g/\l in {0/90/B,2/90/C,1/45/A,4/0/,3/0/}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+				
+				
+			\end{tikzpicture}
+		\end{center}
+		Trọng lượng của vật $P=mg=3 \cdot 10 = 30$\,(N).\\
+		Tại điểm $B$, hệ cân bằng dưới tác dụng của ba lực $\overrightarrow{P}$, lực căng $\overrightarrow{T}_{BC}$ và lực nén của thanh $\overrightarrow{N}_{AB}$.\\
+		Ta có $\overrightarrow{P}+\overrightarrow{T}_{BC}+\overrightarrow{N}_{AB}=\overrightarrow{0}$.\\
+		Xét tam giác lực đồng dạng với tam giác $ABC$, ta có $\dfrac{T_{BC}}{BC}=\dfrac{P}{AC}$.\\
+		Độ dài $BC=\sqrt{AB^2+AC^2}=\sqrt{40^2+30^2}=50$\,cm.
+		$T_{BC}=P \cdot \dfrac{BC}{AC}=30 \cdot \dfrac{50}{30}=50$\,(N).
+	}
+\end{ex}
+%%%=============EX_45=============%%%
+\begin{ex}
+	Nếu bỏ qua sức cản không khí. Vật nào sau đây ở trạng thái tăng trọng lượng?
+	\choice
+	{Quyển sách đặt nằm yên trên bàn nằm ngang}
+	{Quyển sách chuyển động thẳng đều trên mặt bàn nằm ngang}
+	{\True Quyển sách đặt trong thang máy kéo lên thẳng nhanh dần đều}
+	{Quyển sách được thả rơi tự do từ tầng lầu xuống mặt đất}
+	\loigiai{
+		Trạng thái tăng trọng lượng xảy ra khi áp lực của vật lên giá đỡ lớn hơn trọng lực.
+		Khi thang máy đi lên nhanh dần đều, chọn chiều dương hướng lên, $a>0$.
+		$N-P=ma \Rightarrow N=P+ma > P$.
+	}
+\end{ex}
+%%%=============EX_46=============%%%
+\begin{ex}
+	Trường hợp nào sau đây lực căng dây đóng vai trò là lực cản?
+	\choice
+	{Một cần cẩu đang kéo một vật đi lên cao theo phương thẳng đứng}
+	{Một rơ moóc bằng một sợi cáp trên mặt đường nằm ngang}
+	{\True Một cần cẩu đang hạ một thùng container từ trên cao xuống thấp}
+	{Một người đang kéo một thùng nước từ dưới giếng lên trên bờ}
+	\loigiai{
+		Khi hạ một thùng container xuống, chuyển động có chiều hướng xuống. Lực căng dây hướng lên, ngược chiều chuyển động nên đóng vai trò là lực cản, hãm vật lại để không rơi tự do.
+	}
+\end{ex}
+%%%=============EX_47=============%%%
+\begin{ex}
+	Cho một vật có khối lượng $3$\,kg được treo như hình vẽ, với dây treo hợp với phương thẳng đứng một góc $30^{\circ}$. Lấy $g=10$\,m/s$^2$. Lực căng của dây là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(1.5,0) coordinate (O)
+			+(120:3) coordinate (B)
+			(0,0) coordinate (A)
+			;
+			
+			\draw[thick] (0,-1)--++(0,5);
+			\fill[pattern = north east lines] (0,-1) rectangle ++(-.2,5);
+			
+			
+			
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 3cm] (c) at (1.5,0) {};
+			
+			\foreach \x/\g in {O/200,B/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			\draw[thick] (B)--(O);
+			\draw[thin] pic[draw, angle radius = 28pt, "$30^\circ$", angle eccentricity = 1.2]{ angle = A--B--O};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $20\sqrt{3}$\,N}
+	{$10\sqrt{3}$\,N}
+	{$20\sqrt{2}$\,N}
+	{$10\sqrt{2}$\,N}
+	\loigiai{
+		Trọng lượng của vật $P=mg=3 \cdot 10 = 30$\,(N).\\
+		Vật cân bằng dưới tác dụng của trọng lực $\overrightarrow{P}$, lực căng dây $\overrightarrow{T}$ và phản lực của tường $\overrightarrow{N}$.\\
+		Vật cân bằng nên $\overrightarrow{P}+\overrightarrow{T}+\overrightarrow{N}=\overrightarrow{0}$.\\
+		Chiếu lên phương thẳng đứng (trục $Oy$), ta có\\ $T\cos30^{\circ}-P=0\Rightarrow T=\dfrac{P}{\cos30^{\circ}}=\dfrac{30}{\frac{\sqrt{3}}{2}}=\dfrac{60}{\sqrt{3}}=20\sqrt{3}$\,(N).
+	}
+\end{ex}
+%%%=============EX_48=============%%%
+\begin{ex}
+	Cho cơ hệ ròng rọc như hình vẽ, các ròng rọc và dây nối nhẹ có khối lượng không đáng kể, đây nối không co giãn. Phát biểu nào sau đây là đúng?
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			%Vi tri va kich thuoc cua tam rong rong
+			\def\x{0}
+			\def\y{0}
+			\def\r{1}
+			\def\daytrai{3} %Chieu dai day trai
+			%\def\dayphai{2} %Chieu dai day phai
+			\def\maubullet{black}
+			%%Ròng rọc cố định
+			\node[circle,
+			draw=\maubullet, ultra thick,
+			fill=none,
+			minimum size=\r cm,
+			] 
+			(R) at (\x,\y) {}; 
+			%%Ròng rọc động
+			\node[circle,
+			draw=\maubullet, ultra thick,
+			fill=none,
+			minimum size=\r cm,
+			] 
+			(R1) at (\x+\r,\y-2) {}; 
+			
+			%Ve day mac
+			\draw[\maubullet,thin] (R.west)--++(0,-\daytrai) coordinate (m1);
+			%Moc treo
+			\node[
+			trapezium,
+			rounded corners=4pt,
+			draw = \maubullet!80,
+			text = brown,
+			fill = \maubullet!20,
+			opacity=0.5,
+			trapezium stretches = true,
+			minimum width = 0 cm, anchor=south,
+			outer sep = -5 pt,
+			trapezium angle = 135,
+			minimum height = \r cm] (t) at (\x,\y) {};
+			%Gia treo
+			\fill[pattern= north west lines,pattern color=\maubullet,yshift=-5pt] ($(t.north)+(-2,0)+(0,5pt)$) rectangle ($(t.north)+(4,0.3)+(0,5pt)$);
+			\draw[ultra thick,yshift=5pt] ($(t.north)+(-2,0)+(0,5pt)$) -- ($(t.north)+(4,0)+(0,5pt)$);
+			% Tam rong roc
+			\fill[\maubullet]
+			(\x,\y) circle (2pt)
+			(R1.center) circle (2pt)
+			;
+			%Vật treo
+			\node[draw=\maubullet,trapezium,rounded corners=1pt,fill=\maubullet!20,text=white, minimum height=0.7cm,anchor=north] (v) at ($(R1.center)+(0,-3)$) {};
+			%Dây treo
+			\draw[thin] 
+			(R.0)--(R1.180)
+			(R1.0)--++(0,\y+2.8)
+			(v.90)--(R1.center)
+			;
+			\path
+			(R.180)+(0,-3) coordinate (diem1)
+			(R.180)+(0,-4) coordinate (diem2)
+			;
+			\draw[decorate, decoration={coil, aspect=0.3, segment length=.5mm, amplitude=1 mm, pre length=2mm, post length=2mm}] (diem1) -- (diem2)
+			;
+			\draw[thick] ($(diem1)+(-.2,0)$) rectangle ($(diem2)+(.2,0)$) ;
+			
+			%Lực
+			\draw[line width=.5 mm,-stealth]
+			(diem2)--++(0,-1) node[right] {};
+			
+			\draw[ultra thick,-stealth]
+			(v.center)--++(0,-1) node[right] {$\overrightarrow{P}$};
+			\draw[ultra thick,-stealth]
+			(v.90)--++(0,1) node[right] {$\overrightarrow{T'}$};
+			\draw[ultra thick,-stealth]
+			(R1.center)--++(0,-1) node[right] {$\overrightarrow{T}$};
+			\draw[ultra thick,-stealth]
+			(R1.0)--++(0,1) node[right] {$\overrightarrow{T_2}$};
+			\draw[ultra thick,-stealth]
+			(R1.180)--++(0,1) node[right] {$\overrightarrow{T_1}$};
+			
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$T_1=P$}
+	{$T_1=T'$}
+	{\True $T=2\cdot T_2$}
+	{$T_1=P$}
+	\loigiai{
+		Xét sự cân bằng của vật $P$, ta có $T=P$.\\
+		Xét sự cân bằng của ròng rọc động, ta có $T = T_2 + T_2 = 2T_2$.
+		Vậy $P=2T_2$.
+	}
+\end{ex}
+%%%=============EX_49=============%%%
+\begin{ex}
+	Một cần cẩu kéo một thùng containner khối lượng $5$ tấn từ trạng thái nghỉ lên độ cao $16$\,m trong thời gian $4$ giây bằng một sợi dây cáp. Lấy $g=10$\,m/s$^2$. Lực căng của dây cáp là
+	\choice
+	{\True $60\,000$\,N}
+	{$40\,000$\,N}
+	{$50\,000$\,N}
+	{$80\,000$\,N}
+	\loigiai{
+		Đổi $m=5$ tấn $=5\,000$\,kg.\\
+		Vật chuyển động nhanh dần đều, gia tốc của chuyển động là $s=\dfrac{1}{2}at^2 \Rightarrow a=\dfrac{2s}{t^2}=\dfrac{2 \cdot 16}{4^2}=2$\,(m/s$^2$).\\
+		Áp dụng định luật II Newton (chiều dương hướng lên) $T-P=ma$.\\
+		$T=P+ma=m(g+a)=5\,000 \cdot (10+2) = 60\,000$\,(N).
+	}
+\end{ex}
+%%%=============EX_50=============%%%
+\begin{ex}
+	Một người khối lượng $60$\,kg đứng trong thang máy, thang đang đi xuống nhanh dần đều với gia tốc $2$\,m/s $^2$. Lấy $g=10$\,m/s$^2$. Trọng lượng người này trong thang máy là
+	\choice
+	{$600$\,N}
+	{\True $480$\,N}
+	{$720$\,N}
+	{$540$\,N}
+	\loigiai{
+		Trọng lượng của người trong thang máy là áp lực $N$ người đó tác dụng lên sàn.
+		Chọn chiều dương hướng xuống. Áp dụng định luật II Newton $P-N=ma$.
+		$N=P-ma=m(g-a)=60 \cdot (10-2)=480$\,(N).
+	}
+\end{ex}
+%%%=============EX_51=============%%%
+\begin{ex}
+	Chọn phát biểu sai. Độ lớn của lực ma sát trượt
+	\choice
+	{\True phụ thuộc vào diện tích tiếp xúc của vật}
+	{không phụ thuộc vào tốc độ của vật}
+	{tỉ lệ với độ lớn của áp lực}
+	{phụ thuộc vào vật liệu và tính chất của hai mặt tiếp xúc}
+	\loigiai{
+		Độ lớn của lực ma sát trượt được xác định bởi công thức $F_{\text{mst}}=\mu_t N$. Nó tỉ lệ với áp lực $N$, phụ thuộc vào vật liệu và tình trạng của hai mặt tiếp xúc (thông qua hệ số $\mu_t$), nhưng không phụ thuộc vào diện tích tiếp xúc hay tốc độ của vật.
+	}
+\end{ex}
+%%%=============EX_52=============%%%
+\begin{ex}
+	Hệ số ma sát trượt
+	\choice
+	{không phụ thuộc vào vật liệu và tình chất của hai mặt tiếp xúc}
+	{luôn bằng với hệ số ma sát nghỉ}
+	{\True không có đơn vị}
+	{có giá trị lớn nhất bằng $1$}
+	\loigiai{
+		Từ công thức $F_{\text{mst}}=\mu_t N$, ta có $\mu_t=\dfrac{F_{\text{mst}}}{N}$. Vì $F_{\text{mst}}$ và $N$ đều có đơn vị là lực (N), nên hệ số ma sát trượt $\mu_t$ không có đơn vị.
+	}
+\end{ex}
+%%%=============EX_53=============%%%
+\begin{ex}
+	Chọn ý sai. Lực ma sát nghỉ
+	\choice
+	{có hướng ngược với hướng của lực tác dụng có xu hướng làm vật chuyển động}
+	{có độ lớn bằng độ lớn của lực tác dụng có xu hướng làm vật chuyển động, khi vật còn chưa chuyển động}
+	{có phương song song với mặt tiếp xúc}
+	{\True là một lực luôn có hại}
+	\loigiai{
+		Lực ma sát nghỉ có vai trò rất quan trọng và có lợi trong nhiều trường hợp, ví dụ như giúp con người, xe cộ di chuyển, giữ các vật đứng yên. Do đó, nói nó luôn có hại là sai.
+	}
+\end{ex}
+%%%=============EX_54=============%%%
+\begin{ex}
+	Hệ số ma sát trượt là $\mu_t$, phản lực tác dụng lên vật là N. Lực ma sát trượt tác dụng lên vật là $F_{mst}$. Chọn hệ thức đúng:
+	\choice
+	{$F_{mst}=\dfrac{N}{\mu_t}$}
+	{$F_{mst}=\mu_tN^2$}
+	{$F_{mst}=\mu_t^2N$}
+	{\True $F_{mst}=\mu_tN$}
+	\loigiai{
+		Công thức tính độ lớn lực ma sát trượt là $F_{\text{mst}}=\mu_t N$, trong đó $\mu_t$ là hệ số ma sát trượt và $N$ là độ lớn của áp lực (hoặc phản lực pháp tuyến).
+	}
+\end{ex}
+%%%=============EX_55=============%%%
+\begin{ex}
+	Khi tăng lực ép của tiếp xúc giữa hai vật thì hệ số ma sát giữa hai mặt tiếp xúc
+	\choice
+	{tăng lên}
+	{giảm đi}
+	{\True không đổi}
+	{tăng rồi giảm}
+	\loigiai{
+		Hệ số ma sát trượt $\mu_t$ chỉ phụ thuộc vào bản chất vật liệu và tình trạng của hai bề mặt tiếp xúc, không phụ thuộc vào lực ép hay diện tích tiếp xúc.
+	}
+\end{ex}
+%%%=============EX_56=============%%%
+\begin{ex}
+	Khi vật nằm cân bằng dưới tác dụng của ngoại lực thì chiều của lực ma sát nghỉ
+	\choice
+	{ngược chiều với vận tốc của vật}
+	{ngược chiều với gia tốc của vật}
+	{\True ngược chiều với thành phần ngoại lực song song với mặt tiếp xúc}
+	{vuông góc với mặt tiếp xúc}
+	\loigiai{
+		Lực ma sát nghỉ xuất hiện để chống lại xu hướng chuyển động do ngoại lực gây ra. Do đó, nó có chiều ngược với thành phần ngoại lực song song với mặt tiếp xúc để giữ cho vật cân bằng.
+	}
+\end{ex}
+%%%=============EX_57=============%%%
+\begin{ex}
+	Một vật lúc đầu nằm trên một mặt phẳng nhám nằm ngang. Sau khi được truyền một vận tốc đầu, vật chuyển động chậm dần vì có
+	\choice
+	{\True lực ma sát}
+	{lực tác dụng ban đầu}
+	{phản lực}
+	{quán tính}
+	\loigiai{
+		Sau khi được truyền vận tốc đầu, vật chỉ còn chịu tác dụng của trọng lực, phản lực và lực ma sát. Lực ma sát ngược chiều chuyển động, đóng vai trò lực cản làm vật chuyển động chậm dần rồi dừng lại.
+	}
+\end{ex}
+%%%=============EX_58=============%%%
+\begin{ex}
+	Cho các hiện tượng sau:
+	\begin{enumerate}[(1)]
+		\item Khi đi trên sàn đá hoa mới lau dễ bị ngã.
+		\item Ô tô đi trên đường đất mềm có bùn dễ bị sa lầy.
+		\item Giày đi mãi đế bị mòn gót.
+		\item Phải bôi nhựa thông vào dây cung ở cần kéo nhị (đàn cò).
+	\end{enumerate}
+	Số hiện tượng mà ma sát có lợi là:
+	\choice
+	{$1$}
+	{$2$}
+	{\True $3$}
+	{$4$}
+	\loigiai{
+		(1) Ma sát ít nên có hại.
+		(2) Ma sát ít nên có hại.
+		(3) Ma sát làm mòn đế giày là có hại.
+		(4) Bôi nhựa thông để tăng ma sát, giúp tạo ra âm thanh, là có lợi.
+		Tuy nhiên, câu hỏi có thể hiểu là "số hiện tượng liên quan đến ma sát có lợi". Trong trường hợp đi lại, ma sát là có lợi, sàn trơn (ma sát ít) là có hại. Ô tô đi được là nhờ ma sát, sa lầy (ma sát ít) là có hại.
+		Nếu hiểu theo nghĩa ma sát có lợi là ma sát giúp thực hiện mục đích mong muốn:
+		- Cần ma sát để đi (lợi) -> (1) là ma sát ít (hại).
+		- Cần ma sát để xe chạy (lợi) -> (2) là ma sát ít (hại).
+		- Ma sát làm mòn giày (hại).
+		- Cần ma sát để kéo đàn (lợi) -> (4) là tăng ma sát (lợi).
+		Theo cách hiểu thông thường, các trường hợp ma sát có lợi là khi nó giúp ta đi lại, di chuyển. Hiện tượng (1), (2) mô tả sự thiếu ma sát gây hại, suy ra ma sát là có lợi. Hiện tượng (4) tăng ma sát là có lợi. Chỉ có (3) là ma sát có hại. Vậy có 3 trường hợp.
+	}
+\end{ex}
+%%%=============EX_59=============%%%
+\begin{ex}
+	Trong các trường hợp dưới đây trường hợp nào ma sát có ích?
+	\choice
+	{Ma sát làm mòn lốp xe}
+	{\True Ma sát làm ô tô qua được chỗ lầy}
+	{Ma sát sinh ra giữa trục xe và bánh xe}
+	{Ma sát sinh ra khi vật trượt trên mặt sàn}
+	\loigiai{
+		Ma sát nghỉ giữa lốp xe và mặt đường giúp xe tiến về phía trước. Khi qua chỗ lầy, cần tăng ma sát để xe không bị trượt bánh tại chỗ. Đây là ma sát có ích. Các trường hợp còn lại đều là ma sát có hại.
+	}
+\end{ex}
+%%%=============EX_60=============%%%
+\begin{ex}
+	Chọn câu đúng trong các câu sau đây.
+	\choice
+	{Hệ số ma sát trượt phụ thuộc vào diện tích bề mặt tiếp xúc giữa hai vật}
+	{\True Hệ số ma sát trượt phụ thuộc vào bản chất bề mặt tiếp xúc giữa hai vật}
+	{Hệ số ma sát trượt phụ thuộc áp lực lên mặt tiếp xúc}
+	{Hệ số ma sát trượt tỉ lệ với khối lượng hai vật tiếp xúc}
+	\loigiai{
+		Hệ số ma sát trượt $\mu_t$ là một đại lượng đặc trưng cho bản chất và tình trạng của hai bề mặt tiếp xúc (ví dụ: gỗ trên thép, cao su trên bê tông, bề mặt nhẵn hay gồ ghề,...).
+	}
+\end{ex}
+%%%=============EX_61=============%%%
+\begin{ex}
+	Chọn câu sai.
+	\choice
+	{Lực ma sát trượt chỉ xuất hiện khi có sự trượt tương đối giữa vật này lên vật khác}
+	{Hướng của lực ma sát trượt tiếp tuyến với mặt tiếp xúc và ngược chiều chuyển động tương đối}
+	{Viên gạch nằm yên trên mặt phẳng nghiêng nhờ có tác dụng của lực ma sát}
+	{\True Lực ma sát trượt tác dụng lên vật luôn lớn hơn trọng lượng của vật đó}
+	\loigiai{
+		Độ lớn lực ma sát trượt $F_{\text{mst}}=\mu_t N$. Tùy thuộc vào giá trị của $\mu_t$ và áp lực $N$, lực ma sát trượt có thể lớn hơn, nhỏ hơn hoặc bằng trọng lượng của vật. Không có quy tắc nào nói rằng nó luôn lớn hơn trọng lượng.
+	}
+\end{ex}
+%%%=============EX_62=============%%%
+\begin{ex}
+	Chọn phát biểu đúng.
+	\choice
+	{Lực ma sát trượt phụ thuộc vào diện tích hai mặt tiếp xúc}
+	{\True Hệ số ma sát trượt phụ thuộc vào vật liệu và tình trạng của hai mặt tiếp xúc}
+	{Lực ma sát trượt không phụ thuộc vào độ lớn của áp lực}
+	{Hệ số ma sát trượt phụ thuộc vào khối lượng của vật trượt}
+	\loigiai{
+		Hệ số ma sát trượt $\mu_t$ là đại lượng đặc trưng cho vật liệu và tình trạng (nhẵn, gồ ghề, khô, ướt,...) của hai bề mặt tiếp xúc.
+	}
+\end{ex}
+%%%=============EX_63=============%%%
+\begin{ex}
+	Phát biểu nào sau đây không đúng khi nói về lực ma sát trượt?
+	\choice
+	{Lực ma sát trượt xuất hiện để cản trở chuyển động trượt của vật}
+	{Lực ma sát trượt tỷ lệ với áp lực $N$}
+	{\True Lực ma sát trượt phụ thuộc vào diện tích tiếp xúc}
+	{Lực ma sát trượt ngược hướng với hướng chuyển động của vật trượt}
+	\loigiai{
+		Lực ma sát trượt không phụ thuộc vào diện tích của bề mặt tiếp xúc.
+	}
+\end{ex}
+%%%=============EX_64=============%%%
+\begin{ex}
+	Phát biểu nào sau đây không đúng?
+	\choice
+	{Lực ma sát trượt luôn ngược hướng với chuyển động}
+	{\True Lực ma sát nghỉ luôn cân bằng với ngoại lực đặt vào vật}
+	{Khi chịu tác dụng của ngoại lực lớn hon lực ma sát nghỉ cực đại thì ma sát nghỉ chuyển thành ma sát trượt}
+	{Lực ma sát nghỉ còn đóng vai trò là lực phát động}
+	\loigiai{
+		Lực ma sát nghỉ chỉ cân bằng với thành phần ngoại lực song song với mặt tiếp xúc, và chỉ khi ngoại lực đó không vượt quá giá trị cực đại của lực ma sát nghỉ ($F_{\text{msn}} \le F_{\text{msn max}}$). Nếu có các lực khác không cân bằng, vật vẫn có thể chuyển động.
+	}
+\end{ex}
+%%%=============EX_65=============%%%
+\begin{ex}
+	Chọn phát biểu đúng.
+	\choice
+	{Khi vật trượt thẳng đều trên mặt phẳng ngang thì lực ma sát trượt bằng lực ma sát nghỉ}
+	{\True Lực ma sát nghỉ xuất hiện khi ngoại lực tác dụng có xu hướng làm vật chuyển động nhưng vật vẫn đứng yên}
+	{Lực ma sát nghỉ cực đại luôn bằng lực ma sát trượt}
+	{Lực ma sát trượt luôn cân bằng với ngoại lực}
+	\loigiai{
+		Đây là định nghĩa về điều kiện xuất hiện của lực ma sát nghỉ. Nó tồn tại để chống lại xu hướng chuyển động do ngoại lực gây ra.
+	}
+\end{ex}
+%%%=============EX_66=============%%%
+\begin{ex}
+	Phát biểu nào sau đây là không chính xác?
+	\choice
+	{Lực ma sát nghỉ cực đại lớn hơn lực ma sát trượt}
+	{\True Lực ma sát nghỉ luôn luôn cân bằng với ngoại lực đặt vào vật}
+	{Lực ma sát xuất hiện thành từng cặp trực đối đặt vào $2$ vật tiếp xúc}
+	{Khi ngoại lực đặt vào vật làm vật chuyển động hoặc có xu hướng chuyển động sẽ làm phát sinh lực ma sát}
+	\loigiai{
+		Lực ma sát nghỉ chỉ cân bằng với thành phần của ngoại lực song song với mặt tiếp xúc.
+	}
+\end{ex}
+%%%=============EX_67=============%%%
+\begin{ex}
+	Trong các cách viết công thức của lực ma sát trượt dưới đây, cách viết nào đúng?
+	\choice
+	{$F_{mst}=\mu_t\overrightarrow{N}$}
+	{$\overrightarrow{F}_{mst}=\mu_t\overrightarrow{N}$}
+	{\True $F_{mst}=\mu_t\cdot N$}
+	{$\overrightarrow{F}_{mst}=\mu_tN$}
+	\loigiai{
+		Công thức $F_{\text{mst}}=\mu_t N$ là biểu thức vô hướng, thể hiện mối quan hệ về độ lớn giữa lực ma sát trượt ($F_{\text{mst}}$), hệ số ma sát trượt ($\mu_t$), và áp lực ($N$). Viết ở dạng vectơ là không chính xác vì $\overrightarrow{F}_{\text{mst}}$ và $\overrightarrow{N}$ vuông góc với nhau.
+	}
+\end{ex}
+%%%=============EX_68=============%%%
+\begin{ex}
+	Lực ma sát trượt có chiều luôn
+	\choice
+	{\True ngược chiều với vận tốc của vật}
+	{ngược chiều với gia tốc của vật}
+	{cùng chiều với vận tốc của vật}
+	{cùng chiều với gia tốc của vật}
+	\loigiai{
+		Lực ma sát trượt luôn xuất hiện để cản trở sự trượt tương đối giữa hai bề mặt, do đó nó luôn có chiều ngược với chiều vận tốc tương đối của vật.
+	}
+\end{ex}
+%%%=============EX_69=============%%%
+\begin{ex}
+	Chọn phát biểu đúng nhất:
+	\choice
+	{Lực ma sát trượt phụ thuộc diện tích mặt tiếp xúc}
+	{\True Lực ma sát trượt phụ thuộc vào tính chất của các mặt tiếp xúc}
+	{Khi $1$ vật chịu tác dụng của ngoại lực mà vẫn đứng yên thì lực ma sát nghỉ lớn hơn ngoại lực}
+	{Quyển sách nằm yên trên mặt bàn nằm ngang vì trọng lực và lực ma sát nghỉ tác dụng lên quyển sách cân bằng nhau}
+	\loigiai{
+		Tính chất của các mặt tiếp xúc (vật liệu, độ nhám,...) quyết định hệ số ma sát trượt $\mu_t$, từ đó ảnh hưởng trực tiếp đến độ lớn của lực ma sát trượt.
+	}
+\end{ex}
+%%%=============EX_70=============%%%
+\begin{ex}
+	Một vật chuyển động chậm dần
+	\choice
+	{là do có lực ma sát tác dụng vào vật}
+	{có gia tốc âm}
+	{\True có lực kéo nhỏ hơn lực cản tác dụng vào vật}
+	{là do quán tính}
+	\loigiai{
+		Vật chuyển động chậm dần khi hợp lực tác dụng lên vật ngược chiều chuyển động. Điều này xảy ra khi lực cản (như ma sát) lớn hơn lực phát động (lực kéo).
+	}
+\end{ex}
+%%%=============EX_71=============%%%
+\begin{ex}
+	Chọn phát biểu sai.
+	\choice
+	{Hệ số ma sát lăn thường nhỏ hơn hệ số ma sát trượt}
+	{Đối với người, xe cộ lực ma sát nghỉ đóng vai trò lực phát động}
+	{\True Trong đời sống hằng ngày, lực ma sát nghỉ luôn có hại}
+	{Hệ số ma sát nghỉ lớn hơn hệ số ma sát lăn}
+	\loigiai{
+		Lực ma sát nghỉ là rất có lợi. Nếu không có ma sát nghỉ, chúng ta không thể đi lại, xe cộ không thể di chuyển, và các đồ vật sẽ không thể đứng yên.
+	}
+\end{ex}
+%%%=============EX_72=============%%%
+\begin{ex}
+	Một xe có khối lượng $m=5$ tấn đang đứng yên trên mặt phẳng nghiêng $30^{\circ}$ so với mặt ngang. Độ lớn của lực ma sát tác dụng lên xe
+	\choice
+	{lớn hơn trọng lượng của xe}
+	{bằng trọng lượng của xe}
+	{bằng thành phần trọng lực vuông góc với mặt phẳng nghiêng}
+	{\True bằng thành phần trọng lực song song với mặt phẳng nghiêng}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				%Mặt phẳng nghiêng dốc về phía trái
+				\def\l{5}
+				\def\gocnghieng{30}
+				\path
+				(0,0) coordinate (T0)
+				+(\gocnghieng:\l) coordinate (T1)
+				+(\gocnghieng:3) coordinate (V)
+				+(0:1mm) coordinate (T2')
+				($(T0)!(T1)!(T2')$) coordinate (T2)
+				
+				;
+				\shade[top color = gray!50, bottom color=gray!10] (T0)--(T1)--(T2)--cycle;
+				\draw[thick] (T1)--(T0)--(T2)--cycle;
+				
+				%Vật
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = \gocnghieng] (1) at (V) {};
+				
+				
+				%%Lực tác dụng lên vật
+				\def\p{1.5}
+				\draw[-stealth,thick,cyan] (1.center)--++(\gocnghieng:1) node[above] {$\overrightarrow{F_\text{msn}}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90:-\p) node[left] {$\overrightarrow{P}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90+\gocnghieng:{\p*cos(30)}) node[above] {$\overrightarrow{N}$};
+				\draw[-stealth,thick,orange] (1.center)--++(-90+\gocnghieng:{\p*cos(30)}) node[below] {$\overrightarrow{P_y}$};
+				\draw[-stealth,thick,orange] (1.center)--++(180+\gocnghieng:{\p*sin(30)}) node[below left] {$\overrightarrow{P_x}$};
+				
+				
+				%%Đường dóng
+				\draw[dashed,thin] ($(1.center)+(-90+\gocnghieng:{\p*cos(30)})$)--($(1.center)+(90:-\p)$)--($(1.center)+(180+\gocnghieng:{\p*sin(30)})$); 
+				
+				%%Hệ quy chiếu Oxy
+				\def\gOxy{\gocnghieng}
+				\path 
+				(0,2) coordinate (O) node[below] {$O$}
+				+(180+\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[below right] {$x$};
+				\draw[-stealth] (O)--(y) node[above right] {$y$};
+				%%Kí hiệu góc nghiêng
+				\draw[thin] pic[draw, angle radius = 30pt, "$\gocnghieng^\circ$", angle eccentricity = 1.3]{ angle = T2--T0--T1};
+				
+				\foreach \x/\g in {1.center/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+				
+			\end{tikzpicture}
+		\end{center}
+		Để xe đứng yên trên mặt phẳng nghiêng, lực ma sát nghỉ phải cân bằng với thành phần của trọng lực song song với mặt phẳng nghiêng.\\
+		Thành phần này có độ lớn là $P_x = P\sin\alpha = mg\sin30^{\circ}$.\\
+		Do đó, $F_{\text{msn}} = P_x$.
+	}
+\end{ex}
+%%%=============EX_73=============%%%
+\begin{ex}
+	Chọn phát biểu đúng.
+	\choice
+	{Lực ma sát trượt luôn có hại}
+	{Lực ma sát nghỉ luôn có lợi}
+	{Lực ma sát lăn luôn có hại}
+	{\True Lực ma sát trượt thường lớn hơn lực ma sát lăn}
+	\loigiai{
+		Hệ số ma sát lăn thường nhỏ hơn rất nhiều so với hệ số ma sát trượt cho cùng một cặp vật liệu. Do đó, với cùng một áp lực, lực ma sát trượt thường lớn hơn lực ma sát lăn. Đây là lý do người ta phát minh ra bánh xe.
+	}
+\end{ex}
+%%%=============EX_74=============%%%
+\begin{ex}
+	Nhận định sai về lực ma sát nghỉ?
+	\choice
+	{\True lực ma sát nghỉ chỉ xuất hiện khi có tác dụng của ngoại lực vào vật}
+	{Chiều của lực ma sát nghỉ phụ thuộc chiều của ngoại lực}
+	{Độ lớn của lực ma sát nghỉ cũng tỉ lệ với áp lực ở mặt tiếp xúc}
+	{Lực ma sát nghỉ là lực phát động ở các loại xe, tàu hỏa}
+	\loigiai{
+		Ngay cả khi không có ngoại lực tác dụng song song với mặt tiếp xúc, nếu vật ở trên mặt phẳng nghiêng, thành phần của trọng lực song song với mặt phẳng nghiêng sẽ gây ra xu hướng chuyển động và làm xuất hiện lực ma sát nghỉ.
+	}
+\end{ex}
+%%%=============EX_75=============%%%
+\begin{ex}
+	Nhận định sai về lực ma sát trượt?
+	\choice
+	{Lực ma sát trượt luôn cản lại chuyển động của vật bị tác dụng}
+	{\True Lực ma sát nghỉ chỉ xuất hiện khi có chuyển động trượt giữa $2$ vật}
+	{Lực ma sát trượt có chiều ngược lại chuyển động (tương đối) của vật}
+	{Lực ma sát trượt có độ lớn tỉ lệ với áp lực ở mặt tiếp xúc}
+	\loigiai{
+		Đây là nhận định về lực ma sát trượt, nhưng lại dùng thuật ngữ "lực ma sát nghỉ". Lực ma sát trượt xuất hiện khi có chuyển động trượt. Lực ma sát nghỉ xuất hiện khi có xu hướng chuyển động nhưng vật vẫn đứng yên.
+	}
+\end{ex}
+%%%=============EX_76=============%%%
+\begin{ex}
+	Nhận định sai về lực ma sát lăn?
+	\choice
+	{\True Lực ma sát lăn luôn cản lại chuyển động lăn của vật bị tác dụng}
+	{Lực ma sát lăn có độ lớn tỉ lệ với áp lực ở mặt tiếp xúc}
+	{Lực ma sát lăn có tính chất tương tự lực ma sát trượt nhưng hệ số ma sát lăn rất nhỏ}
+	{Lực ma sát lăn có vai trò quan trọng trong các thiết bị chuyển động, vì nó giúp giảm thiểu tổn thất năng lượng khi thay thế ma sát trượt bằng ma sát lăn}
+	\loigiai{
+		Trong một số trường hợp, lực ma sát lăn có thể đóng vai trò là lực phát động, ví dụ như khi một bánh xe chủ động quay và đẩy mặt đường về phía sau, lực ma sát lăn từ mặt đường sẽ đẩy bánh xe về phía trước.
+	}
+\end{ex}
+%%%=============EX_77=============%%%
+\begin{ex}
+	Một thùng gỗ được kéo bởi lực $\overrightarrow{F}$ như hình vẽ. Thùng chuyển động thẳng đều. Công thức xác định lực ma sát nào sau đây là đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\l{5}
+			\path
+			(0,0) coordinate (T0)
+			+(\l,0) coordinate (T1)
+			;
+			\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+			\draw[thick] (T1)--(T0);
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+			
+			
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\phai{}
+			\def\tren{F}
+			\def\trai{}
+			\def\duoi{}
+			\def\SW{}
+			\def\NW{}
+			\def\SE{}
+			\def\NE{}
+			
+			\path
+			(1.center) coordinate (0)
+			+(0:2) coordinate (1)
+			+(30:2) coordinate (2)
+			%+(180:2) coordinate (3)
+			%+(-90:2) coordinate (4)
+			;
+			%Kí hiệu vecto
+			\foreach \x/\g/\l in {2/90/\tren} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+			%\draw[-stealth,thick,cyan] (0)--(1);  %Phải
+			\draw[-stealth,thick,cyan] (0)--(2); %Trên
+			%\draw[-stealth,thick,cyan] (0)--(3); %Trái
+			%\draw[-stealth,thick,cyan] (0)--(4); %Dưới
+			\fill (0) circle (2pt);
+			\draw[dashed,thin] (0)--(1);
+			\draw[thin] pic[draw, angle radius = 20 pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 1--0--2};
+			
+			
+			%%Hệ quy chiếu Oxy
+			%\def\gOxy{0}
+			%\path 
+			%(3,2) coordinate (O) node[below] {$O$}
+			%+(0+\gOxy:1) coordinate (x)
+			%+(90+\gOxy:1) coordinate (y)
+			%;
+			%\draw[-stealth] (O)--(x) node[below] {$x$};
+			%\draw[-stealth] (O)--(y) node[left] {$y$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $F_\text{mst}=F\cdot\cos\alpha$}
+	{$F_\text{mst}=F_\text{ms}$ nghỉ cực đại}
+	{$F_\text{mst}=\mu F\cdot\sin\alpha$ ($\mu$: hệ số ma sát trượt)}
+	{Không có công thức nào đúng}
+	\loigiai{
+		Vì thùng chuyển động thẳng đều nên hợp lực tác dụng lên nó bằng không.\\
+		Xét theo phương ngang, lực ma sát trượt phải cân bằng với thành phần nằm ngang của lực kéo.\\
+		Thành phần nằm ngang của lực kéo là $F_x=F\cos\alpha$.\\
+		Do đó, $F_{\text{mst}}=F_x=F\cos\alpha$.
+	}
+\end{ex}
+%\textbf{B. Mức độ vận dụng}
+
+%%%=============EX_78=============%%%
+\begin{ex}
+	Một ôtô có khối lượng $m=1$ tấn chuyển động trên mặt đường nằm ngang. Hệ số ma sát lăn giữa xe và mặt đường là $0{,}1$. Biết ôtô chuyển động nhanh dần đều với gia tốc $a=2$ m/s$^2$. Lực kéo của động cơ ôtô có độ lớn
+	\choice
+	{$6\,000$\,N}
+	{\True $3\,000$\,N}
+	{$4\,000$\,N}
+	{$500$\,N}
+	\loigiai{
+		Đổi $m=1$\,tấn $=1\,000$\,kg. Lấy $g=10$\,m/s$^2$.\\
+		Lực ma sát lăn là $F_{\text{msl}}=\mu N=\mu mg=0{,}1 \cdot 1\,000 \cdot 10=1\,000$\,(N).\\
+		Áp dụng định luật II Newton theo phương ngang $F_{\text{k}}-F_{\text{msl}}=ma$.
+		\[ F_{\text{k}} = F_{\text{msl}}+ma = 1\,000+1\,000 \cdot 2=3\,000\,(\text{N}). \]
+	}
+\end{ex}
+%%%=============EX_79=============%%%
+\begin{ex}
+	Một quả bóng đang đứng yên thì truyền cho vật với vận tốc đầu $10$\,m/s trượt trên mặt phẳng. Hệ số ma sát trượt giữa bóng và mặt phẳng là $0{,}1$. Hỏi quả bóng đi được một quãng đường bao nhiêu thì dừng lại? Cho $g=10$\,m/s$^2$.
+	\choice
+	{$40$\,m}
+	{\True $50$\,m}
+	{$60$\,m}
+	{$100$\,m}
+	\loigiai{
+		Lực duy nhất gây ra gia tốc theo phương ngang là lực ma sát trượt $F_{\text{mst}}=\mu mg$.\\
+		Áp dụng định luật II Newton $-F_{\text{mst}}=ma \Rightarrow -\mu mg=ma \Rightarrow a=-\mu g \Rightarrow a=-0{,}1 \cdot 10=-1$\,(m/s$^2$).\\
+		Áp dụng công thức độc lập thời gian $v^2-v_0^2=2as$.
+		\[ s=\dfrac{v^2-v_0^2}{2a}=\dfrac{0^2-10^2}{2 \cdot (-1)}=50\,(\text{m}). \]
+	}
+\end{ex}
+%%%=============EX_80=============%%%
+\begin{ex}
+	Một thùng gỗ đặt trên mặt phẳng nằm ngang được kéo bởi lực $F=10$\,(N) theo phương hợp với phương ngang một góc $60^{\circ}$. Thùng chuyển động thẳng đều. Xác định lực ma sát biết vật có khối lượng 5 kg.
+	\choice
+	{$1$\,N}
+	{$2$\,N}
+	{\True $5$\,N}
+	{$10$\,N}
+	\loigiai{
+		Vật chuyển động thẳng đều nên hợp lực theo phương ngang bằng không.
+		Lực ma sát trượt cân bằng với thành phần nằm ngang của lực kéo.
+		\[ F_{\text{mst}} = F\cos\alpha = 10 \cdot \cos60^{\circ} = 10 \cdot \dfrac{1}{2} = 5\,(\text{N}). \]
+	}
+\end{ex}
+%%%=============EX_81=============%%%
+\begin{ex}
+	Kéo $1$ vật nặng $2$\,kg bằng lực $F=2$\,N làm vật di chuyển đều. Hệ số ma sát trượt giữa vật và sàn là bao nhiêu? Lấy $g=10$\,m/s$^2$.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\l{5}
+			\path
+			(0,0) coordinate (T0)
+			+(\l,0) coordinate (T1)
+			;
+			\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+			\draw[thick] (T1)--(T0);
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+			
+			
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\phai{}
+			\def\tren{F}
+			\def\trai{}
+			\def\duoi{}
+			\def\SW{}
+			\def\NW{}
+			\def\SE{}
+			\def\NE{}
+			\def\gocnghieng{0}
+			\path
+			(1.center) coordinate (0)
+			+(0:2) coordinate (1)
+			+(\gocnghieng:2) coordinate (2)
+			;
+			%Kí hiệu vecto
+			\foreach \x/\g/\l in {2/90/\tren} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+			\draw[-stealth,thick,cyan] (0)--(2); %Trên
+			\fill (0) circle (2pt);
+			%\draw[dashed,thin] (0)--(1);
+			%\draw[thin] pic[draw, angle radius = 20 pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 1--0--2};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $0{,}1$}
+	{$0{,}2$}
+	{$0{,}25$}
+	{$0{,}15$}
+	\loigiai{
+		Vật di chuyển đều nên lực kéo cân bằng với lực ma sát $F=F_{\text{mst}}$.\\
+		Ta có $F_{\text{mst}}=\mu_\text{t} N=\mu_\text{t} mg$.
+		\[ \mu_\text{t} = \dfrac{F}{mg} = \dfrac{2}{2 \cdot 10} = 0{,}1. \]
+	}
+\end{ex}
+%%%=============EX_82=============%%%
+\begin{ex}
+	Cho một vật đang chuyển động đều với vận tốc $2$\,m/s thì đi vào vùng cát. Vật chuyển động chậm dần và dừng lại sau khi đi được quãng đường $0{,}5$\,m. Xác định hệ số ma sát giữa vật và cát. Lấy $g=10$\,m/s$^2$.
+	\choice
+	{$2{,}5$}
+	{$0{,}2$}
+	{\True $0{,}4$}
+	{$-0{,}4$}
+	\loigiai{
+		Áp dụng công thức độc lập thời gian $v^2-v_0^2=2as$, ta có gia tốc của vật là
+		$a=\dfrac{v^2-v_0^2}{2s}=\dfrac{0^2-2^2}{2 \cdot 0{,}5}=-4$\,(m/s$^2$).\\
+		Lực ma sát gây ra gia tốc này, theo định luật II Newton $-F_{\text{mst}}=ma \Rightarrow -\mu mg=ma$.
+		\[ \mu = -\dfrac{a}{g} = -\dfrac{-4}{10} = 0{,}4. \]
+	}
+\end{ex}
+%%%=============EX_83=============%%%
+\begin{ex}
+	Một vật khối lượng $1$\,kg đang đứng yên trên mặt phẳng nằm ngang. Tác dụng một lực có độ lớn là $2\sqrt{2}$\,N và hợp với phương ngang một góc $45^{\circ}$ cho $g=10$\,m/s$^2$, và biết hệ số ma sát giữa sàn và vật là $0{,}2$. Sau $10$\,s vật đi được quãng đường là bao nhiêu?
+	\choice
+	{\True $20$\,m}
+	{$30$\,m}
+	{$40$\,m}
+	{$50$\,m}
+	\loigiai{
+		Áp dụng định luật II Newton $\overrightarrow{N}+\overrightarrow{P}+\overrightarrow{F}_{\text{ms}}+\overrightarrow{F}=m\overrightarrow{a}$.\\
+		Chiếu lên trục $Oy$ (thẳng đứng) $N+F\sin\alpha-P=0 \Rightarrow N=P-F\sin\alpha$.\\
+		$N=mg-F\sin\alpha=1 \cdot 10 - 2\sqrt{2}\sin45^{\circ}=10-2\sqrt{2} \cdot \dfrac{\sqrt{2}}{2}=8$\,(N).\\
+		Chiếu lên trục $Ox$ (nằm ngang) $F\cos\alpha-F_{\text{ms}}=ma$.
+		$F\cos\alpha-\mu N=ma$.
+		$a=\dfrac{F\cos\alpha-\mu N}{m}=\dfrac{2\sqrt{2}\cos45^{\circ}-0{,}2 \cdot 8}{1}=\dfrac{2-1{,}6}{1}=0{,}4$\,(m/s$^2$).\\
+		Quãng đường vật đi được sau $10$\,s là
+		\[ s=v_0t+\dfrac{1}{2}at^2=0+\dfrac{1}{2} \cdot 0{,}4 \cdot 10^2=20\,(\text{m}). \]
+	}
+\end{ex}
+%%%=============EX_84=============%%%
+\begin{ex}
+	Một vật khối lượng $2$\,kg đặt trên mặt phẳng nằm ngang. Khi tác dụng một lực có độ lớn là $1$\,N theo phương ngang vật bắt đầu trượt trên mặt phẳng nằm ngang. Vận tốc của vật sau $4$\,s là bao nhiêu? Xem lực ma sát là không đáng kể.
+	\choice
+	{\True $2$\,m/s}
+	{$3$\,m/s}
+	{$4$\,m/s}
+	{$5$\,m/s}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				
+				\def\l{5}
+				\path
+				(0,0) coordinate (T0)
+				+(\l,0) coordinate (T1)
+				;
+				\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+				\draw[thick] (T1)--(T0);
+				
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+				
+				\def\phai{F}
+				\def\tren{N}
+				\def\duoi{P}
+				
+				\path
+				(1.center) coordinate (0)
+				+(0:2) coordinate (1)
+				+(90:1.5) coordinate (2)
+				+(-90:1.5) coordinate (4)
+				;
+				%Kí hiệu vecto
+				\foreach \x/\g/\l in {1/0/\phai,2/135/\tren,4/-90/\duoi} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+				\draw[-stealth,thick,cyan] (0)--(1);  %Phải
+				\draw[-stealth,thick,cyan] (0)--(2); %Trên
+				\draw[-stealth,thick,cyan] (0)--(4); %Dưới
+				\fill (0) circle (2pt);
+				%Hệ quy chiếu Oxy
+				\def\gOxy{0}
+				\path 
+				(3,2) coordinate (O) node[below] {$O$}
+				+(0+\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[below] {$x$};
+				\draw[-stealth] (O)--(y) node[left] {$y$};
+				
+			\end{tikzpicture}
+		\end{center}
+		Chọn chiều dương là chiều chuyển động.\\
+		Theo định luật II Newton, vì không có ma sát, ta có $F=ma\Rightarrow a=\dfrac{F}{m}=\dfrac{1}{2}=0{,}5$\,(m/s$^2$).
+		Vận tốc của vật sau $4$\,s là
+		\[ v=v_0+at=0+0{,}5 \cdot 4=2\,(\text{m/s}). \]
+	}
+\end{ex}
+%%%=============EX_85=============%%%
+\begin{ex}
+	Cho một vật có khối lượng $m$ đang chuyển động với vận tốc $25$\,m/s trên mặt phẳng nằm ngang thì trượt lên dốc. Biết dốc dài $50$\,m, cao $14$\,m và hệ số ma sát giữa vật và dốc là $\mu=0{,}25$. Lấy $g=10$\,m/s$^2$. Vật có lên hết dốc không. Nếu có vận tốc của vật ở đỉnh dốc và thời gian lên hết dốc lần lượt là bao nhiêu?
+	\choice
+	{Vật đi hết dốc $8{,}25$\,m/s; $2{,}34$\,s}
+	{\True Vật đi hết dốc $10{,}25$\,m/s; $2{,}84$\,s}
+	{Vật đi hết dốc $7{,}25$\,m/s; $4{,}84$\,s}
+	{Vật đi hết dốc $9{,}25$\,m/s; $4{,}84$\,s}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				%Mặt phẳng nghiêng dốc về phía trái
+				\def\l{5}
+				\def\gocnghieng{30}
+				\path
+				(0,0) coordinate (T0)
+				+(\gocnghieng:\l) coordinate (T1)
+				+(\gocnghieng:3) coordinate (V)
+				+(0:1mm) coordinate (T2')
+				($(T0)!(T1)!(T2')$) coordinate (T2)
+				
+				;
+				\shade[top color = gray!50, bottom color=gray!10] (T0)--(T1)--(T2)--cycle;
+				\draw[thick] (T1)--(T0)--(T2)--cycle;
+				
+				%Vật
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = \gocnghieng] (1) at (V) {};
+				
+				
+				%%Lực tác dụng lên vật
+				\def\p{1.5}
+				\draw[-stealth,thick,cyan] (1.center)--++(180+\gocnghieng:2) node[above] {$\overrightarrow{F_\text{ms}}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90:-\p) node[left] {$\overrightarrow{P}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90+\gocnghieng:{\p*cos(30)}) node[above] {$\overrightarrow{N}$};
+				\draw[-stealth,thick,orange] (1.center)--++(-90+\gocnghieng:{\p*cos(30)}) node[below] {$\overrightarrow{P_y}$};
+				\draw[-stealth,thick,orange] (1.center)--++(180+\gocnghieng:{\p*sin(30)}) node[above left] {$\overrightarrow{P_x}$};
+				
+				
+				%%Đường dóng
+				\draw[dashed,thin] ($(1.center)+(-90+\gocnghieng:{\p*cos(30)})$)--($(1.center)+(90:-\p)$)--($(1.center)+(180+\gocnghieng:{\p*sin(30)})$); 
+				
+				%%Hệ quy chiếu Oxy
+				\def\gOxy{\gocnghieng}
+				\path 
+				(0,2) coordinate (O) node[below] {$O$}
+				+(\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[below right] {$x$};
+				\draw[-stealth] (O)--(y) node[above right] {$y$};
+				%%Kí hiệu góc nghiêng
+				\draw[thin] pic[draw, angle radius = 30pt, "$\alpha$", angle eccentricity = 1.3]{ angle = T2--T0--T1};
+				
+				\foreach \x/\g in {1.center/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+				
+			\end{tikzpicture}
+		\end{center}
+		Ta có $\sin\alpha=\dfrac{14}{50}=0{,}28$ và $\cos\alpha=\sqrt{1-\sin^2\alpha}=\sqrt{1-0{,}28^2}=0{,}96$.\\
+		Áp dụng định luật II Newton theo phương song song với mặt dốc (chiều dương hướng lên)
+		$$-P\sin\alpha-F_{\text{ms}}=ma \Rightarrow -mg\sin\alpha-\mu N=ma$$
+		Theo phương vuông góc với mặt dốc \begin{eqnarray*}
+			N &=& P\cos\alpha = mg\cos\alpha \\
+		\Rightarrow	a &=& \dfrac{-mg\sin\alpha - \mu mg\cos\alpha}{m} = -g(\sin\alpha + \mu\cos\alpha) \\
+			a &=& -10\cdot (0{,}28 + 0{,}25 \cdot 0{,}96) = -5{,}2 \, \text{m/s}^2
+		\end{eqnarray*}
+		Quãng đường tối đa vật đi được cho đến khi dừng lại là
+		\begin{center}
+			$s_{\text{max}}=\dfrac{v^2-v_0^2}{2a}=\dfrac{0-25^2}{2(-5{,}2)} \approx 60{,}1$\,(m).
+		\end{center}
+		Vì $s_{\text{max}} > 50$\,m nên vật đi hết dốc.\\
+		Vận tốc ở đỉnh dốc ($s_1=50$\,m) là
+		\begin{center}
+			$v_1^2=v_0^2+2as_1 \Rightarrow v_1=\sqrt{25^2+2(-5{,}2)(50)}=\sqrt{625-520}=\sqrt{105} \approx 10{,}25$\,(m/s).
+		\end{center}
+		Thời gian lên hết dốc $t_1=\dfrac{v_1-v_0}{a}=\dfrac{10{,}25-25}{-5{,}2} \approx 2{,}84$\,(s).
+	}
+\end{ex}
+%%%=============EX_86=============%%%
+\begin{ex}
+	Cho một dốc con dài $50$\,m, cao $30$\,m. Cho một vật có khối lượng m đang chuyển động thẳng đều với vận tốc $v_0$ trên mặt phẳng nằm ngang thì lên dốc. Biết hệ số ma sát giữa vật và dốc là $\mu=0{,}25$. Lấy $g=10$\,m/s$^2$. Tìm vận tốc $v_0$ của vật trên mặt phẳng ngang để vật dừng lại ngay đỉnh dốc.
+	\choice
+	{\True $20\sqrt{2}$ m/s}
+	{$10\sqrt{2}$ m/s}
+	{$5\sqrt{2}$ m/s}
+	{$15\sqrt{2}$ m/s}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				%Mặt phẳng nghiêng dốc về phía trái
+				\def\l{5}
+				\def\gocnghieng{30}
+				\path
+				(0,0) coordinate (T0)
+				+(\gocnghieng:\l) coordinate (T1)
+				+(\gocnghieng:3) coordinate (V)
+				+(0:1mm) coordinate (T2')
+				($(T0)!(T1)!(T2')$) coordinate (T2)
+				
+				;
+				\shade[top color = gray!50, bottom color=gray!10] (T0)--(T1)--(T2)--cycle;
+				\draw[thick] (T1)--(T0)--(T2)--cycle;
+				
+				%Vật
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = \gocnghieng] (1) at (V) {};
+				
+				
+				%%Lực tác dụng lên vật
+				\def\p{1.5}
+				\draw[-stealth,thick,cyan] (1.center)--++(180+\gocnghieng:2) node[above] {$\overrightarrow{F_\text{ms}}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90:-\p) node[left] {$\overrightarrow{P}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90+\gocnghieng:{\p*cos(30)}) node[above] {$\overrightarrow{N}$};
+				\draw[-stealth,thick,orange] (1.center)--++(-90+\gocnghieng:{\p*cos(30)}) node[below] {$\overrightarrow{P_y}$};
+				\draw[-stealth,thick,orange] (1.center)--++(180+\gocnghieng:{\p*sin(30)}) node[above left] {$\overrightarrow{P_x}$};
+				
+				
+				%%Đường dóng
+				\draw[dashed,thin] ($(1.center)+(-90+\gocnghieng:{\p*cos(30)})$)--($(1.center)+(90:-\p)$)--($(1.center)+(180+\gocnghieng:{\p*sin(30)})$); 
+				
+				%%Hệ quy chiếu Oxy
+				\def\gOxy{\gocnghieng}
+				\path 
+				(0,2) coordinate (O) node[below] {$O$}
+				+(\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[above right] {$x$};
+				\draw[-stealth] (O)--(y) node[above right] {$y$};
+				%%Kí hiệu góc nghiêng
+				\draw[thin] pic[draw, angle radius = 30pt, "$\gocnghieng^\circ$", angle eccentricity = 1.3]{ angle = T2--T0--T1};
+				
+				\foreach \x/\g in {1.center/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+				
+			\end{tikzpicture}
+		\end{center}
+		Ta có $\sin\alpha=\dfrac{30}{50}=0{,}6$ và $\cos\alpha=\dfrac{\sqrt{50^2-30^2}}{50}=\dfrac{40}{50}=0{,}8$.
+		Gia tốc của vật khi lên dốc là
+		$a=-g(\sin\alpha+\mu\cos\alpha)=-10(0{,}6+0{,}25 \cdot 0{,}8)=-10(0{,}6+0{,}2)=-8$\,(m/s$^2$).
+		Để vật dừng lại ngay đỉnh dốc ($v=0$, $s=50$\,m), áp dụng công thức $v^2-v_0^2=2as$.
+		$0^2-v_0^2=2(-8)(50) \Rightarrow v_0^2=800 \Rightarrow v_0=\sqrt{800}=20\sqrt{2}$\,(m/s).
+	}
+\end{ex}
+%%%=============EX_87=============%%%
+\begin{ex}
+	Cho một vật trượt từ đỉnh của mặt phẳng nghiêng dài 40 m và nghiêng một góc $\alpha=30^{\circ}$ so với mặt ngang. Lấy $g=10$ m/s$^2$. Vận tốc của vật khi vật trượt đến chân mặt phẳng nghiêng là bao nhiêu? Biết hệ số ma sát giữa vật và mặt phẳng nghiêng là $0{,}1$.
+	\choice
+	{$15{,}2$\,m/s}
+	{\True $18{,}2$\,m/s}
+	{$16{,}2$\,m/s}
+	{$20{,}2$\,m/s}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				%Mặt phẳng nghiêng dốc về phía trái
+				\def\l{5}
+				\def\gocnghieng{30}
+				\path
+				(0,0) coordinate (T0)
+				+(\gocnghieng:\l) coordinate (T1)
+				+(\gocnghieng:3) coordinate (V)
+				+(0:1mm) coordinate (T2')
+				($(T0)!(T1)!(T2')$) coordinate (T2)
+				
+				;
+				\shade[top color = gray!50, bottom color=gray!10] (T0)--(T1)--(T2)--cycle;
+				\draw[thick] (T1)--(T0)--(T2)--cycle;
+				
+				%Vật
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = \gocnghieng] (1) at (V) {};
+				
+				
+				%%Lực tác dụng lên vật
+				\def\p{1.5}
+				\draw[-stealth,thick,cyan] (1.center)--++(\gocnghieng:2) node[above] {$\overrightarrow{F_\text{ms}}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90:-\p) node[left] {$\overrightarrow{P}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90+\gocnghieng:{\p*cos(30)}) node[above] {$\overrightarrow{N}$};
+				\draw[-stealth,thick,orange] (1.center)--++(-90+\gocnghieng:{\p*cos(30)}) node[below] {$\overrightarrow{P_y}$};
+				\draw[-stealth,thick,orange] (1.center)--++(180+\gocnghieng:{\p*sin(30)}) node[above left] {$\overrightarrow{P_x}$};
+				
+				
+				%%Đường dóng
+				\draw[dashed,thin] ($(1.center)+(-90+\gocnghieng:{\p*cos(30)})$)--($(1.center)+(90:-\p)$)--($(1.center)+(180+\gocnghieng:{\p*sin(30)})$); 
+				
+				%%Hệ quy chiếu Oxy
+				\def\gOxy{\gocnghieng}
+				\path 
+				(1,2) coordinate (O) node[below] {$O$}
+				+(180+\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[below] {$x$};
+				\draw[-stealth] (O)--(y) node[above right] {$y$};
+				%%Kí hiệu góc nghiêng
+				\draw[thin] pic[draw, angle radius = 30pt, "$\gocnghieng^\circ$", angle eccentricity = 1.3]{ angle = T2--T0--T1};
+				
+				\foreach \x/\g in {1.center/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+				
+			\end{tikzpicture}
+		\end{center}
+		
+		Chọn chiều dương là chiều chuyển động xuống dốc.
+		Áp dụng định luật II Newton theo phương song song với mặt dốc
+		$P\sin\alpha-F_{\text{ms}}=ma \Rightarrow mg\sin\alpha-\mu N=ma$.
+		Theo phương vuông góc với mặt dốc $N=P\cos\alpha=mg\cos\alpha$.
+		$a=\dfrac{mg\sin\alpha-\mu mg\cos\alpha}{m}=g(\sin\alpha-\mu\cos\alpha)$.
+		$a=10(\sin30^{\circ}-0{,}1\cos30^{\circ}) = 10(0{,}5 - 0{,}1 \cdot \dfrac{\sqrt{3}}{2}) \approx 4{,}134$\,(m/s$^2$).
+		Vận tốc của vật ở chân dốc ($v_0=0$, $s=40$\,m) là
+		$v^2=v_0^2+2as \Rightarrow v=\sqrt{2as}=\sqrt{2 \cdot 4{,}134 \cdot 40} \approx 18{,}18$\,(m/s).
+		Đáp án gần nhất là $18,2$ m/s.
+	}
+\end{ex}
+%%%=============EX_88=============%%%
+\begin{ex}
+	Cho một vật trượt từ đỉnh của mặt phẳng nghiêng dài $40$\,m và nghiêng một góc $\alpha=30^{\circ}$ so với mặt ngang. Lấy $g=10$\,m/s$^2$. Tới chân mặt phẳng nghiêng vật tiếp tục trượt trên mặt phẳng ngang. Biết hệ số ma sát $0{,}2$ không đổi trong cả quá trình chuyển động. Tính quãng đường đi thêm cho đến khi dừng lại hẳn.
+	\choice
+	{$19{,}2$\,m}
+	{$75{,}2$\,m}
+	{$75{,}2$\,m}
+	{\True $65{,}36$\,m}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				
+				\def\l{5}
+				\path
+				(0,0) coordinate (T0)
+				+(\l,0) coordinate (T1)
+				;
+				\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+				\draw[thick] (T1)--(T0);
+				
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+				
+				
+				\def\phai{F_\text{ms}}
+				\def\tren{N}
+				\def\duoi{P}
+				
+				\path
+				(1.center) coordinate (0)
+				+(0:2) coordinate (1)
+				+(90:1.5) coordinate (2)
+				+(-90:1.5) coordinate (4)
+				;
+				%Kí hiệu vecto
+				\foreach \x/\g/\l in {1/0/\phai,2/135/\tren,4/-90/\duoi} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+				\draw[-stealth,thick,cyan] (0)--(1);  %Phải
+				\draw[-stealth,thick,cyan] (0)--(2); %Trên
+				\draw[-stealth,thick,cyan] (0)--(4); %Dưới
+				\fill (0) circle (2pt);
+				%Hệ quy chiếu Oxy
+				\def\gOxy{0}
+				\path 
+				(4,2) coordinate (O) node[below] {$O$}
+				+(180+\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[below] {$x$};
+				\draw[-stealth] (O)--(y) node[left] {$y$};
+				
+			\end{tikzpicture}
+		\end{center}
+		Gia tốc khi trượt xuống dốc $a_1=g(\sin\alpha-\mu\cos\alpha)=10(\sin30^{\circ}-0{,}2\cos30^{\circ}) \approx 3{,}268$\,(m/s$^2$).
+		Vận tốc tại chân dốc $v_1=\sqrt{2a_1s_1}=\sqrt{2 \cdot 3{,}268 \cdot 40} \approx 16{,}17$\,(m/s).
+		Khi vật trượt trên mặt phẳng ngang, gia tốc $a_2=-\mu g=-0{,}2 \cdot 10=-2$\,(m/s$^2$).
+		Quãng đường đi thêm cho đến khi dừng lại ($v_2=0$) là
+		\[ s_2 = \dfrac{v_2^2-v_1^2}{2a_2} = \dfrac{0 - (16{,}17)^2}{2 \cdot (-2)} \approx 65{,}36\,(\text{m}). \]
+	}
+\end{ex}
+%%%=============EX_89=============%%%
+\begin{ex}
+	Cho hệ vật như hình vẽ với khối lượng lần lượt là $m_1=3$ kg, $m_2=2$ kg, $\alpha=30^{\circ}$. Ban đầu $m_1$ được giữ ở vị trí thấp hơn $m_2$ một đoạn $h=0{,}75$ m. Thả cho $2$ vật chuyển động. Bỏ qua ma sát và khối lượng ròng rọc hay dây. Lấy $g=10$ m/s$^2$. Hai vật sẽ chuyển động theo chiều nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			%Mặt phẳng nghiêng dốc về phía phải
+			\def\l{5}
+			\def\gocnghieng{40}
+			\path
+			(0,0) coordinate (T0)
+			+(\gocnghieng:\l) coordinate (T1)
+			+(\gocnghieng:1) coordinate (V)
+			+(0:1mm) coordinate (T2')
+			($(T0)!(T1)!(T2')$) coordinate (T2)
+			($(T0)!1.15!(T1)$) coordinate (I)
+			
+			
+			;
+			\shade[top color = gray!50, bottom color=gray!10] (T0)--(T1)--(T2)--cycle;
+			\draw[thick] (T1)--(T0)--(T2)--cycle;
+			%Vật
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = \gocnghieng] (1) at (V) {$m_1$};
+			
+			
+			%%Ròng rọc
+			\node[circle,
+			draw=black, ultra thick,
+			text=white,
+			fill=none,
+			minimum size=1 cm,
+			anchor=center,
+			outer sep=0,
+			] 
+			(R) at (I) {}; 
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = .4cm, minimum height = .8cm, rotate = 0] (2) at ($(R.0)+(-90:2)$) {$m_2$};
+			%Giá ròng rọc
+			\draw[ultra thick] (T1)--(R.center);
+			
+			
+			%Dây nối
+			\draw (1.0)--(R.{90+\gocnghieng});
+			\draw (R.0)--(2.90);
+			
+			\fill (R.center) circle (2pt);
+			\draw[dashed,thin] (1.-45)--++(5,0) coordinate (h1);
+			\draw[dashed,thin] (2.0)--++(1,0) coordinate (h2);
+			\draw[thin,stealth-stealth] ($(h2)+(180:2mm)$)--++(-90:1.15) node[midway,right] {$h$};
+			
+			%Lực tác dụng lên vật
+			\def\p{1.5}
+			
+			
+			
+			%Kí hiệu góc nghiêng
+			\draw[thin] pic[draw, angle radius = 30pt, "$\alpha^\circ$", angle eccentricity = 1.3]{ angle = T2--T0--T1};
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $m_2$ sẽ đi xuống và $m_1$ sẽ đi lên}
+	{$m_2$ sẽ đi lên và $m_1$ sẽ đi xuống}
+	{Cả hai đứng yên}
+	{Không xác định được}
+	\loigiai{
+		\textbf{(HÌNH VẼ)}\\
+		Để xác định chiều chuyển động, ta so sánh lực kéo của mỗi vật.
+		Lực kéo do $m_1$ gây ra (thành phần trọng lực song song với mặt phẳng nghiêng) là
+		$P_{1x}=P_1\sin\alpha=m_1g\sin30^{\circ}=3 \cdot 10 \cdot 0{,}5=15$\,(N).
+		Lực kéo do $m_2$ gây ra (trọng lực của $m_2$) là
+		$P_2=m_2g=2 \cdot 10=20$\,(N).
+		Vì $P_2 > P_{1x}$ ($20$\,N $> 15$\,N), nên vật $m_2$ sẽ đi xuống, kéo theo vật $m_1$ đi lên.
+	}
+\end{ex}
+%\textbf{II. BÀI TẬP LUYỆN TẬP}\\
+%\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn}\\
+%\setcounter{ex}{0}
+
+%%%=============EX_90=============%%%
+\begin{ex}
+	Lực ma sát có độ lớn tỉ lệ với lực nén vuông góc với các mặt tiếp xúc là
+	\choice
+	{lực ma sát lăn và lực ma sát nghỉ}
+	{lực ma sát nghỉ}
+	{\True lực ma sát lăn và lực ma sát trượt}
+	{lực ma sát trượt, lực ma sát nghỉ và lực ma sát lăn}
+	\loigiai{
+		Lực ma sát trượt ($F_{\text{mst}}=\mu_t N$) và lực ma sát lăn ($F_{\text{msl}}=\mu_l N$) có độ lớn tỉ lệ với áp lực $N$.
+		Độ lớn lực ma sát nghỉ thay đổi và chỉ có giá trị cực đại ($F_{\text{msn max}}=\mu_n N$) là tỉ lệ với áp lực.
+	}
+\end{ex}
+%%%=============EX_91=============%%%
+\begin{ex}
+	Phát biểu nào sau đây là đúng?
+	\choice
+	{Khi xe đang chạy, lực ma sát giữa vành bánh xe và bụi đất bám vào vành là ma sát lăn}
+	{Lực ma sát giữa xích và đĩa xe đạp khi đĩa xe đang quay là ma sát lăn}
+	{Lực ma sát giữa trục bi khi bánh xe đáng quay là ma sát trượt}
+	{\True Khi đi bộ, lực ma sát giữa chân và mặt đất là lực ma sát nghỉ}
+	\loigiai{
+		Khi đi bộ, tại thời điểm bàn chân tiếp xúc với mặt đất để đẩy người về phía trước, bàn chân không trượt so với mặt đất. Lực ma sát nghỉ giữ cho chân không bị trượt về phía sau, đóng vai trò là lực phát động.
+	}
+\end{ex}
+%%%=============EX_92=============%%%
+\begin{ex}
+	Chọn phát biểu đúng.
+	\choice
+	{Quyển sách nằm yên trên mặt bàn nằm ngang vì trọng lực và lực ma sát nghỉ tác dụng lên quyển sách cân bằng nhau}
+	{Khi một vật chịu tác dụng của ngoại lực mà vẫn đứng yên thì lực ma sát nghỉ lớn hơn ngoại lực}
+	{\True Lực ma sát trượt phụ thuộc vào bản chất của các mặt tiếp xúc}
+	{Lực ma sát nghỉ phụ thuộc vào diện tích mặt tiếp xúc}
+	\loigiai{
+		Bản chất của các mặt tiếp xúc (vật liệu, độ nhám) quyết định hệ số ma sát trượt, do đó quyết định độ lớn lực ma sát trượt.
+	}
+\end{ex}
+%%%=============EX_93=============%%%
+\begin{ex}
+	Chọn câu sai.
+	\choice
+	{Lực ma sát trượt xuất hiện khi vật này trượt trên vật khác}
+	{Hướng của ma sát trượt tiếp tuyến vói mặt tiếp xúc và ngược chiều chuyển động}
+	{\True Hệ số ma sát lăn luôn bằng hệ số ma sát trượt}
+	{Viên gạch nằm yên trên mặt phẳng nghiêng khi có tác dụng của lực ma sát nghỉ}
+	\loigiai{
+		Đối với cùng một cặp vật liệu, hệ số ma sát lăn ($\mu_l$) thường nhỏ hơn rất nhiều so với hệ số ma sát trượt ($\mu_t$).
+	}
+\end{ex}
+%%%=============EX_94=============%%%
+\begin{ex}
+	Điều gì xảy ra đối với hệ số ma sát giữa hai mặt tiếp xúc nếu lực pháp tuyến ép hai mặt tiếp xúc giảm đi?
+	\choice
+	{Tăng lên}
+	{Giảm đi}
+	{\True Không thay đổi}
+	{Có thể tăng hoặc giảm}
+	\loigiai{
+		Hệ số ma sát là một đại lượng đặc trưng cho hai bề mặt tiếp xúc, nó không phụ thuộc vào độ lớn của lực pháp tuyến.
+	}
+\end{ex}
+%%%=============EX_95=============%%%
+\begin{ex}
+	Hệ số ma sát trượt
+	\choice
+	{phụ thuộc tốc độ của vật}
+	{không phụ thuộc vào áp lực của vật lên mặt phẳng giá đỡ}
+	{\True không có đơn vị}
+	{diện tích các mặt tiếp xúc}
+	\loigiai{
+		Hệ số ma sát trượt $\mu_t = \dfrac{F_{\text{mst}}}{N}$. Vì cả tử và mẫu đều là lực (đơn vị N), nên $\mu_t$ là đại lượng không có đơn vị.
+	}
+\end{ex}
+%%%=============EX_96=============%%%
+\begin{ex}
+	Chọn phát biểu sai. Khi một vật trượt trên một mặt phẳng, độ lớn của lực ma sát trượt
+	\choice
+	{\True phụ thuộc vào diện tích tiếp xúc của vật với mặt phẳng đó}
+	{không phụ thuộc vào tốc độ của vật}
+	{tỉ lệ với độ lớn áp lực của vật lên mặt phẳng đó}
+	{phụ thuộc vào vật liệu và tình trạng của hai mặt tiếp xúc}
+	\loigiai{
+		Lực ma sát trượt không phụ thuộc vào diện tích tiếp xúc mà chỉ phụ thuộc vào hệ số ma sát và áp lực.
+	}
+\end{ex}
+%%%=============EX_97=============%%%
+\begin{ex}
+	Chọn phát biểu sai. Lực ma sát nghỉ
+	\choice
+	{có hướng ngược với hướng của thành phần lực song song với mặt tiếp xúc}
+	{có độ lớn bằng độ lớn của thành phần lực song song với mặt tiếp xúc}
+	{có phương song song với mặt tiếp xúc}
+	{\True là một lực luôn có hại}
+	\loigiai{
+		Lực ma sát nghỉ rất có ích trong đời sống, giúp ta đi lại, xe cộ chuyển động và các vật thể đứng yên.
+	}
+\end{ex}
+%%%=============EX_98=============%%%
+\begin{ex}
+	Một vật trượt có ma sát trên một mặt tiếp xúc nằm ngang. Nếu diện tích tiếp xúc của vật đó giảm $3$ lần thì độ lớn lực ma sát trượt giữa vật và mặt tiếp xúc sẽ
+	\choice
+	{giảm $3$ lần}
+	{tăng $3$ lần}
+	{giảm $6$ lần}
+	{\True không thay đổi}
+	\loigiai{
+		Độ lớn của lực ma sát trượt không phụ thuộc vào diện tích tiếp xúc.
+	}
+\end{ex}
+%%%=============EX_99=============%%%
+\begin{ex}
+	Dưới tác dụng của một lực kéo không đổi song song với mặt tiếp xúc, một viên gạch hình hộp chữ nhật trượt trên một tấm ván khô được đặt nằm ngang. Trong các cách làm sau đây:\\
+	Cách $1$: làm ướt tấm ván.\\
+	Cách $2$: nâng tấm ván lên thành một mặt phẳng nghiêng.\\
+	Cách $3$: thay đổi tốc độ chuyển động của vật.\\
+	Cách $4$: lật viên gạch sang một mặt tiếp xúc khác. Điều kiện là các bề mặt của viên gạch chỉ khác nhau về diện tích, không thay đổi tính chất mặt tiếp xúc.\\
+	Số cách làm cho lực ma sát trượt mà mặt tiếp xúc tác dụng lên vật thay đổi là
+	\choice
+	{$1$ cách}
+	{\True $2$ cách}
+	{$3$ cách}
+	{$4$ cách}
+	\loigiai{
+		Lực ma sát trượt $F_{\text{mst}}=\mu_t N$.
+		\begin{itemize}
+			\item Cách $1$: Làm ướt tấm ván làm thay đổi tình trạng bề mặt, do đó thay đổi hệ số ma sát $\mu_t \Rightarrow F_{\text{mst}}$ thay đổi.
+			\item Cách $2$: Nâng thành mặt phẳng nghiêng làm giảm áp lực $N=mg\cos\alpha < mg \Rightarrow F_{\text{mst}}$ thay đổi.
+			\item Cách $3$ và $4$: Tốc độ và diện tích tiếp xúc không ảnh hưởng đến $F_{\text{mst}}$.
+		\end{itemize}
+		Vậy có $2$ cách làm thay đổi lực ma sát trượt.
+	}
+\end{ex}
+%%%=============EX_100=============%%%
+\begin{ex}
+	Ban đầu, dưới tác dụng của một lực kéo song song với mặt tiếp xúc, một viên gạch hình hộp chữ nhật trượt trên một tấm gỗ khô được đặt nằm ngang. Độ lớn của lực ma sát trượt tác dụng lên vật sẽ giảm đi nếu
+	\choice
+	{làm ướt tấm ván}
+	{giữ nguyên độ lớn của lực, thay đổi hướng của lực chếch xuống dưới}
+	{\True giữ nguyên độ lớn của lực, thay đổi hướng của lực chếch lên}
+	{giữ nguyên hướng của lực, tăng độ lớn lực tác dụng lên vật}
+	\loigiai{
+		Lực ma sát trượt $F_{\text{mst}}=\mu_t N$. Để giảm $F_{\text{mst}}$, ta cần giảm áp lực $N$.
+		Khi lực kéo $\overrightarrow{F}$ hướng chếch lên một góc $\alpha$, áp lực sẽ là $N=P-F\sin\alpha$.
+		Vì $N < P$, nên lực ma sát trượt sẽ giảm đi.
+	}
+\end{ex}
+%%%=============EX_101=============%%%
+\begin{ex}
+	Trong các nhận định nào sau đây:
+	\begin{enumerate}[(1)]
+		\item Đế dép, lốp ô tô, lốp xe đạp phải khứa ở mặt cao su để tăng ma sát trượt.
+		\item Việc sử dụng các con lăn, bánh xe, ổ bi trong kĩ thuật và đời sông là để thay thế ma sát trượt bởi ma sát lăn giúp hạn chế tác hại của lực ma sát trượt.
+		\item Cán cuốc khô khó cầm hơn cán cuốc ẩm ướt vì khi cán cuốc ẩm, các thớ gỗ phồng lên, ma sát tăng lên dễ cầm hơn.
+	\end{enumerate}
+	Các nhận định đúng là
+	\choice
+	{(1), (2) và (3)}
+	{(2) và (3)}
+	{\True (2)}
+	{(1) và (2)}
+	\loigiai{
+		(1) Sai. Khứa rãnh để tăng ma sát nghỉ, giúp bám đường tốt hơn.
+		(2) Đúng. Ma sát lăn nhỏ hơn ma sát trượt rất nhiều, giúp giảm năng lượng hao phí.
+		(3) Sai. Cán cuốc khô thường có ma sát lớn hơn cán cuốc ẩm ướt do nước hoạt động như một chất bôi trơn.
+	}
+\end{ex}
+%%%=============EX_102=============%%%
+\begin{ex}
+	Vai trò của lực ma sát trượt không được thể hiện trong hiện tượng nào sau đây?
+	\choice
+	{Phanh xe đạp, ô tô, xe máy giúp xe dừng lại}
+	{Người ta quệt que diêm vào vỏ hộp diêm để tạo ra lửa}
+	{Vào mùa đông, xoa hai bàn tay vào nhau giúp tay ta ấm lên}
+	{\True Quyển sách đang nằm yên trên mặt phẳng nghiêng}
+	\loigiai{
+		Quyển sách nằm yên trên mặt phẳng nghiêng là nhờ lực ma sát nghỉ, nó ngăn cản sách trượt xuống. Các hiện tượng còn lại đều liên quan đến ma sát trượt.
+	}
+\end{ex}
+%%%=============EX_103=============%%%
+\begin{ex}
+	Một cái vali được đặt trên một băng chuyền đang chuyển động trong sân bay. Lực giữ cho vali nằm yên trên băng chuyền là
+	\choice
+	{\True lực ma sát nghỉ}
+	{lực ma sát trượt}
+	{trọng lực tác dụng lên vali}
+	{phản lực của băng chuyền lên vali}
+	\loigiai{
+		Vì vali không trượt so với bề mặt băng chuyền, lực giữ cho nó chuyển động cùng băng chuyền (đặc biệt là khi tăng tốc, giảm tốc hoặc đi nghiêng) là lực ma sát nghỉ.
+	}
+\end{ex}
+%%%=============EX_104=============%%%
+\begin{ex}
+	Một vật khối lượng $m$ được chuyển động trượt trên mặt phẳng ngang hoặc mặt phẳng nghiêng dưới tác dụng của lực $F$ có độ lớn như nhau (hình $1$, $2$, $3$, $4$). Biết hệ số ma sát giữa vật và mặt tiếp xúc như nhau trong mọi trường hợp. Vật chịu tác dụng của lực ma sát trượt lớn nhất trong trường hợp nào sau đây?\\
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\l{4}
+			\path
+			(0,0) coordinate (T0)
+			+(\l,0) coordinate (T1)
+			;
+			\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+			\draw[thick] (T1)--(T0);
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+			
+			
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\phai{}
+			\def\tren{F}
+			\def\trai{}
+			\def\duoi{}
+			\def\SW{}
+			\def\NW{}
+			\def\SE{}
+			\def\NE{}
+			\def\gocnghieng{0}
+			\path
+			(1.center) coordinate (0)
+			+(0:2) coordinate (1)
+			+(-\gocnghieng:2) coordinate (2)
+			;
+			%Kí hiệu vecto
+			\foreach \x/\g/\l in {2/90/\tren} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+			\draw[-stealth,thick,cyan] (0)--(2); %Trên
+			\fill (0) circle (2pt);
+			%\draw[dashed,thin] (0)--(1);
+			%\draw[thin] pic[draw, angle radius = 20 pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 2--0--1};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+			
+			
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\l{4}
+			\path
+			(0,0) coordinate (T0)
+			+(\l,0) coordinate (T1)
+			;
+			\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+			\draw[thick] (T1)--(T0);
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+			
+			
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\phai{}
+			\def\tren{F}
+			\def\trai{}
+			\def\duoi{}
+			\def\SW{}
+			\def\NW{}
+			\def\SE{}
+			\def\NE{}
+			\def\gocnghieng{30}
+			\path
+			(1.center) coordinate (0)
+			+(0:2) coordinate (1)
+			+(\gocnghieng:2) coordinate (2)
+			;
+			%Kí hiệu vecto
+			\foreach \x/\g/\l in {2/90/\tren} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+			\draw[-stealth,thick,cyan] (0)--(2); %Trên
+			\fill (0) circle (2pt);
+			\draw[dashed,thin] (0)--(1);
+			\draw[thin] pic[draw, angle radius = 20 pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 1--0--2};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\l{4}
+			\path
+			(0,0) coordinate (T0)
+			+(\l,0) coordinate (T1)
+			;
+			\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+			\draw[thick] (T1)--(T0);
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+			
+			
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\phai{}
+			\def\tren{F}
+			\def\trai{}
+			\def\duoi{}
+			\def\SW{}
+			\def\NW{}
+			\def\SE{}
+			\def\NE{}
+			\def\gocnghieng{30}
+			\path
+			(1.center) coordinate (0)
+			+(0:2) coordinate (1)
+			+(-\gocnghieng:2) coordinate (2)
+			;
+			%Kí hiệu vecto
+			\foreach \x/\g/\l in {2/-90/\tren} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+			\draw[-stealth,thick,cyan] (0)--(2); %Trên
+			\fill (0) circle (2pt);
+			\draw[dashed,thin] (0)--(1);
+			\draw[thin] pic[draw, angle radius = 20 pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 2--0--1};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\def\x{0}
+			\def\y{0}
+			\def\l{5}
+			\def\goc{30} %goc nghieng
+			\path
+			(\x,\y) coordinate (0)
+			+(\goc:\l) coordinate (1)
+			+(0:1) coordinate (2')
+			($(0)!(1)!(2')$) coordinate (2)
+			($(0)!.3!(1)$) coordinate (M)
+			
+			; 
+			
+			\draw[fill=gray!10] (0)--(1)--(2)--cycle;
+			\node[draw,rounded corners=1pt, text=white,rotate=\goc,anchor=south west,fill=gray!10,minimum size=1 cm] (m) at (M) {};
+			
+			%Luc
+			\draw[line width=.4 mm,-stealth,cyan]
+			(m.0)--++(\goc:1.5)  node[below] {$\vec{F}$}
+			;
+			\fill
+			(m.center) circle (2pt)
+			;
+			\draw[thin] pic[draw, angle radius = 20pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 2--0--1};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hình $1$}
+	{Hình $2$}
+	{\True Hình $3$}
+	{Hình $4$}
+	\loigiai{
+		Lực ma sát trượt tỉ lệ thuận với áp lực $N$. Ta so sánh $N$ trong các trường hợp:
+		\begin{itemize}
+			\item Hình $1$: $N_1=mg$.
+			\item Hình $2$: $N_2=mg-F\sin\alpha$.
+			\item Hình $3$: $N_3=mg+F\sin\alpha$.
+			\item Hình $4$: $N_4=mg\cos\alpha$.
+		\end{itemize}
+		Dễ thấy $N_3$ là lớn nhất, do đó lực ma sát trượt ở Hình $3$ là lớn nhất.
+	}
+\end{ex}
+%%%=============EX_105=============%%%
+\begin{ex}
+	Một người đẩy một vật trượt thẳng đều trên sàn nhà nằm ngang với một lực nằm ngang có độ lớn $300$\,N. Khi đó, độ lớn của lực ma sát trượt tác dụng lên vật sẽ
+	\choice
+	{lớn hơn $300$\,N}
+	{nhỏ hơn $300$\,N}
+	{\True bằng $300$\,N}
+	{bằng trọng lượng của vật}
+	\loigiai{
+		Vật trượt thẳng đều, gia tốc $a=0$. Theo định luật I Newton, hợp lực tác dụng lên vật bằng không. Lực đẩy và lực ma sát trượt cân bằng nhau, do đó $F_{\text{mst}} = F_{\text{đẩy}} = 300$\,N.
+	}
+\end{ex}
+%%%=============EX_106=============%%%
+\begin{ex}
+	Một vật có khối lượng $100$ kg đang đứng yên thì bắt đầu chuyển động nhanh dần đều dưới tác dụng của một lực $F$ nằm ngang, sau khi đi được $100$\,m, vật đạt vận tốc $36$\,km/h. Biết hệ số ma sát giữa vật và mặt phẳng ngang là $0{,}05$. Lấy $g=10$\,m/s$^2$. Độ lớn của lực $F$ là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\l{5}
+			\path
+			(0,0) coordinate (T0)
+			+(\l,0) coordinate (T1)
+			;
+			\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+			\draw[thick] (T1)--(T0);
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+			
+			
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\phai{F_\text{k}}
+			\def\tren{N}
+			\def\trai{F_\text{ms}}
+			\def\duoi{P}
+			\def\SW{}
+			\def\NW{}
+			\def\SE{}
+			\def\NE{}
+			
+			\path
+			(1.center) coordinate (0)
+			+(0:2) coordinate (1)
+			+(90:2) coordinate (2)
+			+(180:2) coordinate (3)
+			+(-90:2) coordinate (4)
+			;
+			%Kí hiệu vecto
+			\foreach \x/\g/\l in {1/0/\phai,2/90/\tren,3/180/\trai,4/-90/\duoi} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+			\draw[-stealth,thick,cyan] (0)--(1);  %Phải
+			\draw[-stealth,thick,cyan] (0)--(2); %Trên
+			\draw[-stealth,thick,cyan] (0)--(3); %Trái
+			\draw[-stealth,thick,cyan] (0)--(4); %Dưới
+			\fill (0) circle (2pt);
+			
+			
+			%Hệ quy chiếu Oxy
+			\def\gOxy{0}
+			\path 
+			(3,2) coordinate (O) node[below] {$O$}
+			+(0+\gOxy:1) coordinate (x)
+			+(90+\gOxy:1) coordinate (y)
+			;
+			\draw[-stealth] (O)--(x) node[below] {$x$};
+			\draw[-stealth] (O)--(y) node[left] {$y$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$198$\,N}
+	{$45{,}5$\,N}
+	{\True $100$\,N}
+	{$316$\,N}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				
+				\def\l{5}
+				\path
+				(0,0) coordinate (T0)
+				+(\l,0) coordinate (T1)
+				;
+				\fill[pattern = north east lines] (T0) rectangle ++(\l,-.2);
+				\draw[thick] (T1)--(T0);
+				
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (2,0) {};
+				
+				
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\phai{F_\text{k}}
+				\def\tren{N}
+				\def\trai{F_\text{ms}}
+				\def\duoi{P}
+				\def\SW{}
+				\def\NW{}
+				\def\SE{}
+				\def\NE{}
+				
+				\path
+				(1.center) coordinate (0)
+				+(0:2) coordinate (1)
+				+(90:2) coordinate (2)
+				+(180:2) coordinate (3)
+				+(-90:2) coordinate (4)
+				;
+				%Kí hiệu vecto
+				\foreach \x/\g/\l in {1/0/\phai,2/90/\tren,3/180/\trai,4/-90/\duoi} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+				\draw[-stealth,thick,cyan] (0)--(1);  %Phải
+				\draw[-stealth,thick,cyan] (0)--(2); %Trên
+				\draw[-stealth,thick,cyan] (0)--(3); %Trái
+				\draw[-stealth,thick,cyan] (0)--(4); %Dưới
+				\fill (0) circle (2pt);
+				
+				
+				%Hệ quy chiếu Oxy
+				\def\gOxy{0}
+				\path 
+				(3,2) coordinate (O) node[below] {$O$}
+				+(0+\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[below] {$x$};
+				\draw[-stealth] (O)--(y) node[left] {$y$};
+				
+			\end{tikzpicture}
+		\end{center}
+		Đổi đơn vị $v=36$\,km/h $=10$\,m/s.
+		Gia tốc của vật là $a=\dfrac{v^2-v_0^2}{2S}=\dfrac{10^2-0^2}{2 \cdot 100}=0{,}5$\,(m/s$^2$).
+		Lực ma sát tác dụng lên vật là $F_{\text{ms}}=\mu N=\mu mg=0{,}05 \cdot 100 \cdot 10=50$\,(N).
+		Áp dụng định luật II Newton theo phương ngang $F-F_{\text{ms}}=ma$.
+		\[ F=F_{\text{ms}}+ma=50+100 \cdot 0{,}5 = 100\,(\text{N}). \]
+	}
+\end{ex}
+%%%=============EX_107=============%%%
+\begin{ex}
+	Một vật đặt trên mặt phẳng nghiêng (góc nghiêng $\alpha=30^{\circ}$), được truyền một vận tốc ban đầu $v_0=20$\,m/s. Hệ số ma sát giữa vật và mặt phẳng nghiêng là $0{,}3$. Độ cao lớn nhất $H$ mà vật đạt tới là
+	\choice
+	{$0{,}451$\,m}
+	{\True $0{,}134$\,m}
+	{$0{,}342$\,m}
+	{$1{,}145$\,m}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				%Mặt phẳng nghiêng dốc về phía trái
+				\def\l{5}
+				\def\gocnghieng{30}
+				\path
+				(0,0) coordinate (T0)
+				+(\gocnghieng:\l) coordinate (T1)
+				+(\gocnghieng:3) coordinate (V)
+				+(0:1mm) coordinate (T2')
+				($(T0)!(T1)!(T2')$) coordinate (T2)
+				
+				;
+				\shade[top color = gray!50, bottom color=gray!10] (T0)--(T1)--(T2)--cycle;
+				\draw[thick] (T1)--(T0)--(T2)--cycle;
+				
+				%Vật
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = \gocnghieng] (1) at (V) {};
+				
+				
+				%%Lực tác dụng lên vật
+				\def\p{1.5}
+				\draw[-stealth,thick,cyan] (1.center)--++(180+\gocnghieng:2) node[above] {$\overrightarrow{F_\text{ms}}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90:-\p) node[left] {$\overrightarrow{P}$}; 
+				\draw[-stealth,thick,cyan] (1.center)--++(90+\gocnghieng:{\p*cos(30)}) node[above] {$\overrightarrow{N}$};
+				\draw[-stealth,thick,orange] (1.center)--++(-90+\gocnghieng:{\p*cos(30)}) node[below] {$\overrightarrow{P_y}$};
+				\draw[-stealth,thick,orange] (1.center)--++(180+\gocnghieng:{\p*sin(30)}) node[above left] {$\overrightarrow{P_x}$};
+				
+				
+				%%Đường dóng
+				\draw[dashed,thin] ($(1.center)+(-90+\gocnghieng:{\p*cos(30)})$)--($(1.center)+(90:-\p)$)--($(1.center)+(180+\gocnghieng:{\p*sin(30)})$); 
+				
+				%%Hệ quy chiếu Oxy
+				\def\gOxy{\gocnghieng}
+				\path 
+				(0,2) coordinate (O) node[below] {$O$}
+				+(\gOxy:1) coordinate (x)
+				+(90+\gOxy:1) coordinate (y)
+				;
+				\draw[-stealth] (O)--(x) node[below right] {$x$};
+				\draw[-stealth] (O)--(y) node[above right] {$y$};
+				%%Kí hiệu góc nghiêng
+				\draw[thin] pic[draw, angle radius = 30pt, "$\alpha$", angle eccentricity = 1.3]{ angle = T2--T0--T1};
+				
+				\foreach \x/\g in {1.center/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+				
+			\end{tikzpicture}
+		\end{center}
+		Áp dụng định luật II Newton ta có
+		\[ \overrightarrow{P}+\overrightarrow{F}_{\text{mst}}+\overrightarrow{N}=m\overrightarrow{a}. \quad (*) \]
+		Chiếu phương trình $(*)$ lên các trục tọa độ:
+		\begin{itemize}
+			\item Trục $Ox\colon -P_x - F_{\text{ms}} = ma$. (1)
+			\item Trục $Oy\colon N - P_y = 0$. (2)
+		\end{itemize}
+		Từ (2) suy ra $N = P_y = P\cos\alpha$.
+		Thay vào (1), ta được
+		\begin{eqnarray*}
+			a &=& \dfrac{-P_x - \mu P_y}{m} = \dfrac{-mg\sin\alpha - \mu mg\cos\alpha}{m} \\
+			\Leftrightarrow a &=& -g(\sin\alpha + \mu\cos\alpha) \approx -7{,}45\,(\text{m/s}^2).
+		\end{eqnarray*}
+		Vật chuyển động chậm dần đều trên mặt phẳng nghiêng, khi dừng lại $v=0$, vật đi được quãng đường $S$ thỏa mãn
+		\[ S = \dfrac{v^2-v_0^2}{2a} = \dfrac{0^2-2^2}{2 \cdot (-7{,}45)} \approx 0{,}268\,(\text{m}). \]
+		Độ cao lớn nhất $H$ mà vật đạt tới là $H = S\sin\alpha = 0{,}268 \cdot \sin30^{\circ} = 0{,}134\,(\text{m})$.
+	}
+\end{ex}
+%%%=============EX_108=============%%%
+\begin{ex}
+	Chất nào sau đây không được gọi là chất lưu?
+	\choice
+	{Không khí}
+	{\True Sắt}
+	{Nước}
+	{Dầu}
+	\loigiai{
+		Chất lưu là những chất ở thể lỏng hoặc thể khí, có đặc tính là chảy được và thay đổi hình dạng theo vật chứa. Sắt là chất rắn, không phải là chất lưu.
+	}
+\end{ex}
+%%%=============EX_109=============%%%
+\begin{ex}
+	Điều nào sau đây đúng khi nói về lực cản tác dụng lên một vật chuyển động trong chất lưu?
+	\choice
+	{Lực cản của chất lưu cùng phương cùng chiều với chiều chuyển động của vật}
+	{Lực cản của chất lưu không phụ thuộc vào hình dạng của vật}
+	{\True Lực cản của chất lưu tăng khi tốc độ của vật tăng và không đổi khi vật chuyển động đạt tốc độ tới hạn}
+	{Lực cản của chất lưu càng lớn khi vật có khối lượng càng lớn}
+	\loigiai{
+		Lực cản của chất lưu phụ thuộc vào hình dạng và tốc độ của vật. Lực cản tăng khi tốc độ tăng. Khi vật đạt tốc độ tới hạn, lực cản cân bằng với các lực tác dụng khác (như trọng lực), làm cho vật chuyển động đều, lúc này lực cản có độ lớn không đổi.
+	}
+\end{ex}
+%%%=============EX_110=============%%%
+\begin{ex}
+	Khẳng định nào sau đây là đúng khi nói về lực đẩy Archimedes?
+	\choice
+	{\True Lực đẩy Archimedes hướng thẳng đứng lên trên}
+	{Lực đẩy Archimedes hướng thẳng đứng xuống dưới}
+	{Lực đẩy Archimedes có hướng theo mọi hướng}
+	{Lực đẩy Archimedes hướng từ trái sáng phải}
+	\loigiai{
+		Lực đẩy Archimedes luôn có phương thẳng đứng và chiều hướng từ dưới lên trên.
+	}
+\end{ex}
+%%%=============EX_111=============%%%
+\begin{ex}
+	Lực đẩy Archimedes phụ thuộc vào các yếu tố nào sau đây?
+	\choice
+	{Trọng lượng riêng của vật và thể tích của phần chất lỏng bị vật chiếm chỗ}
+	{Trọng lượng riêng của chất lỏng và thể tích của vật}
+	{Trọng lượng của chất lỏng và thể tích của phần chất lỏng bị vật chiếm chỗ}
+	{\True Trọng lượng riêng của chất lỏng và thể tích của phần chất lỏng bị vật chiếm chỗ}
+	\loigiai{
+		Độ lớn của lực đẩy Archimedes được tính bằng công thức $F_A = d \cdot V$, trong đó $d$ là trọng lượng riêng của chất lỏng và $V$ là thể tích của phần chất lỏng bị vật chiếm chỗ.
+	}
+\end{ex}
+%%%=============EX_112=============%%%
+\begin{ex}
+	Nhận định nào sau đây là đúng?
+	\choice
+	{Lực đẩy Archimedes cùng chiều với trọng lực}
+	{Lực đẩy Archimedes tác dụng theo mọi phương vì chất lỏng gây áp suất theo mọi phương}
+	{\True Lực đẩy Archimedes có điểm đặt ở trọng tâm của phần chất lỏng bị vật chiếm chỗ}
+	{Lực đẩy Archimedes luôn có độ lớn bằng trọng lượng của vật}
+	\loigiai{
+		Điểm đặt của lực đẩy Archimedes là tại trọng tâm của phần thể tích chất lỏng bị vật chiếm chỗ. Lực này chỉ bằng trọng lượng của vật khi vật nổi hoặc lơ lửng.
+	}
+\end{ex}
+%%%=============EX_113=============%%%
+\begin{ex}
+	Ghép đúng những lực được mô tả ở cột $A$ với tên gọi tương ứng ở cột $B$
+	\begin{center}
+		\begin{longtable}{|m{10cm}|m{6cm}|} % Bạn có thể điều chỉnh độ rộng các cột tại đây
+			\hline
+			\bfseries Cột A & \bfseries Cột B \\
+			\hline
+			% Nội dung của bảng
+			(1) Lực do chất lỏng tác dụng lên một vật nằm trong lòng chất lỏng đứng yên. & (a) Trọng lực. \\
+			\hline
+			(2) Lực được tạo ra do sự chênh lệch áp suất giữa hai bề mặt ở phía trên và phía dưới cánh máy bay khi máy bay đang bay. & (b) Lực đẩy Archimedes. \\
+			\hline
+			(3) Lực tác dụng lên một quả táo chín rơi cành làm nó rơi xuống đất. & (c) Lực nâng. \\
+			\hline
+		\end{longtable}
+	\end{center}
+	\choice
+	{$(1)-(a),(2)-(b),(3)-(c)$}
+	{\True $(1)-(b),(2)-(c),(3)-(a)$}
+	{$(1)-(c),(2)-(a),(3)-(b)$}
+	{$(1)-(a),(2)-(c),(3)-(b)$}
+	\loigiai{
+		Dựa vào phương, chiều và điểm đặt của các vectơ lực được mô tả, ta có thể xác định:
+		(1) là Trọng lực $\overrightarrow{P}$ (luôn hướng thẳng đứng xuống).
+		(2) là Lực đẩy Archimedes $\overrightarrow{F}_A$ (hướng thẳng đứng lên).
+		(3) là Lực cản $\overrightarrow{F}_c$ (ngược chiều chuyển động).
+	}
+\end{ex}
+%%%=============EX_114=============%%%
+\begin{ex}
+	Trong các trường hợp sau, trường hợp nào vật chịu tác dụng của lực cản của nước?
+	\choice
+	{Một chiếc ca nô đang neo đậu tại bến}
+	{\True Bạn An đang tập bơi}
+	{Một khúc gỗ đang trôi theo dòng nước chảy nhẹ}
+	{Một vật đang nằm lơ lửng cân bằng trong nước}
+	\loigiai{
+		Lực cản của chất lưu xuất hiện khi có sự chuyển động tương đối giữa vật và chất lưu. Khi bạn An tập bơi, có sự chuyển động của cơ thể trong nước, do đó chịu tác dụng của lực cản.
+	}
+\end{ex}
+%%%=============EX_115=============%%%
+\begin{ex}
+	Hình dạng nào của vật cho lực cản nhỏ nhất?
+	\choice
+	{Khối cầu}
+	{\True Hình dạng thuôn (hình dạng khí động học)}
+	{Khối lập phương}
+	{Khối trụ dài}
+	\loigiai{
+		Hình dạng thuôn, giống như giọt nước hoặc thân cá, được gọi là hình dạng khí động học. Hình dạng này giúp dòng chất lưu chảy qua một cách dễ dàng, làm giảm lực cản một cách hiệu quả nhất.
+	}
+\end{ex}
+%%%=============EX_116=============%%%
+\begin{ex}
+	Đâu không phải là đặc điểm của lực cản của chất lưu?
+	\choice
+	{Điểm đặt tại trọng tâm của vật}
+	{Phương trùng với phương chuyển động của vật trong chất lưu}
+	{Ngược với chiều chuyển động của vật trong chất lưu}
+	{\True Độ lớn phụ thuộc vào khối lượng của vật}
+	\loigiai{
+		Độ lớn của lực cản phụ thuộc vào hình dạng, kích thước của vật, tốc độ của vật và tính chất của chất lưu, chứ không phụ thuộc trực tiếp vào khối lượng của vật.
+	}
+\end{ex}
+%%%=============EX_117=============%%%
+\begin{ex}
+	Xe nào sau đây có lực cản không khí nhỏ nhất?
+	\begin{center}
+		\definecolor{cb50d22}{RGB}{181, 13, 34}
+		\definecolor{cff2a23}{RGB}{255, 42, 35}
+		\definecolor{ccf1a35}{RGB}{207, 26, 53}
+		\definecolor{c636866}{RGB}{99, 104, 102}
+		\definecolor{c8c1d0b}{RGB}{140, 29, 11}
+		\definecolor{c4c4038}{RGB}{76, 64, 56}
+		\definecolor{cf8a128}{RGB}{248, 161, 40}
+		\definecolor{c858583}{RGB}{133, 133, 131}
+		\begin{tikzpicture}[line cap=round, line join=round,scale=.7]
+			\path[fill=cb50d22] (2.56, 1.45) -- (2.56, 1.52) .. controls +(0:0) and +(-22:0.04) .. (2.43, 1.54) .. controls +(160:0.02) and +(-98:0.04) .. (2.39, 1.63) .. controls +(82:0.04) and +(178:0.06) .. (2.47, 1.69) .. controls +(0:0.06) and +(170:0.06) .. (2.63, 1.68) .. controls +(-10:0.1) and +(157:0.02) .. (2.79, 1.64) .. controls +(-24:0.02) and +(27:0.04) .. (2.78, 1.53) .. controls +(-157:0.02) and +(0:0) .. (2.7, 1.52) -- (2.7, 1.44) -- (2.56, 1.45) -- cycle;
+			\path[fill=cff2a23] (0.11, 0.19) .. controls +(0:0) and +(-137:0.12) .. (0.16, 0.38) .. controls +(42:0.12) and +(-159:0.14) .. (0.49, 0.54) .. controls +(21:0.12) and +(0:0) .. (0.76, 0.64) -- (1.09, 0.85) .. controls +(0:0) and +(179:0.27) .. (1.51, 0.88) .. controls +(-1:0.23) and +(0:0) .. (2.12, 0.84) .. controls +(0:0) and +(-173:0.12) .. (2.33, 0.94) .. controls +(6:0.12) and +(0:0) .. (2.5, 0.95) -- (2.52, 1.47) .. controls +(0:0) and +(175:0.08) .. (2.79, 1.46) .. controls +(-6:0.1) and +(135:0.06) .. (3.05, 1.31) .. controls +(-45:0.02) and +(0:0) .. (3.25, 1.1) -- (3.37, 1.05) .. controls +(0:0) and +(-162:0.02) .. (3.56, 1.71) .. controls +(0:0) and +(-178:0.1) .. (3.77, 1.72) .. controls +(2:0.14) and +(141:0.02) .. (4, 1.71) .. controls +(-27:0) and +(0:0) .. (3.91, 1.26) -- (3.03, 0.1) .. controls +(0:0) and +(-56:0.02) .. (1.76, 0.15) .. controls +(121:0.02) and +(0:0) .. (1.39, 0.33) .. controls +(0:0) and +(27:0.02) .. (0.5, 0.22) .. controls +(-153:0.02) and +(0:0) .. (0.11, 0.19) -- cycle;
+			\path[fill=cb50d22] (3.29, 0.61) -- (3.83, 0.72) -- (3.91, 1.26) .. controls +(0:0) and +(50:0.29) .. (3.49, 1.04) .. controls +(-130:0.27) and +(0:0) .. (3.29, 0.61) -- cycle;
+			\path[fill=cb50d22] (1.69, 0.91) .. controls +(-90:0.04) and +(179:0.1) .. (1.88, 0.79) .. controls +(-2:0.12) and +(-93:0.04) .. (2.03, 0.85) .. controls +(90:0.04) and +(0:0) .. (2.03, 0.97) -- (1.76, 1.03) .. controls +(0:0) and +(90:0.08) .. (1.69, 0.91) -- cycle;
+			\path[fill=cff2a23] (1.75, 1.02) .. controls +(0:0) and +(-168:0.08) .. (1.89, 1.1) .. controls +(11:0.08) and +(90:0.02) .. (2.02, 1.08) .. controls +(-90:0.04) and +(0:0) .. (2.03, 0.97) .. controls +(0:0) and +(-6:0.12) .. (1.87, 0.94) .. controls +(175:0.08) and +(-58:0.02) .. (1.75, 1.02) -- cycle;
+			\path[fill=ccf1a35] (1.55, 0.32) .. controls +(0:0) and +(-158:0.17) .. (1.92, 0.37) .. controls +(22:0.14) and +(-153:0.1) .. (2.18, 0.54) .. controls +(27:0.04) and +(0:0) .. (2.31, 0.55) -- (2.35, 0.17) -- (1.63, 0.13) -- (1.56, 0.24) -- (1.55, 0.32) -- cycle;
+			\path[fill=c636866] (3.56, 1.71) -- (3.44, 0.98) -- (2.98, 1.09) .. controls +(0:0) and +(-107:0.06) .. (3.04, 1.2) .. controls +(72:0.06) and +(0:0) .. (3.05, 1.31) -- (3.31, 1.11) .. controls +(0:0) and +(-105:0.04) .. (3.4, 1.61) .. controls +(75:0.04) and +(-152:0.06) .. (3.48, 1.69) .. controls +(30:0.04) and +(0:0) .. (3.56, 1.71) -- cycle;
+			\path[fill=c636866] (3.55, 0.72) -- (3.83, 0.72) .. controls +(0:0) and +(71:0.06) .. (3.79, 0.45) .. controls +(-110:0.1) and +(0:0) .. (3.68, 0.36) .. controls +(0:0) and +(117:0) .. (3.55, 0.72) -- cycle;
+			\path[fill=c636866] (0.01, 0.23) .. controls +(-153:0.02) and +(143:0.02) .. (0, 0) .. controls +(-27:0) and +(0:0) .. (0.26, -0) .. controls +(0:0) and +(0:0.04) .. (0.23, 0.23) .. controls +(180:0.04) and +(45:0) .. (0.01, 0.23) -- cycle;
+			\path[fill=cb50d22] (0.52, 0.23) .. controls +(0:0) and +(30:0.02) .. (0.51, -0.03) .. controls +(-159:0.02) and +(-31:0.02) .. (0.23, -0.03) .. controls +(149:0.02) and +(-90:0) .. (0.23, 0.23) .. controls +(63:0) and +(53:0) .. (0.52, 0.23) -- cycle;
+			\path[fill=c636866] (1.43, 0.2) -- (1.56, 0.2) .. controls +(0:0) and +(54:0.02) .. (1.46, 0.05) .. controls +(-120:0.02) and +(178:0.04) .. (1.5, 0.01) .. controls +(0:0.04) and +(0:0) .. (2.93, 0.01) -- (2.78, 0.21) -- (1.59, 0.21) .. controls +(0:0) and +(-69:0.06) .. (1.56, 0.33) .. controls +(111:0.06) and +(0:0) .. (1.48, 0.43) -- (1.43, 0.2) -- cycle;
+			\path[fill=c8c1d0b] (2.25, 0.56) .. controls +(-124:0) and +(135:0) .. (2.24, 0.21) .. controls +(-45:0.02) and +(-146:0) .. (2.41, 0.21) .. controls +(45:0) and +(-56:0) .. (2.41, 0.56) .. controls +(108:0) and +(53:0) .. (2.25, 0.56) -- cycle;
+			\path[fill=c4c4038] (1.49, 0.39) .. controls +(-90:0.27) and +(0:0.27) .. (0.99, -0.11) .. controls +(180:0.27) and +(-90:0.31) .. (0.49, 0.39) .. controls +(90:0.27) and +(-180:0.29) .. (0.99, 0.89) .. controls +(0:0.29) and +(90:0.27) .. (1.49, 0.39) -- cycle;
+			\path[fill=cf8a128] (0.99, 0.81) .. controls +(180:0.23) and +(90:0.23) .. (0.56, 0.39) .. controls +(-90:0.23) and +(180:0.23) .. (0.99, -0.03) .. controls +(0:0.23) and +(-90:0.23) .. (1.41, 0.39) .. controls +(90:0.23) and +(0:0.23) .. (0.99, 0.81) -- cycle
+			(0.99, 0.03) .. controls +(180:0.19) and +(-90:0.19) .. (0.63, 0.39) .. controls +(90:0.19) and +(180:0.19) .. (0.99, 0.75) .. controls +(0:0.19) and +(90:0.19) .. (1.34, 0.39) .. controls +(-90:0.19) and +(0:0.19) .. (0.99, 0.03) -- cycle;
+			\path[fill=c858583] (0.98, 0.65) .. controls +(180:0.16) and +(90:0.14) .. (0.72, 0.39) .. controls +(-90:0.14) and +(180:0.16) .. (0.98, 0.13) .. controls +(0:0.16) and +(-90:0.14) .. (1.25, 0.39) .. controls +(90:0.14) and +(0:0.16) .. (0.98, 0.65) -- cycle
+			(0.98, 0.25) .. controls +(180:0.08) and +(-90:0.08) .. (0.83, 0.39) .. controls +(90:0.08) and +(180:0.08) .. (0.98, 0.54) .. controls +(0:0.08) and +(90:0.08) .. (1.13, 0.39) .. controls +(-90:0.08) and +(0:0.08) .. (0.98, 0.25) -- cycle;
+			\path[fill=c4c4038] (3.72, 0.39) .. controls +(-90:0.27) and +(0:0.27) .. (3.22, -0.11) .. controls +(180:0.27) and +(-90:0.31) .. (2.72, 0.39) .. controls +(90:0.27) and +(-180:0.29) .. (3.22, 0.88) .. controls +(0:0.29) and +(90:0.27) .. (3.72, 0.39) -- cycle;
+			\path[fill=cf8a128] (3.22, 0.81) .. controls +(180:0.23) and +(90:0.23) .. (2.79, 0.39) .. controls +(-90:0.23) and +(180:0.23) .. (3.22, -0.04) .. controls +(0:0.23) and +(-90:0.23) .. (3.64, 0.39) .. controls +(90:0.23) and +(0:0.23) .. (3.22, 0.81) -- cycle
+			(3.21, 0.03) .. controls +(180:0.19) and +(-90:0.19) .. (2.86, 0.38) .. controls +(90:0.19) and +(180:0.19) .. (3.21, 0.74) .. controls +(0:0.19) and +(90:0.19) .. (3.57, 0.38) .. controls +(-90:0.19) and +(0:0.19) .. (3.21, 0.03) -- cycle;
+			\path[fill=c858583] (3.21, 0.65) .. controls +(180:0.16) and +(90:0.14) .. (2.94, 0.39) .. controls +(-90:0.14) and +(180:0.16) .. (3.21, 0.13) .. controls +(0:0.16) and +(-90:0.14) .. (3.48, 0.39) .. controls +(90:0.14) and +(0:0.16) .. (3.21, 0.65) -- cycle
+			(3.21, 0.25) .. controls +(180:0.08) and +(-90:0.08) .. (3.06, 0.39) .. controls +(90:0.08) and +(180:0.08) .. (3.21, 0.54) .. controls +(0:0.08) and +(90:0.08) .. (3.36, 0.39) .. controls +(-90:0.08) and +(0:0.08) .. (3.21, 0.25) -- cycle;
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+			
+		\end{tikzpicture}
+		\definecolor{ce6e9ed}{RGB}{230, 233, 237}
+		\definecolor{c4fc2e9}{RGB}{79, 194, 233}
+		\definecolor{cfc6e51}{RGB}{252, 110, 81}
+		\definecolor{c3bafda}{RGB}{59, 175, 218}
+		\definecolor{ce9573f}{RGB}{233, 87, 63}
+		\definecolor{c434a54}{RGB}{67, 74, 84}
+		\definecolor{cf5f7fa}{RGB}{245, 247, 250}
+		\definecolor{ced5564}{RGB}{237, 85, 100}
+		\begin{tikzpicture}[line cap=round,line join=round,scale=.7]
+			\path[fill=ce6e9ed] (2.53,-0.09) -- (2.69,1.3) -- (3.43,1.3) -- (3.78,0.8) -- (4.09,0.64) -- (4.09,-0.09) -- (2.53,-0.09)-- cycle;
+			\path[fill=c4fc2e9] (3.73,0.87) -- (3.43,1.3) -- (2.69,1.3) -- (2.64,0.87) -- (3.73,0.87)-- cycle;
+			\path[fill=ce6e9ed] (3.84,0.87) -- (3.48,1.39) -- (2.61,1.39) -- (2.43,-0.18) -- (4.17,-0.18) -- (4.18,0.7) -- (3.84,0.87) -- cycle (4,0) -- (2.63,0) -- (2.76,1.22) -- (3.39,1.22) -- (3.69,0.77) -- (3.72,0.73) -- (3.76,0.71) -- (4,0.59) -- (4,0) -- cycle;
+			\path[fill=cfc6e51] (2.61,2.26) -- (0.17,2.26) .. controls +(180:0.09) and +(90:0.09) .. (0,2.09) -- (0,0) .. controls +(-90:0.09) and +(180:0.09) .. (0.17,-0.18) -- (2.61,-0.18) .. controls +(0:0.09) and +(-90:0.09) .. (2.78,0) -- (2.78,2.09) .. controls +(90:0.09) and +(0:0.09) .. (2.61,2.26) -- cycle;
+			\path[fill=c3bafda] (2.96,1.22) rectangle (3.13,0.87);
+			\path[fill=ce9573f] (0.52,2.26) rectangle (0.69,-0.16);
+			\path[fill=ce9573f] (1.04,2.26) rectangle (1.22,-0.16);
+			\path[fill=ce9573f] (1.57,2.26) rectangle (1.74,-0.16);
+			\path[fill=ce9573f] (2.09,2.26) rectangle (2.27,-0.16);
+			\path[fill=c434a54] (3.39,-0.09) circle (0.43);
+			\path[fill=c434a54] (0.87,-0.09) circle (0.43);
+			\path[fill=cf5f7fa] (3.3,-0.09) .. controls +(-90:0.03) and +(180:0.06) .. (3.39,-0.18) .. controls +(0:0.06) and +(-90:0.03) .. (3.48,-0.09) .. controls +(90:0.06) and +(0:0.06) .. (3.39,-0.01) .. controls +(180:0.06) and +(90:0.06) .. (3.3,-0.09) -- cycle;
+			\path[fill=cf5f7fa] (0.78,-0.09) .. controls +(-90:0.03) and +(180:0.03) .. (0.87,-0.18) .. controls +(0:0.06) and +(-90:0.03) .. (0.96,-0.09) .. controls +(90:0.06) and +(0:0.06) .. (0.87,-0.01) .. controls +(180:0.03) and +(90:0.06) .. (0.78,-0.09) -- cycle;
+			\path[fill=ced5564] (4.18,0.52) -- (4,0.52) .. controls +(180:0.06) and +(90:0.06) .. (3.91,0.43) .. controls +(-90:0.06) and +(180:0.06) .. (4,0.35) -- (4.17,0.35) -- (4.18,0.52) -- cycle;
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+		\end{tikzpicture}
+		\definecolor{cffce54}{RGB}{255, 206, 84}
+		\definecolor{ce6e9ed}{RGB}{230, 233, 237}
+		\definecolor{c4fc2e9}{RGB}{79, 194, 233}
+		\definecolor{c434a54}{RGB}{67, 74, 84}
+		\definecolor{cf5f7fa}{RGB}{245, 247, 250}
+		\definecolor{c3bafda}{RGB}{59, 175, 218}
+		\begin{tikzpicture}[line cap=round, line join=round,scale=.7]
+			\path[fill=cffce54] (3.75, -0.25) -- (0.25, -0.25) .. controls +(180:0.15) and +(-90:0.15) .. (0, 0) -- (0, 1.42) .. controls +(90:0.15) and +(180:0.15) .. (0.25, 1.67) -- (3.75, 1.67) .. controls +(0:0.15) and +(90:0.15) .. (4, 1.42) -- (4, 0) .. controls +(-90:0.15) and +(0:0.15) .. (3.75, -0.25) -- cycle;
+			\path[fill=ce6e9ed] (0, 0) .. controls +(-90:0.15) and +(180:0.15) .. (0.25, -0.25) -- (0.62, -0.25) -- (0.62, 0.09) -- (0, 0.09) -- (0, 0) -- cycle;
+			\path[fill=c4fc2e9] (4, 1.33) -- (0.42, 1.33) .. controls +(180:0.03) and +(90:0.06) .. (0.33, 1.25) -- (0.33, 0.58) .. controls +(-90:0.06) and +(180:0.03) .. (0.42, 0.5) -- (4, 0.5) -- (4, 1.33) -- cycle;
+			\path[fill=c434a54] (0.75, 0.17) .. controls +(180:0.24) and +(90:0.24) .. (0.33, -0.25) .. controls +(-90:0.24) and +(180:0.24) .. (0.75, -0.66) .. controls +(0:0.24) and +(-90:0.24) .. (1.17, -0.25) .. controls +(90:0.24) and +(0:0.24) .. (0.75, 0.17) -- cycle;
+			\path[fill=c434a54] (3.08, 0.17) .. controls +(180:0.24) and +(90:0.24) .. (2.67, -0.25) .. controls +(-90:0.24) and +(180:0.24) .. (3.08, -0.66) .. controls +(0:0.24) and +(-90:0.24) .. (3.5, -0.25) .. controls +(90:0.24) and +(0:0.24) .. (3.08, 0.17) -- cycle;
+			\path[fill=cf5f7fa] (0.81, -0.19) .. controls +(-45:0.06) and +(45:0.06) .. (0.81, -0.31) .. controls +(-135:0.06) and +(-45:0.06) .. (0.69, -0.31) .. controls +(135:0.06) and +(-135:0.06) .. (0.69, -0.19) .. controls +(45:0.06) and +(135:0.06) .. (0.81, -0.19) -- cycle;
+			\path[fill=ce6e9ed] (1.42, 0.5) rectangle (2.41, -0.25);
+			\path[fill=cf5f7fa] (3.14, -0.19) .. controls +(-45:0.06) and +(45:0.06) .. (3.14, -0.31) .. controls +(-135:0.06) and +(-45:0.06) .. (3.02, -0.31) .. controls +(135:0.06) and +(-135:0.06) .. (3.02, -0.19) .. controls +(45:0.06) and +(135:0.06) .. (3.14, -0.19) -- cycle;
+			\path[fill=ce6e9ed] (1.87, 1.33) rectangle (1.96, -0.25);
+			\path[fill=c3bafda] (0.74, 0.5) -- (0.74, 1.33) -- (0.91, 1.33) -- (0.91, 0.5) -- (0.74, 0.5)-- cycle;
+			\path[fill=c3bafda] (3, 0.5) -- (3, 1.33) -- (3.16, 1.33) -- (3.17, 0.5) -- (3, 0.5)-- cycle;
+			\path[fill=ce6e9ed] (1.42, 1.33) -- (2.41, 1.33) -- (2.41, -0.25) -- (2.5, -0.25) -- (2.5, 1.33) -- (2.5, 1.42) -- (2.41, 1.42) -- (1.42, 1.42) -- (1.33, 1.42) -- (1.33, 1.33) -- (1.33, -0.25) -- (1.42, -0.25) -- (1.42, 1.33)-- cycle;
+			\path[fill=ce6e9ed] (4, 0.33) -- (3.75, 0.33) .. controls +(180:0.06) and +(90:0.06) .. (3.67, 0.25) .. controls +(-90:0.06) and +(180:0.06) .. (3.75, 0.17) -- (4, 0.17) -- (4, 0.33) -- cycle;
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+			
+		\end{tikzpicture}
+		\definecolor{ce6e9ed}{RGB}{230, 233, 237}
+		\definecolor{c4fc2e9}{RGB}{79, 194, 233}
+		\definecolor{c3bafda}{RGB}{59, 175, 218}
+		\definecolor{cfc6e51}{RGB}{252, 110, 81}
+		\definecolor{cccd1d9}{RGB}{204, 209, 217}
+		\definecolor{c434a54}{RGB}{67, 74, 84}
+		\definecolor{cf5f7fa}{RGB}{245, 247, 250}
+		\definecolor{ce9573f}{RGB}{233, 87, 63}
+		\begin{tikzpicture}[line cap=round, line join=round,scale=.7]
+			\path[fill=ce6e9ed] (2.18, -0.01) -- (2.18, 1.34) -- (2.96, 1.34) -- (3.23, 0.78) -- (3.38, 0.5) -- (3.38, -0.01) -- (2.18, -0.01)-- cycle;
+			\path[fill=c4fc2e9] (3.22, 0.81) -- (2.96, 1.34) -- (2.18, 1.34) -- (2.18, 0.81) -- (3.22, 0.81)-- cycle;
+			\path[fill=ce6e9ed] (3.3, 0.82) -- (3, 1.42) -- (2.1, 1.42) -- (2.1, -0.09) -- (3.45, -0.09) -- (3.45, 0.52) -- (3.3, 0.82) -- cycle
+			(3.3, 0.06) -- (2.25, 0.06) -- (2.25, 1.26) -- (2.91, 1.27) -- (3.17, 0.75) -- (3.3, 0.48) -- (3.3, 0.06) -- cycle;
+			\path[fill=c3bafda] (2.4, 1.27) rectangle (2.55, 0.81);
+			\path[fill=cfc6e51] (2.22, 1.56) .. controls +(148:0.03) and +(24:0.03) .. (2.14, 1.57) -- (1.48, 1.27) -- (-0.08, 1.27) .. controls +(180:0.03) and +(54:0.03) .. (-0.14, 1.24) .. controls +(-131:0.03) and +(102:0.03) .. (-0.15, 1.18) -- (0.06, 0.3) -- (0, 0.01) .. controls +(-102:0.03) and +(130:0.03) .. (0.02, -0.05) .. controls +(-49:0.03) and +(180:0.03) .. (0.07, -0.08) -- (2.18, -0.08) .. controls +(0:0.05) and +(-90:0.05) .. (2.25, -0.01) -- (2.25, 1.5) .. controls +(90:0.03) and +(-37:0.03) .. (2.22, 1.56) -- cycle;
+			\path[fill=cccd1d9] (0.06, 0.3) -- (0, 0) .. controls +(-104:0.03) and +(126:0.03) .. (0.02, -0.06) .. controls +(-50:0.03) and +(180:0.03) .. (0.07, -0.09) -- (2.25, -0.09) -- (2.25, 0.3) -- (0.06, 0.3) -- cycle;
+			\path[fill=c434a54] (2.63, 0.36) .. controls +(180:0.21) and +(90:0.21) .. (2.25, -0.01) .. controls +(-90:0.21) and +(180:0.21) .. (2.63, -0.39) .. controls +(0:0.21) and +(-90:0.21) .. (3, -0.01) .. controls +(90:0.21) and +(0:0.21) .. (2.63, 0.36) -- cycle;
+			\path[fill=c434a54] (1.13, 0.36) .. controls +(180:0.13) and +(53:0.11) .. (0.82, 0.21) .. controls +(127:0.11) and +(0:0.13) .. (0.52, 0.36) .. controls +(180:0.21) and +(90:0.21) .. (0.15, -0.01) .. controls +(-90:0.21) and +(180:0.21) .. (0.52, -0.39) .. controls +(0:0.13) and +(-127:0.11) .. (0.82, -0.24) .. controls +(-53:0.11) and +(180:0.13) .. (1.13, -0.39) .. controls +(0:0.21) and +(-90:0.21) .. (1.5, -0.01) .. controls +(90:0.21) and +(0:0.21) .. (1.13, 0.36) -- cycle;
+			\path[fill=cf5f7fa] (2.55, -0.01) .. controls +(-90:0.03) and +(180:0.05) .. (2.63, -0.09) .. controls +(0:0.05) and +(-90:0.03) .. (2.7, -0.01) .. controls +(90:0.05) and +(0:0.05) .. (2.63, 0.06) .. controls +(176:0.05) and +(90:0.05) .. (2.55, -0.01) -- cycle;
+			\path[fill=cf5f7fa] (0.45, -0.01) .. controls +(-90:0.03) and +(180:0.05) .. (0.52, -0.09) .. controls +(0:0.05) and +(-90:0.03) .. (0.6, -0.01) .. controls +(90:0.05) and +(0:0.05) .. (0.52, 0.06) .. controls +(180:0.05) and +(90:0.05) .. (0.45, -0.01) -- cycle;
+			\path[fill=cf5f7fa] (1.05, -0.01) .. controls +(-90:0.03) and +(180:0.05) .. (1.13, -0.09) .. controls +(0:0.05) and +(-90:0.03) .. (1.2, -0.01) .. controls +(90:0.05) and +(0:0.05) .. (1.13, 0.06) .. controls +(180:0.05) and +(90:0.05) .. (1.05, -0.01) -- cycle;
+			\path[fill=ce9573f] (1.8, 0.74) -- (0.45, 0.74) .. controls +(180:0.05) and +(-90:0.03) .. (0.38, 0.81) .. controls +(90:0.05) and +(180:0.05) .. (0.45, 0.89) -- (1.8, 0.89) .. controls +(0:0.05) and +(90:0.05) .. (1.88, 0.81) .. controls +(-90:0.03) and +(0:0.05) .. (1.8, 0.74) -- cycle;
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True Hình $1$}
+	{Hình $2$}
+	{Hình $3$}
+	{Hình $4$}
+	\loigiai{
+		Xe ở Hình 1 (xe đua công thức 1) có thiết kế khí động học tốt nhất, với hình dạng thuôn, dẹt và thấp, giúp giảm thiểu lực cản của không khí khi di chuyển ở tốc độ cao.
+	}
+\end{ex}
+%%%=============EX_118=============%%%
+\begin{ex}
+	Hãy sắp xếp đúng thứ tự ba giai đoạn chuyển động của vật khi một vật được thả rơi trong chất lưu.
+	\begin{enumerate}[(I)]
+		\item Chuyển động đều.
+		\item Nhanh dần đều trong một khoảng thời gian ngắn.
+		\item Nhanh dần không đều.
+	\end{enumerate}
+	\choice
+	{(I)-(II)-(III)}
+	{\True (II)-(III)-(I)}
+	{(III)-(I)-(II)}
+	{(III)-(II)-(I)}
+	\loigiai{
+		Khi một vật được thả rơi trong chất lưu:
+		(II) Ban đầu, lực cản nhỏ, vật rơi nhanh dần đều dưới tác dụng của trọng lực.
+		(III) Khi tốc độ tăng, lực cản tăng lên, hợp lực giảm dần, vật chuyển động nhanh dần nhưng không đều.
+		(I) Khi lực cản bằng trọng lực, hợp lực bằng không, vật chuyển động đều với tốc độ tới hạn.
+	}
+\end{ex}
+%%%=============EX_119=============%%%
+\begin{ex}
+	Cho hai tờ giấy giống nhau, một tờ vo tròn, 1 tờ để phẳng. Thả hai tờ giấy ở cùng một độ cao thì sự rơi của hai tờ giấy là khác nhau. Nguyên nhân của sự khác nhau này là do
+	\choice
+	{lực hút của Trái Đất lên hai tờ giấy}
+	{lực đẩy của hai tờ giấy với nhau}
+	{\True lực cản của không khí lên hai tờ giấy}
+	{lực đàn hồi của hai tờ giấy}
+	\loigiai{
+		Hai tờ giấy có cùng khối lượng nên chịu cùng một trọng lực. Tuy nhiên, tờ giấy để phẳng có diện tích cản lớn hơn nhiều so với tờ giấy vo tròn, do đó chịu lực cản của không khí lớn hơn, làm nó rơi chậm hơn.
+	}
+\end{ex}
+%%%=============EX_120=============%%%
+\begin{ex}
+	Thả một vật nặng vào trong chất lỏng có khối lượng riêng $\rho$. Khi vật nằm cân bằng thì phần thể tích vật chìm trong chất lỏng là $V$. Lấy $g=10$ m/s$^2$. Độ lớn lực đẩy Archimedes tác dụng lên vật là
+	\choice
+	{\True $F_A=\rho gV$}
+	{$F_A=\dfrac{\rho}{gV}$}
+	{$F_A=\dfrac{gV}{\rho}$}
+	{$F_A=\dfrac{\rho g}{V}$}
+	\loigiai{
+		Công thức tính độ lớn lực đẩy Archimedes là $F_A=\rho gV$, với $\rho$ là khối lượng riêng của chất lỏng và $V$ là thể tích phần chất lỏng bị vật chiếm chỗ.
+	}
+\end{ex}
+%%%=============EX_121=============%%%
+\begin{ex}
+	Khẳng định nào sau đây là không đúng? Trong công thức tính độ lớn của lực đẩy Archimedes: $F_A=\rho gV$, trong đó $\rho$ là khối lượng riêng của chất lỏng, $g$ là gia tốc trọng trường và $V$ là
+	\choice
+	{thể tích của phần chất lỏng bị vật chiếm chỗ}
+	{\True thể tích của cả vật}
+	{thể tích của phần vật chìm trong chất lỏng}
+	{thể tích của phần chất lỏng dâng lên thêm khi có vật trong chất lỏng}
+	\loigiai{
+		Trong công thức $F_A=\rho gV$, $V$ là thể tích của phần chất lỏng bị vật chiếm chỗ, hay chính là thể tích phần vật bị chìm trong chất lỏng. $V$ chỉ bằng thể tích của cả vật khi vật chìm hoàn toàn. Do đó, nói $V$ là thể tích của cả vật là không đúng trong mọi trường hợp.
+	}
+\end{ex}
+%\textbf{B. Mức độ hiểu}
+
+%%%=============EX_122=============%%%
+\begin{ex}
+	Các tàu ngầm thường được thiết kế giống với hình dạng của cá heo để
+	\choice
+	{\True giảm thiểu lực cản}
+	{đẹp mắt}
+	{tiết kiệm chi phí chế tạo}
+	{tăng thể tích khoang chứa}
+	\loigiai{
+		Hình dạng thuôn dài của cá heo là một thiết kế tối ưu của tự nhiên để di chuyển trong nước với lực cản nhỏ nhất. Tàu ngầm mô phỏng hình dạng này để di chuyển hiệu quả hơn và tiết kiệm năng lượng.
+	}
+\end{ex}
+%%%=============EX_123=============%%%
+\begin{ex}
+	Vì sao ở giai đoạn nước rút gần về đích, vận động viên đua xe đạp thường có động tác gập người và đầu hơi cúi xuống?
+	\choice
+	{Nhằm mục đích tăng lực cản không khí}
+	{\True Nhằm mục đích giảm lực cản không khí}
+	{Do thói quen của vận động viên}
+	{Do cấu tạo của xe đạp}
+	\loigiai{
+		Khi gập người và cúi đầu, vận động viên làm giảm diện tích mặt cản của cơ thể đối với không khí, từ đó giảm lực cản của không khí, giúp đạt được tốc độ cao hơn.
+	}
+\end{ex}
+%%%=============EX_124=============%%%
+\begin{ex}
+	Chọn phát biểu đúng.
+	\choice
+	{Độ lớn của lực cản càng lớn khi diện tích mặt cản càng nhỏ}
+	{Độ lớn của lực cản không phụ thuộc vào tốc độ của vật}
+	{Vật đi càng nhậnh thì lực cản của không khí càng nhỏ}
+	{\True Tờ giấy để phẳng rơi chậm hơn hòn đá khi cùng được thả từ trạng thái nghỉ trong không khí}
+	\loigiai{
+		Tờ giấy phẳng có diện tích cản lớn và khối lượng nhỏ, nên tỉ lệ giữa lực cản và trọng lực rất lớn, làm nó rơi chậm. Hòn đá có khối lượng lớn và diện tích cản nhỏ hơn nên rơi nhanh hơn nhiều.
+	}
+\end{ex}
+%%%=============EX_125=============%%%
+\begin{ex}
+	Một thỏi nhôm và một thỏi thép có thể tích bằng nhau cùng được nhúng chìm trong nước. Nhận xét nào sau đây là đúng?
+	\choice
+	{Thỏi nào chìm sâu hơn thì lực đẩy Archimedes tác dụng lên thỏi đó lớn hơn}
+	{Thép có trọng lượng riêng lớn hơn nhôm nên thỏi thép chịu tác dụng của lực đẩy Archimedes lớn hơn}
+	{Hai thỏi nhôm và thép đều chịu tác dụng của lực đẩy Archimedes như nhau vì chúng cùng được nhúng trong nước như nhau}
+	{\True Hai thỏi nhôm và thép đều chịu tác dụng của lực đẩy Archimedes như nhau vì chúng chiếm thể tích trong nước như nhau}
+	\loigiai{
+		Lực đẩy Archimedes chỉ phụ thuộc vào khối lượng riêng của chất lỏng và thể tích phần chất lỏng bị chiếm chỗ. Vì hai thỏi có thể tích bằng nhau và cùng được nhúng chìm trong nước, nên chúng chịu lực đẩy Archimedes như nhau.
+	}
+\end{ex}
+%%%=============EX_126=============%%%
+\begin{ex}
+	Một vật khi được nhúng vào trong nước tĩnh chịu tác dụng của những lực nào?
+	\choice
+	{Lực đẩy Archimedes}
+	{Lực đẩy Archimedes và lực ma sát}
+	{Trọng lực}
+	{\True Trọng lực và lực đẩy Archimedes}
+	\loigiai{
+		Một vật nhúng trong nước tĩnh luôn chịu tác dụng của trọng lực (lực hút của Trái Đất) hướng xuống và lực đẩy Archimedes của nước hướng lên.
+	}
+\end{ex}
+%%%=============EX_127=============%%%
+\begin{ex}
+	Vì sao khi nâng một tảng đá ở trong nước ta thấy nhẹ hơn khi nâng nó trong không khí?
+	\choice
+	{Khối lượng của tảng đá thay đổi}
+	{Khối lượng của nước thay đổi}
+	{\True Lực đẩy của nước}
+	{Lực đẩy của tảng đá}
+	\loigiai{
+		Khi ở trong nước, tảng đá chịu thêm tác dụng của lực đẩy Archimedes hướng lên. Lực này phụ giúp một phần vào lực nâng của tay, làm cho ta cảm thấy tảng đá nhẹ hơn.
+	}
+\end{ex}
+%%%=============EX_128=============%%%
+\begin{ex}
+	Công thức tính lực đẩy Archimedes là $F_A=\rho gV$. Trong đó $V$ là
+	\choice
+	{thể tích toàn bộ vật}
+	{thể tích toàn bộ chất lỏng}
+	{\True thể tích phần chìm của vật}
+	{thể tích phần nổi của vật}
+	\loigiai{
+		Trong công thức tính lực đẩy Archimedes, $V$ luôn là thể tích của phần vật bị chìm trong chất lỏng, vì đó chính là phần thể tích chất lỏng bị vật chiếm chỗ.
+	}
+\end{ex}
+%%%=============EX_129=============%%%
+\begin{ex}
+	Có thể xảy ra ba trường hợp đối với trọng lượng $P$ của vật và độ lớn lực đẩy Archimedes $F_A$ khi vật được thả vào trong chất lỏng. Ghép đúng biểu thức so sánh độ lớn của hai lực ở cột $A$ với câu mô tả trạng thái tương ứng của vật ở cột $B$
+	\begin{center}
+		\begin{longtable}{|m{4cm}|m{12cm}|} % Bạn có thể điều chỉnh độ rộng các cột tại đây
+				\hline
+				\textbf{Cột A} & \textbf{Cột B} \\
+				\hline
+				$(1)$ $P>F_A$ & $(a)$ Vật chuyển động lên trên mặt thoáng (nổi lên). \\
+				\hline
+				$(2)$ $P=F_A$ & $(b)$ Vật chuyển động xuống dưới đáy (chìm xuống). \\
+				\hline
+				$(3)$ $P<F_A$ & $(c)$ Vật nằm lơ lửng trong chất lỏng (đứng yên). \\
+				\hline
+		\end{longtable}
+	\end{center}
+	\choice
+	{$(1)-(a)$, $(2)-(b)$, $(3)-(c)$}
+	{\True $(1)-(b)$, $(2)-(c)$, $(3)-(a)$}
+	{$(1)-(c)$, $(2)-(a)$, $(3)-(b)$}
+	{$(1)-(a)$, $(2)-(c)$, $(3)-(b)$}
+	\loigiai{
+		Ta có các trường hợp sau:
+		(1) $P > F_A$: Trọng lực lớn hơn lực đẩy, vật sẽ chìm xuống đáy.
+		(2) $P < F_A$: Trọng lực nhỏ hơn lực đẩy, vật sẽ nổi lên trên mặt chất lỏng.
+		(3) $P = F_A$: Trọng lực bằng lực đẩy, vật sẽ lơ lửng trong chất lỏng.
+	}
+\end{ex}
+%%%=============EX_130=============%%%
+\begin{ex}
+	Trong các trường hợp sau, trường hợp nào chịu lực cản của không khí so với trọng lực là lớn nhất?
+	\choice
+	{\True Thả rơi một cái ô thẳng đứng}
+	{Thả tờ giấy vo tròn xuống đất từ độ cao $2$ m}
+	{Gập tờ giấy thành hình cái thuyền rồi thả xuống đất từ độ cao $2$ m}
+	{Gập tờ giấy thành hình cái máy bay rồi thả xuống đất từ độ cao $2$ m}
+	\loigiai{
+		Cái ô (dù) được thiết kế để có diện tích cản rất lớn so với khối lượng của nó. Do đó, tỉ lệ giữa lực cản không khí và trọng lực là lớn nhất, giúp nó rơi chậm.
+	}
+\end{ex}
+%%%=============EX_131=============%%%
+\begin{ex}
+	Tại sao yên xe đạp thể thao thường cao hơn ghi-đông?
+	\choice
+	{\True Vì khi đó tư thế vận động viên cúi xuống giúp giảm lực cản không khí}
+	{Vì nó phù hợp với kiểu dáng của xe}
+	{Giúp cho người điều khiển dễ điều khiển xe}
+	{Giữ được tốc độ ổn định}
+	\loigiai{
+		Thiết kế này buộc người lái phải cúi người về phía trước, tạo ra tư thế khí động học, làm giảm diện tích mặt cản và do đó giảm lực cản của không khí.
+	}
+\end{ex}
+%%%=============EX_132=============%%%
+\begin{ex}
+	Trong các lực sau, có bao nhiêu lực là nguyên nhân khiến đám mây có khối lượng hàng chục tấn không rơi xuống mà lơ lửng ở trên cao?
+	\begin{enumerate}[(I)]
+		\item lực đẩy Archimedes của hơi nước.
+		\item lực cản của không khí.
+		\item lực đẩy Archimedes của không khí.
+		\item trọng lực.
+	\end{enumerate}
+	\choice
+	{$1$}
+	{\True $2$}
+	{$3$}
+	{$4$}
+	\loigiai{
+		Đám mây, gồm các hạt nước li ti, lơ lửng được là nhờ hai lực chính chống lại trọng lực: (II) lực cản của không khí tác dụng lên vô số hạt nước và (III) lực đẩy Archimedes của không khí tác dụng lên toàn bộ khối mây (vì khối lượng riêng của mây nhỏ hơn không khí khô xung quanh một chút).
+	}
+\end{ex}
+%%%=============EX_133=============%%%
+\begin{ex}
+	Trong thực tế, mọi vật rơi luôn chịu lực cản của không khí. Với vật nặng kích thước nhỏ (ví dụ viên bi thép), lực cản này có độ lớn không đáng kể và có thể bỏ qua. Nhưng với các vật kích thước lớn (ví dụ dù lượn), lực cản của không khí có độ lớn đáng kể. Khi đó, chuyển động của vật rơi có những tính chất gì?
+	\choice
+	{\True Vận tốc của vật tăng dần nhưng tăng ngày càng chậm, tiến tới một giá trị không đổi}
+	{Vận tốc của vật tăng dần và vật rơi nhậnh dần}
+	{Vận tốc của vật không thay đổi, vật rơi như cũ}
+	{Vận tốc của vật giảm dần và vật đổi chiều chuyển động}
+	\loigiai{
+		Khi vật bắt đầu rơi, vận tốc tăng, lực cản tăng theo. Hợp lực (trọng lực trừ lực cản) giảm dần, nên gia tốc giảm. Do đó, vận tốc vẫn tăng nhưng tăng chậm dần. Cuối cùng, khi lực cản bằng trọng lực, vật đạt tốc độ tới hạn không đổi.
+	}
+\end{ex}
+%%%=============EX_134=============%%%
+\begin{ex}
+	Khẳng định nào sau đây là đúng? Nếu bỏ qua sự thay đổi của gia tốc trọng trường, khi thả một viên bi rơi vào một cốc nước thì càng xuống sâu
+	\choice
+	{độ lớn lực đẩy Archimedes càng tăng, áp suất tác dụng lên viên bi càng giảm}
+	{\True độ lớn lực đẩy Archimedes không đổi, áp suất tác dụng lên viên bi càng tăng}
+	{độ lớn lực đẩy Archimedes càng giảm, áp suất tác dụng lên viên bi càng tăng}
+	{độ lớn lực đẩy Archimedes càng giảm, áp suất tác dụng lên viên bi càng giảm}
+	\loigiai{
+		Khi viên bi đã chìm hoàn toàn, thể tích phần chìm trong nước không đổi, do đó lực đẩy Archimedes không đổi. Áp suất chất lỏng ($p=\rho gh$) tăng tỉ lệ thuận với độ sâu $h$, do đó càng xuống sâu áp suất càng tăng.
+	}
+\end{ex}
+%%%=============EX_135=============%%%
+\begin{ex}
+	Có hai vật: vật $M$ bằng sắt, vật $N$ bằng nhôm có cùng khối lượng. Hai vật này treo vào hai đầu của thanh $CD$ $(CO=OD)$, như hình vẽ. Biết khối lượng riêng của sắt lớn hơn khối lượng riêng của nhôm, bỏ qua sự thay đổi gia tốc trọng trường. Nếu nhúng ngập cả hai vật vào trong rượu thì thanh $CD$ sẽ
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\gocnghieng{0}
+			\path
+			(0,0) coordinate (0) node[above] {$O$}
+			+(-\gocnghieng:3) coordinate (2) node[above] {$D$}
+			+(180-\gocnghieng:3) coordinate (1) node[above] {$C$}
+			;
+			\node[isosceles triangle, isosceles triangle apex angle=60, rounded corners = 2pt, draw = black, text = black, anchor = apex, minimum size = .5 cm, outer sep = 0 pt, rotate = 90] (t) at (0) {};
+			%Vật bên trái
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (v1) at ($(1)+(-90:2)$) {$M$};
+			%Vật bên phải
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (v2) at ($(2)+(-90:2)$) {$N$};
+			%Dây nối
+			\draw[thin] (1)--(v1.90)  (2)--(v2.90);
+			
+			\draw[ultra thick] (1)--(2);
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Vẫn cân bằng}
+	{\True Nghiêng về phía bên vật $M$}
+	{Nghiêng về phái bên vật $N$}
+	{Nghiêng về phía thỏi được nhúng sâu hơn trong rượu}
+	\loigiai{
+		Vì $m_M=m_N$ và $\rho_M > \rho_N$, nên thể tích của vật M nhỏ hơn thể tích của vật N ($V_M < V_N$).
+		Khi nhúng ngập trong rượu, lực đẩy Archimedes tác dụng lên mỗi vật là $F_A=\rho_{\text{rượu}} g V$.
+		Vì $V_M < V_N$, nên $F_{A,M} < F_{A,N}$.
+		Lực hướng xuống tác dụng lên mỗi bên là $P-F_A$.
+		Bên M: $P_M-F_{A,M}$. Bên N: $P_N-F_{A,N}$.
+		Vì $P_M=P_N$ và $F_{A,M} < F_{A,N}$, nên $P_M-F_{A,M} > P_N-F_{A,N}$.
+		Do đó, thanh sẽ nghiêng về phía vật M.
+	}
+\end{ex}
+%%%=============EX_136=============%%%
+\begin{ex}
+	Hai thỏi đồng có thể tích bằng nhau, một thỏi được nhúng hoàn toàn vào trong nước, một thỏi được nhúng vào dầu. Thỏi nào chịu lực đẩy Archimedes lớn hơn? Vì sao?
+	\choice
+	{Thỏi đồng ở trong dầu chịu lực đẩy Archimedes lớn hơn vì khối lượng riêng của dầu lớn hơn khối lượng riêng của nước}
+	{Thỏi đồng ở trong nước chịu lực đẩy Archimedes nhỏ hơn vì khối lượng riêng của nước lớn hơn khối lượng riêng của dầu}
+	{\True Thỏi đồng ở trong nước chịu lực đẩy Archimedes lớn hơn vì khối lượng riêng của nước lớn hơn khối lượng riêng của dầu}
+	{Lực đẩy Archimedes tác dụng lên hai thỏi như nhau vì cả hai thỏi cùng chiếm trong chất lỏng một thể tích như nhau}
+	\loigiai{
+		Lực đẩy Archimedes $F_A=\rho gV$. Vì hai thỏi có cùng thể tích $V$ và được nhúng chìm hoàn toàn, lực đẩy chỉ phụ thuộc vào khối lượng riêng $\rho$ của chất lỏng. Vì khối lượng riêng của nước lớn hơn của dầu ($\rho_{\text{nước}} > \rho_{\text{dầu}}$), nên thỏi đồng trong nước chịu lực đẩy lớn hơn.
+	}
+\end{ex}
+%%%=============EX_137=============%%%
+\begin{ex}
+	Lực đẩy Archimedes tác dụng lên một vật nhúng trong chất lỏng bằng
+	\choice
+	{trọng lượng của vật}
+	{trọng lượng của chất lỏng}
+	{\True trọng lượng phần chất lỏng bị vật chiếm chỗ}
+	{trọng lượng của phần vật nằm dưới mặt chất lỏng}
+	\loigiai{
+		Đây là phát biểu của nguyên lý Archimedes: một vật nhúng trong chất lỏng bị chất lỏng đẩy thẳng đứng từ dưới lên với một lực có độ lớn bằng trọng lượng của phần chất lỏng mà vật chiếm chỗ.
+	}
+\end{ex}
+\\
+\textbf{C. Mức độ vận dụng}
+
+%%%=============EX_138=============%%%
+\begin{ex}
+	Một quả cầu bằng sắt có thể tích $4$ dm$^3$ được nhúng chìm trong nước, biết khối lượng riêng của nước $1000$ kg/m$^3$. Lấy $g=10$ m/s$^2$ và bỏ qua lực đẩy Archimedes của không khí. Lực đẩy Archimedes tác dụng lên quả cầu có độ lớn là
+	\choice
+	{$4000$\,N}
+	{$40000$\,N}
+	{$2500$\,N}
+	{\True $40$\,N}
+	\loigiai{
+		Đổi $V=4$\,dm$^3=4 \cdot 10^{-3}$\,m$^3$.
+		Lực đẩy Archimedes tác dụng lên quả cầu là
+		\[ F_A=\rho_{\text{nước}} gV = 1000 \cdot 10 \cdot (4 \cdot 10^{-3}) = 40\,(\text{N}). \]
+	}
+\end{ex}
+%%%=============EX_139=============%%%
+\begin{ex}
+	Móc một quả nặng vào lực kế ở ngoài không khí, lực kế chỉ $30$\,N. Bỏ qua lực đẩy Archimedes của không khí. Nhúng chìm quả nặng đó vào trong nước số chỉ của lực kế sẽ
+	\choice
+	{tăng lên}
+	{\True giảm đi}
+	{không thay đổi}
+	{chỉ số $0$}
+	\loigiai{
+		Khi nhúng chìm trong nước, vật chịu thêm lực đẩy Archimedes hướng lên. Lực này sẽ làm giảm lực căng của lò xo lực kế, do đó số chỉ của lực kế sẽ giảm đi.
+	}
+\end{ex}
+%%%=============EX_140=============%%%
+\begin{ex}
+	Một quả cầu bằng sắt treo vào $1$ lực kế ở ngoài không khí lực kế chỉ $1{,}7$\,N. Nhúng chìm quả cầu vào nước thì lực kế chỉ $1{,}2$\,N. Bỏ qua lực đẩy Archimedes của không khí. Lực đẩy Archimedes của nước có độ lớn là
+	\choice
+	{$1{,}7$\,N}
+	{$1{,}2$\,N}
+	{$2{,}9$\,N}
+	{\True $0{,}5$\,N}
+	\loigiai{
+		Số chỉ của lực kế khi ở ngoài không khí là trọng lượng của vật: $P=1{,}7$\,N.
+		Số chỉ của lực kế khi nhúng trong nước là $F_{\text{lk}} = P-F_A = 1{,}2$\,N.
+		Suy ra, lực đẩy Archimedes là $F_A = P - F_{\text{lk}} = 1{,}7 - 1{,}2 = 0{,}5$\,(N).
+	}
+\end{ex}
+%%%=============EX_141=============%%%
+\begin{ex}
+	Một vật móc vào một lực kế treo ngoài không khí thì lực kế chỉ $2{,}13$\,N. Khi nhúng chìm vật vào trong nước lực kế chỉ $1{,}83$\,N. Biết trọng lượng riêng của nước là $10000$\,N/m$^3$ và bỏ qua lực đẩy Archimedes của không khí. Thể tích của vật là
+	\choice
+	{$213$\,cm$^3$}
+	{$183$\,cm$^3$}
+	{\True $30$\,cm$^3$}
+	{$396$\,cm$^3$}
+	\loigiai{
+		Lực đẩy Archimedes tác dụng lên vật là $F_A = P_{\text{không khí}} - P_{\text{nước}} = 2{,}13 - 1{,}83 = 0{,}3$\,N.
+		Từ công thức $F_A=d_{\text{nước}} \cdot V$, ta có
+		\[ V = \dfrac{F_A}{d_{\text{nước}}} = \dfrac{0{,}3}{10000} = 3 \cdot 10^{-5}\,\text{m}^3 = 30\,\text{cm}^3. \]
+	}
+\end{ex}
+%%%=============EX_142=============%%%
+\begin{ex}
+	Một quả cầu bằng đồng được treo vào lực kế thì lực kế chỉ $4{,}45$\,N. Biết trọng lượng riêng của rượu và đồng lần lượt là $8000$\,N/m$^3$ và $89000$\,N/m$^3$. Bỏ qua lực đẩy Archimedes của không khí. Nhúng chìm quả cầu vào rượu thì lực kế chỉ
+	\choice
+	{$4{,}45$\,N}
+	{$4{,}25$\,N}
+	{$4{,}15$\,N}
+	{\True $4{,}05$\,N}
+	\loigiai{
+		Trọng lượng của quả cầu là $P=4{,}45$\,N.
+		Thể tích của quả cầu là $V = \dfrac{P}{d_{\text{đồng}}} = \dfrac{4{,}45}{89000} = 5 \cdot 10^{-5}$\,m$^3$.
+		Lực đẩy Archimedes của rượu là $F_A = d_{\text{rượu}} \cdot V = 8000 \cdot (5 \cdot 10^{-5}) = 0{,}4$\,N.
+		Số chỉ của lực kế khi nhúng trong rượu là $F_{\text{lk}} = P-F_A=4{,}45-0{,}4=4{,}05$\,(N).
+	}
+\end{ex}
+%%%=============EX_143=============%%%
+\begin{ex}
+	Một vật có thể tích $0{,}1$\,m$^3$ và trọng lượng $2500$\,N. Biết trọng lượng riêng của nước $10000$\,N/m$^3$. Bỏ qua lực đẩy Archimedes của không khí. Để giữ vật cân bằng trong nước phải tác dụng lên vật một lực có phương thẳng đứng hướng từ dưới lên trên và có độ lớn là
+	\choice
+	{$2500$\,N}
+	{$1000$\,N}
+	{\True $1500$\,N}
+	{$3000$\,N}
+	\loigiai{
+		Lực đẩy Archimedes tác dụng lên vật là $F_A = d_{\text{nước}} \cdot V = 10000 \cdot 0{,}1 = 1000$\,N.
+		Vì trọng lượng $P=2500$\,N lớn hơn lực đẩy Archimedes $F_A=1000$\,N, vật có xu hướng chìm xuống.
+		Để giữ vật cân bằng, cần tác dụng một lực $F$ hướng lên sao cho $F+F_A=P$.
+		\[ F = P-F_A = 2500 - 1000 = 1500\,(\text{N}). \]
+	}
+\end{ex}
+%%%=============EX_144=============%%%
+\begin{ex}
+	Treo một vật nặng có thể tích $0{,}5$\,dm$^3$ vào đầu của lực kế rồi nhúng ngập vào trong nước, khi đó lực kế chỉ giá trị $5$\,N. Biết trọng lượng riêng của nước là $10000$\,N/m$^3$ và bỏ qua lực đẩy Archimedes của không khí. Trọng lượng của vật nặng là
+	\choice
+	{\True $10$\,N}
+	{$5{,}5$\,N}
+	{$5$\,N}
+	{$0{,}1$\,N}
+	\loigiai{
+		Đổi $V=0{,}5$\,dm$^3 = 0{,}5 \cdot 10^{-3}$\,m$^3$.
+		Lực đẩy Archimedes là $F_A = d_{\text{nước}} \cdot V = 10000 \cdot (0{,}5 \cdot 10^{-3}) = 5$\,N.
+		Số chỉ lực kế khi nhúng chìm là $F_{\text{lk}}=P-F_A$.
+		\[ P = F_{\text{lk}} + F_A = 5+5=10\,(\text{N}). \]
+	}
+\end{ex}
+%%%=============EX_145=============%%%
+\begin{ex}
+	Một vật bằng gỗ lơ lửng trên nước, phần chìm trong nước có thể tích $2$\,dm$^3$. Bỏ qua lực đẩy Archimedes của không khí. Hỏi thể tích miếng gỗ là bao nhiêu biết trọng lượng riêng của nước và gỗ lần lượt là $10000$\,N/m$^3$ và $8000$\,N/m$^3$?
+	\choice
+	{$2$\,dm$^3$}
+	{\True $2{,}5$\,dm$^3$}
+	{$1{,}6$\,dm$^3$}
+	{$4$\,dm$^3$}
+	\loigiai{
+		Khi vật lơ lửng (nổi), trọng lượng của vật bằng lực đẩy Archimedes: $P=F_A$.
+		$d_{\text{gỗ}} \cdot V_{\text{gỗ}} = d_{\text{nước}} \cdot V_{\text{chìm}}$.
+		$8000 \cdot V_{\text{gỗ}} = 10000 \cdot (2 \cdot 10^{-3})$.
+		$V_{\text{gỗ}} = \dfrac{10000 \cdot 2 \cdot 10^{-3}}{8000} = 2{,}5 \cdot 10^{-3}$\,m$^3 = 2{,}5$\,dm$^3$.
+	}
+\end{ex}
+%%%=============EX_146=============%%%
+\begin{ex}
+	Một vật có dạng hình hộp chữ nhật có kích thước là $2$\,cm $\cdot3$\,cm $\cdot5$\,cm và khối lượng riêng là $550$\,kg/m$^3$. Thả vật vào chất lỏng có khối lượng riêng là $1360$\,kg/m$^3$. Chiều cao phần nhô lên khỏi mặt chất lỏng của vật gần nhất với giá trị nào sau đây?
+	\choice
+	{$2$\,cm}
+	{\True $3$\,cm}
+	{$3{,}5$\,cm}
+	{$2{,}2$\,cm}
+	\loigiai{
+		Thể tích của vật là $V=2 \cdot 3 \cdot 5 = 30$\,(cm$^3$).
+		Khi vật cân bằng, $P=F_A \Rightarrow \rho_{\text{v}} g V = \rho_{\text{l}} g V_{\text{c}}$.
+		Thể tích phần chìm là $V_{\text{c}} = V \dfrac{\rho_{\text{v}}}{\rho_{\text{l}}} = 30 \cdot \dfrac{550}{1360} \approx 12{,}13$\,(cm$^3$).
+		Giả sử vật nổi theo chiều cao $5$\,cm, diện tích mặt đáy là $S=2 \cdot 3=6$\,(cm$^2$).
+		Chiều cao phần chìm là $h_{\text{c}}=\dfrac{V_{\text{c}}}{S}=\dfrac{12{,}13}{6} \approx 2{,}02$\,(cm).
+		Chiều cao phần nhô lên là $h_{\text{n}} = h-h_{\text{c}} = 5 - 2{,}02 = 2{,}98$\,(cm), gần bằng $3$\,cm.
+	}
+\end{ex}
+%%%=============EX_147=============%%%
+\begin{ex}
+	Một vật có dạng hình hộp chữ nhật có chiều cao là $4$\,cm và khối lượng riêng là $550$\,kg/m$^3$ được thả vào chất lỏng. Biết chiều cao phần vật chìm vào chất lỏng bằng chiều cao phần nhô lên trên chất lỏng. Khối lượng riêng của chất lỏng là
+	\choice
+	{$1360$\,kg/m$^3$}
+	{$1250$\,kg/m$^3$}
+	{$1070$\,kg/m$^3$}
+	{\True $1100$\,kg/m$^3$}
+	\loigiai{
+		Chiều cao phần chìm bằng phần nổi, nên $h_{\text{c}} = \dfrac{h}{2}$.
+		Do đó, thể tích phần chìm $V_{\text{c}} = \dfrac{V}{2}$.
+		Khi vật cân bằng, $P=F_A \Rightarrow \rho_{\text{v}} g V = \rho_{\text{l}} g V_{\text{c}}$.
+		\[ \rho_{\text{l}} = \rho_{\text{v}} \dfrac{V}{V_{\text{c}}} = \rho_{\text{v}} \dfrac{V}{V/2} = 2\rho_{\text{v}} = 2 \cdot 550 = 1100\,(\text{kg/m}^3). \]
+	}
+\end{ex}
+%%%=============EX_148=============%%%
+\begin{ex}
+	Một tảng băng trôi trên một ly nước có mực nước nào đó. Khi băng tan hết thành nước, hiện tượng xảy ra là
+	\begin{center}
+		\includegraphics[width=4cm]{image/tsa/2.2.2.2.10.png}
+	\end{center}
+	\choice
+	{mực nước tăng, thể tích nước tăng bằng thể tích phần nồi của băng}
+	{mực nước giảm, thể tích nước giảm đi bằng thể tích phần nổi của băng}
+	{mực nước tăng, thể tích nước tăng ra bằng tổng thể tích của băng}
+	{\True mực nước không thay đổi}
+	\loigiai{
+		Khi băng nổi, trọng lượng của nó bằng lực đẩy Archimedes: $P_{\text{băng}} = F_A$.
+		$m_{\text{băng}}g = d_{\text{nước}}V_{\text{chìm}} = \rho_{\text{nước}}gV_{\text{chìm}}$.
+		Suy ra $m_{\text{băng}} = \rho_{\text{nước}}V_{\text{chìm}}$.
+		Khi băng tan hết, nó biến thành một lượng nước có khối lượng $m_{\text{băng}}$ và thể tích $V_{\text{tan}} = \dfrac{m_{\text{băng}}}{\rho_{\text{nước}}}$.
+		Thay $m_{\text{băng}}$ từ trên vào, ta có $V_{\text{tan}} = \dfrac{\rho_{\text{nước}}V_{\text{chìm}}}{\rho_{\text{nước}}} = V_{\text{chìm}}$.
+		Thể tích nước do băng tan ra đúng bằng thể tích phần băng chìm trong nước ban đầu. Do đó, mực nước không thay đổi.
+	}
+\end{ex}
+%\textbf{II. BÀI TẬP LUYỆN TẬP}\\
+%\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn}\\
+%\setcounter{ex}{0}
+
+%%%=============EX_149=============%%%
+\begin{ex}
+	Chất lưu được dùng chỉ
+	\choice
+	{chất lỏng}
+	{chất rắn}
+	{chất khí và chất rắn}
+	{\True chất lỏng và chất khí}
+	\loigiai{
+		Chất lưu là một thuật ngữ chung để chỉ các chất có khả năng chảy, bao gồm cả chất lỏng và chất khí.
+	}
+\end{ex}
+%%%=============EX_150=============%%%
+\begin{ex}
+	Lực cản của chất lưu
+	\choice
+	{phụ thuộc vào khối lượng vật}
+	{\True phụ thuộc vào hình dạng của vật}
+	{như nhau với mọi vật}
+	{không phụ thuộc vào hình dạng của vật}
+	\loigiai{
+		Hình dạng của vật ảnh hưởng lớn đến lực cản. Vật có hình dạng khí động học (thuôn dài) sẽ chịu lực cản nhỏ hơn vật có hình dạng tù, góc cạnh.
+	}
+\end{ex}
+%%%=============EX_151=============%%%
+\begin{ex}
+	Người ta thiết kế tên lửa có hình dạng đặc biệt với mục đích
+	\choice
+	{\True để lực cản không khí là nhỏ nhất}
+	{thẩm mĩ}
+	{để tăng lực cản không khí}
+	{chứa được nhiều nhiên liệu}
+	\loigiai{
+		Tên lửa có hình dạng mũi nhọn và thân thuôn dài để giảm thiểu lực cản của không khí, giúp nó bay nhanh hơn và tiết kiệm nhiên liệu.
+	}
+\end{ex}
+%%%=============EX_152=============%%%
+\begin{ex}
+	Vận động viên nhảy dù, khi bấm nút cho dù bung ra để có diện tích tiếp xúc lớn với không khí
+	\choice
+	{\True để tăng lực cản không khí để đảm bảo tính an toàn cho người nhảy dù}
+	{để giảm lực cản không khí để thời gian chạm đất nhậnh hơn}
+	{nhằm mục đích thẩm mĩ}
+	{do thiết kế truyền thống để lại}
+	\loigiai{
+		Việc bung dù làm tăng đột ngột diện tích cản, dẫn đến tăng lực cản của không khí. Lực cản lớn này sẽ làm giảm tốc độ rơi của người nhảy dù xuống một mức an toàn trước khi tiếp đất.
+	}
+\end{ex}
+%%%=============EX_153=============%%%
+\begin{ex}
+	Khi thả rơi hai tờ giấy giống nhau, trong đó một tờ vo tròn và một tờ để phẳng thì
+	\choice
+	{tốc độ rơi của hai tờ giấy như nhau}
+	{\True tờ giấy vo tròn rơi nhậnh hơn vì lực cản của không khí tác dụng lên tờ giấy phẳng nhiều hơn}
+	{tờ giấy vo tròn rơi nhậnh hơn vì trọng lực tác dụng lên tờ giấy phẳng có độ lớn lớn hơn}
+	{tờ giấy vo tròn rơi nhậnh hơn vì lực cản của không khí tác dụng lên tờ giấy phẳng ít hơn}
+	\loigiai{
+		Tờ giấy vo tròn có diện tích cản nhỏ hơn nhiều so với tờ giấy để phẳng. Do đó, nó chịu lực cản của không khí ít hơn và rơi nhanh hơn.
+	}
+\end{ex}
+%%%=============EX_154=============%%%
+\begin{ex}
+	Mọi chất lưu đều tác dụng lực cản vào vật chuyển động lực này tăng khi tốc độ của vật $\ldots$(1)$\ldots$ và $\ldots$(2)$\ldots$ khi vật chuyển động đạt tốc độ giới hạn. Từ thích hợp điền vào chỗ trống (1) và (2) lần lượt là
+	\choice
+	{tăng; giảm}
+	{giảm; tăng}
+	{\True tăng; không đổi}
+	{giảm; không đổi}
+	\loigiai{
+		Lực cản tăng khi tốc độ của vật (1) tăng. Khi vật đạt tốc độ giới hạn (tốc độ tới hạn), lực cản cân bằng với trọng lực và (2) không đổi.
+	}
+\end{ex}
+%%%=============EX_155=============%%%
+\begin{ex}
+	Lực nào sau đây luôn được biểu diễn bởi một vector cùng phương và ngược chiều chuyển động trong mọi kiểu chuyển động của vật?
+	\choice
+	{Trọng lực}
+	{Lực nâng}
+	{\True Lực cản}
+	{Lực đẩy}
+	\loigiai{
+		Lực cản của chất lưu luôn có tác dụng cản trở chuyển động tương đối của vật trong chất lưu đó. Do vậy, phương của nó luôn trùng với phương chuyển động và chiều của nó luôn ngược với chiều chuyển động.
+	}
+\end{ex}
+%%%=============EX_156=============%%%
+\begin{ex}
+	Thả đồng thời ba vật có khối lượng riêng lần lượt là $\rho_1$, $\rho_2$, $\rho_3$ vào nước và các vật cân bằng như hình. Biết ba vật này có cùng hình dạng và kích thước. Hãy so sánh khối lượng riêng các vật đó.
+	\begin{center}
+		%Từ khóa tìm kiếm: bình nước
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \footnotesize, scale = 1]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\h{5}%Chiều cao bình
+			\def\hl{3} %Mực nước
+			
+			\shade[left color =cyan!50,right color=cyan!10]  (-1.5,0)--(-1.5,\hl)--(1.5,\hl)--(1.5,0);
+			\shade[left color =cyan,right color=cyan!10](0,0) ellipse (1.5cm and 0.5cm);
+			\draw (0,0) ellipse (1.5cm and 0.5cm);
+			\draw (-1.5,0)--(-1.5,\h);
+			\draw (1.5,0)--(1.5,\h);
+			\draw (0,\h) ellipse (1.5cm and 0.5cm);
+			\shade[left color =cyan!80,right color=cyan!10](0,\hl) ellipse (1.5cm and 0.5cm);
+			\draw (0,\hl) ellipse (1.5cm and 0.5cm);
+			\shade[ball color=gray!30, shading=ball] (0,3.5) circle (.6cm);
+			
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+			
+		\end{tikzpicture}
+		%Từ khóa tìm kiếm: bình nước
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \footnotesize, scale = 1]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\h{5}%Chiều cao bình
+			\def\hl{3} %Mực nước
+			
+			\shade[left color =cyan!50,right color=cyan!10,opacity=.5]  (-1.5,0)--(-1.5,\hl)--(1.5,\hl)--(1.5,0);
+			\shade[left color =cyan,right color=cyan!10](0,0) ellipse (1.5cm and 0.5cm);
+			\draw (0,0) ellipse (1.5cm and 0.5cm);
+			\draw (-1.5,0)--(-1.5,\h);
+			\draw (1.5,0)--(1.5,\h);
+			\draw (0,\h) ellipse (1.5cm and 0.5cm);
+			%\shade[left color =cyan!80,right color=cyan!10,opacity=1](0,\hl) ellipse (1.5cm and 0.5cm);
+			\shade[left color =cyan!80,right color=cyan!10,opacity=1](1.5,3) arc (0:180:{1.5} and {0.5})--cycle;
+			\draw[solid] (1.5,3) arc (0:180:{1.5} and {0.5});
+			\shade[ball color=gray!30, shading=ball,draw=black] (0,3.2) circle (.6cm);
+			\shade[left color =cyan!80,right color=cyan!10,opacity=.8](1.5,3) arc (0:-180:{1.5} and {0.5})--cycle;
+			\draw[solid] (1.5,3) arc (0:-180:{1.5} and {0.5});
+			%\shade[left color =cyan!80,right color=cyan!10,opacity=1](0,\hl) ellipse (1.5cm and 0.5cm);
+			
+			%\draw (0,\hl) ellipse (1.5cm and 0.5cm);
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \footnotesize, scale = 1]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\def\h{5}%Chiều cao bình
+			\def\hl{3} %Mực nước
+			
+			\shade[left color =cyan!50,right color=cyan!10]  (-1.5,0)--(-1.5,\hl)--(1.5,\hl)--(1.5,0);
+			\shade[left color =cyan,right color=cyan!10](0,0) ellipse (1.5cm and 0.5cm);
+			\draw (0,0) ellipse (1.5cm and 0.5cm);
+			\draw (-1.5,0)--(-1.5,\h);
+			\draw (1.5,0)--(1.5,\h);
+			\draw (0,\h) ellipse (1.5cm and 0.5cm);
+			\shade[left color =cyan!80,right color=cyan!10](0,\hl) ellipse (1.5cm and 0.5cm);
+			\draw (0,\hl) ellipse (1.5cm and 0.5cm);
+			\shade[ball color=gray!30, shading=ball,opacity=.8] (0,1.5) circle (.6cm);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{$\rho_1=\rho_2=\rho_3$}
+	{$\rho_1=\rho_2<\rho_3$}
+	{\True $\rho_1<\rho_2<\rho_3$}
+	{$\rho_1>\rho_2>\rho_3$}
+	\loigiai{
+		Khi vật nổi, $P=F_A \Rightarrow \rho_{\text{vật}} g V_{\text{vật}} = \rho_{\text{nước}} g V_{\text{chìm}}$.
+		$\Rightarrow \rho_{\text{vật}} = \rho_{\text{nước}} \cdot \dfrac{V_{\text{chìm}}}{V_{\text{vật}}}$.
+		Từ hình vẽ, ta thấy tỉ lệ phần chìm tăng dần: $\dfrac{V_{\text{chìm},1}}{V} < \dfrac{V_{\text{chìm},2}}{V} < \dfrac{V_{\text{chìm},3}}{V}$.
+		Do đó, khối lượng riêng của các vật cũng tăng dần: $\rho_1 < \rho_2 < \rho_3$.
+	}
+\end{ex}
+%%%=============EX_157=============%%%
+\begin{ex}
+	Trong các trường hợp sau, trường hợp nào không chịu lực cản của không khí?
+	\choice
+	{Chiếc thuyền đang chuyển động trên mặt nước}
+	{\True Con cá đang bơi chìm hoàn toàn trong nước}
+	{Bạn Mai đang đi bộ trên bãi biển}
+	{Bàn tay mẹ em đang rửa rau}
+	\loigiai{
+		Con cá bơi chìm hoàn toàn trong nước chỉ chịu lực cản của nước. Các trường hợp còn lại đều có sự tiếp xúc và chuyển động tương đối với không khí.
+	}
+\end{ex}
+%%%=============EX_158=============%%%
+\begin{ex}
+	Lực cản của nước có đơn vị là
+	\choice
+	{\True N}
+	{km}
+	{m/s}
+	{kg}
+	\loigiai{
+		Lực cản là một loại lực, do đó đơn vị của nó trong hệ SI là Newton (N).
+	}
+\end{ex}
+%%%=============EX_159=============%%%
+\begin{ex}
+	Trong các phát biểu sau đây, phát biểu nào là đúng?
+	\choice
+	{Bạn Lan chạy nhậnh sẽ chịu lực cản ít hơn bạn Hoa chạy chậm}
+	{Đi xe máy chạy nhậnh chịu lực cản ít hơn đi xe đạp chạy chậm}
+	{\True Lực cản của nước lớn hơn lực cản của không khí}
+	{Đi xe máy chạy nhậnh sẽ không chịu lực cản của chất lưu}
+	\loigiai{
+		Nước có mật độ và độ nhớt cao hơn không khí rất nhiều. Do đó, với cùng một vật chuyển động ở cùng một tốc độ, lực cản của nước lớn hơn lực cản của không khí đáng kể.
+	}
+\end{ex}
+%%%=============EX_160=============%%%
+\begin{ex}
+	Trong các phát biểu sau đây, phát biểu nào là không đúng?
+	\choice
+	{\True Người đang bơi trong nước chìm hoàn toàn trong nước chịu cả lực cản của không khí và của nước}
+	{Người đi bộ trên mặt đất chịu lực cản của không khí}
+	{Xe ô tô đang chạy chịu lực cản của không khí}
+	{Máy bay đang bay chịu lực cản của không khí}
+	\loigiai{
+		Khi một người bơi và chìm hoàn toàn dưới mặt nước, người đó chỉ chịu lực cản của nước, không chịu lực cản của không khí.
+	}
+\end{ex}
+%%%=============EX_161=============%%%
+\begin{ex}
+	Thả rơi quả bóng từ độ cao $3$ m xuống mặt đất thì quả bóng chịu tác dụng của những lực nào?
+	\choice
+	{Chỉ chịu lực hút của Trái Đất}
+	{\True Chịu lực hút của Trái Đất và lực cản của không khí}
+	{Chịu lực hút của Trái Đất và lực cản của nước}
+	{Chỉ chịu lực cản của không khí}
+	\loigiai{
+		Bất kỳ vật nào rơi trong không khí đều chịu tác dụng đồng thời của hai lực chính: lực hút của Trái Đất (trọng lực) và lực cản của không khí.
+	}
+\end{ex}
+%%%=============EX_162=============%%%
+\begin{ex}
+	Trong các trường hợp sau, trường hợp nào chịu lực cản của không khí nhỏ nhất?
+	\choice
+	{Người đạp xe giữ lưng thẳng khi đi}
+	{Người đạp xe khum lưng khi đi}
+	{Người đạp xe nghiêng người sang phải khi đi}
+	{\True Người đạp xe cúi gập người xuống khi đi}
+	\loigiai{
+		Tư thế cúi gập người xuống giúp giảm diện tích mặt cản của cơ thể đối với luồng không khí đi tới, từ đó làm giảm lực cản của không khí một cách hiệu quả nhất.
+	}
+\end{ex}
+%%%=============EX_163=============%%%
+\begin{ex}
+	Tại sao vung một cú đấm trên mặt đất dễ dàng hơn khi đi lại dưới nước?
+	\choice
+	{Vì khi đi dưới nước chịu cả lực cản của nước và không khí}
+	{\True Vì lực cản của nước lớn hơn lực cản của không khí}
+	{Vì khi ở dưới nước ta bị Trái Đất hút nhiều hơn}
+	{Vì không khí chuyển động còn nước thì đứng yên}
+	\loigiai{
+		Nước có mật độ phân tử dày đặc hơn không khí rất nhiều, gây ra lực cản lớn hơn đáng kể đối với bất kỳ chuyển động nào trong nó.
+	}
+\end{ex}
+%%%=============EX_164=============%%%
+\begin{ex}
+	Một chiếc xe ô tô có khối lượng tổng cộng bao gồm cả người và xe là $600$ kg đang chuyển động trên mặt đường nằm ngang. Biết lực đẩy gây ra bởi động cơ tác dụng lên ô tô là $300$ N và tổng lực cản của môi trường tác dụng lên ô tô là $200$ N. Gia tốc chuyển động của ô tô có độ lớn gần nhất với giá trị nào sau đây?
+	\choice
+	{\True $0{,}2$\,m/s$^2$}
+	{$0{,}4$\,m/s$^2$}
+	{$0{,}18$\,m/s$^2$}
+	{$0{,}36$\,m/s$^2$}
+	\loigiai{
+		Hợp lực tác dụng lên ô tô theo phương ngang là $F_{\text{hl}} = F_{\text{đẩy}} - F_{\text{cản}} = 300 - 200 = 100$\,N.
+		Áp dụng định luật II Newton, gia tốc của ô tô là
+		\[ a = \dfrac{F_{\text{hl}}}{m} = \dfrac{100}{600} = \dfrac{1}{6} \approx 0{,}17\,(\text{m/s}^2). \]
+		Giá trị này gần nhất với $0{,}2$\,m/s$^2$.
+	}
+\end{ex}
+%%%=============EX_165=============%%%
+\begin{ex}
+	Một chiếc xà lan có dạng hình hộp dài $4$\,m, rộng $2$\,m. Biết xà lan ngập sâu trong nước $0{,}5$\,m. Khối lượng riêng của nước là $1000$\,kg/m$^3$. Lấy $g=10$\,m/s$^2$. Xà lan có trọng lượng là
+	\choice
+	{\True $40000$\,N}
+	{$45000$\,N}
+	{$50000$\,N}
+	{$55000$\,N}
+	\loigiai{
+		Vì xà lan nổi cân bằng, trọng lượng của nó bằng lực đẩy Archimedes.
+		Thể tích phần chìm là $V_{\text{c}} = 4 \cdot 2 \cdot 0{,}5 = 4$\,m$^3$.
+		Lực đẩy Archimedes là $F_A = \rho_{\text{nước}} g V_{\text{c}} = 1000 \cdot 10 \cdot 4 = 40000$\,N.
+		Vậy, $P = F_A = 40000$\,N.
+	}
+\end{ex}
+%%%=============EX_166=============%%%
+\begin{ex}
+	Một vật có khối lượng riêng $400$\,kg/m$^3$ thả trong một cốc đựng nước có khối lượng riêng $1000$\,kg/m$^3$. Vật bị chìm bao nhiêu phần trăm thể tích của nó trong nước?
+	\choice
+	{$30\%$}
+	{$35\%$}
+	{\True $40\%$}
+	{$45\%$}
+	\loigiai{
+		Khi vật nổi cân bằng, $P=F_A \Rightarrow \rho_{\text{vật}} g V_{\text{vật}} = \rho_{\text{nước}} g V_{\text{chìm}}$.
+		Tỉ lệ phần thể tích bị chìm là
+		\[ \dfrac{V_{\text{chìm}}}{V_{\text{vật}}} = \dfrac{\rho_{\text{vật}}}{\rho_{\text{nước}}} = \dfrac{400}{1000} = 0{,}4 = 40\%. \]
+	}
+\end{ex}
+\Closesolutionfile{ansbook}

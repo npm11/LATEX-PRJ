@@ -1,0 +1,333 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{CẤU TRÚC HẠT NHÂN}
+	{2.7.1.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%\subsection{KIẾN THỨC CẦN NHỚ}
+\subsubsection{Thí nghiệm tán xạ alpha}
+\begin{itemize}
+	\item Hiện tượng lệch hướng chuyển động của hạt alpha khi đến gần hạt nhân vàng gọi là hiện tượng tán xạ.
+	\begin{center}
+		\begin{tikzpicture}[scale=.8, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\fill[yellow] (0,0) circle (1cm);
+			\node[circle, line width = .2 mm, draw = black, text = black, anchor = center, outer sep = 0pt, minimum size = 2cm] (c) at (0,0) {\Huge $+$};
+			\node[circle, line width = .2 mm, draw = black, text = black, anchor = center, outer sep = 0pt, minimum size = .5cm] (1) at (5,1) {$+$};
+			\draw[-stealth] (1.180) --++(-3.5,0) to[out=180, in=225] (1.5,1.5)--++(45:2);
+			\node[circle, line width = .2 mm, draw = black, text = black, anchor = center, outer sep = 0pt, minimum size = .5cm] (2) at (5,-1.5) {$+$};
+			\draw[-stealth] (2.180) --++(-4.5,0) to[bend left=-20] (-2,-2.5);
+			\node[circle, line width = .2 mm, draw = black, text = black, anchor = center, outer sep = 0pt, minimum size = .5cm] (3) at (5,-3.5) {$+$};
+			\draw[-stealth] (3.180) --++(-6.5,0);
+			\draw (c.-30)--++(-0:1) node[right] {Hạt nhân vàng};
+			\path (5,0) node {Hạt $\alpha$};
+		\end{tikzpicture}
+	\end{center}
+	\item Chỉ khoảng $1$ trong khoảng $10^4$ hạt alpha bị lệch một góc hơn $90^\circ$.
+	\begin{center}
+		\begin{tikzpicture}[scale=.9, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			
+			\draw (0,6)--++(160:1.2) node[left,text width=3 cm] {Hạt nhân nguyên tử vàng};
+			
+			\foreach \x/\y in {0/0,0/2,0/4,0/6,2/1,2/3,2/5,2/7,2/-1,4/.5,4/2.5,4/4.5,4/6.5}{
+				\draw[dashed] 
+				(\x,\y) circle (1)
+				;
+				\node[circle, line width = .2 mm, draw = black, text = black,fill=yellow, anchor = center, outer sep = 0pt, minimum size = .1cm] at (\x,\y) {};
+			}
+			
+			\foreach \y in {-.5,1.5,3.5,5.5}
+			{
+				\draw[red,-stealth] (-2,\y) --++(8,0);
+				\fill[yellow] (-2,\y) circle (0.1);
+				\draw (-2,\y) circle (0.1);
+			}
+			
+			\foreach \y in {0}
+			{
+				\draw[green,-stealth] (-2,\y) --++(1.5,0)--++(150:1.5);
+				\fill[yellow] (-2,\y) circle (0.1);
+				\draw (-2,\y) circle (0.1);
+			}
+			
+			\foreach \y in {2.6}
+			{
+				\draw[blue,-stealth] (-2,\y) --++(3.5,0) to[bend left=20] ++ (-20:4);
+				\fill[yellow] (-2,\y) circle (0.1);
+				\draw (-2,\y) circle (0.1);
+			}
+			
+			\foreach \y in {5}
+			{
+				\draw[magenta,-stealth] (-2,\y) --++(3.5,0) --++ (-135:4);
+				\fill[yellow] (-2,\y) circle (0.1);
+				\draw (-2,\y) circle (0.1);
+			}
+			
+			\path 
+			(6,1) node {Lệch hướng}
+			(-3.5,1) node[text width=2.5cm] {Chỉ $1$ trong khoảng $10^4$ hạt $\alpha$ bị lệch hơn $90^\circ$}
+			(-3,2.5) node {Đi qua}
+			(-2,-1.5) node {Chùm hạt $\alpha$ tới}
+			;
+		\end{tikzpicture}
+	\end{center}
+	\item Phần lớn các hạt alpha xuyên qua lá vàng mỏng.
+	\item Một số ít hạt alpha bị lệch khỏi phương ban đầu với những góc lệch khác nhau.
+\end{itemize}
+\subsubsection{Mô hình nguyên tử đơn giản}
+\immini{
+\begin{itemize}
+	\item Nguyên tử có cấu trúc rỗng với:
+	\begin{itemize}
+		\item Hạt nhân nằm ở tâm của nguyên tử, có kích thước rất nhỏ, mang điện tích dương và mang hầu hết khối lượng nguyên tử.
+		\item Các electron mang điện tích âm phân bố và chuyển động tròn xung quanh hạt nhân.
+	\end{itemize}
+\end{itemize}
+
+}
+{
+\tikzstyle{charge0}=[top color=green!80!black!50,bottom color=green!80!black,shading angle=20]
+\tikzstyle{charge+}=[top color=orange!50,bottom color=orange!70!black,shading angle=20]
+\tikzstyle{charge-}=[top color=black!50,bottom color=black!80,shading angle=20]
+
+\def\d{0.8}
+\def\R{1.0}
+\def\N{{1.04*(\R+\d)}}
+
+\begin{tikzpicture}[scale=0.4]
+	\def\a{3.3}
+	\def\b{7.5}
+	\def\d{0.8}
+	\def\D{0.9}
+	\def\e{0.2} % electron radius
+	
+	\coordinate (O)  at (  0, 0);
+	\coordinate (N1) at (  0:\d);
+	\coordinate (N2) at (120:\d);
+	\coordinate (N3) at (300:\D);
+	\coordinate (P1) at (240:\d);
+	\coordinate (P2) at ( 60:\D);
+	\coordinate (P3) at (180:\D);
+	
+	% NUCLEUS
+	\draw[charge0] (N1) circle (\R);
+	\draw[charge0] (N2) circle (\R);
+	\draw[charge+] (P1) circle (\R);
+	\draw[charge+] (P2) circle (\R) node {$\text{p}^+$};
+	\draw[charge0] (N3) circle (\R) node {$\text{n}^0$};
+	\draw[charge+] (P3) circle (\R) node {$\text{p}^+$};
+	
+	% ELECTRONS
+	\draw[rotate=  0] (0,0) ellipse ({\a} and {\b});
+	\draw[rotate=120] (0,0) ellipse ({\a} and {\b});
+	\draw[rotate=240] (0,0) ellipse ({\a} and {\b});
+	\foreach \i/\ellipse/\theta [evaluate={\x=\a*cos(\theta-\ellipse); \y=\b*sin(\theta-\ellipse);}]
+	in {1/0/80,2/0/250,3/120/50,4/120/200,5/240/150,6/240/-50}{
+		\fill[charge-,rotate=\ellipse] (\x,\y) circle (\e) coordinate (E\i); %node[above right] {$\text{e}^-$};
+	}
+	
+	\node[below=2,above right,blue!80!black] at (E1) {$\text{e}^-$};
+	\node[below=-4,below right,blue!80!black] at (E6) {$\text{e}^-$};
+	
+\end{tikzpicture}
+}
+\subsubsection{Cấu tạo hạt nhân}
+\begin{itemize}
+	\item Hạt nhân tích điện $Z\cdot e$, với $Z$ là số thứ tự trong bảng tuần hoàn (số hiệu nguyên tử).
+	\item Điện tích nguyên tố $e = 1{,}6 \cdot 10^{-19}$ C.
+	\item Hạt nhân gồm các proton và neutron.
+	\item Electron có điện tích $-e$; proton có điện tích $+e$, khối lượng $m_p = 1{,}67262 \cdot 10^{-27}$ kg; neutron không mang điện tích, khối lượng $m_n = 1{,}67493 \cdot 10^{-27}$ kg.
+	\item Hạt proton và neutron gọi chung là hạt nucleon.
+\end{itemize}
+
+\subsubsection{Khối lượng nguyên tử - khối lượng hạt nhân}
+\begin{itemize}
+	\item Khối lượng nguyên tử bằng tổng khối lượng hạt nhân và electron có trong nguyên tử.
+	\item Hạt nhân có khối lượng rất lớn so với khối lượng của các electron nên khối lượng nguyên tử gần như tập trung toàn bộ ở hạt nhân.
+	\item Đơn vị khối lượng nguyên tử
+	\immini{
+	\begin{itemize}
+		\item Kí hiệu: amu
+		\item Định nghĩa: đơn vị amu có giá trị bằng $\dfrac{1}{12}$ khối lượng nguyên tử của đồng vị carbon-$12$
+		\[
+		\begin{aligned}
+			1\,\mathrm{u} &= 1\,\mathrm{amu} = \dfrac{1}{12}\cdot \dfrac{12}{N_A}\text{ (g)}\\
+			& = \dfrac{1}{N_A}\text{ (g)} = \dfrac{1}{6{,}0221\cdot 10^{23}}\text{ (g)} \approx 1{,}66055\cdot 10^{-27}\,\mathrm{kg} = 931{,}5\,\mathrm{MeV}/c^2.
+		\end{aligned}
+		\]
+	\end{itemize}
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 2cm, rotate = 0] (r) at (0,0) {\Huge C};
+			\path
+			($(r.-135)+(5mm,4mm)$) node {\tiny Carbon}
+			($(r.-135)+(5mm,1.5mm)$) node {\tiny $12{,}0107$}
+			($(r.135)+(2mm,-2mm)$) node {$6$}
+			;
+		\end{tikzpicture}
+		
+	}
+\end{itemize}
+\subsubsection{Kí hiệu hạt nhân}
+\begin{itemize}
+	\item Kí hiệu hạt nhân $^A_Z\mathrm{X}$ hoặc dạng rút gọn $^A\mathrm{X}$, trong đó
+	\begin{itemize}
+		\item \( Z \) là số proton trong hạt nhân hay số điện tích của hạt nhân.
+		\item \( A \) là số khối hay tổng số nucleon trong hạt nhân.
+		\item \( (A - Z) \) là số neutron trong hạt nhân.
+		\item $\mathrm{X}$ là kí hiệu hóa học của nguyên tố đó.
+	\end{itemize}
+\end{itemize}
+
+\subsubsection{Bán kính hạt nhân}
+\begin{center}
+	\begin{tikzpicture}
+		\tikzset{
+			pics/proton/.style={code={\shade[ball color=red] circle (3pt);}},
+			pics/neutron/.style={code={\shade[ball color=white] circle (3pt);}},
+			pics/nucleussmall/.style={code={%
+					\pgfmathdeclarerandomlist{nucleon}{{proton}{proton}{neutron}{neutron}{neutron}}
+					\pgfmathsetseed{#1+1}
+					\foreach \A/\R in {8/0.2, 5/0.13, 1/0}{
+						\pgfmathsetmacro{\S}{360/\A}
+						\foreach \B in {0,\S,...,360}{
+							\pgfmathrandomitem{\C}{nucleon}
+							\pic at ($(\B+2*\A+5*rnd:\R)$) {\C}; } }} },
+			pics/nucleusbig/.style={code={%
+					\pgfmathdeclarerandomlist{nucleon}{{proton}{proton}{neutron}{neutron}{neutron}}
+					\pgfmathsetseed{#1+1}
+					\foreach \A/\R in {24/0.4, 24/0.3, 24/0.2, 13/0.35, 11/0.27, 6/0.15, 1/0}{
+						\pgfmathsetmacro{\S}{360/\A}
+						\foreach \B in {0,\S,...,360}{
+							\pgfmathrandomitem{\C}{nucleon}
+							\pic at ($(\B+2*\A+5*rnd:\R)$) {\C}; } }} },
+			pics/nucleusbiggest/.style={code={%
+					\pgfmathdeclarerandomlist{nucleon}{{proton}{proton}{neutron}{neutron}{neutron}}
+					\pgfmathsetseed{#1+1}
+					\foreach \A/\R in {24/0.5, 24/0.4, 24/0.3, 24/0.2, 13/0.47, 15/0.44, 13/0.37, 11/0.27, 6/0.15, 1/0}{
+						\pgfmathsetmacro{\S}{360/\A}
+						\foreach \B in {0,\S,...,360}{
+							\pgfmathrandomitem{\C}{nucleon}
+							\pic at ($(\B+2*\A+5*rnd:\R)$) {\C}; } }} },
+		}
+		\pic at (0,0) {nucleussmall};
+		\pic at (2,0) {nucleusbig=1};
+		\pic at (4,0) {nucleusbiggest=1};    
+	\end{tikzpicture}
+\end{center}
+\begin{itemize}
+	\item Có thể coi hạt nhân nguyên tử như một quả cầu có bán kính $R$.
+	\item Bán kính hạt nhân phụ thuộc vào số khối $A$
+	\[
+	R=R_0A^{\tfrac{1}{3}}=1{,}2\cdot 10^{-15}\cdot A^{\tfrac{1}{3}}\text{ (m)}.
+	\]
+	trong đó $R_0=1{,}2\cdot 10^{-15}\text{ m}=1{,}2\text{ fm}$ được gọi là hằng số bán kính hạt nhân.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Một số đơn vị độ dài thường gặp
+		\begin{itemize}
+			\item Femtomet (fm): $1 \text{ fm}=10^{-15}\text{ m}$;
+			\item Angstrom ($\text{\AA}$): $1~\text{\AA}=10^{-10}\text{ m}$.
+		\end{itemize}
+		\item Kích thước một số hạt nhân 
+		\begin{table}[h]
+			\centering
+			\textit{Bảng thông số của các nguyên tố và bán kính của chúng}
+			\begin{tabular}{|l|c|c|c|}
+				\hline
+				\textbf{Tên nguyên tố} & \textbf{Số khối} & \textbf{Bán kính nguyên tử} & \textbf{Bán kính hạt nhân} \\
+				& & $\text{(10}^{-10}\text{ m)}$ & $\text{(10}^{-15}\text{ m)}$ \\
+				\hline
+				Hydrogen & 1 & 1,2 & 0,9 \\
+				Helium & 4 & 1,4 & 1,7 \\
+				Oxygen & 16 & 1,5 & 2,7 \\
+				Silicon & 28 & 2,1 & 3,1 \\
+				Sắt & 56 & 1,9 & 3,7 \\
+				Cadmium & 114 & 1,6 & 4,6 \\
+				Vàng & 197 & 1,7 & 5,4 \\
+				Uranium & 238 & 1,9 & 5,9 \\
+				\hline
+			\end{tabular}
+		\end{table}
+		\item Nucleon chưa phải là hạt nhỏ nhất, hạt nucleon được cấu tạo từ các hạt bé hơn gọi là hạt quark.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Đồng vị}
+\begin{itemize}
+	\item Đồng vị là những nguyên tử có cùng số proton ($Z$), nhưng khác số neutron ($N$) hay khác số nucleon ($A$).
+	\begin{center}
+		\begin{tikzpicture}
+			\def\proton(#1,#2){%
+				\shade[ball color=orange] (#1,#2) circle (10pt);
+				\node at (#1,#2) {$+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=green] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!30] (0,0) circle (5pt);
+				\node at (0,0) {$-$};
+			}
+			\proton(0,0)
+			\draw[
+			postaction=decorate,
+			decoration={markings, 
+				mark=at position 0.5 with {\electron}}] 
+			(0,0) circle (1.5cm);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hydrogen thường $^1_1\mathrm{H}$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}
+			\def\proton(#1,#2){%
+				\shade[ball color=orange] (#1,#2) circle (10pt);
+				\node at (#1,#2) {\color{black} $+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=green] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!30] (0,0) circle (5pt);
+				\node at (0,0) {\color{black} $-$};
+			}
+			\neutron(.2,0)
+			\proton(-.2,0)
+			\draw[
+			postaction=decorate,
+			decoration={markings, 
+				mark=at position 0.5 with {\electron}}] 
+			(0,0) circle (1.5cm);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hydrogen nặng (Deuterium) $^2_1\mathrm{D}$};
+		\end{tikzpicture}
+		\begin{tikzpicture}
+			\def\proton(#1,#2){%
+				\shade[ball color=orange] (#1,#2) circle (10pt);
+				\node at (#1,#2) {\color{black} $+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=green] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!30] (0,0) circle (5pt);
+				\node[black] at (0,0) {$-$};
+			}
+			\neutron(.2,0.1)
+			\neutron(.2,-0.1)
+			\proton(-.2,0)
+			\draw[
+			postaction=decorate,
+			decoration={markings, 
+				mark=at position 0.5 with {\electron}}] 
+			(0,0) circle (1.5cm);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hydrogen siêu nặng (Tritium) $^3_1\mathrm{T}$};
+		\end{tikzpicture}
+	\end{center}
+	\item Đồng vị gồm hai loại là đồng vị bền và đồng vị phóng xạ (không bền).
+\end{itemize}

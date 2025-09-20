@@ -1,0 +1,209 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{CÁC SỐ ĐẶC TRƯNG ĐO XU THẾ TRUNG TÂM VÀ MỨC ĐỘ PHÂN TÁN CHO MẪU SỐ KHÔNG LIỆU GHÉP NHÓM}
+	{XÁC SUẤT VÀ THỐNG KÊ}
+	{1.5.2.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Số trung bình cộng (số trung bình)}
+	\begin{itemize}
+		\item Số trung bình cộng của mẫu số liệu $x_1,x_2,\ldots,x_n$, kí hiệu là $\overline{x}$, được tính bằng công thức
+		\[\overline{x}=\dfrac{x_1+x_2+\cdots +x_n}{n}.\]
+	\end{itemize}
+	\begin{luuy}\,
+		\begin{itemize}
+			\item Số trung bình cộng của mẫu số liệu thống kê trong bảng phân bố tần số là\\
+			\begin{center}
+				{\everymath{}\color{black}
+					\begin{tabular}{|>{\centering\arraybackslash}m{3.5cm}|>{\centering\arraybackslash}m{1.2cm}|>{\centering\arraybackslash}m{1.2cm}|>{\centering\arraybackslash}m{1.2cm}|>{\centering\arraybackslash}m{1.2cm}|}
+						\hline
+						Giá trị	& \color{magenta}$x_1$ & \color{magenta}$x_2$ & \color{magenta}$\ldots$ & \color{magenta}$x_k$ \\
+						\hline
+						Tần số	& \color{magenta}$n_1$ & \color{magenta}$n_2$ & \color{magenta}$\ldots$ & \color{magenta}$n_k$ \\
+						\hline
+					\end{tabular}\vspace*{12pt}
+				}
+			\end{center}
+			được tính theo công thức
+			\[\overline{x}=\dfrac{n_1x_1 + n_2x_2 + \cdots + n_kx_k}{n},\]
+			trong đó $n_i$ tương ứng là tần số của giá trị $x_i$ ($i=1;2;\ldots; k$) và $n=n_1+n_2+\cdots +n_k$.
+			\item Số trung bình cộng của mẫu số liệu thống kê trong bảng phân bố tần số tương đối\\
+			\begin{center}
+				{\everymath{}\color{black}
+					\renewcommand{\arraystretch}{1}
+					\begin{tabular}{|>{\centering\arraybackslash}m{3.5cm}|>{\centering\arraybackslash}m{1.2cm}|>{\centering\arraybackslash}m{1.2cm}|>{\centering\arraybackslash}m{1.2cm}|>{\centering\arraybackslash}m{1.2cm}|}
+						\hline
+						Giá trị	& \color{magenta}$x_1$ & \color{magenta}$x_2$ & \color{magenta}$\ldots$ & \color{magenta}$x_k$ \\
+						\hline
+						Tần số tương đối	& \color{magenta}$f_1$ & \color{magenta}$f_2$ & \color{magenta}$\ldots$ & \color{magenta}$f_k$ \\
+						\hline
+					\end{tabular}\vspace*{12pt}
+				}
+			\end{center}
+			được tính theo công thức
+			\[\overline{x}=f_1x_1+f_2x_2+\cdots +f_kx_k,\]
+			trong đó $f_1=\dfrac{n_1}{n}$, $f_2=\dfrac{n_2}{n}$, $\ldots$, $f_k=\dfrac{n_k}{n}$ với $n= n_1+n_2+\cdots +n_k$.
+		\end{itemize}
+	\end{luuy}
+	\begin{itemize}
+		\item 
+		Số trung bình cộng cho biết vị trí trung tâm của mẫu số liệu. Khi các số liệu trong mẫu ít sai lệch với số trung bình cộng ta có thể lấy số trung bình cộng làm đại diện cho mẫu số liệu.
+	\end{itemize}
+	
+	\subsubsection{Trung vị}
+	\begin{itemize}
+		\item Sắp thứ tự mẫu số liệu gồm $n$ số liệu thành một dãy không giảm (hoặc không tăng).
+		\begin{itemize}
+			\item Nếu $n$ là lẻ thì số liệu đứng ở vị trí thứ $\dfrac{n+1}{2}$ (số đứng chính giữa) gọi là trung vị.
+			\item Nếu $n$ là chẵn thì số trung bình cộng của hai số liệu đứng ở vị trí thứ $\dfrac{n}{2}$ và $\dfrac{n}{2}+1$ gọi là trung vị.
+		\end{itemize}
+		\item Trung vị kí hiệu là $M_e$.
+	\end{itemize}
+	\begin{nx}
+		\begin{itemize}
+			\item Trung vị không nhất thiết là một số trong mẫu số liệu.
+			\item Khi các số liệu trong mẫu không có sự chênh lệnh lớn thì số trung bình cộng và trung vị xấp xỉ nhau.
+			\item Trung vị là giá trị chia đôi trong mẫu số liệu. \item Trung vị không bị ảnh hưởng bởi giá trị bất thường trong khi đó số trung bình cộng bị ảnh hưởng bởi giá trị bất thường.
+			\item Nếu những số liệu trong mẫu có sự chênh lệch lớn thì ta nên chọn thêm trung vị làm đại diện cho mẫu số liệu đó nhằm điều chỉnh một số hạn chế khi sử dụng số trung bình cộng. Những kết luận về đối tượng thống kê rút ra khi đó sẽ tin cậy hơn.
+		\end{itemize}
+	\end{nx}
+	
+	\subsubsection{Tứ phân vị}
+	\begin{itemize}
+		\item Sắp thứ tự mẫu số liệu gồm $n$ số liệu thành một dãy không giảm.
+		\item Tứ phân vị của mẫu số liệu trên là bộ ba giá trị tứ phân vị thứ nhất, tứ phân vị thứ hai và tứ phân vị thứ ba, ba giá trị này chia mẫu số liệu thành bốn phần có số phần tử bằng nhau.
+		\begin{itemize}
+			\item Tứ phân vị $Q_2$ bằng trung vị.
+			\item Nếu $n$ là chẵn thì tứ phân vị thứ nhất $Q_1$ bằng trung vị của nửa dãy phía dưới và tứ phân vị thứ ba $Q_3$ bằng trung vị của nửa dãy phía trên.
+			\item Nếu $n$ là lẻ thì tứ phân vị thứ nhất $Q_1$ bằng trung vị của nửa dãy phía dưới (không bao gồm $Q_2$) và tứ phân vị thứ ba $Q_3$ bằng trung vị của nửa dãy phía trên (không bao gồm $Q_2$).
+		\end{itemize}
+		\begin{center}
+			\begin{tikzpicture}[scale=0.9, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\path (0,0) coordinate(A) ++(0:2) coordinate(Q_1) ++(0:3.5) coordinate(Q_2) ++(0:2.5) coordinate(Q_3) ++(0:1.5) coordinate(B);
+				\draw (A)node[text width=1.5cm,align=center,below=5pt] {Giá trị\\nhỏ nhất} -- (Q_1) node[below=5pt]{$Q_1$} -- (Q_2) node[below=5pt]{$Q_2$} -- (Q_3) node[below=5pt]{$Q_3$} -- (B)node[below=5pt, text width=1.5 cm, align=center]{Giá trị\\lớn nhất};
+				\foreach \i in {A,Q_1,Q_2,Q_3,B} \draw (\i)++(-90:0.07) -- ++(90:0.14);
+				\draw[decoration={brace}, decorate] ($(A)+(0,0.2)$)--($(Q_2)+(0,0.2)$) node[sloped,midway,above]{Nửa dãy phía dưới};
+				\draw[decoration={brace}, decorate] ($(Q_2)+(0,0.2)$)--($(B)+(0,0.2)$) node[sloped,midway,above]{Nửa dãy phía trên};	
+			\end{tikzpicture}
+		\end{center}
+	\end{itemize}
+	\begin{note}\,
+		\begin{itemize}
+			\item $Q_1$ còn được gọi là tứ phân vị dưới, $Q_3$ còn được gọi là tứ phân vị trên.
+			\item Các điểm $Q_1$, $Q_2$, $Q_3$ chia dãy dữ liệu đã sắp xếp theo thứ tự từ nhỏ đến lớn thành $4$ phần, mỗi phần đều chứa $25\%$ giá trị.
+			\begin{center}
+				\begin{tikzpicture}[scale=0.9, font=\footnotesize, line join=round, line cap=round, >=stealth]
+					\path (0,0) coordinate(A) ++(0:2) coordinate(Q_1) ++(0:3.5) coordinate(Q_2) ++(0:2.5) coordinate(Q_3) ++(0:1.5) coordinate(B);
+					\draw (A)node[text width=1.5cm,align=center,below=5pt] {Giá trị\\nhỏ nhất} -- (Q_1) node[below=5pt]{$Q_1$} -- (Q_2) node[below=5pt]{$Q_2$} -- (Q_3) node[below=5pt]{$Q_3$} -- (B)node[below=5pt, text width=1.5 cm, align=center]{Giá trị\\lớn nhất};
+					\foreach \i in {A,Q_1,Q_2,Q_3,B} \draw (\i)++(-90:0.07) -- ++(90:0.14);
+					\draw[decoration={brace}, decorate] ($(A)+(0,0.2)$)--($(Q_1)+(0,0.2)$) node[sloped,midway,above]{$25\%$};
+					\draw[decoration={brace,mirror}, decorate,yscale=-1] ($(Q_1)+(0,0.2)$)--($(Q_2)+(0,0.2)$) node[sloped,midway,below]{$25\%$};
+					\draw[decoration={brace,mirror}, decorate,yscale=-1] ($(Q_2)+(0,0.2)$)--($(Q_3)+(0,0.2)$) node[sloped,midway,below]{$25\%$};	
+					\draw[decoration={brace}, decorate] ($(Q_3)+(0,0.2)$)--($(B)+(0,0.2)$) node[sloped,midway,above]{$25\%$};
+				\end{tikzpicture}
+			\end{center}
+			\item Trong thực tế, có những mẫu số liệu mà nhiều số liệu trong mẫu đó vẫn còn sự chênh lệch lớn so với trung vị. Ta nên chọn thêm những số khác cùng làm đại diện cho mẫu đó. Bằng cách lấy thêm trung vị của từng dãy số liệu tách ra bởi trung vị của mẫu nói trên, ta nhận được tứ phân vị đại diện cho mẫu số liệu đó.
+			\item Bộ ba giá trị $Q_1$, $Q_2$, $Q_3$ trong tứ phân vị phản ánh độ phân tán của mẫu số liệu. Nhưng mỗi giá trị $Q_1$, $Q_2$, $Q_3$ lại đo xu thế trung tâm của phần số liệu tương ứng của mẫu đó.
+		\end{itemize}
+	\end{note}
+	
+	\subsubsection{Mốt}
+	\begin{itemize}
+		\item Mốt của mẫu số liệu là giá trị có tần số lớn nhất trong bảng phân bố tần số và kí hiệu là $M_\circ$.
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Một mẫu số liệu có thể có một hoặc nhiều mốt.
+			\item Mốt của một mẫu số liệu đặc trưng cho số lần lặp đi lặp lại nhiều nhất tại một vị trí của mẫu số liệu đó. Dựa vào mốt, ta có thể đưa ra những kết luận (có ích) về đối tượng thống kê.
+			\item Có thể dùng mốt để đo xu thế trung tâm của mẫu số liệu khi mẫu số liệu có nhiều giá trị trùng nhau.
+		\end{itemize}
+	\end{note}
+	
+	\subsubsection{Khoảng biến thiên và khoảng tứ phân vị}
+	\begin{itemize}
+		\item \emph{Khoảng biến thiên}, kí hiệu là $R$, là hiệu số giữa giá trị lớn nhất và giá trị nhỏ nhất trong
+		mẫu số liệu.
+		\begin{itemize}
+			\item Khoảng biến thiên dùng để đo độ phân tán của mẫu số liệu. 
+			\item Khoảng biến thiên càng lớn thì màu số liệu càng phân tán.
+		\end{itemize}
+		\item \emph{Khoảng tứ phân vị}, kí hiệu là $ \triangle Q $, là hiệu số giữa từ phân vị thứ ba và từ phân vị thứ nhất, tức là:
+		$ \triangle Q=Q_3-Q_1 $.
+		\begin{itemize}
+			\item Khoảng tứ phân vị cũng là một số đo độ phân tán của mẫu số liệu. 
+			\item Khoảng tứ phân vị càng lớn thì mẫu số liệu cảng phân tán.
+			\item Về bản chất, khoảng tứ phân vị là khoảng biến thiên của $50 \%$ số liệu chính giữa của mẫu số liệu đã sắp xếp.
+		\end{itemize}
+		\item Một số tài liệu gọi khoảng biến thiên là biên độ và khoảng tứ phân vị là độ trải giữa.
+	\end{itemize}
+	\subsubsection{Phương sai và độ lệch chuẩn}
+	\begin{itemize}
+		\item Khoảng biến thiên chỉ sử dụng thông tin của giá trị lớn nhất và nhỏ nhất của mẩu số liệu (bỏ qua thông tin của tất cả các giá trị khác), còn khoảng tứ phân vị chỉ sử dụng thông tin của $50 \%$ số liệu chính giữa. Có một vài số đặc trưng khác đo độ phân tán sử dụng thông tin của tất cả các giá trị trong mẫu số liệu. Hai trong số đó là phương sai và độ lệch chuẩn.
+		\item Cụ thể là với mẫu số liệu $x_{1}, x_{2}, \ldots, x_{n}$, nếu gọi số trung bình là $\overline{x}$ thì với mỗi giá trị $x_{i}$, độ lệch của nó so với giá trị trung bình là $x_{i}-\overline{x}$.
+		\begin{itemize}
+			\item \emph{Phương sai} là giá trị $s^2=\dfrac{\left(x_{1}-\overline{x}\right)^{2}+\left(x_{2}-\overline{x}\right)^{2}+\cdots+\left(x_{n}-\overline{x}\right)^{2}}{n}$.\\
+			\item Căn bậc hai của phương sai, $s=\sqrt{s^{2}}$, được gọi là \emph{độ lệch chuẩn}.
+		\end{itemize}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Người ta còn sử dụng đại lượng để đo độ phân tán của mẫu số liệu:
+			\[\hat{s}^{2}=\dfrac{\left(x_{1}-\overline{x}\right)^{2}+\left(x_{2}-\overline{x}\right)^{2}+\cdots+\left(x_{n}-\overline{x}\right)^{2}}{n-1}.\]
+			\item Nếu số liệu càng phân tán thì phương sai và độ lệch chuẩn càng lớn.
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Phát hiện số liệu bất thường hoặc không chính xác bằng biểu đồ 
+		hộp}
+	\begin{itemize}
+		\item  Trong mẫu số liệu thống kê, có khi gặp những giá trị quá lớn 
+		hoặc quá nhỏ so với đa số các giá trị khác. Những giá trị này được gọi 
+		là \emph{giá trị bất thường}.
+		\item Ta có thể dùng biểu đồ hộp để phát hiện các giá trị bất thường 
+		này.
+		
+		\begin{center}
+			\begin{tikzpicture}[>=stealth, font=\footnotesize, line join=round, line cap=round,transform shape,scale=1]
+				\begin{scope}[scale=1]
+					%% Vẽ hộp
+					\foreach \t in {7, 8.5, 2, 11} \draw (\t,0.5)--(\t,2);
+					\draw (5.2,0.5)--(8.5,0.5) (5.2,2)--(8.5,2);
+					\draw (2,1.25)--(11,1.25);
+					\fill[black!20!white] (5.2,0.5) rectangle (8.5,2);
+					\draw[color=magenta, thick] (7,0.5)--(7,2);
+					%% ghi các giá trị phía dưới
+					\foreach \e/\f  in {2/(Q_1-1{,}5 \cdot  
+						\Delta_{Q}),7/Q_2,5.2/Q_1,8.5/Q_3,11/(Q_3+1{,}5 \cdot 
+						\Delta_{Q})}
+					{
+						\node[shift={(-90:4mm)}] at (\e,0.5){$\f$};
+					}
+					%% Vẽ giá rị bất thường
+					\foreach \btd  in {0.2,0.6}	
+					\draw (2-\btd,1.25) circle (0.08);
+					\foreach \btt  in {0.2,0.4}	
+					\draw (11+\btt,1.25) circle (0.08);
+					\draw [thick,->](2-0.2,2.2)--(2-0.2,1.35);
+					\draw [thick,->](11+0.4,2.2)--(11+0.4,1.35);
+					\node [text = black,
+					fill = gray!30!white,rounded corners=8pt] at (2 -0.5,2.5){Các giá trị bất thường};
+					\node [text = black,
+					fill = gray!30!white,rounded corners=8pt]  at (11 +0.5,2.5){Các giá trị bất thường};
+					%%% Vẽ delta Q
+					\draw (5.2,2 +0.2)--node[above]{$\Delta_{Q}$}(8.5,2+0.2);
+					\draw (5.2,2 +0.1)--(5.2,2 +0.3) (8.5,2 +0.1)--(8.5,2 +0.3);
+				\end{scope}
+				\draw (-1,-1) rectangle (14,2+1);
+			\end{tikzpicture}
+		\end{center}
+		\item Các số liệu \emph{lớn hơn} $Q_3+1{,}5 \cdot 
+		\Delta_{Q}$ hoặc \emph{bé hơn} $Q_1-1{,}5 \cdot 
+		\Delta_{Q}$ được xem là giá trị bất thường. Hay các số liệu \emph{không} thuộc đoạn $\left[Q_1-1{,}5 \cdot \Delta_{Q}; Q_3+1{,}5 \cdot \Delta_{Q} \right]$ là các số liệu bất thường.
+	\end{itemize}
+	
+\end{tomtat}

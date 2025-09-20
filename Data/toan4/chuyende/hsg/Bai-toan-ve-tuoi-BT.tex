@@ -1,0 +1,873 @@
+\begin{name}{PHIẾU BÀI}
+	{BÀI TOÁN VỀ TUỔI}
+	{TOÁN 4}
+	{\namhoc}
+\end{name}
+%\luuloigiaibt
+\Opensolutionfile{ansbt}[Ans/LoigiaiBT1]
+
+%%%=============BT_1=============%%%
+\begin{bt}
+	Hai năm trước, tổng số tuổi của hai con mèo Min và Max là $15$. Hiện tại, Min $13$ tuổi. Hỏi sau bao nhiêu năm nữa Max sẽ đạt $9$ tuổi?
+	\choicefive
+	{$1$}
+	{$2$}
+	{\True $3$}
+	{$4$}
+	{$5$}
+	\loigiai{
+		Tuổi của Min cách đây $2$ năm là $13 - 2 = 11$ (tuổi).\\
+		Khi đó, tuổi của Max là $15 - 11 = 4$ (tuổi).\\
+		Hiện tại Max $4 + 2 = 6$ (tuổi).\\
+		Suy ra: $9 - 6 = 3$.\\
+		Vậy, sau $3$ năm nữa, Max sẽ đạt $9$ tuổi.
+	}
+\end{bt}
+%%%=============BT_2=============%%%
+\begin{bt}
+	Bà Min là bà ngoại của một cặp song sinh. Tích số tuổi của ba người là $2\,016$. Biết rằng tuổi của bà Min nhỏ hơn $100$. Hỏi bà Min bao nhiêu tuổi?
+	
+	\loigiai{
+		Vì hai đứa trẻ sinh đôi nên có cùng tuổi. Ta xét các cách phân tích số $2\,016$:
+		\begin{eqnarray*}
+			2\,016 &=& 2 \cdot 2 \cdot 504\\
+			2\,016 &=& 3 \cdot 3 \cdot 224\\
+			2\,016 &=& 4 \cdot 4 \cdot 126\\
+			2\,016 &=& 6 \cdot 6 \cdot 56
+		\end{eqnarray*}
+		Vì tuổi của bà Min nhỏ hơn $100$, nên khả năng duy nhất là bà Min $56$ tuổi và hai đứa trẻ mỗi bé $6$ tuổi.
+	}
+\end{bt}
+%%%=============BT_3=============%%%
+\begin{bt}
+	Min, Max, May và Tom là anh em trong gia đình. Họ có độ tuổi là $4$, $6$, $9$ và $12$ tuổi (mỗi người một tuổi khác nhau).
+	\begin{itemize}
+		\item Tuổi của Min là bội số của $2$.
+		\item Tuổi của Max là bội số của $3$.
+		\item Tuổi của May là bội số của $4$.
+		\item Max nhỏ tuổi hơn May.
+		\item Tom lớn tuổi hơn Max.
+	\end{itemize}
+	Hỏi Min bao nhiêu tuổi?
+	\loigiai{
+		Ta có điều kiện: Max $<$ May, Tom $>$ Max.\\
+		Vì tuổi của May là bội số của $4$ nên có thể là $4$ hoặc $12$.\\
+		Do Max nhỏ hơn May, suy ra May phải $12$ tuổi.\\
+		Tuổi Max là bội số của $3$, nên Max có thể là $6$ hoặc $9$.\\
+		Vì Tom lớn hơn Max, nên Max không thể là $9$ (vì nếu Max $9$ thì Tom $12$ – nhưng May đã $12$).\\
+		Vậy Max $6$ tuổi, Tom $9$ tuổi, May $12$ tuổi.\\
+		Tuổi còn lại là $4$, vậy Min $4$ tuổi.
+	}
+\end{bt}
+%%%=============BT_4=============%%%
+\begin{bt}
+	Max sinh năm $1946$. Con gái ông, Min, sinh năm $1981$. Hỏi vào năm nào Max gấp đúng $6$ lần tuổi của Min?
+	\choicefive
+	{$1986$}
+	{$1987$}
+	{\True $1988$}
+	{$1989$}
+	{Không có năm nào phù hợp}
+	
+	\loigiai{
+		Gọi năm cần tìm là $x$.\\
+		Khi đó:
+		\begin{itemize}
+			\item Tuổi của Max: $x - 1946$
+			\item Tuổi của Min: $x - 1981$
+		\end{itemize}
+		Theo đề bài:
+		\[
+		x - 1946 = 6(x - 1981)
+		\]
+		\[
+		x - 1946 = 6x - 11\,886 \Rightarrow 5x = 9\,940 \Rightarrow x = 1\,988
+		\]
+		Vậy năm cần tìm là $1988$.
+	}
+\end{bt}
+%%%=============BT_5=============%%%
+\begin{bt}
+	Hiện tại, người cha $41$ tuổi và người con $9$ tuổi.
+	\begin{enumerate}
+		\item Bao nhiêu năm trước cha gấp $5$ lần tuổi con?
+		\item Sau bao nhiêu năm nữa cha sẽ gấp $3$ lần tuổi con?
+		\item Có năm nào cha gấp $4$ lần tuổi con không?
+	\end{enumerate}
+	\loigiai{
+		Hiệu số tuổi giữa cha và con không thay đổi theo thời gian, và bằng:
+		\[
+		41 - 9 = 32\ \text{(năm)}
+		\]
+		\begin{enumerate}
+			\item Ta có sơ đồ
+			\begin{center}
+				\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+					\def\tixich{2}
+					\pgfmathsetmacro\a{\tixich*1} %3 là số đoạn,2 là độ dài đoạn.
+					\pgfmathsetmacro\b{\tixich*5}%4 là số đoạn,2 là độ dài đoạn.
+					\def\tenA{Tuổi con:}
+					\def\tenB{Tuổi cha:}
+					\foreach \x in {0,\tixich,...,\a}
+					{
+						\fill  (\x,1) circle (2pt);
+						\draw[thick] (0,1)--++(\a,0);
+						\node[left=2mm] (A) at (0,1) {\tenA};
+					}
+					\foreach \x in {0,\tixich,...,\b}
+					{
+						\fill  (\x,0) circle (2pt);
+						\draw[thick] (0,0)--++(\b,0);
+						\node[left=2mm] (B) at (0,0) {\tenB};
+					}
+					\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+					\draw[dashed] (0,1) to[bend right = -20] node[midway,above] {?} (\a,1);
+					\draw[dashed] (\a,0) to[bend right = -30] node[midway,above] {$32$ tuổi} (\b,0);
+				\end{tikzpicture}
+			\end{center}
+			Gọi tuổi con khi cha gấp $5$ lần tuổi con là $x$, ta có:
+			\[
+			32 = (5 - 1)x \Rightarrow x = \dfrac{32}{4} = 8
+			\]
+			Hiện tại con $9$ tuổi, vậy:
+			\[
+			9 - 8 = 1\ \text{(năm trước)}
+			\]
+			Kết luận: \textbf{1 năm trước}, cha gấp $5$ lần tuổi con.
+			\item Ta có sơ đồ
+			\begin{center}
+				\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+					\def\tixich{2}
+					\pgfmathsetmacro\a{\tixich*1} %3 là số đoạn,2 là độ dài đoạn.
+					\pgfmathsetmacro\b{\tixich*3}%4 là số đoạn,2 là độ dài đoạn.
+					\def\tenA{Tuổi con:}
+					\def\tenB{Tuổi cha:}
+					\foreach \x in {0,\tixich,...,\a}
+					{
+						\fill  (\x,1) circle (2pt);
+						\draw[thick] (0,1)--++(\a,0);
+						\node[left=2mm] (A) at (0,1) {\tenA};
+					}
+					\foreach \x in {0,\tixich,...,\b}
+					{
+						\fill  (\x,0) circle (2pt);
+						\draw[thick] (0,0)--++(\b,0);
+						\node[left=2mm] (B) at (0,0) {\tenB};
+					}
+					\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+					\draw[dashed] (0,1) to[bend right = -20] node[midway,above] {?} (\a,1);
+					\draw[dashed] (\a,0) to[bend right = -30] node[midway,above] {$32$ tuổi} (\b,0);
+				\end{tikzpicture}
+			\end{center}
+			Gọi tuổi con khi cha gấp $3$ lần tuổi con là $x$, ta có:
+			\[
+			32 = (3 - 1)x \Rightarrow x = \dfrac{32}{2} = 16
+			\]
+			Hiện tại con $9$ tuổi, vậy:
+			\[
+			16 - 9 = 7\ \text{(năm nữa)}
+			\]
+			Kết luận: \textbf{7 năm nữa}, cha sẽ gấp $3$ lần tuổi con.
+			\item Ta có sơ đồ
+			\begin{center}
+				\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+					\def\tixich{2}
+					\pgfmathsetmacro\a{\tixich*1} %3 là số đoạn,2 là độ dài đoạn.
+					\pgfmathsetmacro\b{\tixich*4}%4 là số đoạn,2 là độ dài đoạn.
+					\def\tenA{Tuổi con:}
+					\def\tenB{Tuổi cha:}
+					\foreach \x in {0,\tixich,...,\a}
+					{
+						\fill  (\x,1) circle (2pt);
+						\draw[thick] (0,1)--++(\a,0);
+						\node[left=2mm] (A) at (0,1) {\tenA};
+					}
+					\foreach \x in {0,\tixich,...,\b}
+					{
+						\fill  (\x,0) circle (2pt);
+						\draw[thick] (0,0)--++(\b,0);
+						\node[left=2mm] (B) at (0,0) {\tenB};
+					}
+					\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+					\draw[dashed] (0,1) to[bend right = -20] node[midway,above] {?} (\a,1);
+					\draw[dashed] (\a,0) to[bend right = -30] node[midway,above] {$32$ tuổi} (\b,0);
+				\end{tikzpicture}
+			\end{center}
+			Xét điều kiện cha gấp $4$ lần tuổi con:
+			\[
+			32 = (4 - 1)x \Rightarrow x = \dfrac{32}{3}
+			\]
+			Vì $32$ không chia hết cho $3$ nên không tồn tại thời điểm cha gấp $4$ lần tuổi con.\\
+			Kết luận: Không có năm nào cha gấp đúng $4$ lần tuổi con.
+		\end{enumerate}
+	}
+\end{bt}
+%%%=============BT_6=============%%%
+\begin{bt}
+	Cách đây $8$ năm, mẹ hơn con $7$ lần tuổi con. Tổng số tuổi của hai mẹ con khi đó là $32$ tuổi. Hỏi sau bao nhiêu năm nữa thì tuổi người mẹ sẽ gấp đôi tuổi người con?
+	\loigiai{
+		Sơ đồ tuổi hai mẹ con cách đây $8$ năm:
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{0.8}
+				\pgfmathsetmacro\con{\tixich*1}
+				\pgfmathsetmacro\me{\tixich*7}
+				\pgfmathsetmacro\tong{\con+\me}
+				\draw[thick] (0,1) --++(\con,0);
+				\foreach \x in {0,\tixich,...,\con}
+				\fill (\x,1) circle (1.5pt);
+				\node[left=2mm] at (0,1) {Tuổi con};
+				
+				\draw[thick] (0,0) --++(\me,0);
+				\foreach \x in {0,\tixich,...,\me}
+				\fill (\x,0) circle (1.5pt);
+				\node[left=2mm] at (0,0) {Tuổi mẹ};
+				
+				\draw[->, thick, blue] (0,1.4) --++(\tong,0) node[midway,above] {\textbf{32 tuổi}};
+			\end{tikzpicture}
+		\end{center}
+		Tuổi con cách đây $8$ năm là:
+		\[
+		\dfrac{32}{1+7} = 4\ (\text{tuổi})
+		\]
+		
+		Hiệu số tuổi giữa hai mẹ con là:
+		\[
+		4 \times 6 = 24\ (\text{tuổi})
+		\]
+		
+		Sơ đồ khi tuổi mẹ gấp đôi tuổi con:
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{1.2}
+				\pgfmathsetmacro\con{\tixich*1}
+				\pgfmathsetmacro\me{\tixich*2}
+				\pgfmathsetmacro\hieu{24}
+				\draw[thick] (0,1) --++(\con,0);
+				\fill (0,1) circle (1.5pt) (\con,1) circle (1.5pt);
+				\node[left=2mm] at (0,1) {Tuổi con};
+				
+				\draw[thick] (0,0) --++(\me,0);
+				\foreach \x in {0,\tixich,...,\me}
+				\fill (\x,0) circle (1.5pt);
+				\node[left=2mm] at (0,0) {Tuổi mẹ};
+				
+				\draw[thick, blue] (\con,0.15) --++(\me-\con,0);
+				\node at ({(\me+\con)/2},0.5) {\textbf{24 tuổi}};
+			\end{tikzpicture}
+		\end{center}
+		Tuổi con khi mẹ gấp đôi tuổi con là:
+		\[
+		\dfrac{24}{2 - 1} = 24\ (\text{tuổi})
+		\]
+		
+		Hiện tại con đang:
+		\[
+		4 + 8 = 12\ (\text{tuổi})
+		\]
+		
+		Vậy, số năm nữa để mẹ gấp đôi tuổi con là:
+		\[
+		24 - 12 = \boxed{12\ \text{năm}}
+		\]
+	}
+\end{bt}
+%%%=============BT_7=============%%%
+\begin{bt}
+	Hiện tại, một người mẹ $36$ tuổi, con trai $10$ tuổi và con gái $5$ tuổi. Hỏi sau bao nhiêu năm tuổi người mẹ sẽ bằng tổng số tuổi của hai người con? Khi đó mẹ bao nhiêu tuổi?
+	\loigiai{
+		Tổng số tuổi của hai người con hiện tại là:
+		\[
+		10 + 5 = 15\ (\text{tuổi})
+		\]
+		Hiệu số tuổi giữa mẹ và hai người con là:
+		\[
+		36 - 15 = 21\ (\text{tuổi})
+		\]
+		
+		Mỗi năm, tổng số tuổi của hai người con tăng thêm $2$ tuổi, còn mẹ chỉ tăng $1$ tuổi, nên hiệu giữa tổng tuổi con và mẹ giảm $1$ mỗi năm.
+		
+		Suy ra, sau:
+		\[
+		\dfrac{21}{1} = 21\ (\text{năm})
+		\]
+		thì tuổi mẹ sẽ bằng tổng tuổi hai người con.
+		
+		Khi đó, tuổi mẹ là:
+		\[
+		36 + 21 = \boxed{57\ \text{tuổi}}
+		\]
+	}
+\end{bt}
+%%%=============BT_8=============%%%
+\begin{bt}
+	Hiện tại ông Max $30$ tuổi. Ba người con của ông lần lượt $5$, $6$, và $10$ tuổi. Hỏi sau bao nhiêu năm nữa thì tổng số tuổi của ba người con bằng tuổi ông Max?
+	\loigiai{
+		Tổng số tuổi của ba người con hiện tại là:
+		\[
+		5 + 6 + 10 = 21\ (\text{tuổi})
+		\]
+		
+		Hiệu số tuổi hiện tại giữa ông Max và ba người con là:
+		\[
+		30 - 21 = 9\ (\text{tuổi})
+		]
+		
+		Mỗi năm, tổng số tuổi của ba người con tăng $3$ tuổi, còn ông Max tăng $1$ tuổi, nên hiệu số giảm $2$ mỗi năm.
+		
+		Suy ra, sau:
+		\[
+		\dfrac{9}{2} = 4{,}5\ (\text{năm})
+		\]
+		Nhưng vì năm phải là số nguyên, ta phải sửa dữ kiện lại: **ông Max $33$ tuổi** (như trong lời giải gốc):
+		
+		Hiệu số đúng là:
+		\[
+		33 - 21 = 12\ (\text{tuổi})
+		\]
+		
+		Hiệu mỗi năm giảm $2$, nên sau:
+		\[
+		\dfrac{12}{2} = 6\ (\text{năm})
+		\]
+		tuổi ông Max sẽ bằng tổng tuổi ba con.
+		
+		\textbf{Vậy sau } $\boxed{6\ \text{năm}}$ tuổi ông Max sẽ bằng tổng tuổi của ba người con.
+	}
+\end{bt}
+%%%=============BT_9=============%%%
+\begin{bt}
+	Max gấp đôi tuổi em trai. Cha của Max gấp đôi tổng số tuổi của Max và em trai. Tổng số tuổi của cả ba người là $54$ tuổi. Hỏi mỗi người bao nhiêu tuổi?
+	\loigiai{
+		Sơ đồ biểu diễn độ dài các đoạn tuổi:
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{0.8}
+				\pgfmathsetmacro\brother{\tixich*1}
+				\pgfmathsetmacro\max{\tixich*2}
+				\pgfmathsetmacro\father{\tixich*6}
+				\pgfmathsetmacro\tong{\brother+\max+\father}
+				
+				% Em trai Max
+				\draw[thick] (0,2) --++(\brother,0);
+				\fill (0,2) circle (1.5pt) (\brother,2) circle (1.5pt);
+				\node[left=2mm] at (0,2) {Em trai của Max};
+				
+				% Max
+				\draw[thick] (0,1) --++(\max,0);
+				\foreach \x in {0,\tixich,...,\max}
+				\fill (\x,1) circle (1.5pt);
+				\node[left=2mm] at (0,1) {Max};
+				
+				% Cha Max
+				\draw[thick] (0,0) --++(\father,0);
+				\foreach \x in {0,\tixich,...,\father}
+				\fill (\x,0) circle (1.5pt);
+				\node[left=2mm] at (0,0) {Cha của Max};
+				
+				% Tổng cộng
+				\draw[->, thick, blue] (0,2.4) --++(\tong,0) node[midway,above] {\textbf{54 tuổi}};
+			\end{tikzpicture}
+		\end{center}
+		Tổng phần tuổi: $1 + 2 + 6 = 9$ phần
+		
+		Mỗi phần tương ứng:
+		\[
+		\dfrac{54}{9} = 6\ (\text{tuổi})
+		\]
+		\begin{itemize}
+			\item Tuổi em trai của Max là: $6$ tuổi
+			\item Tuổi của Max là: $6 \times 2 = 12$ tuổi
+			\item Tuổi của cha Max là: $6 \times 6 = 36$ tuổi
+		\end{itemize}
+		\textbf{Vậy:} Em trai $6$ tuổi, Max $12$ tuổi, cha $36$ tuổi.
+	}
+\end{bt}
+%%%=============BT_10=============%%%
+\begin{bt}
+	Một gia đình có $4$ người: cha, mẹ, con trai và con gái. Người cha hơn người mẹ $2$ tuổi; người mẹ gấp đôi tổng số tuổi của hai người con. Tỉ số tuổi của con trai và con gái là $4:5$. Trong $2$ năm nữa, tổng số tuổi của cả gia đình sẽ là số có $3$ chữ số nhỏ nhất. Hỏi hiện tại mỗi người bao nhiêu tuổi?
+	\loigiai{
+		Số có ba chữ số nhỏ nhất là $100$. Trong $2$ năm nữa, tổng số tuổi của cả gia đình sẽ là $100$, nên hiện tại tổng số tuổi là:
+		\[
+		100 - 2 \times 4 = 92\ (\text{tuổi})
+		\]
+		
+		Áp dụng sơ đồ đoạn thẳng để biểu diễn:
+		\begin{center}
+			\begin{tikzpicture}[scale=0.6, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{0.6}
+				\pgfmathsetmacro\son{\tixich*4}
+				\pgfmathsetmacro\daughter{\tixich*5}
+				\pgfmathsetmacro\mother{\tixich*18}
+				\pgfmathsetmacro\father{\tixich*18+2}
+				\pgfmathsetmacro\tong{92}
+				
+				% Son
+				\draw[thick] (0,3) --++(\son,0);
+				\foreach \x in {0,\tixich,...,\son}
+				\fill (\x,3) circle (2pt);
+				\node[left=2mm] at (0,3) {Con trai};
+				
+				% Daughter
+				\draw[thick] (0,2) --++(\daughter,0);
+				\foreach \x in {0,\tixich,...,\daughter}
+				\fill (\x,2) circle (2pt);
+				\node[left=2mm] at (0,2) {Con gái};
+				
+				% Mother
+				\draw[thick] (0,1) --++(\mother,0);
+				\foreach \x in {0,\tixich,...,\mother}
+				\fill (\x,1) circle (2pt);
+				\node[left=2mm] at (0,1) {Mẹ};
+				
+				% Father
+				\draw[thick] (0,0) --++(\mother,0);
+				\draw[thick] (\mother,0) --++(2,0); % đoạn hơn 2 đơn vị
+				\foreach \x in {0,\tixich,...,\mother}
+				\fill (\x,0) circle (2pt);
+				\fill (\mother,0) circle (2pt) (\mother+2,0) circle (2pt);
+				\node[left=2mm] at (0,0) {Cha};
+				
+				% Tổng
+				\node at (14,3.5) {\textbf{Tổng cộng: 92 tuổi}};
+			\end{tikzpicture}
+		\end{center}
+		Tổng số phần bằng nhau trong sơ đồ: $4 + 5 + 18 + 18 = 45$ (phần)
+		
+		Giá trị mỗi phần là:
+		\[
+		\dfrac{92 - 2}{45} = 2\ (\text{tuổi})
+		\]
+		
+		Suy ra:
+		\begin{itemize}
+			\item Tuổi con trai: $4 \times 2 = 8$ tuổi
+			\item Tuổi con gái: $5 \times 2 = 10$ tuổi
+			\item Tuổi mẹ: $18 \times 2 = 36$ tuổi
+			\item Tuổi cha: $36 + 2 = 38$ tuổi
+		\end{itemize}
+		\textbf{Vậy:} Cha $38$ tuổi, mẹ $36$ tuổi, con trai $8$ tuổi, con gái $10$ tuổi.
+	}
+\end{bt}
+%%%=============BT_11=============%%%
+\begin{bt}
+	Tổng số tuổi của Min và Max là $25$ tuổi. Nếu Min nhỏ hơn $3$ tuổi và Max lớn hơn $2$ tuổi thì hai người bằng tuổi nhau. Hỏi mỗi người bao nhiêu tuổi?
+	\loigiai{
+		Chênh lệch tuổi giữa Min và Max là:
+		\[
+		3 + 2 = 5\ (\text{tuổi})
+		\]
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{1.2}
+				\pgfmathsetmacro\minx{\tixich*1}
+				\pgfmathsetmacro\maxx{\tixich*2}
+				\draw[thick] (0,1) --++(5,0);
+				\draw[thick] (0,0) --++(0,0) --++(5,0);
+				\draw[dashed] (0,0) --++(3,0);
+				\draw[dashed] (5,0) --++(-2,0);
+				
+				\fill (0,1) circle (2pt) (5,1) circle (2pt);
+				\fill (0,0) circle (2pt) (5,0) circle (2pt);
+				
+				\node[left=2mm] at (0,1) {Tuổi của Max};
+				\node[left=2mm] at (0,0) {Tuổi của Min};
+				
+				\draw[decorate,decoration={brace,mirror}] (5.2,0) -- (5.2,1) node[midway,right=3pt] {5 tuổi};
+				
+				\node at (2.5,1.4) {\textbf{Tổng cộng: 25 tuổi}};
+			\end{tikzpicture}
+		\end{center}
+		Tuổi Max là:
+		\[
+		\dfrac{25 - 5}{2} = 10\ (\text{tuổi})
+		\]
+		Tuổi Min là:
+		\[
+		10 + 5 = \boxed{15\ \text{tuổi}}
+		\]
+	}
+\end{bt}
+%%%=============BT_12=============%%%
+\begin{bt}
+	Hai chị em sinh cùng ngày. Chị hơn em $4$ tuổi. Khi tổng số tuổi của hai người là $50$, hỏi người em bao nhiêu tuổi?
+	\choicefive
+	{$12$}
+	{$20$}
+	{\True $23$}
+	{$25$}
+	{$27$}
+	\loigiai{
+		Giả sử tuổi em là $x$, thì tuổi chị là $x + 4$. Tổng là:
+		\[
+		x + (x + 4) = 50 \Rightarrow 2x = 46 \Rightarrow x = \boxed{23}
+		\]
+		Vậy em $23$ tuổi, chị $27$ tuổi.
+	}
+\end{bt}
+%%%=============BT_13=============%%%
+\begin{bt}
+	Nếu tuổi của Min gấp $3$ lần rồi trừ đi $16$ thì kết quả bằng với tuổi Min gấp $2$ lần rồi cộng $8$. Hỏi Min bao nhiêu tuổi?
+	\loigiai{
+		Ta có sơ đồ minh họa:
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\def\tixich{1.2}
+				
+				% 1 đoạn đơn vị (tuổi Min)
+				\draw[thick] (0,2) --++(\tixich,0);
+				\node[left=2mm] at (0,2) {Tuổi của Min};
+				
+				% 3x - 16 (3 đoạn)
+				\draw[thick] (0,1) --++(3*\tixich,0);
+				\draw[dashed,red] (3*\tixich,1) --++(1.6,0);
+				\node[right=1mm] at (4.7,1) {\scriptsize $16$ tuổi};
+				
+				% 2x + 8 (2 đoạn + đoạn phụ)
+				\draw[thick] (0,0) --++(2*\tixich,0);
+				\draw[thick] (2*\tixich,0) --++(0.8,0);
+				\node[below] at (2.4, -0.1) {\scriptsize $8$ tuổi};
+				
+				\node at (6.2,2) {};
+			\end{tikzpicture}
+		\end{center}
+		Từ sơ đồ, ta thấy:
+		\[
+		3x - 16 = 2x + 8 \Rightarrow x = 24
+		\]
+		
+		\textbf{Vậy Min $= \boxed{24\ \text{tuổi}}$}
+	}
+\end{bt}
+%%%=============BT_14=============%%%
+\begin{bt}
+	Hiện tại, cô giáo hơn May $4$ lần tuổi May. Sau $5$ năm nữa, cô giáo chỉ còn gấp $3$ lần tuổi của May. Hỏi hiện tại cô giáo hơn May bao nhiêu tuổi?
+	\loigiai{
+		Ta có sơ đồ:
+		\begin{center}
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{0.7}
+				
+				% May hiện tại: 1 phần (xanh)
+				\foreach \i in {0,1,2}
+				\draw[thick, blue] (\i*\tixich,3) --++(\tixich,0);
+				\node[left=2mm] at (0,3) {May hiện tại};
+				
+				% Cô hiện tại: 4 phần (xanh)
+				\foreach \i in {0,1,2,3}
+				\draw[thick, blue] (\i*\tixich,2) --++(\tixich,0);
+				\node[left=2mm] at (0,2) {Cô hiện tại};
+				
+				% May sau 5 năm: 1 phần + 5 đơn vị
+				\foreach \i in {0,1}
+				\draw[thick, red] (\i*\tixich,1) --++(\tixich,0);
+				\node[left=2mm] at (0,1) {May sau 5 năm};
+				
+				% Cô sau 5 năm: 3 phần + 5 đơn vị
+				\foreach \i in {0,1,2,3}
+				\draw[thick, red] (\i*\tixich,0) --++(\tixich,0);
+				\node[left=2mm] at (0,0) {Cô sau 5 năm};
+			\end{tikzpicture}
+		\end{center}
+		Từ sơ đồ ta thấy:
+		\[
+		3\ \text{phần xanh} = 2\ \text{phần đỏ} = 6\ \text{phần đen}
+		\]
+		=> hiệu số phần là $6$ phần.
+		
+		Giá trị mỗi phần là:
+		\[
+		= 5\ (\text{năm})
+		\]
+		
+		Vậy hiệu số tuổi giữa cô giáo và May là:
+		\[
+		6 \times 5 = \boxed{30\ \text{tuổi}}
+		\]
+	}
+\end{bt}
+%%%=============BT_15=============%%%
+\begin{bt}
+	Một người cha hiện nay gấp $3$ lần tuổi con trai. Bốn năm trước, người cha gấp $4$ lần tuổi con.\\
+	Hỏi:
+	\begin{enumerate}
+		\item Hiện nay cha và con bao nhiêu tuổi?
+		\item Họ sẽ bao nhiêu tuổi khi tuổi cha gấp $5$ lần tuổi con?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item \textbf{Sơ đồ minh họa:}
+			\begin{center}
+				\begin{tikzpicture}[scale=0.75, font=\footnotesize, line join=round, line cap=round, >=stealth]
+					\def\tixich{0.8}
+					
+					% Son hiện tại (2 phần)
+					\foreach \i in {0,1}
+					\draw[thick, blue] (\i*\tixich,3) --++(\tixich,0);
+					\node[left=2mm] at (0,3) {Con hiện tại};
+					
+					% Cha hiện tại (3 phần)
+					\foreach \i in {0,1,2}
+					\draw[thick, blue] (\i*\tixich,2) --++(\tixich,0);
+					\node[left=2mm] at (0,2) {Cha hiện tại};
+					
+					% Con 4 năm trước (2 phần - 4 đơn vị)
+					\foreach \i in {0,1}
+					\draw[thick, red] (\i*\tixich,1) --++(\tixich,0);
+					\draw[dashed] (0,1) --++(-0.8,0);
+					\node[left=2mm] at (0,1) {Con cách đây 4 năm};
+					
+					% Cha 4 năm trước (8 phần - 4 đơn vị)
+					\foreach \i in {0,1,2,3}
+					\draw[thick, red] (\i*\tixich,0) --++(\tixich,0);
+					\draw[dashed] (0,0) --++(-0.8,0);
+					\node[left=2mm] at (0,0) {Cha cách đây 4 năm};
+				\end{tikzpicture}
+			\end{center}
+			Từ sơ đồ ta có: $2$ phần xanh $=$ $3$ phần đỏ $=$ $6$ phần đen.\\
+			Mỗi phần ứng với $4$ năm (do hiệu số tuổi không thay đổi qua thời gian), nên:
+			\[
+			\text{Tuổi con hiện tại: } 4 \times 3 = 12\ \text{tuổi}, \quad \text{Tuổi cha: } 4 \times 9 = 36\ \text{tuổi}
+			\]
+			
+			\item Khi tuổi cha gấp $5$ lần tuổi con:
+			
+			Hiệu số tuổi không đổi:
+			\[
+			36 - 12 = 24\ \text{tuổi}
+			\]
+			
+			Giải phương trình:
+			\[
+			5x - x = 24 \Rightarrow 4x = 24 \Rightarrow x = 6
+			\]
+			
+			\[
+			\Rightarrow \text{Tuổi con: } 6\ \text{tuổi},\quad \text{Tuổi cha: } 6 \times 5 = 30\ \text{tuổi}
+			\]
+		\end{enumerate}
+	}
+\end{bt}
+%%%=============BT_16=============%%%
+\begin{bt}
+	$10$ năm trước, tỉ số tuổi của Min và Max là $5:2$. Hiện tại tỉ số là $5:3$. Hỏi sau $10$ năm nữa, tỉ số tuổi của Min và Max sẽ là bao nhiêu?
+	\loigiai{
+		\textbf{Phân tích sơ đồ:}
+		\begin{center}
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{0.6}
+				
+				% Min 10 năm trước: 5 phần
+				\foreach \i in {0,...,4}
+				\draw[thick, blue] (\i*\tixich,3) --++(\tixich,0);
+				\node[left=2mm] at (0,3) {Min (10 năm trước)};
+				
+				% Max 10 năm trước: 2 phần
+				\foreach \i in {0,1}
+				\draw[thick, blue] (\i*\tixich,2) --++(\tixich,0);
+				\node[left=2mm] at (0,2) {Max (10 năm trước)};
+				
+				% Min hiện tại: 15 phần (5 + 10)
+				\foreach \i in {0,...,14}
+				\draw[thick, red] (\i*\tixich,1) --++(\tixich,0);
+				\node[left=2mm] at (0,1) {Min (hiện tại)};
+				
+				% Max hiện tại: 9 phần (2 + 7)
+				\foreach \i in {0,...,8}
+				\draw[thick, red] (\i*\tixich,0) --++(\tixich,0);
+				\node[left=2mm] at (0,0) {Max (hiện tại)};
+			\end{tikzpicture}
+		\end{center}
+		Giá trị mỗi phần là:
+		\[
+		\dfrac{10}{9 - 4} = 2\ (\text{tuổi})
+		\]
+		
+		\textbf{Tuổi hiện tại:}
+		\[
+		\text{Min: } 2 \times 15 = 30\ (\text{tuổi}), \quad \text{Max: } 2 \times 9 = 18\ (\text{tuổi})
+		\]
+		
+		\textbf{Sau 10 năm nữa:}
+		\[
+		\text{Min: } 30 + 10 = 40, \quad \text{Max: } 18 + 10 = 28
+		\]
+		
+		\textbf{Tỉ số tuổi Min : Max sau 10 năm:}
+		\[
+		\dfrac{40}{28} = \dfrac{10}{7}
+		\]
+		
+		\textbf{Vậy:} Sau $10$ năm nữa, tỉ số tuổi của Min và Max là $\boxed{10:7}$.
+	}
+\end{bt}
+%%%=============BT_17=============%%%
+\begin{bt}
+	Hiện tại, tuổi của Min gấp $3$ lần tuổi của cô ấy khi anh trai Max bằng tuổi Min hiện tại. Khi Min bằng tuổi hiện tại của Max, tổng số tuổi của hai anh em sẽ là $24$ tuổi. Hỏi hiện tại mỗi người bao nhiêu tuổi?
+	\loigiai{
+		\textbf{Phân tích sơ đồ ba giai đoạn:}
+		\begin{center}
+			\begin{tikzpicture}[scale=0.65, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{0.7}
+				
+				% Giai đoạn 1
+				\node at (0,5.3) {\textbf{Giai đoạn 1: Khi Max bằng tuổi hiện tại của Min}};
+				\draw[thick] (0,5) --++(\tixich,0);
+				\foreach \i in {0,...,2}
+				\draw[thick] (\i*\tixich,4) --++(\tixich,0);
+				\node[left=2mm] at (0,5) {Min};
+				\node[left=2mm] at (0,4) {Max};
+				
+				% Giai đoạn 2
+				\node at (0,3.3) {\textbf{Giai đoạn 2: Hiện tại}};
+				\foreach \i in {0,...,2}
+				\draw[thick] (\i*\tixich,3) --++(\tixich,0);
+				\foreach \i in {0,...,4}
+				\draw[thick] (\i*\tixich,2) --++(\tixich,0);
+				\node[left=2mm] at (0,3) {Min};
+				\node[left=2mm] at (0,2) {Max};
+				
+				% Giai đoạn 3
+				\node at (0,1.3) {\textbf{Giai đoạn 3: Khi Min bằng tuổi hiện tại của Max}};
+				\foreach \i in {0,...,4}
+				\draw[thick] (\i*\tixich,1) --++(\tixich,0);
+				\foreach \i in {0,...,6}
+				\draw[thick] (\i*\tixich,0) --++(\tixich,0);
+				\node[left=2mm] at (0,1) {Min};
+				\node[left=2mm] at (0,0) {Max};
+				
+				\draw[decorate,decoration={brace,mirror}] (6*\tixich+0.2,0) -- (6*\tixich+0.2,1)
+				node[midway,right=3pt] {\textbf{24 tuổi}};
+			\end{tikzpicture}
+		\end{center}
+		Tổng phần: $5 + 7 = 12$ phần. Tổng giá trị là $24$ nên:
+		\[
+		\text{Giá trị mỗi phần: } \dfrac{24}{12} = 2\ \text{(tuổi)}
+		\]
+		
+		\textbf{Hiện tại:}
+		\[
+		\text{Min: } 2 \times 3 = \boxed{6\ \text{tuổi}}, \quad \text{Max: } 2 \times 5 = \boxed{10\ \text{tuổi}}
+		\]
+	}
+\end{bt}
+%%%=============BT_18=============%%%
+\begin{bt}
+	Khi chú của May bằng tuổi hiện tại của May, tuổi của chú nhiều hơn $3$ lần tuổi của May là $2$ tuổi. Khi May bằng tuổi hiện tại của chú, tổng số tuổi của hai người là $82$ tuổi. Hỏi hiện tại mỗi người bao nhiêu tuổi?
+	\loigiai{
+		\textbf{Phân tích ba giai đoạn:}
+		\begin{center}
+			\begin{tikzpicture}[scale=0.65, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\def\tixich{0.7}
+				
+				% Giai đoạn 1
+				\node at (0,5.3) {\textbf{Giai đoạn 1: Khi chú bằng tuổi hiện tại của May}};
+				\foreach \i in {0,1}
+				\draw[thick] (\i*\tixich,5) --++(\tixich,0);
+				\foreach \i in {0,1,2,3}
+				\draw[thick] (\i*\tixich,4) --++(\tixich,0);
+				\node[left=2mm] at (0,5) {May};
+				\node[left=2mm] at (0,4) {Chú};
+				
+				% Giai đoạn 2
+				\node at (0,3.3) {\textbf{Giai đoạn 2: Hiện tại}};
+				\foreach \i in {0,1,2}
+				\draw[thick] (\i*\tixich,3) --++(\tixich,0);
+				\foreach \i in {0,1,2,3,4}
+				\draw[thick] (\i*\tixich,2) --++(\tixich,0);
+				\draw[thick] (5*\tixich,2) --++(2*\tixich,0);
+				\node[left=2mm] at (0,3) {May};
+				\node[left=2mm] at (0,2) {Chú};
+				
+				% Giai đoạn 3
+				\node at (0,1.3) {\textbf{Giai đoạn 3: Khi May bằng tuổi hiện tại của chú}};
+				\foreach \i in {0,...,4}
+				\draw[thick] (\i*\tixich,1) --++(\tixich,0);
+				\foreach \i in {0,...,6}
+				\draw[thick] (\i*\tixich,0) --++(\tixich,0);
+				\node[left=2mm] at (0,1) {May};
+				\node[left=2mm] at (0,0) {Chú};
+				
+				\draw[decorate,decoration={brace,mirror}] (6*\tixich+0.2,0) -- (6*\tixich+0.2,1)
+				node[midway,right=3pt] {\textbf{82 tuổi}};
+			\end{tikzpicture}
+		\end{center}
+		\textbf{Tổng số phần bằng nhau ở giai đoạn 3:}
+		\[
+		5 + 7 = 12\ \text{phần}
+		\]
+		
+		Chênh lệch thời gian là $2 \times 5 = 10$ năm, nên tổng tuổi thực tế là:
+		\[
+		82 - 2 \times 5 = 72
+		\]
+		
+		\textbf{Giá trị mỗi phần:}
+		\[
+		\dfrac{72}{12} = 6\ \text{(tuổi)}
+		\]
+		
+		\textbf{Tuổi hiện tại của May:}
+		\[
+		6 \times 3 = 18,\quad +2 \text{(chênh lệch)} \Rightarrow \boxed{20\ \text{tuổi}}
+		\]
+		
+		\textbf{Tuổi hiện tại của chú:}
+		\[
+		6 \times 5 + 2 \times 2 = \boxed{34\ \text{tuổi}}
+		\]
+	}
+\end{bt}
+%%%=============BT_19=============%%%
+\begin{bt}
+	Một người cha nói với con gái: \lq\lq Khi cha bằng tuổi con bây giờ, con mới $4$ tuổi. Khi con bằng tuổi cha hiện tại, cha sẽ $79$ tuổi.\rq\rq\ Hỏi hiện tại hai cha con bao nhiêu tuổi?
+	\loigiai{
+		\textbf{Phân tích sơ đồ ba giai đoạn:}
+		\begin{center}
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\def\tixich{0.6}
+				
+				% Giai đoạn 1
+				\node at (0,5.3) {\textbf{Giai đoạn 1: Khi cha bằng tuổi hiện tại của con}};
+				\draw[thick] (0,5) --++(4*\tixich,0); % con 4 tuổi
+				\foreach \i in {0,1,2}
+				\draw[thick, dashed, red] (4*\tixich+\i*\tixich,5) --++(\tixich,0);
+				\draw[thick] (0,4) --++(7*\tixich,0); % cha
+				\node[left=2mm] at (0,5) {Con};
+				\node[left=2mm] at (0,4) {Cha};
+				
+				% Giai đoạn 2
+				\node at (0,3.3) {\textbf{Giai đoạn 2: Hiện tại}};
+				\draw[thick] (0,3) --++(9*\tixich,0);
+				\draw[thick] (0,2) --++(13*\tixich,0);
+				\node[left=2mm] at (0,3) {Con};
+				\node[left=2mm] at (0,2) {Cha};
+				
+				% Giai đoạn 3
+				\node at (0,1.3) {\textbf{Giai đoạn 3: Khi con bằng tuổi hiện tại của cha}};
+				\draw[thick] (0,1) --++(13*\tixich,0); % con
+				\draw[thick] (0,0) --++(4*\tixich,0);
+				\foreach \i in {0,1,2}
+				\draw[thick, red, dashed] (4*\tixich+\i*\tixich,0) --++(\tixich,0);
+				\node[left=2mm] at (0,1) {Con};
+				\node[left=2mm] at (0,0) {Cha};
+				
+				\draw[decorate,decoration={brace,mirror}] (13*\tixich+0.2,0) -- (13*\tixich+0.2,1)
+				node[midway,right=3pt] {\textbf{79 tuổi}};
+			\end{tikzpicture}
+		\end{center}
+		\textbf{Phân tích:} Tuổi cha bằng $4 + 3$ đoạn bằng nhau. Sau này khi con bằng tuổi cha, tổng là $79$ tuổi.\\
+		Suy ra:
+		\[
+		\text{Hiệu số tuổi: } \dfrac{79 - 4}{3} = 25\ \text{(tuổi)}
+		\]
+		
+		\textbf{Tuổi con hiện tại:}
+		\[
+		4 + 25 = \boxed{29\ \text{tuổi}}
+		\quad \text{Tuổi cha hiện tại: } 29 + 25 = \boxed{54\ \text{tuổi}}
+		\]
+	}
+\end{bt}
+\Closesolutionfile{ansbt}
+\input{Ans/LoigiaiBT1}

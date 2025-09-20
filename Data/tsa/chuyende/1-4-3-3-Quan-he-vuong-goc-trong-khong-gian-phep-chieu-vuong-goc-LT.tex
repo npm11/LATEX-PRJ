@@ -1,0 +1,1593 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN - PHÉP CHIẾU VUÔNG GÓC}
+	{\chuyende}
+	{1.4.3.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Góc giữa hai đường thẳng}
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Góc giữa hai đường thẳng $m$ và $n$ trong không gian, kí hiệu $(m, n)$, là góc giữa hai đường thẳng $a$ và $b$ cùng đi qua một điểm và tương ứng song song với $m$ và $n$.
+			\end{itemize}
+		}{	\begin{tikzpicture}[scale=0.6,font=\footnotesize]
+				\def \c{0.5}
+				\def \d{-0.7}
+				\coordinate[label=above:$O$] (O) at (0,0);
+				\fill (O)circle(1.5pt);
+				\path
+				(-2,-2*\c) coordinate (A1)
+				(3,3*\c) coordinate (B1)
+				(-0.2,-0.2*\c+1) coordinate (A2)
+				(2.5,2.5*\c+1) coordinate (B2)
+				(-2,-2*\d) coordinate (C1)
+				(2,2*\d) coordinate (D1)
+				(-0.4,-0.4*\d-0.8) coordinate (C2)
+				(1.8,1.8*\d-0.8) coordinate (D2)	
+				($(O)!0.8!(B1)$)node[above]{$a$}
+				($(O)!0.5!(D1)$)node[above]{$b$}
+				($(A2)!0.3!(B2)$)node[above]{$m$}
+				($(C2)!0.7!(D2)$)node[above]{$n$}
+				;
+				\draw[mauchuong](A1)--(B1)
+				(A2)--(B2)
+				(C1)--(D1)
+				(C2)--(D2)
+				;
+		\end{tikzpicture}}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Để xác định góc giữa hai đường thẳng chéo nhau $a$ và $b$, ta có thể lấy một điểm $O$ thuộc đường thẳng $a$ và qua đó kẻ đường thẳng $b'$ song song với $b$. Khi đó $(a, b)=\left(a, b'\right)$.
+			\item Với hai đường thẳng $a$, $b$ bất kì $0^{\circ} \leq(a, b) \leq 90^{\circ}$.
+			\item Nếu $a$ song song hoặc trùng với $a'$ và $b$ song song hoặc trùng với $b'$ thì $(a, b)=\left(a', b'\right)$.
+		\end{itemize}
+	\end{nx}
+	\subsubsection{Hai đường thẳng vuông góc}
+	\begin{kttt}
+		\begin{itemize}
+			\item Hai đường thẳng $a$, $b$ được gọi là vuông góc với nhau, kí hiệu $a \perp b$, nếu góc giữa chúng bằng $90^{\circ}$.
+		\end{itemize}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Nếu đường thẳng $a$ vuông góc với đường thẳng $b$ thì $a$ có vuông góc với các đường thẳng song song với $b$.
+		\end{itemize}
+	\end{nx}
+	\subsubsection{Đường thẳng vuông góc với mặt phẳng}
+	\begin{kttt}
+		\begin{itemize}
+			\item Đường thẳng $\Delta$ được gọi là vuông góc với mặt phẳng $(P)$ nếu $\Delta$ vuông góc với mọi đường thẳng nằm trong $(P)$.
+		\end{itemize}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Khi $\Delta$ vuông góc với $(P)$, ta còn nói $(P)$ vuông góc với $\Delta$ hoặc $\Delta$ và $(P)$ vuông góc với nhau, kí hiệu $\Delta \perp(P)$.
+			\item Nếu đường thẳng $\Delta$ và mặt phẳng $(P)$ vuông góc với nhau thì chúng cắt nhau.
+		\end{itemize}
+	\end{nx}
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Nếu đường thẳng vuông góc với hai đường thẳng cắt nhau thuộc cùng một mặt phẳng thì nó vuông góc với mặt phẳng đó.
+			\end{itemize}
+			
+		}{\begin{tikzpicture}[scale=1.4,font=\footnotesize,dot/.style={circle,inner sep=1pt,fill,label={#1},name=#1},
+				extended line/.style={shorten >=-#1,shorten <=-#1},
+				extended line/.default=1cm]
+				\path 
+				(0,0) coordinate (O)
+				(3,0) coordinate (B)
+				(B)--(O)--([turn]-130:1.3) coordinate (D)
+				($(D)+(B)-( O)$) coordinate (C)
+				;
+				\draw[mauchuong](O)--(B)--(C)--(D)--cycle
+				;
+				\draw[name path=a,mauchuong]($(D)!0.2!(B)$)--($(D)!0.8!(B)$);
+				\draw[name path=b,mauchuong]($(O)!0.2!(C)$)--($(O)!0.8!(C)$);
+				\path[name intersections={of= a and b}] coordinate (I)at(intersection-1);
+				\fill (I) circle (0.8pt) node[shift={(-90:3mm)}]{$I$};
+				\coordinate[label=above :$a$] (a) at ($(D)!0.4!(B)$);
+				\coordinate[label=above right:$b$] (b) at ($(O)!0.2!(C)$);
+				\coordinate (H) at ($(B)+(120:0.4)$);
+				\coordinate (H') at ($(H)+(1,0)$);
+				\draw[mauchuong](H)--($(H)+(0,1.8)$);
+				\coordinate[label=right:$d$] (d) at ($(H)+(0,1.6)$);
+				\begin{scope}
+					\clip (B)--(O)--(D);
+					\draw[opacity=0.7,mauchuong] (O) circle(0.5cm)node[shift={(25:5mm)}]{$P$};
+				\end{scope}
+				\pic [draw=mauchuong,angle radius=2mm] {right angle = d--H--H'};
+				\foreach \p in {O,B,C,D}
+				\fill (\p) circle (0.8pt);
+		\end{tikzpicture}}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item Nếu một đường thẳng vuông góc với hai cạnh của một tam giác thì vuông góc với cạnh thứ ba.
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Tính chất}
+	\begin{kttt}\immini{
+			\begin{itemize}
+				\item Có duy nhất một mặt phẳng đi qua một điểm cho trước và vuông góc với một đường thẳng cho trước.
+		\end{itemize}}{
+			\begin{tikzpicture}[scale=.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\def\h{6.5} 
+				\path
+				(0,0)coordinate(D)
+				(7,0)coordinate(C)
+				(-3,-1.6)coordinate(E)
+				($(E)+(C)-(D)$)coordinate(F)	
+				($(E)+(3,4.5)$)coordinate(M)	
+				($(E)+(8.5,5)$)coordinate(N)
+				($(E)+(4,3)$)coordinate(I)	
+				($(E)+(8,2.5)$)coordinate(J)	
+				($(E)+(3.7,1)$)coordinate(A)	
+				($(E)+(6,1)$)coordinate(B)
+				($(E)+(1.5,2.5)$)coordinate(P)	
+				($(B)+(0,3.3)$)coordinate(Q)	
+				(intersection of P--A and E--F) coordinate (T)
+				($(A)!5/4!(T)$)coordinate(L)
+				(intersection of B--Q and E--F) coordinate (G)
+				($(B)!3/2!(G)$)coordinate(Z);
+				\draw[mauchuong](E)--(F)--(C)--(D)--cycle (Q)node [below right]{$d$}--(B) (G)--(Z);
+				\coordinate (M) at (intersection cs:first line={(Q)--(B)}, second line={(M)--(N)});
+				\coordinate(N) at (intersection cs:first line={(Q)--(B)}, second line={(I)--(J)});
+				\draw[dashed,mauchuong] (B)--(G);
+				\draw[-,mauchuong] ($(E)!12mm!(F)$) to[bend right=45] ($(E)!12mm!(D)$);
+				\draw[mauchuong](E) node[xshift=5.9mm,yshift=1.3mm]{$P$};
+				\fill (-0.5,-1) circle(1.5pt) node[below]{$O$};
+		\end{tikzpicture}}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Nếu ba đường thẳng đôi một phân biệt $a, b, c$ cùng đi qua một điểm $O$ và cùng vuông góc với một đường thẳng $\Delta$ thì ba đường thẳng đó cùng nằm trong mặt phẳng đi qua $O$ và vuông góc với $\Delta$. 	
+			\item Mặt phẳng đi qua trung điểm của đoạn thẳng $AB$ và vuông góc với đường thẳng $AB$ được gọi là mặt phẳng trung trực của đoạn thẳng $AB$. Mặt phẳng trung trực của đoạn thẳng $AB$ là tập hợp các điểm cách đều hai điểm $A$, $B$.
+		\end{itemize}
+		
+	\end{nx}
+	\begin{kttt}
+		\begin{itemize}
+			\item Có duy nhất một đường thẳng đi qua một điểm cho trước và vuông góc với một mặt phẳng cho trước.
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Liên hệ giữa quan hệ song song và quan hệ vuông góc của đường thẳng và mặt phẳng}
+	\begin{kttt}
+		\begin{itemize}
+			\item Nếu đường thẳng $a$ vuông góc với mặt phẳng $(P)$ thì các đường thẳng song song với $a$ cũng vuông góc với $(P)$.
+			\item Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau.
+			\item Nếu đường thẳng $\Delta$ vuông góc với mặt phẳng $(P)$ thì $\Delta$ cũng vuông góc với các mặt phẳng song song với $(P)$.
+			\item Hai mặt phẳng phân biệt cùng vuông góc với một đường thẳng thì song song với nhau.
+			\item Nếu đường thẳng $\Delta$ vuông góc với mặt phẳng $(P)$ thì $\Delta$ vuông góc với mọi đường thẳng song song với $(P)$.
+			\item Nếu đường thẳng $a$ và mặt phẳng $(P)$ cùng vuông góc với một đường thẳng $\Delta$ thì $a$ nằm trong $(P)$ hoặc song song với $(P)$.
+		\end{itemize}
+	\end{kttt}
+	
+	\subsubsection{Phép chiếu vuông góc}
+	\begin{kttt}
+		Phép chiếu song song lên mặt phẳng $(P)$ theo phương $\Delta$ vuông góc với $(P)$ được gọi là \emph{phép chiếu vuông góc} lên mặt phẳng $(P)$.
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Vì phép chiếu vuông góc lên một mặt phẳng là một trường hợp đặc biệt của phép chiếu song song nên nó có mọi tính chất của phép chiếu song song.
+			\item Phép chiếu vuông góc lên mặt phẳng $(P)$ còn được gọi đơn giản là phép chiếu lên mặt phẳng $(P)$. \emph{Hình chiếu vuông góc} $\mathscr{H}'$ của hình $\mathscr{H}$ trên mặt phẳng $(P)$ còn được gọi là \emph{hình chiếu} của $\mathscr{H}$ trên mặt phẳng $(P)$.
+		\end{itemize}
+	\end{nx}
+	\begin{kttt}
+		Cho đường thẳng $a$ và mặt phẳng $(P)$ không vuông góc với nhau. Khi đó, một đường thẳng $b$ nằm trong mặt phẳng $(P)$ vuông góc với đường thẳng $a$ khi và chỉ khi $b$ vuông góc với hình chiếu vuông góc $a'$ của $a$ trên $(P)$.
+	\end{kttt}
+	\subsubsection{Góc giữa đường thẳng và mặt phẳng}
+	\begin{kttt}
+		\begin{itemize}
+			\item Nếu đường thẳng $a$ vuông góc với mặt phẳng $(P)$ thì ta nói rằng góc giữa đường thẳng $a$ và mặt phẳng $(P)$ bằng $90^{\circ}$.
+			\item Nếu đường thẳng $a$ không vuông góc với mặt phẳng $(P)$ thì góc giữa $a$ và hình chiếu $a'$ của nó trên $(P)$ được gọi là góc giữa đường thẳng a và mặt phẳng $(P)$.
+		\end{itemize}
+	\end{kttt}
+	\begin{center}
+		\begin{tabular}{cc}
+			\begin{tikzpicture}[scale=.6,font=\footnotesize,line join=round,line cap=round,>=stealth]
+				\path 
+				(0,0)coordinate(A) 
+				(7,0)coordinate(B) 
+				(60:3.5)coordinate(C) 
+				($(B)+(C)-(A)$) coordinate(D)
+				(3.5,4.5) coordinate(M) 
+				(3.5,-1) coordinate(N) 
+				(3.5,1.5) coordinate(K) 
+				(intersection of M--N and A--B) coordinate(O)	 
+				;
+				\draw[mauchuong](C)--(A)--(B)--(D)--cycle 
+				pic[draw,angle radius=6mm]{angle=B--A--C}
+				;
+				\draw[black] (M)--(K) (O)--(N)
+				;	
+				\draw[dashed,black] (K)--(O);	
+				\path (A)+(30:4.5mm)node{$P$}
+				(M)+(-30:4mm)node{$a$}
+				;
+				\fill[black](K)circle(2pt);
+			\end{tikzpicture}
+			&	\begin{tikzpicture}[scale=.6,font=\footnotesize,line join=round,line cap=round,>=stealth]
+				\path 
+				(0,0)coordinate(A) 
+				(7,0)coordinate(B) 
+				(60:3.5)coordinate(C) 
+				($(B)+(C)-(A)$) coordinate(D)
+				(3.5,4.5) coordinate(M) 
+				(3.5,1.5) coordinate(N) 
+				(6.5,1.8) coordinate(K) 
+				($(K)!1.2!(M)$)coordinate(A1)
+				($(K)!1.4!(N)$)coordinate(A2)
+				($(M)!1.6!(K)$)coordinate(A3)
+				($(N)!1.3!(K)$)coordinate(A4)
+				(intersection of M--N and C--D) coordinate(O1)
+				(intersection of M--K and C--D) coordinate(O2)
+				(intersection of M--A3 and B--D) coordinate(O3)	 
+				;
+				\draw[mauchuong](C)--(A)--(B)--(D) (C)--(O1) (D)--(O2)
+				(A2)--(N) (M)--(N)--(K) (K)--(A4)
+				pic[draw,angle radius=6mm]{angle=B--A--C}
+				pic[draw,angle radius=4mm,double]{angle=M--K--N}
+				pic[draw,angle radius=2mm]{right angle=M--N--K}
+				;	
+				\draw[black] (A1)--(K) (O3)--(A3);
+				\draw[dashed,mauchuong] (O1)--(O2); 
+				\draw[dashed,black](K)--(O3);
+				\path (A)+(30:4.5mm)node{$P$}
+				(A1)+(0:4.5mm)node{$a$}
+				(A2)+(40:4.5mm)node{$a'$}
+				(M)+(10:4mm)node{$A$}
+				(N)+(-90:4mm)node{$H$}
+				(K)+(50:4mm)node{$O$}
+				;
+				\foreach \x in {M,N,K}\fill[black] (\x) circle (1.5pt);
+			\end{tikzpicture}
+		\end{tabular}\\
+		\begin{tabular}{cc}
+			\begin{tikzpicture}[scale=.6,font=\footnotesize,line join=round,line cap=round,>=stealth]
+				\path 
+				(0,0)coordinate(A) 
+				(7,0)coordinate(B) 
+				(60:3.5)coordinate(C) 
+				($(B)+(C)-(A)$) coordinate(D)
+				(3.5,4.5) coordinate(M) 
+				(3.5,1.5) coordinate(N) 
+				(6.5,1.8) coordinate(K)
+				($(M)+(K)-(N)$) coordinate(H)
+				($(H)!1.3!(M)$)coordinate(A1)
+				($(M)!1.3!(H)$)coordinate(A2)
+				($(K)!1.3!(N)$)coordinate(A3)
+				($(N)!1.3!(K)$)coordinate(A4)
+				(intersection of M--N and C--D) coordinate(O1)
+				(intersection of H--K and C--D) coordinate(O2)	 
+				;
+				\draw[mauchuong](C)--(A)--(B)--(D) (C)--(O1) (D)--(O2)
+				(A3)--(A4) (M)--(N) (K)--(H)
+				pic[draw,angle radius=6mm]{angle=B--A--C}
+				pic[draw,angle radius=2mm]{right angle=M--N--K}
+				pic[draw,angle radius=2mm]{right angle=H--K--A4}
+				;
+				\draw[black] (A1)--(A2);
+				\draw[dashed,mauchuong] (O1)--(O2);	
+				\path (A)+(30:4.5mm)node{$P$}
+				(M)+(70:4mm)node{$A$}
+				(N)+(-90:4mm)node{$H$}
+				(K)+(-90:4mm)node{$K$}
+				(H)+(50:4mm)node{$B$}
+				(M)--(A1)node[midway,above]{$a$}
+				(N)--(A3)node[midway,above]{$a'$}
+				;
+				\foreach \x in {M,N,K,H}\fill[black] (\x) circle (1.5pt);
+			\end{tikzpicture}
+			&\begin{tikzpicture}[scale=.6,font=\footnotesize,line join=round,line cap=round,>=stealth]
+				\path 
+				(0,0)coordinate(A) 
+				(7,0)coordinate(B) 
+				(60:3.5)coordinate(C) 
+				($(B)+(C)-(A)$) coordinate(D)
+				(2,1.5) coordinate(M) 
+				(6.5,1.8) coordinate(N)
+				;
+				\draw[mauchuong](C)--(A)--(B)--(D)--cycle 
+				pic[draw,angle radius=6mm]{angle=B--A--C}
+				;
+				\draw[black] (M)--(N)	;
+				\path (A)+(30:4.5mm)node{$P$}
+				(M)+(-70:4mm)node{$a'$}
+				(N)+(90:4mm)node{$a$}
+				;
+			\end{tikzpicture}
+		\end{tabular}
+	\end{center}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu $\alpha$ là góc giữa đường thẳng $a$ và mặt phẳng $(P)$ thì $0 \leq \alpha \leq 90^{\circ}$.
+		\end{itemize}
+	\end{luuy}
+	\begin{nx}
+		\immini{
+			\begin{itemize}
+				\item 	Cho điểm $A$ có hình chiếu $H$ trên mặt phẳng $(P)$. Lấy điểm $O$ thuộc mặt phẳng $(P)$, $O$ không trùng $H$. Khi đó góc giữa đường thẳng $A O$ và mặt phẳng $(P)$ bằng góc $\widehat{AOH}$
+			\end{itemize}
+		}{
+			\vspace*{-3mm}
+			\begin{tikzpicture}[scale=.5,font=\footnotesize,line join=round,line cap=round,>=stealth]
+				\path 
+				(0,0)coordinate(A) 
+				(7,0)coordinate(B) 
+				(60:3.5)coordinate(C) 
+				($(B)+(C)-(A)$) coordinate(D)
+				(3.5,4.5) coordinate(M) 
+				(3.5,1.5) coordinate(N) 
+				(6.5,1.8) coordinate(K) 
+				($(K)!1.2!(M)$)coordinate(A1)
+				($(K)!1.4!(N)$)coordinate(A2)
+				($(M)!1.6!(K)$)coordinate(A3)
+				($(N)!1.3!(K)$)coordinate(A4)
+				(intersection of M--N and C--D) coordinate(O1)
+				(intersection of M--K and C--D) coordinate(O2)
+				(intersection of M--A3 and B--D) coordinate(O3)	 
+				;
+				\draw[mauchuong](C)--(A)--(B)--(D) (C)--(O1) (D)--(O2)
+				(M)--(N)--(K) 
+				pic[draw,angle radius=6mm]{angle=B--A--C}
+				pic[draw,angle radius=4mm,double]{angle=M--K--N}
+				pic[draw,angle radius=2mm]{right angle=M--N--K}
+				;	
+				\draw[mauchuong](M)--(K) ;
+				\draw[dashed,mauchuong] (O1)--(O2); 
+				%	\draw[dashed,black](K)--(O3);
+				\path (A)+(30:4.5mm)node[xshift=1mm,yshift=1mm]{$P$}
+				%	(A1)+(0:4.5mm)node{$a$}
+				%	(A2)+(40:4.5mm)node{$a'$}
+				(M)+(10:4mm)node[above]{$A$}
+				(N)+(-90:4mm)node{$H$}
+				(K)+(50:4mm)node{$O$}
+				;
+				\foreach \x in {M,N,K}\fill[black] (\x) circle (1.5pt);
+			\end{tikzpicture}
+		}
+	\end{nx}
+	
+	\subsubsection{Góc giữa hai mặt phẳng, hai mặt phẳng vuông góc}
+	\begin{itemize}
+		\item Cho hai mặt phẳng $(P)$ và $(Q)$. Lấy các đường thẳng $a, b$ tương ứng vuông góc với $(P),(Q)$. Khi đó, góc giữa $a$ và $b$ không phụ thuộc vào vị trí của $a$, $b$ và được gọi là góc giữa hai mặt phẳng $(P)$ và $(Q)$.
+		\item Hai mặt phẳng $(P)$ và $(Q)$ được gọi là vuông góc với nhau nếu góc giữa chúng bằng $90^{\circ}$.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.9]
+			\path 
+			(0,0)coordinate[label=center:$ $](A) 
+			(1.5,1)coordinate[label=center:$ $](B) 
+			(1,-3)coordinate[label=center:$ $](D) 
+			(2.5,-2)coordinate[label=center:$ $](C)
+			(0,-1)coordinate[label=center:$ $](E)
+			(2.5,0)coordinate[label=center:$ $](F)
+			(.9,-1.65)coordinate[label=center:$ $](M)
+			(0,-2)coordinate[label=center:$ $](N);
+			\coordinate[label=left:$ $] (I) at ($(E)!.4!(F)$);
+			\coordinate[label=left:$ $] (H) at ($(E)!.12!(F)$);
+			\coordinate[label=left:$ $] (L) at ($(M)!.38!(N)$);
+			\draw[mauchuong]($(M)+0*(E)-0*(F)$)--($(M)+.8*(F)-.8*(E)$); %Đường thẳng qua A song song với BC
+			\draw[mauchuong](2.2,0) node[below]{$a$};
+			\draw[mauchuong](2.8,-.6) node[below]{$a'$};
+			\draw[mauchuong](1.1,-2.8) node[above]{$P$};
+			\draw[mauchuong](A)--(B)--(C)--(D)--(A) (E)--(H) (I)--(F) (L)--(N);
+			\draw[dashed,mauchuong] (I)--(H) (M)--(L);
+			\draw[mauchuong]pic[angle radius=8mm,draw=black,opacity=1,angle eccentricity=1.5] {angle = C--D--A};
+			\foreach \diem in {I,H,M} \fill (\diem)circle(1pt);
+		\end{tikzpicture}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\path 
+			(0,0)coordinate[label=center:$ $](A) 
+			(1,1.5)coordinate[label=center:$ $](B) 
+			(3,0)coordinate[label=center:$ $](D) 
+			(4,1.5)coordinate[label=center:$ $](C)
+			(1.5,-.5)coordinate[label=center:$ $](E)
+			(1.5,2)coordinate[label=center:$ $](F)
+			(2.5,-.5)coordinate[label=center:$ $](M)
+			(2.5,2)coordinate[label=center:$ $](N)
+			(2.5,1)coordinate[label=center:$ $](J)
+			(2.5,0)coordinate[label=center:$ $](Q);
+			\coordinate[label=left:$ $] (I) at ($(E)!.3!(F)$);
+			\coordinate[label=left:$ $] (H) at ($(E)!.2!(F)$);
+			\draw[mauchuong](1.5,1.7) node[right]{$b$};
+			\draw[mauchuong](2.5,1.7) node[right]{$b'$};
+			\draw[mauchuong](A)--(B)--(C)--(D)--(A) (E)--(H) (I)--(F) (N)--(J) (Q)--(M);
+			\draw[dashed,mauchuong] (I)--(H) (J)--(Q);
+			\draw[mauchuong]pic[angle radius=8mm,draw=black,opacity=1,angle eccentricity=1.5] {angle = D--A--B};
+			\draw[mauchuong](0.5,0) node[above]{$Q$};
+			\foreach \diem in {J,H,Q,I} \fill (\diem)circle(1pt);
+		\end{tikzpicture}
+		
+	\end{center}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu $\varphi$ là góc giữa hai mặt phẳng $(P)$ và $(Q)$ thì $0^{\circ} \leq \varphi \leq 90^{\circ}$.
+		\end{itemize}
+	\end{luuy}
+	\begin{nx}
+		\immini
+		{
+			\begin{itemize}
+				\item Cho hai mặt phẳng $(P)$ và $(Q)$ cắt nhau theo giao tuyến $\Delta$. Lấy hai đường thẳng $m$, $n$ tương ứng thuộc $(P)$, $(Q)$ cùng vuông góc với $\Delta$ tại một điểm $O$ (nói cách khác, lấy một mặt phẳng vuông góc với $\Delta$, cắt $(P)$, $(Q)$ tương ứng theo các giao tuyến $m$, $n$). Khi đó góc giữa $(P)$ và $(Q)$ bằng góc giữa $m$ và $n$. Đặc biệt, $(P)$ vuông góc với $(Q)$ khi và chỉ khi $m$ vuông góc với $n$.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.75]
+				\path 
+				(0,0) coordinate (p3)
+				(6,0) coordinate (p4)
+				(1,2) coordinate (p2)
+				($(p2)+(p4)-(p3)$) coordinate (p1)
+				(4,4.5) coordinate (q1)
+				($(p3)!.9!(p4)$) coordinate (q2)
+				($(q1)+(-150:3)$) coordinate (q4)
+				($(q2)+(q4)-(q1)$) coordinate (q3)
+				(intersection of p3--p4 and q3--q4) coordinate (m1)
+				(intersection of p1--p2 and q1--q2) coordinate (m2)
+				(intersection of p1--p2 and q3--q4) coordinate (m3)
+				($(m2)!.4!(m1)$) coordinate (O)
+				($(q2)!.4!(q3)$) coordinate (n1)
+				($(n1)!2!(O)$) coordinate (n2)
+				($(m2)!1.2!(m1)$) coordinate (n3)
+				($(O)+(0:2.5)$) coordinate (m)
+				($(m)!1.9!(O)$) coordinate (m5)
+				(intersection of q3--q4 and m--O) coordinate (m4)
+				;
+				\draw[mauchuong]
+				(p3)--(m1) (m3)--(p2)--(p3) (q2)--(p4)--(p1)--(m2)
+				(m2)--(q1)--(q4)--(q3)--(q2)
+				(m2)--(m1)--(n3) (m4)--(m5) (O)--(m) (n1)--(n2)
+				;
+				\draw[dashed,mauchuong]
+				(m1)--(q2)--(m2)--(m3)
+				(O)--(m4)
+				;
+				\draw[fill=black] (O) circle (1pt) node[below right] {$O$}
+				(n3) node[below] {$\Delta$} 
+				(m) node[below left] {$m$}
+				(n2) node[below left] {$n$}
+				;
+				\begin{scope}
+					\clip (p2)--(p1)--(p4);
+					\draw[mauchuong](p1) circle (.7cm);
+					\draw[mauchuong]($(p1)+(-145:.45)$) node{$P$};
+				\end{scope}
+				\begin{scope}
+					\clip (q2)--(q1)--(q4);
+					\draw[mauchuong](q1) circle (.8cm);
+					\draw[mauchuong]($(q1)+(-110:.45)$) node{$Q$};
+				\end{scope}
+			\end{tikzpicture}
+		}
+	\end{nx}
+	\subsubsection{Điều kiện hai mặt phẳng vuông góc}
+	\begin{kttt}
+		\immini
+		{
+			\begin{itemize}
+				\item Hai mặt phẳng vuông góc với nhau nếu mặt phẳng này chứa một đường thẳng vuông góc với mặt phẳng kia.
+				\item Kí hiệu $
+				\heva{b \subset (P)\\ b \perp (P)} \Rightarrow (P) \perp (Q).
+				$
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.65]
+				\path 
+				(0,0) coordinate (p1)
+				(3,2) coordinate (p2)
+				(-6,0) coordinate (p4)
+				($(p2)+(p4)-(p1)$) coordinate (p3)
+				($(p2)+(90:2)$) coordinate (q1)
+				($(q1)+(p3)-(p2)$) coordinate (q2)
+				($(p1)!.6!(p4)$) coordinate (m)
+				($(p2)!.6!(p3)$) coordinate (n)
+				($(m)!.25!(n)$) coordinate (b)
+				($(m)!.8!(n)$) coordinate (b1)
+				;
+				\draw[mauchuong]
+				(p1)--(p2)--(p3)--(p4)--(p1) (p2)--(q1)--(q2)--(p3)
+				(b)--(b1)
+				;
+				\draw[mauchuong](b) node[above] {$b$};
+				\begin{scope}
+					\clip (p2)--(p1)--(p4);
+					\draw[mauchuong](p1) circle (.6cm);
+					\draw[mauchuong]($(p1)+(125:.35)$) node{$P$};
+				\end{scope}
+				\begin{scope}
+					\clip (p2)--(q1)--(q2);
+					\draw[mauchuong](q1) circle (.7cm);
+					\draw[mauchuong]($(q1)+(-130:.45)$) node{$Q$};
+				\end{scope}
+			\end{tikzpicture}
+		}	
+	\end{kttt}
+	\subsubsection{Tính chất hai mặt phẳng vuông góc}
+	\begin{kttt}
+		\immini
+		{
+			\begin{itemize}
+				\item Với hai mặt phẳng vuông góc với nhau, bất kì đường thẳng nào nằm trong mặt phẳng này mà vuông góc với giao tuyến cũng vuông góc với mặt phẳng kia.
+				\item Kí hiệu
+				$
+				\heva{&(P) \perp (Q)\\
+					&(P) \cap (Q) = c\\
+					&a \subset (P), a\perp c
+				} \Rightarrow a \perp (Q).
+				$
+			\end{itemize}
+			
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.8]
+				\path 
+				(0,0) coordinate (p1)
+				(3,2) coordinate (p2)
+				(-6,0) coordinate (p4)
+				($(p2)+(p4)-(p1)$) coordinate (p3)
+				($(p2)+(90:2)$) coordinate (q1)
+				($(q1)+(p3)-(p2)$) coordinate (q2)
+				($(p1)!.6!(p4)$) coordinate (m)
+				($(p2)!.6!(p3)$) coordinate (n)
+				($(m)!.25!(n)$) coordinate (b)
+				($(m)!.8!(n)$) coordinate (b1)
+				;
+				\draw[mauchuong]
+				(p1)--(p2)--(p3)--(p4)--(p1) (p2)--(q1)--(q2)--(p3)
+				(b)--(b1)--(n) node[below] {$O$}--++(90:1.52) node[right]{$a$}
+				;
+				\draw[mauchuong](b) node[above] {$b$};
+				\begin{scope}
+					\clip (p2)--(p1)--(p4);
+					\draw[mauchuong](p1) circle (.6cm);
+					\draw[mauchuong]($(p1)+(125:.35)$) node{$Q$};
+				\end{scope}
+				\begin{scope}
+					\clip (p2)--(q1)--(q2);
+					\draw[mauchuong](q1) circle (.7cm);
+					\draw[mauchuong]($(q1)+(-130:.45)$) node{$P$};
+				\end{scope}
+			\end{tikzpicture}
+		}	
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Cho hai mặt phẳng $(P)$ và $(Q)$ vuông góc với nhau. Mỗi đường thẳng qua điểm $O$ thuộc $(P)$ và vuông góc với mặt phẳng $(Q)$ thì đường thẳng đó thuộc mặt phẳng $(P)$.
+		\end{itemize}
+	\end{nx}
+	\begin{kttt}
+		\immini
+		{
+			\begin{itemize}
+				\item Nếu hai mặt phẳng cắt nhau và cùng vuông góc với một mặt phẳng thứ ba thì giao tuyến của chúng vuông góc với mặt phẳng thứ ba đó.
+				\item Kí hiệu
+				\[
+				\heva{&(P) \cap (Q)=a, \, (P)\perp (Q)\\
+					&(P) \perp (R), \, (Q) \perp (R)} \Rightarrow a \perp (R).
+				\]
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.8]
+				\path 
+				(0,0) coordinate (r1)
+				(2,2) coordinate (r4)
+				(6,0) coordinate (r2)
+				($(r2)+(r4)-(r1)$) coordinate (r3)
+				(4,1.3) coordinate (a2)
+				(0,3) coordinate (n)
+				($(a2)+(n)$) coordinate (a1)
+				($(a2)+(-15:2)$) coordinate (q2)
+				($(q2)+(n)$) coordinate (q1)
+				($(a2)+(-160:1.3)$) coordinate (p2)
+				($(p2)+(n)$) coordinate (p1)
+				(intersection of p1--p2 and r3--r4) coordinate (x1)
+				(intersection of q1--q2 and r3--r4) coordinate (x2)
+				($(a1)!.4!(a2)$) coordinate (O)
+				($(O)+(-60:3.2)$) coordinate (a4)
+				($(O)!-0.2!(a4)$) coordinate (a3)
+				;
+				\draw[mauchuong]
+				(x1)--(r4)--(r1)--(r2)--(r3)--(x2)
+				(a1)--(a2)--(p2)--(p1)--(a1)--(q1)--(q2)--(a2)
+				(O)--(a4)
+				;
+				\draw[dashed,mauchuong] (x1)--(x2) (O)--(a3);
+				\begin{scope}
+					\clip (r2)--(r1)--(r4);
+					\draw[mauchuong](r1) circle (.8cm);
+					\draw[mauchuong]($(r1)+(25:.55)$) node{$R$};
+				\end{scope}
+				\begin{scope}
+					\clip (p2)--(p1)--(a1);
+					\draw[mauchuong](p1) circle (.7cm);
+					\draw[mauchuong]($(p1)+(-30:.45)$) node{$P$};
+				\end{scope}
+				\begin{scope}
+					\clip (q2)--(q1)--(a1);
+					\draw[mauchuong](q1) circle (.6cm);
+					\draw[mauchuong]($(q1)+(-125:.35)$) node{$Q$};
+				\end{scope}
+				\draw[fill=black] (O) circle (1pt) node[left] {$O$};
+				\draw[mauchuong](a1) node[shift=(-60:5mm)] {$a$}
+				(a4) node[right] {$a'$};
+			\end{tikzpicture}
+		}	
+	\end{kttt}
+	\subsubsection{Góc nhị diện}
+	\begin{kttt}
+		\immini
+		{
+			\begin{itemize}
+				\item Hình gồm hai nửa mặt phẳng $(P)$, $(Q)$ có chung bờ $a$ được gọi là một \emph{góc nhị diện}, kí hiệu là $[P, a, Q]$. 
+				\item Đường thẳng $a$ và các nửa mặt phẳng $(P)$, $(Q)$ tương ứng được gọi là các mặt phẳng của góc nhị diện đó.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.7]
+				\path 
+				(0,0) coordinate (a1)
+				($(a1)+(60:2)$) coordinate (a2)
+				($(a1)+(0:4)$) coordinate (q1)
+				($(a1)+(150:3)$) coordinate (p1)
+				($(p1)+(a2)-(a1)$) coordinate (p2)
+				($(q1)+(a2)-(a1)$) coordinate (q2)
+				($(a1)!.1!(a2)$) coordinate (a)
+				;
+				\draw[mauchuong]
+				(a1)--(a2)--(p2)--(p1)--(a1)--(q1)--(q2)--(a2)
+				;
+				\draw[mauchuong](a) node[above left] {$a$};
+				\begin{scope}
+					\clip (p2)--(p1)--(a1);
+					\draw[mauchuong](p1) circle (.6cm);
+					\draw[mauchuong]($(p1)+(10:.35)$) node{$P$};
+				\end{scope}
+				\begin{scope}
+					\clip (q2)--(q1)--(a1);
+					\draw[mauchuong](q1) circle (.6cm);
+					\draw[mauchuong]($(q1)+(130:.3)$) node{$Q$};
+				\end{scope}
+			\end{tikzpicture}
+		}
+	\end{kttt}
+	\begin{kttt}
+		\immini
+		{
+			\begin{itemize}
+				\item Từ một điểm $O$ bất kì thuộc cạnh $a$ của góc nhị diện $[P, a, Q]$, vẽ các tia $Ox$, $Oy$ tương ứng thuộc $(P)$, $(Q)$ và vuông góc với $a$. Góc $xOy$ được gọi là một \emph{góc phẳng của góc nhị diện} $[P, a, Q]$ (gọi tắt là \emph{góc phẳng nhị diện}). 
+				\item Số đo của góc $xOy$ không phụ thuộc vào vị trí của $O$ trên $a$, được gọi là số đo của góc nhị diện $[P,a,Q]$.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.8]
+				\path 
+				(0,0) coordinate (a1)
+				($(a1)+(60:2)$) coordinate (a2)
+				($(a1)+(0:4)$) coordinate (q1)
+				($(a1)+(150:3)$) coordinate (p1)
+				($(p1)+(a2)-(a1)$) coordinate (p2)
+				($(q1)+(a2)-(a1)$) coordinate (q2)
+				($(a1)!.1!(a2)$) coordinate (a)
+				($(a1)!.6!(a2)$) coordinate (O)
+				($(p1)!.6!(p2)$) coordinate (x1)
+				($(O)!.8!(x1)$) coordinate (x)
+				($(q1)!.6!(q2)$) coordinate (y1)
+				($(O)!.8!(y1)$) coordinate (y)
+				;
+				\draw[mauchuong]
+				(a1)--(a2)--(p2)--(p1)--(a1)--(q1)--(q2)--(a2)
+				(x)--(O)--(y)
+				;
+				\draw[mauchuong](a) node[above left] {$a$}
+				(x) node[above] {$x$} (y) node[above] {$y$};
+				\draw[fill=black] (O) circle (1pt) node[shift=(-60:3mm)] {$O$} ;
+				\begin{scope}
+					\clip (p2)--(p1)--(a1);
+					\draw[mauchuong](p1) circle (.6cm);
+					\draw[mauchuong]($(p1)+(10:.35)$) node{$P$};
+				\end{scope}
+				\begin{scope}
+					\clip (q2)--(q1)--(a1);
+					\draw[mauchuong](q1) circle (.6cm);
+					\draw[mauchuong]($(q1)+(130:.3)$) node{$Q$};
+				\end{scope}
+				\tkzMarkRightAngle(x,O,a1)
+				\tkzMarkRightAngle(y,O,a2)
+			\end{tikzpicture}
+		}	
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Số đo của góc nhị diện có thể nhận từ $0^\circ$ đến $180^\circ$. 
+			\item Góc nhị diện được gọi là vuông, nhọn, tù nếu nó có số đo tương ứng bằng, nhỏ hơn, lớn hơn $90^\circ$.
+			\item Đối với hai điểm $M$, $N$ không thuộc đường thẳng $a$, ta kí hiệu $[M,a,N]$ là góc nhị diện có cạnh $a$ và các mặt phẳng tương ứng chứa $M$, $N$.
+			\item Hai mặt phẳng cắt nhau tạo thành bốn góc nhị diện. 
+			\item Nếu một trong bốn góc nhị diện đó là góc nhị diện vuông thì các góc nhị diện còn lại cũng là góc nhị diện vuông.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Một số hình lăng trụ đặc biệt}
+	\immini
+	{
+		\begin{kttt}
+			\begin{itemize}
+				\item \emph{Hình lăng trụ đứng} là hình lăng trụ có các cạnh bên vuông góc với mặt đáy.
+				\item Hình lăng trụ đứng có các mặt bên là các hình chữ nhật và vuông góc với mặt đáy.
+			\end{itemize}
+		\end{kttt}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,xscale=.8,yscale=0.55]
+			\path 
+			(0,0) coordinate (p1)
+			($(p1)+(-30:2)$) coordinate (p2)
+			($(p2)+(30:1.5)$) coordinate (p3)
+			($(p3)+(120:1)$) coordinate (p4)
+			($(p4)+(180:2)$) coordinate (p5)
+			(0,4) coordinate (n)
+			($(p1)+(n)$) coordinate (q1)
+			($(p2)+(n)$) coordinate (q2)
+			($(p3)+(n)$) coordinate (q3)
+			($(p4)+(n)$) coordinate (q4)
+			($(p5)+(n)$) coordinate (q5)
+			;
+			\draw[mauchuong]
+			(p1)--(p2)--(p3) (q1)--(q2)--(q3)--(q4)--(q5)--(q1)
+			(p1)--(q1) (p2)--(q2) (p3)--(q3)
+			;
+			\draw[dashed,mauchuong]
+			(p1)--(p5)--(p4)--(p3)
+			(p5)--(q5) (p4)--(q4)
+			;
+		\end{tikzpicture}
+	}
+	\immini
+	{
+		\begin{kttt}
+			\begin{itemize}
+				\item \emph{Hình lăng trụ đều} là hình lăng trụ đứng có đáy là đa giác đều.
+				\item Hình lăng trụ đều có các mặt bên là các hình chữ nhật có cùng kích thước.
+			\end{itemize}
+		\end{kttt}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,xscale=.7,yscale=0.55]
+			\path 
+			(0,0) coordinate (p1)
+			($(p1)+(-30:2)$) coordinate (p2)
+			($(p2)+(0:1.5)$) coordinate (p3)
+			(2,0) coordinate (O)
+			($(p1)!2!(O)$) coordinate (p4)
+			($(p2)!2!(O)$) coordinate (p5)
+			($(p3)!2!(O)$) coordinate (p6)
+			(0,4) coordinate (n)
+			($(p1)+(n)$) coordinate (q1)
+			($(p2)+(n)$) coordinate (q2)
+			($(p3)+(n)$) coordinate (q3)
+			($(p4)+(n)$) coordinate (q4)
+			($(p5)+(n)$) coordinate (q5)
+			($(p6)+(n)$) coordinate (q6)
+			;
+			\draw[mauchuong]
+			(p1)--(p2)--(p3)--(p4) (q1)--(q2)--(q3)--(q4)--(q5)--(q6)--(q1)
+			(p1)--(q1) (p2)--(q2) (p3)--(q3) (p4)--(q4)
+			;
+			\draw[dashed,mauchuong]
+			(p1)--(p6)--(p5)--(p4)
+			(p5)--(q5) (p6)--(q6)
+			;
+		\end{tikzpicture}
+	}
+	\immini
+	{
+		\begin{kttt}
+			\begin{itemize}
+				\item \emph{Hình hộp đứng} là hình lăng trụ đứng có đáy là hình bình hành.
+				\item Hình hộp đứng có các mặt bên là các hình chữ nhật.
+			\end{itemize}
+		\end{kttt}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.6]
+			\path 
+			(0,0) coordinate (p1)
+			(-1.5,-1.5) coordinate (p2)
+			(3,0) coordinate (p4)
+			($(p2)+(p4)-(p1)$) coordinate (p3)
+			(0,4) coordinate (n)
+			($(p1)+(n)$) coordinate (q1)
+			($(p2)+(n)$) coordinate (q2)
+			($(p3)+(n)$) coordinate (q3)
+			($(p4)+(n)$) coordinate (q4)
+			;
+			\draw[mauchuong]
+			(p2)--(p3)--(p4) (q1)--(q2)--(q3)--(q4)--(q1)
+			(p4)--(q4) (p2)--(q2) (p3)--(q3)
+			;
+			\draw[dashed,mauchuong]
+			(p2)--(p1)--(p4)
+			(p1)--(q1)
+			;
+		\end{tikzpicture}
+	}
+	\immini
+	{
+		\begin{kttt}
+			\begin{itemize}
+				\item \emph{Hình hộp chữ nhật} là hình hộp đứng có đáy là hình chữ nhật.
+				\item Hình hộp chữ nhật có các mặt bên là hình chữ nhật. Các đường chéo của hình hộp chữ nhật có độ dài bằng nhau và chúng cắt nhau tại trung điểm của mỗi đường.
+			\end{itemize}
+		\end{kttt}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.55]
+			\path 
+			(0,0) coordinate (p1)
+			(-2,-1.5) coordinate (p2)
+			(4,0) coordinate (p4)
+			($(p2)+(p4)-(p1)$) coordinate (p3)
+			(0,3) coordinate (n)
+			($(p1)+(n)$) coordinate (q1)
+			($(p2)+(n)$) coordinate (q2)
+			($(p3)+(n)$) coordinate (q3)
+			($(p4)+(n)$) coordinate (q4)
+			;
+			\draw[mauchuong]
+			(p2)--(p3)--(p4) (q1)--(q2)--(q3)--(q4)--(q1)
+			(p4)--(q4) (p2)--(q2) (p3)--(q3)
+			;
+			\draw[dashed,mauchuong]
+			(p2)--(p1)--(p4)
+			(p1)--(q1)
+			;
+		\end{tikzpicture}
+	}
+	\immini
+	{
+		\begin{kttt}
+			\begin{itemize}
+				\item \emph{Hình lập phương} là hình hộp chữ nhật có tất cả các cạnh bằng nhau.
+				\item Hình lập phương có các mặt là các hình vuông.
+			\end{itemize}
+		\end{kttt}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.5]
+			\path 
+			(0,0) coordinate (p1)
+			(-2,-1.5) coordinate (p2)
+			(4,0) coordinate (p4)
+			($(p2)+(p4)-(p1)$) coordinate (p3)
+			(0,4) coordinate (n)
+			($(p1)+(n)$) coordinate (q1)
+			($(p2)+(n)$) coordinate (q2)
+			($(p3)+(n)$) coordinate (q3)
+			($(p4)+(n)$) coordinate (q4)
+			;
+			\draw[mauchuong]
+			(p2)--(p3)--(p4) (q1)--(q2)--(q3)--(q4)--(q1)
+			(p4)--(q4) (p2)--(q2) (p3)--(q3)
+			;
+			\draw[dashed,mauchuong]
+			(p2)--(p1)--(p4)
+			(p1)--(q1)
+			;
+		\end{tikzpicture}
+	}
+	\subsubsection{Hình chóp đều và hình chóp cụt đều}
+	\immini
+	{
+		\begin{kttt}
+			\begin{itemize}
+				\item \emph{Hình chóp đều} là hình chóp có đáy là đa giác đều và các cạnh bên bằng nhau.
+				\item Một hình chóp là đều khi và chỉ khi đáy của nó là một hình đa giác đều và hình chiếu của đỉnh trên mặt phẳng đáy là tâm của mặt đáy.
+			\end{itemize}
+		\end{kttt}
+		
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.9]
+			\path 
+			(0,0) coordinate (A)
+			($(A)+(-45:1.7)$) coordinate (B)
+			($(B)+(0:1.75)$) coordinate (C)
+			(2,0) coordinate (O)
+			($(A)!2!(O)$) coordinate (D)
+			($(B)!2!(O)$) coordinate (E)
+			($(C)!2!(O)$) coordinate (F)
+			(0,4) coordinate (n)
+			($(O)+(n)$) coordinate (S)
+			;
+			\draw[mauchuong]
+			(S)--(A)--(B)--(C)--(D)--(S)--(B) (S)--(C)
+			;
+			\draw[dashed,mauchuong]
+			(A)--(F)--(E)--(D)--(A) 
+			(B)--(E)--(S)--(F)--(C)
+			(S)--(O)
+			;
+			\foreach \p/\g in {S/90, A/180, B/-90, C/-90, D/0, E/45, F/135}
+			\draw[fill=black] (\p) circle (1pt) node[shift=(\g:2.5mm)] {$\p$};
+		\end{tikzpicture}
+	}
+	\begin{luuy}
+		\begin{itemize}
+			\item Tương tự như đối với hình chóp, khi đáy của hình chóp đều là tam giác đều, hình vuông, ngũ giác đều, $\ldots$ đôi khi ta cũng gọi rõ chúng tương ứng là chóp tam giác đều, tứ giác đều, ngũ giác đều, $\ldots$
+		\end{itemize}
+	\end{luuy}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tkzInit[xmin=-1,xmax=5,ymin=-1.5, ymax=5.5] \tkzClip[space=.1]
+			\tkzDefPoints{0/0/A1,2/0/H,1/-1/A2,0/5/x}
+			\coordinate (A4) at ($(A1)!2!(H)$);
+			\coordinate (A3) at ($(H)-(A1)+(A2)$);
+			\coordinate (A5) at ($(A2)!2!(H)$);
+			\coordinate (A6) at ($(A3)!2!(H)$);
+			\coordinate (S) at ($(H)+(x)$);
+			\coordinate (B1) at ($(S)!0.5!(A1)$);
+			\coordinate (B2) at ($(S)!0.5!(A2)$);
+			\coordinate (B3) at ($(S)!0.5!(A3)$);
+			\coordinate (B4) at ($(S)!0.5!(A4)$);
+			\coordinate (B5) at ($(S)!0.5!(A5)$);
+			\coordinate (B6) at ($(S)!0.5!(A6)$);	
+			\coordinate (K) at ($(S)!0.5!(H)$);
+			\tkzDrawSegments[mauchuong](A1,A2 A2,A3 A3,A4 B1,B2 B2,B3 B3,B4 S,A1 S,A2 S,A3 S,A4)
+			\tkzDrawSegments[dashed,mauchuong](A1,A4 A4,A5 A5,A6 A6,A1 A3,A6 A2,A5 B4,B5 B5,B6 B6,B1 S,A5 S,A6 S,H B1,B4 B2,B5 B3,B6)
+			\node[left] at (A1) {$A_1$};
+			\node[right] at (A4) {$A_4$};
+			\node[below left] at (A2) {$A_2$};
+			\node[below right] at (A3) {$A_3$};
+			\node[left] at (B1) {$B_1$};
+			\node[right] at (B4) {$B_4$};
+			\node[below left=0 and -0.2] at (B3) {$B_3$};
+			\node[below right=0 and -0.2] at (B2) {$B_2$};
+			\node[above] at (S) {$S$};
+			\node[above] at (K) {$K$};
+			\node[below] at (H) {$H$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\tkzInit[xmin=-1,xmax=5,ymin=-1.5, ymax=5.5] \tkzClip[space=.1]
+			\tkzDefPoints{0/0/A1,2/0/H,1/-1/A2,0/5/x}
+			\coordinate (A4) at ($(A1)!2!(H)$);
+			\coordinate (A3) at ($(H)-(A1)+(A2)$);
+			\coordinate (A5) at ($(A2)!2!(H)$);
+			\coordinate (A6) at ($(A3)!2!(H)$);
+			\coordinate (S) at ($(H)+(x)$);
+			\coordinate (B1) at ($(S)!0.5!(A1)$);
+			\coordinate (B2) at ($(S)!0.5!(A2)$);
+			\coordinate (B3) at ($(S)!0.5!(A3)$);
+			\coordinate (B4) at ($(S)!0.5!(A4)$);
+			\coordinate (B5) at ($(S)!0.5!(A5)$);
+			\coordinate (B6) at ($(S)!0.5!(A6)$);	
+			\coordinate (K) at ($(S)!0.5!(H)$);
+			\tkzDrawSegments[mauchuong](A1,A2 A2,A3 A3,A4 B1,B2 B2,B3 B3,B4 B1,A1 B2,A2 B3,A3 B4,A4 B1,B4 B2,B5 B3,B6 B4,B5 B5,B6 B6,B1)
+			\tkzDrawSegments[dashed,mauchuong](A1,A4 A4,A5 A5,A6 A6,A1 A3,A6 A2,A5 B5,A5 B6,A6 K,H)
+			\node[left] at (A1) {$A_1$};
+			\node[right] at (A4) {$A_4$};
+			\node[below left] at (A2) {$A_2$};
+			\node[below right] at (A3) {$A_3$};
+			\node[left] at (B1) {$B_1$};
+			\node[right] at (B4) {$B_4$};
+			\node[below left=0 and -0.2] at (B3) {$B_3$};
+			\node[below right=0 and -0.2] at (B2) {$B_2$};
+			\draw[color=white] (S) circle (0pt);
+			\node[above] at (K) {$K$};
+			\node[below] at (H) {$H$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Cho hình chóp đều $S.A_1A_2\ldots A_n$. Một mặt phẳng không đi qua $S$ và song song với mặt phẳng đáy, cắt các cạnh $SA_1$, $SA_2$, $\ldots$, $SA_n$ tương ứng tại $B_1$, $B_2$, $\ldots$, $B_n$. Khi đó
+		\begin{itemize}
+			\item $S.B_1B_2\ldots B_n$ là một hình chóp đều.
+			\item Gọi $H$ là tâm của đa giác $A_1A_2\ldots A_n$ thì đường thẳng $SH$ đi qua tâm $K$ của đa giác đều $B_1B_2\ldots B_n$ và $HK$ vuông góc với các mặt phẳng $(A_1A_2\ldots A_n)$, $(B_1B_2\ldots B_n)$.
+		\end{itemize}
+	\end{itemize}
+	
+	\begin{kttt}
+		\begin{itemize}
+			\item Hình gồm các đa giác đều $A_1A_2\ldots A_n$, $B_1B_2\ldots B_n$ và các hình thang cân $A_1A_2B_2B_1$, $A_2A_3 B_3B_2, \ldots, A_nA_1B_1B_n$ được tạo thành như trên được gọi là một \textit{hình chóp cụt đều} (nói đơn giản là hình chóp cụt được tạo thành từ hình chóp đều $S . A_1A_2\ldots A_n$ sau khi cắt đi chóp đều $S.B_1B_2\ldots B_n$), kí hiệu là $A_1A_2\ldots A_n.B_1B_2\ldots B_n$.
+			\item Các đa giác $A_1A_2\ldots A_n$ và $B_1B_2\ldots B_n$ được gọi là hai \textit{mặt đáy}, các hình thang $A_1A_2B_2B_1$, $A_2A_3 B_3B_2$, $\ldots$, $A_nA_1B_1B_n$ được gọi là các \textit{mặt bên} của hình chóp cụt. Các đoạn thẳng $A_1B_1$, $A_2B_2, \ldots, A_nB_n$ được gọi là các \textit{cạnh bên}; các cạnh của mặt đáy được gọi là các \textit{cạnh đáy} của hình chóp cụt.
+			\item Đoạn thẳng $H K$ nối hai tâm của đáy được gọi là \textit{đường cao} của hình chóp cụt đều. Độ dài của đường cao được gọi là \textit{chiều cao} của hình chóp cụt.
+		\end{itemize}
+	\end{kttt}
+	
+	\subsubsection{Khoảng cách từ một điểm đến một đường thẳng, đến một mặt phẳng}
+	\begin{minipage}{0.5\textwidth}
+		\begin{center}
+			\begin{tikzpicture}[line join=round,line cap=round, line join=round, scale=0.7] 
+				\tkzDefPoints{0/-0.3/A,5/-0.3/B,2/2.2/D,0/3.6/S}
+				\tkzDefPointsBy[translation= from A to B](D){C}
+				\tkzDrawSegments[mauchuong](A,B B,C C,D D,A)
+				\tkzDefPoints{1.5/.3/E, 6/1.5/F, 2/1.5/M}
+				\tkzDrawSegments[mauchuong](E,F)
+				\tkzLabelPoint[above left](F){$a$}
+				\tkzDefPointBy[projection= onto E--F](M)
+				\tkzGetPoint{H}
+				\coordinate (K) at ($(H)!0.5!(F)$);
+				\tkzLabelPoints[right,below](H)
+				\tkzLabelPoints[above right=-0.1](M)
+				\tkzLabelPoints[below](K)
+				\tkzDrawPoints[size=2](M)
+				\tkzMarkRightAngle[mauchuong](M,H,F)
+				\tkzDrawSegments[mauchuong](M,H M,K)
+				\tkzMarkAngle[mark=,mauchuong](B,A,D)
+				\tkzLabelAngle[pos=-0.5](D,A,B){$P$}
+				\draw[white] (S) circle (0pt);
+			\end{tikzpicture}
+		\end{center}
+	\end{minipage}
+	\begin{minipage}{0.5\textwidth}
+		\begin{center}
+			\begin{tikzpicture}[line join=round,line cap=round, line join=round, scale=0.75]
+				\clip (-0.1,-0.1) rectangle (7.1,3.7);
+				\tkzDefPoints{0/0/A, 5/0/B, 2/2/D, 4.5/3/M, 4.5/1/H, 2.5/1/K,3.5/2/E, 4.5/2/F}
+				\tkzDefPointsBy[translation= from A to B](D){C}
+				\tkzDrawSegments[mauchuong](A,B B,C C,F E,D D,A M,H H,K K,M)
+				\tkzDrawSegments[dashed,mauchuong](E,F)
+				\tkzDrawPoints[size=2](M)
+				\tkzLabelPoints[above](M)
+				\tkzLabelPoints[left]( K)
+				\tkzLabelPoints[right](H)
+				\tkzMarkRightAngle[mauchuong](M,H,K)
+				\tkzMarkAngle[mark=,mauchuong](B,A,D)
+				\tkzLabelAngle[pos=-0.5](D,A,B){$P$}
+			\end{tikzpicture}
+		\end{center}
+	\end{minipage}
+	\begin{kttt}
+		\begin{itemize}
+			\item Khoảng cách từ một điểm $M$ đến một đường thẳng $a$, kí hiệu $\mathrm{d}(M,a)$, là khoảng cách giữa $M$ và hình chiếu $H$ của $M$ trên $a$.
+			\item Khoảng cách từ một điểm $M$ đến một mặt phẳng $(P)$, kí hiệu $\mathrm{d}(M,(P))$, là khoảng cách giữa $M$ và hình chiếu $H$ của $M$ trên $(P)$.
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item $\mathrm{d}(M,a)=0$ khi và chỉ khi $M\in a$; $\mathrm{d}(M,(P))=0$ khi và chỉ khi $M \in(P)$.
+		\end{itemize}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Khoảng cách từ $M$ đến đường thẳng $a$ (mặt phẳng $(P)$) là khoảng cách nhỏ nhất giữa $M$ và một điểm thuộc $a$ (thuộc $(P)$).
+		\end{itemize}
+	\end{nx}
+	\begin{kttt}
+		\begin{itemize}
+			\item Khoảng cách từ đỉnh đến mặt phẳng chứa mặt đáy của một hình chóp được gọi là chiều cao của hình chóp đó.
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Khoảng cách giữa các đường thẳng và mặt phẳng song song, giữa hai mặt phẳng song song}
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Khoảng cách giữa đường thẳng $a$ và mặt phẳng $(P)$ song song với $a$, kí hiệu $\mathrm{d}(\mathrm{a},(P))$, là khoảng cách từ một điểm bất kì trên $a$ đến $(P)$. 
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[line join=round,line cap=round, line join=round, scale=0.7] 
+				\tkzDefPoints{0/0/A', 5/0/B', 2/2/D', 4.5/3/O, 4.5/1/H, 2.5/1/M,3.5/2/E, 4.5/2/F, 1.5/4/A1, 5.5/4/B1}
+				\tkzDefPointsBy[translation= from A' to B'](D'){C'}
+				\tkzDrawSegments[mauchuong](A',B' B',C' C',D' D',A' A1,B1)
+				\node[above] at (A1) {$a$};
+				\tkzDefPointBy[projection= onto A1--B1](M)
+				\tkzGetPoint{A}
+				\tkzLabelPoints[above](A)
+				\tkzDefPointBy[projection= onto A1--B1](H)
+				\tkzGetPoint{B}
+				\tkzLabelPoints[above](B)
+				\tkzDrawSegments[mauchuong](A,M H,B)
+				\tkzLabelPoints[below](H, M)
+				\tkzMarkAngle[mark=,mauchuong,size=1.3cm](B',A',D')
+				\tkzLabelAngle[pos=-0.7](D',A',B'){$P$}
+			\end{tikzpicture}
+		}
+	\end{kttt}
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Khoảng cách giữa hai mặt phẳng song song $(P)$ và $(Q)$, kí hiệu $\mathrm{d}((P),(Q))$, là khoảng cách từ một điểm bất kì thuộc mặt phẳng này đến mặt phẳng kia.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[line join=round,scale=1.6]
+				\clip (-0.1,-0.1) rectangle (3.1,1.5);
+				\coordinate (A) at (0,0); 
+				\coordinate (A') at (0,1);
+				\coordinate (B) at (2,0);
+				\coordinate (B') at (2,1);
+				\coordinate (C) at (3,0.5);
+				\coordinate (C') at (3,1.5);
+				\coordinate (D) at (1,0.5);
+				\coordinate (D') at (1,1.5);
+				\coordinate (M) at (1.8,1.3);
+				\coordinate (H) at (1.8,.2);
+				\coordinate (E) at (1.8,1);
+				\draw[mauchuong](A) -- (B) --(C) -- (D)--(A) (A') -- (B') -- (C')--(D')--(A');
+				\draw[mauchuong](E) -- (H);
+				\tkzDrawPoints[size=2](M,H)
+				\tkzDrawSegment[dashed,mauchuong](M,E)
+				\tkzLabelPoints[left](M,H)
+				\tkzMarkAngle[mark=,size=0.8,mauchuong](B,A,D)
+				\tkzLabelAngle[pos=-0.5](D,A,B){$Q$}
+				\tkzMarkAngle[mark=,size=0.8,mauchuong](B',A',D')
+				\tkzLabelAngle[pos=-0.5](D',A',B'){$P$}
+			\end{tikzpicture}
+		}
+	\end{kttt}
+	
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Khoảng cách giữa hai đường thẳng song song $m$ và $n$, kí hiệu $\mathrm{d}(m,n)$, là khoảng cách từ một điểm thuộc đường thẳng này đến đường thẳng kia.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%\draw[gray,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\draw[mauchuong](0,0)--++(4,0) node[above] {$m$};
+				\draw[mauchuong](0,2)--++(4,0) node[above] {$n$};
+				\path (2,2) coordinate (M)
+				(2,0) coordinate (N)
+				(3,0) coordinate (P)
+				
+				;
+				\draw[mauchuong](M)--(N) node[midway,right] {$\mathrm{d}(m,n)$}
+				pic[draw, thin, angle radius = 6pt]{right angle = P--N--M}
+				
+				;
+				\fill (M) circle (1pt);
+				
+			\end{tikzpicture}
+		}
+	\end{kttt}
+	\begin{kttt}
+		\immini{
+			\begin{itemize}
+				\item Khoảng cách giữa hai đáy của một hình lăng trụ được gọi là chiều cao của hình lăng trụ đó.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[scale=.9, font=\footnotesize,>=stealth, line width=1pt]%<DTools>
+				%Gán số liệu.
+				\def\canhAC{4};\def\canhBA{2};\def\gocBAC{-50};\def\h{3};\def\xdinhA'{1.2};
+				%Gán tọa độ.
+				\coordinate (A) at (0,0);
+				\coordinate (B) at ($(A) + (\gocBAC:\canhBA)$);
+				\coordinate (C) at ($(A) + (0:\canhAC)$);
+				\coordinate (A') at ($(A) + (\xdinhA',\h)$);
+				\coordinate (B') at ($(B) + (\xdinhA',\h)$);
+				\coordinate (C') at ($(C) + (\xdinhA',\h)$);
+				\path
+				(A')+(-90:3.5) coordinate (H)
+				;
+				%Vẽ khối lăng trụ ABC.A'B'C'.
+				\draw[mauchuong](A')--(B')--(C')--cycle (B)--(B') (A')--(A)--(B) (C')--(C)--(B);
+				\draw[dashed,mauchuong] (A)--(C)
+				(A')--(H) node[midway,right] {$h$}
+				;
+				%Gán nhãn.
+				\foreach \x/\y in {A/180, B/-90, C/0, A'/180, B'/-45, C'/0,H/0}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		}
+	\end{kttt}
+	\subsubsection{Khoảng cách giữa hai đường thẳng chéo nhau}
+	\begin{kttt}
+		\immini{Đường thẳng $\Delta$ cắt hai đường thẳng chớ nhau $a$, $b$ và vuông góc với cả hai đường thẳng đó được gọi là đường vuông góc chung của $a$ và $b$.\\
+			Nếu đường vuông góc chung $\Delta$ cắt $a$, $b$ tương ứng tại $M$, $N$ thì độ dài đoạn $MN$ được gọi là khoảng cách giữa hai đường thẳng chéo nhau $a$, $b$.}{\begin{tikzpicture}[scale=1,font=\footnotesize,line join = round, line cap = round, >= stealth]
+				%\draw[opacity=0.3] (0,0) grid (6,6);
+				\def\x{3} \def\y{2} \def\z{4}
+				\def\g{-120}
+				\coordinate (A) at (0,2);
+				\coordinate (B) at (4,4);
+				\coordinate (C) at (0,1);
+				\coordinate (D) at (4,0);
+				\coordinate (E) at (2.5,4.5);
+				\coordinate (F) at (2.5,0);
+				\tkzInterLL(A,B)(E,F) \tkzGetPoint{M}
+				\tkzInterLL(C,D)(E,F) \tkzGetPoint{N}
+				\tkzMarkRightAngle[mauchuong](A,M,N)
+				\tkzMarkRightAngle[mauchuong](D,N,M)
+				\draw[mauchuong](A)--(B) (C)--(D) (E)--(F);
+				\draw[mauchuong](A) node[above]{$a$} (C) node[below]{$b$} (E)node[right]{$\Delta$};
+				\draw[mauchuong]($(M)+(160:0.3)$)node{$M$};
+				\draw[mauchuong]($(N)+(-140:0.3)$)node{$N$};
+				\foreach \p/\g in {M,N} \draw[fill] (\p) circle(.5pt)
+				%node [shift={(\g:.3)}] {$\p$}
+				;
+		\end{tikzpicture}}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Khoảng cách giữa hai đường thẳng chéo nhau bằng khoảng cách giữa một trong hai đường thẳng đó đến mặt phẳng song song với nó và chứa đường thẳng còn lại.
+			\item Khoảng cách giữa hai đường thẳng chéo nhau bằng khoảng cách giữa hai mặt phẳng song song tương ứng chứa hai đường thẳng đó.
+		\end{itemize}
+	\end{nx}
+	\begin{minipage}[t]{0.5\textwidth}
+		\begin{center}
+			\begin{tikzpicture}[scale=1,font=\footnotesize,line join = round, line cap = round, >= stealth]
+				%\draw[opacity=0.3] (0,0) grid (6,6);
+				\def\x{4} \def\y{2} \def\z{4}
+				\def\g{60}
+				\coordinate (A) at (1,3);
+				\coordinate (B) at (4,4.5);
+				\coordinate (C) at (1,1.8);
+				\coordinate (D) at (4,1);
+				\coordinate (E) at (2.5,3.5);
+				\coordinate (F) at (2.5,1);
+				\tkzInterLL(A,B)(E,F) \tkzGetPoint{M}
+				\tkzInterLL(C,D)(E,F) \tkzGetPoint{N}
+				%%%
+				\coordinate (a) at (0,.5);
+				\coordinate (b) at ($(a)+(0:\x)$);
+				\coordinate (d) at ($(a)+(\g:\y)$);
+				\coordinate (c) at ($(b)+(d)-(a)$);
+				\draw[mauchuong](a)--(b)--(c)--(d)--cycle;
+				\begin{scope}
+					\clip (b)--(a)--(d);
+					\draw[mauchuong](a) circle (0.9);
+					\draw[mauchuong]($(a)+(30:0.5)$)node[rotate=0]{$P$};
+				\end{scope}
+				\tkzMarkRightAngle[mauchuong](A,M,N)
+				\tkzMarkRightAngle[mauchuong](D,N,M)
+				\draw[mauchuong](A)--(B) (C)--(D) (M)--(N);
+				\draw[mauchuong](A) node[above]{$a$} (C) node[below]{$b$} ;
+				\draw[mauchuong]($(M)+(90:0.3)$)node{$M$};
+				\draw[mauchuong]($(N)+(-90:0.3)$)node{$N$};
+				\foreach \p/\g in {M,N} \draw[fill] (\p) circle(1pt)
+				%node [shift={(\g:.3)}] {$\p$}
+				;
+			\end{tikzpicture}
+		\end{center}
+	\end{minipage}\begin{minipage}[t]{0.5\textwidth}
+		\begin{center}
+			\begin{tikzpicture}[scale=1,font=\footnotesize,line join = round, line cap = round, >= stealth]
+				%\draw[opacity=0.3] (0,0) grid (6,6);
+				\def\x{4} \def\y{2} \def\z{4}
+				\def\g{60}
+				\coordinate (A) at (1,3);
+				\coordinate (B) at (4,4);
+				\coordinate (C) at (1,1.8);
+				\coordinate (D) at (4,1);
+				\coordinate (E) at (2.5,3.5);
+				\coordinate (F) at (2.5,1);
+				\tkzInterLL(A,B)(E,F) \tkzGetPoint{M}
+				\tkzInterLL(C,D)(E,F) \tkzGetPoint{N}
+				%%%
+				\coordinate (a) at (0,.5);
+				\coordinate (b) at ($(a)+(0:\x)$);
+				\coordinate (d) at ($(a)+(\g:\y)$);
+				\coordinate (c) at ($(b)+(d)-(a)$);
+				\draw[mauchuong](a)--(b)--(c)--(d)--cycle;
+				\begin{scope}
+					\clip (b)--(a)--(d);
+					\draw[mauchuong](a) circle (0.9);
+					\draw[mauchuong]($(a)+(30:0.5)$)node[rotate=0]{$P$};
+				\end{scope}
+				%%(Q)
+				%%%
+				\coordinate (a) at (0,2.7);
+				\coordinate (b) at ($(a)+(0:\x)$);
+				\coordinate (d) at ($(a)+(\g:\y)$);
+				\coordinate (c) at ($(b)+(d)-(a)$);
+				\tkzInterLL(a,b)(E,F) \tkzGetPoint{e}
+				\draw[shift={(90:2)},mauchuong] (a)--(b)--(c)--(d)--cycle;
+				\draw[dashed,mauchuong] (M)--(e);
+				\begin{scope}
+					\clip (b)--(a)--(d);
+					\draw[mauchuong](a) circle (0.9);
+					\draw[mauchuong]($(a)+(30:0.5)$)node[rotate=0]{$Q$};
+				\end{scope}
+				\tkzMarkRightAngle[mauchuong](A,M,N)
+				\tkzMarkRightAngle[mauchuong](D,N,M)
+				\draw[mauchuong](A)--(B) (C)--(D) (e)--(N);
+				\draw[mauchuong](A) node[above]{$a$} (C) node[below]{$b$} ;
+				\draw[mauchuong]($(M)+(90:0.3)$)node{$M$};
+				\draw[mauchuong]($(N)+(-90:0.3)$)node{$N$};
+				\foreach \p/\g in {M,N} \draw[fill] (\p) circle(1pt)
+				%node [shift={(\g:.3)}] {$\p$}
+				;
+			\end{tikzpicture} 
+		\end{center} 
+	\end{minipage}
+	\subsubsection{Thể tích các hình khối}
+	\begin{itemize}
+		\item Thể tích khối chóp
+		\[V=\dfrac{1}{3}\cdot S \cdot h\]
+		\item Thể tích khối lăng trụ
+		\[V=S\cdot h\]
+		\item Thể tích khối hộp chữ nhật
+		\[V=abc\]
+		\item Thể tích khối lập phương
+		\[V=a^3\]
+		\item Thể tích khối chóp cụt
+		\[V=\dfrac{h\left(S_1+S_2+\sqrt{S_1 S_2}\right)}{3}\]
+	\end{itemize}
+	
+	
+	\subsubsection*{Công thức tính thể tích}
+	\begin{minipage}[t]{0.3\textwidth}
+		\begin{tikzpicture}[yscale=1.3,xscale=1,font=\footnotesize,line join = round, line cap = round, >= stealth]
+			%\draw[opacity=0.3] (0,0) grid (6,6);
+			\def\x{4} \def\y{2} \def\z{3.5}
+			\def\g{-120}
+			\coordinate (A) at (0,0);
+			\coordinate (E) at ($(A)+(0:\x)$);
+			\coordinate (B) at ($(A)+(-60:1.3)$);
+			\coordinate (C) at ($(B)+(-30:1)$);
+			\coordinate (D) at ($(C)+(20:2)$);
+			\coordinate (H) at ($(A)+(-30:1.5)$);
+			\coordinate (S) at ($(H)+(90:\z)$);
+			\draw[mauchuong](S)--(A)--(B)--(C)--(D)--(E)--(S)--(D)
+			(B)--(S)--(C)
+			;
+			\draw[dashed,mauchuong] (A)--(E) (S)--(H) 
+			;
+			\foreach \p/\g in {S/100,A/180,B/-90,C/-70,D/-20,E/0,H/-90} \draw[fill] (\p) circle(.5pt)
+			node [shift={(\g:.3)}] {$\p$}
+			;
+			\draw[mauchuong](1.15,1)node{$h$}
+			;
+		\end{tikzpicture}
+	\end{minipage}
+	\begin{minipage}[t]{0.3\textwidth}
+		\begin{tikzpicture}[yscale=1.3,xscale=1,font=\footnotesize,line join = round, line cap = round, >= stealth]
+			%\draw[opacity=0.3] (0,0) grid (6,6);
+			\def\x{4} \def\y{2} \def\z{3.5}
+			\def\g{-120}
+			\coordinate (A) at (0,0);
+			\coordinate (B) at ($(A)+(0:\x)$);
+			\coordinate (D) at ($(A)+(40:\y)$);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (H) at ($(A)!1/2!(C)$);
+			\coordinate (S) at ($(H)+(90:\z)$);
+			\coordinate (A') at ($(S)!0.4!(A)$);
+			\coordinate (B') at ($(S)!0.4!(B)$);
+			\coordinate (C') at ($(S)!0.4!(C)$);
+			\coordinate (D') at ($(S)!0.4!(D)$);
+			\coordinate (H') at ($(S)!0.4!(H)$);
+			\draw[mauchuong](2.5,2)node{$h$}
+			;
+			\draw[mauchuong](A')--(B')--(C')--(D')--
+			(A')--(A)--(B)--(C)--(C')
+			(B)--(B') (A')--(C') (B')--(D')
+			;
+			\draw[dashed,mauchuong] (A)--(D)--(C)--(A) (B)--(D)--(D')
+			(H)--(H')
+			;
+			\foreach \p/\g in {A/-100,B/-90,C/0,D/180,H/-90,A'/180,B'/-30,C'/0,D'/180,H'/90} \draw[fill] (\p) circle(.5pt)
+			node [shift={(\g:.3)}] {$\p$}
+			;
+		\end{tikzpicture}
+	\end{minipage}
+	\begin{minipage}[t]{0.3\textwidth}
+		\begin{tikzpicture}[yscale=1.3,xscale=1,font=\footnotesize,line join = round, line cap = round, >= stealth]
+			%\draw[opacity=0.3] (0,0) grid (6,6);
+			\def\x{4} \def\y{2} \def\z{3.5}
+			\def\g{-120}
+			\coordinate (A) at (0,0);
+			\coordinate (B) at ($(A)+(0:\x)$);
+			\coordinate (C) at ($(A)+(40:\y)$);
+			\coordinate (H) at ($(A)+(10:2.3)$);
+			\coordinate (B') at ($(H)+(90:\z)$);
+			\coordinate (A') at ($(A)+(B')-(B)$);
+			\coordinate (C') at ($(A')+(C)-(A)$);
+			\draw[mauchuong](A')--(B')--(C')--cycle
+			(A')--(A)--(B)--(B')
+			;
+			\draw[dashed,mauchuong] (C')--(C)--(A) (C)--(B) (B')--(H)
+			;
+			\foreach \p/\g in {A/-100,B/-80,C/30,H/-90,A'/180,B'/80,C'/90} \draw[fill] (\p) circle(.5pt)
+			node [shift={(\g:.3)}] {$\p$};
+			\draw[mauchuong](2,2)node{$h$}
+			;
+		\end{tikzpicture}
+	\end{minipage}
+	\begin{nx}
+		\begin{itemize}
+			\item Thể tích khối tứ diện bằng một phần ba tích của chiều cao từ một đỉnh và diện tích mặt đối diện với đỉnh đó.
+			\item Thể tích của khối hộp bằng tích của một mặt và chiều cao của khối hộp ứng với mặt đó.
+		\end{itemize}
+	\end{nx}
+	
+	\subsubsection{Khối đa diện lồi}
+	\begin{kttt}
+		\begin{itemize}
+			\item Khối đa diện $\left(\mathscr{H}\right)$ được gọi là khối đa diện lồi nếu đoạn thẳng nồi hai điểm bất kỳ của $\left(\mathscr{H}\right)$ luôn nằm trong $\left(\mathscr{H}\right)$.
+		\end{itemize}
+	\end{kttt}
+	\begin{center}
+		\begin{minipage}{0.3\textwidth}
+			\begin{tikzpicture}[scale=.7, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Gán số liệu.
+				\def\canhAD{4};\def\canhBA{2};\def\gocBAD{-145};\def\h{3};\def\xdinhS{1};
+				%Gán tọa độ.
+				\coordinate (A) at (0,0);
+				\coordinate (B) at ($(A)+(\gocBAD:\canhBA)$);
+				\coordinate (C) at ($(B)+(0:\canhAD)$);
+				\coordinate (D) at ($(A)+(0:\canhAD)$);
+				\coordinate (S) at ($(A)+(\xdinhS,\h)$);
+				\coordinate (O) at (intersection of A--C and B--D);
+				%Vẽ khối chóp S.ABCD.
+				\draw (B)--(S)--(C)--cycle (S)--(D)--(C);
+				\draw[dashed] (A)--(D) (A)--(C) (B)--(D) (S)--(A)--(B) (S)--(O);
+				%Gán nhãn.
+				\foreach \x/\y in {A/180,B/-90,C/-90,D/0,S/90,O/225}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		\end{minipage}
+		\begin{minipage}{0.3\textwidth}
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\tkzDefPoints{0/0/A,4/0/C,1.5/-1.5/B}
+				\coordinate (A') at ($(A)+(0,3)$);
+				\tkzDefPointsBy[translation = from A to A'](B,C){B'}{C'}
+				\tkzDrawPolygon(A,B,C,C',B',A')
+				\tkzDrawSegments(A',C' B',B)
+				\tkzDrawSegments[dashed](A,C)
+				\tkzDrawPoints[fill=black](A,C,B,A',B',C')
+				\tkzLabelPoints[above](B')
+				\tkzLabelPoints[below](B)
+				\tkzLabelPoints[left](A',A)
+				\tkzLabelPoints[right](C',C)
+			\end{tikzpicture}
+		\end{minipage}
+		\begin{minipage}{0.3\textwidth}
+			\begin{tikzpicture}[scale=0.7,font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\tkzDefPoints{0/0/A,2/1/D,6/0/B,3/-4/O}
+				\coordinate (C) at ($(B)+(D)-(A)$);
+				\begin{scope}[shift ={(2,0.5)},scale=0.4]
+					\tkzDefPoints{0/0/A',2/1/D',6/0/B'}
+					\coordinate (C') at ($(B')+(D')-(A')$);
+				\end{scope}
+				\begin{scope}[shift ={(1,-2)},scale=0.6]
+					\tkzDefPoints{0/0/A'',2/1/D'',6/0/B''}
+					\coordinate (C'') at ($(B'')+(D'')-(A'')$);
+				\end{scope}
+				\tkzInterLL(A',A'')(A,B)\tkzGetPoint{M}
+				\tkzInterLL(B',B'')(A,B)\tkzGetPoint{N}
+				\tkzInterLL(C',C'')(A,B)\tkzGetPoint{P}
+				\tkzInterLL(D',D'')(A,B)\tkzGetPoint{Q}
+				\draw (A)--(B)--(C)--(D)--(A)(A')--(B')--(C')--(D')--(A')(A'')--(B'')--(C'')(M)--(A'')(N)--(B'')(P)--(C'')(O)--(A'')(O)--(B'')(O)--(C'');
+				\draw [dashed](A')--(M)(B')--(N)(P)--(C')(D'')--(D')(C'')--(D'')--(A'')(O)--(D'');
+				\tkzDrawPoints[fill=black](A,B,C,D,A',B',C',D',A'',B'',C'',D'',O,M,N,P,Q)
+			\end{tikzpicture}
+		\end{minipage}
+	\end{center}
+	\begin{luuy}
+		\begin{enumerate}
+			\item Một khối đa diện là khối đa diện lồi khi và chỉ khi miền trong của nó luôn nằm một phía đối với mỗi mặt phẳng đi qua một mặt của nó.
+			\item \textbf{Công thức Euler:} Trong một khối đa diện lồi nếu gọi $\textit{Đ}$ là số đỉnh, $C$ là số cạnh, $M$ là số mặt thì ta luôn có $\textit{Đ}-C+M=2$.
+		\end{enumerate}
+	\end{luuy}
+	\subsubsection{Khối đa diện đều}
+	\begin{kttt}
+		\begin{itemize}
+			\item Khối đa diện đều là khối đa diện lồi có các tính chất sau
+			\begin{listEX}[1]
+				\item Mỗi mặt của nó là một đa giác đều $p$ cạnh.
+				\item Mỗi đỉnh của nó là đỉnh chung của đúng $q$ mặt.
+			\end{listEX}
+			\item Khối đa diện như vậy được gọi là khối đa diện đều loại $\{p;q\}$.
+		\end{itemize}
+	\end{kttt}
+	
+	\begin{dl}
+		\begin{itemize}
+			\item Chỉ có năm loại khối đa diện đều. 
+			\item Đó là các loại $\{3;3\}$, $\{4;3\}$, $\{5;3\}$ và $\{3;5\}$.
+		\end{itemize}
+	\end{dl}
+	\begin{center}
+		\textbf{\textit{Hình biểu diễn của năm loại khối đa diện.}}
+	\end{center}
+	\begin{center}
+		\begin{minipage}{0.33\textwidth}
+			\begin{tikzpicture}[font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate  (A) at (0,0); 
+				\coordinate (B) at (2.5,0);
+				\coordinate (C) at (2,-1);
+				\coordinate (S) at (1.5,2); 
+				\draw (A) -- (C) -- (B) -- (S) -- (A) (C) -- (S);
+				\draw[dashed] (A)--(B); 
+				\tkzDrawPoints[fill=black](A,B,C,S)
+			\end{tikzpicture}
+			\newline\textbf{\centering \scriptsize Khối tứ diện đều}
+		\end{minipage}
+		\begin{minipage}{0.3\textwidth}
+			\begin{tikzpicture}[font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate  (A) at (0,0); 
+				\coordinate  (A') at (0,2);
+				\coordinate (B) at (2,0);
+				\coordinate  (B') at (2,2);
+				\coordinate (C) at (3,0.5);
+				\coordinate  (C') at (3,2.5);
+				\coordinate (D) at (1,0.5);
+				\coordinate  (D') at (1,2.5);
+				\draw (A) -- (B) -- (C) -- (C') -- (D') -- (A') -- (B') -- (C') (A) -- (A') (B) -- (B');
+				\draw[dashed] (A)--(D) -- (C) (D) --(D'); 
+				\tkzDrawPoints[fill=black](A,B,C,D,A',B',C',D')
+			\end{tikzpicture}
+			\newline\textbf{\centering \scriptsize Khối lập phương}
+		\end{minipage}
+		\begin{minipage}{0.3\textwidth}
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\tkzDefPoints{0/0/D,2.5/0/C,1.5/1.25/A}
+				\coordinate (B) at ($(A)+(C)-(D)$);
+				\tkzInterLL(A,C)(B,D)    \tkzGetPoint{O}
+				\coordinate (S) at ($(O)+(0,2)$);
+				\coordinate (S') at ($2*(O)-(S)$);
+				\tkzDrawPolygon(S,B,C,D)
+				\tkzDrawSegments(S,C S',D S',C S',B)
+				\tkzDrawSegments[dashed](A,S' O,S' A,S A,B A,D A,C B,D S,O)
+				\tkzDrawPoints[fill=black](D,C,A,B,O,S)
+			\end{tikzpicture}
+			\newline\textbf{\centering \scriptsize Khối bát diện đều}
+		\end{minipage}\\
+		\begin{minipage}{0.3\textwidth}
+			\begin{tikzpicture}[font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\begin{scope}
+					\draw[black](0,0)coordinate(a1)--++(0:1)coordinate(a2)--++(72:1)coordinate(a3)--++(144:1)coordinate(a4)--++(216:1)coordinate(a5)--(0,0);
+					\draw[dashed] (0,1.35)coordinate(b1)--++(0:1)coordinate(b2)--++(-72:1)coordinate(b3)--++(-144:1)coordinate(b4)--++(-216:1)coordinate(b5)--(0,1.35);
+					\draw[black] (a4)--++(90:0.6)coordinate(c1)(a1)--++(235:0.6)coordinate(c2)(a2)--++(-52:0.6)coordinate(c3)(a3)--++(18:0.6)coordinate(c4)(a5)--++(165:0.6)coordinate(c5);
+					\draw[dashed] (b5)--++(195:0.6)coordinate(c6)(b4)--++(-90:0.6)coordinate(c7)(b3)--++(-17:0.6)coordinate(c8)(b2)--++(56:0.6)coordinate(c9)(b1)--++(126:0.6)coordinate(c10);
+					\draw[black] (c1)--(c10)--(c5)--(c6)--(c2)--(c7)--(c3)--(c8)--(c4)--(c9)--(c1);
+					\tkzDrawPoints[fill=black](a1,a2,a3,a4,a5,b1,b2,b3,b4,b5,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10)
+				\end{scope}
+			\end{tikzpicture}
+			\newline\textbf{\centering \scriptsize Khối mười hai mặt đều}
+		\end{minipage}
+		\begin{minipage}{0.3\textwidth}
+			\begin{tikzpicture}[font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\draw[black](0,0)coordinate(a1)--++(0:1.5)coordinate(a2)--++(60:1.5)coordinate(a3)--++(120:1.5)coordinate(a4)--++(180:1.5)coordinate(a5)--++(240:1.5)coordinate(a6)--(0,0);
+				\draw[dashed] (a1)--++(60:0.5)coordinate(b1)--(a2)(b1)--(a6)(a3)--++(160:0.5)coordinate(b2)(b2)--(a2)(b2)--(a4)(a5)--++(-50:0.5)coordinate(b3)--(a6) (b3)--(a4)(b1)--(b2)--(b3)--(b1);
+				\draw[black] (a4)--++(235:0.5)coordinate(c1)(a2)--++(120:0.5)coordinate(c2)(a6)--++(0:0.5)coordinate(c3)(c1)--(c2)--(c3)--(c1)(a1)--(c2)--(a3)--(c1)--(a5)--(c3)--(a1);
+				\tkzDrawPoints[fill=black](a1,a2,a3,a4,a5,a6,b1,b2,b3,c1,c2,c3)
+			\end{tikzpicture}
+			\newline\textbf{\centering \scriptsize Khối hai mươi mặt đều}
+		\end{minipage}	
+	\end{center}
+	\subsubsection*{Một số kết quả quan trọng về khối đa diện lồi}
+	\begin{enumerate}
+		\item Cho một khối tứ diện đều, ta có
+		\begin{itemize}
+			\item Các trọng tâm của các mặt của nó là các đỉnh của một khối tứ diện đều.
+			\item Các trung điểm của các trung điểm của các cạnh của nó là đỉnh của một khối bát diện đều(khối tám mặt đều).
+		\end{itemize}
+		\item Tâm của các mặt của một khối lập phương là các đỉnh của một khối bát diện đều.
+		\item Tâm của các mặt của một khối bát diện đều là các đỉnh của một hình lập phương.
+		\item Hai đỉnh của một khối bát diện đều gọi là hai đỉnh đối diện của bát diện khi chúng không cùng thuộc một cạnh của khối đó.
+		\item Đoạn thẳng nối hai đỉnh đối diện gọi là đường chéo cuả khối bát diện đều. Khi đó
+		\begin{itemize}
+			\item Ba đường chéo cắt nhau tại trung điểm của mỗi đường.
+			\item Ba đường chéo dôi một vuông góc.
+			\item Ba đường chéo bằng nhau.
+		\end{itemize}
+	\end{enumerate}
+	\subsubsection{Bảng tóm tắt năm loại khối đa diện đều}
+	\begin{center}
+		\begin{longtable}{|p{4.8cm}|p{1cm}|p{1cm}|p{1cm}|p{2.8cm}|p{3.5cm}|}
+			\hline\vspace{0.1cm} \centerline{\textbf{Đa diện đều cạnh $a$}}& \vspace{0.1cm} \centerline{\textbf{Đỉnh}} & \vspace{0.1cm} \centerline{\textbf{Cạnh}} & \vspace{0.1cm} \centerline{\textbf{Mặt}} & \vspace{0.1cm} \centerline{\textbf{Thể tích $V$}}& \vspace{0.05cm} \centerline{\textbf{Bán kính mặt cầu}}  \textbf{ngoại tiếp}\\
+			\hline\vspace{0.15cm} \centerline{ Tứ diện đều $\{3;3\}$} & \vspace{0.15cm} \centerline{$4$}& \vspace{0.15cm} \centerline{$6$} & \vspace{0.15cm} \centerline{$4$}& \vspace{0.05cm} \centerline{$V=\dfrac{\sqrt{2}a^3}{12}$} & \vspace{0.05cm} \centerline{$R=\dfrac{a\sqrt{6}}{4}$}\\
+			\hline\vspace{0.15cm} \centerline{ Lập phương $\{4;3\}$} & \vspace{0.15cm} \centerline{$8$}& \vspace{0.15cm} \centerline{$12$} & \vspace{0.15cm} \centerline{$6$}& \vspace{0.15cm} \centerline{$V=a^3$} & \vspace{0.05cm} \centerline{$R=\dfrac{a\sqrt{3}}{2}$}\\
+			\hline\vspace{0.15cm} \centerline{ Bát diện đều $\{3;4\}$} & \vspace{0.15cm} \centerline{$6$}& \vspace{0.15cm} \centerline{$12$} & \vspace{0.15cm} \centerline{$8$}& \vspace{0.05cm} \centerline{$V=\dfrac{\sqrt{2}a^3}{3}$} & \vspace{0.1cm} \centerline{$R=\dfrac{a\sqrt{2}}{2}$}\\
+			\hline\vspace{0.15cm} \centerline{ Mười hai mặt đều $\{5;3\}$} & \vspace{0.15cm} \centerline{$20$}& \vspace{0.15cm} \centerline{$30$} & \vspace{0.15cm} \centerline{$12$}& \vspace{0.05cm} \centerline{$V=\dfrac{15+7\sqrt{5} }{4}a^3$} & \vspace{0.05cm} \centerline{$R=\dfrac{\sqrt{3}+\sqrt{15}}{4}a$}\\
+			\hline\vspace{0.15cm} \centerline{ Hai mươi mặt đều $\{3;5\}$} & \vspace{0.15cm} \centerline{$12$}& \vspace{0.15cm} \centerline{$30$} & \vspace{0.15cm} \centerline{$20$}& \vspace{0.05cm} \centerline{$V=\dfrac{15+5\sqrt{5} }{12}a^3$} & \vspace{0.05cm} \centerline{$R=\dfrac{\sqrt{10}+\sqrt{20}}{4}a$}\\
+			\hline
+		\end{longtable}
+	\end{center}
+	\begin{luuy}
+		\begin{itemize}
+			\item Giả sử khối đa diện đều loại $\{p;q\}$ có $\textit{Đ}$ đỉnh, $C$ cạnh và $M$ mặt thì ta luôn có
+			\[\fbox{$q\cdot\textit{Đ}=2C=p\cdot M$}\]
+		\end{itemize}
+	\end{luuy}
+	
+	
+\end{tomtat}

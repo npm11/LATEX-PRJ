@@ -1,0 +1,313 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{MỐI QUAN HỆ GIỮA CÁC THÀNH PHẦN TRONG PHÉP CỘNG}
+	{LỚP 3}
+	%	{}
+	{Năm học: \namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\subsection{KIẾN THỨC, KĨ NĂNG CẦN CÓ}
+\begin{enumerate}[$\bullet$]
+	\item Thành thạo phép cộng.
+	\item Các thành phần trong phép cộng.
+\end{enumerate}
+
+\subsection{TÓM TẮT LÝ THUYẾT}
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1]
+		%		\draw[very thin,gray] (0,0) grid (10,10);
+		\foreach \x/\y/\i in {a/0/1,+/2/3,b/4/3,=/6/4,c/8/5}
+		\node[rectangle, minimum width = 1cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (\i) at (\y,0) {\Large $\x$}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S1) at (-1,-2) {Số hạng}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S2) at (3,-2) {Số hạng}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S3) at (7,-2) {Tổng số}; 
+		\draw[->] (S1.90) --(1.-90);
+		\draw[->] (S2.90) --(3.-90);
+		\draw[->] (S3.90) --(5.-90);
+	\end{tikzpicture}
+\end{center}
+\begin{enumerate}[$\bullet$]
+	\item $a+b$ gọi là tổng số.
+	\item Mối quan hệ trong phép cộng:
+	\begin{enumerate}[\color{mautuongphan}$+$]
+		\item $\text{Số hạng chưa biết}=\text{Tổng}-\text{Số hạng đã biết}$.
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) một trong hai số hạng bao nhiêu đơn vị, thì tổng cūng \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) bấy nhiêu đơn vị.
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) một số hạng bao nhiêu đơn vị và \textbf{\textit{giảm}} (hoặc \textbf{\textit{tăng}}) số hạng còn lại bấy nhiêu đơn vị thì tổng không thay đổi.
+	\end{enumerate}
+\end{enumerate}
+
+
+
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Tìm thành phần chưa biết của phép cộng}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Xác định tên của thành phần chưa biết.
+			\item Dựa vào mối quan hệ trong phép cộng để xác định thành phần chưa biết.
+		\end{enumerate}
+	\end{pp}
+	
+	
+\end{dang}
+
+\begin{vd}
+	Tìm $y$, biết:
+	\begin{listEX}[2]
+		\item $y+23=71$;
+		\item $y+234=128+112$.
+	\end{listEX}
+	\loigiai{
+	\begin{listEX}[2]
+		\item $\begin{aligned}[t]
+			y+23&=71\\
+			y&=71-23\\
+			y&=48.
+		\end{aligned}$
+	\item $\begin{aligned}[t]
+		y+234&=128+112\\
+		y+234&=240\\
+		y&=240-234\\
+		y&=6.
+	\end{aligned}$
+	\end{listEX}
+	}
+\end{vd}
+
+\begin{dang}
+	{Bài toán tổng thay đổi khi số hạng thay đổi}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Tóm tắt bài toán.
+			\item Xác định số hạng tăng hay giảm.
+			\item Xác định thay đổi của tổng.
+			\item Giải bài toán.
+			\item Đáp số.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Tổng của hai số là $258$. Hỏi nếu giảm một số hạng đi $12$ đơn vị thì tổng mới bằng bao nhiêu?
+	\loigiai{
+		Nếu giảm một số hạng đi $12$ đơn vị thì tổng mới giảm đi $12$ đơn vị.\\
+		Tổng mới là:\[258-12\SP=246.\]
+		\UP\dapso{$246$} 
+	}
+	
+\end{vd}
+
+\begin{dang}
+	{Bài toán có lời văn}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Tóm tắt bài toán.
+			\item Dựa vào mối quan hệ trong phép cộng để xác định thành phần chưa biết.
+			\item Đáp số.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Một cửa hàng bánh có tất cả $896$ chiếc bánh. Ngày đầu, cửa hàng bán được $256$ chiếc. Ngày thứ hai, cửa hàng bán được $390$ chiếc. Hỏi sau hai ngày, cửa hàng còn lại bao nhiêu chiếc bánh?
+	\loigiai{
+		Sau hai ngày cửa hàng còn lại số bánh là: \[896-256-390\SP=250~\text{(chiếc)}.\] 
+		\UP\dapso{$250$ chiếc}
+	}
+	
+\end{vd}
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+
+%%==========Bài 1
+\begin{bt}
+	Tìm $y$, biết:
+	\begin{listEX}[2]
+		\item $221+y=546$;
+		\item $y+270=6\,306$.
+	\end{listEX}
+	
+\oli{3}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Tính:
+	\begin{listEX}[3]
+		\item $930+223+419$;
+		\item $1\,000+134+266$;
+		\item $336+159+264$.
+	\end{listEX}
+	
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Tìm $x$, biết:
+	\begin{listEX}[2]
+		\item $1\,210+x=2\,045+3\,211$;
+		\item $x+140=386-114$.
+	\end{listEX}
+	
+\oli{4}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Tính rồi đổi sang đơn vị đề-xi-mét (dm)
+	\begin{listEX}[2]
+		\item $1$ m $3$ dm $+$ $4$ m $7$ dm;
+		\item $6$ dm $4$ cm $+$ $3$ dm $6$ cm.
+	\end{listEX}
+	
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	Một ô tô phải đi từ $A$ đến $B$ dài $115$ km. Giờ đầu tiên ô tô đi được $40$ km, giờ thứ hai đi được $55$ km. Hỏi ô tô còn phải đi tiếp bao nhiêu ki-lô-mét nữa mới đến $B$?
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Có ba xe chở hàng. Xe thứ nhất chở $327$ bao hàng, xe thứ hai chở nhiều hơn xe thứ nhất $5$ bao hàng và nhiều hơn xe thứ ba $8$ bao hàng. Hỏi cả ba xe chở được tất cả bao nhiêu bao hàng?
+\oli{7}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Tính tổng của số liền sau số lớn nhất có hai chữ số và số bé nhất có ba chữ số khác nhau.
+\oli{4}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Khi cộng một số tự nhiên với $14$, một bạn học sinh đã chép nhầm thành $104$ nên được kết quả là $428$. Tìm tổng đúng của phép cộng.
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Tổng của hai số là $258$. Hỏi nếu giữ nguyên số hạng thứ nhất và giảm số hạng thứ hai đi $95$ đơn vị thì tổng mới bằng bao nhiêu?
+	\oli{6}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	Tổng hai số là $147$. Hỏi nếu số lớn giảm $32$ đơn vị và số bé tăng $50$ đơn vị thì tổng mới bằng bao nhiêu?
+	\oli{7}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+	Tổng của hai số lớn hơn số hạng thứ nhất $400$ đơn vị. Số hạng thứ nhất nhỏ hơn số hạng thứ hai $198$ đơn vị. Tìm hai số đó.
+	\oli{7}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Người ta dùng sợi dây thép dài $3$ m để uốn thành một cái khung hình tam giác, biết độ dài của một cạnh là $1$ m $25$ cm. Tính tổng độ dài của hai cạnh còn lại.
+	\oli{7}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	[\faStar] Tính bằng cách thuận tiện:
+	\begin{listEX}[1]
+		\item $11+12+13+14+15+16+17+18+19$;
+		\item $158+207+142+93$.
+	\end{listEX}
+	
+\oli{7}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+	[\faStar\faStar] Trong phép tính dưới đây, mỗi chữ cái biểu diễn một chữ số
+	\begin{center}
+		{\renewcommand\arraystretch{1.2}
+			$\begin{array}{cr@{\,}r@{\,}r@{\,}r@{\,}}
+				\multirow{3}{*}{$+$}& &7&7&P\\
+				& &6&Q&P\\
+				& &Q&Q&P\\
+				\cline{2-5}
+				&1&P&P&7
+			\end{array}$}
+	\end{center}
+Tìm $P+Q$.
+\oli{9}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+	[\faStar\faStar] Hãy điền các số $2$; $4$; $6$; $8$; \ldots; $16$; $18$ vào các ở vuông ở hình dưới sao cho tổng các số theo hàng ngang, hàng dọc hay đường chéo đều bằng nhau.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+			\draw[xstep = 1, ystep = 1] (0,0) grid (3,3);
+		\end{tikzpicture}
+	\end{center}
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

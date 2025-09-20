@@ -1,0 +1,95 @@
+
+\subsection{PHẦN ĐIỀN ĐÁP SỐ}
+\begin{bt}
+	Một con lắc đơn có chiều dài $1$\,m. Kéo cho dây làm với đường thẳng đứng một góc $45^\circ$ rồi thả tự do. Bỏ qua tác dụng của lực cản, lực ma sát, lấy $g = 9{,}8$\,m/s$^2$. Chọn mốc tính thế năng tại vị trí cân bằng của con lắc. Tốc độ của vật nặng tại vị trí vật có động năng bằng thế năng là bao nhiêu m/s? (làm tròn đến hàng phần mười).
+	\loigiai{
+		(Sử dụng bảo toàn cơ năng để tính tốc độ của vật).
+	}
+\end{bt}
+
+\begin{bt}
+	Một vật có khối lượng $500$\,g nằm trên đỉnh của một mặt phẳng nghiêng có chiều dài $14$\,m, nghiêng góc $30^\circ$ so với mặt phẳng ngang. Lấy $g = 10$\,m/s$^2$, chọn mốc tính thế năng tại chân mặt phẳng nghiêng và bỏ qua lực cản của môi trường. Thế năng trọng trường của vật là bao nhiêu J?
+	\loigiai{
+		(Tính thế năng trọng trường $W = mg h$ với $h$ là độ cao từ đỉnh đến mốc chọn).
+	}
+\end{bt}
+
+\begin{bt}
+	\immini{
+	Một thanh dài $1$\,m, khối lượng $m = 1{,}5$\,kg. Một đầu thanh được gắn vào trần nhà nhờ một bản lề, đầu kia được giữ bằng một dây treo thẳng đứng. Trọng tâm của thanh cách bản lề một đoạn $d = 0{,}4$\,m. Lấy $g = 10$\,m/s$^2$. Lực căng của dây là bao nhiêu N?
+}
+{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+	\def \R{2}
+	\path 
+	(0:0) coordinate (O)
+	+(0:4) coordinate (C)
+	+(-30:4) coordinate (B)
+	($(O)!.4!(B)$) coordinate (A)
+	($(O)!(B)!(C)$) coordinate (K)
+	
+	
+	;
+	\fill[pattern = north east lines] (O)rectangle ++(4,.25);
+	\draw[thick] (O)--++(4,0);
+	\draw[ultra thick] (O)--(B);
+	\draw (K)--(B);
+	\draw[dashed] (O) to[bend left = -30] node[midway,below] {$d$} (A);
+	\foreach \x/\g in {B/-90,A/-90,O/-150}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+
+}
+	\loigiai{
+		(Dùng điều kiện cân bằng mô men lực quanh bản lề để xác định lực căng).
+	}
+\end{bt}
+
+\begin{bt}
+	Một chiếc xe mô tô có khối lượng $220$\,kg đang chạy với tốc độ $14$\,m/s. Công cần thực hiện để tăng tốc xe lên tốc độ $19$\,m/s$^2$ là bao nhiêu kJ? (lấy làm tròn đến hàng đơn vị).
+	\loigiai{
+		(Sử dụng công thức động năng $W = \frac{1}{2} m (v_f^2 - v_i^2)$ để tính công cần thực hiện).
+	}
+\end{bt}
+
+
+\subsection{PHẦN TỰ LUẬN}
+
+\begin{bt}
+	Một thanh chắn đường, dài $10$\,m, trọng lượng $2000$\,N và trọng tâm $G$ cách đầu bên trái $A$ $2$\,m. Thanh có thể quay quanh một trục nằm ngang $O$ ở cách đầu bên trái $3$\,m. Ở đầu trái $A$ có treo vật trọng lượng $500$\,N. Để giữ thanh đó nằm ngang thì lực tác dụng vào đầu bên phải $B$ là bao nhiêu?
+	\loigiai{
+		(Sử dụng phương trình cân bằng mô men để xác định lực tác dụng tại $B$).
+	}
+\end{bt}
+\begin{bt}
+	\immini{
+	Một vật khối lượng $m = 500$\,g được ném theo phương ngang, từ độ cao $h_0 = 45$\,m so với mặt đất với vận tốc ban đầu $v_0 = 20$\,m/s. Bỏ qua sức cản không khí. Lấy $g = 10$\,m/s$^2$. Chọn mốc tính thế năng trọng trường là mặt đất.
+	\begin{enumerate}[a)]
+		\item Tính cơ năng của vật.
+		\item Áp dụng định luật bảo toàn cơ năng, tính tốc độ của vật ngay khi nó chạm đất tại $D$.
+		\item Tính động năng, thế năng của vật sau $1$ giây kể từ lúc ném.
+	\end{enumerate}
+}
+{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+	\def \R{2}
+	\path 
+	(0:0) coordinate (O)
+	+(0:4) coordinate (x)
+	+(-90:4) coordinate (y)
+	(3.5,-3) coordinate (D)
+	
+	;
+	\draw[-stealth] (O)--(x) node[above] {$x$};
+	\draw[-stealth,ultra thick] (O)--++(1,0) node[above] {$\vec{v}_0$};
+	
+	\draw[-stealth] (O)--(y) node[below right] {$y$};
+	\draw (-1,-3)--++(5,0);
+	\draw (O) parabola (D);
+	
+	\foreach \x/\g in {O/90,D/-90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+\end{tikzpicture}
+}
+	\loigiai{
+		(Sử dụng bảo toàn cơ năng để giải quyết các yêu cầu bài toán).
+	}
+\end{bt}

@@ -1,0 +1,732 @@
+\begin{name}{PHIẾU BÀI}
+	{BÀI TOÁN THỜI GIAN}
+	{TOÁN 4}
+	{\namhoc}
+\end{name}
+%\luuloigiaibt
+\Opensolutionfile{ansbt}[Ans/LoigiaiBT1]
+
+%%%=============BT_1=============%%%
+\begin{bt}
+	Có bao nhiêu tháng trong một năm có đúng $30$ ngày? Kể tên các tháng đó.
+	\loigiai{
+		Các tháng có đúng $30$ ngày là:
+		\begin{itemize}
+			\item Tháng tư
+			\item Tháng sáu
+			\item Tháng chín
+			\item Tháng mười một
+		\end{itemize}
+		Vậy có $4$ tháng trong một năm có đúng $30$ ngày.
+	}
+\end{bt}
+%%%=============BT_2=============%%%
+\begin{bt}
+	Nếu ngày hôm kia là thứ Hai, thì còn bao nhiêu ngày nữa kể từ hôm nay đến thứ Bảy?
+	\choicefive
+	{$2$}
+	{\True $3$}
+	{$4$}
+	{$5$}
+	{$6$}
+	\loigiai{
+		Ngày hôm kia là thứ Hai $\Rightarrow$ hôm qua là thứ Ba $\Rightarrow$ hôm nay là thứ Tư.\\
+		Từ thứ Tư đến thứ Bảy là $3$ ngày.
+	}
+\end{bt}
+%%%=============BT_3=============%%%
+\begin{bt}
+	Nếu ngày hôm kia là Chủ nhật, thì còn bao nhiêu ngày nữa kể từ hôm nay đến Chủ nhật?
+	\choicefive
+	{$2$}
+	{$3$}
+	{$4$}
+	{\True $5$}
+	{$6$}
+	\loigiai{
+		Ngày hôm kia là Chủ nhật $\Rightarrow$ hôm qua là thứ Hai $\Rightarrow$ hôm nay là thứ Ba.\\
+		Từ thứ Ba đến Chủ nhật là $5$ ngày.
+	}
+\end{bt}
+%%%=============BT_4=============%%%
+\begin{bt}
+	Ba ngày trước hôm qua là ngày liền trước Chủ nhật. Hỏi ngày mai sẽ là thứ mấy?
+	\loigiai{
+		Ngày liền trước Chủ nhật là thứ Bảy $\Rightarrow$ hôm qua là thứ Bảy.\\
+		Vậy hôm nay là Chủ nhật.\\
+		Ngày mai sẽ là thứ Hai.
+	}
+\end{bt}
+%%%=============BT_5=============%%%
+\begin{bt}
+	\immini{
+		Một chiếc đồng hồ đang chỉ $7$ giờ $30$ phút. Hỏi sau $40$ phút nữa, kim phút sẽ chỉ vào số nào trên mặt đồng hồ?
+		\choicefive
+		{\True $2$}
+		{$4$}
+		{$6$}
+		{$8$}
+		{$10$}
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\tikzset{shaded/.style args={#1:#2:#3 @ #4}{
+					left color=#1, right color=#3, middle color=#2, shading angle=#4
+			}}
+			\tikzset{pics/.cd, clock/.style args={#1:#2:#3}{code={
+						\tikzset{x=0.75ex, y=0.75ex, every path/.style={line cap=round}}
+						\shade [shaded=black!75:black!50:black!25 @ 225] circle [radius=13];
+						\shade [shaded=black!75:black!50:black!25 @ 45]  circle [radius=12.5];
+						\fill [black!90] circle [radius=12];
+						\foreach \i [evaluate={\j=90-\i*30; \k=mod(\i,3)==0;\m=int(\i*5);}] in {1,...,12}
+						\draw [white, line width=\k ? .4ex : .2ex] (\j:11.5) -- (\j:11-\k)
+						(\j:10) node [anchor=\j, text=black!20, font=\sffamily] {\tiny\textcolor{white}{\i}}; %{\expandafter\uppercase\expandafter{\romannumeral\i}};% Số La Mã
+						\shade [inner color=white, outer color=black, opacity=0.25] circle [radius=12];
+						\fill [gray!50, rotate=90-#1*30-#2/2-#3/120,
+						rounded corners=.5ex, drop shadow={fill=black, opacity=0.5}]
+						(-3/2,3/4) -- (-3/2,-3/4) -- (7,0) -- cycle;%Kim giờ
+						\fill  [gray!50, rotate=90-#2*6-#3/60,
+						rounded corners=0.5ex, drop shadow={fill=black, opacity=0.5}]
+						(-3/2,3/4) -- (-3/2,-3/4) -- (11,0) -- cycle;%Kim phút
+						
+						fill [red!75!black, drop shadow={fill=black, opacity=0.5}, rotate=90-#3*6] (0,-.1ex) rectangle (11,.1ex);%Kim giây
+						\shade [shaded=black!30:black!5:black!10 @ 225] circle [radius=1];%Nút tròn
+						\shade [shaded=black!30:black!5:black!10 @ 45] circle [radius=3/4];%Nút tròn nhỏ
+						\fill [rotate=90,white, opacity=1/16] (0:11) arc (0:180:11)
+						.. controls ++(-45:10) and ++(135:10) .. cycle;% Hình bát quái
+			}}}
+			\pic[scale=.7] at (0,0) {clock={7:30:0}};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Sau $40$ phút, thời gian sẽ là $8$ giờ $10$ phút.\\
+		Kim phút lúc này chỉ vào số $2$ trên mặt đồng hồ (ứng với phút thứ $10$).\\
+		Vậy kim phút sẽ chỉ vào số $2$.
+	}
+\end{bt}
+%%%=============BT_6=============%%%
+\begin{bt}
+	Trong phòng của Cathy có hai chiếc đồng hồ. Một trong hai chiếc chạy chậm $25$ phút. Hiện tại nó đang chỉ $7$ giờ $40$ phút. Chiếc đồng hồ thứ hai chạy nhanh hơn $15$ phút. Hỏi bây giờ đồng hồ thứ hai đang chỉ mấy giờ?
+	
+	\choicefive
+	{$7$ giờ $15$ phút}
+	{$7$ giờ $25$ phút}
+	{$7$ giờ $55$ phút}
+	{$8$ giờ $05$ phút}
+	{\True $8$ giờ $20$ phút}
+	
+	\loigiai{
+		Thời gian thực tế là:
+		\[
+		7\,\text{giờ}\,40\,\text{phút} + 25\,\text{phút} = 8\,\text{giờ}\,05\,\text{phút}
+		\]
+		Đồng hồ thứ hai chạy nhanh hơn $15$ phút, nên sẽ chỉ:
+		\[
+		8\,\text{giờ}\,05\,\text{phút} + 15\,\text{phút} = 8\,\text{giờ}\,20\,\text{phút}
+		\]
+	}
+\end{bt}
+%%%=============BT_7=============%%%
+\begin{bt}
+	Năm $2012$ là năm nhuận, nghĩa là tháng hai có $29$ ngày. Vào ngày $15$ tháng $3$ năm $2012$, những chú vịt con nhà ông của bạn được $20$ ngày tuổi. Hỏi chúng đã nở vào ngày nào?
+	
+	\choicefive
+	{Ngày $19$ tháng $2$}
+	{Ngày $21$ tháng $2$}
+	{Ngày $23$ tháng $2$}
+	{\True Ngày $24$ tháng $2$}
+	{Ngày $26$ tháng $2$}
+	
+	\loigiai{
+		Số ngày tính ngược lại là:
+		\[
+		29\ (\text{ngày trong tháng 2}) - (20 - 15) = 24
+		\]
+		Vậy những chú vịt con nở vào ngày $24$ tháng $2$.
+	}
+\end{bt}
+%%%=============BT_8=============%%%
+\begin{bt}
+	Trong các đáp án sau, đại lượng nào gần đúng nhất với độ dài của một ngày?
+	\choicefive
+	{Nửa ngày}
+	{$2$ ngày}
+	{$23$ giờ}
+	{$26$ giờ}
+	{\True $1\,410$ phút}
+	
+	\loigiai{
+		\begin{itemize}
+			\item Nửa ngày $=$ $12$ giờ $=$ $24$ giờ $-12$ giờ
+			\item $2$ ngày $=$ $48$ giờ
+			\item $23$ giờ $=$ $24$ giờ $-1$ giờ
+			\item $26$ giờ $=$ $24$ giờ $+2$ giờ
+			\item $1\,410$ phút $=$ $23$ giờ $30$ phút $\approx$ gần $1$ ngày
+		\end{itemize}
+		Vậy đáp án gần đúng nhất là $1\,410$ phút.
+	}
+\end{bt}
+%%%=============BT_9=============%%%
+\begin{bt}
+	Lana là học sinh lớp $4$. Trong các đáp án sau, giá trị nào là gần đúng nhất với tuổi của em?
+	
+	\choicefive
+	{$120$ giờ}
+	{$120$ ngày}
+	{$120$ tuần}
+	{\True $120$ tháng}
+	{$120$ năm}
+	
+	\loigiai{
+		Học sinh lớp $4$ thường khoảng $10$ tuổi.\\
+		$120$ tháng = $10$ năm là gần đúng nhất.\\
+		Các lựa chọn khác sai lệch nhiều so với độ tuổi thực tế.
+	}
+\end{bt}
+%%%=============BT_10=============%%%
+\begin{bt}
+	May rời khỏi nhà lúc $10$ giờ $15$ phút sáng để đi mua đồ. Cô ấy ăn trưa trước khi trở về và về đến nhà lúc $15$ giờ $30$ phút. Hỏi May đã ở ngoài nhà tổng cộng bao nhiêu phút?
+	
+	\loigiai{
+		Tổng thời gian May ở ngoài nhà là:
+		\[
+		45 + 60 + 60 + 60 + 60 + 30 = 315\,\text{(phút)}.
+		\]
+	}
+\end{bt}
+%%%=============BT_11=============%%%
+\begin{bt}
+	Trên hành tinh Kangaroo, mỗi năm có $20$ tháng Kang, mỗi tháng có $6$ tuần Kang. Hỏi trong một phần tư năm Kang có bao nhiêu tuần Kang?
+	
+	\choicefive
+	{$9$}
+	{$30$}
+	{$60$}
+	{\True $90$}
+	{$120$}
+	
+	\loigiai{
+		Số tuần Kang trong một năm Kang là:
+		\[
+		20 \times 6 = 120\,\text{(tuần)}
+		\]
+		Số tuần trong một phần tư năm:
+		\[
+		120 : 4 = 30\,\text{(tuần)}
+		\]
+	}
+\end{bt}
+%%%=============BT_12=============%%%
+\begin{bt}
+	Có bao nhiêu phút trong $2$ tuần?
+	
+	\choicefive
+	{$2 \times 7 \times 24$}
+	{\True $(7 + 7) \times 24 \times 60$}
+	{$2 \times 7 \times 12 \times 60$}
+	{$2 \times 24 \times 60$}
+	{$(7 + 7) \times 12 \times 60$}
+	
+	\loigiai{
+		Một tuần có $7$ ngày, mỗi ngày có $24$ giờ, mỗi giờ có $60$ phút.\\
+		Số phút trong $2$ tuần là:
+		\[
+		2 \times 7 \times 24 \times 60 = (7 + 7) \times 24 \times 60
+		\]
+	}
+\end{bt}
+%%%=============BT_13=============%%%
+\begin{bt}
+	Một chuyến xe khách rời bến sau mỗi $45$ phút. Nếu chuyến đầu rời bến lúc $6$ giờ $45$ phút sáng, hỏi chuyến thứ năm rời bến lúc mấy giờ?
+	
+	\loigiai{
+		Mỗi chuyến cách nhau $45$ phút, vậy chuyến thứ năm rời bến sau $4$ khoảng $45$ phút, tức là:
+		\[
+		6\,\text{g}45\,\text{p} + 4 \times 45\,\text{p} = 9\,\text{g}45\,\text{p}
+		\]
+		Vậy chuyến thứ năm rời bến lúc $9$ giờ $45$ phút.
+	}
+\end{bt}
+%%%=============BT_14=============%%%
+\begin{bt}
+	Max rời khỏi nhà lúc $6$ giờ $55$ phút sáng và đến trường lúc $7$ giờ $32$ phút sáng. Bạn của Max là Min đến trường lúc $7$ giờ $45$ phút và cô ấy đi mất ít hơn Max $12$ phút. Hỏi Min đã rời khỏi nhà lúc mấy giờ?
+	
+	\loigiai{
+		Thời gian Max đến trường là:
+		\[
+		7\,\text{g}32\,\text{p} - 6\,\text{g}55\,\text{p} = 37\,\text{phút}
+		\]
+		Thời gian Min đến trường là:
+		\[
+		37 - 12 = 25\,\text{phút}
+		\]
+		Min đến trường lúc $7$ giờ $45$ phút nên cô ấy rời nhà lúc:
+		\[
+		7\,\text{g}45\,\text{p} - 25\,\text{p} = 7\,\text{g}20\,\text{p}
+		\]
+	}
+\end{bt}
+%%%=============BT_15=============%%%
+\begin{bt}
+	Min đi ngủ lúc $9$ giờ $30$ phút tối và thức dậy lúc $6$ giờ $45$ phút sáng hôm sau. Anh trai của cô là Max ngủ nhiều hơn $1$ giờ $50$ phút so với Min. Hỏi Max đã ngủ bao nhiêu giờ và phút?
+	
+	\loigiai{
+		Thời gian Min đã ngủ là:
+		\[
+		6\,\text{g}45\,\text{p} + 12\,\text{g} - 9\,\text{g}30\,\text{p} = 9\,\text{g}15\,\text{p}
+		\]
+		Thời gian Max đã ngủ là:
+		\[
+		9\,\text{g}15\,\text{p} + 1\,\text{g}50\,\text{p} = 11\,\text{g}5\,\text{p}
+		\]
+	}
+\end{bt}
+%%%=============BT_16=============%%%
+\begin{bt}
+	Max lớn hơn Min $1$ năm $1$ ngày. Max sinh ngày $1$ tháng $1$ năm $2002$. Hỏi Min sinh ngày nào?
+	
+	\choicefive
+	{\True Ngày $2$ tháng $1$ năm $2003$}
+	{Ngày $2$ tháng $1$ năm $2001$}
+	{Ngày $31$ tháng $12$ năm $2000$}
+	{Ngày $31$ tháng $12$ năm $2002$}
+	{Ngày $31$ tháng $12$ năm $2003$}
+	
+	\loigiai{
+		Nếu Max sinh ngày $01/01/2002$ và lớn hơn Min $1$ năm $1$ ngày, thì Min phải sinh sau ngày $01/01/2002$ đúng $1$ năm $1$ ngày, tức là ngày $02/01/2003$.
+	}
+\end{bt}
+%%%=============BT_17=============%%%
+\begin{bt}
+	Một tiết học bắt đầu lúc $8$ giờ $10$ phút. Tiết học kéo dài $1$ giờ $10$ phút. Hỏi tiết học kết thúc lúc mấy giờ?
+	
+	\loigiai{
+		Thời gian kết thúc là:
+		\[
+		8\,\text{g}10\,\text{p} + 1\,\text{g}10\,\text{p} = 9\,\text{g}20\,\text{p}
+		\]
+		Vậy tiết học kết thúc lúc $9$ giờ $20$ phút.
+	}
+\end{bt}
+%%%=============BT_18=============%%%
+\begin{bt}
+	Một trận bóng đá gồm $2$ hiệp, mỗi hiệp kéo dài $45$ phút và có nghỉ giữa hiệp $15$ phút. Nếu trận đấu bắt đầu lúc $13$ giờ (1:00 PM), hỏi nó sẽ kết thúc lúc mấy giờ (nếu không có hiệp phụ)?
+	
+	\choicefive
+	{$13$ giờ $45$ phút}
+	{$14$ giờ}
+	{$14$ giờ $30$ phút}
+	{\True $14$ giờ $45$ phút}
+	{$14$ giờ $45$ phút}
+	
+	\loigiai{
+		Tổng thời gian trận đấu:
+		\[
+		45 + 45 + 15 = 105\,\text{phút}
+		\]
+		Từ $13$ giờ, cộng thêm $105$ phút sẽ đến $14$ giờ $45$ phút.
+	}
+\end{bt}
+%%%=============BT_19=============%%%
+\begin{bt}
+	Biết hiện tại là tháng Hai.
+	\begin{enumerate}
+		\item Sau $5$ tháng nữa sẽ là tháng mấy?
+		\item Sau $100$ tháng nữa sẽ là tháng mấy?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Từ tháng Hai, cộng thêm $5$ tháng $\Rightarrow$ rơi vào tháng Bảy.
+			\item $100 : 12 = 8$ dư $4$ $\Rightarrow$ sau $100$ tháng là sau $8$ năm và $4$ tháng.\\
+			Từ tháng Hai cộng thêm $4$ tháng $\Rightarrow$ rơi vào tháng Sáu.
+		\end{enumerate}
+	}
+\end{bt}
+%%%=============BT_20=============%%%
+\begin{bt}
+	Max lớn hơn bạn gái Min $52$ ngày. Sinh nhật Max năm nay rơi vào thứ Ba của tháng Ba. Hỏi sinh nhật của Min năm nay rơi vào thứ mấy?
+	
+	\loigiai{
+		Chênh lệch $52$ ngày $\Rightarrow$ lấy $52 : 7 = 7$ dư $3$.\\
+		Nghĩa là thứ trong tuần của Min sẽ cách thứ Ba $3$ ngày.\\
+		Vậy sinh nhật Min rơi vào thứ Sáu.
+	}
+\end{bt}
+%%%=============BT_21=============%%%
+\begin{bt}
+	Biết ngày $28$ tháng $2$ năm $2018$ là thứ Tư. Hỏi ngày $1$ tháng $6$ năm $2018$ là thứ mấy?
+	
+	\loigiai{
+		Số ngày từ $28/2$ đến $1/6$ là:
+		\[
+		31\ (\text{tháng 3}) + 30\ (\text{tháng 4}) + 31\ (\text{tháng 5}) + 1 = 93\,\text{(ngày)}
+		\]
+		Ta có: $93 : 7 = 13$ dư $2$\\
+		Vậy thứ của ngày $1/6$ sẽ là sau $2$ ngày kể từ thứ Tư $\Rightarrow$ là thứ Sáu.
+	}
+\end{bt}
+%%%=============BT_22=============%%%
+\begin{bt}
+	Biết ngày $2$ tháng $10$ năm $2017$ là thứ Hai. Hỏi ngày $1$ tháng $9$ năm $2017$ là thứ mấy?
+	
+	\loigiai{
+		Số ngày từ $1/9$ đến $2/10$ là:
+		\[
+		1\ (\text{ngày 2/10}) + 30\ (\text{ngày trong tháng 9}) = 31\,\text{(ngày)}
+		\]
+		Ta có: $31 : 7 = 4$ dư $3$\\
+		Nghĩa là $1/9$ cách $2/10$ (thứ Hai) $3$ ngày về trước $\Rightarrow$ là thứ Sáu.
+	}
+\end{bt}
+%%%=============BT_23=============%%%
+\begin{bt}
+	Giả sử hiện tại là tháng Mười Hai. Sau $100$ tháng nữa sẽ là tháng mấy?
+	
+	\choicefive
+	{Tháng Một}
+	{Tháng Hai}
+	{Tháng Ba}
+	{\True Tháng Tư}
+	{Tháng Năm}
+	
+	\loigiai{
+		Chia $100 : 12 = 8$ dư $4$ $\Rightarrow$ sau $100$ tháng là sau $8$ năm và $4$ tháng.\\
+		Từ tháng Mười Hai cộng thêm $4$ tháng sẽ là tháng Tư.
+	}
+\end{bt}
+%%%=============BT_24=============%%%
+\begin{bt}
+	Một tháng có $3$ ngày thứ Sáu rơi vào các ngày chẵn. Hỏi ngày $14$ của tháng đó rơi vào thứ mấy?
+	
+	\loigiai{
+		Nếu có $3$ ngày thứ Sáu trùng với ngày chẵn, thì các thứ Sáu trong tháng là: $2$, $9$, $16$, $23$, $30$.\\
+		Vì có đúng $3$ thứ Sáu là ngày chẵn, nên các ngày đó là $2$, $16$, $30$.\\
+		Vậy thứ Sáu đầu tiên trong tháng là ngày $2$ $\Rightarrow$ các thứ Sáu tiếp theo là: $9$, $16$, $23$, $30$.\\
+		Ngày $14$ nằm giữa $9$ và $16$ $\Rightarrow$ ngày $14$ là thứ Tư.
+	}
+\end{bt}
+%%%=============BT_25=============%%%
+\begin{bt}
+	Vào một năm nào đó, tháng Năm có đúng $5$ ngày Chủ nhật và $4$ ngày thứ Hai. Hỏi ngày $1$ tháng Năm năm đó là thứ mấy?
+	
+	\loigiai{
+		Từ Chủ nhật đầu tiên của tháng Năm đến thứ Hai thứ năm sẽ bao gồm $29$ ngày.\\
+		Tháng Năm có $31$ ngày, vậy Chủ nhật đầu tiên có thể rơi vào ngày $1$, $2$ hoặc $3$ tháng Năm.\\
+		Nhưng do tháng Năm chỉ có $4$ ngày thứ Hai nên Chủ nhật đầu tiên không thể là ngày $1$ hoặc $2$.\\
+		Vậy Chủ nhật đầu tiên là ngày $3$, suy ra ngày $1$ tháng Năm là thứ Sáu.
+	}
+\end{bt}
+%%%=============BT_26=============%%%
+\begin{bt}
+	Vào một năm nào đó, tháng Ba có đúng $5$ ngày thứ Tư và $5$ ngày thứ Sáu. Hỏi ngày $1$ tháng Năm của năm đó là thứ mấy?
+	
+	\loigiai{
+		Từ thứ Tư đầu tiên đến thứ Tư thứ năm của tháng Ba là $28$ ngày.\\
+		Tức là thứ Tư đầu tiên rơi vào ngày $1$ tháng Ba.\\
+		Tương tự, thứ Sáu đầu tiên sẽ rơi vào ngày $3$ tháng Ba.\\
+		Vậy thứ Sáu cuối cùng sẽ rơi vào ngày:
+		\[
+		3 + 7 \times 4 = 31
+		\]
+		Do đó, ngày $31$ tháng Ba là thứ Sáu.\\
+		Chuyển sang tháng Tư: từ ngày $1$ tháng Tư đến $1$ tháng Năm là $30$ ngày.\\
+		Chia $30 : 7 = 4$ dư $2$, tức là ngày $1$ tháng Năm sẽ cách thứ Sáu $2$ ngày sau $\Rightarrow$ là Chủ nhật + 1 = thứ Hai.\\
+		Vậy ngày $1$ tháng Năm là thứ Hai.
+	}
+\end{bt}
+%%%=============BT_27=============%%%
+\begin{bt}
+	Một chiếc đồng hồ chạy chậm hơn thời gian thực $2$ phút mỗi giờ. Biết đồng hồ đã được chỉnh đúng vào lúc $0$ giờ (nửa đêm), hỏi khi đồng hồ chỉ $8$ giờ sáng thì thực tế là mấy giờ?
+	
+	\loigiai{
+		Mỗi $58$ phút trên đồng hồ này tương ứng với $60$ phút thời gian thực.\\
+		Từ $0$ giờ đến $8$ giờ là:
+		\[
+		8 \times 60 = 480\,\text{phút (trên đồng hồ chậm)}
+		\]
+		Thời gian thực tương ứng là:
+		\[
+		480 : 58 \times 60 = \dfrac{480 \times 60}{58} = 496{,}55 \approx 8\,\text{giờ}\,16\,\dfrac{4}{7}\,\text{phút}
+		\]
+		Vậy khi đồng hồ chỉ $8$ giờ thì thời gian thực là khoảng $8$ giờ $16$ phút.
+	}
+\end{bt}
+%%%=============BT_28=============%%%
+\begin{bt}
+	Max có một chiếc đồng hồ cũ, mỗi giờ nó chậm hơn đồng hồ chuẩn $5$ phút. Nếu sáng nào Max cũng chỉnh đồng hồ đúng vào lúc $7$ giờ sáng, hỏi sau đúng $1$ ngày (24 giờ), khi Max chỉnh lại thì đồng hồ cũ chỉ mấy giờ?
+	
+	\loigiai{
+		Mỗi $55$ phút trên đồng hồ cũ tương ứng với $60$ phút thực tế.\\
+		Trong $24$ giờ (tức $1440$ phút thực tế), thời gian trên đồng hồ cũ sẽ là:
+		\[
+		1440 \times \dfrac{55}{60} = 1320\,\text{phút} = 22\,\text{giờ}
+		\]
+		Vậy sau $24$ giờ, đồng hồ cũ chậm mất $2$ giờ so với thực tế.\\
+		Do đó, nếu Max chỉnh lại vào lúc $7$ giờ sáng hôm sau thì đồng hồ cũ sẽ chỉ:
+		\[
+		7 - 2 = 5\,\text{giờ}
+		\]
+	}
+\end{bt}
+%%%=============BT_29=============%%%
+\begin{bt}
+	Khi kim phút quay được $2\,008$ vòng, bắt đầu từ $10$ giờ sáng, thì khi đó là mấy giờ?
+	
+	\loigiai{
+		Mỗi giờ ($60$ phút), kim phút quay được $1$ vòng.\\
+		Vậy $2\,008$ vòng tương ứng $2\,008$ giờ.\\
+		Chia $2\,008 : 24 = 83$ dư $16$ $\Rightarrow$ sau $83$ ngày và $16$ giờ.\\
+		Từ $10$ giờ sáng cộng thêm $16$ giờ $\Rightarrow$ là $2$ giờ sáng ngày thứ $84$.
+	}
+\end{bt}
+
+\begin{bt}
+	Khi kim phút quay được $2\,008$ vòng, bắt đầu từ $10$ giờ sáng, thì khi đó là mấy giờ?
+	
+	\loigiai{
+		Mỗi vòng quay của kim phút mất $1$ giờ $\Rightarrow$ $2\,008$ vòng tương ứng $2\,008$ giờ.\\[1ex]
+		Chuyển đổi:
+		\[
+		2\,008 : 24 = 83\,\text{ngày và } 16\,\text{giờ}
+		\]
+		Vậy kim phút sẽ hoàn thành $2\,008$ vòng vào lúc:
+		\[
+		10\,\text{giờ sáng} + 16\,\text{giờ} = 2\,\text{giờ sáng hôm sau}
+		\]
+		Kết luận: Kim phút hoàn thành $2\,008$ vòng vào lúc $2$ giờ sáng ngày thứ $84$ kể từ thời điểm $10$ giờ sáng ban đầu.
+	}
+\end{bt}
+
+%%%=============BT_30=============%%%
+\begin{bt}
+	Trong $12$ giờ, hai kim đồng hồ (kim giờ và kim phút) trùng nhau bao nhiêu lần?
+	
+	\loigiai{
+		Trong $1$ giờ, kim phút quay nhanh hơn kim giờ một lượng là:
+		\[
+		1 - \dfrac{1}{12} = \dfrac{11}{12}
+		\]
+		Vậy số lần hai kim trùng nhau trong $12$ giờ là:
+		\[
+		12 \times \dfrac{11}{12} = 11\,\text{lần}
+		\]
+	}
+\end{bt}
+%%%=============BT_31=============%%%
+\begin{bt}
+	Sau bao nhiêu giờ thì hai kim đồng hồ trùng nhau lần đầu tiên kể từ $12$ giờ?
+	
+	\loigiai{
+		Trong $1$ giờ, kim phút chạy nhanh hơn kim giờ một lượng:
+		\[
+		1 - \dfrac{1}{12} = \dfrac{11}{12}
+		\]
+		Để hai kim trùng nhau, kim phút cần \lq\lq đuổi kịp\rq\rq\ kim giờ một vòng $\Rightarrow$ thời gian cần là:
+		\[
+		\dfrac{1}{\frac{11}{12}} = \dfrac{12}{11}\,\text{giờ} \approx 1\,\text{giờ}\,5\,\text{phút}\,27\,\text{giây}
+		\]
+	}
+\end{bt}
+%%%=============BT_32=============%%%
+\begin{bt}
+	Mỗi khi hai kim đồng hồ (kim giờ và kim phút) trùng nhau, số vi khuẩn trong đĩa tăng gấp $10$ lần. Từ $1$ giờ $30$ phút chiều đến $6$ giờ $30$ phút chiều cùng ngày, số lần vi khuẩn đã tăng là bao nhiêu?
+	
+	\loigiai{
+		Trong $1$ giờ, số lần hai kim trùng nhau là:
+		\[
+		\dfrac{11}{12}
+		\]
+		Trong $5$ giờ (từ $1$g$30$ đến $6$g$30$):
+		\[
+		5 \times \dfrac{11}{12} = \dfrac{55}{12} \approx 4\,\text{lần}
+		\]
+		Mỗi lần vi khuẩn tăng gấp $10$ $\Rightarrow$ tổng số lần tăng là:
+		\[
+		10 \times 4 = 40\,\text{lần}
+		\]
+	}
+\end{bt}
+%%%=============BT_33=============%%%
+\begin{bt}
+	Có $4$ chiếc đồng hồ treo tường. Chỉ có một đồng hồ chạy đúng giờ. Một cái nhanh $20$ phút, một cái chậm $20$ phút, một cái bị đứng. Hỏi bây giờ là mấy giờ?\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\tikzset{shaded/.style args={#1:#2:#3 @ #4}{
+					left color=#1, right color=#3, middle color=#2, shading angle=#4
+			}}
+			\tikzset{pics/.cd, clock/.style args={#1:#2:#3}{code={
+						\tikzset{x=0.75ex, y=0.75ex, every path/.style={line cap=round}}
+						\shade [shaded=black!75:black!50:black!25 @ 225] circle [radius=13];
+						\shade [shaded=black!75:black!50:black!25 @ 45]  circle [radius=12.5];
+						\fill [black!90] circle [radius=12];
+						\foreach \i [evaluate={\j=90-\i*30; \k=mod(\i,3)==0;\m=int(\i*5);}] in {1,...,12}
+						\draw [white, line width=\k ? .4ex : .2ex] (\j:11.5) -- (\j:11-\k)
+						(\j:10) node [anchor=\j, text=black!20, font=\sffamily] {\tiny\textcolor{white}{\i}}; %{\expandafter\uppercase\expandafter{\romannumeral\i}};% Số La Mã
+						\shade [inner color=white, outer color=black, opacity=0.25] circle [radius=12];
+						\fill [gray!50, rotate=90-#1*30-#2/2-#3/120,
+						rounded corners=.5ex, drop shadow={fill=black, opacity=0.5}]
+						(-3/2,3/4) -- (-3/2,-3/4) -- (7,0) -- cycle;%Kim giờ
+						\fill  [gray!50, rotate=90-#2*6-#3/60,
+						rounded corners=0.5ex, drop shadow={fill=black, opacity=0.5}]
+						(-3/2,3/4) -- (-3/2,-3/4) -- (11,0) -- cycle;%Kim phút
+						
+						\fill [red!75!black, drop shadow={fill=black, opacity=0.5}, rotate=90-#3*6] (0,-.1ex) rectangle (11,.1ex);%Kim giây
+						\shade [shaded=black!50:black!25:black!10 @ 225] circle [radius=1];%Nút tròn
+						\shade [shaded=black!50:black!25:black!10 @ 45] circle [radius=3/4];%Nút tròn nhỏ
+						\fill [rotate=90,white, opacity=1/16] (0:11) arc (0:180:11)
+						.. controls ++(-45:10) and ++(135:10) .. cycle;% Hình bát quái
+			}}}
+			\pic[scale=0.7] at (-4,0) {clock={4:45:0}};
+			\pic[scale=0.7] at (0,0) {clock={5:05:0}};
+			\pic[scale=0.7] at (4,0) {clock={5:25:0}};
+			\pic[scale=0.7] at (8,0) {clock={5:40:0}};
+			\foreach \x/\y in {-4/1,0/2,4/3,8/4}
+			\path(\x,-2) node[yshift=-0.5cm,scale=1.5]{Đồng hồ \y};
+		\end{tikzpicture}
+	\end{center}
+	\vspace*{-12pt}
+	\choicefive
+	{$4:45$}
+	{\True $5:05$}
+	{$5:25$}
+	{$5:40$}
+	{$12:00$}
+	\loigiai{
+		Quan sát các đồng hồ:
+		\begin{itemize}
+			\item Một đồng hồ đứng ($5:40$)
+			\item Một đồng hồ nhanh hơn đúng $20$ phút (hiển thị $5:25$)
+			\item Một đồng hồ chậm hơn $20$ phút (hiển thị $4:45$)
+			\item Một đồng hồ hiển thị $5:05$ $\Rightarrow$ hợp lý nhất là giờ hiện tại
+		\end{itemize}
+		Vậy giờ đúng là $5:05$.
+	}
+\end{bt}
+%%%=============BT_34=============%%%
+\begin{bt}
+	\immini{
+		Một chiếc đồng hồ đặc biệt có ba kim với độ dài khác nhau (kim giờ, kim phút và kim giây). Ta không phân biệt các kim, nhưng biết rằng đồng hồ chạy chính xác. Vào lúc $12$ giờ $55$ phút $30$ giây chiều, các kim ở đúng vị trí như hình bên. Hỏi vào lúc $8$ giờ $11$ phút tối, hình dáng các kim sẽ như thế nào?
+	}
+	{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\tikzset{shaded/.style args={#1:#2:#3 @ #4}{
+					left color=#1, right color=#3, middle color=#2, shading angle=#4
+			}}
+			\tikzset{pics/.cd, clock/.style args={#1:#2:#3}{code={
+						\tikzset{x=0.75ex, y=0.75ex, every path/.style={line cap=round}}
+						\shade [shaded=black!75:black!50:black!25 @ 225] circle [radius=13];
+						\shade [shaded=black!75:black!50:black!25 @ 45]  circle [radius=12.5];
+						\fill [black!90] circle [radius=12];
+						\foreach \i [evaluate={\j=90-\i*30; \k=mod(\i,3)==0;\m=int(\i*5);}] in {1,...,12}
+						\draw [white, line width=\k ? .4ex : .2ex] (\j:11.5) -- (\j:11-\k)
+						(\j:10) node [anchor=\j, text=black!20, font=\sffamily] {\tiny\textcolor{white}{\i}}; %{\expandafter\uppercase\expandafter{\romannumeral\i}};% Số La Mã
+						\shade [inner color=white, outer color=black, opacity=0.25] circle [radius=12];
+						\fill [gray!50, rotate=90-#1*30-#2/2-#3/120,
+						rounded corners=.5ex, drop shadow={fill=black, opacity=0.5}]
+						(-3/2,3/4) -- (-3/2,-3/4) -- (7,0) -- cycle;%Kim giờ
+						\fill  [gray!50, rotate=90-#2*6-#3/60,
+						rounded corners=0.5ex, drop shadow={fill=black, opacity=0.5}]
+						(-3/2,3/4) -- (-3/2,-3/4) -- (11,0) -- cycle;%Kim phút
+						
+						\fill [red!75!black, drop shadow={fill=black, opacity=0.5}, rotate=90-#3*6] (0,-.1ex) rectangle (11,.1ex);%Kim giây
+						
+						\shade [shaded=black!50:black!25:black!10 @ 225] circle [radius=1];%Nút tròn
+						\shade [shaded=black!50:black!25:black!10 @ 45] circle [radius=3/4];%Nút tròn nhỏ
+						\fill [rotate=90,white, opacity=1/16] (0:11) arc (0:180:11)
+						.. controls ++(-45:10) and ++(135:10) .. cycle;% Hình bát quái
+			}}}
+			\pic[scale=0.7] at (-4,0) {clock={12:55:30}};
+			%\foreach \x/\y in {-4/1,0/2,4/3,8/4}
+			%\path(\x,-2) node[yshift=-0.5cm,scale=1.5]{Đồng hồ \y};
+		\end{tikzpicture}
+	}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\tikzset{shaded/.style args={#1:#2:#3 @ #4}{
+					left color=#1, right color=#3, middle color=#2, shading angle=#4
+			}}
+			\tikzset{pics/.cd, clock/.style args={#1:#2:#3}{code={
+						\tikzset{x=0.75ex, y=0.75ex, every path/.style={line cap=round}}
+						\shade [shaded=black!75:black!50:black!25 @ 225] circle [radius=13];
+						\shade [shaded=black!75:black!50:black!25 @ 45]  circle [radius=12.5];
+						\fill [black!90] circle [radius=12];
+						\foreach \i [evaluate={\j=90-\i*30; \k=mod(\i,3)==0;\m=int(\i*5);}] in {1,...,12}
+						\draw [white, line width=\k ? .4ex : .2ex] (\j:11.5) -- (\j:11-\k)
+						(\j:10) node [anchor=\j, text=black!20, font=\sffamily] {\tiny\textcolor{white}{\i}}; %{\expandafter\uppercase\expandafter{\romannumeral\i}};% Số La Mã
+						\shade [inner color=white, outer color=black, opacity=0.25] circle [radius=12];
+						\fill [gray!50, rotate=90-#1*30-#2/2-#3/120,
+						rounded corners=.5ex, drop shadow={fill=black, opacity=0.5}]
+						(-3/2,3/4) -- (-3/2,-3/4) -- (7,0) -- cycle;%Kim giờ
+						\fill  [gray!50, rotate=90-#2*6-#3/60,
+						rounded corners=0.5ex, drop shadow={fill=black, opacity=0.5}]
+						(-3/2,3/4) -- (-3/2,-3/4) -- (11,0) -- cycle;%Kim phút
+						
+						\fill [red!75!black, drop shadow={fill=black, opacity=0.5}, rotate=90-#3*6] (0,-.1ex) rectangle (11,.1ex);%Kim giây
+						\shade [shaded=black!50:black!25:black!10 @ 225] circle [radius=1];%Nút tròn
+						\shade [shaded=black!50:black!25:black!10 @ 45] circle [radius=3/4];%Nút tròn nhỏ
+						\fill [rotate=90,white, opacity=1/16] (0:11) arc (0:180:11)
+						.. controls ++(-45:10) and ++(135:10) .. cycle;% Hình bát quái
+			}}}
+			\pic[scale=0.7] at (-3,0) {clock={8:11:0}};
+			\pic[scale=0.7] at (0,0) {clock={8:00:10}};
+			\pic[scale=0.7] at (3,0) {clock={1:40:0}};
+			\pic[scale=0.7] at (6,0) {clock={8:11:02}};
+			\pic[scale=0.7] at (9,0) {clock={11:40:10}};
+			\foreach \x/\y in {-3/(A),0/(B),3/(C),6/(D),9/(E)}
+			\path(\x,-2) node[yshift=-0.5cm,scale=1.5]{\y};
+		\end{tikzpicture}
+	\end{center}
+	\vspace*{-12pt}
+	
+	\choicefive
+	{\True Hình (A)}
+	{Hình (B)}
+	{Hình (C)}
+	{Hình (D)}
+	{Hình (E)}
+	\loigiai{
+		Giả sử:
+		\begin{itemize}
+			\item Kim dài nhất là kim phút
+			\item Kim ngắn nhất là kim giờ
+			\item Kim còn lại là kim giây
+		\end{itemize}
+		Vào lúc $8$ giờ $11$ phút tối:
+		\begin{itemize}
+			\item Kim giờ sẽ chỉ vào số $8$ (gần số $9$)
+			\item Kim phút sẽ chỉ vào số $2$ (gần số $3$)
+			\item Kim giây sẽ chỉ vào số $12$
+		\end{itemize}
+	}
+\end{bt}
+%%%=============BT_35=============%%%
+\begin{bt}
+	Trong một khoảng thời gian, mỗi buổi sáng và buổi chiều đều là \lq\lq mưa\rq\rq\ hoặc \lq\lq khô ráo\rq\rq. Tổng số buổi sáng mưa và buổi chiều mưa là $9$. Có $8$ buổi sáng khô và $7$ buổi chiều khô. Một buổi chiều mưa luôn theo sau một buổi sáng khô. Hỏi trong bao nhiêu ngày mà cả sáng và chiều đều khô ráo?
+	\loigiai{
+		Mỗi ngày gồm $2$ buổi (sáng và chiều), nên tổng số buổi là:
+		\[
+		9\ (\text{mưa}) + 8\ (\text{sáng khô}) + 7\ (\text{chiều khô}) = 24\,\text{(buổi)}.
+		\]
+		Suy ra số ngày là: $24:2=12$.\\
+		Số buổi sáng mưa và chiều mưa là $9$, nên số buổi còn lại là:
+		\[
+		24 - 8 - 7 = 9\,\text{buổi sáng và chiều đều khô}
+		\Rightarrow \boxed{9\,\text{ngày khô ráo hoàn toàn}}.
+		\]
+		\textbf{Bảng minh họa:}
+		\begin{center}
+			\renewcommand{\arraystretch}{1.2}
+			\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+				\hline
+				\textbf{Ngày} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\
+				\hline
+				Sáng & khô & khô & khô & khô & khô & khô & khô & khô & mưa & mưa & mưa & mưa \\
+				\hline
+				Chiều & mưa & mưa & mưa & mưa & khô & khô & khô & khô & khô & khô & khô & khô \\
+				\hline
+			\end{tabular}
+		\end{center}
+	}
+\end{bt}
+\Closesolutionfile{ansbt}
+\input{Ans/LoigiaiBT1}

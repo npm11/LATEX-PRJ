@@ -1,0 +1,122 @@
+
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{SỐ NGUYÊN TỐ}
+	{\chuyende}
+	{1.2.1.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Số nguyên tố}
+\begin{kttt}
+	\begin{itemize}
+		\item \emph{Số nguyên tố} là \emph{số tự nhiên} lớn hơn $1$, \emph{chỉ có hai ước} là $1$ và \emph{chính nó}.
+		\item \emph{Hợp số} là \emph{số tự nhiên} lớn hơn $1$, có \emph{nhiều hơn hai ước}.
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Số nguyên tố nhỏ nhất là số $2$.
+		\item Số $2$ là số nguyên tố chẵn duy nhất.
+		\item Số $0$ và $1$ không là số nguyên tố cũng như hợp số.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Tính chất của số nguyên tố}
+\begin{itemize}
+	\item Nếu số nguyên tố $p$ chia hết cho số nguyên tố $q$ thì $p = q$.
+	\item Nếu tích $a\cdot b\cdot c$ chia hết cho số nguyên tố $p$ thì ít nhất một thừa số của tích $a\cdot b\cdot c$ chia hết cho số nguyên tố $p$.
+	\item Nếu $a$ và $b$ không chia hết cho số nguyên tố $p$ thì tích $a\cdot b$ không chia hết cho số nguyên tố $p$.
+	\item Tồn tại vô hạn số nguyên tố.
+\end{itemize}
+\subsubsection{Cách nhận biết số nguyên tố}
+\begin{listEX}[1]
+	\item Sử dụng dấu hiệu loại trừ nhanh
+	\begin{itemize}
+		\item Số chẵn lớn hơn $2$.
+		\item Tổng các số chia hết cho $3$.
+		\item Chữ số tận cùng là $0$ và $5$.
+		\item Chia thử cho $7$.
+	\end{itemize}
+	\item Chia thử cho số nguyên tố nhỏ hơn $\sqrt{n}$, nếu không chia hết cho số nào thì số đó là số nguyên tố.
+\end{listEX}
+\subsubsection{Phân tích một số ra thừa số nguyên tố}
+\begin{itemize}
+	\item Phân tích một số tự nhiên lớn hơn $1$ ra thừa số nguyên tố là viết số đó dưới dạng tích các thừa số nguyên tố.
+	\item Dạng phân tích thừa số nguyên tố của mỗi số nguyên tố là chính số đó.
+	\item Mọi hợp số đều phân tích được ra thừa số nguyên tố và phân tích đó là duy nhất:
+	\[
+	A = p_1^{m_1} \cdot p_2^{m_2} \cdot \ldots \cdot p_k^{m_k}.
+	\]
+	Trong đó $p_i$ là các số nguyên tố với $\forall i = 1, \ldots, k$; $m_i$ là các số nguyên dương với $\forall i = 1, \ldots, k$.
+\end{itemize}
+\subsubsection{Số các ước số và tổng các ước của một số}
+\begin{itemize}
+	\item Giả sử số nguyên dương $n = p_1^{m_1} \cdot p_2^{m_2} \cdots p_k^{m_k}$, trong đó $p_i$ là các số nguyên tố, $m_i$ là các số nguyên dương với $\forall i = 1,\ldots,k$. Khi đó:
+	\begin{itemize}
+		\item Số các ước số nguyên dương của $n$ là
+		\[
+		(m_1 + 1)(m_2 + 1) \cdots (m_k + 1).
+		\]\vspace*{-12pt}
+		\item Tổng các ước số nguyên dương của $n$ là
+		\[
+		S(n) = (1 + p_1 + p_1^2 + \cdots + p_1^{m_1})(1 + p_2 + \cdots + p_2^{m_2}) \cdots (1 + p_k + \cdots + p_k^{m_k}).
+		\]
+		Hoặc tổng quát
+		\[
+		S(n) = \prod_{i=1}^k \left( \frac{p_i^{m_i+1} - 1}{p_i - 1} \right).
+		\]
+		\item Số các số tự nhiên nhỏ hơn $n$ và nguyên tố cùng nhau với $n$ (hàm Euler $\varphi(n)$) là
+		\[
+		\varphi(n) = n \left( 1 - \frac{1}{p_1} \right)\left( 1 - \frac{1}{p_2} \right) \cdots \left( 1 - \frac{1}{p_k} \right).
+		\]
+		Đặc biệt $\varphi(p) = p - 1$, $\varphi(p^k) = p^k - p^{k-1}$ với $p$ là số nguyên tố.
+	\end{itemize}
+\end{itemize}
+\subsubsection{Một số định lý liên quan}
+\begin{itemize}
+	\item \emph{Định lý Chebyshev:} Trong khoảng từ số tự nhiên $n$ đến số tự nhiên $2n$ có ít nhất một số nguyên tố ($n > 2$).
+	\item \emph{Định lý Vinogradov:} Mọi số lẻ lớn hơn $3^3$ là tổng của $3$ số nguyên tố.
+	\item \emph{Định lý Dirichlet:} Tồn tại vô số số nguyên tố $p$ có dạng: $p = ax + b$ ($x, a, b \in \mathbb{N};\ a, b$ là $2$ số nguyên tố cùng nhau).
+\end{itemize}
+
+\subsubsection{Số nguyên tố cùng nhau}
+\begin{itemize}
+	\item Cho hai số nguyên $a$ và $b$. Nếu ƯCLN$(a;b)=1$ thì ta nói $a$ và $b$ là nguyên tố cùng nhau.
+	\begin{itemize}
+		\item Không bắt buộc bản thân mỗi số phải là số nguyên tố.
+		\item Chỉ cần chúng không có ước số chung nào ngoài $1$.
+	\end{itemize}
+	\item Tính chất
+	\begin{itemize}
+		\item Nếu ƯCLN$(a;b) = 1$, thì tồn tại các số nguyên $x, y$ sao cho:
+		\[
+		ax + by = 1 \, \text{\textcolor{black}{(Định lý Bezout)}}
+		\]
+		\item Nếu $a$ nguyên tố và $a \nmid b$, thì $a$ và $b$ \emph{nguyên tố cùng nhau}.
+		\item Nếu $a$ và $b$ nguyên tố cùng nhau, thì
+		\begin{itemize}
+			\item $a^n$ và $b^n$ cũng nguyên tố cùng nhau.
+			\item $a \bmod b$ vẫn nguyên tố cùng nhau với $b$ (Số dư của $a:b$ và $b$ là hai số nguyên tố cùng nhau).
+		\end{itemize}
+	\end{itemize}
+	\item Ví dụ
+	\begin{center}
+		\begin{longtable}{ccccc}
+			\hline
+			\emph{Số thứ nhất} & \emph{Số thứ hai} & \emph{ƯCLN} & \emph{Nguyên tố cùng nhau?} \\
+			\hline
+			$8$   & $15$  & $1$ & \checkmark \ Có \\
+			$6$   & $9$   & $3$ & \color{magenta}{\ding{55}} \ \color{black}Không \\
+			$7$   & $20$  & $1$ & \checkmark \ Có \\
+			$12$  & $13$  & $1$ & \checkmark \ Có \\
+			$6$   & $35$  & $1$ & \checkmark \ Có \\
+			\hline
+		\end{longtable}
+	\end{center}
+\end{itemize}
+
+\end{tomtat}

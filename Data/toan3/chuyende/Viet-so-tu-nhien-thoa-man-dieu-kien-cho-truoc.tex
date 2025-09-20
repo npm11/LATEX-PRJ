@@ -1,0 +1,425 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{VIẾT SỐ TỰ NHIÊN THỎA MÃN ĐIỀU KIỆN CHO TRƯỚC}
+	{LỚP 3}
+	%	{}
+	{Năm học: \namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\subsection{KIẾN THỨC, KĨ NĂNG CẦN CÓ}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Cấu tạo số, vị trí các hàng, giá trị của các chữ số tại các hàng 
+	\item So sánh, sắp xếp các số có nhiều chữ số
+\end{enumerate}
+\subsection{TÓM TẮT LÝ THUYẾT}
+\subsubsection{Số tự nhiên}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	 \item Các số $0$; $1$; $2$; $3$; $4$; $\ldots$ là các số tự nhiên.
+	\begin{enumerate}[\color{mautuongphan}$+$]
+		\item Số $0$ là số tự nhiên bé nhất. Không có số tự nhiên lớn nhất.
+		\item Số chẵn là các số tự nhiên có chữ số hàng đơn vị là $0$; $2$; $4$; $6$; $8$.
+		\item Số lẻ là các số tự nhiên có chữ số hàng đơn vị là $1$; $3$; $5$; $7$; $9$. 
+		\item Số tự nhiên liên tiếp. Số chẵn liên tiếp. Số lẻ liên tiếp.
+	\end{enumerate}
+	\item Có thể biểu diễn dãy số tự nhiên trên tia số:
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \Large, scale = 1]
+			\def\xmin{0}
+			\def\xmax{8}
+			\draw [->] (\xmin,0)--(\xmax,0) node[below] {};
+			\foreach \x in {0,1,2,3,4,5}
+			\draw (\x,0.1)--(\x,-0.1) node [below=2mm] {$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{enumerate}[\color{mautuongphan}$+$]
+	\item Mỗi số tự nhiên $a$ được biểu diễn bởi một điểm $a$ trên tia số và ngược lại, mỗi điểm $a$ trên tia số ứng với số tự nhiên $a$. 
+	\item Số $0$ ứng với điểm gốc của tia số.
+	\begin{vidu}
+		Điểm $2$ biểu diễn số $2$. Số $3$ được biểu diễn bởi điểm $3$.
+	\end{vidu}
+	\item Trên tia số, cho $a$ là số tự nhiên~($a$ khác $0$), những số đứng bên phải số $a$ thì lớn hơn $a$, đứng bên trái số $a$ thì nhỏ hơn $a$.
+\end{enumerate}
+\end{enumerate}
+\subsubsection{Số và chữ số. Cấu tạo thập phân của số tự nhiên}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+\item Số tự nhiên cấu tạo từ $10$ chữ số  $0$; $1$; $2$; $3$; \ldots; $8$; $9$. 
+\item Có thể dùng các chữ cái (viết thường) để viết các số tự nhiên, mỗi chữ cái thay cho một chữ số.
+	\begin{vidu}
+		$\overline{abc}$, $\overline{abcd}$ ($a$ khác $0$ ;  $a$, $b$, $c$, $d$  là các chữ số).
+	\end{vidu}
+	\item Cấu tạo thập phân của số tự nhiên:
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, scale = 1,draw=mautuongphan,fill=mautuongphan]
+			\draw[xstep = 1, ystep = 3] (1,0) grid (13,3);
+			\draw[] (1,3) rectangle +(3,1);
+			\draw[] (4,3) rectangle +(3,1);
+			\draw[] (7,3) rectangle +(3,1);
+			\draw[] (10,3) rectangle +(3,1);
+			\draw[] (-1,3) rectangle +(2,1);
+			\draw[] (-1,0) rectangle +(2,3);
+			\path
+			(1.5,3) node[rotate=-90,right] {Trăm tỉ}
+			(2.5,3) node[rotate=-90,right] {Chục tỉ}
+			(3.5,3) node[rotate=-90,right] {Tỉ}
+			(4.5,3) node[rotate=-90,right] {Trăm triệu}
+			(5.5,3) node[rotate=-90,right] {Chục triệu}
+			(6.5,3) node[rotate=-90,right] {Triệu}
+			(7.5,3) node[rotate=-90,right] {Trăm nghìn}
+			(8.5,3) node[rotate=-90,right] {Chục nghìn}
+			(9.5,3) node[rotate=-90,right] {Nghìn}
+			(10.5,3) node[rotate=-90,right] {Trăm}
+			(11.5,3) node[rotate=-90,right] {Chục}
+			(12.5,3) node[rotate=-90,right] {Đơn vị}
+			(0,3.5) node[] {\textbf{Lớp}}
+			(0,2) node[] {\textbf{Hàng}}
+			(2.5,3.5) node[] {\textbf{Tỉ}}
+			(5.5,3.5) node[] {\textbf{Triệu}}
+			(8.5,3.5) node[] {\textbf{Nghìn}}
+			(11.5,3.5) node[] {\textbf{Đơn vị}}
+			;
+		\end{tikzpicture}
+	\end{center}
+	\item Kể từ phải sang trái, các lớp theo thứ tự từ bé đến lớn, mỗi lớp gồm $3$ hàng (xem bảng). 
+	\item Kể từ trái sang phải, một đơn vị ở hàng liền trước có giá trị gấp $10$ lần một đợn vị ở hàng liền sau.
+	\item Mỗi chữ số nằm trong một hàng nào đó thì chỉ số đơn vị thuộc hàng ấy.
+\end{enumerate}
+
+%\begin{enumerate}[\color{mautuongphan}$+$]
+%	\item Vị trí các hàng trong số có nhiều chữ số.
+%	\item Liệt kê các số thỏa mãn điều kiện cho trước theo từng hàng.
+%\end{enumerate}
+
+
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Viết số theo điều kiện cho trước}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Phân tích điều kiện cho trước, chú ý các từ khóa quan trọng.
+			\item Liệt kê các số thỏa mãn điều kiện cho trước.
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+\begin{vd}%[MS+ CLUB]%[ID]
+	Viết các số tự nhiên có hai chữ số mà tổng các chữ số của nó bằng $12$.
+	\loigiai{
+		\begin{phantich}
+			Các từ khóa cần quan trọng: số tự nhiên, hai chữ số, tổng các chữ số bằng $12$.
+		\end{phantich}
+		Ta có: $12=3+9=4+8=5+7=6+6$.\\
+	 Suy ra các số cần tìm là: $93$; $39$; $84$; $48$; $75$; $57$; $66$. 
+	}
+\end{vd}
+
+\begin{dang}
+	{Lập số}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Phân tích đặc điểm số cần lập, chú ý các từ khóa quan trọng.
+			\item Sử dụng các phương pháp thích hợp để lập số cần tìm
+			\begin{enumerate}[$+$]
+				\item Phương pháp liệt kê.
+				\item Phương pháp sơ đồ hình cây.
+				\item Phương pháp chọn từng số.
+			\end{enumerate}
+		\end{enumerate}
+	\end{pp}
+	\begin{note}
+		\begin{enumerate}[$\bullet$]
+			\item Số có các chữ số khác nhau (số có các chữ số đôi một khác nhau) có nghĩa là mỗi chữ số chỉ được xuất hiện một lần.
+			\item Chữ số $0$ không thể ở chữ số hàng lớn nhất.
+			\item Khi tính tổng phải nhận xét mỗi chữ số đứng ở mỗi hàng.
+		\end{enumerate}
+	\end{note}
+\end{dang}
+
+\begin{vd}%[Đề thi ..... năm ....]%[ID]
+ Cho ba chữ số $2$; $4$; $6$, hãy viết tất cả các số:
+\begin{enumerate}[\color{mautuongphan}a)]
+	\item Có ba chữ số;
+	\item Có ba chữ số khác nhau.
+\end{enumerate}
+\loigiai{
+	\begin{phantich}
+		Các từ khóa cần quan trọng: cho ba chữ số, có ba chữ số, có ba chữ số khác nhau.
+	\end{phantich}
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Từ các số $2$; $4$; $6$, ta viết được các số có ba chữ số: 
+			\begin{enumerate}[\color{mautuongphan}$-$]
+				\item Có chữ số hàng trăm là $2$:
+			\[
+			222;~224;~226;~242;~244;~246;~262;~264;~266
+			\]
+			\item Có chữ số hàng trăm là $4$:
+			\[
+			444;~442;~446;~424;~422;~426;~464;~462;~466
+			\]
+			\item Có chữ số hàng trăm là $6$:
+			\[
+			666;~662;~664;~626;~622;~624;~646;~642;~644
+			\]
+			\end{enumerate}
+			\item Từ các số $2;4;6$, ta viết được các số có ba chữ số khác nhau:\\
+			Ta có sơ đồ hình cây như sau:
+			\begin{center}
+				\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1]
+					%			\draw[very thin,gray] (0,0) grid (10,10);
+					\foreach \x in {0,3,6}
+					{\draw[thick]
+						(0,\x)--++(2,1) 
+						(0,\x)--++(2,-1)
+						(3,\x+1)--++(2,0)
+						(3,\x-1)--++(2,0)
+						;
+					}
+					\foreach \x/\y in {0/6,3/4,6/2}
+					{
+						\path
+						(0,\x) node[left] {$\y$}
+						;
+					}
+					\foreach \x/\y in {-1/4,1/2,2/6,4/2,5/6,7/4}
+					{
+						\path
+						(2.5,\x) node {$\y$}
+						;
+					}
+					\foreach \x/\y in {-1/6,1/4,2/2,4/6,5/4,7/6}
+					{
+						\path
+						(5.5,\x) node {$\y$}
+						;
+					}
+				\end{tikzpicture}
+			\end{center}
+			Từ sơ đồ hình cây, ta viết được các số có ba chữ số khác nhau:
+			\[
+			246;~264;~426;~462;~624;~646
+			\]
+		\end{enumerate}
+	}
+\end{vd}
+
+
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+
+%%==========Bài 1
+\begin{bt}
+	Hãy viết chữ số $5$ vào giữa hai chữ số trong số $8\,163$ để được 
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item số nhỏ nhất có thể;
+		\item số lớn nhất có thể.
+	\end{enumerate}
+	\oli{2}
+	\loigiai{
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item $81\,653$.
+		\item $85\,163$.
+	\end{enumerate}
+	}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Cho ba chữ số $5$; $6$; $9$, hãy viết tất cả các số 
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item có ba chữ số (các chữ số có thể lặp lại).
+%		\noindent\oli{4}
+		\item có ba chữ số khác nhau.
+%		\oli{2}
+	\end{enumerate}
+	\oli{6}
+	\loigiai{
+	
+	}
+\end{bt}
+
+
+%%==========Bài 3
+\begin{bt}
+Cho bốn chữ số $1$; $0$; $5$; $8$, hãy viết tất cả các số 
+\begin{enumerate}[\color{mautuongphan}a)]
+	\item có ba chữ số và là số lẻ;
+	\item có ba chữ số và là số chẵn;
+	\item có ba chữ số khác nhau.
+\end{enumerate}
+ \oli{12}
+ \loigiai{
+ 	
+ }
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Có chín chữ số viết liền nhau như sau: $120\,317\,495$. Giữ nguyên thứ tự các chữ số, hãy xóa đi năm chữ số để:
+	\begin{enumerate}[\color{mautuongphan}a)]
+			\item Các chữ số còn lại tạo thành số có bốn chữ số lớn nhất. Hãy viết số đó;
+		\item Các chữ số còn lại tạo thành số có bốn chữ số bé nhất. Hãy viết số đó. 
+	\end{enumerate}
+ \oli{4}
+\loigiai{
+	
+}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	Viết số thỏa mãn điều kiện:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item số chẵn lớn nhất có ba chữ số;
+		\item số lẻ lớn nhất có ba chữ số khác nhau;
+		\item số lớn nhất có ba chữ số đều chẵn;
+		\item số chẵn bé nhất có ba chữ số khác nhau. 
+	\end{enumerate}
+	 \oli{8}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Viết số thỏa mãn điều kiện:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item số tròn chục bé nhất lớn hơn $650$;
+		\item số tròn chục bé nhất có ba chữ số khác nhau lớn hơn $650$;
+		\item số tròn chục lớn nhất bé hơn $835$;
+		\item số tròn chục lớn nhất có chữ số hàng trăm là chữ số chẵn và bé hơn $409$. 
+	\end{enumerate}
+	 \oli{8}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Viết số thỏa mãn điều kiện:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item số lớn nhất có ba chữ số khác nhau trong đó chữ số hàng trăm bằng $8$;
+		\item số lớn nhất có ba chữ số khác nhau mà chữ số hàng chục bằng $5$;
+		\item số liền sau của số có bốn chữ số giống nhau mà chữ số hàng trăm bằng $2$;
+		\item số liền trước của số nhỏ nhất có bốn chữ số khác nhau mà chữ số hàng chục là $3$. 
+	\end{enumerate}
+	 \oli{8}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Viết số thỏa mãn điều kiện:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item số bé nhất có ba chữ số mà tổng các chữ số của nó bằng $20$;
+		\item số bé nhất có ba chữ số khác nhau mà tổng các chữ số của nó bằng $14$.
+	\end{enumerate}
+ \oli{8}
+\loigiai{
+	
+}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Viết số thỏa mãn điều kiện:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item số lớn nhất có ba chữ số mà tổng các chữ số của nó bằng $19$;
+		\item số lớn nhất có ba chữ số khác nhau mà tổng các chữ số của nó bằng $21$. 
+	\end{enumerate}
+	 \oli{8}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	Viết số thỏa mãn điều kiện:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item số chẵn bé nhất có ba chữ số mà tổng các chữ số của nó bằng $17$;
+		\item số lẻ lớn nhất có ba chữ số mà tổng các chữ số của nó bằng $17$. 
+	\end{enumerate}
+	 \oli{8}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+	Viết tất cả các số có hai chữ số mà tổng hai chữ số của số đó bằng $13$.
+	 \oli{6}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Viết tất cả các số có hai chữ số mà hiệu hai chữ số của số đó bằng $6$.
+	 \oli{6}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	[\faStar] Tìm số có ba chữ số, biết rằng chữ số hàng chục gấp hai lần chữ số hàng đơn vị và bằng một nửa chữ số hàng trăm.
+	 \oli{14}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+	[\faStar] Viết các số có ba chữ số có tổng các chữ số bằng $3$.
+	 \oli{8}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+	[\faStar\faStar] Bốn chữ số khác nhau được chọn từ $5$; $6$; $7$; $8$; $9$ để điền vào các ở vuông dưới đây. Tổng bé nhất có thẻ của hai số có hai chữ số này là bao nhiêu?
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1,draw=mautuongphan,fill=mautuongphan]
+%			\draw[xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, anchor = center, outer sep = 0pt, minimum width = .8 cm, minimum height = .8 cm, rotate = 0] (R1) at (.5,.5) {};
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, anchor = center, outer sep = 0pt, minimum width = .8 cm, minimum height = .8 cm, rotate = 0] (R2) at (1.5,.5) {};
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, anchor = center, outer sep = 0pt, minimum width = .8 cm, minimum height = .8 cm, rotate = 0] (R3) at (.5,1.5) {};
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, anchor = center, outer sep = 0pt, minimum width = .8 cm, minimum height = .8 cm, rotate = 0] (R3) at (1.5,1.5) {};
+			
+			\path
+			(-.2,1) node {$+$}
+			;
+			\draw[thick] (2,0)--++(-2.2,0);
+		\end{tikzpicture}
+	\vspace*{-18pt}
+	\end{center}
+	 \oli{7}
+	\loigiai{
+		
+	}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

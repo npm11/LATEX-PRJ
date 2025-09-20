@@ -1,0 +1,1792 @@
+\section{GÓC Ở VỊ TRÍ ĐẶC BIỆT. TIA PHÂN GIÁC CỦA MỘT GÓC}
+\subsection{TÓM TẮT LÝ THUYẾT}
+\subsubsection{Hai góc kề bù}
+\begin{itemize}
+	\item \textbf{Hai góc kề nhau} là hai góc có chung một cạnh, hai cạnh còn lại nằm ở hai phía khác nhau so với đường thẳng chứa cạnh chung.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O) (\a,0) coordinate (x) 
+			($(O)+(30:\a)$)coordinate (y) ($(O)+(120:\a)$)coordinate (z)
+			($(y)!1.2!(O)$) coordinate (u) 	($(O)!1.4!(y)$) coordinate (v)
+			;	
+			
+			\draw [dashed] (u)--(O)  (y)--(v)
+			;
+			\foreach \d/\g in {x/90,y/90,z/60}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\foreach \d/\g in {O/-90}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\path pic[fill=gray,draw=black,angle radius = .5cm] {angle = x--O--y} ;
+			\path pic[fill=gray,draw=black,angle radius = .5cm] {angle = y--O--z}
+			pic[draw=black,angle radius = .6cm] {angle = y--O--z};
+			\draw (O)--(y) (x)--(O)--(z)  (1.5,-0.25)node[below] {Hình $3.1$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O)  ($(O)+(-150:\a)$)coordinate (x)
+			($(O)+(90:.5*\a)$)coordinate (y) ($(O)+(-40:\a)$)coordinate (z)
+			($(y)!2.3!(O)$) coordinate (u) 	($(O)!1.4!(y)$) coordinate (v)
+			;	
+			
+			\draw [dashed] (u)--(O)  (y)--(v)
+			;
+			\foreach \d/\g in {x/90,y/0,z/60}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\draw ($(O)+(-120:6mm)$) node{$O$};
+			\path pic[fill=gray,draw=black,angle radius = .5cm] {angle = y--O--x} ;
+			\path pic[fill=gray,draw=black,angle radius = .5cm] {angle = z--O--y}
+			pic[draw=black,angle radius = .6cm] {angle = z--O--y};
+			\draw (O)--(y) (x)--(O)--(z)  (0,-2.25)node[below] {Hình $3.2$};
+		\end{tikzpicture}\\
+		Ta có: $\widehat{xOy}$ và $\widehat{yOz}$ là hai góc kề nhau có cạnh chung là $Oy$.
+	\end{center}
+	\item \textbf{Hai góc bù nhau} là hai góc có tổng số đo bằng $180^\circ$.
+	
+	\item Hai góc vừa kề nhau, vừa bù nhau là \textbf{hai góc kề bù}.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O)  
+			($(O)+(0:\a)$)coordinate (z) ($(O)+(60:\a)$)coordinate (y)
+			($(z)!2!(O)$) coordinate (x)
+			;	
+			
+			\path pic[fill=gray,draw=black,angle radius = .5cm] { angle = z--O--x} ;
+			\path pic[draw=black,angle radius = .6cm] { angle = y--O--x} ;
+			\foreach \d/\g in {x/-90,y/180,z/-90}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\foreach \d/\g in {O/-90}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\draw (x)--(z) (O)--(y) (0,-0.5)node[below] {Hình $3.3$}  ;
+		\end{tikzpicture}\\
+		Ta có: $\widehat{xOy}+\widehat{yOz}=180^\circ$ (hai góc kề bù).
+	\end{center}
+	\item \textbf{Chú ý: }Nếu $M$ là điểm trong của $\widehat{xOy}$ thì $\widehat{xOM}+\widehat{MOy}=\widehat{xOy}$.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O)  
+			($(O)+(0:\a)$)coordinate (x) ($(O)+(70:\a)$)coordinate (y)
+			($(O)+(40:\a)$)coordinate (M)
+			($(O)!1.3!(M)$) coordinate (a)
+			;	
+			
+			\path pic[fill=gray,draw=black,angle radius = .5cm] { angle = x--O--y} ;
+			\path pic[draw=black,angle radius = .6cm] { angle = x--O--M} ;
+			\foreach \d/\g in {x/-90,y/180}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\foreach \d/\g in {O/-135,M/-30}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\draw (x)--(O)--(y) (O)--(a) (1.5,-0.25)node[below] {Hình $3.4$}  ;
+		\end{tikzpicture}
+	\end{center}
+\end{itemize}
+\subsubsection{Hai góc đối đỉnh}
+\begin{itemize}
+	\item Hai góc đối đỉnh là hai góc mà mỗi cạnh của góc này là tia đối của mỗi cạnh của góc kia.
+	\item Hai góc đối đỉnh có số đo bằng nhau.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\coordinate (z) at (0,0);
+			\coordinate (t) at (4,2);
+			\coordinate (x) at (0,2);
+			\coordinate (y) at (4,0);
+			\path (intersection of x--y and z--t) coordinate (A);
+			\draw pic[draw=black,fill=gray!30, angle eccentricity=2, angle radius=0.3cm]{angle=x--A--z};
+			\draw pic[draw=black,fill=gray!30, angle eccentricity=2, angle radius=0.3cm]{angle=y--A--t};
+			\draw (t)--(z) (x)--(y);
+			\draw[fill=black] (A) circle(1pt);
+			\foreach \d/\g in {x/90,y/0, z/-90, t/90,A/90}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{eqnarray*}
+		\text{Ta có:}&\widehat{xAz}=\widehat{tAy}\text{ (Hai góc đối đỉnh)}\\
+		&\widehat{xAt}=\widehat{zAy}\text{ (Hai góc đối đỉnh)}.
+	\end{eqnarray*}
+\end{itemize}
+\subsubsection{Tia phân giác của một góc}
+Tia phân giác của một góc là tia xuất phát từ đỉnh của góc, đi qua một điểm trong của góc và tạo với hai cạnh của góc đó hai góc bằng nhau.
+\begin{center}
+	\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,scale=1]
+		\tikzset{label style/.style={font=\footnotesize}}
+		\path	
+		(0,0)coordinate[label=below left:$O$](O) 
+		(3,0)coordinate[label=right:$x$](x);
+		\coordinate[label=above right:$z$] (z) at ($(O)!1!60:(x)$);
+		\coordinate[label=above right:$y$] (y) at ($(O)!1!30:(x)$);
+		\foreach \diem in {O} \fill[black](\diem) circle (1.5pt);
+		\draw (x)--(O)--(y) (O)--(z);
+		\path pic[draw=black,angle radius = 12] {angle = x--O--y};
+		\path pic[draw=black,angle radius = 10] {angle = y--O--z};		
+	\end{tikzpicture}\\
+	Ta có: $\widehat{xOy}=\widehat{zOy}=\dfrac{1}{2}\widehat{xOz}$ ($Oy$ là tia phân giác của góc $\widehat{xOz}$).
+\end{center}
+
+\subsection{CÁC DẠNG BÀI TẬP}
+\begin{dang}{Nhận biết các góc ở vị trí đặc biệt và tia phân giác}
+	Nắm vững định nghĩa về hai góc kề nhau, hai góc kề bù, hai góc đối đỉnh.
+\end{dang}
+%%=====Bài 1
+\begin{vd}
+	Tìm các cặp góc kề bù trên hình $3.7$:\\
+	\begin{center}
+		\begin{tikzpicture}[line join=round, line cap=round,>=stealth,thick,scale=.8]
+			\coordinate (x) at (-3,0);
+			\coordinate (O) at (0,0);
+			\coordinate (y) at (3,0);
+			\coordinate (z) at ($(O)!1!-120:(y)$);
+			\foreach \diem in {O} \fill[black](\diem) circle (1.5pt);
+			\path pic[draw=black,fill=black!10,angle radius = 12] {angle = x--O--z};
+			\draw (x)--(O)--(y) (O)--(z);
+			\foreach \d/\g in {x/90,y/0, z/0,O/90}
+			\path (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[line join=round, line cap=round,>=stealth,thick,scale=.8]
+			\coordinate (x) at (-3,0);
+			\coordinate (O) at (0,0);
+			\coordinate (y) at (3,0);
+			\coordinate (t) at ($(O)!1!60:(y)$);
+			\coordinate (z) at ($(O)!1!130:(y)$);
+			\foreach \diem in {O} \fill[black](\diem) circle (1.5pt);
+			\draw (x)--(O)--(y) (O)--(z) (O)--(t);
+			\foreach \d/\g in {x/-90,y/-90, z/90,O/-90,t/90}
+			\path (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth,scale=1]
+			\coordinate (A) at (1,2);
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (3,0);
+			\coordinate (D) at (2,0);		
+			\draw[black,smooth] (A)--(B)--(C)--cycle (A)--(D);
+			\foreach \d/\g in {A/90, B/-90, C/-90,D/-90}
+			\path[draw=black,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}\\
+		\textit{Hình $3.7$}
+	\end{center}
+	\loigiai{
+		\immini{
+			Ta có: $\widehat{xOy}$ và $\widehat{yOz}$ là hai góc kề bù.
+		}{
+			\begin{tikzpicture}[line join=round, line cap=round,>=stealth,thick,scale=.8]
+				\coordinate (x) at (-3,0);
+				\coordinate (O) at (0,0);
+				\coordinate (y) at (3,0);
+				\coordinate (z) at ($(O)!1!-120:(y)$);
+				\foreach \diem in {O} \fill[black](\diem) circle (1.5pt);
+				\path pic[draw=black,fill=black!10,angle radius = 12] {angle = x--O--z};
+				\draw (x)--(O)--(y) (O)--(z);
+				\foreach \d/\g in {x/90,y/0, z/0,O/90}
+				\path (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+		\immini{
+			Ta có:
+			\begin{itemize}
+				\item $\widehat{xOz}$ và $\widehat{zOy}$ là hai góc kề bù.
+				\item $\widehat{xOt}$ và $\widehat{tOy}$ là hai góc kề bù.
+			\end{itemize}
+		}{
+			\begin{tikzpicture}[line join=round, line cap=round,>=stealth,thick,scale=.8]
+				\coordinate (x) at (-3,0);
+				\coordinate (O) at (0,0);
+				\coordinate (y) at (3,0);
+				\coordinate (t) at ($(O)!1!60:(y)$);
+				\coordinate (z) at ($(O)!1!130:(y)$);
+				\foreach \diem in {O} \fill[black](\diem) circle (1.5pt);
+				\draw (x)--(O)--(y) (O)--(z) (O)--(t);
+				\foreach \d/\g in {x/-90,y/-90, z/90,O/-90,t/90}
+				\path (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+		\immini{
+			Ta có: $\widehat{ADC}$ và $\widehat{ADB}$ là hai góc kề bù.
+		}{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth,scale=1]
+				\coordinate (A) at (1,2);
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (3,0);
+				\coordinate (D) at (2,0);		
+				\draw[black,smooth] (A)--(B)--(C)--cycle (A)--(D);
+				\foreach \d/\g in {A/90, B/-90, C/-90,D/-90}
+				\path[draw=black,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}
+		}
+	}
+\end{vd}
+
+%%=====Bài 2
+\begin{vd}
+	Tìm các cặp góc kề bù trên hình $3.8$
+	\begin{center}
+		\begin{tikzpicture}[line join=round, line cap=round,>=stealth,thick,scale=.6]
+			\coordinate (m) at (-3,3);
+			\coordinate (I) at (0,0);
+			\coordinate (n) at (3,-3);
+			\coordinate (p) at (0,4);
+			\foreach \diem in {I} \fill[black](\diem) circle (1.5pt);
+			\draw (m)--(I)--(n) (I)--(p);
+			\foreach \d/\g in {m/180,n/-90, I/210,p/0}
+			\path (\d) + (\g:10pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[line join=round, line cap=round,>=stealth,thick,scale=.6]
+			\coordinate (m) at (-3,-3);
+			\coordinate (I) at (0,0);
+			\coordinate (q) at (3,3);
+			\coordinate (p) at (4,0);
+			\coordinate (n) at (4,-2);		
+			\foreach \diem in {I} \fill[black](\diem) circle (1.5pt);
+			\draw (m)--(I)--(q) (I)--(p) (I)--(n);
+			\foreach \d/\g in {m/180,n/200, I/140,p/-90,q/90}
+			\path (\d) + (\g:11pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth,scale=1.2]
+			\coordinate (M) at (1,2);
+			\coordinate (P) at (0,0);
+			\coordinate (N) at (3,0);
+			\coordinate (d) at (0,1.7);
+			\path (intersection of M--P and N--d) coordinate (Q);		
+			\draw[black,smooth] (M)--(P)--(N)--cycle (N)--(Q);
+			\foreach \d/\g in {M/90, P/-90, N/-90,Q/180}
+			\path[draw=black,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}\\
+		\textit{Hình $3.8$}
+	\end{center}
+	\loigiai{
+		\immini{
+			Ta có: $\widehat{mIp}$ và $\widehat{nIp}$ là hai góc kề bù.
+		}{
+			\begin{tikzpicture}[line join=round, line cap=round,>=stealth,thick,scale=.6]
+				\coordinate (m) at (-3,3);
+				\coordinate (I) at (0,0);
+				\coordinate (n) at (3,-3);
+				\coordinate (p) at (0,4);
+				\foreach \diem in {I} \fill[black](\diem) circle (1.5pt);
+				\draw (m)--(I)--(n) (I)--(p);
+				\foreach \d/\g in {m/180,n/-90, I/210,p/0}
+				\path (\d) + (\g:10pt) node {$\d$};
+			\end{tikzpicture}
+		}
+		\immini{
+			Ta có:
+			\begin{itemize}
+				\item $\widehat{mIn}$ và $\widehat{nIq}$ là hai góc kề bù.
+				\item $\widehat{mIp}$ và $\widehat{pIq}$ là hai góc kề bù.
+			\end{itemize}
+		}{
+			\begin{tikzpicture}[line join=round, line cap=round,>=stealth,thick,scale=.6]
+				\coordinate (m) at (-3,-3);
+				\coordinate (I) at (0,0);
+				\coordinate (q) at (3,3);
+				\coordinate (p) at (4,0);
+				\coordinate (n) at (4,-2);		
+				\foreach \diem in {I} \fill[black](\diem) circle (1.5pt);
+				\draw (m)--(I)--(q) (I)--(p) (I)--(n);
+				\foreach \d/\g in {m/180,n/200, I/140,p/-90,q/90}
+				\path (\d) + (\g:10pt) node {$\d$};
+			\end{tikzpicture}
+		}
+		\immini{
+			Ta có: $\widehat{MQN}$ và $\widehat{PQN}$ là hai góc kề bù.
+		}{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth,scale=1.2]
+				\coordinate (M) at (1,2);
+				\coordinate (P) at (0,0);
+				\coordinate (N) at (3,0);
+				\coordinate (d) at (0,1.7);
+				\path (intersection of M--P and N--d) coordinate (Q);		
+				\draw[black,smooth] (M)--(P)--(N)--cycle (N)--(Q);
+				\foreach \d/\g in {M/90, P/-90, N/-90,Q/180}
+				\path[draw=black,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}
+		}
+	}
+\end{vd}
+
+%%=====Bài 3
+\begin{vd}
+	Tìm các cặp góc đối đỉnh trên hình $3.9$:
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\coordinate (y') at (0,0);
+			\coordinate (y) at (3,3);
+			\coordinate (x') at (0,2);
+			\coordinate (x) at (4,1);
+			\path (intersection of x'--x and y'--y) coordinate (O);
+			\draw (y)--(y') (x')--(x);
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {x'/90,x/0, y'/-90, y/90,O/90}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{2}
+			\coordinate (O) at (0,0);
+			\coordinate (x) at (\a,0);
+			\coordinate (y) at ($(O)!1!60:(x)$);
+			\coordinate (z') at ($(O)!1!95:(x)$);
+			\coordinate (x') at ($(O)!1!180:(x)$);
+			\coordinate (y') at ($(O)!1!180:(y)$);
+			\coordinate (z) at ($(O)!1!180:(z')$);
+			\draw[black] (x)--(O)--(y) (z')--(O)--(x') (y')--(O)--(z);
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {O/140,x/90,y/0,z'/0,x'/90,y'/0,z/0}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{2.5}
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (\a,0);
+			\coordinate (C) at (\a-0.5,-2);
+			\coordinate (D) at ($(A)+(C)-(B)$);	
+			\path (intersection of A--C and B--D) coordinate (I);
+			\draw[black] (A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(D);
+			\draw[fill=black] (I) circle(1pt);
+			\foreach \d/\g in {A/90,B/90,C/-90,D/-90,I/-90}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}\\
+		\textit{Hình $3.9$}
+	\end{center}
+	\loigiai{
+		\immini{
+			Ta có:
+			\begin{itemize}
+				\item $\widehat{x'Oy}$ và $\widehat{xOy'}$ là hai góc đối đỉnh.
+				\item $\widehat{x'Oy'}$ và $\widehat{xOy}$ là hai góc đối đỉnh.
+			\end{itemize}
+		}{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+				\coordinate (y') at (0,0);
+				\coordinate (y) at (3,3);
+				\coordinate (x') at (0,2);
+				\coordinate (x) at (4,1);
+				\path (intersection of x'--x and y'--y) coordinate (O);
+				\draw (y)--(y') (x')--(x);
+				\draw[fill=black] (O) circle(1pt);
+				\foreach \d/\g in {x'/90,x/0, y'/-90, y/90,O/90}
+				\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+		\immini{
+			Ta có:
+			\begin{itemize}
+				\item $\widehat{x'Oz'}$ và $\widehat{xOz}$ là hai góc đối đỉnh.
+				\item $\widehat{z'Oy}$ và $\widehat{zOy'}$ là hai góc đối đỉnh.
+				\item $\widehat{yOx}$ và $\widehat{x'Oy'}$ là hai góc đối đỉnh.
+				\item $\widehat{xOz'}$ và $\widehat{x'Oz}$ là hai góc đối đỉnh.
+				\item $\widehat{x'Oy}$ và $\widehat{xOy'}$ là hai góc đối đỉnh.
+				\item $\widehat{yOz}$ và $\widehat{z'Oy'}$ là hai góc đối đỉnh.
+			\end{itemize}
+		}{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+				\def\a{2}
+				\coordinate (O) at (0,0);
+				\coordinate (x) at (\a,0);
+				\coordinate (y) at ($(O)!1!60:(x)$);
+				\coordinate (z') at ($(O)!1!95:(x)$);
+				\coordinate (x') at ($(O)!1!180:(x)$);
+				\coordinate (y') at ($(O)!1!180:(y)$);
+				\coordinate (z) at ($(O)!1!180:(z')$);
+				\draw[black] (x)--(O)--(y) (z')--(O)--(x') (y')--(O)--(z);
+				\draw[fill=black] (O) circle(1pt);
+				\foreach \d/\g in {O/140,x/90,y/0,z'/0,x'/90,y'/0,z/0}
+				\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+		\immini{
+			Ta có:
+			\begin{itemize}
+				\item $\widehat{AIB}$ và $\widehat{DIC}$ là hai góc đối đỉnh.
+				\item $\widehat{AID}$ và $\widehat{BIC}$ là hai góc đối đỉnh.
+			\end{itemize}
+		}{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+				\def\a{2.5}
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (\a,0);
+				\coordinate (C) at (\a-0.5,-2);
+				\coordinate (D) at ($(A)+(C)-(B)$);	
+				\path (intersection of A--C and B--D) coordinate (I);
+				\draw[black] (A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(D);
+				\draw[fill=black] (I) circle(1pt);
+				\foreach \d/\g in {A/90,B/90,C/-90,D/-90,I/-90}
+				\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+	}
+\end{vd}
+
+%%=====Bài 4
+\begin{vd}
+	Tìm các cặp góc đối đỉnh trên hình $3.10$:\\
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\coordinate (d) at (0,-3);
+			\coordinate (c) at (0,2);
+			\coordinate (a) at (-2,-2);
+			\coordinate (b) at (2,2);
+			\path (intersection of a--b and d--c) coordinate (M);
+			\draw (c)--(d) (a)--(b);
+			\draw[fill=black] (M) circle(1pt);
+			\foreach \d/\g in {a/90,b/0, d/-90, c/90,M/180}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{2}
+			\coordinate (M) at (0,0);
+			\coordinate (b) at (\a,1);
+			\coordinate (c) at ($(O)!1!30:(b)$);
+			\coordinate (a') at ($(O)!1!110:(b)$);
+			\coordinate (b') at ($(O)!1!180:(b)$);
+			\coordinate (c') at ($(O)!1!180:(c)$);
+			\coordinate (a) at ($(O)!1!180:(a')$);
+			\draw[black] (b)--(M)--(c) (a')--(M)--(b') (c')--(M)--(a);
+			\draw[fill=black] (M) circle(1pt);
+			\foreach \d/\g in {M/-80,b/-90,c/-40,a'/-100,b'/-90,c'/-20,a/-100}
+			\path[draw=black,fill=white] (\d) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{2.5}
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (\a,0);
+			\coordinate (D) at (\a,-\a);
+			\coordinate (C) at ($(A)+(D)-(B)$);	
+			\path (intersection of A--D and B--C) coordinate (O);
+			\draw[black] (A)--(B)--(D)--(C)--cycle (A)--(D) (B)--(C);
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {A/90,B/90,C/-135,D/-45,O/0}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}\\
+		\textit{Hình $3.10$}
+	\end{center}
+	\loigiai{
+		Ta có:
+		\begin{itemize}
+			\item $\widehat{cMa}$ và $\widehat{bMd}$ là hai góc đối đỉnh.
+			\item $\widehat{cMb}$ và $\widehat{aMd}$ là hai góc đối đỉnh.
+		\end{itemize}
+		Ta có:
+		\begin{itemize}
+			\item $\widehat{a'Mc}$ và $\widehat{aMc'}$ là hai góc đối đỉnh.
+			\item $\widehat{cMb}$ và $\widehat{b'Mc'}$ là hai góc đối đỉnh.
+			\item $\widehat{bMa}$ và $\widehat{a'Mb'}$ là hai góc đối đỉnh.
+			\item $\widehat{a'Mb}$ và $\widehat{aMb'}$ là hai góc đối đỉnh.
+			\item $\widehat{cMa}$ và $\widehat{c'Ma'}$ là hai góc đối đỉnh.
+			\item $\widehat{c'Mb}$ và $\widehat{cMb'}$ là hai góc đối đỉnh.
+		\end{itemize}
+		Ta có:
+		\begin{itemize}
+			\item $\widehat{AOB}$ và $\widehat{DOC}$ là hai góc đối đỉnh.
+			\item $\widehat{AOC}$ và $\widehat{BOD}$ là hai góc đối đỉnh.
+		\end{itemize}
+	}
+\end{vd}
+\begin{vd}
+	Chỉ ra tia phân giác trên hình $3.11$:
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{3.5}
+			\coordinate (O) at (0,0);
+			\coordinate (x) at (\a,0);
+			\coordinate (y) at ($(O)!1!20:(x)$);
+			\coordinate (z) at ($(O)!1!20:(y)$);
+			\draw[black] (O)--(x) (O)--(y) (O)--(z);
+			\draw 
+			pic[draw=white, angle eccentricity=1.75,"$20^\circ$", angle radius=0.7cm]{angle=y--O--z}
+			pic[draw=white, angle eccentricity=2.2,"$20^\circ$", angle radius=0.5cm]{angle=x--O--y};
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {x/-90,y/0,z/0,O/-80}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{3.5}
+			\coordinate (O) at (0,0);
+			\coordinate (x) at (\a,0);
+			\coordinate (z) at ($(O)!1!35:(x)$);
+			\coordinate (y) at ($(O)!1!35:(z)$);
+			\draw[black] (O)--(x) (O)--(y) (O)--(z);
+			\draw 
+			pic[draw=black, angle eccentricity=1, angle radius=0.7cm]{angle=z--O--y}
+			pic[draw=black, angle eccentricity=1, angle radius=0.5cm]{angle=x--O--z};
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {x/-90,y/0,z/0,O/-80}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{1.5}
+			\coordinate (M) at (0,0);
+			\coordinate (a) at (-\a,0);
+			\coordinate (a') at (\a,0);
+			\coordinate (b) at ($(M)!1!90:(a')$);
+			\draw pic[draw=blue,fill=black!50,angle radius = 6] {right angle = a'--M--b} ;
+			\draw[black] (M)--(a) (M)--(b) (M)--(a');
+			\draw[fill=black] (M) circle(1pt);
+			\foreach \d/\g in {M/-90,a/90,a'/90,b/0}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}\\
+		\textit{Hình $3.11$}
+	\end{center}
+	\loigiai{
+		\begin{itemize}
+			\item Vì $\widehat{xOy}=\widehat{yOz}=20^\circ$ và tia $Oy$ nằm giữa hai tia $Ox$ và $Oz$ nên $Oy$ là tia phân giác của $\widehat{xOz}$.
+			\item Vì $\widehat{xOz}=\widehat{yOz}$ và tia $Oz$ nằm giữa hai tia $Ox$ và $Oy$ nên $Oz$ là tia phân giác của $\widehat{xOy}$.
+			\item Vì $\widehat{a'Mb}=\widehat{aMb}=90^\circ$ và tia $Mb$ nằm giữa hai tia $Ma$ và $Ma'$ nên $Mb$ là tia phân giác của $\widehat{a'Ma}$.
+		\end{itemize}
+	}
+\end{vd}
+\begin{vd}
+	Chỉ ra tia phân giác trên hình $3.12$:
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{3.5}
+			\coordinate (O) at (0,0);
+			\coordinate (x) at (\a,0);
+			\coordinate (y) at ($(O)!1!70:(x)$);
+			\coordinate (z) at ($(O)!1!70:(y)$);
+			\draw[black] (O)--(x) (O)--(y) (O)--(z);
+			\draw 
+			pic[draw=white, angle eccentricity=1.2,"$70^\circ$"]{angle=y--O--z}
+			pic[draw=white, angle eccentricity=1.2,"$70^\circ$"]{angle=x--O--y};
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {x/90,y/0,z/0,O/-110}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{3.5}
+			\coordinate (O) at (0,0);
+			\coordinate (x) at (\a,0);
+			\coordinate (z) at ($(O)!1!-45:(x)$);
+			\coordinate (y) at ($(O)!1!-45:(z)$);
+			\draw[black] (O)--(x) (O)--(y) (O)--(z);
+			\draw 
+			pic[draw=black, angle eccentricity=1, angle radius=0.7cm]{angle=y--O--z}
+			pic[draw=black, angle eccentricity=1, angle radius=0.5cm]{angle=z--O--x};
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {x/-90,y/0,z/0,O/135}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{2.5}
+			\coordinate (M) at (0,0);
+			\coordinate (a) at (-\a,0);
+			\coordinate (a') at (\a-1,0);
+			\coordinate (b) at ($(M)!1!90:(a')$);
+			\coordinate (b') at ($(M)!1!180:(b)$);
+			\draw pic[draw=blue,fill=black!50,angle radius = 6] {right angle = a'--M--b} ;
+			\draw[black] (M)--(a) (M)--(b) (M)--(a') (M)--(b');
+			\draw[fill=black] (M) circle(1pt);
+			\foreach \d/\g in {M/-45,a/90,b'/180,b/180}
+			\path[draw=black,fill=white] (\d) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}\\
+		\textit{Hình $3.12$}
+	\end{center}
+	\loigiai{
+		\begin{itemize}
+			\item Vì $\widehat{xOy}=\widehat{yOz}=70^\circ$ và tia $Oy$ nằm giữa hai tia $Ox$ và $Oz$ nên $Oy$ là tia phân giác của $\widehat{xOz}$.
+			\item Vì $\widehat{xOz}=\widehat{yOz}$ và tia $Oz$ nằm giữa hai tia $Ox$ và $Oy$ nên $Oz$ là tia phân giác của $\widehat{xOy}$.
+			\item Vì $\widehat{Mb}=\widehat{aMb'}=90^\circ$ và tia $Ma$ nằm giữa hai tia $Mb$ và $Mb'$ nên $Ma$ là tia phân giác của $\widehat{b'Mb}$.
+		\end{itemize}
+	}
+\end{vd}
+\begin{vd}
+	Vẽ lại hình $3.13$ vào vở và vẽ thêm góc kề bù với các góc đã cho, với mỗi góc ta vẽ được mấy góc kề bù?
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{3}
+			\coordinate (O) at (0,0);
+			\coordinate (x) at (-\a,0);
+			\coordinate (z) at ($(O)!1!40:(x)$);
+			\draw[black] (O)--(x) (O)--(z);
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {O/-30,x/90,z/-45}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\hspace*{1.5cm}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{3}
+			\coordinate (O) at (0,0);
+			\coordinate (b) at (\a,0);
+			\coordinate (a) at ($(O)!1!130:(b)$);
+			\draw[black] (O)--(a) (O)--(b);
+			\draw[fill=black] (O) circle(1pt);
+			\foreach \d/\g in {O/-90,b/-90,a/180}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}\\
+		\textit{Hình $3.13$}
+	\end{center}
+	\loigiai{
+		\immini{
+			Với mỗi góc, ta vẽ được hai góc kề bù.
+		}
+		{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+				\def\a{3}
+				\coordinate (O) at (0,0);
+				\coordinate (x) at (-\a,0);
+				\coordinate (x') at (\a,0);
+				\coordinate (z) at ($(O)!1!40:(x)$);
+				\coordinate (z') at ($(O)!1!180:(z)$);
+				\draw[black] (O)--(x) (O)--(z) (O)--(z') (O)--(x');
+				\draw[fill=black] (O) circle(1pt);
+				\foreach \d/\g in {O/-70,x/90,z/-45,z'/0,x'/90}
+				\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+		\immini{
+			Với mỗi góc, ta vẽ được hai góc kề bù.
+		}{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+				\def\a{3}
+				\coordinate (O) at (0,0);
+				\coordinate (b) at (\a,0);
+				\coordinate (b') at (-\a,0);
+				\coordinate (a) at ($(O)!1!130:(b)$);
+				\coordinate (a') at ($(O)!1!180:(a)$);
+				\draw[black] (O)--(a) (O)--(b) (O)--(a') (O)--(b');
+				\draw[fill=black] (O) circle(1pt);
+				\foreach \d/\g in {O/-120,b/-90,a/180,a'/0,b'/-90}
+				\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+	}
+\end{vd}
+\begin{vd}
+	Vẽ lại hình $3.14$ vào vở và vẽ thêm góc đối đỉnh với các góc đã cho, với mỗi góc ta vẽ được mấy góc đối đỉnh?
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{3}
+			\coordinate (V) at (0,0);
+			\coordinate (u') at (\a,0);
+			\coordinate (u) at ($(O)!1!130:(u')$);
+			\draw[black] (V)--(u) (V)--(u');
+			\draw[fill=black] (V) circle(1pt);
+			\foreach \d/\g in {V/-90,u'/-90,u/180}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}
+		\hspace*{1.5cm}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+			\def\a{3.5}
+			\coordinate (P) at (0,0);
+			\coordinate (m) at (\a,\a-2);
+			\coordinate (m') at ($(O)!1!-55:(m)$);
+			\draw[black] (P)--(m) (P)--(m');
+			\draw[fill=black] (P) circle(1pt);
+			\foreach \d/\g in {P/-120,m/90,m'/-90}
+			\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+		\end{tikzpicture}\\
+		\textit{Hình $3.14$}
+	\end{center}
+	
+	\loigiai{
+		\immini{
+			Với mỗi góc, ta vẽ được hai góc kề bù.
+		}{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+				\def\a{3}
+				\coordinate (V) at (0,0);
+				\coordinate (u') at (\a,0);
+				\coordinate (u) at ($(O)!1!130:(u')$);
+				\coordinate (v) at ($(O)!1!180:(u)$);
+				\coordinate (v') at ($(O)!1!180:(u')$);
+				\draw[black] (V)--(u) (V)--(u') (V)--(v) (V)--(v');
+				\draw[fill=black] (V) circle(1pt);
+				\foreach \d/\g in {V/-90,u'/-90,u/180,v/0,v'/-90}
+				\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+		\immini{
+			Với mỗi góc, ta vẽ được hai góc kề bù.
+		}{
+			\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round,cap=round, join=round, >=stealth]
+				\def\a{3.5}
+				\coordinate (P) at (0,0);
+				\coordinate (m) at (\a,\a-2);
+				\coordinate (m') at ($(O)!1!-55:(m)$);
+				\coordinate (n) at ($(O)!1!180:(m)$);
+				\coordinate (n') at ($(O)!1!180:(m')$);
+				\draw[black] (P)--(m) (P)--(m') (P)--(n) (P)--(n');
+				\draw[fill=black] (P) circle(1pt);
+				\foreach \d/\g in {P/-120,m/90,m'/-90,n/-120,n'/120}
+				\path[draw=black,fill=white] (\d) + (\g:7pt) node {$\d$};
+			\end{tikzpicture}
+		}
+	}
+\end{vd}
+
+
+
+\subsection{CÁC DẠNG BÀI TẬP}
+\begin{bt}%[Bài 4C]
+	Vẽ lại hình $3.15$ vào vở và vẽ thêm tia phân giác cho các góc đã cho
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O) (\a,0) coordinate (b) ($(O)+(130:\a)$)coordinate (a)
+			(5,2*\a/3) coordinate (M) ($(M)+(20:\a)$)coordinate (x)
+			($(M)+(-40:\a)$)coordinate (y) 
+			;	
+			\draw (a)--(O)--(b) (x)--(M)--(y)
+			(4,-0.5) node [below] {Hình $3.15$}
+			;
+			\foreach \d/\g in {a/180,b/-90,x/90,y/-90}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\foreach \d/\g in {O/-90,M/180}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O) (\a,0) coordinate (b) 
+				($(O)+(130:\a)$)coordinate (a)
+				(5,2*\a/3) coordinate (M) ($(M)+(20:\a)$)coordinate (x)
+				($(M)+(-40:\a)$)coordinate (y) 
+				($(O)+(65:\a)$)coordinate (c)
+				($(M)+(-10:\a)$)coordinate (z)
+				;	
+				\draw (a)--(O)--(b) (x)--(M)--(y) (O)--(c)  (M)--(z)
+				(4,-0.5) node [below] {Hình $3.15$}
+				;
+				\foreach \d/\g in {a/180,b/-90,x/90,y/-90,c/90,z/90}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\foreach \d/\g in {O/-90,M/180}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+				\path pic[draw=black,angle radius = 7] {angle = b--O--a} ;
+				\path pic[draw=black,angle radius = 7] {angle = y--M--x} 
+				pic[draw=black,angle radius = 8] {angle = y--M--x};
+			\end{tikzpicture}
+		\end{center}		
+	}
+\end{bt}
+\begin{dang}{Tính số đo các góc dựa vào góc ở vị trí đặc biệt}
+	Nắm vững tính chất hai góc kề nhau, hai góc kề bù, hai góc đối đỉnh.
+\end{dang}
+
+
+%%=====Bài 5A
+\begin{bt}
+	Cho hình $3.16$, biết $Ox$ và $Oy$ là hai tia đối nhau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O) (\a,0) coordinate (y) 
+			($(O)+(180:\a)$)coordinate (x) ($(O)+(-120:\a)$)coordinate (z)
+			;	
+			\draw (x)--(y) (O)--(z)  (0,-3)node[below] {Hình $3.16A$};
+			;
+			\foreach \d/\g in {x/90,y/90,z/-60}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\foreach \d/\g in {O/90}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\path pic[fill=gray,draw=black,angle radius = .5cm, angle 
+			eccentricity = 1.6,"$60^\circ$"] {angle = x--O--z} ;
+		\end{tikzpicture}
+		
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O) (\a,0) coordinate (y) 
+			($(O)+(180:\a)$)coordinate (x) ($(O)+(60:\a)$)coordinate (t)
+			($(O)+(150:\a)$)coordinate (z)
+			;	
+			\draw (x)--(y) (t)--(O)--(z)  (0,-.5)node[below] {Hình $3.16B$};
+			;
+			\foreach \d/\g in {x/-90,y/-90,z/60,t/-20}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\foreach \d/\g in {O/-90}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\path pic[fill=gray,draw=black,angle radius = .5cm, angle 
+			eccentricity = 1.9,"$60^\circ$"] {angle = y--O--t} 
+			pic[draw=black,angle radius = .6cm] {angle = y--O--t};
+			\path pic[fill=gray,draw=black,angle radius = .5cm, angle 
+			eccentricity = 1.6,"$30^\circ$"] {angle = z--O--x} ;
+		\end{tikzpicture}
+	\end{center}
+	\begin{enumerate}
+		\item Kể tên các cặp góc kề bù.
+		\item Quan sát hình $3.16A$, tính góc $yOz$.
+		\item Quan sát hình $3.16B$ tính góc $tOz$, góc $xOt$, góc $yOz$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Kể tên các cặp góc kề bù.\\
+			Cặp góc kề bù ở hình $3.16A$ là $\widehat{xOz}$ và $\widehat{zOy}$.\\
+			Cặp góc kề bù ở hình $3.16B$ là $\widehat{xOz}$ và $\widehat{zOy}$,
+			$\widehat{xOt}$ và $\widehat{tOy}$.
+			\item Quan sát hình $3.16A$, tính góc $yOz$.\\
+			$\widehat{xOz}+\widehat{yOz} =180^\circ$ (Hai góc kề bù)\\
+			$60^\circ + \widehat{yOz} =180^\circ$\\
+			$\widehat{yOz} = 180^\circ - 120^\circ$\\
+			$\widehat{yOz} = 120^\circ$
+			\item Quan sát hình $3.16B$ tính góc $tOz$, góc $xOt$, góc $yOz$.
+			\begin{itemize}
+				\item 	$\widehat{xOz}+\widehat{zOt}+\widehat{tOy} =\widehat{xOy}$\\
+				$30^\circ +\widehat{zOt} +60^\circ =180^\circ$\\
+				$90^\circ +\widehat{zOt}=180^\circ$\\
+				$\widehat{zOt} =180^\circ -90^\circ$\\
+				$\widehat{zOt} =90^\circ$\\
+				\item $\widehat{xOt}+\widehat{tOy} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{xOt} +60^\circ = 180^\circ$\\
+				$\widehat{xOt} = 180^\circ - 60^\circ$\\
+				$\widehat{xOt} = 120^\circ$
+				\item $\widehat{yOz}+\widehat{xOz} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{yOz} +30^\circ = 180^\circ$\\
+				$\widehat{yOz} = 180^\circ - 30^\circ$\\
+				$\widehat{yOz} = 150^\circ$
+			\end{itemize}
+		\end{enumerate}
+	}
+\end{bt}
+
+%%=====Bài 5B
+\begin{bt}
+	Quan sát hình $3.17$, biết $Im$ và $In$ là hai tia đối nhau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (I)  
+			($(I)+(90:\a)$)coordinate (p) ($(O)+(-40:\a)$)coordinate (n)
+			($(n)!2!(I)$) coordinate (m)
+			;	
+			\draw (m)--(n) (I)--(p)  (0,-1.5)node[below] {Hình $3.17A$};
+			;
+			\foreach \d/\g in {m/200,n/90,p/-60}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\foreach \d/\g in {I/210}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\path pic[fill=gray,draw=black,angle radius = .5cm, angle 
+			eccentricity = 1.8,"$130^\circ$"] {angle = n--I--p} ;
+		\end{tikzpicture}
+		
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (I)  
+			($(I)+(50:\a)$)coordinate (n) ($(O)+(10:\a)$)coordinate (q)
+			($(n)!2!(I)$) coordinate (m) ($(O)+(-40:\a)$)coordinate (p)
+			;	
+			\draw (m)--(n) (q)--(I)--(p)  (0,-2.5)node[below] {Hình $3.17B$};
+			;
+			\foreach \d/\g in {m/90,n/130,p/-60,q/90}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			
+			\path pic[fill=gray,draw=black,angle radius = .5cm, angle 
+			eccentricity = 1.8,"$40^\circ$"] {angle = q--I--n} ;
+			\path pic[fill=gray,draw=black,angle radius = .5cm] {right angle = m--I--p} 
+			;
+			\foreach \d/\g in {I/180}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}
+		\begin{enumerate}
+			\item Kể tên các cặp góc kề bù.
+			\item Quan sát hình $3.17A$, tính góc $mIp$.
+			\item Quan sát hình $3.17B$ tính góc $pIn$, góc $mIq$.
+		\end{enumerate}
+	\end{center}
+	\loigiai{
+		\begin{enumerate}
+			\item Kể tên các cặp góc kề bù.\\
+			Cặp góc kề bù ở hình $3.17A$ là $\widehat{mIp}$ và $\widehat{nIp}$.\\
+			Cặp góc kề bù ở hình $3.17B$ là $\widehat{nIq}$ và $\widehat{mIq}$,
+			$\widehat{mIp}$ và $\widehat{nIp}$.
+			\item Quan sát hình $3.17A$, tính góc $mIp$.\\
+			$\widehat{mIp}+\widehat{nIp} =180^\circ$ (Hai góc kề bù)\\
+			$\widehat{mIp} +130^\circ = 180^\circ$\\
+			$\widehat{mIp} = 180^\circ - 130^\circ$\\
+			$\widehat{mIp} = 50^\circ$
+			\item Quan sát hình $3.17B$ tính góc $pIn$, góc $mIq$.
+			\begin{itemize}
+				\item 	$\widehat{nIp}+\widehat{mIp} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{nIp} +90^\circ = 180^\circ$\\
+				$\widehat{nIp} = 180^\circ - 90^\circ$\\
+				$\widehat{nIp} = 90^\circ$
+				\item 	$\widehat{mIq}+\widehat{nIq} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{mIq} +40^\circ = 180^\circ$\\
+				$\widehat{mIq} = 180^\circ - 40^\circ$\\
+				$\widehat{mIq} = 140^\circ$
+			\end{itemize}
+		\end{enumerate}
+	}
+\end{bt}
+
+%%=====Bài 6A
+\begin{bt}
+	Cho hình $3.18A$, biết $Ox$ và $Ox'$, $Oy$ và $Oy'$ là hai tia đối nhau:
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O)  
+			($(O)+(-20:\a)$)coordinate (x) ($(O)+(45:\a)$)coordinate (y)
+			($(x)!1.7!(O)$) coordinate (x') ($(y)!2!(O)$) coordinate (y')
+			;	
+			\draw (x)--(x') (y)--(y')  (0,-2.5)node[below] {Hình $3.18A$};
+			;
+			\foreach \d/\g in {x/90,x'/130,y/-60,y'/90}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\path pic[fill=gray,draw=black,angle radius = .5cm, angle 
+			eccentricity = 1.8,"$65^\circ$"] {angle = x'--O--y'} ;
+			\foreach \d/\g in {O/90}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}	
+	\end{center}
+	\begin{enumerate}
+		\item Kể tên các cặp góc đối đỉnh.
+		\item Quan sát hình $3.18A$, tính góc $xOy$, góc $x'Oy$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Kể tên các cặp góc đối đỉnh.\\
+			$\widehat{x'Oy'}$ và $\widehat{xOy}$ , $\widehat{x'Oy}$ và $\widehat{xOy'}$
+			\item Quan sát hình $3.18A$, tính góc $xOy$, góc $x'Oy$.\\
+			$\widehat{xOy}=\widehat{x'Oy'}=65^\circ$ (hai góc đối đỉnh).\\
+			$\widehat{x'Oy}+\widehat{x'Oy'} =180^\circ$ (hai góc kề bù)\\
+			$\widehat{x'Oy}+\widehat{x'Oy'} =180^\circ$\\
+			$\widehat{x'Oy}+65^\circ =180^\circ$\\
+			$\widehat{x'Oy} =180^\circ-65^\circ$\\
+			$\widehat{x'Oy} =115^\circ$\\
+		\end{enumerate}
+	}
+\end{bt}
+
+%%=====Bài 6B
+\begin{bt}
+	Cho hình $3.18B$, biết $Ma$ và $Mb$, $Mc$ và $Md$ là hai tia đối nhau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (M)  
+			($(O)+(40:\a)$)coordinate (b) ($(O)+(-90:\a)$)coordinate (d)
+			($(d)!1.6!(M)$) coordinate (c) ($(b)!2!(M)$) coordinate (a)
+			;	
+			\draw (c)--(d) (a)--(b)  (0,-3.25)node[below] {Hình $3.18B$};
+			;
+			\foreach \d/\g in {c/180,d/130,a/90,b/-20}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\path pic[fill=gray,draw=black,angle radius = .5cm, angle 
+			eccentricity = 1.8,"$50^\circ$"] {angle = b--M--c} ;
+			\foreach \d/\g in {M/-30}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}	
+	\end{center}
+	\begin{enumerate}
+		\item Kể tên các cặp góc đối đỉnh.
+		\item Quan sát hình $3.18B$, tính các góc $aMd$ và $aMc$ bằng hai cách.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Kể tên các cặp góc đối đỉnh.\\
+			$\widehat{aMc}$ và $\widehat{bMd}$ , $\widehat{cMb}$ và $\widehat{aMd}$	
+			\item Quan sát hình $3.18B$, tính các góc $aMd$ và $aMc$ bằng hai cách.\\
+			\begin{itemize}
+				\item [Cách 1] 
+				$\widehat{aMd} =\widehat{cMd} =50^\circ$ (Hai góc đối đỉnh)\\
+				
+				$\widehat{aMc} +\widehat{cMb} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{aMc} + 50^\circ =180^\circ$\\		
+				$\widehat{aMc}  =180^\circ -50^\circ$\\
+				$\widehat{aMc}  =130^\circ$\\
+				\item [Cách 2]
+				$\widehat{aMc} +\widehat{cMb} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{aMc} + 50^\circ =180^\circ$\\		
+				$\widehat{aMc}  =180^\circ -50^\circ$\\
+				$\widehat{aMc}  =130^\circ$\\
+				
+				$\widehat{aMc} +\widehat{aMd} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{aMd} + 130^\circ =180^\circ$\\		
+				$\widehat{aMd}  =180^\circ -130^\circ$\\
+				$\widehat{aMd}  =50^\circ$\\
+			\end{itemize}
+		\end{enumerate}
+	}
+\end{bt}
+%%=====Bài 7A
+\begin{bt}
+	Cho hình $3.19$, biết $\widehat{xOy}=70^\circ$ và $0z$ là phân giác của góc 
+	$xOy$.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O)  
+			($(O)+(0:\a)$)coordinate (y) ($(O)+(35:\a)$)coordinate (z)
+			($(O)+(70:\a)$)coordinate (x)
+			;	
+			\draw (x)--(O)--(y) (z)--(O)  (1.5,-.25)node[below] {Hình $3.19$};
+			;
+			\foreach \d/\g in {x/180,y/130,z/90}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\path pic[draw=black,angle radius = .5cm] {angle = y--O--z} 
+			pic[draw=black,angle radius = .6cm] {angle = z--O--x};
+			\foreach \d/\g in {O/180}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}	
+	\end{center}
+	\begin{enumerate}
+		\item Tính các góc $xOz$ và $zOy$.
+		\item Vẽ tia $Ot$ là tia đối của tia $Oy$. Tính góc $xOt$ và góc $zOt$
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (y) ($(O)+(35:\a)$)coordinate (z)
+				($(O)+(70:\a)$)coordinate (x) ($(y)!2!(O)$) coordinate (t)
+				;	
+				\draw (x)--(O)--(y) (z)--(O)--(t)  ;
+				;
+				\foreach \d/\g in {x/180,y/130,z/90,t/90}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\path pic[draw=black,angle radius = .5cm] {angle = y--O--z} 
+				pic[draw=black,angle radius = .6cm] {angle = z--O--x};
+				\foreach \d/\g in {O/-90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}
+		\begin{enumerate}
+			\item Tính các góc $xOz$ và $zOy$.\\
+			Vì $Oz$ là phân giác của góc $xOy$ \\
+			$\widehat{xOz}=\widehat{yOz}=\dfrac{\widehat{xOy}}{2}
+			=\dfrac{70^\circ}{2} =35^\circ$
+			\item Vẽ tia $Ot$ là tia đối của tia $Oy$. Tính góc $xOt$ và góc $zOt$\\
+			\begin{itemize}
+				\item 	$\widehat{xOt}+\widehat{xOy} = 180^\circ$\\
+				$\widehat{xOt}+70^\circ =180^\circ$\\
+				$\widehat{xOt} = 110^\circ$
+				\item $\widehat{xOt}+\widehat{xOz} =\widehat{zOt}$\\
+				$110^\circ +35^\circ =\widehat{zOt}$\\
+				$\widehat{zOt} = 145^\circ$
+			\end{itemize}
+		\end{enumerate}
+	}	
+\end{bt}
+
+%%=====Bài 7B
+\begin{bt}
+	Cho hình $3.20$, biết $\widehat{xOz}=60^\circ$ và $Oz$ là tia phân giác của 
+	$\widehat{xOy}$.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O)  
+			($(O)+(0:\a)$)coordinate (y) ($(O)+(60:\a)$)coordinate (z)
+			($(O)+(120:\a)$)coordinate (x)
+			;	
+			\draw (x)--(O)--(y) (z)--(O)  (1.5,-.5)node[below] {Hình $3.20$};
+			;
+			\foreach \d/\g in {x/180,y/-90,z/90}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\path pic[draw=black,angle radius = .5cm] {angle = y--O--z} 
+			pic[draw=black,angle radius = .6cm] {angle = z--O--x};
+			\foreach \d/\g in {O/-90}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}	
+	\end{center}
+	\begin{enumerate}
+		\item Tính các góc $\widehat{xOy}$ và $\widehat{zOy}$.
+		\item Vẽ tia $Ot$ là tia đối của tia $Oz$. Tính $\widehat{xOt}$ và 
+		$\widehat{zOt}$.
+	\end{enumerate}	
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (y) ($(O)+(60:\a)$)coordinate (z)
+				($(O)+(120:\a)$)coordinate (x) ($(y)!2!(O)$) coordinate (t)
+				;	
+				\draw (x)--(O)--(y) (z)--(O)--(t)  ;
+				;
+				\foreach \d/\g in {x/180,y/130,z/90,t/90}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\path pic[draw=black,angle radius = .5cm] {angle = y--O--z} 
+				pic[draw=black,angle radius = .6cm] {angle = z--O--x};
+				\foreach \d/\g in {O/-90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}
+		\begin{enumerate}
+			\item Tính các góc $\widehat{xOy}$ và $\widehat{zOy}$.\\
+			Vì $Oz$ là phân giác của $\widehat{xOy}$ ta có\\
+			$\widehat{xOz} =\widehat{zOy} =60^\circ$\\
+			$\widehat{xOy} =2\widehat{xOz} =2\cdot60^\circ = 120^\circ$.
+			\item Vẽ tia $Ot$ là tia đối của tia $Oz$. Tính $\widehat{xOt}$ và 
+			$\widehat{zOt}$.\\
+			\begin{itemize}
+				\item $\widehat{xOt}+\widehat{xOy} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{xOt}+ 120^\circ =180^\circ$\\
+				$\widehat{xOt}+  =180^\circ -120^\circ$\\
+				$\widehat{xOt} = 60^\circ$
+				\item $\widehat{zOt}+\widehat{zOy} =180^\circ$ (Hai góc kề bù)\\
+				$\widehat{zOt}+ 60^\circ =180^\circ$\\
+				$\widehat{zOt}+  =180^\circ -60^\circ$\\
+				$\widehat{zOt} = 120^\circ$
+			\end{itemize}
+		\end{enumerate}	
+	}
+\end{bt}
+%%=====Bài 8A
+\begin{bt}
+	Cho $\widehat{xOy}$ là góc bẹt, vẽ tia $Ot$ sao cho $\widehat{xOt}=60^\circ$. 
+	Tính $\widehat{yOt}$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(60:\a)$)coordinate (t)
+				($(x)!2!(O)$) coordinate (y)
+				;	
+				\draw (x)--(y) (O)--(t)  ;
+				;
+				\foreach \d/\g in {x/-90,y/-90,t/90}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\path pic[draw=black,angle radius = .5cm, angle 
+				eccentricity = 1.8,"$60^\circ$"] {angle = x--O--t} ;
+				\foreach \d/\g in {O/-90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}
+		$\widehat{yOt}+\widehat{xOt} =180^\circ$(Hai góc kề bù)\\
+		$\widehat{yOt}+60^\circ =180^\circ$\\
+		$\widehat{yOt} =180^\circ-60^\circ$\\
+		$\widehat{yOt} =120^\circ$
+	}
+\end{bt}
+%%=====Bài 8B
+\begin{bt}
+	Cho $Oa$ và $Ob$ là hai tia đối nhau, vẽ tia $Oc$ sao cho 
+	$\widehat{aOc}=100^\circ$. Tính $\widehat{bOc}$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (a) ($(O)+(100:\a)$)coordinate (c)
+				($(a)!2!(O)$) coordinate (b)
+				;	
+				\draw (a)--(b) (O)--(c)  ;
+				;
+				\foreach \d/\g in {a/-90,b/-90,c/60}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\path pic[draw=black,angle radius = .5cm, angle 
+				eccentricity = 1.8,"$100^\circ$"] {angle = a--O--c} ;
+				\foreach \d/\g in {O/-90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}
+		Vì $Oa$ và $Ob$ là hai tia đối nhau nên $\widehat{bOc}$ và $\widehat{cOa}$ là 
+		hai góc kề bù.\\
+		$\widehat{bOc}+\widehat{cOa} =180^\circ$\\
+		$\widehat{bOc} + 100^\circ =180^\circ$\\
+		$\widehat{bOc} =180^\circ -100^\circ$\\
+		$\widehat{bOc} =80^\circ$
+	}
+\end{bt}
+%%=====Bài 9A
+\begin{bt}
+	Cho $\widehat{xOy}=80^\circ$. Vẽ $Oz$ là tia đối tia $Ox$.
+	\begin{enumerate}
+		\item Kể tên các cặp góc kề bù.
+		\item Tính $\widehat{yOz}$.
+		\item Gọi $Ot$ là phân giác của $\widehat{xOy}$. Tính $\widehat{xOt}$ và 
+		$\widehat{zOt}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(80:\a)$)coordinate (y)
+				($(x)!2!(O)$) coordinate (z) ($(O)+(40:\a)$)coordinate (t)
+				;	
+				\draw (x)--(z) (t)--(O)--(y)  ;
+				;
+				\foreach \d/\g in {x/-90,z/-90,y/180,t/100}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\path pic[draw=black,angle radius = .5cm] {angle = x--O--y} ;
+				\foreach \d/\g in {O/-90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}
+		\begin{enumerate}
+			\item Kể tên các cặp góc kề bù.\\
+			$\widehat{xOy}$ và $\widehat{yOz}$ là hai góc kề bù.
+			\item Tính $\widehat{yOz}$.\\
+			$\widehat{xOy} +\widehat{yOz}=180^\circ$\\
+			$80^\circ +\widehat{yOz}=180^\circ$\\
+			$\widehat{yOz}=180^\circ -80^\circ$\\
+			$\widehat{yOz}=100^\circ$\\
+			\item Gọi $Ot$ là phân giác của $\widehat{xOy}$. Tính $\widehat{xOt}$ và 
+			$\widehat{zOt}$.\\
+			\begin{itemize}
+				\item $\widehat{xOt} 
+				=\dfrac{\widehat{xOy}}{2}=\dfrac{80^\circ}{2}=40^\circ$.\\
+				\item $\widehat{zOt}+\widehat{xOt} = 180^\circ$\\
+				$\widehat{zOt}+40^\circ=180^\circ$\\
+				$\widehat{zOt} = 180^\circ-40^\circ$\\
+				$\widehat{zOt} =140^\circ$.
+			\end{itemize}
+		\end{enumerate}
+	}	
+\end{bt}
+%%=====Bài 9B
+\begin{bt}
+	Cho $\widehat{mOn}=120^\circ$. Vẽ $Oa$ là tia đối tia $Om$.
+	\begin{enumerate}
+		\item Kể tên các cặp góc kề bù.
+		\item Tính $\widehat{nOa}$.
+		\item Gọi $Ob$ là phân giác của $\widehat{mOn}$. Tính $\widehat{mOb}$ và 
+		$\widehat{bOa}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (m) ($(O)+(120:\a)$)coordinate (n)
+				($(x)!2!(O)$) coordinate (a) ($(O)+(60:\a)$)coordinate (b)
+				;	
+				\draw (m)--(a) (b)--(O)--(n)  ;
+				;
+				\foreach \d/\g in {m/-90,a/-90,n/180,b/100}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\path pic[draw=black,angle radius = .5cm] {angle = m--O--n} ;
+				\foreach \d/\g in {O/-90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}
+		\begin{enumerate}
+			\item Kể tên các cặp góc kề bù.\\
+			$\widehat{mOn}$ và $\widehat{aOn}$ là hai góc kề bù.
+			\item Tính $\widehat{nOa}$.\\
+			$\widehat{nOa} +\widehat{mOn}=180^\circ$\\
+			$120^\circ +\widehat{nOa}=180^\circ$\\
+			$\widehat{nOa}=180^\circ -120^\circ$\\
+			$\widehat{yOz}=60^\circ$\\
+			\item Gọi $Ob$ là phân giác của $\widehat{mOn}$. Tính $\widehat{mOb}$ và 
+			$\widehat{bOa}$.\\
+			\begin{itemize}
+				\item $\widehat{mOb} 
+				=\dfrac{\widehat{mOn}}{2}=\dfrac{120^\circ}{2}=60^\circ$.\\
+				\item $\widehat{bOa}+\widehat{bOm} = 180^\circ$\\
+				$\widehat{bOa}+60^\circ=180^\circ$\\
+				$\widehat{bOa} = 180^\circ-60^\circ$\\
+				$\widehat{bOa} =120^\circ$.
+			\end{itemize}
+		\end{enumerate}
+	}
+\end{bt}
+%%=====Bài 10A
+\begin{bt}
+	Để đảm bảo an toàn khi sử dụng thang, người ta thấy rằng nên đạt thang tạo với 
+	mặt đất một góc $75^\circ$(góc $xOy$). Biết rằng trong hình vẽ dưới, người thợ 
+	đã đặt cái thang đảm bảo an toàn. Tính góc $yOt$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.5, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\definecolor{mautuong}{RGB}{139,69,19}
+			\definecolor{mauda}{RGB}{255,213,217}
+			\definecolor{maucauthang}{RGB}{34,34,34}
+			\definecolor{maucuaso}{RGB}{0,204,255}
+			\definecolor{mauquan}{RGB}{6,63,124}
+			\definecolor{mauao}{RGB}{0,31,69}
+			\path[draw=black,fill=mautuong] (21.7,) -- (6.4,) -- (6.4,18.5) -- 
+			(21.7,18.7) -- cycle;
+			\fill[pattern=bricks,pattern color=white] (21.7,) -- (6.4,) -- (6.4,18.5) 
+			-- (21.7,18.7) -- cycle;
+			\path[draw=black,fill=mauda] (3.7,12.9) .. controls (3.7,12.8) and 
+			(3.8,12.4) .. (3.5,12.4) .. controls (3.5,12.4) and (3.5,12.5) .. 
+			(3.5,12.3) .. controls (3.3,12.3) and (3.2,12.3) .. (3.1,12.3) -- 
+			(3.1,12.5) -- (3.2,13) -- (3.7,12.9);
+			\fill[red](6.4,18.7) .. controls (7.0,18.8) and (21.7,18.7) .. (21.7,18.7) 
+			-- (21.7,14.4) -- (7.6,14.4) -- cycle;
+			\path[draw=black,pattern=crosshatch,pattern color=white] (6.4,18.7) .. 
+			controls (7.0,18.8) and (21.7,18.7) .. (21.7,18.7) -- (21.7,14.4) -- 
+			(7.6,14.4) -- cycle;
+			
+			\fill[maucauthang] (.3,1) -- (6.4,19) -- (6.6,19) -- (.6,1) -- (.3,1)
+			(2,1) -- (2.4,1) -- (7.6,19) -- (7.4,19)
+			;	
+			\fill[maucauthang] (5.6,16.4) -- (6.9,16.8) -- (6.9,17) -- (5.6,16.6)
+			(5.5,15.7) -- (6.7,16.2) -- (6.6,16) -- (5.4,15.5)
+			(5.2,14.9) -- (6.4,15.3) -- (6.4,15.1) -- (5.1,14.7) -- cycle
+			(4.9,14) -- (6.2,14.4) -- (6.1,14.2) -- (4.9,13.9) -- cycle
+			(4.6,13.1) -- (5.9,13.5) -- (5.8,13.3) -- (4.6,13) -- cycle
+			(5.5,12.3) -- (5.6,12.5) -- (4.3,12.1) -- (4.2,12) -- cycle
+			(5.3,11.3) -- (3.9,11.1) -- (3.8,10.9) -- (5.3,11.2) -- cycle
+			(5.0,10.2) -- (4.9,10) -- (3.5,9.8) -- (3.5,10) -- cycle
+			(4.6,8.9) -- (4.6,8.7) -- (3.1,8.5) -- (3.1,8.8) -- cycle
+			(4.3,7.5) -- (4.2,7.2) -- (2.5,7.2) -- (2.6,7.5) -- cycle
+			(3.8,6) -- (3.8,5.7) -- (2.1,5.8) -- (2.2,6) -- cycle
+			(3.3,4.3) -- (3.2,4) -- (1.6,4.2) -- (1.7,4.5) -- cycle
+			(2.8,2.5) -- (2.7,2.1) -- (1.1,2.5) -- (1.2,2.8) -- cycle
+			;
+			
+			\path[draw=black,fill=mauda] (5.3,13.2) .. controls (5.3,13.3) and 
+			(5.3,13.4) .. (5.4,13.6) .. controls (5.5,13.6) and (5.6,13.5) .. 
+			(5.7,13.5) .. controls (5.7,13.3) and (5.6,13.2) .. (5.5,13.1) -- 
+			(5.3,13.2);
+			
+			\fill[black] (3.1,12.5) -- (3.3,12.4) .. controls (3.6,12.6) and (3.5,12.6) 
+			.. (3.5,12.7) .. controls (3.3,12.9) and (3.6,12.9) .. (3.6,12.8) -- 
+			(3.7,12.8) -- (3.6,12.9) -- (3.7,12.9) -- (3.7,13.1) .. controls (3.8,13.1) 
+			and (3.9,13.3) .. (3.6,13.3) .. controls (3.6,13.4) and (3.5,13.5) .. 
+			(3.5,13.3) .. controls (3.3,13.3) and (3.2,13.4) .. (3.0,13.2) .. controls 
+			(2.9,13) and (2.9,12.9) .. (3.0,12.7) .. controls (3.1,12.5) and (3.1,12.5) 
+			.. (3.1,12.5) -- cycle;
+			\path[draw=black,fill=mauda] (4.5,11.9) .. controls (4.6,12) and (4.7,12.1) 
+			.. (4.7,12.3) .. controls (4.6,12.4) and (4.5,12.4) .. (4.4,12.4) -- 
+			(4.3,12.1);
+			
+			\path[draw=black,fill=maucuaso] (10.8,12.3) -- (10.8,5.5) -- (18.8,5.5) -- 
+			(18.8,12.3) -- cycle (14.8,12.3)--(14.8,5.5);
+			\path[draw=black,fill=mauao] (3.7,11) -- (4.0,10.9) -- (4.5,11.9) -- 
+			(4.3,12.1) -- (3.9,11.4) -- (3.7,11.7) -- cycle;
+			\path[draw=black,fill=mauquan] (3.8,10) .. controls (4.0,10) and (4.4,9.7) 
+			.. (4.6,9.4) .. controls (4.7,9.2) and (3.9,8.4) .. (3.7,7.8) -- (3.4,7.8) 
+			-- (4.0,9.2) -- (3.4,9.3) .. controls (3.2,8.7) and (3.0,8) .. (2.7,7.5) -- 
+			(2.2,6.2) -- (1.9,6.2) .. controls (2.3,7.4) and (2.7,8.7) .. (2.5,10.1) -- 
+			cycle
+			(3.5,12.3) .. controls (3.2,12.5) and (2.9,12.3) .. (2.5,12) .. controls 
+			(2.6,11.2) and (2.6,10.6) .. (2.5,10.1) -- (3.8,10) -- (3.8,11.7) .. 
+			controls (4.5,12.2) and (4.8,12.6) .. (5.5,13.1) -- (5.3,13.2) .. controls 
+			(4.7,12.8) and (4.1,12.3) .. (3.5,12.3) -- cycle;
+			\fill[black] (2.2,6.2) .. controls (2.3,6.1) and (2.4,6.1) .. (2.7,6) .. 
+			controls (2.8,6) and (2.7,6) .. (2.7,5.9) -- (1.8,5.9) .. controls 
+			(1.8,6.1) and (1.8,6.2) .. (1.9,6.2) -- cycle
+			(3.4,7.8) .. controls (3.4,7.7) and (3.3,7.7) .. (3.3,7.4) -- (4.3,7.4) -- 
+			(4.3,7.5) .. controls (4.1,7.6) and (3.9,7.6) .. (3.7,7.8) -- cycle
+			(3.4,9.3) .. controls (3.1,9.2) and (2.9,9.4) .. (2.7,9.5) .. controls 
+			(3.0,9.2) and (3.1,8.9) .. (3.2,8.6) -- cycle;
+			\draw [line width=4pt,blue] (-2,1)node[below]{\Huge $t$}--(9,1) 
+			coordinate(x) node[below]{\Huge $x$}--(14,1)(2.2,1)coordinate(O) 
+			node[below]{\Huge $O$} --($(O)+(73:8)$) coordinate(y) node[right]{\Huge 
+				$y$} ($(O)!2cm!(x)$) arc (0:67:2cm);
+		\end{tikzpicture}
+	\end{center}
+	
+	\loigiai{
+		$\widehat{xOy}+\widehat{yOt} =180^\circ$\\
+		$\widehat{yOt}+75^\circ=180^\circ$\\
+		$\widehat{yOt} =180^\circ-75^\circ$\\
+		$\widehat{yOt} =105^\circ$
+	}	
+	
+\end{bt}
+%%=====Bài 10B
+\begin{bt}
+	Trong môn thể thao bắn cung, khi vận động viên kéo căng dây cung (tia CD) để 
+	chuẩn bị bắn mũi tên thì mũi tên thường ở vị trí tia phân giác của góc tạo bởi 
+	dây cung (góc ACB). Khi tam giác ABC là tam giác đều, tính góc ACD.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3} 
+			\path (0,0) coordinate (C)  (3/2*\a,0) coordinate (D)
+			($(O)+(30:\a)$)coordinate (A) ($(O)+(-30:\a)$)coordinate (B)
+			($(D)+(150:0.2)$)coordinate (x) ($(D)+(-150:0.2)$)coordinate (y)
+			;	
+			\draw (A)--(C)--(B)   (C)--(D)--(x)--(y)--(D)
+			(B)arc (-30:30:\a)  (2,-2)node[below]{Hình $3.22$}  ;
+			\foreach \d/\g in {C/180,B/-90,A/90,D/-90}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}	
+	\end{center}
+	\loigiai{
+		Vì tam giác $ABC$ đều nên $\widehat{ACB}=60^\circ$\\
+		$CD$ là phân giác $\widehat{ACB}$\\
+		$\widehat{ACD} =\dfrac{\widehat{ACB}}{2}=\dfrac{60^\circ}{2}=30^\circ$
+	}
+\end{bt}
+
+\subsection{BÀI TẬP TỰ LUYỆN}
+%%=====Bài 11
+\begin{bt}
+	Tìm các cặp góc kề bù, cặp góc đối đỉnh trên hình vẽ.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}
+			\path (0,0) coordinate (O)  
+			($(O)+(0:\a)$)coordinate (x) ($(O)+(50:\a)$)coordinate (y)
+			($(x)!2!(O)$) coordinate (x') ($(y)!2!(O)$) coordinate (y')
+			($(O)+(130:\a)$)coordinate (a)
+			;	
+			\draw (x)--(x') (y)--(y') (O)--(a)  (0,-2)node[below]{Hình $3.23$} ;
+			
+			\foreach \d/\g in {x/-90,x'/-90,y/180,y'/100,a/0}	
+			\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+			\foreach \d/\g in {O/-90}	
+			\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+		\end{tikzpicture}	
+	\end{center}	
+	\loigiai{
+		Cặp góc kề bù $\widehat{xOy}$ và $\widehat{yOx'}$ ,$\widehat{xOa}$ và 
+		$\widehat{aOx'}$, $\widehat{xOy'}$ và $\widehat{x'Oy'}$, $\widehat{yOa}$ và 
+		$\widehat{aOy'}$.\\
+		Cặp góc đối đỉnh $\widehat{xOy}$ và $\widehat{x'Oy'}$, $\widehat{xOy'}$ và 
+		$\widehat{x'Oy}$.
+	}
+\end{bt}
+%%=====Bài 12
+\begin{bt}
+	Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$. Biết $\widehat{xOy}=90^\circ$. 
+	Tính các góc $\widehat{xOy'}$ và $\widehat{x'Oy'}$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(90:\a)$)coordinate (y)
+				($(x)!2!(O)$) coordinate (x') ($(y)!2!(O)$) coordinate (y')
+				
+				;	
+				\draw (x)--(x') (y)--(y')   ;
+				\path pic[draw=black,angle radius = .5cm] {right angle = x--O--y} ;
+				\foreach \d/\g in {x/-90,x'/-90,y/180,y'/180}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\foreach \d/\g in {O/-50}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}	
+		\begin{itemize}
+			\item $\widehat{xOy'}+\widehat{xOy} =180^\circ$(Hai góc kề bù)\\
+			$\widehat{xOy'}+90^\circ=180^\circ$\\
+			$\widehat{xOy'} =180^\circ -90^\circ$\\
+			$\widehat{xOy'}=90^\circ$.
+			\item $\widehat{x'Oy'}=\widehat{xOy}=90^\circ$ (Hai góc đối đỉnh).
+		\end{itemize}
+	}
+\end{bt}
+%%=====Bài 13
+\begin{bt}
+	Cho hai góc kề bù $\widehat{xOy}$ và $\widehat{yOy'}$, biết góc 
+	$\widehat{xOy}=130^\circ$. Tính góc $\widehat{yOy'}$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(130:\a)$)coordinate (y)
+				($(x)!2!(O)$) coordinate (y')
+				;	
+				\draw (x)--(y') (O)--(y)   ;
+				\path pic[draw=black,angle radius = .5cm,angle 
+				eccentricity = 1.8,"$130^\circ$"] { angle = x--O--y} ;
+				\foreach \d/\g in {x/-90,y/180,y'/-90}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\foreach \d/\g in {O/-90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}
+		$\widehat{xOy}+\widehat{yOy'}=180^\circ$(Hai góc kề bù)\\
+		$130^\circ+\widehat{yOy'}=180^\circ$\\
+		$\widehat{yOy'}=180^\circ-130^\circ$\\
+		$\widehat{yOy'}=50^\circ$.
+	}
+\end{bt}
+%%=====Bài 14
+\begin{bt}
+	Dưới đây là hình của một cái la bàn. Em hãy vẽ các tia có gốc là tâm của la bàn 
+	và trùng với các mũi nhọn chỉ các hướng. Kể tên một số cặp góc kề bù, cặp góc 
+	đối đỉnh và chỉ ra một vài tia phân giác của các góc.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\r{4}\def\vachmot{3.9}\def\vachnam{3.8}\def\vachmuoi{3.7}\def\labelrad{5}
+			\fill[gray!10] (0,0) circle (\r);
+			\draw (0,0) circle (\r) circle (\r-1mm);
+			\draw[fill=black] (0,0) coordinate (a) node[draw, circle, inner 
+			sep=.2mm] {};
+			\foreach \x in {0,...,359}
+			{\pgfmathsetmacro\Sodu{int(mod(\x,5)}
+				\ifthenelse{\Sodu>0}{\draw[very thin] (\x:\vachmot) -- (\x:\r);}}
+			\foreach \x in {0,10,...,350}
+			{\node[scale=.6, rotate=\x*-1] at (360-\x+90:\vachmuoi-.1) {\x};
+				\draw[red] (\x:\vachmuoi) -- (\x:\r);};
+			\foreach \x in {0,5,...,355}  
+			{\pgfmathsetmacro\Sodu{int(mod(\x,10)}
+				\ifthenelse{\Sodu>0}{\draw[blue,very thin] (\x:\vachnam) -- 
+					(\x:\r);}}
+			\draw (a) circle (\vachmuoi-.2) circle 	(\vachmuoi-.3) circle 
+			(\vachmuoi-.8);
+			\foreach \i in {0,90,180,270} {
+				\begin{scope}[yscale=1,rotate=\i]
+					\fill[red] (0,.2)--(0:\vachmuoi-.9)--(0,0)--cycle;
+					\fill[red!30] (-.1,0)--(0:\vachmuoi-.9)--(0,-.2)--cycle;
+				\end{scope}	
+			}
+			\foreach \i in {45,135,-135,-45}{
+				\begin{scope}[yscale=1,rotate=\i]
+					\fill[blue] (0,.14)--(0:\vachmuoi-1.5)--(0,0)--cycle;
+					\fill[blue!30] (0,0)--(0:\vachmuoi-1.5)--(0,-.14)--cycle;
+				\end{scope}
+			}
+			\foreach \x/\y/\z in {0/E/N-E,90/N/N-W,180/W/S-W,270/S/S-E}{
+				\node[red,scale=1.5, rotate=\x-90] at (\x:\vachmuoi-.56) {\y};
+				\node[blue,scale=.8, rotate=\x-45] at (\x+45:\vachmuoi-.56) {\z};
+			}
+			\shade[shading=radial, inner color=white, outer color=cyan!15] (0,0) 
+			circle (0.35);
+			\draw[cyan!50,line width=3pt] (a) circle (0.35);
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(90:\a)$)coordinate (y)
+				($(x)!2!(O)$) coordinate (x') ($(y)!2!(O)$) coordinate (y')
+				($(O)+(45:\a)$)coordinate (a) ($(a)!2!(O)$) coordinate (a')
+				($(O)+(-45:\a)$)coordinate (b) ($(b)!2!(O)$) coordinate (b')
+				;	
+				\draw (x)--(x') (y)--(y') (a')--(a) (b)--(b') ;
+				\foreach \d/\g in {x/-90,x'/-90,y/180,y'/180,a/0,a'/0,b'/0,b/0}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\draw ($(O)+(-20:6mm)$) node{$O$};
+			\end{tikzpicture}	
+		\end{center}	
+		\begin{itemize}
+			\item Cặp góc kề bù $\widehat{xOa}$ và $\widehat{x'Oa}$, $\widehat{xOy}$ và 
+			$\widehat{x'Oy}$.
+			\item Cặp góc đối đỉnh $\widehat{xOa}$ và $\widehat{x'Oa'}$, 
+			$\widehat{xOb}$ và $\widehat{x'Ob'}$.
+			\item $Oa$ là phân giác của $\widehat{xOy}$, $Ob'$ là phân giác 
+			$\widehat{x'Oy}$.
+		\end{itemize}
+	}
+\end{bt}
+%%=====Bài 15
+\begin{bt}
+	Cho $\widehat{xOy}=100^\circ$, vẽ tia $Oz$ nằm trong góc $\widehat{xOy}$ sao 
+	cho $\widehat{xOz}=50^\circ$.
+	\begin{enumerate}
+		\item Tính $\widehat{yOz}$ và chỉ ra tia phân giác có trong hình.
+		\item Vẽ $Ot$ là tia đối của tia $Ox$. Tính $\widehat{yOt}$ và 
+		$\widehat{zOt}$.
+		\item Vẽ $Ov$ là tia phân giác của $yOt$. Chứng tỏ $\widehat{zOv}$ là góc 
+		vuông.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(100:\a)$)coordinate (y)
+				($(O)+(50:\a)$)coordinate (z) ($(O)+(140:\a)$)coordinate (v)
+				($(x)!2!(O)$) coordinate (t) 
+				;	
+				\draw (x)--(t) (z)--(O)--(y) (O)--(v)   ;
+				\path pic[draw=black,angle radius = .5cm] {angle = v--O--t} 
+				pic[draw=black,angle radius = .6cm] {angle = y--O--v} ;
+				\foreach \d/\g in {x/-90,t/-90,y/0,z/180,v/0}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\foreach \d/\g in {O/-50}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}	
+		\begin{enumerate}
+			\item Tính $\widehat{yOz}$ và chỉ ra tia phân giác có trong hình.\\
+			$\widehat{yOz}+\widehat{xOz}=\widehat{xOy}$\\
+			$\widehat{yOz}+50^\circ =100^\circ$\\
+			$\widehat{yOz} =100^\circ-50^\circ$\\
+			$\widehat{yOz} =50^\circ$.\\
+			$Oz$ là phân giác của $\widehat{xOy}$.
+			\item Vẽ $Ot$ là tia đối của tia $Ox$. Tính $\widehat{yOt}$ và 
+			$\widehat{zOt}$.
+			\begin{itemize}
+				\item $\widehat{xOy}+\widehat{yOt}=180^\circ$\\
+				$100^\circ+\widehat{yOt} =180^\circ$\\
+				$\widehat{yOt}=180^\circ-100^\circ$\\
+				$\widehat{yOt} =80^\circ$.
+				\item $\widehat{zOt}+\widehat{xOz} =180^\circ$\\
+				$\widehat{zOt} +50^\circ =180^\circ$\\
+				$\widehat{zOt} =180^\circ-50^\circ$\\
+				$\widehat{zOt} =130^\circ$
+			\end{itemize}
+			\item Vẽ $Ov$ là tia phân giác của $yOt$. Chứng tỏ $\widehat{zOv}$ là góc 
+			vuông.\\
+			$\widehat{yOv}=\dfrac{\widehat{yOt}}{2}=\dfrac{80^\circ}{2}=40^\circ$ (Ov 
+			là phân giác của $\widehat{yOt}$).\\
+			$\widehat{zOv}=\widehat{yOz}+\widehat{yOv}$\\
+			$\widehat{zOv} =50^\circ+40^\circ$\\
+			$\widehat{zOv} =90^\circ$.
+		\end{enumerate}
+	}
+	
+\end{bt}
+%%=====Bài 16
+\begin{bt}
+	Cho $\widehat{xOy}=120^\circ$ và điểm $M$ nằm trong góc đó.
+	\begin{enumerate}
+		\item Khi $\widehat{xOM}=50^\circ$, tính $\widehat{MOy}$.
+		\item Vẽ $Oz$ là phân giác góc $\widehat{xOM}$, $Ot$ là phân giác góc 
+		$\widehat{MOy}$. Tính $\widehat{zOt}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(120:\a)$)coordinate (y)
+				($(O)+(50:\a)$)coordinate (M) ($(O)+(25:\a)$)coordinate (z)
+				($(O)+(85:\a)$)coordinate (t)
+				;	
+				\draw (x)--(O)--(y) (z)--(O)--(t) (O)--(M)   ;
+				\path pic[draw=black,angle radius = .7cm] {angle = x--O--M} 
+				pic[draw=black,angle radius = .5cm] {angle = M--O--y} 
+				pic[draw=black,angle radius = .6cm] {angle = M--O--y} ;
+				\foreach \d/\g in {x/-90,t/0,y/0,z/90}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\foreach \d/\g in {O/-90,M/90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}	
+		\begin{enumerate}
+			\item Khi $\widehat{xOM}=50^\circ$, tính $\widehat{MOy}$.\\
+			$\widehat{MOy}+\widehat{xOM} =\widehat{xOy}$\\
+			$\widehat{MOy} +50^\circ =120^\circ$\\
+			$\widehat{MOy} =120^\circ-50^\circ$\\
+			$\widehat{MOy} =70^\circ$.
+			\item Vẽ $Oz$ là phân giác góc $\widehat{xOM}$, $Ot$ là phân giác góc 
+			$\widehat{MOy}$. Tính $\widehat{zOt}$.\\
+			$\widehat{MOz}=\dfrac{\widehat{xOM}}{2}=\dfrac{50^\circ}{2}=25^\circ$ (Vì 
+			$Oz$ là phân giác của $\widehat{xOM}$).\\
+			$\widehat{MOt}=\dfrac{\widehat{yOM}}{2}=\dfrac{70^\circ}{2}=35^\circ$(Vì 
+			$Ot$ là phân 
+			giác của $\widehat{MOt}$).\\
+			$\widehat{zOt}=\widehat{MOz}+\widehat{MOt}$\\
+			$\widehat{zOt}=25^\circ+35^\circ=50^\circ$.
+		\end{enumerate}
+	}
+\end{bt}
+%%=====Bài 17
+\begin{bt}
+	Cho góc bẹt $xOy$. Vẽ tia $Oz$ sao cho $\widehat{xOz}=40^\circ$.
+	\begin{enumerate}
+		\item Tính số đo $\widehat{zOy}$.
+		\item Trên cùng một phía của đường thẳng $xy$ có chứa tia $Oz$ vẽ tia $Om$ 
+		sao cho $\widehat{zOm}$ là góc vuông. Tính số đo $\widehat{yOm}$.
+		\item Vẽ tia $Ot$ sao cho $Oz$ là phân giác của $\widehat{xOt}$. Chứng tỏ 
+		rằng $Om$ là phân giác của $\widehat{tOy}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(40:\a)$)coordinate (z)
+				($(O)+(130:\a)$)coordinate (m) ($(O)+(80:\a)$)coordinate (t)
+				($(x)!2!(O)$) coordinate (y) 
+				;	
+				\draw (x)--(y) (z)--(O)--(m) (O)--(t)   ;
+				\path pic[draw=black,angle radius = .5cm] {right angle = z--O--m} 
+				pic[draw=black,angle radius = .4cm,angle 
+				eccentricity = 1.9,"$40^\circ$"] {angle = x--O--z} ;
+				\foreach \d/\g in {x/-90,y/-90,z/0,t/180,m/0}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\foreach \d/\g in {O/-90}	
+				\path[draw,fill=black] (\d) circle(1pt) + (\g:9pt) node {$\d$};
+			\end{tikzpicture}	
+		\end{center}	
+		\begin{enumerate}
+			\item Tính số đo $\widehat{zOy}$.\\
+			$\widehat{zOy}+\widehat{xOz}=\widehat{xOy}$\\
+			$\widehat{zOy}+40^\circ =180^\circ$\\
+			$\widehat{zOy}=180^\circ -40^\circ$\\
+			$\widehat{zOy}=140^\circ$.
+			\item Tính số đo $\widehat{yOm}$.\\
+			$\widehat{zOm}+\widehat{yOm}=\widehat{zOy}$\\
+			$90^\circ +\widehat{yOm} =140^\circ$\\
+			$\widehat{yOm}=140^\circ -90^\circ$\\
+			$\widehat{yOm} =50^\circ$.
+			\item Vẽ tia $Ot$ sao cho $Oz$ là phân giác của $\widehat{xOt}$. Chứng tỏ 
+			rằng $Om$ là phân giác của $\widehat{tOy}$.\\
+			Vì $Oz$ là phân giác của $\widehat{xOt}$ \\
+			$\widehat{zOt}=\widehat{xOz}=40^\circ$\\
+			Ta có $\widehat{zOt}+\widehat{tOm}=\widehat{mOz}$\\
+			$\widehat{mOt}+40^\circ =90^\circ$\\
+			$\widehat{mOt} =90^\circ-40^\circ$\\
+			$\widehat{mOt}=50^\circ$.\\
+			Vậy $\widehat{mOy}=\widehat{mOt}=50^\circ$ nên $Om$ là phân giác của 
+			$\widehat{tOy}$.
+		\end{enumerate}
+	}
+\end{bt}
+%%=====Bài 18
+\begin{bt}
+	Cho ba đhường thẳng $xx'$, $yy'$, $zz'$ cùng đi qua điểm $O$. Có bao nhiêu cặp 
+	góc đối đỉnh trên hình vẽ. Kể tên các cặp góc đó.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+				cap=round, >=stealth]
+				\def\a{3}
+				\path (0,0) coordinate (O)  
+				($(O)+(0:\a)$)coordinate (x) ($(O)+(50:\a)$)coordinate (y)
+				($(x)!2!(O)$) coordinate (x') ($(y)!2!(O)$) coordinate (y')
+				($(O)+(120:\a)$)coordinate (z) ($(z)!2!(O)$) coordinate (z')
+				
+				;	
+				\draw (x)--(x') (y)--(y') (z')--(z)  ;
+				\foreach \d/\g in {x/-90,x'/-90,y/180,y'/180,z/0,z'/0}	
+				\path[draw,fill=white] (\d) + (\g:9pt) node {$\d$};
+				\draw ($(O)+(-30:6mm)$) node{$O$};
+			\end{tikzpicture}	
+		\end{center}	
+		Có $6$ cặp góc đối đỉnh.\\
+		$\widehat{xOy}$ và $\widehat{x'Oy'}$ ,$\widehat{yOz}$ và $\widehat{y'Oz'}$ 
+		,$\widehat{zOx'}$ và $\widehat{xOz'}$ , $\widehat{xOz}$ và $\widehat{x'Oz'}$ , 
+		$\widehat{yOx'}$ và $\widehat{y'Oz}$ , $\widehat{yOz'}$ và $\widehat{zOy'}$. 
+	} 
+\end{bt}
+%%=====Bài 19
+\begin{bt}
+	Cho $n$ đường thẳng phân biệt cùng đi qua một điểm. Có bao nhiêu cặp góc đối đỉnh 
+	được tạo thành.
+	\loigiai{
+		Với $n$ đường thẳng phân biệt cắt nhau tại một điểm có $2n$ tia chung gốc.\\
+		Số góc tạo thành bởi hai tia chung gốc là $2n(2n-1)\colon2 =n(2n-1)$.\\
+		Số góc bẹt là $n$
+		Số góc còn lại không phải là góc bẹt là $n(2n-1)-n =n(2n-1-1)= 2n(n-1)$\\
+		Vậy số cặp góc đối đỉnh là $n(n-1)$.
+	}
+\end{bt}
+%%=====Bài 20
+\begin{bt}
+	Cho $n$ đường thẳng phân biệt cùng đi qua một điểm. Người ta đếm trên hình vẽ 
+	thấy có $90$ cặp góc đối đỉnh. Hỏi có bao nhiêu đường thẳng.
+	\loigiai{
+		Số cặp góc đối đỉnh là $n(n-1)$.\\
+		Ta có $n(n-1) =90 \Leftarrow n(n-1)=9\cdot10$.\\
+		mà $n$ là số tự nhiên nên $n =10$.
+	}
+	
+\end{bt}
+

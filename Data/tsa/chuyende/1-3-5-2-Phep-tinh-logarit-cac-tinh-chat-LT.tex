@@ -1,0 +1,106 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP TÍNH LÔGARIT - CÁC TÍNH CHẤT}
+	{GIẢI TÍCH}
+	{1.3.5.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Khái niệm lôgarit}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho $a$ là một số thực dương khác $1$ và $M$ là một số thực dương. Số thực $\alpha$ để $a^\alpha=M$ được gọi là lôgarit cơ số $a$ của $M$ và kí hiệu là $\log _a M$.
+			\[
+			\alpha=\log _a M \Leftrightarrow a^\alpha=M .
+			\]
+		\end{itemize}
+	\end{kttt}
+	\begin{note}
+		\begin{itemize}
+			\item Không có lôgarit của số âm và số $0 $. 
+			\item Cơ số của lôgarit phải dương và khác $1$. 
+		\end{itemize}
+	\end{note}
+	\begin{kttt}
+		Với $0<a \neq 1$, $M>0$ và $\alpha$ là số thực tùy ý, ta có
+		\begin{multicols}{2}
+			\begin{itemize}
+				\item $\log _a 1=0 $;
+				\item $\log _a a=1$;
+				\item $a^{\log _a M}=M$;
+				\item $\log _a a^\alpha=\alpha$.
+			\end{itemize}
+		\end{multicols}
+	\end{kttt}
+	%===================================================================
+	\subsubsection{Tính chất của lôgarit}
+	\begin{kttt}[Quy tắc tính lôgarit]
+		\begin{itemize}
+			\item Giả sử $a$ là số thực dương khác $1$, $M$ và $N$ là các số thực dương, $\alpha$ là số thực tùy ý. Khi đó:
+			\begin{itemize}
+				\item $\log _a(M N)=\log _a M+\log _a N$;
+				\item $\log _a\left(\dfrac{M}{N}\right)=\log _a M-\log _a N$;
+				\item $\log _a M^\alpha=\alpha \log _a M$.
+			\end{itemize}
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}[Đổi cơ số của lôgarit]
+		\begin{itemize}
+			\item Với các cơ số lôgarit $a$ và $b$ bất kì $(0<a \neq 1,0<b \neq 1)$ và $M$ là số thực dương tuỳ ý, ta luôn có:
+			\[
+			\log _a M=\dfrac{\log _b M}{\log _b a}.
+			\]
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Lôgarit thập phân và lôgarit tự nhiên}
+	\begin{kttt}[Lôgarit thập phân]
+		\begin{itemize}
+			\item Lôgarit cơ số $10$ của một số dương $M$ gọi là lôgarit thập phân của $M$, kí hiệu là $\log M$ hoặc $\lg M$ (đọc là lốc của $M$).
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}[Số $\mathrm{e}$]
+		\[
+		\mathrm{e}=\lim _{x \rightarrow+\infty}\left(1+\dfrac{1}{x}\right)^x \approx 2{,}7183.
+		\]
+	\end{kttt}
+	\begin{kttt}[Lôgarit tự nhiên]
+		\begin{itemize}
+			\item Lôgarit cơ số $\mathrm{e}$ của một số dương $M$ gọi là lôgarit tự nhiên của $M$, kí hiệu là $\ln M$ (đọc là lôgarit Nêpe của $M$).
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}[Bài toán lãi kép liên tục và số $\mathrm{e}$]
+		\begin{itemize}
+			\item {\bf Công thức lãi kép theo $N$ kì hạn} \\
+			Nếu đem gửi ngân hàng một số vốn ban đầu là $P$ theo thể thức lãi kép với lãi suất hằng năm không đổi là $r$ và chia mỗi năm thành $m$ kì tính lãi thì sau $t$ năm (tức là sau $t m=N$ kì hạn) số tiền thu được (cả vốn lẫn lãi) là
+			\[
+			A_m=P\left(1+\dfrac{r}{m}\right)^{N} .
+			\]
+			\item {\bf Công thức lãi kép liên tục}\\
+			Với số vốn ban đầu là $P$, theo thể thức lãi kép liên tục, lãi suất hằng năm không đổi là $r$ thì sau $t$ năm, số tiền thu được cả vốn lẫn lãi sẽ là
+			\[
+			A=P \mathrm{e}^{t r}.
+			\]
+		\end{itemize}
+	\end{kttt}
+	
+	\begin{kttt}[Xác định số chữ số]
+		\begin{itemize}
+			\item Cho một số nguyên dương $n$, \textit{số chữ số} của nó được tính bằng công thức
+			\[
+			\text{Số chữ số của } n = \left[\log(n) \right] + 1.
+			\]
+			trong đó
+			\begin{itemize}
+				\item $\log(n)$: lôgarit cơ số $10$ của $n$.
+				\item $\left[ x\right]$: ký hiệu phần nguyên (làm tròn xuống).
+			\end{itemize}
+		\end{itemize}
+	\end{kttt}
+	
+	
+	
+\end{tomtat}

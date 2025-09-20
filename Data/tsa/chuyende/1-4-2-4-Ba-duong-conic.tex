@@ -1,0 +1,899 @@
+\section{BA ĐƯỜNG CONIC}
+\subsection{KIẾN THỨC CẦN NHỚ}
+\begin{tomtat}
+\subsubsection{Elip}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		%Gán số liệu.
+		\def\a{3};\def\b{2};
+		\def\xmax{4.5}
+		\def\ymax{3}
+		\pgfmathsetmacro \c{sqrt(\a^2-\b^2)}
+		\pgfmathsetmacro \dc{(\a^2)/(\c)}
+		\draw[-stealth] (-\xmax,0)--(\xmax,0) node[below]{$x$};
+		\draw[-stealth] (0,-\ymax)--(0,\ymax) node[right]{$y$};
+		%Gán tọa độ.
+		\coordinate (O) at (0,0);
+		%Hình chữ nhật cơ sở
+		\fill[mauchuong!30,opacity=.3] (-\a,\b) rectangle (\a,-\b);
+		\draw[dashed] (-\a,\b) rectangle (\a,-\b);
+		\path
+		(-\a,0) coordinate (A_1)
+		(\a,0) coordinate (A_2)
+		(-\c,0) coordinate (F_1)
+		(\c,0) coordinate (F_2)
+		(0,-\b) coordinate (B_1)
+		(0,\b) coordinate (B_2)
+		(O)+(180:\a+2) coordinate (1)
+		(O)+(0:\a+2) coordinate (2)
+		(O)+(-90:\b+2) coordinate (3)
+		(O)+(90:\b+2) coordinate (4)
+		(\dc,\ymax) coordinate (5)
+		(\dc,-\ymax) coordinate (6)
+		(-\dc,\ymax) coordinate (7)
+		(-\dc,-\ymax) coordinate (8)
+		
+		;
+		\path ($(O)+(45:{\a} and {\b})$) coordinate (M);
+		%Vẽ đường chuẩn
+		\draw[color=mauchuong] (5)--(6) node[below] {$x=\dfrac{a}{e}$}
+		(7)--(8) node[below] {$x=-\dfrac{a}{e}$}
+		;
+		
+		%Vẽ đường elip tâm O.
+		\draw[thick,color=mauchuong] (O) ellipse({\a} and {\b});
+		%Vẽ MF1 và MF2
+		\draw[dashed] (F_1)--(M)--(F_2);
+		%Gán nhãn.
+		\foreach \x/\y in {O/225,A_1/135,A_2/45,B_2/45,B_1/-45,F_1/-90,F_2/-90,M/30}{\fill (\x) circle(1pt) ($(\x)+(\y:0.4cm)$) node{$\x$};}
+	\end{tikzpicture}
+\end{center}
+Trong mặt phẳng toạ độ $Oxy$, cho trước $2$ điểm $F_1(-c;0)$,  $F_2(c;0)$ và số dương $a$ cho trước sao cho $a>c$. Khi đó:
+\begin{itemize}
+	\item  Tập hợp tất cả điểm $M(x;y)$ thỏa $MF_1+MF_2=2a$ là một Elip.
+	\item  Phương trình chính tắc của Elip là $$\fbox{$\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$}$$
+	trong đó $b^2=a^2-c^2$.
+	\item Hình dạng Elip và các thông số:
+	\begin{itemize}
+		\item Đỉnh $A_1(-a;0)$; $A_2(a;0)$; $B_1(0,-b)$; $B_2(0,b)$.
+		\item Trục lớn $A_1A_2=2a$.
+		\item Trục bé $B_1B_2=2b$.
+		\item Tiêu cự $F_1F_2=2c$ và $a^2=b^2+c^2$.
+		\item Tọa độ $A_1(-a;0)$, $A_2(a;0)$, $B_1(0;-b)$, $B_2(0;b)$.
+		\item Elip có một tâm đối xứng $O(0;0)$.
+		\item Elip có hai trục đối xứng $Ox$ và $Oy$.
+		\item Tâm sai $e=\dfrac{c}{a}<1$.
+		\item Phương trình các cạnh chứa hình chữ nhật cơ sở $x=\pm a$; $x=\pm b$.
+		\item Độ dài bán kính qua tiêu của $M(x;y)$ thuộc $(E)$
+		$$
+		MF_1=a+\dfrac{c}{a}x;\,MF_2=a-\dfrac{c}{a}x
+		$$
+		\item Đường chuẩn của $(E)$ là $x=\pm \dfrac{a}{e}$.
+		\item Diện tích $S_{(E)}=\pi ab$.
+	\end{itemize}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Tổng khoảng cách từ mỗi điểm trên Elip tới hai tiêu cự bằng $2a$.
+		\item Tỉ số của khoảng cách từ một điểm $M$ bất kì thuộc đường elip đến tiêu điểm và khoảng cách từ điểm đó đến đường chuẩn tương ứng luôn bằng tâm sai của Elip.
+		$$\dfrac{M F_1}{\mathrm{d}\left(M; \Delta_1\right)}=\dfrac{M F_2}{\mathrm{d}\left(M; \Delta_2\right)}=e.$$
+	\end{itemize}
+\end{luuy}
+%---------------------
+\subsubsection{Hypebol}
+\begin{center}
+	\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth,font=\footnotesize]
+		\def\xmax{4}
+		\def\ymax{3.5}
+		
+		\def\b{1.8}
+		\def\a{2}
+		\pgfmathsetmacro{\bb}{1/(\b^2)}
+		\pgfmathsetmacro \c{sqrt(\a^2+\b^2)}
+		\pgfmathsetmacro{\e}{\c/\a}
+		\pgfmathsetmacro{\dc}{\a^2/\c}
+		\def\xm{3} %chú ý xm lớn hơn a
+		\pgfmathsetmacro \ym{sqrt(((\xm^2)/(\a^2)-1)/\bb)}
+		\fill[mauchuong!30,opacity=.3] (-\a,\b) rectangle (\a,-\b);
+		\draw[dashed] (-\a,\b) rectangle (\a,-\b);
+		\draw[-stealth] (-\xmax,0)--(\xmax,0) node[below]{$x$};
+		\draw[-stealth] (0,-\ymax)--(0,\ymax) node[right]{$y$};
+		\draw (0,0) node[below left]{$O$};
+		\path
+		(-\c,0) coordinate (F_1)
+		(\c,0) coordinate (F_2)
+		(3,\ym) coordinate (M)
+		(-\a,0) coordinate (A_1)
+		(\a,0) coordinate (A_2)
+		(-\dc,\ymax) coordinate (1)
+		(-\dc,-\ymax) coordinate (2)
+		(\dc,\ymax) coordinate (3)
+		(\dc,-\ymax) coordinate (4)
+		(0,-\b) coordinate (B_1)
+		(0,\b) coordinate (B_2)
+		;
+		\draw[thick,domain=\a:\xmax,color=mauchuong] plot(\x,{sqrt(((\x^2)/(\a^2)-1)/\bb)});
+		\draw[thick,domain=\a:\xmax,color=mauchuong] plot(\x,{-sqrt(((\x^2)/(\a^2)-1)/\bb)});
+		\draw[thick,domain=\a:\xmax,xscale=-1,color=mauchuong] plot(\x,{sqrt(((\x^2)/(\a^2)-1)/\bb)});
+		\draw[thick,domain=\a:\xmax,xscale=-1,color=mauchuong] plot(\x,{-sqrt(((\x^2)/(\a^2)-1)/\bb)});
+		\draw[color=mauchuong] 
+		(1)--(2) node[below] {$x=-\dfrac{a}{e}$}
+		(3)--(4) node[below] {$x=\dfrac{a}{e}$};
+		\draw[dashed] (F_1)--(M)--(F_2);
+		\foreach \x/\g in {F_1/-150,F_2/-30,A_1/-135,A_2/-45,M/0,B_1/-45,B_2/45}\fill (\x) circle (1pt)+(\g:5mm) node{$\x$}; 
+	\end{tikzpicture}
+\end{center}
+Trong mặt phẳng toạ độ $Oxy$, cho trước $2$ điểm $F_1(-c;0)$, $F_2(c;0)$ và số dương $a$ cho trước sao cho $a<c$. Khi đó
+\begin{itemize}
+	\item Tập hợp các điểm $M$ sao cho $\left|M F_1-M F_2\right|=2 a$ được gọi là đường hypebol (hay hypebol). 
+	\item Phương trình chính tắc của Hypebol là
+	$$\fbox{$\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$}$$
+	trong đó $a,b>0$; $b^2=a^2-c^2$.
+	\item Hình dạng Hypebol và các thông số
+	\begin{itemize}
+		\item Đỉnh $A_1(-a,0)$; $A_2(a;0)$.
+		\item Tiêu điểm $F_1(-c,0)$ và $F_2(c,0)$.
+		\item Tiêu cự $F_1 F_2=2c=2\sqrt{a^2+b^2}$.
+		\item Trục thực có độ dài bằng $2a$.
+		\item Trục ảo có độ dài bằng $2b$.
+		\item Hypebol có một tâm đối xứng $O(0;0)$.
+		\item Hypebol có hai trục đối xứng $Ox$ và $Oy$.
+		\item Tâm sai $e=\dfrac{c}{a}>1$.
+		\item Phương trình các cạnh chứa hình chữ nhật cơ sở $x=\pm a$; $x=\pm b$.
+		\item Độ dài bán kính qua tiêu của $M(x;y)$ thuộc $(H)$
+		$$
+		MF_1=\left|a+\dfrac{c}{a}x\right|;\,MF_2=\left|a-\dfrac{c}{a}x\right|
+		$$
+		\item Đường chuẩn của $(H)$ là $x=\pm \dfrac{a}{e}$.
+		\item Hypebol có hai đường tiệm cận có phương trình $y=\pm \dfrac{b}{a}x$.
+	\end{itemize}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Trị tuyệt đối hiệu khoảng cách từ mỗi điểm trên Elip tới hai tiêu cự bằng $2a$.
+		\item Tỉ số của khoảng cách từ một điểm $M$ bất kì thuộc đường elip đến tiêu điểm và khoảng cách từ điểm đó đến đường chuẩn tương ứng luôn bằng tâm sai của Elip.
+		$$\dfrac{M F_1}{\mathrm{d}\left(M; \Delta_1\right)}=\dfrac{M F_2}{\mathrm{d}\left(M; \Delta_2\right)}=e.$$
+	\end{itemize}
+\end{luuy}
+%---------------------
+\subsubsection{Parabol}
+\begin{center}
+	\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth,font=\footnotesize]
+		\def\xmax{3}
+		\def\ymax{3.5}
+		\draw[-stealth] (-\xmax,0)--(\xmax,0) node[below]{$x$};
+		\draw[-stealth] (0,-\ymax)--(0,\ymax) node[right]{$y$};
+		\draw (0,0) node[below left]{$O$};
+		\def\p{2}
+		\def\xm{2}
+		\pgfmathsetmacro \ym{sqrt(2*\p*\xm)}
+		\path
+		(-\p/2,\ymax) coordinate (1)
+		(-\p/2,-\ymax) coordinate (2) node[left] {$\Delta$}
+		(\p/2,0) coordinate (F)
+		(\xm,\ym) coordinate (M)
+		($(1)!(M)!(2)$) coordinate (N)
+		(-\p/2,0) coordinate (H)
+		;
+		\draw
+		pic[draw, thin, angle radius = 6pt]{right angle = 2--N--M}
+		;
+		\draw[thick, color=mauchuong] (1)--(2);
+		\draw[thick,domain=0:\xmax,color=mauchuong] plot(\x,{sqrt(2*\p*\x)});
+		\draw[thick,domain=0:\xmax,color=mauchuong] plot(\x,{-sqrt(2*\p*\x)});
+		\draw[dashed] (N)--(M)--(F);
+		\foreach \x/\g in {F/-90,M/90,H/-135}\fill (\x) circle (1pt)+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+\end{center}
+Cho một điểm $F$ cố định và một đường thẳng $\Delta$ cố định không đi qua $F$. 
+\begin{itemize}
+	\item Tập hợp các điểm $M$ cách đều $F$ và $\Delta$ được gọi là đường parabol (hay parabol).
+	\item Phương trình chính tắc của Parabol
+	$$
+	\fbox{$y^2=2px$}
+	$$
+	với $p>0$.
+	\item Hình dạng Parabol và các thông số
+	\begin{itemize}
+		\item Đỉnh $(0;0)$
+		\item Tiêu điểm $F\left(\dfrac{p}{2};0\right)$.
+		\item Tham số tiêu $p$ là khoảng cách từ $F$ đến $\Delta$.
+		\item Bán kính qua tiêu $MF=x+\dfrac{p}{2}$.
+		\item Parabol có một trục đối xứng $Ox$
+		\item Tâm sai $e=1$
+		\item Đường chuẩn $x=-\dfrac{p}{2}$.
+	\end{itemize}
+\end{itemize}
+\subsubsection{Đường conic}
+\begin{center}
+	\tdplotsetmaincoords{70}{0}
+	\begin{tikzpicture}[declare function={radius(\x,\y,\z)=\z/(1+\y*cos(\x));
+			h(\x)=2.5*(2-\x);},scale=2,set scale/.code={\xdef\msc{#1}}]
+		\begin{scope}[tdplot_main_coords]
+			\begin{scope}[canvas is xy plane at z=0]
+				\path[fill=orange!30] (0,0) circle (2);
+				\coordinate (l) at (10:2);
+				\coordinate (r) at (170:2);
+				\draw[dashed,name path=back] (l) arc(10:170:2);
+				\draw[thick,name path=front] (r) arc(170:370:2);
+			\end{scope}
+			\begin{scope}[on background layer]
+				\draw[fill=orange!10] (l) -- (0,0,5) -- (r);   
+			\end{scope}
+			\path[name path global=coat] (l) -- (0,0,5) -- (r);   
+			\pgfmathsetmacro{\meps}{0}
+			%\pgfmathsetmacro{\msc}{0.75}
+			\path[fill=blue] plot[variable=\x,domain=-180:180,samples=72,set scale=0.75] 
+			({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+			%\pgfmathsetmacro{\msc}{0.76}
+			\fill[blue!60] plot[variable=\x,domain=170:370,samples=72,set scale=0.76] 
+			({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+			--
+			plot[variable=\x,domain=370:170,samples=72,set scale=0.75] 
+			({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+			-- cycle  ;
+			\pgfmathsetmacro{\meps}{0.15}
+			\path[fill=green!30!black] plot[variable=\x,domain=-180:180,samples=72,set
+			scale=1.25] 
+			({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+			\fill[green!70!black] plot[variable=\x,domain=170:370,samples=72,set
+			scale=1.265]  ({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+			-- plot[variable=\x,domain=370:170,samples=72,set
+			scale=1.25]  ({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+			\pgfmathsetmacro{\meps}{1.5}
+			\path[fill=red!80!black] plot[variable=\x,domain=-70.6:70.6,samples=72,set
+			scale=3] 
+			({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+			\path[fill=red!80] plot[variable=\x,domain=-70.6:10,samples=72,set
+			scale=3]   ({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+			-- plot[variable=\x,domain=10:-69.6,samples=72,set
+			scale=3.05]   ({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+			-- cycle;
+			\pgfmathsetmacro{\meps}{4}
+			\path[fill=orange!80!black] plot[variable=\x,domain=-51.4:51.4,samples=72,set
+			scale=7] 
+			({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))});
+			\path[fill=orange!60] plot[variable=\x,domain=-51.4:10,samples=72,set
+			scale=7] 
+			({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))})
+			-- plot[variable=\x,domain=10:-50,samples=72,set
+			scale=7.15] 
+			({radius(\x,\meps,\msc)*cos(\x)},
+			{radius(\x,\meps,\msc))*sin(\x)},{h(radius(\x,\meps,\msc))}) -- cycle;
+		\end{scope}
+	\end{tikzpicture}
+\end{center}
+Đường conic là một đường cong bậc hai tạo nên bằng cách cắt một mặt nón tròn xoay bằng một mặt phẳng.
+\begin{itemize}
+	\item Mặt phẳng vuông góc với trục của mặt nón: thu được đường tròn.
+	\item Mặt phẳng đi qua trục mặt nón và cắt đường sinh, hay mặt phẳng cắt mọi đường sinh của mặt nón: thu được đường elip.
+	\item Mặt phẳng song song với chỉ một đường sinh: thu được đường parabol.
+	\item Mặt phẳng song song với hai đường sinh của mặt nón: thu được đường hyperbol.
+\end{itemize}
+\subsubsection{Ứng dụng của ba đường Conic}
+\begin{listEX}[1]
+	\item Tia nước bắn ra từ đài phun nước, đường đi bổng của quả bóng là những hình ảnh về đường parabol.
+	\item Khi nghiêng cốc tròn, mặt nước trong cốc có hình elip. Tương tự, dưới ánh sáng mặt trời, bóng của một quả bóng, nhìn chung là một elip.
+	\item Ánh sáng phát ra từ một bóng đèn Led trên trần nhà có thể tạo nên trên tường các nhánh hypebol.
+	\item Nhiều công trình kiến trúc có hình elip, parabol hay hypebol.
+	\item Trong vũ trụ bao la, ánh sáng đóng vai trò sứ giả truyền tin. Ánh sáng phát ra từ một thiên thể sẽ mang những thông tin về nơi nó xuất phát. Khi nhận được ánh sáng, các nhà khoa học sẽ dựa vào đó để nghiên cứu, khám phá thiên thể. Trong thiên văn học, các gương trong kính thiên văn giúp nhà khoa học nhận được hình ảnh quan sát rõ nét hơn, ánh sáng thu được có các chỉ số phân tích rõ hơn.
+	\item Anten vệ tinh parabol là thiết bị thu tín hiệu truyền về từ vệ tinh. Tín hiệu sau khi gặp parabol bị hắt lại và hội tụ về điểm thu được đặt lại tiêu điểm của parabol.
+	\item Đèn pha đáy parabol giúp ánh sáng có thể phát xa (chẳng hạn giúp đèn ô tô có thể chiếu xa). Ánh sáng xuất phát từ vị trí tiêu điểm của parabol, chiếu vào đáy đèn, các tia sáng bị hắt lại thành các tia sáng nằm trên các đường thẳng song song.
+	\item Trong y học, để tán sỏi thận người ta có thể dùng chùm tia laser phát ra từ một tiêu điểm của gương elip để sau khi phản xạ sẽ hội tụ tại tiêu điểm còn lại cũng chính là vị trí sỏi.
+	\item Tháp giải nhiệt hình hypebol trong lò phản ứng hạt nhân hay trong nhà máy nhiệt điện có kiến trúc đảm bảo độ vững chãi, tiết kiệm nguyên vật liệu và giúp quá trình tỏa nhiệt được thuận lợi.
+	\item Bằng các quan sát và phân tích thiên văn, người ta đưa ra định luật nói rằng các hành tinh trong hệ mặt trời chuyển động theo quỹ đạo là các đường elip nhận tâm Mặt trời là tiêu điểm.
+	\item $\ldots$
+\end{listEX}
+\end{tomtat}
+%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{CÁC DẠNG TOÁN}
+
+\begin{dang}{Xác định các yếu tố của đường Conic}
+\textbf{\textit{Phương pháp chung:}}\vspace*{6pt}
+	\begin{itemize}
+		\item Đối với $(E)$ và $(H)$ cần đi xác định $a$; $b$ và $c$.
+		\item Đối với $(P)$ cần đi xác định $p$.
+		\item Áp dụng các công thức liên quan để tìm các yếu tố đề bài yêu cầu.
+	\end{itemize}
+\end{dang}
+
+\begin{vd}[1.4.2.4.1]
+	Xác định tọa độ các đỉnh và độ dài các trục của các elip có phương trình sau:
+	\begin{tasks}(2)
+		\task $\dfrac{x^2}{16}+\dfrac{y^2}{4}=1$
+		\task $x^2+4y^2=1$.
+	\end{tasks}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item 	Từ phương trình $\dfrac{x^2}{16}+\dfrac{y^2}{4}=1$ ta có: $a=4$, $b=2$.\\
+			Các đỉnh: $A_1(-4;0)$, $A_2(4;0)$, $B_1(0;-2)$, $B_2(0;2)$.\\
+			Độ dài trục lớn: $A_1 A_2 = 2a = 8$, $B_1 B_2 = 2b = 4$.
+			\\
+			\item 	Ta có $x^2+4y^2=1 \Leftrightarrow \dfrac{x^2}{1}+\dfrac{y^2}{\frac{1}{4}}=1$: $a=1$, $b=\dfrac{1}{2}$.\\
+			Các đỉnh: $A_1(-1;0)$, $A_2(1;0)$, $B_1(0;-\dfrac{1}{2})$, $B_2(0;\dfrac{1}{2})$.\\
+			Độ dài trục lớn: $A_1 A_2 = 2a = 2$, $B_1 B_2 = 2b = 1$.
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{vd}[1.4.2.4.1]
+	Xác định tọa độ các tiêu điểm và độ dài tiêu cự của các elip có phương trình sau:
+	\begin{tasks}(2)
+		\task $\dfrac{x^2}{4}+\dfrac{y^2}{3}=1$
+		\task $4x^2+25y^2=36$.
+	\end{tasks}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Từ phương trình $\dfrac{x^2}{4}+\dfrac{y^2}{3}=1$ ta có: $a^2=4$, $b^2=3$, suy ra $c=1$.\\
+			Các tiêu điểm: $F_1(-1;0)$, $F_2(1;0)$.\\
+			Độ dài tiêu cự: $F_1 F_2 = 2c = 2$.
+			\item Ta có $4x^2+25y^2=36 \Leftrightarrow \dfrac{x^2}{9}+\dfrac{y^2}{\frac{36}{25}}=1$, suy ra: $a^2=9$, $b^2=\dfrac{36}{25} \Rightarrow c=\dfrac{3\sqrt{21}}{5}$.\\
+			Các tiêu điểm: $F_1(-\dfrac{3\sqrt{21}}{5};0)$, $F_2(\dfrac{3\sqrt{21}}{5};0)$.\\
+			Độ dài tiêu cự: $F_1 F_2 = 2c = \dfrac{6\sqrt{21}}{5}$.
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{vd}[1.4.2.4.1]
+	Cho elip $(E)$ có độ dài trục lớn bằng $10$, tỉ số giữa tiêu cự và độ dài trục lớn là $\dfrac{3}{5}$. Tính độ dài trục nhỏ của elip.
+	\loigiai{
+		Ta có $2a=10 \Rightarrow a=5$. Mà $\dfrac{c}{a}=\dfrac{3}{5} \Rightarrow c=3$.\\
+		Do đó $b^2=a^2-c^2=16 \Rightarrow b=4$.\\
+		Vậy độ dài tục nhỏ $2b=8$.
+	}
+\end{vd}
+\begin{vd}[1.4.2.4.1]
+	Cho hypebol có phương trình chính tắc $\dfrac{x^2}{9}-\dfrac{y^2}{16}=1$. Tìm các tiêu điểm và tiêu cự của hypebol. Hiệu các khoảng cách từ một điểm nằm trên hypebol tới hai tiêu điểm có giá trị tuyệt đối bằng bao nhiêu?
+	\loigiai{
+		Ta có $a^2=9, b^2=16$, nên $c=\sqrt{a^2+b^2}=5$. Vậy hypebol có hai tiêu điểm là $F_1(-5 ; 0), F_2(5 ; 0)$ và có tiêu cự $2 c=10$.\\ Hiệu các khoảng cách từ một điểm nằm trên hypebol tới hai tiêu điểm có giá trị tuyệt đối bằng $2 a=2 \sqrt{9}=6$.
+	}
+\end{vd}
+\begin{vd}[1.4.2.4.1]
+	Cho parabol $(P)$ : $y^2=x$. Tìm tiêu điểm $F$, đường chuẩn $\Delta$ của $(P)$.
+	\loigiai{
+		Ta có $2 p=1$ nên $p=\dfrac{1}{2}$.
+		Parabol có tiêu điểm $F\left(\dfrac{1}{4} ; 0\right)$ và đường chuần $\Delta: x=-\dfrac{1}{4}$.
+	}
+\end{vd}
+%=====================
+\begin{dang}{Viết phương trình đường Conic}
+	\begin{listEX}[1]
+		\item Xác định đường Conic cần lập phương trình.
+		\item Xác định các thông số để viết phương trình từ dữ kiện đề bài đã cho.
+		\begin{itemize}
+			\item Đối với đường $(H)$ và $(E)$, ta xác định $a$ và $b$.
+			\item Đối với $(P)$, ta xác định $b$.
+		\end{itemize}
+	\end{listEX}
+	
+	
+\end{dang}
+\begin{vd}[1.4.2.4.1]
+	Lập phương trình chính tắc của elip $(E)$, biết
+	\begin{tasks}(1)
+		\task độ dài trục lớn bằng  $6$, độ dài trục nhỏ bằng $4$.
+		\task độ dài trục lớn bằng $10$, tiêu cự có độ dài bằng $6$.
+		\task elip đi qua hai điểm $M(1;0), N(\dfrac{\sqrt{3}}{2};1).$
+		\task tiêu điểm $F_1(-2;0)$ và hình chữ nhật cơ sở có diện tích bằng $12\sqrt{5}$.
+	\end{tasks}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Giả sử phương trình elip có dạng $(E): \dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$.\\Độ đài trục lớn bằng $6\Rightarrow 2a=6\Rightarrow a=3$.\\Độ dài trục nhỏ bằng $4\Rightarrow 2b=4\Rightarrow b=2.$\\Vậy phương trình elip là $\dfrac{x^{2}}{9}+\dfrac{y^{2}}{4}=1$. 
+			\item Giả sử phương trình elip có dạng $(E): \dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$.\\
+			Độ dài trục lớn bằng $10\Rightarrow 2a=10\Rightarrow a=5.$\\
+			Độ dài tiêu cự bằng $6\Rightarrow 2c=6\Rightarrow c=3.$\\
+			Ta có $b^{2}=a^{2}-c^{2}\Rightarrow b=4$.\\
+			Vậy phương trình elip có dạng $\dfrac{x^{2}}{25}+\dfrac{y^{2}}{16}=1.$ 
+			\item Giả sử phương trình elip có dạng $(E): \dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1 $.\\
+			Điểm $M\in (E)\Rightarrow \dfrac{1}{a^{2}}=1\Rightarrow a=1.$\\
+			Điểm $N\in(E)\Rightarrow \dfrac{3}{4}+\dfrac{1}{b^{2}}=1\Rightarrow b=2.$\\
+			Vậy phương trình chính tắc của elip có dạng $\dfrac{x^{2}}{1}+\dfrac{y^{2}}{4}=1 $.
+			\item Elip có một tiêu điểm $F_1(-2;0)$ nên $c=2$.\\
+			Diện tích hình chữ nhật cơ sở $S=2a\cdot 2b=12\sqrt{5} \Leftrightarrow ab=3\sqrt{5} \Leftrightarrow a^2b^2=45$.\hfill $(1)$ \\
+			Mặt khác, ta có $a^2=b^2+c^2=b^2+4$.\hfill $(2)$\\
+			Kết hợp $(1)$ và $(2)$, ta được\\
+			$a^2b^2=45 \Leftrightarrow (b^2+4)b^2=45 \Leftrightarrow b^4+4b^2-45=0 \Leftrightarrow b^2=5$ hoặc $b^2=-9$ (loại).\\
+			$\bullet$ Với $b^2=5$, suy ra $a^2=9$.\\
+			Do đó Elip cần tìm có phương trình $(E)\colon \dfrac{x^2}{9}+\dfrac{y^2}{5}=1$.
+	\end{enumerate} }   
+\end{vd}
+
+\begin{vd}[1.4.2.4.2]
+	Trong mặt phẳng $Oxy$, cho đường tròn $(C)\colon x^2+y^2=8$. Viết phương trình chính tắc elip $(E)$, biết rằng $(E)$ có độ dài trục lớn bằng $8$ và $(E)$ cắt $(C)$ tại bốn điểm tạo thành bốn đỉnh của một hình vuông.
+	\loigiai{
+	Gọi phương trình chính tắc của elip $(E)$ có dạng: $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$.\\
+	$(E)$ có độ dài trục lớn bằng $8\Rightarrow 2a=8\Rightarrow a=4$.\\
+	$(E)$ cắt $(C)$ tại bốn điểm tạo thành đỉnh của một hình vuông nên bốn đỉnh nằm trên hai đường phân giác thuộc góc phần tư thứ nhất và thứ hai.\\
+	Giả sử $A$ là một giao điểm của $(E)$ và $(C)$ thuộc đường phân giác $\Delta: y=x$.\\
+	Gọi $A(t;t)\in\Delta,\,(t>0)$.\\ 
+	Ta có $A\in(C)\Rightarrow t^2+t^2=8\Leftrightarrow t^2=4\Rightarrow t=2\Rightarrow A(2;2)$.\\
+	Mà $A\in(E)\Rightarrow\dfrac{2^2}{4^2}+\dfrac{2^2}{b^2}=1\Rightarrow b^2=\dfrac{16}{3}$.\\
+	Vậy phương trình chính tắc của elip $\dfrac{x^2}{16}+\dfrac{y^2}{\dfrac{16}{3}}=1$.
+	}
+\end{vd}
+\begin{vd}[1.4.2.4.1]
+	Lập phương trình chính tắc của parabol đi qua điểm  $M(2 ; 4)$.
+	\loigiai{
+		Parabol $y^2=2px$ đi qua điểm $M(2;4)$ nên $4^2=2p2\Leftrightarrow p=4$. Vậy phương trình Parabol là $y^2=8x$.	
+	}
+\end{vd}
+\begin{dang}{Tìm điểm thuộc đường Conic thỏa điều kiện cho trước}
+	\begin{listEX}[1]
+		\item Điểm thuộc đường Conic có tọa độ thỏa mãn phương trình chính tắc của đường Conic.
+		\begin{itemize}
+			\item $M\left(x_0;y_0\right)\in (E) \Rightarrow \dfrac{x_0^2}{a^2}+\dfrac{y_0^2}{b^2}=1$.
+			\item $M\left(x_0;y_0\right)\in (H) \Rightarrow \dfrac{x_0^2}{a^2}-\dfrac{y_0^2}{b^2}=1$.
+			\item $M\left(x_0;y_0\right)\in (P) \Rightarrow y_0^2=2px_0$.
+		\end{itemize}
+		\item Từ giả thiết tìm thêm một mối quan hệ thứ hai giữa $x_0$ và $y_0$.
+		\item Giải bài toán để xác định tọa độ điểm $M$.
+	\end{listEX}
+	\begin{luuy}
+		\begin{itemize}
+			\item Định lý cosin, định lý sin
+			\item Kiến thức số học
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+
+\begin{vd}[1.4.2.4.3]
+	Trong mặt phẳng $Oxy$, cho elip $(E): 9x^2+16y^2=144$. Tìm tất cả điểm $M$ thuộc elip sao cho góc $\widehat{F_1MF_2}$ bẳng $60^0$.
+	\loigiai{
+		Phương trình chính tắc của elip $(E): \dfrac{x^2}{16}+\dfrac{y^2}{9}=1$. Khi đó: $a=4, b=3, c=\sqrt{7}$.
+		\\
+		Gọi $M(x;y)$ là điểm cần tìm. Ta có:
+		$$MF_1=4+\dfrac{\sqrt{7}}{4}x;\quad MF_2=4-\dfrac{\sqrt{7}}{4}x;\quad  F_1F_2=2\sqrt{7} $$
+		Áp dụng định lí cosin trong tam giác $F_1MF_2$, ta  được:
+		$$F_1F_2^2=MF_1^2+MF_2^2-2MF_1.MF_2.\cos \widehat{F_1MF_2}$$
+		$$28 = 2\left(16+\dfrac{7}{16}x^2 \right) -\left( 4+\dfrac{\sqrt{7}}{4}x\right) \left( 4-\dfrac{\sqrt{7}}{4}x\right) \Leftrightarrow x^2 = \dfrac{64}{7}$$
+		$$\Leftrightarrow  x= \dfrac{8}{\sqrt{7}} \text{ hoặc }  x=-\dfrac{8}{\sqrt{7}}.$$
+		Vậy có $4$ điểm thỏa đề bài là $\left( \dfrac{8}{\sqrt{7}} ; \dfrac{3\sqrt{3}}{\sqrt{7}}\right) ; \left(- \dfrac{8}{\sqrt{7}} ; \dfrac{3\sqrt{3}}{\sqrt{7}}\right) ; \left( \dfrac{8}{\sqrt{7} };- \dfrac{3\sqrt{3}}{\sqrt{7}}\right) ; \left( -\dfrac{8}{\sqrt{7} };- \dfrac{3\sqrt{3}}{\sqrt{7}}\right) $.}
+\end{vd}
+
+\begin{vd}[1.4.2.4.1]%[0H3K3]
+	Trong mặt phẳng $Oxy$, cho elip  $(E):\dfrac{x^2}{8}+\dfrac{y^2}{2}=1$. Tìm tất cả các điểm thuộc elip có tọa độ là số nguyên.
+	\loigiai{
+		Gọi $M(x;y)$ là điểm cần tìm. \\
+		Khi đó
+		$\dfrac{x^2}{8}+\dfrac{y^2}{2}=1 \Rightarrow |x| \leq 2\sqrt{2}$ nên $|x|$ chỉ có thể nhận các giá trị $0, 1$ hoặc $2$. \\
+		Với $|x|=0$ ta có $|y|=\sqrt{2}$ (loại).\\
+		Với $|x|=1$ ta có $|y|=\dfrac{\sqrt{7}}{2}$ (loại).\\
+		Với $|x|=2$ ta có $|y|=1$.\\
+		Vậy tất cả các điểm thuộc $(E)$ có tọa độ nguyên là $(2;1), (2;-1), (-2;1), (-2;-1)$.
+	}
+\end{vd}
+
+\begin{dang}{Bài toán thực tế liên quan tới đường Conic}
+	\begin{listEX}[1]
+		\item Tóm tắt và phân tích bài toán.
+		\item Gắn hệ trục tọa độ $Oxy$.
+		\item Sử dụng các yếu tố của đường Conic để giải bài toán.
+	\end{listEX}
+\end{dang}
+
+\begin{vd}[1.4.2.4.2]
+	Hai microphone cách nhau $1{,}6$ km thu được tín hiệu từ một vụ nổ. Microphone A nhận được tín hiệu nhanh hơn Microphone B 2 s. Xác định vị trí vụ nổ (giả sử tốc độ âm thanh là $335$ m/s).
+	\loigiai{
+	Khoảng cách từ vụ nổ đến Microphone $B$ sẽ dài hơn khoảng cách từ vụ nổ tới Microphone $A$ một khoảng là $335\cdot 2= 670$ m.\\
+	Tập hợp các điểm vụ nổ có thể xảy ra là một $(H)$ có hai tiêu điểm là $A$; $B$ và có phương trình chính tắc là 
+	$$
+	\dfrac{x^2}{a^2}-\dfrac{x^2}{b^2}=1
+	$$
+	Ta có $\left|MA-MB\right|=2a \RightScissors 2a=670 \Rightarrow a=335$.\\
+	$AB=2c \Rightarrow 2c=1600 \Rightarrow c=800$.\\
+	Suy ra $b^2=c^2-a^2=527775$.\\
+	Vậy vụ nổ có thể xảy ra ở trên một nhánh $(H)$ gần điểm $A$ và phương trình $(H)$ này có dạng
+	$$
+	\dfrac{x^2}{122\,225}-\dfrac{y^2}{527\,775}=1
+	$$  
+	
+	
+	}
+\end{vd}
+
+\begin{vd}[1.4.2.4.2]
+	Điều hướng LORAN (điều hướng vô tuyến đường dài) cho máy bay và tàu thủy sử dụng các xung đồng bộ được truyền bởi các trạm phát đặt cách xa nhau. Các xung này di chuyển với tốc độ ánh sáng ($186\,000$ dặm/giây). Sự chênh lệch về thời gian nhận được phản xạ của các xung này từ một máy bay hoặc tàu thủy là không đổi, nên máy bay hoặc con tàu sẽ nằm trên một hyperbol có các trạm phát là các tiêu điểm. Giả sử rằng hai trạm phát, cách nhau $300$ dặm, được đặt trên một hệ tọa độ vuông góc tại các điểm có tọa độ $(-150;0)$ và $(150;0)$ và một con tàu đang đi trên một con đường là một nhánh của hypebol (xem hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth,font=\footnotesize]
+			\def\xmax{5}
+			\def\ymax{4}
+			\def\b{2}
+			\pgfmathsetmacro \a{sqrt(5)}
+			\pgfmathsetmacro{\bb}{1/(\b^2)}
+			\pgfmathsetmacro \c{sqrt(\a^2+\b^2)}
+			\pgfmathsetmacro{\e}{\c/\a}
+			\pgfmathsetmacro{\dc}{\a^2/\c}
+			\def\xm{4} %chú ý xm lớn hơn a
+			\pgfmathsetmacro \ym{sqrt(((\xm^2)/(\a^2)-1)/\bb)}
+			%Bờ + Biển
+			\fill[brown, opacity=.5] (-\xmax,0) rectangle (\xmax,-\ymax) ;
+			\fill[cyan!30] (-\xmax,0) rectangle (\xmax,\ymax) ;
+			\path (1,-2) node {Đất liền};
+			\path (1,3) node {Biển};
+			%Hệ trục tọa độ
+			\draw[-stealth] (-\xmax,0)--(\xmax,0) node[below left]{$x$};
+			\draw[-stealth] (0,-\ymax)--(0,\ymax) node[below right]{$y$};
+			\draw (0,0) node[below left]{$O$};
+			\foreach \y/\l in {1/50,2/100,-2/-100,-1/-50}{
+				\fill (0,\y) node[left]{$\l$} circle(1pt);
+				\foreach \x/\l in {-3/-150,-2/,-1/-50,3/150,2/,1/50}{
+					\fill (\x,0) node[below]{$\l$} circle(1pt);
+				}
+			}
+			%Khai báo các điểm
+			\path
+			(-\c,0) coordinate (F_1) node[above] {Trạm 2}
+			(\c,0) coordinate (F_2) node[above] {Trạm 1}
+			
+			(\xm,\ym) coordinate (M)
+			(-\a,0) coordinate (A_1)
+			(\a,0) coordinate (A_2)
+			(-\dc,\ymax) coordinate (1)
+			(-\dc,-\ymax) coordinate (2)
+			(\dc,\ymax) coordinate (3)
+			(\dc,-\ymax) coordinate (4)
+			(0,-\b) coordinate (B_1)
+			(0,\b) coordinate (B_2)
+			;
+			%Vẽ Hypebol
+			\draw[thick,domain=\a:\xmax,color=mauchuong] plot(\x,{sqrt(((\x^2)/(\a^2)-1)/\bb)});
+			\draw[thick,domain=\a:\xmax,color=mauchuong] plot(\x,{-sqrt(((\x^2)/(\a^2)-1)/\bb)});
+			\draw[thick,domain=\a:\xmax,xscale=-1,color=mauchuong] plot(\x,{sqrt(((\x^2)/(\a^2)-1)/\bb)});
+			\draw[thick,domain=\a:\xmax,xscale=-1,color=mauchuong] plot(\x,{-sqrt(((\x^2)/(\a^2)-1)/\bb)});
+			%Nối điểm đang xét tới tiêu điểm
+			\draw[dashed] (F_1)--(M)--(F_2);
+			%Kí hiệu điểm
+			\foreach \x/\g in {F_1/-150,F_2/-30,M/0}\fill (\x) circle (1pt)+(\g:5mm) node{};
+			\path (M) node {\faShip};
+		\end{tikzpicture}
+	\end{center}
+	Biết rằng độ chênh lệch thời gian giữa các xung từ các trạm phát với con tàu là $1\,000$ micro giây ($0{,}001$ giây). Khoảng cách giữa tàu và trạm phát số 1 khi tàu vào bờ là bao nhiêu?
+	\loigiai{
+	Ta có $2c=300 \Rightarrow c=150$.\\
+	Độ chênh lệch thời gian giữa các xung từ các trạm với con tàu là $1\,000$ micro giây nên hiệu khoảng cách từ tàu đến hai trạm có trị tuyệt đối là
+	$186000\cdot 1000\cdot 10^{-6}=186$ dặm.\\
+	Suy ra $2a=186 \Rightarrow a=93$.\\
+	Vậy khi tàu cập đất liền thì tàu sẽ cách trạm 1 một khoảng là $c-a=150-93=57$ dặm.
+	}
+\end{vd}
+%
+%\subsection{BÀI TẬP TỰ LUYỆN}
+%
+%\begin{bt}
+%	Xác định tọa độ các đỉnh và các tiêu điểm của các elip có phương trình sau:
+%	\begin{tasks}(2)
+%		\task $\dfrac{x^2}{100} + \dfrac{y^2}{64} = 1$ 
+%		\task $\dfrac{x^2}{4} + y^2 = 1$
+%		\task $16x^2+25y^2=1$
+%		\task $0,25 x^2+9y^2=1$.
+%	\end{tasks}
+%	\loigiai{
+%		\begin{enumerate}[a)]
+%			\item Ta có $a^2=100, b^2=64 \Rightarrow a=10, b=8, c=6$.\\
+%			Vậy $A_1(-10;0)$, $A_2(10;0)$, $B_1(0;-8)$, $B_2(0;8), F_1(-6;0), F_2(6;0)$.
+%			\item Ta có $a^2=4, b^2=1 \Rightarrow a=2, b=1, c=\sqrt{3}$.\\
+%			Vậy $A_1(-2;0)$, $A_2(2;0)$, $B_1(0;-1)$, $B_2(0;1), F_1(-\sqrt{3};0), F_2(\sqrt{3};0)$.
+%			\item Ta có $16x^2+25y^2=1 \Leftrightarrow \dfrac{x^2}{\frac{1}{16}} + \dfrac{y^2}{\frac{1}{25}} = 1$.\\
+%			Do đó: $A_1(-\dfrac{1}{4};0)$, $A_2(\dfrac{1}{4};0)$, $B_1(0;-\dfrac{1}{5})$, $B_2(0;\dfrac{1}{5}), F_1(-\dfrac{3}{20};0), F_2(\dfrac{3}{20};0)$.
+%			\item Ta có $0,25 x^2+9y^2=1 \Leftrightarrow \dfrac{x^2}{4} + \dfrac{y^2}{\frac{1}{9}} = 1$.\\
+%			Vậy: $A_1(-\dfrac{1}{4};0)$, $A_2(\dfrac{1}{4};0)$, $B_1(0;-\dfrac{1}{5})$, $B_2(0;\dfrac{1}{5}), F_1(-\dfrac{3}{20};0), F_2(\dfrac{3}{20};0)$.
+%	\end{enumerate}}
+%\end{bt}
+%
+%
+%\begin{bt}
+%	Xác định độ dài các trục của elip $(E)$: $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$, $(a>b>0)$ biết rằng $(E)$ có độ dài tiêu cự bằng $6$ và đi qua điểm $A(5;0)$.
+%	\loigiai{
+%		Ta có $2c=6 \Rightarrow c=3, a=5 \Rightarrow b=4$.
+%		Vậy $2a=10, 2b=8$.
+%	}
+%\end{bt}
+%
+%\begin{bt}
+%	Xác định tọa độ các đỉnh của elip $(E)$: $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$, $(a>b>0)$ biết rằng $(E)$ đi qua hai điểm $M(0;-2)$ và $N(2;\sqrt{3})$.
+%	\loigiai{
+%		Ta có $b=2$. $(E)$ đi qua điểm $N(2;\sqrt{3})$ nên $a^2=16 \Rightarrow a=4$.\\
+%		Vậy $A_1(-4;0), A_2(4;0), B_1(0;-2), B_2(0;2)$.
+%	}
+%\end{bt}
+%
+%\begin{bt}
+%	Cho elip $(E)$: $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$. Biết $(E)$ đi qua điểm $M\left(2\sqrt{3};\dfrac{\sqrt{7}}{2}\right)$ và có tiêu cự bằng $\dfrac{3}{4}$ độ dài trục lớn. Tính độ dài trục nhỏ của $(E)$.
+%	\loigiai{
+%		Ta có $c=\dfrac{3}{4}a$, $b^2=a^2-c^2=\dfrac{7}{16}a^2$. Vì $M\in (E)$ nên $b^2=7$. Suy ra $2b=2\sqrt{7}$.
+%	}
+%\end{bt}
+%
+%
+%\begin{bt}%[0H3G3]
+%	Tìm tọa độ các đỉnh của elip $(E)$ có phương trình chính tắc là $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$, biết rằng $(E)$ đi qua điểm $M(2;1)$ và các đỉnh trên trục nhỏ nhìn hai tiêu điểm dưới một góc vuông.
+%	\loigiai{
+%		Gọi $B$ là đỉnh trên trục nhỏ, $F_1$, $F_2$ là hai tiêu điểm. \\
+%		Khi đó tam giác $F_1BF_2$ vuông cân nên $b=c$. Do đó $a^2=b^2+c^2=2b^2$.\\
+%		Mặt khác $M\in (E)$ nên $\dfrac{4}{a^2} + \dfrac{1}{b^2} = 1$. Từ đó suy ra $b^2=3$, $a^2=6$.\\
+%		Vậy $A_1(-\sqrt{6},0)$, $A_2(\sqrt{6},0)$, $B_1(0; -\sqrt{3})$, $B_2(0;\sqrt{3})$.
+%	}
+%\end{bt}
+%
+%\begin{bt}%[0H3G3]
+%	Cho elip $(E)$ có phương trình chính tắc là $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$. Xác định tọa độ các tiêu điểm của $(E)$ biết rằng $(E)$ đi qua điểm $M(\sqrt{5};1)$ và khoảng cách từ một đỉnh nằm trên trục lớn đến một đỉnh nằm trên trục nhỏ bằng tiêu cự.
+%	\loigiai{
+%		Gọi $A(a;0)$, $B(0;b)$ là hai đỉnh.
+%		Khi đó $AB=2c$ suy ra $a^2+b^2=4c^2$.\\
+%		Mà $c^2=a^2-b^2$ nên $3a^2=5b^2$.\\
+%		Vì $M\in (E)$ suy ra $b^2=4$, $a^2=\dfrac{20}{3} \Rightarrow c=\dfrac{2\sqrt{6}}{3}$.\\
+%		Vậy $F_1(-\dfrac{2\sqrt{6}}{3};0)$, $F_1(-\dfrac{2\sqrt{6}}{3};0)$.
+%	}
+%\end{bt}
+%
+%
+%\begin{bt}
+%	Trong mặt phẳng toạ độ $Oxy$, cho hình thoi $ABCD$ có $AC=2BD$ và đường tròn tiếp xúc với các cạnh của hình thoi có phương trình $x^{2}+y^{2}=4$. Viết phương trình chính tắc của  elip đi qua các đỉnh $A,B,C,D$ của hình thoi. Biết điểm $A$ nằm trên trục $Ox$.
+%	\loigiai{ \immini{
+%			Đường tròn nội tiếp hình thoi $ABCD$ có tâm trùng với giao điểm của hai đường chéo $AC,BD$ của hình thoi.\\
+%			Do $A\in Ox\Rightarrow C\in Ox, B,D\in Oy$. Nên $A,B,C,D$ chính là bốn đỉnh của $(E)$.  \\
+%			Giả sử phương trình elip có dạng $(E): \dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1 .$\\
+%			Từ việc bốn đỉnh của hình thoi là bốn đỉnh của hình thoi và giả thiết $AC=2BD$ suy ra $ a=2b$.\\
+%			Xét tam giác vuông $OAD$ trong hệ mặt phẳng $Oxy$ với $AD$ là tiếp tuyến của đường tròn nội tiếp hình thoi $ABCD$, đường  cao xuất phát từ đỉnh $O$ của tam giác này có độ dài là $h$ bằng bán kính đường tròn nội tiếp hình thoi $ABCD$.\\
+%			Ta có $\dfrac{1}{h^{2}}=\dfrac{1}{OA^{2}}+\dfrac{1}{OD^{2}}$, với $h=2, OA=a=2b=2OD$.\\
+%			Từ đó ta có $a^{2}=20,b^{2}=5$.\\
+%			Vậy phương trình elip cần tìm là $\dfrac{x^{2}}{20}+\dfrac{y^{2}}{5}=1.$}{
+%			\begin{tikzpicture}[scale=0.6]
+%				\def\xmin{-5} \def\xmax{5}
+%				\def\ymin{-3} \def\ymax{3}
+%				\coordinate [label=60:$A$] (A) at (4.472,0);
+%				\coordinate [label=120:$B$] (B) at (0,2.237);
+%				\tkzDefPoints{0/0/O, 2/0/Z, 0/-2.237/D, -4.472/0/C}
+%				\tkzDrawCircle[radius](O,Z)
+%				\tkzDrawPoints(A,B,C,D)
+%				\tkzDrawSegments(A,B B,C C,D D,A)
+%				\tkzLabelPoints(D,O)
+%				\tkzLabelPoints[left](C)
+%				\draw[->](\xmin,0)--(\xmax,0); \draw(\xmax-0.1,0) node[below]{$x$};
+%				\draw[->](0,\ymin)--(0,\ymax); \draw(0,\ymax-0.2) node[right]{$y$};
+%				\draw (0,0) ellipse [x radius=4.473cm, y radius =2.236cm];
+%		\end{tikzpicture}}
+%	}
+%\end{bt}
+%
+%\begin{bt}
+%	Cho elip $(E):\dfrac{x^2}{4}+\dfrac{y^2}{1}=1$. Tìm tọa độ các điểm $A$ và $B$ thuộc $(E)$ có hoành độ dương sao cho tam giác $OAB$ cân tại $O$ và có diện tích lớn nhất.
+%	\loigiai{
+%		Gọi $A(x;y)$ thì $B(x;-y)$ với $x>0$. Ta có $AB=2|y|=\sqrt{4-x^2}$.\\
+%		Gọi $H$ là trung điểm của $AB$ thì $OH=x$ suy ra $$S_{OAB}=\dfrac{1}{2}OH.AB=\dfrac{1}{2}x\sqrt{4-x^2}=\dfrac{1}{2}\sqrt{x^2(4-x^2)}\leq 1.	$$
+%		Đẳng thức xảy ra khi $x=\sqrt{2}$.\\
+%		Vậy ta có $A\left(\sqrt{2};\dfrac{\sqrt{2}}{2}\right)$, $B\left(\sqrt{2};-\dfrac{\sqrt{2}}{2}\right)$ hoặc $A\left(\sqrt{2};-\dfrac{\sqrt{2}}{2}\right)$, $B\left(\sqrt{2};\dfrac{\sqrt{2}}{2}\right)$
+%	}
+%\end{bt}
+%
+%
+%
+%\begin{bt}%[0H3G3]
+%	Cho elip $(E):\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$ và hai điểm $A(-5;3),B(5;-3)$. Tìm trên $(E)$ điểm $C$ có hoành độ và tung độ dương sao cho diện tích tam giác $ABC$ lớn nhất. Tính diện tích lớn nhất đó.
+%	\loigiai{
+%		Ta có $AB=2\sqrt{34}$ và phương trình đường thẳng $AB:3x+5y=0$.\\
+%		Gọi $C(x;y)\in(E)$ ($x>0,y>0$), ta có $\mathrm{d}(C,AB)=\dfrac{|3x+5y|}{\sqrt{34}}$. Khi đó diện tích tam giác $ABC$ là 
+%		$$S_{ABC}=\dfrac{1}{2}AB.\mathrm{d}(C,AB)=\dfrac{1}{2}.2\sqrt{34}.\dfrac{|3x+5y|}{\sqrt{34}}=|3x+5y|.$$
+%		Mà $|3x+5y|=15\left|\dfrac{x}{5}+\dfrac{y}{3}\right|\leq 15\sqrt{2\left(\dfrac{x^2}{25}+\dfrac{y^2}{9}\right)}=15\sqrt{2}.$\\
+%		Dấu bằng xảy ra khi $\dfrac{x}{5}=\dfrac{y}{3}$. Thay vào phương trình của $(E)$ và chú ý $x>0,y>0$ ta tìm được $x=\dfrac{5\sqrt{2}}{2},y=\dfrac{3\sqrt{2}}{2}$. Vậy $M\left(\dfrac{5\sqrt{2}}{2};\dfrac{3\sqrt{2}}{2}\right)$.
+%	}
+%\end{bt}
+%\subsection{BÀI TẬP TRẮC NGHIỆM}
+%\Opensolutionfile{ans}[ans/ansTL-B3]
+%\setcounter{ex}{0}
+%
+%%\columnsep=15pt
+%%\begin{multicols}{2}
+%
+%\begin{ex}%[0H3B3]
+%	Cho elip $(E)$: $\dfrac{x^2}{25} + \dfrac{y^2}{9} = 1$. Các tiêu điểm của $(E)$ là
+%	\choice
+%	{$F_1 (-5;0)$ và $F_2 (5;0)$}
+%	{\True $F_1 (-4;0)$ và $F_2 (4;0)$}
+%	{$F_1 (-3;0)$ và $F_2 (3;0)$}
+%	{$F_1 (-8;0)$ và $F_2 (8;0)$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Cho hypebol $(H)$: $\dfrac{x^2}{3} - \dfrac{y^2}{4} = 1$. Các tiêu điểm của $(H)$ là
+%	\choice
+%	{$F_1 (-3;0)$ và $F_2 (3;0)$}
+%	{$F_1 (-5;0)$ và $F_2 (5;0)$}
+%	{$F_1 (-4;0)$ và $F_2 (4;0)$}
+%	{\True $F_1 (-\sqrt{5};0)$ và $F_2 (\sqrt{5};0)$}
+%\end{ex}
+%\begin{ex}%[0H3B3]
+%	Cho parabol $(P)$: $y^2=8x$. Tiêu điểm của $(H)$ là
+%	\choice
+%	{$F(-8;0)$}
+%	{$F(8;0)$}
+%	{$F(-4;0)$}
+%	{\True $F(4;0)$}
+%\end{ex}
+%\begin{ex}%[0H3B3]
+%	Cho parabol $(P)$: $y^2=4x$. Đường chuẩn của $(H)$ là
+%	\choice
+%	{$x=-4$}
+%	{$x=4$}
+%	{\True $x=-2$}
+%	{$x=2$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Cho elip $(E)$: $\dfrac{x^2}{25} + \dfrac{y^2}{9} = 1$. Điểm nào sau đây là một đỉnh của $(E)$?
+%	\choice
+%	{\True $A_3 (-5;0)$}
+%	{$A_1 (25;9)$}
+%	{$A_2 (5;3)$}
+%	{$A_4 (3;0)$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Cho elip $(E)$: $\dfrac{x^2}{64} + \dfrac{y^2}{36} = 1$. Độ dài trục nhỏ của $(E)$ là
+%	\choice
+%	{$36$}
+%	{$18$}
+%	{\True $12$}
+%	{$8$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Cho elip $(E)$: $\dfrac{x^2}{100} + \dfrac{y^2}{36} = 1$. Gọi $2a$, $2c$ lần lượt là độ dài trục lớn và tiêu cự của $(E)$. Tỉ số $\dfrac{c}{a}$ bằng
+%	\choice
+%	{$\dfrac{3}{5}$}
+%	{$\dfrac{5}{3}$}
+%	{$\dfrac{5}{4}$}
+%	{\True $\dfrac{4}{5}$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Cho elip $(E)$: $5x^2+9y^2=45$. Tiêu cự của $(E)$ bằng
+%	\choice
+%	{$-2$}
+%	{$2$}
+%	{\True $4$}
+%	{$-4$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Độ dài trục lớn của elip $(E)$: $4x^2+9y^2=25$ bằng
+%	\choice
+%	{$\dfrac{5}{2}$}
+%	{\True $5$}
+%	{$9$}
+%	{$4$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Viết phương trình chính tắc của elip $(E)$ biết $(E)$ có tiêu điểm $F_1(-2;0)$ và qua $A_1(-3;0)$.
+%	\choice
+%	{$(E):\dfrac{x^2}{4}+\dfrac{y^2}{9}=1$}
+%	{$(E):\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$}
+%	{\True $(E):\dfrac{x^2}{9}+\dfrac{y^2}{5}=1$}
+%	{$(E):\dfrac{x^2}{5}+\dfrac{y^2}{4}=1$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Viết phương trình chính tắc của elip $(E)$ biết $(E)$ qua $A_2(3;0)$ và $B_1(0;-2)$.
+%	\choice
+%	{\True $(E):\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$}
+%	{$(E):\dfrac{x^2}{9}+\dfrac{y^2}{5}=1$}
+%	{$(E):\dfrac{x^2}{3}+\dfrac{y^2}{2}=1$}
+%	{$(E):\dfrac{x^2}{5}+\dfrac{y^2}{4}=1$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Viết phương trình chính tắc của elip $(E)$ biết $(E)$ có độ dài trục lớn bằng 8 và độ dài trục bé bằng 4.
+%	\choice
+%	{$(E):\dfrac{x^2}{8}+\dfrac{y^2}{4}=1$}
+%	{$(E):\dfrac{x^2}{16}+\dfrac{y^2}{8}=1$}
+%	{\True $(E):\dfrac{x^2}{16}+\dfrac{y^2}{4}=1$}
+%	{$(E):\dfrac{x^2}{4}+\dfrac{y^2}{2}=1$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Viết phương trình chính tắc của elip $(E)$ biết $(E)$ có độ dài trục bé bằng 6 và tiêu cự bằng 8.
+%	\choice
+%	{\True $(E):\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$}
+%	{$(E):\dfrac{x^2}{8}+\dfrac{y^2}{6}=1$}
+%	{$(E):\dfrac{x^2}{4}+\dfrac{y^2}{3}=1$}
+%	{$(E):\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Viết phương trình chính tắc của elip $(E)$ biết hình chữ nhật cơ sở của elip $(E)$ có một đỉnh có tọa độ là $(3;2)$.
+%	\choice
+%	{$(E):\dfrac{x^2}{3}+\dfrac{y^2}{2}=1$}
+%	{\True $(E):\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$}
+%	{$(E):\dfrac{x^2}{5}+\dfrac{y^2}{3}=1$}
+%	{$(E):\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Viết phương trình chính tắc của elip $(E)$ biết $(E)$ có tiêu điểm $F_1(-2;0)$ và đi qua điểm $B_2(0;2)$.
+%	\choice
+%	{$(E):\dfrac{x^2}{4}+\dfrac{y^2}{4}=1$}
+%	{$(E):\dfrac{x^2}{4}+\dfrac{y^2}{8}=1$}
+%	{\True $(E):\dfrac{x^2}{8}+\dfrac{y^2}{4}=1$}
+%	{$(E):\dfrac{x^2}{4}+\dfrac{y^2}{2}=1$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Viết phương trình chính tắc của elip $(E)$ biết $(E)$ đi qua $A(0;3)$ và nhận  $F(4;0)$ làm tiêu điểm.
+%	\choice
+%	{\True $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$}
+%	{$\dfrac{x^2}{9}+\dfrac{y^2}{25}=1$}
+%	{$\dfrac{x^2}{25}-\dfrac{y^2}{9}=1$}
+%	{$\dfrac{x^2}{9}-\dfrac{y^2}{25}=1$}
+%\end{ex}
+%\begin{ex}%[0H3B3]
+%	Trong mặt phẳng tọa độ $Oxy$ cho elip $(E)$. Biết $(E)$ cắt trục hoành tại $A\left(\dfrac{1}{2};0\right)$, cắt trục tung tại điểm $B\left(0;\dfrac{1}{3}\right).$ Viết phương trình chính tắc của $(E).$
+%	\choice
+%	{$4x^2+9y^2=36$}
+%	{\True $\dfrac{x^2}{\dfrac{1}{4}}+\dfrac{y^2}{\dfrac{1}{9}}=1$}
+%	{$\dfrac{x^2}{4}+\dfrac{y^2}{9}=1$}
+%	{$4x^2-9y^2=36$}
+%\end{ex}
+%
+%\begin{ex}%[0H3B3]
+%	Trong mặt phẳng tọa độ $Oxy$ cho elip $(E)$. Viết phương trình chính tắc của $(E)$ biết $(E)$ có độ dài trục lớn bằng $6,$ độ dài trục bé bằng $4.$
+%	\choice
+%	{$9x^2+4y^2=36$}
+%	{\True $\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$}
+%	{$\dfrac{x^2}{4}+\dfrac{y^2}{9}=1$}
+%	{$\dfrac{x^2}{9}-\dfrac{y^2}{4}=1$}
+%\end{ex}
+%\begin{ex}%[0H3B3]
+%	Trong mặt phẳng tọa độ $Oxy$ cho elip $(E)$. Viết phương trình chính tắc của $(E)$ biết $(E)$ có độ dài trục bé bằng $8$ và tiêu cự bằng $6.$
+%	\choice
+%	{\True $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$}
+%	{$\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$}
+%	{$\dfrac{x^2}{5}+\dfrac{y^2}{4}=1$}{$16x^2+25y^2=400$}
+%\end{ex}
+%\begin{ex}%[0H3B3]
+%	Trong mặt phẳng tọa độ $Oxy$ cho elip $(E)$. Hình chữ nhật cơ sở của $(E)$ có độ dài hai cạnh là $8$ và $6$. Viết phương trình chính tắc của $(E)$.
+%	\choice
+%	{$\dfrac{x^2}{4}+\dfrac{y^2}{9}=1$}
+%	{$\dfrac{x^2}{4}+\dfrac{y^2}{3}=1$}
+%	{\True $\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$}
+%	{$\dfrac{x^2}{16}-\dfrac{y^2}{9}=1$}
+%\end{ex}
+%\begin{ex}%[0H3B3]
+%	Trong mặt phẳng tọa độ $Oxy$ cho elip $(E)$. Biết hình chữ nhật cơ sở của $(E)$ nhận $A(3;5)$ làm đỉnh. Viết phương trình chính tắc của $(E)$.
+%	\choice
+%	{$\dfrac{x^2}{5}+\dfrac{y^2}{9}=1$}
+%	{$\dfrac{x^2}{5}+\dfrac{y^2}{3}=1$}
+%	{\True $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$}
+%	{$\dfrac{x^2}{25}-\dfrac{y^2}{9}=1$}
+%\end{ex}
+%\begin{ex}%[0H3B3]
+%	Trong mặt phẳng tọa độ $Oxy$ cho elip $(E)$. Biết hình chữ nhật cơ sở của $(E)$ có diện tích bằng $16\sqrt{2}$ và chu vi bằng $4(\sqrt{2}+1)$. Viết phương trình chính tắc của $(E)$.
+%	\choice
+%	{\True $\dfrac{x^2}{8}+\dfrac{y^2}{4}=1$}
+%	{$\dfrac{x^2}{8}+\dfrac{y^2}{16}=1$}
+%	{ $\dfrac{x^2}{16}+\dfrac{y^2}{8}=1$}
+%	{$\dfrac{x^2}{4}+\dfrac{y^2}{8}=1$}
+%\end{ex}
+%\begin{ex}%[0H3B3]
+%	Trong mặt phẳng tọa độ $Oxy$ cho elip $(E)$. Biết hình chữ nhật cơ sở của $(E)$ có chiều dài bằng $4\sqrt{2}$ và $(E)$ có tiêu cự bằng $2\sqrt{6}$. Viết phương trình chính tắc của $(E)$.
+%	\choice
+%	{$\dfrac{x^2}{8}+\dfrac{y^2}{24}=1$}
+%	{$\dfrac{x^2}{24}+\dfrac{y^2}{8}=1$}
+%	{\True $\dfrac{x^2}{8}+\dfrac{y^2}{2}=1$}
+%	{$\dfrac{x^2}{8}+\dfrac{y^2}{6}=1$}
+%\end{ex}
+
+%\end{multicols}
+\centerline{\textbf{---HẾT---}}
+\Closesolutionfile{ans}

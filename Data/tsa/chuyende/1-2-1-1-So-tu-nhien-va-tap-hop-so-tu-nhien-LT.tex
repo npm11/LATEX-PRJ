@@ -1,0 +1,173 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{SỐ TỰ NHIÊN VÀ TẬP HỢP SỐ TỰ NHIÊN}
+	{\chuyende}
+	{1.2.1.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Tập hợp số tự nhiên}
+	\begin{itemize}
+		\item Các số $0$; $1$; $2$; $3$; $4$; $5$; $\ldots$ là các số tự nhiên.
+		\item Tập hợp các số tự nhiên ký hiệu là $\mathbb{N}$, ta có $\mathbb{N} = \{0; 1; 2; 3; 4; 5; \dots\}$
+		\item Tập hợp các số tự nhiên khác $0$ ký hiệu là $\mathbb{N}^*$, tức là $\mathbb{N}^* = \{1; 2; 3; 4; 5; \dots\}$
+	\end{itemize}
+	\subsubsection{Thứ tự trong tập hợp các số tự nhiên}
+	\begin{itemize}
+		\item Trên tia số, điểm biểu diễn số tự nhiên $a$ là điểm $a$.
+		\begin{center}
+			
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\pgfmathsetmacro \a{1}
+				\pgfmathsetmacro \b{4}
+				\pgfmathsetmacro \c{3/2}
+				\pgfmathsetmacro \d{sqrt(5)}
+				
+				\path
+				(\a,0) coordinate (A)
+				(\b,0) coordinate (B)
+				(\c,0) coordinate (C)
+				(\d,0) coordinate (D)
+				;
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{0}     \def\xmax{6}
+				
+				
+				\def\tenx{$x$}
+				%Vẽ các điểm trên trục Ox
+				%Vẽ các điểm trên trục Ox
+				\foreach \x in {1,2,3,4,5}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {$\x$};
+				\foreach \x in {0}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+				
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[below]{$O$}--(\xmax,0) node[below]{\tenx};
+				
+				%\foreach \x/\l in {A/A,B/B,C/\dfrac{3}{2},D/\sqrt{5}}\fill[magenta] (\x) circle (1.5pt) node[above] {} node[above]{$\l$};
+				
+				
+				\fill[magenta] (2,0) circle(1.5pt) node[above] {$a$};
+				\fill[magenta] (4,0) circle(1.5pt) node[above] {$b$};
+				
+			\end{tikzpicture}
+		\end{center}
+		\item Trong hai số tự nhiên khác nhau, luôn có một số nhỏ hơn số kia. Nếu số $a$ nhỏ hơn số $b$ thì trên tia số, điểm $a$ nằm bên trái điểm $b$. Khi đó, ta viết $a < b$ hoặc $b > a$.
+		Ta còn nói: điểm $a$ nằm trước điểm $b$, hoặc điểm $b$ nằm sau điểm $a$.
+		\item Mỗi số tự nhiên có đúng một \emph{số liền sau}, chẳng hạn $9$ là \emph{số liền sau} của $8$ (còn $8$ là \emph{số liền trước} của $9$).
+		Hai số $8$ và $9$ là \emph{hai số tự nhiên liên tiếp}.
+		\item Nếu $a < b$ và $b < c$ thì $a < c$ \textit{(tính chất bắc cầu)}.
+		Chẳng hạn: $a < 5$ và $5 < 7 \Rightarrow a < 7$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Số $0$ là số tự nhiên nhỏ nhất và không có số tự nhiên liền trước,
+			\item Trong tập hợp số $\mathbb{N}^*$, số nhỏ nhất là $1$.
+			\item Không có số tự nhiên lớn nhất.
+			\item Các số tự nhiên liên tiếp nhau hơn kém nhau $1$ đơn vị.
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Cách ghi số tự nhiên trong hệ thập phân}
+	\begin{itemize}
+		\item Trong \textbf{hệ thập phân}, mỗi số tự nhiên được viết dưới dạng một dãy những chữ số lấy trong $10$ chữ số $0$; $1$; $2$; $3$; $4$; $5$; $6$; $7$; $8$; $9$. 
+		\item Vị trí của các chữ số trong dãy gọi là \textbf{hàng}.
+		\item Cứ $10$ đơn vị ở một hàng thì bằng $1$ đơn vị ở hàng liền trước nó. 
+		\item Ví dụ:
+		\begin{itemize}
+			\item $10$ đơn vị $= 1$ chục;
+			\item $10$ chục $= 1$ trăm;
+			\item $10$ trăm $= 1$ nghìn;
+			\item $\ldots$
+		\end{itemize}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Với các số tự nhiên khác $0$, chữ số đầu tiên (từ trái sang phải) khác $0$.
+			\item Để dễ đọc, với các số có bốn chữ số trở lên, ta viết tách riêng từng lớp. Mỗi lớp là một nhóm ba chữ số, kể từ phải sang trái.
+			\item Mỗi số tự nhiên viết trong hệ thập phân đều biểu diễn được thành \emph{tổng giá trị các chữ số của nó}.
+			\[538 = 5 \times 100 + 3 \times 10 + 8 \times 1 = 500 + 30 + 8.\]
+		\end{itemize}
+	\end{luuy}
+\subsubsection{Phép cộng số tự nhiên}
+\begin{itemize}
+	\item Phép cộng hai số tự nhiên $a$ và $b$ cho ta một số tự nhiên gọi là \textbf{tổng} của chúng, ký hiệu là $a + b$.
+	\item Trong phép cộng $a+b=c$ thì
+	\begin{itemize}
+		\item $a$, $b$ là số hạng;
+		\item $c$ là tổng.
+	\end{itemize}
+	\item Tính chất
+	\begin{listEX}[2]
+			\item \emph{Giao hoán:} $a + b = b + a$;
+			\item \emph{Kết hợp:} $(a + b) + c = a + (b + c)$.
+	\end{listEX}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item $a + 0 = 0 + a = a$
+		\item Tổng $(a + b) + c$ hay $a + (b + c)$ gọi là tổng của ba số $a$, $b$, $c$ và viết gọn là $a + b + c$.
+		\item Khi cộng nhiều số, ta nên \emph{nhóm những số hạng có tổng là số tròn chục, tròn trăm, $\ldots$} (nếu có).
+	\end{itemize}
+\end{luuy}
+\subsubsection{Phép trừ số tự nhiên}
+\begin{itemize}
+	\item Với hai số tự nhiên $a$, $b$ đã cho, nếu có số tự nhiên $c$ sao cho $a = b + c$ thì ta có phép trừ $a - b = c$. Trong đó
+	\begin{itemize}
+		\item $a$ là số bị trừ;
+		\item $b$ là số trừ;
+		\item $c$ là hiệu
+	\end{itemize}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Trong tập hợp $\mathbb{N}$, phép trừ $a - b$ chỉ thực hiện được nếu $a \geq b$. 
+	\end{itemize}
+\end{luuy}
+\subsubsection{Phép nhân số tự nhiên}
+\begin{itemize}
+	\item Phép nhân hai số tự nhiên $a$ và $b$ cho ta một số tự nhiên gọi là \emph{tích} của $a$ và $b$, ký hiệu là $a \times b$ hoặc $a \cdot b$.
+	\item Trong phép nhân $a\times b=c$ thì 
+	\begin{itemize}
+		\item $a$, $b$ là thừa số;
+		\item $c$ là tích.
+	\end{itemize}
+	\item Biểu thức $a \cdot b = a + a + \dots + a$ ($b$ số hạng).
+	\item Tính chất
+	\begin{listEX}[1]
+		\item \emph{Giao hoán:} $ab = ba$;
+		\item \emph{Kết hợp:} $(ab)c = a(bc)$;
+		\item \emph{Phân phối} của phép nhân đối với phép cộng: $a(b + c) = ab + ac$.
+	\end{listEX}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Một số kết quả thường dùng trong tính nhẩm
+		\begin{itemize}
+			\item $2 \cdot 5 = 10$;
+			\item $4 \cdot 25 = 100$;
+			\item $8 \cdot 125 = 1000$.
+		\end{itemize}
+	\end{itemize}
+\end{luuy}
+\subsubsection{Phép chia hết và phép chia có dư}
+\begin{itemize}
+	\item Với hai số tự nhiên $a$ và $b$ đã cho ($b \ne 0$), ta luôn tìm được đúng hai số tự nhiên $q$ và $r$ sao cho:
+	\[
+	a = bq + r, \text{ \textcolor{black}{với} } 0 \le r < b.
+	\]\vspace*{-12pt}
+	\item Nếu $r = 0$ thì ta có \emph{phép chia hết}: $a : b = q$.\\
+	Khi đó, $a$: số bị chia,\quad $b$: số chia,\quad $q$: thương.
+	\item Nếu $r \ne 0$ thì ta có \emph{phép chia có dư}: $a : b = q$ (dư $r$).\\ 
+	Khi đó, $a$: số bị chia, $b$: số chia, $q$: thương, $r$: số dư.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Trong phép chia có dư, \emph{số dư luôn nhỏ hơn số chia} ($r < b$).
+	\end{itemize}
+\end{luuy}
+\end{tomtat}

@@ -1,0 +1,87 @@
+%\section{XÁC SUẤT CÓ ĐIỀU KIỆN}
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{LOGIC}
+	{LOGIC}
+	{1.5.3.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}	
+	
+	\begin{itemize}
+		\item Có ba kỹ thuật thường được triển khai để giải các bài toán lô-gic là:
+		\begin{enumerate}
+			\item Đưa ra một giả thiết
+			\item Lập danh sách và loại trừ
+			\item Kẻ bảng
+		\end{enumerate}
+		
+		\item Trong kỹ thuật (1), đầu tiên chúng ta sẽ giả sử một điều nào đó là đúng cho đến khi kết quả nhận được trái với tất cả các giả thiết đưa ra.
+		
+		\item Trong kỹ thuật (2), chúng ta sẽ liệt kê một danh sách tất cả các khả năng có thể xảy ra và loại bỏ các khả năng không thể đúng.
+		
+		\item Trong kỹ thuật (3), chúng ta sẽ kẻ bảng hoặc hình vẽ dựa trên các giả thiết đưa ra, điều đó giúp quá trình suy luận có hệ thống hơn. Điều này đặc biệt đúng đối với các Bài tập 9 và Bài 11.
+	\end{itemize}
+	
+\subsubsection{Phương pháp giải chung}
+	\begin{enumerate}
+		\item \textbf{Bước 1: Kẻ bảng}
+		\begin{itemize}
+			\item Đọc đề và xác định nhanh số cột và kẻ bảng vào phần nháp.
+			\item Với dạng bài \textit{Sắp xếp thứ tự} thì số cột sẽ theo số thứ tự sắp xếp.
+			\item Với dạng bài \textit{Phân nhóm} thì số cột là số nhóm cần xếp.
+		\end{itemize}
+		\item \textbf{Bước 2: Tóm tắt}
+		\begin{itemize}
+			\item Tóm tắt trực quan bằng ký hiệu các thông tin trong đề vào bảng.
+			\item Xác định nhanh đối tượng hoặc dữ kiện ràng buộc nhất.
+			\item Ghi những thông tin suy luận được từ đề vào bảng.
+		\end{itemize}
+		\item \textbf{Bước 3: Liệt kê}
+		\begin{itemize}
+			\item Đọc và trả lời câu hỏi dựa trên phần tóm tắt trực quan dữ kiện.
+			\item Liệt kê dựa trên dữ kiện ràng buộc nhất.
+			\item Với các câu hỏi có từ khóa, có thể sử dụng cách thử đáp án.
+		\end{itemize}
+	\end{enumerate}
+	
+\begin{luuy}
+	\begin{itemize}
+		\item \textbf{Cách liệt kê dựa trên dữ kiện ràng buộc nhất}
+		\begin{itemize}
+			\item So sánh giữa các dữ kiện để xác định đâu là dữ kiện ảnh hưởng nhiều nhất.
+			\item Các tính chất:
+			\begin{enumerate}
+				\item Tính cố định. Xác định rõ ràng vị trí/khoảng cách liên quan; không có ``nếu'', phải là ``ở liền trước'' chứ không phải ``ở phía trước''.\\
+				Ví dụ
+				\item Tính ràng buộc: Đối tượng hoặc dữ kiện gây ảnh hưởng đến nhiều vị trí của các đối tượng khác.
+				Ví dụ: $A$ xếp trên $B$ như vậy $A$ và $B$ có thể xếp nhiều vị trí khác nhau nhưng phải luôn đảm bảo điều kiện $A$ xếp trên $B$
+				\item Những dữ kiện liên quan đến nhau buộc phải suy luận. 
+			\end{enumerate}
+			\item Liệt kê các trường hợp dựa vào vị trí của dữ kiện ràng buộc nhất:
+			\begin{itemize}
+				\item TH1: Đối tượng trong dữ kiện ràng buộc nhất ở vị trí $1$;
+				\item TH2: Đối tượng trong dữ kiện ràng buộc nhất ở vị trí $2$;
+				\item TH3: \ldots
+			\end{itemize}
+		\end{itemize} 
+	\end{itemize}
+\end{luuy}
+\subsubsection{Các từ khóa quan trọng}
+\begin{listEX}[1]
+	\item Từ khóa chỉ mức độ tuyệt đối: \lq\lq luôn\rq\rq, \lq\lq phải\rq\rq, \lq\lq chắc chắn\rq\rq, \lq\lq không thể\rq\rq, \ldots
+	\item Từ khóa chỉ khả năng: \lq\lq có thể\rq\rq, \lq\lq có thể đúng\rq\rq, \lq\lq có thể sai\rq\rq, \ldots
+\end{listEX}
+\begin{luuy}
+	\begin{itemize}
+		\item Các từ khóa chỉ mức độ tuyệt đối sẽ giúp loại trừ các đáp án sai ngay từ đầu.
+		\item Các từ khóa chỉ khả năng thì ta chỉ cần liệt kê các trường hợp rồi lựa chọn trường hợp thỏa mãn.
+		
+	\end{itemize}
+\end{luuy}
+	
+\end{tomtat}

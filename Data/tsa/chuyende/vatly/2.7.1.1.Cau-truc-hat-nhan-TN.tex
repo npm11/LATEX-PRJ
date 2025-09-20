@@ -1,0 +1,684 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{CẤU TRÚC HẠT NHÂN}
+	{2.7.1.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+
+\begin{center}
+	{\bf TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\[12pt]
+	(\textit{Mỗi câu hỏi thí sinh chỉ chọn một đáp án})\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2711-TN]
+\begin{ex}\textbf{[2.7.1.1.7.1]}
+	Một chùm hạt alpha được bắn vào một lá vàng mỏng. Hướng đi nào sau đây có số lượng hạt alpha nhiều nhất?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (-5,0) grid (5,5);
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = .1cm, minimum height = 4cm, rotate = 0] (r) at (0,0) {};
+			\draw[-stealth] (-4,0)--++(3.5,0) node[midway,above] {Chùm hạt $\alpha$};
+			\draw (0,1.5) --++(1,0) node[right] {Lá vàng mỏng};
+			\draw[-stealth] (.3,0)--++(2,0) node[midway,above] {A};
+			\draw[-stealth] (.2,-.1)--++(-30:2.5) node[midway,above] {B};
+			\draw[-stealth] (.2,-.2)--++(-90:1.8) node[right] {C};
+			\draw[-stealth] (-.2,-.1)--++(-135:2) node[above] {D};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True Hướng A}
+	{Hướng B}
+	{Hướng C}
+	{Hướng D}
+	\loigiai{Hướng A là hướng có số lượng hạt alpha nhiều nhất}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Hình nào biểu diễn cấu trúc của một nguyên tử trung hòa?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\proton(#1,#2){\shade[ball color=gray!80] (#1,#2) circle (10pt);
+				\node at (#1,#2) {$+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=gray!30] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!10] (0,0) circle (5pt);
+				\node at (0,0) {$-$};
+			}
+			\neutron(.2,0)
+			\proton(-.2,0)
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.5 with {\electron},mark=at position 1 with {\electron}}] (0,0) circle (1.5cm);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $a$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\proton(#1,#2){\shade[ball color=gray!80] (#1,#2) circle (10pt);
+				\node at (#1,#2) {$+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=gray!30] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!10] (0,0) circle (5pt);
+				\node at (0,0) {$-$};
+			}
+			\neutron(.2,-.2)
+			\proton(-.2,-.2)
+			\proton(0,.2)
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.5 with {\electron},mark=at position 1 with {\electron}}] (0,0) circle (1.5cm);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $b$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\proton(#1,#2){\shade[ball color=gray!80] (#1,#2) circle (10pt);
+				\node at (#1,#2) {$+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=gray!30] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!10] (0,0) circle (5pt);
+				\node at (0,0) {$-$};
+			}
+			\neutron(.2,-.2)
+			\proton(-.2,-.2)
+			\proton(0,.2)
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.25 with {\electron}}] (0,0) circle (1.5cm);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $c$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\proton(#1,#2){\shade[ball color=gray!80] (#1,#2) circle (10pt);
+				\node at (#1,#2) {$+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=gray!30] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!10] (0,0) circle (5pt);
+				\node at (0,0) {$-$};
+			}
+			\neutron(.4,-.2)
+			\neutron(-.4,.2)
+			\neutron(.4,.3)
+			\proton(-.2,-.2)
+			\proton(0,.2)
+			\proton(.2,-.4)
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.5 with {\electron},mark=at position 1 with {\electron}}] (0,0) circle (1.5cm);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $d$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hình a}
+	{\True Hình b}
+	{Hình c}
+	{Hình d}
+	\loigiai{
+		Hình b có hai electron và hai proton ở hạt nhân nên đây là một nguyên tử trung hòa.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.2.1]}
+	Hạt nhân \ce{X} có $17$ proton và $18$ neutron. Kí hiệu nào sau đây là đúng cho hạt nhân X?
+	\choice
+	{$\ce{^{17}_{18}X}$}
+	{$\ce{^{17}_{35}X}$}
+	{$\ce{^{18}_{17}X}$}
+	{\True $\ce{^{35}_{17}X}$}
+	\loigiai{
+		Số proton là $17$ nên $Z = 17$.\\
+		Số neutron là $18$ nên số khối $A = 17 + 18 = 35$.\\
+		Ký hiệu hạt nhân đúng là $\ce{^{35}_{17}X}$ với $A$ ở trên, $Z$ ở dưới bên trái.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.2.1]}
+	Trong hạt nhân nguyên tử $\ce{^{210}_{84}Po}$ có
+	\choice
+	{$84$ proton và $210$ neutron}
+	{$210$ proton và $84$ neutron}
+	{$126$ proton và $84$ neutron}
+	{\True $84$ proton và $126$ neutron}
+	\loigiai{
+		Từ ký hiệu hạt nhân $\ce{^{210}_{84}Po}$ ta có:
+		\begin{itemize}
+			\item Số hiệu nguyên tử $Z = 84$ $\Rightarrow$ số proton = 84.
+			\item Số khối $A = 210$ $\Rightarrow$ số neutron $N = A - Z = 210 - 84 = 126$.
+		\end{itemize}
+		Vậy hạt nhân có $84$ proton và $126$ neutron.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.2.1]}
+	Trong các hạt nhân $\ce{^{206}_{82}Pb}$, $\ce{^{226}_{88}Ra}$, $\ce{^{210}_{84}Po}$, $\ce{^{238}_{92}U}$ hạt nhân nào có nhiều proton nhất?
+	\choice
+	{\True $\ce{^{238}_{92}U}$}
+	{$\ce{^{226}_{88}Ra}$}
+	{$\ce{^{210}_{84}Po}$}
+	{$\ce{^{206}_{82}Pb}$}
+	\loigiai{
+		Ta đọc số proton là chỉ số dưới bên trái ký hiệu hạt nhân: \\
+		$\ce{Pb}$ có $82$, $\ce{Ra}$ có $88$, $\ce{Po}$ có $84$, $\ce{U}$ có $92$.\\
+		$\Rightarrow$ Hạt nhân có nhiều proton nhất là $\ce{^{238}_{92}U}$.
+	}
+\end{ex}
+
+
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Trong thí nghiệm tán xạ hạt alpha, phần lớn các hạt alpha xuyên thẳng qua tấm vàng mỏng mà không xảy ra tương tác với nguyên tử vàng, điều này chứng tỏ điều gì?
+	\choice
+	{Nguyên tử hoàn toàn là đặc}
+	{Nguyên tử không chứa bất kỳ một loại hạt gì}
+	{Nguyên tử chỉ chứa các hạt mang điện âm}
+	{\True Nguyên tử không hoàn toàn đặc}
+	\loigiai{
+		Phần lớn hạt alpha không bị lệch chứng tỏ nguyên tử có nhiều khoảng trống.\\
+		Suy ra, nguyên tử không phải là khối đặc như từng nghĩ trước đó.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.1.2]}
+	Trong thí nghiệm tán xạ hạt alpha, một số ít các hạt lệch khỏi phương ban đầu với những góc khác nhau, điều này cho thấy các hạt alpha đã tương tác với các hạt mang điện tích dương nằm bên trong nguyên tử, một tỷ lệ rất nhỏ các hạt alpha chệch hướng ở góc lớn hơn $90^\circ$ là do hạt alpha.
+	\choice
+	{Tương tác với các phần diện tích dương của nguyên tử được tập trung ở một vùng rất lớn tại phần vỏ bên trong nguyên tử}
+	{Tương tác với các phần diện tích dương của nguyên tử được tập trung ở một vùng rất nhỏ tại trung tâm nguyên tử}
+	{\True Tương tác với các phần diện tích dương của nguyên tử được tập trung ở một vùng rất nhỏ tại trung tâm nguyên tử}
+	{Tương tác với các electron của nguyên tử được tập trung ở một vùng rất nhỏ tại trung tâm nguyên tử}
+	\loigiai{
+		Một số ít hạt alpha lệch góc lớn chứng tỏ có lực đẩy mạnh từ vùng rất nhỏ tích điện dương $\Rightarrow$ hạt nhân.\\
+		$\Rightarrow$ Cấu trúc nguyên tử: có hạt nhân tích điện dương tập trung ở trung tâm, chiếm rất ít thể tích.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Hạt nhân nguyên tử cấu tạo bởi
+	\choice
+	{proton, neutron và electron}
+	{\True proton, neutron}
+	{proton và electron}
+	{neutron và electron}
+	\loigiai{
+		Hạt nhân nguyên tử chỉ gồm các hạt proton và neutron.\\
+		Các electron không nằm trong hạt nhân mà chuyển động xung quanh hạt nhân.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Đồng vị là những nguyên tử mà hạt nhân
+	\choice
+	{có cùng khối lượng}
+	{cùng số $Z$, cùng số $A$}
+	{\True cùng số $Z$, khác số $A$}
+	{cùng số $A$}
+	\loigiai{
+		Đồng vị là các nguyên tử có cùng số proton ($Z$) nhưng khác số neutron, nên khác số khối ($A$).\\
+		Vì vậy: cùng $Z$, khác $A$ là đáp án đúng.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.2.1]}
+	Số nucleon có trong hạt nhân $\ce{^{197}_{79}Au}$ là
+	\choice
+	{\True $197$}
+	{$276$}
+	{$118$}
+	{$79$}
+	\loigiai{
+		Số nucleon là tổng số proton và neutron, bằng số khối $A$.\\
+		Từ ký hiệu $\ce{^{197}_{79}Au}$ ta có $A = 197$ $\Rightarrow$ số nucleon là $197$.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.2.2]}
+	Sáu hạt nhân khác nhau có số nucleon và số proton được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|}
+			\hline
+			Hạt nhân & Số nucleon & Số proton \\
+			\hline
+			A & $214$ & $84$ \\
+			B & $214$ & $85$ \\
+			C & $211$ & $84$ \\
+			D & $211$ & $86$ \\
+			E & $210$ & $82$ \\
+			F & $210$ & $83$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Những hạt nhân nào là đồng vị của nhau?
+	\choice
+	{B và A}
+	{\True A và C}
+	{E và F}
+	{C và D}
+	\loigiai{
+		Đồng vị là các hạt nhân có cùng số proton ($Z$), khác số nucleon ($A$).\\
+		Trong bảng:
+		\begin{itemize}
+			\item A: $Z = 84$, $A = 214$
+			\item C: $Z = 84$, $A = 211$
+		\end{itemize}
+		$\Rightarrow$ A và C là đồng vị của nhau.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.2.1]}
+	Số nucleon có trong hạt nhân $\ce{^{14}_6C}$ là
+	\choice
+	{$8$}
+	{$20$}
+	{$6$}
+	{\True $14$}
+	\loigiai{
+		Số nucleon là tổng số proton và neutron, chính là số khối $A$.\\
+		Với $\ce{^{14}_6C}$, ta có $A = 14$ $\Rightarrow$ số nucleon là $14$.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.2.2]}
+	So với hạt nhân $\ce{^{40}_{20}Ca}$, hạt nhân $\ce{^{56}_{27}Co}$ có nhiều hơn
+	\choice
+	{$7$ neutron và $9$ proton}
+	{\True $9$ neutron và $7$ proton}
+	{$11$ neutron và $16$ proton}
+	{$16$ neutron và $11$ proton}
+	\loigiai{
+		\begin{itemize}
+			\item $\ce{^{40}_{20}Ca}$: số proton $= 20$, số neutron $= 40 - 20 = 20$
+			\item $\ce{^{56}_{27}Co}$: số proton $= 27$, số neutron $= 56 - 27 = 29$
+		\end{itemize}
+		$\Rightarrow$ So với $\ce{Ca}$, hạt nhân $\ce{Co}$ có nhiều hơn $7$ proton và $9$ neutron.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Hạt nhân $\ce{^{12}_6C}$ được tạo thành bởi các hạt
+	\choice
+	{electron và nucleon}
+	{neutron và electron}
+	{\True proton và neutron}
+	{proton và electron}
+	\loigiai{
+		Hạt nhân gồm $Z = 6$ proton và $A - Z = 6$ neutron.\\
+		$\Rightarrow$ Thành phần hạt nhân là các proton và neutron.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.2.1]}
+	Bên dưới là mô hình của một nguyên tử. Kí hiệu của hạt nhân đó là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\proton(#1,#2){\shade[ball color=gray!80] (#1,#2) circle (10pt);
+				\node at (#1,#2) {$+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=gray!30] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!10] (0,0) circle (5pt);
+				\node at (0,0) {$-$};
+			}
+			\shade[ball color=gray!30] (0,0) circle (.8cm);
+			\path
+			(0,.25) node {6p}
+			(0,-.25) node {6n}
+			;
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.5 with {\electron},mark=at position 1 with {\electron}}] (0,0) circle (1.5cm);
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.25 with {\electron},mark=at position .5 with {\electron},mark=at position .75 with {\electron},mark=at position 1 with {\electron}}] (0,0) circle (2.5cm);
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$\ce{^{10}_5B}$}
+	{$\ce{^{3}_6Li}$}
+	{$\ce{^{24}_{12}Ca}$}
+	{\True $\ce{^{12}_6C}$}
+	\loigiai{
+		Từ mô hình, ta có:
+		\begin{itemize}
+			\item Số proton: $Z = 6$
+			\item Số neutron: $6$ $\Rightarrow$ số khối $A = 6 + 6 = 12$
+		\end{itemize}
+		$\Rightarrow$ Kí hiệu đúng của hạt nhân là $\ce{^{12}_6C}$.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.2.1]}
+	Bên dưới là mô hình của một nguyên tử. Số nucleon trong nguyên tử đó là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\proton(#1,#2){\shade[ball color=gray!80] (#1,#2) circle (10pt);
+				\node at (#1,#2) {$+$};
+			}
+			\def\neutron(#1,#2){%
+				\shade[ball color=gray!30] (#1,#2) circle (10pt);
+			}
+			\def\electron{%
+				\shade[ball color=gray!10] (0,0) circle (5pt);
+				\node at (0,0) {$-$};
+			}
+			\shade[ball color=gray!30] (0,0) circle (.8cm);
+			\path
+			(0,.25) node {13p}
+			(0,-.25) node {14n}
+			;
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.5 with {\electron},mark=at position 1 with {\electron}}] (0,0) circle (1.5cm);
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.125 with {\electron},mark=at position 0.25 with {\electron},mark=at position .375 with {\electron},mark=at position 0.5 with {\electron},mark=at position 0.625 with {\electron},mark=at position .75 with {\electron},mark=at position 0.875 with {\electron},mark=at position 1 with {\electron}}] (0,0) circle (2.5cm);
+			\draw[
+			postaction=decorate,decoration={markings, mark=at position 0.25 with {\electron},mark=at position .6 with {\electron},mark=at position .925 with {\electron}}] (0,0) circle (3.5cm);
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$14$}
+	{\True $27$}
+	{$13$}
+	{$1$}
+	\loigiai{
+		Số nucleon $=$ Số proton $+$ Số neutron.\\
+		Từ hình vẽ: $13$ proton, $14$ neutron.\\
+		$\Rightarrow$ Số nucleon là $13 + 14 = 27$.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Trong thành phần cấu tạo của các nguyên tử, không có hạt nào dưới đây?
+	\choice
+	{Proton}
+	{Neutron}
+	{\True Photon}
+	{Electron}
+	\loigiai{
+		Nguyên tử gồm: hạt nhân (proton, neutron) và các electron quay xung quanh.\\
+		Photon là hạt ánh sáng, không phải thành phần của nguyên tử.\\
+		$\Rightarrow$ Đáp án đúng là photon.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Các hạt nhân đồng vị là những hạt nhân có
+	\choice
+	{cùng số neutron nhưng số nucleon khác nhau}
+	{cùng số neutron và cùng số proton}
+	{\True cùng số proton nhưng số neutron khác nhau}
+	{cùng số nucleon nhưng số proton khác nhau}
+	\loigiai{
+		Đồng vị là các hạt nhân có cùng số proton ($Z$), khác số neutron $\Rightarrow$ khác số khối.\\
+		$\Rightarrow$ Đáp án đúng là cùng số proton nhưng số neutron khác nhau.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Đơn vị khối lượng nguyên tử bằng
+	\choice
+	{khối lượng của hạt nhân hydrogen $\ce{^1_1H}$}
+	{khối lượng của proton}
+	{khối lượng của neutron}
+	{\True $\dfrac{1}{12}$ khối lượng của hạt nhân carbon $\ce{^{12}_6C}$}
+	\loigiai{
+		Đơn vị khối lượng nguyên tử (đvC/u) được định nghĩa là: \\
+		$\Rightarrow \text{1u} = \dfrac{1}{12}$ khối lượng của hạt nhân $\ce{^{12}_6C}$.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Các đồng vị của Hydrogen là
+	\choice
+	{\True Tritium, deuterium và hydrogen thường}
+	{Hydrogen thường, helium và lithium}
+	{Helium, tritium và deuterium}
+	{Helium, tritium và lithium}
+	\loigiai{
+		Hidro có 3 đồng vị:
+		\begin{itemize}
+			\item Hydrogen thường: $\ce{^1_1H}$
+			\item Deuterium: $\ce{^2_1H}$
+			\item Tritium: $\ce{^3_1H}$
+		\end{itemize}
+		$\Rightarrow$ Đáp án đúng là Tritium, deuterium và hydrogen thường.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Hạt nhân nào dưới đây không chứa neutron?
+	\choice
+	{\True Hydrogen thường}
+	{Deuterium}
+	{Tritium}
+	{Helium}
+	\loigiai{
+		\begin{itemize}
+			\item $\ce{^1_1H}$ (Hydrogen thường): $1$ proton, $0$ neutron,
+			\item $\ce{^2_1H}$ (Deuterium): $1$ proton, $1$ neutron.
+			\item $\ce{^3_1H}$ (Tritium): $1$ proton, $2$ neutron.
+			\item $\ce{^4_2He}$ (Helium): $2$ proton, $2$ neutron.
+		\end{itemize}
+		$\Rightarrow$ Chỉ có hydrogen thường là không chứa neutron.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.2.2]}
+	Hạt nhân $\ce{^6_3Li}$ và $\ce{^7_4Be}$ có cùng
+	\choice
+	{diện tích}
+	{số proton}
+	{số nucleon}
+	{\True số neutron}
+	\loigiai{
+		\begin{itemize}
+			\item $\ce{^6_3Li}$: $Z = 3$, $A = 6$ $\Rightarrow$ neutron $= 6 - 3 = 3$
+			\item $\ce{^7_4Be}$: $Z = 4$, $A = 7$ $\Rightarrow$ neutron $= 7 - 4 = 3$
+		\end{itemize}
+		$\Rightarrow$ Hai hạt nhân có cùng số neutron.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Các hạt nào sau đây được gọi chung là nucleon?
+	\choice
+	{Neutron và photon}
+	{Proton và photon}
+	{Electron và photon}
+	{\True Neutron và proton}
+	\loigiai{
+		Nucleon là tên gọi chung của các hạt cấu tạo nên hạt nhân: proton và neutron.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.1.1]}
+	Đồng vị là những nguyên tử mà hạt nhân có cùng số
+	\choice
+	{\True Proton nhưng khác số neutron}
+	{Nucleon nhưng khác số proton}
+	{Neutron nhưng khác số proton}
+	{Proton nhưng khác số nucleon}
+	\loigiai{
+		Đồng vị là những nguyên tử có cùng số proton ($Z$) nhưng khác số neutron $\Rightarrow$ khác số khối ($A$).\\
+		$\Rightarrow$ Đáp án đúng là proton nhưng khác số neutron.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.2.2]}
+	Khi so sánh hạt nhân $\ce{^{12}_6C}$ và hạt nhân $\ce{^{14}_6C}$, phát biểu nào sau đây đúng?
+	\choice
+	{Số nucleon của hạt nhân $\ce{^{12}_6C}$ bằng số nucleon của hạt nhân $\ce{^{14}_6C}$}
+	{Điện tích của hạt nhân $\ce{^{12}_6C}$ nhỏ hơn điện tích của hạt nhân $\ce{^{14}_6C}$}
+	{Số proton của hạt nhân $\ce{^{12}_6C}$ lớn hơn số proton của hạt nhân $\ce{^{14}_6C}$}
+	{\True Số neutron của hạt nhân $\ce{^{12}_6C}$ nhỏ hơn số neutron của hạt nhân $\ce{^{14}_6C}$}
+	\loigiai{
+		\begin{itemize}
+			\item Cả hai hạt nhân có cùng số proton: $Z = 6$.
+			\item $\ce{^{12}_6C}$: neutron = $12 - 6 = 6$
+			\item $\ce{^{14}_6C}$: neutron = $14 - 6 = 8$
+		\end{itemize}
+		$\Rightarrow$ $\ce{^{12}_6C}$ có ít neutron hơn $\ce{^{14}_6C}$.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.2.2]}
+	Biết số Avogadro là $6{,}02 \cdot 10^{23}$ mol$^{-1}$, khối lượng mol của hạt nhân uranium $\ce{^{238}_{92}U}$ là $238$ gam/mol. Số neutron trong $119$ gam uranium $\ce{^{238}_{92}U}$ là
+	\choice
+	{$2{,}8 \cdot 10^{25}$ hạt}
+	{$1{,}2 \cdot 10^{25}$ hạt}
+	{$8{,}8 \cdot 10^{25}$ hạt}
+	{\True $4{,}4 \cdot 10^{25}$ hạt}
+	\loigiai{
+		Khối lượng mol $M = 238$ g/mol $\Rightarrow$ số mol: $n = \dfrac{119}{238} = 0{,}5$ mol.\\
+		$\Rightarrow$ Số nguyên tử uranium: $N = 0{,}5 \cdot 6{,}02 \cdot 10^{23} = 3{,}01 \cdot 10^{23}$.\\
+		Mỗi hạt nhân có $146$ neutron ($238 - 92$)\\
+		$\Rightarrow$ Số neutron: $N_n = 3{,}01 \cdot 10^{23} \cdot 146 \approx 4{,}4 \cdot 10^{25}$ hạt.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.2.2]}
+	Biết số Avogadro $N_A = 6{,}02 \cdot 10^{23}$ hạt/mol và khối lượng của hạt nhân bằng số khối của nó. Số proton có trong $0{,}27$ gam $\ce{^{13}Al}$ là
+	\choice
+	{$6{,}826 \cdot 10^{22}$}
+	{$8{,}826 \cdot 10^{22}$}
+	{$9{,}826 \cdot 10^{22}$}
+	{\True $7{,}826 \cdot 10^{22}$}
+	\loigiai{
+		Số mol hạt nhân: $n = \dfrac{0{,}27}{13} \approx 0{,}0208$ mol\\
+		Số hạt nhân: $N = 0{,}0208 \cdot 6{,}02 \cdot 10^{23} \approx 1{,}252 \cdot 10^{22}$\\
+		Mỗi hạt nhân có 13 proton $\Rightarrow$ Tổng số proton là:\\
+		$13 \cdot 1{,}252 \cdot 10^{22} \approx 7{,}826 \cdot 10^{22}$
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.2.2]}
+	Biết $N_A = 6{,}02 \cdot 10^{23}$ hạt/mol. Trong $59{,}50$ g $\ce{^{238}_{92}U}$ có số neutron xấp xỉ là
+	\choice
+	{$2{,}38 \cdot 10^{23}$}
+	{\True $2{,}20 \cdot 10^{25}$}
+	{$1{,}19 \cdot 10^{25}$}
+	{$9{,}21 \cdot 10^{24}$}
+	\loigiai{
+		Khối lượng mol uranium: $238$ g/mol $\Rightarrow$ số mol: $n = \dfrac{59{,}5}{238} = 0{,}25$ mol\\
+		Số hạt nhân: $N = 0{,}25 \cdot 6{,}02 \cdot 10^{23} = 1{,}505 \cdot 10^{23}$\\
+		Mỗi hạt nhân có $146$ neutron\\
+		$\Rightarrow$ Số neutron: $146 \cdot 1{,}505 \cdot 10^{23} \approx 2{,}20 \cdot 10^{25}$
+	}
+\end{ex}
+
+
+
+\begin{ex}\textbf{[2.7.1.1.2.2]}
+	Cho số Avogadro là $6{,}02 \cdot 10^{23}$ mol$^{-1}$. Số hạt nhân nguyên tử có trong $100$ g $\ce{^{131}_52I}$ là
+	\choice
+	{$3{,}952 \cdot 10^{23}$ hạt}
+	{\True $4{,}595 \cdot 10^{23}$ hạt}
+	{$5{,}925 \cdot 10^{23}$ hạt}
+	{$6{,}983 \cdot 10^{23}$ hạt}
+	\loigiai{
+		Khối lượng mol của $\ce{^{131}_{52}I}$ là $131$ g/mol.\\
+		Số mol: $n = \dfrac{100}{131} \approx 0{,}7634$ mol\\
+		Số hạt nhân: $N = 0{,}7634 \cdot 6{,}02 \cdot 10^{23} \approx 4{,}595 \cdot 10^{23}$ hạt.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.3.2]}
+	Coi hạt nhân nguyên tử như một quả cầu có bán kính $R = 1{,}2 \cdot 10^{-15} A^{1/3}$ (m) với $A$ là số khối. Bán kính của hạt nhân $\ce{^{27}_{13}Al}$ có giá trị bằng
+	\choice
+	{$0{,}36 \cdot 10^{-12}$ m}
+	{$3{,}6 \cdot 10^{-12}$ m}
+	{$0{,}36 \cdot 10^{-15}$ m}
+	{\True $3{,}6 \cdot 10^{-15}$ m}
+	\loigiai{
+		Ta có $A = 27 \Rightarrow A^{1/3} \approx 3$\\
+		$\Rightarrow R = 1{,}2 \cdot 10^{-15} \cdot 3 = 3{,}6 \cdot 10^{-15}$ m.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.3.1]}
+	Sử dụng công thức về bán kính hạt nhân, hãy cho biết bán kính hạt nhân $\ce{^{207}_{82}Pb}$ lớn hơn
+	\choice
+	{$2{,}5$ lần}
+	{$2$ lần}
+	{\True gần $2$ lần}
+	{$1{,}5$ lần}
+	\loigiai{
+		Bán kính tỉ lệ với $A^{1/3}$, do đó hạt nhân có $A = 207$ lớn hơn gần $2$ lần so với hạt nhân nhẹ (ví dụ $A \approx 27$).
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.3.2]}
+	Hai hạt nhân có tỉ số khối là $8$ và $27$. Tỉ số hai bán kính của chúng là
+	\choice
+	{\True $\dfrac{2}{3}$}
+	{$\dfrac{8}{27}$}
+	{$\dfrac{4}{15}$}
+	{$\dfrac{4}{9}$}
+	\loigiai{
+		$R \propto A^{1/3} \Rightarrow \dfrac{R_1}{R_2} = \left( \dfrac{8}{27} \right)^{1/3} = \dfrac{2}{3}$
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[2.7.1.1.4.2]}
+	Có thể coi hạt nhân nguyên tử như một quả cầu bán kính $R = 1{,}2 \cdot 10^{-15} A^{1/3}$ (m), trong đó $A$ là số khối. Mật độ điện tích của hạt nhân vàng $\ce{^{197}_{79}Au}$ bằng
+	\choice
+	{$8{,}9 \cdot 10^{24}$ C/m$^3$}
+	{$2{,}3 \cdot 10^{17}$ C/m$^3$}
+	{$1{,}8 \cdot 10^{24}$ C/m$^3$}
+	{\True $1{,}2 \cdot 10^{15}$ C/m$^3$}
+	\loigiai{
+		Ta có $Z = 79$, $A = 197$, $e = 1{,}6 \cdot 10^{-19}$ C\\
+		$\Rightarrow R = 1{,}2 \cdot 10^{-15} \cdot 197^{1/3} \approx 7{,}0 \cdot 10^{-15}$ m\\
+		Thể tích: $V = \dfrac{4}{3} \pi R^3 \approx 1{,}44 \cdot 10^{-42}$ m$^3$\\
+		Điện tích: $Q = Ze = 79 \cdot 1{,}6 \cdot 10^{-19} \approx 1{,}26 \cdot 10^{-17}$ C\\
+		$\Rightarrow \rho = \dfrac{Q}{V} \approx \dfrac{1{,}26 \cdot 10^{-17}}{1{,}44 \cdot 10^{-42}} \approx 1{,}2 \cdot 10^{15}$ C/m$^3$
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.3.2]}
+	Thể tích nhỏ nhất có thể có của hạt nhân là
+	\choice
+	{$1{,}72 \cdot 10^{-30}$ m$^3$}
+	{$7{,}23 \cdot 10^{-15}$ m$^3$}
+	{$1{,}23 \cdot 10^{-30}$ m$^3$}
+	{\True $7{,}23 \cdot 10^{-45}$ m$^3$}
+	\loigiai{
+		Với hạt nhân nhẹ nhất là $\ce{^1_1H}$, ta có: $R = 1{,}2 \cdot 10^{-15}$ m\\
+		Thể tích: $V = \dfrac{4}{3} \pi R^3 = \dfrac{4}{3} \pi (1{,}2 \cdot 10^{-15})^3 \approx 7{,}23 \cdot 10^{-45}$ m$^3$
+	}
+\end{ex}
+
+\begin{ex}\textbf{[2.7.1.1.6.2]}
+	Nitrogen tự nhiên có khối lượng nguyên tử là $m_N = 14{,}0067$ amu gồm hai đồng vị $\ce{N^{14}}$ và $\ce{N^{15}}$ có khối lượng nguyên tử lần lượt là $m_{14} = 14{,}00307$ amu và $m_{15} = 15{,}00011$ amu. Tỉ lệ đồng vị $\ce{N^{14}}$ và $\ce{N^{15}}$ trong Nitrogen tự nhiên tương ứng bằng
+	\choice
+	{$98{,}26\%$ và $1{,}74\%$}
+	{$1{,}74\%$ và $98{,}26\%$}
+	{\True $99{,}64\%$ và $0{,}36\%$}
+	{$0{,}36\%$ và $99{,}64\%$}
+	\loigiai{
+		Gọi $x\%$ là phần trăm đồng vị $\ce{N^{14}}$ và $(100 - x)\%$ là của $\ce{N^{15}}$.\\
+		Khi đó ta có phương trình:
+		\[14{,}0067 = \dfrac{x \cdot 14{,}00307 + (100 - x) \cdot 15{,}00011}{100}.\]
+		Giải phương trình trên $\Rightarrow x \approx 99{,}64\%$, do đó $\ce{N^{15}}$ chiếm khoảng $0{,}36\%$.
+	}
+\end{ex}
+\Closesolutionfile{ans}

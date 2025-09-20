@@ -1,0 +1,1276 @@
+\begin{name}{DẠNG BÀI}
+	{CÔNG THỨC TÍNH XÁC SUẤT TOÀN PHẦN}
+	{1.5.3.4.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\Huge \fmmfamily PHƯƠNG PHÁP}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\begin{itemize}
+	\item Với hai biến cố $A$ và $B$ tùy ý thì
+	\[\mathrm{P}(A)=\mathrm{P}(B)\cdot\mathrm{P}(A|B)+\mathrm{P}(\overline{B})\cdot\mathrm{P}(A|\overline{B}).\]
+\end{itemize}
+%\newpage
+\begin{center}{\Huge \fmmfamily VÍ DỤ MẪU}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+%%%=============VD_1=============%%%
+\begin{vd}%[2D5H2-2]
+	Cho hai biến cố $A$, $B$ với $\mathrm{P}(B)=0{,}6$; $\mathrm{P}(A|B) =0{,}7$ và $\mathrm{P}\left(A|\overline{B}\right)=0{,}4$. Tính $\mathrm{P}(A)$
+	\loigiai{
+		Ta có $\mathrm{P}\left(\overline{B}\right)= 1- \mathrm{P}(B) = 1-0{,}6 = 0{,}4$.\\
+		Áp dụng công thức xác suất toàn phần, ta có
+		\[\mathrm{P}(A) = \mathrm{P}(A|B)\cdot \mathrm{P}(B) + \mathrm{P}\left(A|\overline{B}\right)\cdot \mathrm{P}\left(\overline{B}\right)= 0{,}7\cdot 0{,}6 + 0{,}4\cdot 0{,}4=0{,}58.\]
+	}
+\end{vd}
+%%%=============VD_2=============%%%
+\begin{vd}%[2D5H2-2]
+	Số khán giả đến xem buổi biểu diễn ca nhạc ngoài trời phụ thuộc vào thời tiết. Giả sử, nếu trời không mưa thì xác suất để bán hết vé là $0{,}9$; còn nếu trời mưa thì xác suất để bán hết vé chỉ là $0{,}4$. Dự báo thời tiết cho thấy xác suất để trời mưa vào buổi biểu diễn là $0{,}75$. Nhà tổ chức sự kiện quan tâm đến xác suất để bán được hết vé là bao nhiêu.
+	Gọi $A$ là biến cố \lq \lq Trời mưa\rq \rq~và $B$ là biến cố \lq \lq Bán hết vé\rq \rq~trong tình huống.
+	\begin{enumerate}[a)]
+		\item Tính $\mathrm{P}(A), \mathrm{P}(\overline{A}), \mathrm{P}(B \mid A), \mathrm{P}(B \mid \overline{A})$.
+		\item Tính xác suất để nhà tổ chức sự kiện bán hết vé.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item $\mathrm{P}(A)=0{,}75$; $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=0{,}25$; $\mathrm{P}(B\mid A)=0{,}4$; $\mathrm{P}(B\mid \overline{A})=0{,}9$.
+			\item 	Ta có $\mathrm{P}(B)= \mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A}) = 0{,}75\cdot 0{,}4 +0{,}25\cdot 0{,}9=0{,}525$.
+		\end{enumerate}
+	}
+\end{vd}
+%%%=============VD_3=============%%%
+\begin{vd}%[2D5H2-2]
+	Trong một kì thi tốt nghiệp trung học phổ thông, một tỉnh X có $80 \%$ học sinh lựa chọn tổ hợp A00 (gồm các môn Toán, Vật lí, Hoá học). Biết rằng, nếu một học sinh chọn tổ hợp A00 thì xác suất để học sinh đó đỗ đại học là 0{,}6; còn nếu một học sinh không chọn tổ hợp A00 thì xác suất để học sinh đó đỗ đại học là 0{,}7. Chọn ngẫu nhiên một học sinh của tỉnh X đã tốt nghiệp trung học phổ thông trong kì thi trên. Tính xác suất để học sinh đó đỗ đại học.
+	\loigiai{Gọi $A$ là biến cố: \lq \lq Học sinh đó chọn tổ hợp A00\rq \rq~; $B$ là biến cố: \lq \lq Học sinh đó đỗ đại học\rq \rq.\\
+		Ta cần tính $\mathrm{P}(B)$. Theo công thức xác suất toàn phần, ta cần biết: $\mathrm{P}(A), \mathrm{P}(\overline{A}), \mathrm{P}(B \mid A)$ và $\mathrm{P}(B \mid \overline{A})$.\\
+		Ta có: $\mathrm{P}(A)=0{,}8; \mathrm{P}(\overline{A})=1-\mathrm{P}(A)=1-0{,}8=0{,}2$.\\
+		$\mathrm{P}(B \mid A)$ là xác suất để một học sinh đỗ đại học với điều kiện học sinh đó chọn tổ hợp $A 00$ \\$\Rightarrow \mathrm{P}(B \mid A)=0{,}6$.\\
+		$\mathrm{P}(B \mid \overline{A})$ là xác suất để một học sinh đỗ đại học với điều kiện học sinh đó không chọn tổ hợp $\mathrm{A} 00$\\$ \Rightarrow \mathrm{P}(B \mid \overline{A})=0{,}7$.\\
+		Thay vào công thức xác suất toàn phần ta được:\[\mathrm{P}( B)={\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})}={0{,}8 \cdot 0{,}6+0{,}2 \cdot 0{,}7} = 0{,}62.\]}
+\end{vd}
+%%%=============VD_4=============%%%
+\begin{vd}%[2D5H2-2]
+	Một hộp có $60$ viên bi màu xanh và $40$ viên bi màu đỏ; các viên bi có kích thước và khối lượng như nhau. Sau khi thống kê, người ta thấy: có $50\%$ số viên bi màu xanh có dán nhãn và $75\%$ số viên bi màu đỏ có dán nhãn; những viên bi còn lại không có dán nhãn.
+	\begin{enumerate}
+		\item Chọn số thích hợp cho $\boxed{?}$ trong bảng (đơn vị: viên bi).
+		\begin{center}
+			\begin{tabular}{|c|C{3cm}|C{3cm}|}
+				\hline
+				\diaghead{Dán nhãn Màu bi}{\normalsize Màu bi}{\normalsize Dán nhãn} & Có dán nhãn & Không dán nhãn \\
+				\hline
+				Đỏ & $\boxed{?}$ & $\boxed{?}$ \\
+				\hline
+				Xanh & $\boxed{?}$ & $\boxed{?}$\\
+				\hline
+			\end{tabular}
+		\end{center}
+		\item Lấy ra ngẫu nhiên một viên bi trong hộp. Sử dụng công thức xác suất toàn phần, tính xác suất để viên bi được lấy ra có dán nhãn.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Số viên bi màu đỏ có dán nhãn là $75\%\cdot 40 = 30$ (viên bi).\\
+			Số viên bi màu xanh có dãn nhẫn là $50\%\cdot 60 = 30$ (viên bi).\\
+			\begin{center}
+				\begin{tabular}{|c|C{2.75cm}|C{2.75cm}|}
+					\hline
+					\diaghead{Dán nhãn Màu bi}{\normalsize Dán nhãn}{\normalsize Màu bi} & Có dán nhãn & Không dán nhãn \\
+					\hline
+					Đỏ & $30$ & $10$ \\
+					\hline
+					Xanh & $30$ & $30$\\
+					\hline
+				\end{tabular}
+			\end{center}
+			Sau khi hoàn thiện bảng $3$ ta được bảng $4$ (đơn vị: viên bi).
+			\item Xét hai biến cố sau
+			\begin{itemize}
+				\item[] $A$: \lq\lq Viên bi được chọn ra có dãn nhãn\rq\rq.
+				\item[] $B$: \lq\lq Viên bi được chọn ra có màu đỏ\rq\rq.
+			\end{itemize}
+			Khi đó, ta có
+			\begin{listEX}[3]
+				\item[] $\mathrm{P}(B)=\dfrac{40}{100} = \dfrac{2}{5}$;
+				\item*[] $\mathrm{P}\left(\overline{B}\right)= 1 - \mathrm{P}(B)=1-\dfrac{2}{5}=\dfrac{3}{5}$;
+				\item[] $\mathrm{P}(A|B) = \dfrac{30}{40}=\dfrac{3}{4}$;
+				\item*[] $\mathrm{P}\left(A|\overline{B}\right)=\dfrac{30}{60}=\dfrac{1}{2}$.
+			\end{listEX}
+			Áp dụng công thức tính xác suất toàn phần, ta có
+			\[\mathrm{P}(A) = \mathrm{P}(B)\cdot\mathrm{P}\left(A|B\right) + \mathrm{P}\left(\overline{B}\right)\cdot\mathrm{P}\left(A|\overline{B}\right) = \dfrac{2}{3}\cdot \dfrac{3}{4} + \dfrac{3}{5}\cdot \dfrac{1}{2}=\dfrac{4}{5}.\]
+			Vậy xác suất để viên bi được lấy ra có dãn nhãn bằng $\dfrac{4}{5}$.
+		\end{enumerate}
+	}
+\end{vd}
+%Ví dụ 3
+
+%%%=============VD_5=============%%%
+\begin{vd}%[2D5H2-2]
+	Trong trò chơi hái hoa có thưởng của lớp 12A, cô giáo treo $10$ bông hoa trên cành cây, trong đó có $5$ bông hoa chưa phiếu có thưởng. Bạn Bình hái bông hoa đầu tiên, sau đó bạn An hái bông hoa thứ hai.
+	\begin{enumerate}
+		\item Vẽ sơ đồ cây biểu thị tình huống trên.
+		\item Từ đó, tính xác suất bạn An hái được bông hoa chứa phiếu có thưởng.
+	\end{enumerate}
+	\loigiai{
+		Xét hai biến cố
+		\begin{itemize}
+			\item[] $A$: \lq\lq Bông hoa bạn An hái được chứa phiếu có thưởng\rq\rq.
+			\item[] $B$: \lq\lq Bông hoa bạn Bình hái được chứa phiếu có thưởng\rq\rq.
+		\end{itemize}
+		Khi đó, ta có
+		\begin{listEX}[3]
+			\item[] $\mathrm{P}(B)=\dfrac{5}{10}=\dfrac{1}{2}$
+			\item*[] $\mathrm{P}\left(\overline{B}\right) = 1 - \mathrm{P}(B)=1-\dfrac{1}{2}=\dfrac{1}{2}$
+			\item[] $\mathrm{P}(A|B)=\dfrac{4}{9}$
+			\item*[] $\mathrm{P}\left(A|\overline{B}\right)=\dfrac{5}{9}$.
+		\end{listEX}
+		\begin{enumerate}
+			\item Sơ đồ hình cây biểu thị tình huống đã cho là
+			\begin{center}
+				\begin{tikzpicture}[->,>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+					\def\xmot{3}
+					\def\xhai{8}
+					\node (O) at (0,0){};
+					\node (B) at (\xmot,1){$B$};
+					\node (B1) at (\xmot,-1){$\overline{B}$};
+					\node (BA) at (\xhai,2){$A$};
+					\node (BA1) at (\xhai,0.3){$\overline{A}$};
+					\node (B1A) at (\xhai,-0.3){$A$};
+					\node (B1A1) at (\xhai,-1.75){$\overline{A}$};
+					
+					\foreach \x/\y/\p/\l in
+					{
+						O/B/above/$\mathrm{P}(B)=\dfrac{1}{2}$,
+						B/BA/above/$\mathrm{P}(A|B)=\dfrac{4}{9}$,
+						B/BA1//,
+						O/B1/below/$\mathrm{P}\left(\overline{B}\right)=\dfrac{1}{2}$,
+						B1/B1A/above/$\mathrm{P}\left(A|\overline{B}\right)=\dfrac{5}{9}$,
+						B1/B1A1//
+					}
+					{
+						\draw[->] (\x)--(\y)node[midway,\p,scale=0.8,sloped]{\l};
+					}
+					\node (mot) at (\xmot,4) {Bông hoa bạn Bình hái ra};
+					\node (hai) at (\xhai,4) {Bông hoa bạn An hái ra};
+					\draw[->,thick,orange] (mot)--(B);
+					\draw[->,thick,orange] (hai)--(BA);
+				\end{tikzpicture}
+			\end{center}
+			\item Áp dụng công thức tính xác suất toàn phần, ta có:
+			\[\mathrm{P}(A) = \mathrm{P}(B)\cdot\mathrm{P}\left(A|B\right) + \mathrm{P}\left(\overline{B}\right)\cdot\mathrm{P}\left(A|\overline{B}\right) = \dfrac{1}{2}\cdot \dfrac{4}{9} + \dfrac{1}{2}\cdot\dfrac{5}{9}=\dfrac{1}{2}.\]
+			Vậy xác suất bạn An hái được bông hoa chứa phiếu có thưởng bằng $\dfrac{1}{2}$.
+		\end{enumerate}
+	}
+\end{vd}
+%%%=============VD_6=============%%%
+\begin{vd}%[2D5H2-2]%[2D5H2-2]
+	Trong quân sự, một máy bay chiến đấu của đối phương có thể xuất hiện ở vị trí X với xác suất 0{,}55. Nếu máy bay đó không xuất hiện ở vị trí X thì nó xuât hiện ở vị trí Y. Để phòng thủ, các bệ phóng tên lửa được bố trí tại các vị trí X và Y. Khi máy bay đối phương xuất hiện ở vị trí X hoặc Y thì tên lửa sẽ được phóng để hạ máy bay đó.\\
+	Xét phương án tác chiến sau: Nếu máy bay xuất hiện tại X thì bắn 2 quả tên lửa và nếu máy bay xuất hiện tại Y thì bắn 1 quả tên lửa.\\
+	Biết rằng, xác suất bắn trúng máy bay của mỗi quả tên lửa là 0{,}8 và các bệ phóng tên lửa hoạt động độc lập. Máy bay bị bắn hạ nếu nó trúng ít nhất 1 quả tên lửa. Xác suất bắn hạ máy bay đối phương trong phương án tác chiến nêu trên là
+	\choice
+	{\True $0{,}888$}
+	{$0{,}808$}
+	{$0{,}96$}
+	{$0{,}8$}
+	\loigiai{Xét biến cố $A$: \lq \lq Máy bay xuất hiện ở vị trí X\rq \rq, điều đó có nghĩa là biến cố $\overline{A}$: \lq \lq Máy bay xuất hiện ở vị trí Y\rq \rq. Xét biến cố $B$: \lq \lq Máy bay bị bắn hạ\rq \rq. \\
+		Ta có $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$.
+		\begin{itemize}
+			\item Tính $\mathrm{P}(A)$, $\mathrm{P}(\overline{A})$: $\mathrm{P}(A)=0{,}55$ và $\mathrm{P}(\overline{A})=0{,}45$.
+			\item Tính $\mathrm{P}(B\mid A)$: Đây là xác suất để máy bay bị bắn hạ tại vị trí X. Máy bay bị bắn hạ nếu nó trúng ít nhất một 1 quả tên lửa (trong 2 quả tên lửa đối với máy bay ở vị trí X), mà xác suất bắn trúng máy bay của mỗi quả tên lửa là $0{,}8$, vậy $\mathrm{P}(B\mid A)=1-\left(1-0{,}8\right)\left(1-0{,}8\right)=0{,}96$.
+			\item Tính $\mathrm{P}(B\mid \overline{A})$: Đây là xác suất để máy bay bị bắn hạ tại vị trí Y. Máy bay bị bắn hạ nếu nó trúng ít nhất một 1 quả tên lửa (trong 1 quả tên lửa đối với máy bay ở vị trí Y), mà xác suất bắn trúng máy bay của mỗi quả tên lửa là $0{,}8$, vậy $\mathrm{P}(B\mid \overline{A})=0{,}8$.
+		\end{itemize}
+		Vậy $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})=0{,}55\cdot 0{,}96+0{,}45\cdot 0{,}8=0{,}888$. \\
+		Vậy xác suất để máy bay bị bắn hạ là $0{,}888$.
+	}
+\end{vd}
+%%%=============VD_7=============%%%
+\begin{vd}%[2D5H2-2]
+	Một hộp có $5$ quả cầu trắng và $10$ quả cầu đen cùng kích thước và khối lượng. Lấy ngẫu nhiên lần lượt hai quả cầu (không hoàn lại) từ hộp. Xác suất để lần thứ hai lấy được quả cầu trắng là
+	\choice
+	{$\dfrac{2}{3}$}
+	{$\dfrac{2}{7}$}
+	{$\dfrac{5}{7}$}
+	{\True $\dfrac{1}{3}$}
+	\loigiai{
+		Xét phép thử lấy ngẫu nhiên lần lượt hai quả cầu (không hoàn lại) từ hộp. Gọi:
+		\begin{itemize}
+			\item $A$ là biến cố \lq \lq Lần thứ hai lấy được quả cầu trắng\rq \rq~;
+			\item $B$ là biến cố \lq \lq Lần thứ nhất lấy được quả cầu trắng\rq \rq~;
+			\item$\overline{B}$ là biến cố \lq \lq Lần thứ nhất lấy được quả cầu đen\rq \rq~.
+		\end{itemize}
+		Ta có:
+		\[\mathrm{P}(B)=\dfrac{5}{15}=\dfrac{1}{3};\quad \mathrm{P}(\overline{B})=\dfrac{10}{15}=\dfrac{2}{3}.\]
+		Nếu lần thứ nhất lấy được quả cầu trắng thì trong hộp còn $4$ quả cầu trắng và $10$ quả cầu đen. Do đó $\mathrm{P}(A|B)=\dfrac{4}{14}=\dfrac{2}{7}$.\\
+		Nếu lần thứ nhất lấy được quả cầu đen thì trong hộp còn $5$ quả cầu trắng và $9$ quả cầu đen. Do đó $\mathrm{P}(A|\overline{B})=\dfrac{5}{14}$.\\
+		Áp dụng công thức xác suất toàn phần, ta có:
+		\[\mathrm{P}(A) = \mathrm{P}(B)\cdot \mathrm{P}(A|B) + \mathrm{P}(\overline{B})\cdot \mathrm{P}(A|\overline{B}) =\dfrac{1}{3}\cdot \dfrac{2}{7}+\dfrac{2}{3}\cdot \dfrac{5}{14}=\dfrac{1}{3}.\]
+		Vậy xác suất để lần thứ hai lấy được quả cầu trắng bằng $\dfrac{1}{3}$.
+	}
+\end{vd}
+%%%=============VD_8=============%%%
+\begin{vd}
+	\immini{Cho sơ đồ hình cây như hình bên. Mỗi khẳng định dưới đây \textbf{đúng} hay \textbf{sai}?
+		\choiceTF
+		{\True  $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$}
+		{$\mathrm{P}(B\mid A)=0\text{,}6$}
+		{\True $\mathrm{P}(B)=0\text{,}62$}
+		{ $\mathrm{P}(\overline{B})=0\text{,}4$}
+	}{
+		\begin{tikzpicture}[scale=0.2,>=stealth]
+			\tikzstyle{block} = [rectangle, draw, fill=blue!10\text{,} rounded corners, text centered, text width = 10em, minimum height = 2em]
+			\node (c1) {};
+			\node (c2)[above right = 1.5cm of c1] {$A$};
+			\node at (0.5,5){\fbox{$0\text{,}2$}};
+			\node at (0.5,-5){\fbox{$0\text{,}8$}};
+			\node (c3) [below right= 1.5cm of c1]{$\overline{A}$};
+			\node at (12,11.5){\fbox{$0\text{,}7$}};
+			\node (c4) at (21.5, 12){$B$};
+			\node (c5) at (21.5, 2){$\overline{B}$};
+			\node at (12,3){\fbox{$0\text{,}3$}};
+			\node (c6) at (21.5, -4){$B$};
+			\node at (12,-4){\fbox{$0\text{,}6$}};
+			\node (c7) at (21.5, -14){$\overline{B}$};
+			\node at (12,-13){\fbox{$0\text{,}4$}};
+			\draw[->] (c1.east) -- (c2.west);
+			\draw[->] (c1.east) -- (c3.west);
+			\draw[->] (c2.east) -- (c4.west);
+			\draw[->] (c2.east) -- (c5.west);
+			\draw[->] (c3.east) -- (c6.west);
+			\draw[->] (c3.east) -- (c7.west);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch
+			Công thức xác xuất toàn phần\\
+			$\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$.
+			\itemch Dựa vào sơ đồ cây ta có\\
+			$\mathrm{P}(B\mid A)={0\text{,}7}$.
+			\itemch 	Xác suất của biến cố $B$ là $\mathrm{P}(B)=0\text{,}2\cdot 0\text{,}7+0\text{,}8\cdot 0\text{,}6=0\text{,}62$.
+			\itemch
+			Ta có  $\mathrm{P}(\overline{B})=1-\mathrm{P}(B)=0\text{,}38$.
+		\end{itemchoice}
+	}
+\end{vd}
+%%%=============VD_9=============%%%
+\begin{vd}%[2D5H2-2]
+	Hình dạng hạt của đậu Hà Lan có hai kiểu hình: hạt trơn và hạt nhăn, có hai gene ứng với hai kiểu hình này là gene trội B và gene lặn b.\\
+	Khi cho lai hai cây đậu Hà Lan, cây con lấy ngẫu nhiên một cách độc lập một gene từ cây bố và một gene từ cây mẹ để hình thành một cặp gene. Giả sử cây bố và cây mẹ được chọn ngẫu nhiên từ một quần thể các cây đậu Hà Lan, ở đó tỉ lệ cây mang kiểu gene bb, Bb tương ưng là $40 \%$ và $60 \%$.
+	\choiceTF
+	{Xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có kiểu gene bb là $ 0{,}5 $}
+	{\True Xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có kiểu gene Bb là $ 0{,}5 $}
+	{ Xác suất để cây con lấy gene b từ cây bố là $ 0{,}6 $}
+	{\True Xác suất để cây con có kiểu gene bb là $ 0{,}49 $ }
+	\loigiai{Gọi $A$ là biến cố: \lq \lq Cây bố có kiểu gene bb\rq \rq;\\
+		$M$ là biến cố: \lq \lq Cây con lấy gene b từ cây bố\rq \rq;\\
+		$N$ là biến cố: \lq \lq Cây con lấy gene b từ cây mẹ\rq \rq;\\
+		$E$ là biến cố: \lq \lq Cây con có kiểu gene bb\rq \rq.\\
+		Theo giả thiết, $M$ và $N$ độc lập nên $\mathrm{P}(E)=\mathrm{P}(M) \cdot \mathrm{P}(N)$.\\
+		Tính $\mathrm{P}(M)$: Ta áp dụng công thức xác suất toàn phần:\[\mathrm{P}(M)=\mathrm{P}(A) \cdot \mathrm{P}(M \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(M \mid \overline{A}). \qquad \left(*\right)\]\\
+		Ta có $\mathrm{P}(A)=0{,}4; \mathrm{P}(\overline{A})=0{,}6$.\\
+		\begin{itemchoice}
+			\itemch
+			$\mathrm{P}(M \mid A)$ là xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có kiểu gene bb.\\
+			Do đó $\mathrm{P}(M \mid A)=1$.
+			\itemch $\mathrm{P}(M \mid \overline{A})$ là xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có kiểu gene Bb.\\
+			Do đó $\mathrm{P}(M \mid \overline{A})=\dfrac{1}{2}$.
+			\itemch
+			Thay vào $\left(*\right)$ ta được: $\mathrm{P}(M)=0{,}4+0{,}3=0{,}7$.\\
+			\itemch 	Tương tự tính được $\mathrm{P}(N)=0{,}7$.\\
+			Vậy $\mathrm{P}(E)=\mathrm{P}(M) \cdot \mathrm{P}(N)=0{,}7 \cdot 0{,}7=0{,}49$.\\
+			Từ kết quả trên suy ra trong một quần thể các cây đậu Hà Lan, mà ở đó tỉ lệ cây bố và cây mẹ mang kiểu gene bb, Bb tương ứng là $40 \%$ và $60 \%$, thì tỉ lệ cây con có kiểu gene bb là khoảng $49 \%$.
+		\end{itemchoice}
+	}
+\end{vd}
+%%%=============VD_10=============%%%
+\begin{vd}
+	%	\immini{
+		Vào mỗi buổi sáng ở tuyến phố H, xác suất xảy ra
+		tắc đường khi trời mưa và không mưa lần lượt là $0{,}7$
+		và $0{,}2$. Xác suất có mưa vào một buổi sáng là $0{,}1$.
+		Tính xác suất để sáng đó tuyến phố H bị tắc đường.(Làm tròn đến hàng phần trăm)\par\shortans{$0{,}25$}
+		%}{	\includegraphics[scale=0.1]{Images/12-SGK-CTST-6-2-3.png}
+		\loigiai{Gọi $ A $ là biến cố \lq \lq Trời mưa vào một buổi sáng\rq \rq~và $ B $ là biến cố \lq \lq Tuyến phố H tắc đường\rq \rq .\\
+			Do xác suất xảy ra tắc đường khi trời mưa  là $ 0{,}7 $ nên $ \mathrm{P}(B|A)=0{,}7 $.\\
+			Do xác suất xảy ra tắc đường khi trời không mưa là $ 0{,}2 $ nên $ \mathrm{P}(B|\overline{A}) =0{,}2$.\\
+			Do xác suất có mưa vào một buổi sáng là $ 0{,}1 $ nên $ \mathrm{P}(A)=0{,}1 $ và $ \mathrm{P}(\overline{A})=0{,}9 $.\\
+			Áp dụng công thức xác suất toàn phần, ta có xác suất để sáng đó tuyến phố H bị tắc đường là
+			\[ \mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=0{,}1 \cdot 0{,}7+0{,}9 \cdot 0{,}2= 0{,}25.\]}
+	\end{vd}
+	%%%=============VD_11=============%%%
+	\begin{vd}
+		Trong một trường học, tỉ lệ học sinh nữ là $52\%$. Tỉ lệ học sinh nữ và tỉ lệ học sinh nam
+		tham gia câu lạc bộ nghệ thuật lần lượt là $18\%$ và $15\%$. Gặp ngẫu nhiên 1 học sinh của trường.
+		Tính xác suất học sinh đó có tham gia câu lạc bộ nghệ thuật. (Làm tròn đến hàng phần trăm)
+		\par\shortans{$0{,}17$}
+		\loigiai{
+			\begin{listEX}
+				\item Gọi $A$ là biến cố \lq \lq Học sinh đó là nữ\rq \rq  và $B$ là biến cố \lq \lq Học sinh đó tham gia câu lạc bộ nghệ thuật\rq \rq .\\
+				Do tỉ lệ học sinh nữ là $52\%$ nên
+				\begin{center}
+					$\mathrm{P}(A)=0{,}52$ và $\mathrm{P}(\overline{A})=1-0{,}52=0{,}48$.
+				\end{center}
+				Do tỉ lệ học sinh nữ và tỉ lệ học sinh nam tham gia câu lạc bộ nghệ thuật lần lượt là $18\%$ và $15\%$ nên
+				\begin{center}
+					$\mathrm{P}(B|A)=0{,}18$ và $\mathrm{P}(B|\overline{A})=0{,}15$.
+				\end{center}
+				Xác suất để học sinh đó có tham gia câu lạc bộ nghệ thuật là
+				\[\mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=0{,}52\cdot0{,}18+0{,}48\cdot0{,}15\approx0{,}1656.\]
+			\end{listEX}
+		}
+	\end{vd}
+	%%%=============VD_12=============%%%
+	\begin{vd}%[2D5H2-2]
+		Theo một số liệu thống kê, năm $2004$ ở Canada có $64\%$ nam giới là thừa cân và $53{,}4\%$ nữ giới là thừa cân. Nam giới và nữ giới ở Canada đều chiếm $50\%$ dân số cả nước (\emph{Nguồn: F.M Dekking et al., A modern introduction to probability and statistics - Understanding why and how, Springer, 2005}). Hỏi rằng, trong năm $2004$, xác suất để một người Canada được chọn ngẫu nhiên là thừa cân bằng bao nhiêu phần trăm? \par\shortans{$58{,}7$}
+		\loigiai{
+			Xét hai biến cố sau:
+			\begin{itemize}
+				\item[] $A$: \lq\lq Người được chọn ra là người thừa cân\rq\rq.
+				\item[] $B$: \lq\lq Người được chọn ra là nam giới\rq\rq\, (biến cố $\overline{B}$: \lq\lq Người được chọn ra là nữ giới\rq\rq).
+			\end{itemize}
+			Từ giả thiết ta có
+			\begin{align*}
+				&\mathrm{P}(B) = \mathrm{P}\left(\overline{B}\right)=50\%=0{,}5\\
+				&\mathrm{P}(A|B) = 65\%=0{,}64\\
+				&\mathrm{P}\left(A|\overline{B}\right) = 53{,}4\% = 0{,}534.
+			\end{align*}
+			Theo công thức xác suất toàn phần, ta có
+			\[\mathrm{P}(A) = \mathrm{P}(B)\cdot\mathrm{P}\left(A|B\right) + \mathrm{P}\left(\overline{B}\right)\cdot\mathrm{P}\left(A|\overline{B}\right) = 0{,}5 \cdot 0{,}64 + 0{,}5\cdot 0{,}534=0{,}592.\]
+			Vậy xác suất để một người Canada được ngẫu nhiên là người thừa cân bằng $0{,}587$. Nói cách khác, tỉ lệ người Canada thừa cân là $58{,}7\%$.
+		}
+	\end{vd}
+	\newpage
+	\begin{center}{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+		\textit{Thí sinh trình bày lời giải chi tiết.}\\
+		\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+	\end{center}
+	%%%=============BT_1=============%%%
+	\begin{bt}
+		Cho hai biến cố $A$, $B$ sao cho $\mathrm{P}(A) = 0{,}6$; $\mathrm{P}(B)=0{,}4$; $\mathrm{P}(B\mid\overline{A}) = 0{,}3$. Tính~$\mathrm{P}(B|A)$.
+		\loigiai{
+			Áp dụng công thức xác suất toàn phần ta có	\[\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})
+			\Leftrightarrow 0{,}4=0{,}6\cdot\mathrm{P}(B \mid A) +0{,}4 \cdot 0{,}3.\]
+			Suy ra $\mathrm{P}(B|A)=\dfrac{7}{15} . $}
+	\end{bt}
+	%%%=============BT_2=============%%%
+	\begin{bt}%[2D5H2-2]
+		Một loại linh kiện do hai nhà máy số I, số II cùng sản xuất. Tỉ lệ phế phẩm của các nhà máy I, II lần lượt là $4\%$; $3\%$. Trong một lô linh kiện để lẫn lộn $80$ sản phẩm của nhà máy số I và $120$ sản phẩm của nhà máy số II. Một khách hàng lấy ngẫu nhiên một linh liện từ lô hàng đó.
+		Tính xác suất để linh kiện được lấy ra là linh kiện tốt.
+		\loigiai{
+			
+			Xét các biến cố
+			\begin{itemize}
+				\item[] $A$: \lq\lq Linh kiện lấy ra là linh kiện tốt\rq\rq.
+				\item[] $B$: \lq\lq Linh kiện lấy ra là linh kiện từ nhà máy số I\rq\rq.
+				\item[] $\overline{B}$: \lq\lq Linh kiện lấy ra là linh kiện từ nhà máy số II\rq\rq.
+			\end{itemize}
+			Theo đề bài, ta có
+			\begin{listEX}[2]
+				\item[] $\mathrm{P}(A|B) =1 - 0{,}04 = 0{,}96$.
+				\item[] $\mathrm{P}\left(A|\overline{B}\right) = 1-0{,}03 = 0{,}97$.
+				\item[] $\mathrm{P}(B)=\dfrac{80}{200}=0{,}4$.
+				\item[] $\mathrm{P}\left(\overline{B}\right) = \dfrac{120}{200}=0{,}6$.
+			\end{listEX}
+			Khi đó áp dụng công thức xác suất toàn phần, ta có
+			\[\mathrm{P}(A) = \mathrm{P}(A|B)\cdot \mathrm{P}(B) + \mathrm{P}\left(A|\overline{B}\right)\cdot\mathrm{P}\left(\overline{B}\right)=0{,}96\cdot 0{,}4 + 0{,}97\cdot 0{,}6=0{,}966.\]
+			
+		}
+	\end{bt}
+	%%%=============BT_3=============%%%
+	\begin{bt}%[2D5H2-2]
+		Người ta khảo sát khả năng chơi nhạc cụ của một nhóm học sinh tại trường X. Nhóm này có $60\%$ học sinh là nam. Kết quả khảo sát cho thấy có $20\%$ học sinh nam và $15\%$ học sinh nữ biết chơi ít nhất một nhạc cụ. Chọn ngẫu nhiên một học sinh trong nhóm này. Tính xác suất để chọn được học sinh biết chơi ít nhất một nhạc cụ.
+		\loigiai{
+			Xét phép thử chọn ngẫu nhiên một học sinh trong nhóm.\\
+			Gọi $A$ là biến cố \lq \lq Chọn được một học sinh biết chơi ít nhất một nhạc cụ\rq \rq~ và $B$, $\overline{B}$ lần lượt là các biến cố \lq \lq Chọn được một học sinh nam\rq \rq~ và \lq \lq Chọn được một học sinh nữ\rq \rq~.\\
+			Theo đề bài:
+			\[\mathrm{P}(B) = 60\% = 0{,}6;\quad \mathrm{P}(\overline{B}) = 1 - 0{,}6 = 0{,}4;\]
+			\[\mathrm{P}(A|B) = 20\% = 0{,}2;\quad \mathrm{P}(A|\overline{B}) = 15\% = 0{,}15.\]
+			Áp dụng công thức xác suất toàn phần, ta có:
+			\[\mathrm{P}(A) = \mathrm{P}(B)\cdot \mathrm{P}(A|B) + \mathrm{P}(\overline{B})\cdot \mathrm{P}(A|\overline{B}) = 0{,}6\cdot 0{,}2 + 0{,}4\cdot 0{,}15 = 0{,}18.\]
+			Vậy xác suất để chọn được một học sinh biết chơi nhạc cụ là $0{,}18$.
+		}
+	\end{bt}
+	%%%=============BT_4=============%%%
+	\begin{bt}%[2D5V2-2]
+		Một doanh nghiệp có $45 \%$ nhân viên là nữ. Tỉ lệ nhân viên nữ và tỉ lệ nhân viên nam mua bảo hiểm nhân thọ lần lượt là $7 \%$ và $5 \%$. Gặp ngẫu nhiên một nhân viên của doanh nghiệp. Tính xác suất nhân viên đó có mua bảo hiểm nhân thọ.
+		
+		\loigiai{
+		}
+		\begin{itemize}
+			\item \textbf{Cách 1:} Giả sử doanh nghiệp có $100$ nhân viên, trong đó có $45$ nhân viên là nữ và $55$ nhân viên là nam. Tỉ lệ nhân viên nữ mua bảo hiểm nhân thọ là $7 \%$, tức là có $3{,}15$ nhân viên nữ mua bảo hiểm nhân thọ. Tỉ lệ nhân viên nam mua bảo hiểm nhân thọ là $5 \%$, tức là có $2{,}75$ nhân viên nam mua bảo hiểm nhân thọ. Tổng số nhân viên mua bảo hiểm nhân thọ là $3{,}15+2{,}75=5{,}9$.\\
+			Xác suất để ngẫu nhiên chọn được một nhân viên mua bảo hiểm nhân thọ trong doanh nghiệp là $\dfrac{5{,}9}{100}=0{,}059$.
+			\item \textbf{Cách 2:} Xét các biến cố
+			\begin{itemize}
+				\item $A$: \lq\lq Nhân viên có mua bảo hiểm nhân thọ\rq\rq.
+				\item $B$: \lq\lq Nhân viên là nữ \rq\rq.
+			\end{itemize}
+			Do doanh nghiệp có $45\%$ nhân viên là nữ cho nên \[\mathrm{P}(B)=0{,}45 ~\text{và}~ \mathrm{P}(\overline{B})=0{,}55.\]
+			Mặt khác tỉ lệ nhân viên nữ và tỉ lệ nhân viên nam mua bảo hiểm nhân thọ lần lượt là $7 \%$ và $5 \%$ cho nên ta có \[\mathrm{P}(A\mid B)=0{,}07~ \text{và}~ \mathrm{P}(A\mid \overline{B})=0{,}05.\]
+			Xác suất nhân viên có mua bảo hiểm nhân thọ là
+			\[ \mathrm{P}(A)=\mathrm{P}(B)\mathrm{P}(A\mid B)+\mathrm{P}(\overline{B})\mathrm{P}(A\mid \overline{B})=0{,}45\cdot 0{,}07
+			+ 0{,}55\cdot 0{,}05 = 0{,}059.\]
+		\end{itemize}
+	\end{bt}
+	%%%=============BT_5=============%%%
+	\begin{bt}%[2D5H2-2]%[2D5V2-2]%[2D5V2-3]
+		Có hai đội thi đấu môn Bắn súng. Đội I có 5 vận động viên, đội II có 7 vận động viên. Xác suất đạt huy chương vàng của mỗi vận động viên đội I và đội II tương ứng là 0{,}65 và 0{,}55. Chọn ngẫu nhiên một vận động viên.
+		Tính xác suất để vận động viên này đạt huy chương vàng;
+		\loigiai{
+			Xét biến cố $A$: \lq \lq Vận động viên này thuộc đội I\rq \rq~. Xét biến cố $B$: \lq \lq Vận động viên này đạt huy chương vàng\rq \rq~.
+			Ta có $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$.
+			\begin{itemize}
+				\item Tính $\mathrm{P}(A)$: Đây là xác suất để vận động viên đó thuộc đội I. Vậy $\mathrm{P}(A)=\dfrac{5}{12}$.
+				\item Tính $\mathrm{P}(\overline{A})$: $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=\dfrac{7}{12}$.
+				\item Tính $\mathrm{P}(B\mid A)$: Đây là xác suất để vận động viên thuộc đội I đạt huy chương vàng.\\ Vậy $\mathrm{P}(B\mid A)=0{,}65$.
+				\item Tính $\mathrm{P}(B\mid \overline{A})$: Đây là xác suất để vận động viên thuộc đội I đạt huy chương vàng. \\ Vậy $\mathrm{P}(B\mid \overline{A})=0{,}55$.
+			\end{itemize}
+			Vậy $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})=\dfrac{5}{12}\cdot 0{,}65+\dfrac{7}{12}\cdot 0{,}55=\dfrac{71}{120}\approx 0{,}59$. \\
+			Vậy xác suất để vận động viên này đạt huy chương vàng là khoảng $0{,}59$.
+		}
+	\end{bt}
+	%%%=============BT_6=============%%%
+	\begin{bt}%[2D5H2-2]
+		Chuồng I có 5 con gà mái, 2 con gà trống. Chuồng II có 3 con gà mái, 5 con gà trống. Bác Mai bắt một con gà trong số đó theo cách sau: Bác tung một con xúc xắc cân đối, đồng chất. Nếu số chấm chia hết cho 3 thì bác chọn chuồng I, nếu số chấm không chia hết cho 3 thì bác chọn chuồng II. Sau đó, từ chuồng đã chọn bác bắt ngẫu nhiên một con gà. Tính xác suất để bác Mai bắt được con gà mái.
+		\loigiai{
+			Gọi $A$ là biến cố: \lq\lq Bác Mai bắt được con gà mái\rq\rq.\\
+			Gọi $B$ là biến cố: \lq\lq tung con xúc xắc được số chấm chia hết cho $3$\rq\rq\, suy ra $\mathrm{P}(B)=\dfrac{2}{6}=\dfrac{1}{3}$.\\
+			Gọi $\overline{B}$ là biến cố: \lq\lq tung con xúc xắc được số chấm không chia hết cho $3$\rq\rq\, suy ra $\mathrm{P}(\overline{B})=\dfrac{4}{6}=\dfrac{2}{3}$.\\
+			Ta có  xác suất bắt được gà mái từ chuồng I là $\mathrm{P}\left(A\mid B\right)=\dfrac{5}{7}$.\\
+			Ta có  xác suất bắt được gà mái từ chuồng II là $\mathrm{P}\left(A\mid \overline{B}\right)=\dfrac{3}{8}$.\\
+			Áp dụng công thức xác suất toàn phần ta có
+			\[\mathrm{P}(A)=\mathrm{P}(B)\cdot \mathrm{P}(A\mid B)+\mathrm{P}(\overline{B})\cdot \mathrm{P}(A\mid \overline{B})=\dfrac{1}{3}\cdot \dfrac{5}{7}+\dfrac{2}{3}\cdot \dfrac{3}{8}=\dfrac{41}{84}.\]
+			Vậy xác suất để bác Mai bắt được con gà mái là $\dfrac{41}{84}$.
+		}
+	\end{bt}
+	%%%=============BT_7=============%%%
+	\begin{bt}%[2D5H2-2]%[2D5H2-2]
+		Tại nhà máy X sản xuất linh kiện điện tử tỉ lệ sản phẩm đạt tiêu chuẩn là $80 \%$. Trước khi xuất xưởng ra thị trường, các linh kiện điện tử đều phải qua khâu kiểm tra chất lượng để đóng dấu OTK. Vì sự kiểm tra không tuyệt đối hoàn hảo nên nếu một linh kiện điện tử đạt tiêu chuẩn thì nó có xác suất 0{,}99 được đóng dấu OTK; nếu một linh kiện điện tử không đạt tiêu chuẩn thì nó có xác suất 0{,}95 không được đóng dấu OTK. Chọn ngẫu nhiên một linh kiện điện tử của nhà máy X trên thị trường.
+		\begin{enumerate}[a)]
+			\item Tính xác suất để linh kiện điện tử đó được đóng dấu OTK.
+			\item Dùng sơ đồ hình cây, hãy mô tả cách tính xác suất để linh kiện điện tử được chọn không được đóng dấu OTK.
+		\end{enumerate}
+		\loigiai{Gọi $A$ là biến cố: \lq \lq Linh kiện điện tử đó đạt tiêu chuẩn\rq \rq~. Gọi $B$ là biến cố: \lq \lq Linh kiện điện tử đó được đóng dấu OTK\rq \rq~.
+			\begin{enumerate}[a)]
+				\item Ta có $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$.
+				\begin{itemize}
+					\item Tính $\mathrm{P}(A)$: Đây là xác suất để linh kiện đó đạt tiêu chuẩn. Vậy $\mathrm{P}(A)=0{,}8$.
+					\item Tính $\mathrm{P}(\overline{A})$: $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=0{,}2$.
+					\item Tính $\mathrm{P}(B\mid A)$: Đây là xác suất để linh kiện điện tử đó được đóng dấu OTK với điều kiện nó đạt tiêu chuẩn. Vậy $\mathrm{P}(B\mid A)=0{,}99$.
+					\item Tính $\mathrm{P}(B\mid \overline{A})$: Đây là xác suất để linh kiện điện tử đó được đóng dấu OTK với điều kiện nó không đạt tiêu chuẩn. Vậy $\mathrm{P}(B\mid \overline{A})=1-0{,}95=0{,}05$.
+				\end{itemize}
+				Vậy $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})=0{,}8\cdot 0{,}99+0{,}2\cdot 0{,}05=0{,}802$. \\
+				Vậy xác suất để  linh kiện điện tử đó được đóng dấu OTK là $0{,}802$.
+				\item Ta có sơ đồ hình cây
+				\begin{center}
+					\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+						\draw (0,0)--(-2,-2.5) node [midway, shift=(140:4mm)] {$0{,}8$} --(-3,-5) node [midway, shift=(160:4mm)] {$0{,}99$};
+						\draw (0,0)--(2,-2.5) node [midway, shift=(40:4mm)] {$0{,}2$} --(3,-5) node [midway, shift=(20:4mm)] {$0{,}95$};
+						\draw (-2,-2.5)--(-1,-5) node [midway, shift=(20:4mm)] {$0{,}01$};
+						\draw (2,-2.5)--(1,-5) node [midway, shift=(160:4mm)] {$0{,}05$};
+						\draw[draw=none,fill=yellow] (0,0) circle [radius=7pt] node[shift=(90:6mm)] {Gốc $O$};
+						\draw[draw=none,fill=cyan] (-2,-2.5) circle [radius=7pt] node[shift=(140:6mm)] {$A$};
+						\draw[draw=none,fill=green] (2,-2.5) circle [radius=7pt] node[shift=(40:6mm)] {$\overline{A}$};
+						\draw[draw=none,fill=magenta] (1,-5) circle [radius=7pt] node[shift=(-90:6mm)] {$B$};
+						\draw[draw=none,fill=magenta!40!black!30] (-1,-5) circle [radius=7pt] node[shift=(-90:6mm)] {$\overline{B}$};
+						\draw[draw=none,fill=magenta] (-3,-5) circle [radius=7pt] node[shift=(-90:6mm)] {$B$};
+						\draw[draw=none,fill=magenta!40!black!30] (3,-5) circle [radius=7pt] node[shift=(-90:6mm)] {$\overline{B}$};
+					\end{tikzpicture}
+				\end{center}
+				Có hai nhánh cây đi từ $O$ tới $\overline{B}$ là $OA\overline{B}$ và $O\overline{A}\cdot\overline{B}$. Vậy xác suất để linh kiện điện tử được chọn không được đóng dấu OTK là \[\mathrm{P}(\overline{B})=0{,}8\cdot 0{,}01+0{,}2\cdot 0{,}95=0{,}198.\]
+			\end{enumerate}
+		}
+	\end{bt}
+	%%%=============BT_8=============%%%
+	\begin{bt}%[2D5H2-2]
+		Trong một cuộc khảo sát tình trạng công việc trên $900$ người đã có bằng tốt nghiệp trung học phổ thông ở một địa phương cho cả nam lẫn nữ, người ta thu được số liệu thống kê trong bảng sau.
+		\begin{center}
+			\begin{tabular}{|l|c|c|}
+				\hline
+				\diagbox{Giới tính}{Tình trạng} & Có việc làm & Thất nghiệp\\\hline
+				Nam & $460$ & $40$\\\hline
+				Nữ & $140$ & $260$\\\hline
+			\end{tabular}
+		\end{center}
+		Chọn ngẫu nhiên một người trong nhóm này. Gọi $A$ là biến cố \lq \lq Người được chọn là nữ\rq \rq , $B$ là biến cố \lq \lq Người được chọn có việc làm\rq \rq .
+		\begin{enumerate}
+			\item Vẽ lại sơ đồ hình cây sau đây và hoàn thành kết quả ở các ô \fbox{?}.
+			\begin{center}
+				\begin{tikzpicture}[line join = round, line cap = round, >=stealth, font=\footnotesize, scale=1]
+					\begin{scope}[every node/.style={draw, rounded corners=5pt}]
+						\node (A) at (0,0){Chọn một người};
+						\def \gocA{30}
+						\def \kcA{4}
+						\node (B1) at ($(A)+(\gocA:\kcA)$){$A$};
+						\node (B2) at ($(A)+(-\gocA:\kcA)$){$\overline{A}$};
+						\def \gocB{15}
+						\def \kcB{4}
+						\node (B11) at ($(B1)+(\gocB:\kcB)$){$B$};
+						\node (B12) at ($(B1)+(-\gocB:\kcB)$){$\overline{B}$};
+						\node (B21) at ($(B2)+(\gocB:\kcB)$){$B$};
+						\node (B22) at ($(B2)+(-\gocB:\kcB)$){$\overline{B}$};
+					\end{scope}
+					\begin{scope}[every node/.style={midway,sloped},every path/.style={->}]
+						\draw (A)--(B1) node[above]{$\mathrm{P}(A)=$\fbox{?}};
+						\draw (A)--(B2) node[below]{$\mathrm{P}(\overline{A})=$\fbox{?}};
+						\draw (B1)--(B11) node[above]{$\mathrm{P}(B|A)=$\fbox{?}};
+						\draw (B1)--(B12) node[below]{$\mathrm{P}(\overline{B}|A)=$\fbox{?}};
+						\draw (B2)--(B21) node[above]{$\mathrm{P}(B|\overline{A})=$\fbox{?}};
+						\draw (B2)--(B22) node[below]{$\mathrm{P}(\overline{B}|\overline{A})=$\fbox{?}};
+					\end{scope}
+					\def \kcC{1.7}
+					\foreach \i/\j in {B11/AB,B12/{A\overline{B}},B21/{\overline{A}B},B22/{\overline{A}\,\overline{B}}}% Tạo nội dung lặp
+					{
+						\node at ($(\i)+(\kcC,0)$)[]{$\j$};
+						\node at ($(\i)+({2*\kcC},0)$)[]{\fbox{?}};
+					}
+					\node (B) at ($(B11)+(\kcC,0.7)$){\textbf{Kết quả}};
+					\node (C) at ($(B)+(\kcC,0)$){\textbf{Xác suất}};
+				\end{tikzpicture}
+				\\
+				$A \colon$ nữ; $\overline{A} \colon$ nam; $B \colon$ có việc; $\overline{B} \colon$ thất nghiệp.
+			\end{center}
+			\item Tính xác suất để chọn được một người có việc làm.
+		\end{enumerate}
+		\loigiai{
+			\begin{enumerate}
+				\item Theo đề bài xác suất để chọn được một người nữ là $\mathrm{P}(A)=\dfrac{4}{9}$, suy ra $\mathrm{P}(\overline{A})=\dfrac{5}{9}$.\\
+				Xác suất chọn được người có việc làm nếu người đó là nữ $\mathrm{P}(B|A)=\dfrac{140}{400}=\dfrac{7}{20}$. Suy ra $\mathrm{P}(\overline{B}|A)=\dfrac{13}{20}$.\\
+				Xác suất chọn được người có việc làm nếu người đó không là nữ $\mathrm{P}(B|\overline{A})=\dfrac{460}{500}=\dfrac{23}{25}$.\\
+				Suy ra $\mathrm{P}(\overline{B}|\overline{A})=\dfrac{2}{25}.$\\
+				\begin{center}
+					\begin{tikzpicture}[line join = round, line cap = round, >=stealth, font=\footnotesize, scale=1]
+						\begin{scope}[every node/.style={draw, rounded corners=5pt}]
+							\node (A) at (0,0){Chọn một người};
+							\def \gocA{30}
+							\def \kcA{4}
+							\node (B1) at ($(A)+(\gocA:\kcA)$){$A$};
+							\node (B2) at ($(A)+(-\gocA:\kcA)$){$\overline{A}$};
+							\def \gocB{15}
+							\def \kcB{4}
+							\node (B11) at ($(B1)+(\gocB:\kcB)$){$B$};
+							\node (B12) at ($(B1)+(-\gocB:\kcB)$){$\overline{B}$};
+							\node (B21) at ($(B2)+(\gocB:\kcB)$){$B$};
+							\node (B22) at ($(B2)+(-\gocB:\kcB)$){$\overline{B}$};
+						\end{scope}
+						\begin{scope}[every node/.style={midway,sloped},every path/.style={->}]
+							\draw (A)--(B1) node[above]{$\mathrm{P}(A)=$\fbox{$\dfrac{4}{9}$}};
+							\draw (A)--(B2) node[below]{$\mathrm{P}(\overline{A})=$\fbox{$\dfrac{5}{9}$}};
+							\draw (B1)--(B11) node[above]{$\mathrm{P}(B|A)=$\fbox{$\dfrac{7}{20}$}};
+							\draw (B1)--(B12) node[below]{$\mathrm{P}(\overline{B}|A)=$\fbox{$\dfrac{13}{20}$}};
+							\draw (B2)--(B21) node[above]{$\mathrm{P}(B|\overline{A})=$\fbox{$\dfrac{23}{25}$}};
+							\draw (B2)--(B22) node[below]{$\mathrm{P}(\overline{B}|\overline{A})=$\fbox{$\dfrac{2}{25}$}};
+						\end{scope}
+						\def \kcC{1.7}
+						\foreach \i/\j/\k in {B11/AB/{\dfrac{7}{45}},B12/{A\overline{B}}/{\dfrac{13}{45}},B21/{\overline{A}B}/{\dfrac{23}{45}},B22/{\overline{A}\,\overline{B}}/{\dfrac{2}{45}}}% Tạo nội dung lặp
+						{
+							\node at ($(\i)+(\kcC,0)$)[]{$\j$};
+							\node at ($(\i)+({2*\kcC},0)$)[]{$\k$};
+						}
+						\node (B) at ($(B11)+(\kcC,0.7)$){\textbf{Kết quả}};
+						\node (C) at ($(B)+(\kcC,0)$){\textbf{Xác suất}};
+					\end{tikzpicture}
+				\end{center}
+				\item Xác suất để chọn được một người có việc làm \[\mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=\dfrac{4}{9}\cdot \dfrac{7}{20}+\dfrac{5}{9}\cdot \dfrac{23}{25}=\dfrac{2}{3}.\]
+			\end{enumerate}
+		}
+	\end{bt}
+	%%%=============BT_9=============%%%
+	\begin{bt}%[2D5V2-2]%[2D5V2-4]
+		Hộp thứ nhất có $1$ viên bi xanh và $5$ viên bi đỏ. Hộp thứ hai có $3$ viên bi xanh và $5$ viên bi đỏ. Các viên bi có cùng kích thước và khối lượng. Lấy ra ngẫu nhiên đồng thời $2$ viên bi từ hộp thứ nhất chuyển sang hộp thứ hai. Sau đó lại lấy ra ngẫu nhiên $2$ viên bi từ hộp thứ hai.
+		Tính xác suất để hai viên bi lấy ra từ hộp thứ hai là bi đỏ.
+		\loigiai{
+			Xét các biến cố
+			\begin{itemize}
+				\item $A$: \lq\lq Hai viên bi lấy ra từ hộp thứ hai là bi đỏ\rq\rq.
+				\item $B_1$: \lq\lq Hai viên bi lấy ra từ hộp thứ nhất có cả màu xanh và màu đỏ\rq\rq.
+				\item $B_2$: \lq\lq Hai viên bi lấy ra từ hộp thứ nhất có màu đỏ\rq\rq.
+			\end{itemize}
+			Ta có
+			\[\mathrm{P}(B_1) = \dfrac{\mathrm{C}^1_{5}}{\mathrm{C}^2_{6}}=\dfrac{1}{3};\quad
+			\mathrm{P}(B_2) = \dfrac{\mathrm{C}^2_5}{\mathrm{C}^2_{6}}=\dfrac{2}{3};\quad
+			\mathrm{P}(A\mid B_1) = \dfrac{\mathrm{C}^2_6}{\mathrm{C}^2_{10}}=\dfrac{1}{3};\quad
+			\mathrm{P}(A\mid B_2) = \dfrac{\mathrm{C}^2_7}{\mathrm{C}^2_{10}}=\dfrac{7}{15}.
+			\]
+			Áp dụng công thức xác suất toàn phần, ta có
+			\allowdisplaybreaks
+			\begin{eqnarray*}
+				\mathrm{P}(A)
+				&=& \mathrm{P}(A|B_1)\cdot \mathrm{P}(B_1) + \mathrm{P}(A|B_2)\cdot\mathrm{P}(B_2)\\
+				&=& \dfrac{1}{3}\cdot \dfrac{1}{3} + \dfrac{7}{15}\cdot \dfrac{2}{3}\\
+				&=& \dfrac{19}{45}.
+			\end{eqnarray*}
+		}
+	\end{bt}
+	%Bài 2
+	
+	%%%=============BT_10=============%%%
+	\begin{bt}%[2D5H2-2]
+		Có hai chiếc hộp, hộp I có $5$ viên bi màu trắng và $5$ viên bi màu đen; hộp II có $6$ viên bi màu trắng và $4$ viên bi màu đen. Các viên bi có cùng kích thước và khối lượng. Lấy ngẫu nhiên đồng thời hai viên bi từ hộp I bỏ sang hộp II. Sau đó lấy ngẫu nhiên một viên bi từ hộp II.
+		Tính xác suất để viên bi được lấy ra là viên bi màu trắng.
+		
+		\loigiai{
+			Xét các biến cố
+			\begin{itemize}
+				\item[] $A$: \lq\lq Viên bi lấy ra là viên màu trắng\rq\rq.
+				\item[] $B_1$: \lq\lq 2 viên bi lấy ra từ hộp I có màu trắng\rq\rq.
+				\item[] $B_2$: \lq\lq 2 viên bi lấy ra từ hộp I có màu đen\rq\rq.
+				\item[] $B_3$: \lq\lq Cả 2 viên bi lấy ra từ hộp I có cả hai màu đen trắng\rq\rq.
+			\end{itemize}
+			Ta có
+			\[\mathrm{P}(B_1) = \dfrac{\mathrm{C}^2_{5}}{\mathrm{C}^2_{10}}=\dfrac{2}{9};\quad
+			\mathrm{P}(B_2) = \dfrac{\mathrm{C}^2_5}{\mathrm{C}^2_{10}}=\dfrac{2}{9};\quad
+			\mathrm{P}(B_3) = \dfrac{\mathrm{C}^1_5\cdot\mathrm{C}^1_5}{\mathrm{C}^2_{10}}=\dfrac{5}{9}.
+			\]
+			Áp dụng công thức xác suất toàn phần, ta có
+			\allowdisplaybreaks
+			\begin{eqnarray*}
+				\mathrm{P}(A)
+				&=& \mathrm{P}(A|B_1)\cdot \mathrm{P}(B_1) + \mathrm{P}(A|B_2)\cdot\mathrm{P}(B_2) + \mathrm{A|B_3}\cdot\mathrm{P}(B_3)\\
+				&=& \dfrac{\mathrm{C}^2_8}{\mathrm{C}^2_{12}}\cdot \dfrac{2}{9} + \dfrac{\mathrm{C}^2_{6}}{\mathrm{C}^2_{12}}\cdot \dfrac{2}{9} + \dfrac{\mathrm{C}^2_7}{\mathrm{C}^2_{12}}\cdot \dfrac{5}{9}\\
+				&=& \dfrac{14}{33}\cdot \dfrac{2}{9} + \dfrac{5}{22}\cdot \dfrac{2}{9} + \dfrac{7}{22}\cdot \dfrac{5}{9}\\
+				&=& \dfrac{191}{594}.
+			\end{eqnarray*}
+		}
+	\end{bt}
+	\newpage
+	\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+		\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+		\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+	\end{center}
+	\Opensolutionfile{ans}[ans/15341-TN]
+	\setcounter{ex}{0}
+	
+	%%%=============EX_1=============%%%
+	\begin{ex}%[2D5H2-2]
+		Cho $\mathrm{P}(A)=\dfrac{2}{5}$; $\mathrm{P}\left( B\mid A\right)=\dfrac{1}{3}$; $\mathrm{P}\left(B\mid \overline{A}\right)=\dfrac{1}{4}$. Giá trị của $\mathrm{P}(B)$ là
+		\choice
+		{$\dfrac{19}{60} $}
+		{\True $ \dfrac{17}{60}$}
+		{$ \dfrac{9}{20}$}
+		{$ \dfrac{7}{30}$}
+		\loigiai{Áp dụng công thức xác suất toàn phần ta có
+			
+			$\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)+\mathrm{P}\left( \overline{A}\right) \cdot \mathrm{P}\left( B\mid \overline{A}\right)=\dfrac{2}{5}\cdot \dfrac{1}{3}+\dfrac{3}{5}\cdot \dfrac{1}{4}=\dfrac{17}{60}$.
+		}
+	\end{ex}
+	%%%=============EX_2=============%%%
+	\begin{ex}%[2D5H2-2]
+		Cho hai biến cố $A$, $B$ với $\mathrm{P}(B)=0{,}6$; $\mathrm{P}(A|B) =0{,}7$ và $\mathrm{P}\left(A|\overline{B}\right)=0{,}4$. Khi đó, $\mathrm{P}(A)$ bằng
+		\choice
+		{$0{,}7$}
+		{$0{,}4$}
+		{\True $0{,}58$}
+		{$0{,}52$}
+		\loigiai{
+			Ta có $\mathrm{P}\left(\overline{B}\right)= 1- \mathrm{P}(B) = 1-0{,}6 = 0{,}4$.\\
+			Áp dụng công thức xác suất toàn phần, ta có
+			\[\mathrm{P}(A) = \mathrm{P}(A|B)\cdot \mathrm{P}(B) + \mathrm{P}\left(A|\overline{B}\right)\cdot \mathrm{P}\left(\overline{B}\right)= 0{,}7\cdot 0{,}6 + 0{,}4\cdot 0{,}4=0{,}58.\]
+		}
+	\end{ex}
+	%%%=============EX_3=============%%%
+	\begin{ex}%[2D5H2-2]
+		Cho $A$, $B$ là các biến cố thỏa mãn $P\left( {\overline {A}\cdot\overline {B} } \right)=0{,}35$, $\mathrm{P}(A)=0{,}25$, $\mathrm{P}\left( B\mid A\right)=0{,}8$.
+		Giá trị của $\mathrm{P}(B)$ bằng
+		\choice
+		{$\dfrac{1}{5}$}
+		{\True$\dfrac{3}{5}$}
+		{$\dfrac{7}{15}$}
+		{$\dfrac{2}{3}$}
+		\loigiai{Ta có $P\left( {\overline {A}\cdot\overline {B} } \right) = P\left( {\overline A } \right)P\left( {\overline B |\overline A } \right) \Rightarrow P\left( {\overline B |\overline A } \right) = \dfrac{{P\left( {\overline {A}\cdot\overline {B} } \right)}}{{P\left( {\overline A } \right)}} = \dfrac{{0{,}35}}{{0{,}75}} = \dfrac{7}{{15}}.$ \\
+			Suy ra $P\left( {B|\overline A } \right) = 1 - \dfrac{7}{{15}} = \dfrac{8}{{15}}$.\\
+			Theo công thức xác suất toàn phần, ta có
+			\[
+			\begin{array}{l}
+				P\left( B \right) = P\left( {B|A} \right)P\left( A \right) + P\left( {B|\overline A } \right)P\left( {\overline A } \right)=\dfrac{3}{5}.
+			\end{array}
+			.\]
+		}
+	\end{ex}
+	%Bt 6.18
+	
+	%%%=============EX_4=============%%%
+	\begin{ex}%[2D5Y2-3]
+		Tỉ lệ người dân đã tiêm vắc xin phòng bệnh A ở một địa phương là $65\%$. Trong số những
+		người đã tiêm phòng, tỉ lệ mắc bệnh A là $5\%$ còn trong số những người chưa tiêm, tỉ lệ
+		mắc bệnh A là $17\%$. Gặp ngẫu nhiên một người ở địa phương đó.
+		Xác suất người đó mắc bệnh A là
+		\choice
+		{$0{,}0325$}
+		{$0{,}018$}
+		{\True $0{,}092$}
+		{$0{,}0525$}
+		\loigiai{Gọi $H_1$ là biến cố \lq \lq Gặp được người đã tiêm vắc xin phòng bệnh $A$\rq \rq , $H_2$ là biến cố \lq \lq Gặp được người chưa tiêm vắc xin phòng bệnh $A$\rq \rq , $K$ là biến cố \lq \lq  người đó mắc bệnh A\rq \rq .
+			Theo công thức xác suất toàn phần, ta có:
+			\[\mathrm{P}(K)=\mathrm{P}(H_1).\mathrm{P}(K|H_1)+\mathrm{P}(H_2).\mathrm{P}(K|H_2)\]
+			\[ \Leftrightarrow \mathrm{P}(K)= 0{,}65.0{,}05+0{,}35.0{,}17=0{,}092. \]
+			
+		}
+	\end{ex}
+	%Bt 6.19
+	
+	%%%=============EX_5=============%%%
+	\begin{ex}%[2D5H2-2]
+		Kết quả khảo sát tại một xã cho thấy có $20 \%$ cư dân hút thuốc lá. Tỉ lệ cư dân thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp trong số những người hút thuốc lá và không hút thuốc lá lần lượt là $70\%$, $15\%$.
+		Tỉ lệ gặp một cư dân của xã thì xác suất người đó thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp là bao nhiêu phần trăm?
+		\choice
+		{\True $26\%$}
+		{$12\%$}
+		{$68\%$}
+		{$24\%$}
+		\loigiai{
+			Giả sử ta gặp một cư dân của xã, gọi $A$ là biến cố \lq\lq Người đó có hút thuốc lá\rq\rq\, và $B$ là biến cố \lq\lq Người đó thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp\rq\rq. Ta có sơ đồ hình cây sau.
+			\begin{center}
+				\begin{tikzpicture}[scale=.3,>=stealth,every node/.style={shape=rectangle,draw,rounded corners, color=blue, fill=blue!10}]
+					%-------------
+					\tikzstyle{block} = [rectangle, draw, fill=blue!10, rounded corners, text centered, text width = 10em, minimum height = 2em]
+					%-------------
+					\node (c1) {Gặp một cư dân};
+					\node (c2) [above right = 2cm of c1]{$A$};
+					\node (c3) [ below right= 2cm of c1]{$\overline{A}$};
+					\node (c4) [above right = 1cm of c2]{$B$} ;
+					\node (c5) [below right = 1cm of c2]{$\overline{B}$};
+					\node (c6) [ above right =1cm of c3]{$B$};
+					\node (c7) [ below right = 1cm of c3]{$\overline{B}$};
+					%--------------
+					\draw
+					(17.5,15) node[right] {\text{Kết quả}}
+					(20,11.3) node[right] {$AB$}
+					(20,2.5) node[right] {$A\overline{B}$}
+					(20,-2.5) node[right] {$\overline{A}B$}
+					(20,-11.5) node[right] {$\overline{A}\cdot\overline{B}$};
+					%--------------
+					\draw
+					(25,15) node[right] {\text{Xác suất}}
+					(25,11.3) node[right] {$0{,}14$}
+					(25,2.5) node[right] {$0{,}06$}
+					(25,-2.5) node[right] {$0{,}12$}
+					(25,-11.5) node[right] {$0{,}68$};
+					%------------
+					\draw[->] (c1.east) --node[above left]{$0{,}2$} (c2.west);
+					\draw[->] (c1.east) --node[below left]{$0{,}8$} (c3.west);
+					\draw[->] (c2.east) --node[above left]{$0{,}7$} (c4.west);
+					\draw[->] (c2.east) --node[below left]{$0{,}3$} (c5.west);
+					\draw[->] (c3.east) --node[above left]{$0{,}15$} (c6.west);
+					\draw[->] (c3.east) -- node[below left]{$0{,}85$} (c7.west);
+				\end{tikzpicture}
+			\end{center}
+			Ta có $\mathrm{P}(B)=\mathrm{P}(A) \cdot \mathrm{P}(B | A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}\left(B | \overline{A}\right)=0{,}14+0{,}12=0{,}26$.\\
+			Vậy nếu ta gặp một cư dân của xã thì xác suất người đó thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp là $26\%$.
+		}
+	\end{ex}
+	%%%=============EX_6=============%%%
+	\begin{ex}
+		Một nhà máy có hai phân xưởng I và II. Phân xưởng I sản xuất $40\%$ số sản phẩm
+		và phân xưởng II sản xuất $60\%$ số sản phẩm. Tỉ lệ sản phẩm bị lỗi của phần xưởng I 	là $2\%$ và của phân xưởng II là $1\%$. Kiểm tra ngẫu nhiên 1 sản phẩm của nhà máy và xác suất để sản phẩm đó bị lỗi là
+		\choice
+		{$0{,}02$}
+		{$0{,}6$}
+		{\True $0{,}014$}
+		{$0{,}01$}
+		\loigiai{
+			Gọi $A$ là biến cố “Sản phẩm bị lỗi” và $B$ là biến cố “Sản phẩm lấy ra do phân xưởng I
+			sản xuất”.\\
+			Do phân xưởng I sản xuất $40\%$ số sản phẩm và phân xưởng II sản xuất $60\%$ số sản phẩm nên
+			\[\mathrm{P}(B)=0{,}4 \text{ và } \mathrm{P}(\overline{B})=1-0{,}4=0{,}6.\]
+			Do tỉ lệ sản phẩm bị lỗi của phân xưởng I là $2\%$ và của phân xưởng II là $1\%$ nên
+			\[\mathrm{P}(A|B)=0{,}02 \text{ và } \mathrm{P}(A|\overline{B})=1-0{,}01.\]
+			Xác suất để sản phẩm lấy ra bị lỗi là
+			\[\mathrm{P}(A)=\mathrm{P}(B)\mathrm{P}(A|B)+\mathrm{P}(\overline{B})\mathrm{P}(A|\overline{B})=0{,}4\cdot0{,}02+0{,}6 \cdot 0{,}01=0{,}014.\]
+		}
+	\end{ex}
+	%%%=============EX_7=============%%%
+	\begin{ex}%[2D5H2-2]
+		Một bệnh viện có hai phòng khám là phòng A và phòng B với khả năng lựa chọn của bệnh nhân là như nhau. Tỉ lệ bệnh nhân nam có ở phòng A và phòng B lần lượt là $60\%$ và $40\%$. Một người bệnh được chọn ngẫu nhiêu từ hai phòng khám .Tính xác suất để người bệnh được chọn người này là nam là
+		\choice
+		{ $0{,}6$}
+		{\True $0{,}5$}
+		{$0{,}4$}
+		{$0{,}3$}
+		\loigiai{Một người bệnh được chọn ngẫu nhiên từ hai phòng khám.\\
+			Gọi $X$ là biến cố \lq \lq Người đó đến từ phòng khám A\rq \rq \, và $Y$, $\overline{Y}$ lần lượt là biến cố \lq \lq Người đó là nam\rq \rq \; và \lq \lq Người đó không là nam\rq \rq.\\
+			Ta có sơ đồ hình cây sau\\
+			\begin{tikzpicture}[>=stealth]
+				%Khung 1
+				\draw (-2,-1) rectangle (2.2,0);
+				\draw (0.1,-0.5) node{Bệnh nhân được chọn} ;
+				%Mui ten 1,2
+				\draw [->] (2.2,-0.5)--(3.8,1.6) node[pos=0.5,sloped,above]{$0{,}5$};
+				\draw [->] (2.2,-0.5)--(3.8,-2.6) node[pos=0.5,sloped,below]{$0{,}5$};
+				%Khung 2.1
+				\draw (3.8,1.1) rectangle (5.1,2.1);
+				\draw (8.9/2,1.6) node{$X$} ;
+				%Khung 2.2
+				\draw (3.8,-2.1) rectangle (5.1,-3.1);
+				\draw (8.9/2,-2.6) node{$\overline{X}$} ;
+				%Mui ten 3,4
+				\draw [->] (5.1,1.6)--(6.5,2.6) node[pos=0.5,sloped,above]{$0{,}6$};
+				\draw [->] (5.1,1.6)--(6.5,0.6) node[pos=0.5,sloped,below]{$0{,}4$};
+				%Mui ten 5,6
+				\draw [->] (5.1,-2.6)--(6.5,-1.6) node[pos=0.5,sloped,above]{$0{,}4$};
+				\draw [->] (5.1,-2.6)--(6.5,-3.6) node[pos=0.5,sloped,below]{$0{,}6$};
+				%Khung 3.1
+				\draw (6.5,2.2) rectangle (7.7,3.2);
+				\draw (7.1,5.4/2) node{$Y$} ;
+				%Khung 3.2
+				\draw (6.5,1.2) rectangle (7.7,0.2);
+				\draw (7.1,1.4/2) node{$\overline{Y}$} ;
+				%Khung 3.3
+				\draw (6.5,-1.1) rectangle (7.7,-2.1);
+				\draw (7.1,-3.2/2) node{$Y$} ;
+				%Khung 3.3
+				\draw (6.5,-2.9) rectangle (7.7,-3.9);
+				\draw (7.1,-3.4) node{$\overline{Y}$} ;
+				%Kết quả
+				\draw (9.5,3.7) node{\textbf{Kết quả}};
+				\draw (9.5,2.7) node{$XY$};
+				\draw (9.5,0.7) node{$X \overline{Y}$};
+				\draw (9.5,-1.6) node{$\overline{X}Y$};
+				\draw (9.5,-3.4) node{$\overline{X}\cdot\overline{Y}$};
+				%Xác suất
+				\draw (12.5,3.7) node{\textbf{Xác suất}};
+				\draw (12.5,2.7) node{$0{,}3$};
+				\draw (12.5,0.7) node{$0{,}2$};
+				\draw (12.5,-1.6) node{$0{,}2$};
+				\draw (12.5,-3.4) node{$0{,}3$};
+			\end{tikzpicture}
+			Theo công thức xác suất toàn phần, ta có
+			\[\mathrm{P}(Y)={\mathrm{P}(X)\mathrm{P}(Y|X)+\mathrm{P}(\overline{X})\mathrm{P}(Y|\overline{X})}={0{,}3+0{,}2}=0{,}5.\]
+			Vậy với một người bệnh được chọn ngẫu nhiêu từ hai phòng khám xác suất người này là nam là $0{,}5$.}
+	\end{ex}
+	%%%=============EX_8=============%%%
+	\begin{ex}
+		Hộp thứ nhất có $3$ viên bi xanh và $6$ viên bi đỏ. Hộp thứ hai có $3$ viên bi xanh và $7$ viên bi đỏ.
+		Các viên bi có cùng kích thước và khối lượng. Lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất
+		chuyển sang hộp thứ hai. Sau đó lại lấy ra ngẫu nhiên đồng thời $2$ viên bi từ hộp thứ hai.
+		Xác suất để hai viên bi lấy ra từ hộp thứ hai là bi xanh là
+		\choice
+		{\True $\dfrac{4}{55}$}
+		{$\dfrac{51}{55}$}
+		{ $\dfrac{3}{55}$}
+		{$\dfrac{6}{55}$}
+		\loigiai{
+			Gọi $A$ là biến cố \lq \lq Viên bi được chuyển từ hộp thứ nhất sang hộp thứ hai là viên bi xanh\rq \rq  và $B$ là biến cố \lq \lq Hai viên bi được lấy ngẫu nhiên đồng thời từ hộp thứ hai là bi xanh\rq \rq .\\
+			Do hộp thứ nhất có $3$ viên bi xanh và $6$ viên bi đỏ nên
+			\begin{center}
+				$\mathrm{P}(A)=\dfrac{3}{3+6}=\dfrac{1}{3}$ và $\mathrm{P}(\overline{A})=1-\dfrac{1}{3}=\dfrac{2}{3}.$
+			\end{center}
+			Nếu viên bi được chuyển từ hộp thứ nhất sang hộp thứ hai là viên bi xanh thì hộp thứ hai có $4$ viên bi xanh và $7$ viên bi đỏ, nên
+			\[\mathrm{P}(B|A)=\dfrac{\mathrm{C}^2_4}{\mathrm{C}^2_{11}}=\dfrac{6}{55}.\]
+			Nếu viên bi được chuyển từ hộp thứ nhất sang hộp thứ hai là viên bi đỏ thì hộp thứ hai sẽ có $3$ viên bi xanh và $8$ viên bi đỏ, nên
+			\[\mathrm{P}(B|\overline{A})=\dfrac{\mathrm{C}^2_3}{\mathrm{C}^2_{11}}=\dfrac{3}{55}.\]
+			Xác suất để hai viên bi được lấy từ hộp thứ hai là bi xanh là
+			\[\mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=\dfrac{1}{3}\cdot\dfrac{6}{55}+\dfrac{2}{3}\cdot\dfrac{3}{55}=\dfrac{4}{55}.\]
+		}
+	\end{ex}
+	%Bt 6.20
+	
+	%%%=============EX_9=============%%%
+	\begin{ex}%[2D5H2-2]
+		Ở một địa phương $X$, xác suất để một người lớn trên $40$ tuổi mắc bệnh ung thư là $0{,}05$. Xác suất bác sĩ chẩn đoán đúng một người mắc bệnh ung thư là $0{,}78$ và chẩn đoán sai (không bị ung thư nhưng được chẩn đoán mắc bệnh) là $0{,}06$. Xác suất để một người nhận được kết quả chẩn đoán không bị ung thư bằng
+		\choice
+		{$0{,}40625$}
+		{$0{,}096$}
+		{\True $0{,}904$}
+		{$0{,}59375$}
+		\loigiai{Một bệnh nhân trên 40 tuổi ở địa phương X đến bác sĩ để khám bệnh ung thư.\\
+			Gọi $A$ là biến cố \lq \lq Người đó mắc bệnh ung thư\rq \rq \, và $B$, $\overline{B}$ lần lượt là biến cố \lq \lq Bác sĩ chẩn đoán người đó bị ung thư\rq \rq \;và \lq \lq Bác sĩ chẩn đoán người đó không bị ung thư\rq \rq.\\
+			Ta xét sơ đồ hình cây như sau
+			\begin{center}
+				\begin{tikzpicture}[>=stealth]
+				%Khung 1
+				\draw (-3.5,-1) rectangle (2.2,0);
+				\draw (-1.3/2,-0.5) node{Bệnh nhân được chẩn đoán} ;
+				%Mui ten 1,2
+				\draw [->] (2.2,-0.5)--(3.8,1.6) node[pos=0.5,sloped,above]{$0{,}05$};
+				\draw [->] (2.2,-0.5)--(3.8,-2.6) node[pos=0.5,sloped,below]{$0{,}95$};
+				%Khung 2.1
+				\draw (3.8,1.1) rectangle (5.1,2.1);
+				\draw (8.9/2,1.6) node{$A$} ;
+				%Khung 2.2
+				\draw (3.8,-2.1) rectangle (5.1,-3.1);
+				\draw (8.9/2,-2.6) node{$\overline{A}$} ;
+				%Mui ten 3,4
+				\draw [->] (5.1,1.6)--(6.5,2.6) node[pos=0.5,sloped,above]{$0{,}78$};
+				\draw [->] (5.1,1.6)--(6.5,0.6) node[pos=0.5,sloped,below]{$0{,}22$};
+				%Mui ten 5,6
+				\draw [->] (5.1,-2.6)--(6.5,-1.6) node[pos=0.5,sloped,above]{$0{,}06$};
+				\draw [->] (5.1,-2.6)--(6.5,-3.6) node[pos=0.5,sloped,below]{$0{,}94$};
+				%Khung 3.1
+				\draw (6.5,2.2) rectangle (7.7,3.2);
+				\draw (7.1,5.4/2) node{$B$} ;
+				%Khung 3.2
+				\draw (6.5,1.2) rectangle (7.7,0.2);
+				\draw (7.1,1.4/2) node{$\overline{B}$} ;
+				%Khung 3.3
+				\draw (6.5,-1.1) rectangle (7.7,-2.1);
+				\draw (7.1,-3.2/2) node{$B$} ;
+				%Khung 3.3
+				\draw (6.5,-2.9) rectangle (7.7,-3.9);
+				\draw (7.1,-3.4) node{$\overline{B}$} ;
+				%Kết quả
+				\draw (9.5,3.7) node{\textbf{Kết quả}};
+				\draw (9.5,2.7) node{$AB$};
+				\draw (9.5,0.7) node{$A\overline{B}$};
+				\draw (9.5,-1.6) node{$\overline{A}B$};
+				\draw (9.5,-3.4) node{$\overline{A}\cdot\overline{B}$};
+				%Xác suất
+				\draw (12.5,3.7) node{\textbf{Xác suất}};
+				\draw (12.5,2.7) node{$0{,}039$};
+				\draw (12.5,0.7) node{$0{,}011$};
+				\draw (12.5,-1.6) node{$0{,}057$};
+				\draw (12.5,-3.4) node{$0{,}893$};
+			\end{tikzpicture}
+			\end{center}
+			Theo công thức Bayes, ta có \[\mathrm{P}(B)={\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})}={0{,}039+0{,}057}=0{,}096.\]
+			Suy ra $ \mathrm{P}(\overline{B})=1 - \mathrm{P}(B) =0{,}904$
+			
+			Xác suất để một người nhận được kết quả chẩn đoán không bị ung thư $0{,}904$.}
+	\end{ex}
+	%%%=============EX_10=============%%%
+	\begin{ex}%[2D5H2-2]
+		Trung tâm kiểm soát và phòng ngừa dịch bệnh Hoa Kỳ (Centers for Disease Control and Prevention, viết tắt là (CDC) thống kê vào thời điểm năm $2020 - 2021$ về số lượng sốc phản vệ sau khi tiêm vaccine ở một số nơi tại Hoa Kỳ và châu Âu như sau: Trong $360{,}19$ triệu liều vaccine $P$ được sử dụng có $581$ ca sốc phản vệ (có khả năng gây tử vong) và $4\,259$ ca phản ứng phụ (không sốc phản vệ, không gây tử vong); trong $67{,}72$ triệu liều vaccine $A$ được sử dụng có $195$ ca sốc phản vệ và $1\,118$ ca phản ứng phụ.\\
+		\textit{(Nguồn: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626274/)}
+		Xét ngẫu nhiên một người trong số được thống kê ở trên. Tính xác suất để người đó thuộc trường hợp sốc phản vệ (có khả năng gây tử vong).
+		\choice
+		{$1{,}9 \cdot 10^{-6}$}
+		{$2{,}8 \cdot 10^{-6}$}
+		{\True $1{,}81 \cdot 10^{-6}$}
+		{$2{,}81 \cdot 10^{-6}$}
+		
+		\loigiai{
+			Bài này thực chất không cần dùng đến công thức xác suất toàn phần và công thức Bayes, tuy nhiên trong chương nên mình chọn giải theo lý thuyết của chương\\
+			Xét ngẫu nhiên một người trong số được thống kê ở trên. Tính xác suất để người đó thuộc trường hợp sốc phản vệ (có khả năng gây tử vong).\\
+			Gọi $X$ là biến cố “Người được chọn tiêm vaccine $P$”, khi đó $\overline X $ là biến cố “Người được chọn tiêm vaccine $A$”.\\
+			$Y$ là biến cố “Người được chọn thuộc trường hợp sốc phản vệ”.\\
+			Khi đó, xác suất chọn được người tiêm vaccine $P$ là $\mathrm{P}(X)=\dfrac{360{,}19 \cdot 10^6}{360{,}19 \cdot 10^6+67{,}72 \cdot 10^6}$.\\
+			Xác suất chọn được người tiêm vaccine $A$ là  $\mathrm{P}(\overline X)=\dfrac{67{,}72 \cdot 10^6}{360{,}19 \cdot 10^6+67{,}72 \cdot 10^6}$.\\
+			Xác suất chọn được người bị sốc phản vệ, nếu người đó tiêm vaccine $P$ là $\mathrm{P}(Y|X)=\dfrac{581}{360{,}19 \cdot 10^6}$.\\
+			Xác suất chọn được người bị sốc phản vệ, nếu người đó tiêm vaccine $A$ là $\mathrm{P}(Y|\overline X)=\dfrac{195}{67{,}72 \cdot 10^6}$.\\
+			Áp dụng công thức tính xác suất toàn phần, ta có:
+			\[\mathrm{P}(Y)=\mathrm{P}(X)\cdot \mathrm{P}(Y|X)+\mathrm{P}(\overline{X})\cdot \mathrm{P}(Y|\overline{X}) \approx 1{,}81 \cdot 10^{-6}\]
+		}
+	\end{ex}
+	\Closesolutionfile{ans}
+	
+	\newpage
+	\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+		\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+		\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+	\end{center}
+	\Opensolutionfile{ansbook}[Ansbook/15341-TF]
+	\setcounter{ex}{0}
+	
+	%%%=============EX_11=============%%%
+	\begin{ex}%[2D5H2-2]
+		Trong một kì sát hạch lái xe có $65 \%$ thí sinh nam. Biết rằng $80 \%$ thí sinh nam và $70\% $ thí sinh nữ đỗ kì sát hạch này.
+		\choiceTF
+		{\True Tỉ lệ chọn được một thí sinh nữ là $35 \%$}
+		{Tỉ lệ chọn được một thí sinh nam đỗ sát hạch là $70 \%$}
+		{Tỉ lệ chọn được một thí sinh nữ không đỗ sát hạch là $70 \%$}
+		{\True Tỉ lệ chọn được một thí sinh
+			đỗ kì sát hạch  là $ 76{,}5 \% $ }
+		\loigiai{
+			Xét các biến cố sau
+			\begin{itemize}
+				\item[] $D$: \lq\lq Thí sinh đỗ kì sát hạch\rq\rq
+				\item[] $M$: \lq\lq Thí sinh là nam giới\rq\rq\,
+				\item[] $N$: \lq\lq Thí sinh là nữ giới\rq\rq\,
+				\item[] $D|M$: \lq\lq Thí sinh nam đỗ kì sát hạch\rq\rq\,
+				\item[] $D|N$: \lq\lq Thí sinh nữ đỗ kì sát hạch\rq\rq\,.
+			\end{itemize}
+			\begin{itemchoice}
+				\itemch
+				Theo đề bài ta có $\mathrm{P}(M) =0{,}65$ suy ra  $\mathrm{P}(N) =0{,}35$ hay $35 \%$.
+				\itemch Ta có $\mathrm{P}(D|M) =0{,}8$ hay $80 \%$.
+				
+				\itemch Ta có $\mathrm{P}(D|N) =0{,}7$.\\ Suy ra $\mathrm{P}(\overline{D}|N) =0{,}3$ hay $30 \%$.
+				
+				\itemch
+				Áp dụng công thức xác suất toàn phần ta có	\[\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})
+				=\dfrac{6}{10}\cdot \dfrac{5}{9} +\dfrac{4}{10}\cdot \dfrac{6}{9}=\dfrac{3}{5}.\]
+			\end{itemchoice}
+			Theo công thức xác suất toàn phần, ta có
+			\begin{align*}
+				\mathrm{P}(D) &= \mathrm{P}(M) \cdot \mathrm{P}(D|M) + \mathrm{P}(N) \cdot \mathrm{P}(D|N).
+			\end{align*}
+			Thay vào giá trị đã cho
+			\begin{align*}
+				\mathrm{P}(D) &= 0{,}65 \cdot 0{,}8 + 0{,}35 \cdot 0{,}7 \\
+				&= 0{,}765.
+			\end{align*}
+			Vậy, tỉ lệ một thí sinh đỗ kì sát hạch là  $ 76{,}5 \% $
+			
+		}
+	\end{ex}
+	%%%=============EX_12=============%%%
+	\begin{ex}%[2D5H2-2]
+		An có một túi gồm một số chiếc kẹo cùng loại, chỉ khác màu, trong đó có $6$ chiếc kẹo sô-cô-la đen, còn lại là $4$ chiếc kẹo sô-cô-la trắng. An lấy ngẫu nhiên $1$ chiếc kẹo trong túi để cho Bình, rồi lại lấy ngẫu nhiên tiếp 1 chiếc kẹo nữa trong túi và cũng đưa cho Bình.
+		\choiceTF
+		{\True Xác suất để Bình nhận được chiếc kẹo sô-cô-la đen lần thứ nhất là $ \dfrac{3}{5} $}
+		{\True Xác xuất để Bình nhận được chiếc kẹo sô-cô-la đen lần thứ hai khi đã nhận được chiếc kẹo sô-cô-la đen ở lần thứ nhất là $ \dfrac{5}{9} $ }
+		{Xác suất để Bình nhận được $2$ chiếc kẹo sô-cô-la đen là $ \dfrac{1}{4}$}
+		{\True Xác suất để Bình nhận được  chiếc kẹo sô-cô-la đen  ở lần thứ hai là  $\dfrac{3}{5}$ }
+		\loigiai{
+			Gọi $A$ là biến cố: \lq\lq Bình nhận được chiếc kẹo ở lần thứ nhất  là đen\rq\rq\, và $B$ là là biến cố: \lq\lq Bình nhận được chiếc kẹo ở lần 2 là đen \rq\rq.\\
+			Khi đó $AB$ là biến cố: \lq\lq Bình cả hai lần đều nhận được kẹo sô-cô-la đen\rq\rq.\\
+			\begin{itemchoice}
+				\itemch
+				
+				Ta có $\mathrm{P}(A)=\dfrac{n(A)}{n(\Omega)}=\dfrac{3}{5}$.\\
+				\itemch 	Sau khi lấy 1 chiếc kẹo sô-cô-la đen thì xác suất để chọn 1 chiếc kẹo sô-cô-la đen trong hộp đựng $5$ chiếc kẹo sô-cô-la đen, còn lại là $4$ chiếc kẹo sô-cô-la trắng là $\mathrm{P}(B\mid A)=\dfrac{5}{9}$.\\
+				
+				\itemch
+				Ta có $\mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)=\dfrac{6}{10}\cdot \dfrac{5}{9}=\dfrac{1}{3}$.\\
+				Xác suất để Bình nhận được $2$ chiếc kẹo sô-cô-la đen là $\dfrac{1}{3}$.
+				
+				\itemch
+				
+				Áp dụng công thức xác suất toàn phần ta có	\[\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})
+				=\dfrac{6}{10}\cdot \dfrac{5}{9} +\dfrac{4}{10}\cdot \dfrac{6}{9}=\dfrac{3}{5}.\]
+			\end{itemchoice}
+		}
+	\end{ex}
+	%%%=============EX_13=============%%%
+	\begin{ex}%[2D5H2-2]
+		Ông An hằng ngày đi làm bằng xe máy hoặc xe buýt. Nếu hôm nay ông đi làm bằng xe buýt thì xác suất để hôm sau ông đi làm bằng xe máy là $0{,}4$. Nếu hôm nay ông đi làm bằng xe máy thì xác suất để hôm sau ông đi làm bằng xe buýt là $0{,}7$. Xét một tuần mà thứ Hai ông An đi làm bằng xe buýt. Tính   (Làm  tròn đến hàng phần trăm.)
+		\choiceTF
+		{\True Xác suất để thứ Ba trong tuần đó, ông An đi làm bằng xe máy là $0{,}4$}
+		{Xác suất để thứ Tư, ông An đi làm bằng xe máy nếu thứ Ba, ông An đi làm bằng xe máy là  $0{,}4$}
+		{\True Xác suất để thứ Tư, ông An đi làm bằng xe máy nếu thứ Ba, ông An đi làm bằng xe buýt là  $0{,}4$ }
+		{\True Xác suất để thứ Tư trong tuần đó, ông An đi làm bằng xe máy là $0{,}36$ }
+		\loigiai{Gọi $A$ là biến cố: \lq \lq Thứ Ba, ông An đi làm bằng xe máy\rq \rq~; $B$ là biến cố: \lq \lq Thứ Tư, ông An đi làm bằng xe máy\rq \rq.
+			\begin{itemchoice}
+				\itemch Tính $\mathrm{P}(A)$ : Vì thứ Hai, ông An đi làm bằng xe buýt nên xác suất để thứ Ba (hôm sau), ông đi làm bằng xe máy là $0{,}4$. Vậy $\mathrm{P}(A)=0{,}4$.
+				\itemch Tính $\mathrm{P}(\overline{A})$: Ta có $\mathrm{P}(\overline{A})=1-0{,}4=0{,}6$.
+				Tính $\mathrm{P}(B \mid A)$: Đây là xác suất để thứ Tư, ông An đi làm bằng xe máy nếu thứ Ba, ông An đi làm bằng xe máy.\\
+				Theo giả thiết, nếu hôm nay ông đi làm bằng xe máy thì xác suất để hôm sau ông đi làm bằng xe buýt là $0{,}7$ và đi làm bằng xe máy là $1-0{,}7=0{,}3$. Do đó, nếu thứ Ba, ông An đi làm bằng xe máy thì xác suất để thứ Tư, ông đi làm bằng xe máy là $0{,}3$.\\ Vậy $\mathrm{P}(B \mid A)=0{,}3$.
+				\itemch Tính $\mathrm{P}(B \mid \overline{A})$: Đây là xác suất để thứ Tư, ông An đi làm bằng xe máy nếu thứ Ba ông An đi làm bằng xe buýt.\\
+				Theo giả thiết, nếu hôm nay ông đi làm bằng xe buýt thi xác suất để hôm sau ông đi làm bằng xe máy là $0{,}4$. Do đó nếu thứ Ba, ông An đi làm bằng xe buýt thì xác suất để thứ Tư, ông đi làm bằng xe máy là $0{,}4$.\\ 	 Vậy $\mathrm{P}(B \mid \overline{A})=0{,}4$.
+				\itemch Ta cần tính $\mathrm{P}(B)$. Theo công thức xác suất toàn phần, ta có:
+				\[\mathrm{P}(B)=\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A}).\]
+				Vậy \[\mathrm{P}(B)=\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})=0{,}4 \cdot 0{,}3+0{,}6 \cdot 0{,}4=0{,}36.\]
+			\end{itemchoice}
+			\textbf{Sử dụng sơ đồ cây}
+			Một phương pháp mô tả trực quan công thức xác suất toàn phần là dùng sơ đồ hình cây.\\
+			Kí hiệu $A$ là biến cố: \lq \lq Thứ Ba, ông An đi làm bằng xe máy\rq \rq~; $B$ là biến cố: \lq \lq Thứ Tư, ông An đi làm bằng xe máy\rq \rq~.\\
+			Ta vẽ sơ đồ hình cây như sau:
+			\begin{center}
+				\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+					\draw (0,0)--(-2,-2.5) node [midway, shift=(140:4mm)] {$0{,}4$} --(-3,-5) node [midway, shift=(160:4mm)] {$0{,}3$};
+					\draw (0,0)--(2,-2.5) node [midway, shift=(40:4mm)] {$0{,}6$} --(3,-5) node [midway, shift=(20:4mm)] {$0{,}6$};
+					\draw (-2,-2.5)--(-1,-5) node [midway, shift=(20:4mm)] {$0{,}7$};
+					\draw (2,-2.5)--(1,-5) node [midway, shift=(160:4mm)] {$0{,}4$};
+					\draw[draw=none,fill=yellow] (0,0) circle [radius=7pt] node[shift=(90:6mm)] {Gốc $O$};
+					\draw[draw=none,fill=cyan] (-2,-2.5) circle [radius=7pt] node[shift=(140:6mm)] {$A$};
+					\draw[draw=none,fill=green] (2,-2.5) circle [radius=7pt] node[shift=(40:6mm)] {$\overline{A}$};
+					\draw[draw=none,fill=magenta] (1,-5) circle [radius=7pt] node[shift=(-90:6mm)] {$B$};
+					\draw[draw=none,fill=magenta!40!black!30] (-1,-5) circle [radius=7pt] node[shift=(-90:6mm)] {$\overline{B}$};
+					\draw[draw=none,fill=magenta] (-3,-5) circle [radius=7pt] node[shift=(-90:6mm)] {$B$};
+					\draw[draw=none,fill=magenta!40!black!30] (3,-5) circle [radius=7pt] node[shift=(-90:6mm)] {$\overline{B}$};
+				\end{tikzpicture}
+			\end{center}
+			Trên nhánh cây $O A$ và $O \overline{A}$ tương ứng ghi $\mathrm{P}(A)$ và $\mathrm{P}(\overline{A})$;\\
+			Trên nhánh cây $A B$ và $A \overline{B}$ tương ứng ghi $\mathrm{P}(B \mid A)$ và $\mathrm{P}(\overline{B} \mid A)$;\\
+			Trên nhánh cây $\overline{A} B$ và $\overline{A B}$ tương ứng ghi $\mathrm{P}(B \mid \overline{A})$ và $\mathrm{P}(\overline{B} \mid \overline{A})$.\\
+			Có hai nhánh cây đi tới $B$ là $O A B$ và $O \overline{A} B$. Vậy :$\mathrm{P}(B)=0{,}4 \cdot 0{,}3+0{,}6 \cdot 0{,}4=0{,}36.$
+		}
+	\end{ex}
+	%%%=============EX_14=============%%%
+	\begin{ex}%[2D5H2-2]
+		Bạn Nam tham gia một gian hàng trò chơi dân gian trong hội xuân của trường. Trò chơi có hai lượt chơi. Xác suất để Nam thắng ở lượt chơi thứ nhất là $0{,}6$. Nếu Nam thắng ở lượt chơi thứ nhất thì xác suất Nam thắng ở lượt chơi thứ hai là $0{,}8 $. Ngược lại, nếu Nam thua ở lượt chơi thứ nhất thì xác suất Nam thắng ở lượt chơi thứ hai là $0{,}3$ .
+		\choiceTF
+		{\True Xác suất anh Nam thua ở lượt chơi thứ nhất là $0{,}4$}
+		{Nếu Nam thắng ở lượt chơi thứ nhất thì xác suất anh Nam thua ở lượt chơi thứ hai là $0{,}4$ }
+		{\True Nếu Nam thua ở lượt chơi thứ nhất thì xác suất anh Nam thua ở lượt chơi thứ hai là $0{,}7$ }
+		{ Xác suất anh Nam thắng ở lượt chơi thứ hai là $0{,}4$ }
+		
+		\loigiai{
+			Gói
+			\begin{itemize}
+				\item $A$ là biến cố \lq \lq Nam thắng ở lượt chơi thứ  nhất\rq \rq.
+				\item $B$ là biến cố \lq \lq Nam thắng ở lượt chơi thứ hai\rq \rq.
+			\end{itemize}
+			Sơ đồ hình cây
+			\begin{center}
+				\begin{tikzpicture}[scale=.3,>=stealth,every node/.style={color=blue}]
+					%-------------
+					\tikzstyle{block} = [rectangle, draw, fill=blue!20, rounded corners, text centered, text width = 10em, minimum height = 2em]
+					%-------------
+					\node (c1) [block] {Trò chơi};
+					\node (c2) [block, above right = 3cm of c1]{Nam thắng lượt chơi thứ nhất};
+					\node (c3) [block, below right= 3cm of c1]{Nam thua lượt chơi thứ nhất };
+					\node (c4) [block,above right = 1.5cm of c2]{Nam thắng lượt chơi thứ hai};
+					\node (c5) [block,below right = 1.5cm of c2]{Nam thua lượt chơi thứ hai};
+					\node (c6) [block, above right =1.5cm of c3]{Nam thắng lượt chơi thứ hai};
+					\node (c7) [block, below right = 1.5cm of c3]{Nam thua lượt chơi thứ hai};
+					%--------------
+					\draw[->] (c1.east) -- (c2.west);
+					\draw[->] (c1.east) -- (c3.west);
+					\draw[->] (c2.east) -- (c4.west);
+					\draw[->] (c2.east) -- (c5.west);
+					\draw[->] (c3.east) -- (c6.west);
+					\draw[->] (c3.east) -- (c7.west);
+					\draw ($(c1.east)!.5!(c2.west)$) node [below right=-.1]{\color{red}$\mathrm{P}(A) =0.6$};
+					\draw ($(c1.east)!.5!(c3.west)$) node [above right=-.1]{\color{red}$\mathrm{P}(\overline{A}) =0.4$};
+					\draw ($(c2.east)!.5!(c4.west)$) node [below right=-.1]{\color{red}$\mathrm{P}(B|A) =0.8$};
+					\draw ($(c2.east)!.5!(c5.west)$) node [above right=-.1]{\color{red}$\mathrm{P}(\overline{B}|A) =0.2$};
+					\draw ($(c3.east)!.5!(c6.west)$) node [below right=-.1]{\color{red}$\mathrm{P}(B|\overline{A}) =0.3$};
+					\draw ($(c3.east)!.5!(c7.west)$) node [above right=-.1]{\color{red}$\mathrm{P}(\overline{B}|\overline{A}) =0.7$};
+				\end{tikzpicture}
+			\end{center}
+			\begin{itemchoice}
+				\itemch Xác suất Nam thắng ở lượt chơi thứ nhất $0{,}6$.\\
+				Suy ra xác suất Nam thua ở lượt chơi thứ nhất $0{,}4$.
+				\itemch  Xác suất Nam thắng ở lượt chơi thứ hai khi đã thắng ở lượt chơi thứ nhất $0{,}8$.\\
+				Suy ra  xác suất Nam thua ở lượt chơi thứ hai khi đã thắng ở lượt chơi thứ nhất $0{,}2$.
+				\itemch  Xác suất Nam thua ở lượt chơi thứ hai khi đã thua ở lượt chơi thứ nhất $0.7$.\\
+				Suy ra
+				\itemch
+				Áp dụng công thức xác suất toàn phần ta có	\[\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})
+				=0{,}6\cdot 0{,}8 +0{,}4 \cdot 0{,}3=0{,}6.\]
+			\end{itemchoice}
+		}
+	\end{ex}
+	%%%=============EX_15=============%%%
+	\begin{ex}%[2D5H2-2]
+		Có hai hộp đựng các viên bi cùng kích thước và khối lượng. Hộp thứ nhất chứa $5$ viên bi đỏ và $5$ viên bi xanh, hộp thứ hai chứa $6$ viên bi đỏ và $4$ viên bi xanh. Lấy ngẫu nhiên một viên bi từ hộp thứ nhất chuyển sang hộp thứ hai, sau đó lấy ra ngẫu nhiên một viên bi từ hộp thứ hai.
+		\choiceTF
+		{\True Xác suất để viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi đỏ là $ \dfrac{1}{2} $}
+		{Nếu viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi đỏ thì xác suất để viên bi được lấy ra từ hộp thứ hai là viên bi đỏ là $ \dfrac{6}{11} $ }
+		{Nếu viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi xanh thì xác suất để viên bi được lấy ra từ hộp thứ hai là viên bi đỏ là $ \dfrac{7}{11} $}
+		{\True Xác suất để viên bi được lấy ra từ hộp thứ hai là viên bi đỏ là $ \dfrac{13}{22} $}
+		\loigiai{
+			Xét phép thử lấy ngẫu nhiên một viên bi từ hộp thứ nhất chuyển sang hộp thứ hai, sau đó lấy ra ngẫu nhiên một viên bi từ hộp thứ hai.
+			\begin{itemize}
+				\item[Cách 1] Gọi:
+				\begin{itemize}
+					\item $A$ là biến cố \lq \lq Viên bi được lấy ra từ hộp thứ hai là bi đỏ\rq \rq~;
+					\item $B$ là biến cố \lq \lq Viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi đỏ\rq \rq~;
+					\item$\overline{B}$ là biến cố \lq \lq Viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi xanh\rq \rq~.
+				\end{itemize}
+				\begin{itemchoice}
+					\itemch Ta có:
+					\[\mathrm{P}(B)=\dfrac{5}{10}=\dfrac{1}{2};\quad \mathrm{P}(\overline{B})=\dfrac{5}{10}=\dfrac{1}{2}.\]
+					\itemch Nếu viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi đỏ thì sau khi chuyển, hộp thứ hai có $7$ bi đỏ và $4$ bi xanh. Do đó $\mathrm{P}(A|B)=\dfrac{7}{11}$.
+					\itemch 	Nếu viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi xanh thì sau khi chuyển, hộp thứ hai có $6$ bi đỏ và $5$ bi xanh. Do đó $\mathrm{P}(A|\overline{B})=\dfrac{6}{11}$.
+					\itemch
+					Áp dụng công thức xác suất toàn phần, ta có:
+					\[\mathrm{P}(A) = \mathrm{P}(B)\cdot \mathrm{P}(A|B) + \mathrm{P}(\overline{B})\cdot \mathrm{P}(A|\overline{B}) =\dfrac{1}{2}\cdot \dfrac{7}{11}+\dfrac{1}{2}\cdot \dfrac{6}{11}=\dfrac{13}{22}.\]
+					Vậy xác suất để viên bi được lấy ra từ hộp thứ hai là bi đỏ bằng $\dfrac{13}{22}$.
+				\end{itemchoice}
+				\item[Cách 2] Gọi:
+				\begin{itemize}
+					\item $A$ là biến cố \lq \lq Viên bi được lấy ra từ hộp thứ hai là bi đỏ\rq \rq~;
+					\item $C$ là biến cố \lq \lq Viên bi được lấy ra từ hộp thứ hai là bi của hộp thứ nhất\rq \rq~;
+					\item $\overline{C}$ là biến cố \lq \lq Viên bi được lấy ra từ hộp thứ hai là bi của hộp thứ hai\rq \rq~.
+				\end{itemize}
+				Sau khi chuyển một viên bi từ hộp thứ nhất sang hộp thứ hai thì hộp thứ hai có $11$ viên bi. Ta có:
+				\[\mathrm{P}(C)=\dfrac{1}{11};\quad \mathrm{P}(\overline{C})=\dfrac{10}{11}.\]
+				Xác suất để viên bi được lấy ra từ hộp thứ hai là bi đỏ của hộp thứ nhất:
+				\[\mathrm{P}(A|C)=\dfrac{5}{10}=\dfrac{1}{2}.\]
+				Xác suất để viên bi được lấy ra từ hộp thứ hai là bi đỏ của hộp thứ hai:
+				\[\mathrm{P}(A|\overline{C})=\dfrac{6}{10}=\dfrac{3}{5}.\]
+				Áp dụng công thức xác suất toàn phần, ta có:
+				\[\mathrm{P}(A) = \mathrm{P}(C)\cdot \mathrm{P}(A|C) + \mathrm{P}(\overline{C})\cdot \mathrm{P}(A|\overline{C}) =\dfrac{1}{11}\cdot \dfrac{1}{2}+\dfrac{10}{11}\cdot \dfrac{3}{5}=\dfrac{13}{22}.\]
+				Vậy xác suất để viên bi được lấy ra từ hộp thứ hai là bi đỏ bằng $\dfrac{13}{22}$.
+			\end{itemize}
+		}
+	\end{ex}
+	\Closesolutionfile{ans}
+	\newpage
+	\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+		\textit{Thí sinh trả lời ngắn.}\\
+		\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+	\end{center}
+	\Opensolutionfile{ans}[ans/15341-SA]
+	\setcounter{ex}{0}
+	
+	%%%=============EX_16=============%%%
+	\begin{ex}
+		%		\immini{
+			Khi phát hiện một vật thể bay, xác suất một hệ thống radar phát
+			cảnh báo là $0{,}9$ nếu vật thể bay đó là mục tiêu thật và là $0{,}05$
+			nếu đó là mục tiêu giả. Có $99\%$ các vật thể bay là mục tiêu giả.
+			Tính xác suất để radar phát hiện  cảnh báo khi phát hiện một  vật thể bay. (Làm  tròn đến hàng phần trăm.)
+			%	}{\includegraphics[scale=0.7]{Images/12-SGK-CTST-6-2-4.png}}
+		\par\shortans{$0{,}96$}
+		\loigiai{Gọi $ A $ là biến cố \lq \lq Hệ thống radar phát cảnh báo\rq \rq  và $ B $ là biến cố \lq \lq Vật thể bay là mục tiêu thật\rq \rq .\\
+			Do xác suất một hệ thống radar cảnh báo nếu vật thể bay là mục tiêu thật là $ 0{,}9 $ nên $ \mathrm{P}(A|B)=0{,}9 $. \\
+			Do xác suất một hệ thống radar cảnh báo nếu vật thể bay là mục tiêu giả là $ 0{,}05 $ nên $ \mathrm{P}(A|\overline{B})=0{,}05 $. \\
+			Do có $ 99\% $ các vật thể bay là mục tiêu giả nên $ \mathrm{P}(\overline{B})=0,99 $ và $ \mathrm{P}(B)= 0{,}01$.\\
+			Áp dụng công thức xác suất toàn phần, ta có xác suất để hệ thống radar phát cảnh báo là
+			\[ \mathrm{P}(A)=\mathrm{P}(B)\mathrm{P}(A|B)+\mathrm{P}(\overline{B})\mathrm{P}(A|\overline{B})=0{,}01 \cdot 0{,}9+0{,}99 \cdot 0{,}05= 0{,}9595\]
+		}
+	\end{ex}
+	%%%=============EX_17=============%%%
+	\begin{ex}%[2D5H2-2]
+		Theo thống kê, tỉ lệ khách hàng thân thiết của một siêu thị là $35\%$. Trong nhóm khách hàng thân thiết này, có $74\%$ khách hàng mua rau sạch. Trong nhóm khách hàng còn lại, tỉ lệ mua rau sạch là $28\%$. Tính tỉ lệ khách hàng mua rau sạch của siêu thị đó là bao nhiêu phần trăm. (Làm  tròn đến hàng phần mười)
+		\par\shortans{$44{,}1$}
+		\loigiai{
+			Gọi $A$ là biến cố \lq \lq Khách hàng được chọn là khách hàng thân thiết của siêu thị\rq \rq .\\
+			Gọi $B$ là biến cố \lq \lq Khách hàng được chọn là khách hàng mua rau sạch\rq \rq .\\
+			Ta có $\mathrm{P}(A)=0{,}35$ và $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=1-0{,}35=0{,}65$.\\
+			Vì trong nhóm khách hàng thân thiết này, có $74\%$ khách hàng mua rau sạch nên $\mathrm{P}(B|A)=0{,}74$.\\
+			Vì trong nhóm khách hàng còn lại, tỉ lệ mua rau sạch là $28\%$ nên $\mathrm{P}(B|\overline{A})=0{,}28$.\\
+			Xác suất khách hàng mua rau sạch \[\mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=0{,}35\cdot 0{,}74+0{,}65\cdot 0{,}28=0{,}441.\]
+			Vậy tỉ lệ khách hàng mua rau sạch của siêu thị đó là $44{,}1\%$
+			
+		}
+	\end{ex}
+	%%%=============EX_18=============%%%
+	\begin{ex}%[2D5H2-2]
+		Một loại vaccine được tiêm ở địa phương $X$. Người có bệnh nền thì với xác suất $0{,}35$ có phản ứng phụ sau tiêm, người không có bệnh nền thì chỉ có phản ứng phụ sau tiêm với xác suất $0{,}16$. Chọn ngẫu nhiên một người được tiêm vaccine . Tính xác suất người này có phản ứng phụ, biết rằng tỉ lệ người có bệnh nền ở địa phương $X$ là $18\%$. (Làm  tròn đến hàng phần trăm.) \par\shortans{$0{,}19$}
+		\loigiai{
+			Gọi $A$ là biến cố: \lq\lq Người được chọn có bệnh nền\rq\rq\, và $B$ là biến cố: \lq\lq Người này có phản ứng phụ sau tiêm\rq\rq.\\
+			Ta có $\mathrm{P}(A)=0{,}18$; $\mathrm{P}(\overline{A})=0{,}82$.\\
+			$\mathrm{P}(B\mid A)$ là xác suất để một người bệnh có phản ứng sau tiêm với điều kiện có bệnh nền, suy ra $\mathrm{P}(B\mid A)=0{,}35$.\\
+			$\mathrm{P}(B\mid \overline{A})$ là xác suất để một người bệnh có phản ứng sau tiêm với điều kiện không có bệnh nền, suy ra $\mathrm{P}(B\mid \overline{A})=0{,}16$.\\
+			Theo công thức Bayes, ta được
+			\[\mathrm{P}(B)={\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)+\mathrm{P}(\overline{A})\cdot \mathrm{P}(B\mid \overline{A})}={0{,}18\cdot 0{,}35+0{,}82\cdot 0{,}16}=\dfrac{971}{5000}.\]
+		}
+	\end{ex}
+	%%%=============EX_19=============%%%
+	\begin{ex}%[2D5H2-2]
+		Một nhà máy có hai phân xưởng cùng sản xuất một loại sản phẩm. Phân xưởng thứ nhất sản xuất $60 \%$ và phân xưởng thứ hai sản xuất $40 \%$ tổng số sản phẩm của cả nhà máy. Tỉ lệ phế phẩm của từng phân xưởng lần lượt là $16 \%$ và $20 \%$. Lấy ngẫu nhiên một sản phẩm trong kho hàng của nhà máy. Tính xác suất để lấy được phế phẩm.
+		(Làm  tròn đến hàng phần trăm.)
+		\par\shortans{$0{,}18$}
+		\loigiai{
+			Gọi $A$ là biến cố \lq\lq Chọn được sản phẩm từ phân xưởng thứ nhất\rq\rq, khi đó $\overline A $ là biến cố \lq\lq Chọn được sản phẩm từ phân xưởng thứ hai\rq\rq.\\
+			$B$ là biến cố “Chọn được sản phẩm là phế phẩm”.\\
+			Khi đó: $\mathrm{P}(A)=60 \% = 0{,}6$; $\mathrm{P}(\overline{A})=40 \% = 0{,}4$; $\mathrm{P}(B|A)=16 \%=0{,}16$; $\mathrm{P}(\overline B|A)=0{,}84$; $\mathrm{P}(B|\overline A)=20 \%=0{,}2$ .\\
+			Áp dụng công thức tính xác suất tính xác suất toàn phần, ta có:
+			\[\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B|A)+\mathrm{P}(\overline{A})\cdot \mathrm{P}(B|\overline{A})=0{,}6 \cdot 0{,}16+0{,}4 \cdot 0{,}2=0{,}176.\]
+			Vậy xác suất lấy được phế phẩm là $0{,}176$.
+		}
+	\end{ex}
+	%%%=============EX_20=============%%%
+	\begin{ex}%[2D5H2-2]%[2D5H2-2]
+		Có hai chuồng thỏ. Chuồng $I$ có $5$ con thỏ đen và $10$ con thỏ trắng. Chuồng $II$ có $7$ con thỏ đen và $3$ con thỏ trắng. Trước tiên, từ chuồng $II$ lấy ra ngẫu nhiên $1$ con thỏ rồi cho vào chuồng $I$. Sau đó, từ chuồng $I$ lấy ra ngẫu nhiên $1$ con thỏ. Tính xác suất để con thỏ được lấy ra là con thỏ trắng. ($L$àm  tròn đến hàng phần trăm.) 	\par\shortans{$0{,}64$}
+		\loigiai{Xét biến cố $A$: \lq \lq Con thỏ được lấy ra từ chuồng II để cho vào chuồng I là con thỏ trắng\rq \rq~. 	Xét biến cố $B$: \lq \lq Con thỏ được lấy ra từ chuồng I là con thỏ trắng\rq \rq~. \\
+			Ta có $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$.
+			\begin{itemize}
+				\item Tính $\mathrm{P}(A)$: Đây là xác suất để lấy ra ngẫu nhiên 1 con thỏ trắng từ chuồng II rồi cho vào chuồng I. Có $n\left(\Omega\right)=\mathrm{C}^1_{10}$, $n\left(A\right)=\mathrm{C}^1_3$. Vậy $\mathrm{P}(A)=\dfrac{3}{10}$.
+				\item Tính $\mathrm{P}(\overline{A})$: $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=\dfrac{7}{10}$.
+				\item Tính $\mathrm{P}(B\mid A)$: Đây là xác suất để lấy ra ngẫu nhiên 1 con thỏ trắng từ chuồng I với điều kiện đã chọn ra 1 con thỏ trắng từ chuồng II rồi cho vào chuồng I, tức là có 5 con thỏ đen và 11 con thỏ trắng ở trong chuồng I. Tương tự như trên ta có $\mathrm{P}(B\mid A)=\dfrac{11}{16}$.
+				\item Tính $\mathrm{P}(B\mid \overline{A})$: Đây là để lấy ra ngẫu nhiên 1 con thỏ trắng từ chuồng I với điều kiện đã chọn ra 1 con thỏ đen từ chuồng II rồi cho vào chuồng I, tức là có 6 con thỏ đen và 10 con thỏ trắng ở trong chuồng I. Tương tự như trên  ta có $\mathrm{P}(B\mid \overline{A})=\dfrac{10}{16}$.
+			\end{itemize}
+			Vậy $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})=\dfrac{3}{10}\cdot \dfrac{11}{16}+\dfrac{7}{10}\cdot \dfrac{10}{16}=\dfrac{103}{160}\approx0{,}64375$. \\
+			Vậy xác suất để con thỏ được lấy ra là con thỏ trắng là $0{,}64375$.
+		}
+	\end{ex}
+	%%%=============EX_21=============%%%
+	\begin{ex}%[2D5N2-3]
+		Ở một khu rừng nọ có $7$ chú lùn, trong đó có $4$ chú luôn nói thật, $3$ chú còn lại nói thật với
+		xác suất $0{,}5$. Bạn Tuyết gặp ngẫu nhiên một chú lùn. Gọi $A$ là biến cố ``Chú lùn đó luôn
+		nói thật'$'$ và $B$ là biến cố ``Chú lùn đó tự nhận mình luôn nói thật'$'$. Tính xác suất của  biến cố  $B$. ($L$àm  tròn đến hàng phần trăm.) \par\shortans{$0{,}79$}
+		\loigiai{
+			Ta có
+			$\mathrm{P}(A)=\dfrac{4}{7}$
+			
+			Theo công thức Bayes, ta có
+			
+			$\mathrm{P}(B)=\mathrm{P}(A).\mathrm{P}(B|A)+\mathrm{P}(C).\mathrm{P}(B|C)$
+			
+			$\Leftrightarrow \mathrm{P}(B)=\dfrac{4}{7}.1+\dfrac{3}{7}.0{,}5=\dfrac{11}{14}\approx 0{,}79 $
+		}
+	\end{ex}
+	\Closesolutionfile{ans}

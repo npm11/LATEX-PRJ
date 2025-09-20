@@ -1,0 +1,374 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{CHUYỂN ĐỘNG BIẾN ĐỔI - GIA TỐC}
+	{2.2.1.4}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\subsubsection{Chuyển động thẳng biến đổi}
+\begin{itemize}
+	\item Chuyển động có vận tốc thay đổi được gọi là chuyển động biến đổi.
+	\item Chuyển động thẳng có độ lớn vận tốc tăng hoặc giảm đều theo thời gian gọi là chuyển động thẳng biến đổi đều.
+\end{itemize}
+\begin{center}
+	\includegraphics[width=14cm]{image/tsa/2.2.1.4.01.png}
+\end{center}
+\subsubsection{Gia tốc của chuyển động thẳng biến đổi đều}
+\begin{itemize}
+	\item Gia tốc là đại lượng đặc trưng cho độ biến thiên của vận tốc theo thời gian (cho biết mức độ nhanh chậm của sự thay đổi vận tốc).
+	\item Gia tốc là đại lượng véc-tơ, có đơn vị m/s$^2$.
+	\[\overrightarrow{a}=\dfrac{\Delta \overrightarrow{v}}{\Delta t}=\dfrac{\overrightarrow{v}_2-\overrightarrow{v}_1}{\Delta t}.\]
+	\item Bất kì vật nào có vận tốc thay đổi (thay đổi độ lớn hoặc hướng chuyển động) đều có gia tốc.
+	\item Trong chuyển động thẳng, không đổi chiều:
+	\[a=\dfrac{\Delta v}{\Delta t}=\dfrac{v_2-v_1}{\Delta t}.\]
+	\item Chuyển động thẳng biến đổi đều được chia làm $2$ loại:
+	\begin{enumerate}
+		\item Chuyển động thẳng nhanh dần đều 
+		\begin{itemize}
+			\item Tốc độ tăng đều theo thời gian.
+			\item $\overrightarrow{a}$ và $\overrightarrow{v}$ cùng chiều, $a\cdot v>0$.
+		\end{itemize}
+		\item Chuyển động thẳng chậm dần đều 
+		\begin{itemize}
+			\item Tốc độ giảm đều theo thời gian.
+			\item $\overrightarrow{a}$ và $\overrightarrow{v}$ ngược chiều, $a\cdot v<0$.
+		\end{itemize}
+	\end{enumerate}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Trong chuyển động thẳng đều: $a=0$.
+		\item Trong chuyển động thẳng biến đổi đều: $a\neq0$ và bằng hằng số.
+	\end{itemize}
+\end{luuy}
+
+
+\subsubsection{Công thức của chuyển động thẳng biến đổi đều}
+\begin{enumerate}
+	\item Công thức tính vận tốc
+	$$a=\dfrac{\Delta v}{\Delta t}=\dfrac{v-v_0}{t-t_0}\Rightarrow v=v_0+a(t-t_0)$$
+	\begin{itemize}
+		\item Nếu ở thời điểm ban đầu $t_0=0$ thì $v=v_0+at$.
+		\item Nếu ở thời điểm ban đầu $t_0=0$ vật mới bắt đầu chuyển động 
+		$v_0=0$ và $v=at$.
+	\end{itemize}
+	\item Công thức tính độ dịch chuyển
+	\begin{itemize}
+		\item Độ dịch chuyển $=$ vận tốc trung bình x thời gian: $d=v_0\cdot t+\dfrac{1}{2}\cdot a\cdot t^2$.
+		\item Trong chuyển động thẳng, không đổi chiều $S=d$ nên $S=v_0\cdot t+\dfrac{1}{2}\cdot a\cdot t^2$.
+		\item Nếu tại thời điểm ban đầu $t_0$, vật có vị trí $x_0$ so với gốc tọa độ thì ta có: $d=x-x_0=v_0\cdot t+\dfrac{1}{2}\cdot a\cdot t^2$.\\
+		$x=x_0+v_0\cdot t+\dfrac{1}{2}\cdot a\cdot t^2$ $(*)$.
+		$(*)$ gọi là phương trình tọa độ hay phương trình chuyển động của vật chuyển động thẳng biến đổi đều.
+	\end{itemize}
+	\item Công thức độc lập với thời gian
+	$$v^2-v_0^2=2aS$$
+\end{enumerate}
+\subsubsection{Đồ thị của chuyển động thẳng biến đổi đều}
+\begin{enumerate}
+	\item Đồ thị vận tốc - thời gian ($v$ - $t$) của chuyển động thẳng đều.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{5};\def\ymax{3};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,2) coordinate (1) 
+			(4,2) coordinate (2) 
+			;
+			%Lưới
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) node[below]{$t$};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) node[left]{$v$};
+			\fill[cyan,opacity=.3] (1) rectangle ++ (3,-2);
+			\draw[dashed,thin]
+			(0,2)-|(1,0)
+			(4,0)--++(0,2)
+			;
+			\path (2.5,1) node {$s$};
+			%Giới hạn đồ thị.
+			\clip ({\xmin-0.5},{\ymin-0.5}) rectangle ({\xmax+0.5},{\ymax+0.5});
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {1/t_1,4/t_2} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {2/v} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/-45/,2/-90/}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{-2.5};\def\xmax{5};\def\ymax{.5};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,-2) coordinate (1) 
+			(4,-2) coordinate (2) 
+			;
+			%Lưới
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) node[below]{$t$};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) node[left]{$v$};
+			\fill[cyan,opacity=.3] (1) rectangle ++ (3,2);
+			\draw[dashed,thin]
+			(0,-2)-|(1,0)
+			(4,0)--++(0,-2)
+			;
+			\path (2.5,-1) node {$s$};
+			%Giới hạn đồ thị.
+			\clip ({\xmin-0.5},{\ymin-0.5}) rectangle ({\xmax+0.5},{\ymax+0.5});
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {1/t_1,4/t_2} \fill (\x,0) circle (1.5pt) node[above]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {-2/v} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/-45/,2/-90/}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+	\end{center}\begin{itemize}
+	\item Đồ thị $v-t$ của chuyển động thẳng đều là đường thẳng song song với trục $Ot$.
+	\item Diện tích $s$ biểu thị độ dịch chuyển $d$ (đồng thời cũng là quãng đường đi được) từ thời điểm $t_1$ đến $t_2$.
+	\end{itemize}
+	\item Đồ thị vận tốc - thời gian ($v$ - $t$) của chuyển động thẳng biến đổi đều.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{6};\def\ymax{5};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(0,2) coordinate (1) 
+			(5,4) coordinate (2)
+			(5,0) coordinate (3)
+			;
+			%Lưới
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) node[below]{$t$};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) node[left]{$v$};
+			\fill[cyan,opacity=.3] (0)--(1)--(2)--(3)--cycle;
+			\draw[dashed,thin]
+			(0,4)--(2)
+			(2)--(3)
+			(1)--++(5,0) coordinate (4)
+			;
+			\path (2.5,1.5) node {$s$};
+			\draw[thin] pic[draw, angle radius = 16pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 4--1--2};
+			\path (1)--(2) node[midway,sloped,above] {$a>0$};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {0/t_1,5/t_2} \fill (\x,0) circle (1.5pt) node[below right]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {2/v_1,4/v_2} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/-45/,2/-90/}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Nhanh dần theo chiều dương ($a\cdot v>0$)};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{-4.5};\def\xmax{6};\def\ymax{.5};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(0,-1) coordinate (1) 
+			(5,-4) coordinate (2)
+			(5,0) coordinate (3)
+			;
+			%Lưới
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) node[below]{$t$};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) node[left]{$v$};
+			\fill[cyan,opacity=.3] (0)--(1)--(2)--(3)--cycle;
+			\draw[dashed,thin]
+			(0,-4)--(2)
+			(2)--(3)
+			(1)--++(5,0) coordinate (4)
+			;
+			\path (3,-1.5) node {$s$};
+			\draw[thin] pic[draw, angle radius = 16pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 2--1--4};
+			\path (1)--(2) node[midway,sloped,below] {$a<0$};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {0/t_1,5/t_2} \fill (\x,0) circle (1.5pt) node[above right]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {-1/v_1,-4/v_2} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/-45/,2/-90/}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Nhanh dần theo chiều âm ($a\cdot v>0$)};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{6};\def\ymax{5};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(0,4) coordinate (1) 
+			(5,0) coordinate (2)
+			(5,4) coordinate (3)
+			
+			;
+			%Lưới
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) node[below]{$t$};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) node[left]{$v$};
+			\fill[cyan,opacity=.3] (0)--(1)--(2)--cycle;
+			\draw[dashed,thin]
+			
+			(1)--++(5,0) coordinate (4)
+			;
+			\path (1.5,1.5) node {$s$};
+			\draw[thin] pic[draw, angle radius = 16pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 2--1--3};
+			\path (1)--(2) node[midway,sloped,above] {$a<0$};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {0/t_1,5/t_2} \fill (\x,0) circle (1.5pt) node[below right]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {0/v_2,4/v_1} \fill (0,\y) circle (1.5pt) node[above left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O,1/-45/,2/-90/}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Chậm dần theo chiều dương ($a\cdot v<0$)};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{-4};\def\xmax{6};\def\ymax{1};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(0,-3) coordinate (1) 
+			(5,0) coordinate (2)
+			(5,-3) coordinate (3)
+			
+			;
+			%Lưới
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) node[below]{$t$};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) node[left]{$v$};
+			\fill[cyan,opacity=.3] (0)--(1)--(2)--cycle;
+			\draw[dashed,thin]
+			
+			(1)--++(5,0) coordinate (4)
+			;
+			\path (1.5,-1) node {$s$};
+			\draw[thin] pic[draw, angle radius = 16pt, "$\alpha$", angle eccentricity = 1.5]{ angle = 3--1--2};
+			\path (1)--(2) node[midway,sloped,below] {$a>0$};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {0/t_1,5/t_2} \fill (\x,0) circle (1.5pt) node[above right]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {0/v_2,-3/v_1} \fill (0,\y) circle (1.5pt) node[below left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/135/O,1/-45/,2/-90/}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Chậm dần theo chiều âm ($a\cdot v<0$)};
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Đồ thị $v-t$ là đường thẳng xiên góc, tạo với trục thời gian góc $\alpha$.
+		\item Độ dốc (hệ số góc) của đồ thị là gia tốc: $a=\tan \alpha=\dfrac{v_2-v_1}{t_2-t_1}$
+		\item Nếu đồ thị dốc lên thì $a>0$ và ngược lại.
+		\item Nhìn vào đồ thị, ta có thể biết tính chất chuyển động là nhanh dần đều hay chậm dần đều.
+		\item Diện tích $s$ biểu thị độ dịch chuyển $d$ (đồng thời cũng là quãng đường đi được) từ thời điểm $t_l$ đến $t_2$.
+		\item Độ dốc càng lớn thì gia tốc càng lớn, độ dốc bằng $0$ thì gia tốc bằng $0$.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{5.5};\def\ymax{5};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(4,4) coordinate (1) 
+			(5,3) coordinate (2)
+			(5,4) coordinate (3)
+			
+			;
+			%Lưới
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) node[below]{$t$};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) node[left]{$v$};
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {0/1,0/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below right]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[above left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path
+			(1) node[above] {$a_1$}
+			(2) node[right] {$a_2$}
+			;
+			\path ($(current bounding box.south)+(0,-.5)$) node {$a_1>a_2$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{5.5};\def\ymax{5};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(0,3) coordinate (1) 
+			(5,3) coordinate (2)
+			;
+			%Lưới
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			%Trục Oxy.
+			\draw[-stealth] (\xmin,0)--(\xmax,0) node[below]{$t$};
+			\draw[-stealth] (0,\ymin)--(0,\ymax) node[left]{$v$};
+			
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below right]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[above left]{$\l$};
+			%Kí hiệu điểm
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {$a=0$};
+			
+		\end{tikzpicture}
+	\end{center}
+\end{enumerate}

@@ -1,0 +1,74 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{ĐỊNH LUẬT CHARLES}
+	{2.6.2.3}
+	{\namhoc}
+\end{name}
+
+\subsubsection{Quá trình đẳng áp}
+\begin{itemize}
+	\item Quá trình biến đổi trạng thái của một khối lượng khí xác định khi giữ áp suất không đổi gọi là \textbf{quá trình đẳng áp}.
+\end{itemize}
+
+\subsubsection{Định luật Charles}
+\begin{itemize}
+	\item \textbf{Nội dung định luật:} Khi áp suất của một khối lượng khí xác định giữ không đổi thì thể tích của khí tỉ lệ thuận với nhiệt độ tuyệt đối của nó.
+	\item \textbf{Biểu thức:}
+	\[\dfrac{V}{T} = \text{hằng số}.\]
+	\item Nếu gọi $V_1$, $T_1$ lần lượt là thể tích, nhiệt độ tuyệt đối ở trạng thái $1$; $V_2$, $T_2$ lần lượt là thể tích, nhiệt độ tuyệt đối ở trạng thái $2$ thì:
+	\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}. \]
+	\item \textbf{Đồ thị biểu diễn định luật Charles:}
+	\begin{itemize}
+		\item Có dạng đường thẳng. 
+		\item Đồ thị $(V-T)$ có hai dạng, phụ thuộc vào đơn vị đo của nhiệt độ.
+		\begin{itemize}
+			\item Thang độ C thì $V=V_0(1+\alpha t)$, với $\alpha =\dfrac{1}{273}$: Đồ thị không đi qua gốc tọa độ $\Rightarrow V$ không tăng tỉ lệ thuận với nhiệt độ Celcius.
+			\item Thang độ K: Đồ thị đi qua gốc tọa độ $\Rightarrow V$ tăng tỉ lệ thuận với nhiệt độ Kelvin.
+		\end{itemize}
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\teny{$V$}
+			\def\tenx{$T$ (K)}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			\draw[samples=100,orange,thick] plot[domain=.5:2.5](\x,{(\x)});
+			\draw[samples=100,magenta,dashed] plot[domain=0:0.5](\x,{(\x)});
+		\end{tikzpicture}
+		\hspace{2cm}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\teny{$V$}
+			\def\tenx{$t$ ($^\circ$C)}
+			\draw[->] (-1.5,0) node[below] {$-273$}--(0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			\path
+			(0,.6) node[above left] {$V_0$}
+			;
+			\draw[samples=100,orange,thick] plot[domain=0:2.5](\x,{(.6*\x+.6)});
+			\draw[samples=100,magenta,dashed] plot[domain=-1:0](\x,{(.6*\x+.6)});
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Ứng với áp suất khác nhau của cùng một lượng khí, ta có những đường đẳng áp khác nhau.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\def\teny{$V$}
+				\def\tenx{$T$ (K)}
+				\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+				\draw[->] (0,0)--(0,3) node[left]{\teny};
+				\draw[samples=100,cyan,thick] plot[domain=.5:2.5](\x,{(\x)}) node[right] {$p_1$};
+				\draw[samples=100,magenta,dashed] plot[domain=0:0.5](\x,{(\x)});
+				\draw[samples=100,orange,thick] plot[domain=.5:2.5](\x,{(.6*\x)}) node[right] {$p_2$};
+				\draw[samples=100,magenta,dashed] plot[domain=0:.5](\x,{(.6*\x)});
+				\path (1,2) node {$p_1>p_2$};
+			\end{tikzpicture}
+		\end{center}
+	\end{itemize}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Nhiệt độ $-273^\circ$C (hay $0$ K) được gọi là \textit{độ không tuyệt đối}.
+		\item Khí lí tưởng tuân theo đúng định luật Boyle và Charles.
+		\item Khí thực ở điều kiện bình thường (áp suất không quá lớn, nhiệt độ không quá thấp) có thể coi gần đúng tuân theo định luật Boyle và Charles.
+		\item Nội năng của khí lí tưởng chỉ phụ thuộc vào nhiệt độ: $n$ mol khí lí tưởng có nhiệt độ thay đổi từ $T_1$ đến $T_2$ thì nội năng của nó biến thiên một lượng $\Delta U = nc_V(T_2 - T_1)$; trong đó $c_V$ là nhiệt dung riêng phân tử (đẳng tích) của chất khí.
+	\end{itemize}
+\end{luuy}

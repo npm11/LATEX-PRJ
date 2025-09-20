@@ -1,0 +1,1041 @@
+\subsection{TRỌNG TÂM KIẾN THỨC}
+\begin{tomtat}
+	\subsubsection{Khái niệm lôgarit}
+	\begin{kttt}
+		Cho $a$ là một số thực dương khác 1 và $M$ là một số thực dương. Số thực $\alpha$ để $a^\alpha=M$ được gọi là lôgarit cơ số $a$ của $M$ và kí hiệu là $\log_a M$.
+		$$
+		\alpha=\log _a M \Leftrightarrow a^\alpha=M .
+		$$
+	\end{kttt}
+	\begin{note}
+		Không có lôgarit của số âm và số $0 $. Cơ số của lôgarit phải dương và khác $1 $. 
+	\end{note}
+	\begin{kttt}
+		Với $0<a \neq 1, M>0$ và $\alpha$ là số thực tùy ý, ta có:
+		\begin{center}
+			\renewcommand{\arraystretch}{1.8}
+			\begin{tabular}{m{4cm}m{3cm}}
+				$\log _a 1=0 $	&
+				$\log _a a=1$ \\	
+				$a^{\log _a M}=M $	&
+				$\log _a a^\alpha=\alpha.$\\	
+			\end{tabular}
+		\end{center}
+	\end{kttt}
+	%===================================================================
+	\subsubsection{Tính chất của lôgarit}
+	\begin{kttt}[Quy tắc tính lôgarit]
+		Giả sử $a$ là số thực dương khác $1, M$ và $N$ là các số thực dương, $\alpha$ là số thực tùy ý. Khi đó:
+		$$
+		\begin{aligned}
+			& \log _a(M N)=\log _a M+\log _a N \\
+			& \log _a\left(\dfrac{M}{N}\right)=\log _a M-\log _a N \\
+			& \log _a M^\alpha=\alpha \log _a M
+		\end{aligned}
+		$$
+	\end{kttt}
+	\begin{kttt}[Đổi cơ số của lôgarit]
+		Với các cơ số lôgarit $a$ và $b$ bất kì $(0<a \neq 1,0<b \neq 1)$ và $M$ là số thực dương tuỳ ý, ta luôn có:
+		$$
+		\log _a M=\dfrac{\log _b M}{\log _b a}.
+		$$
+	\end{kttt}
+	\subsubsection{Lôgarit thập phân và lôgarit tự nhiên}
+	\begin{kttt}[Lôgarit thập phân]
+		Lôgarit cơ số 10 của một số dương $M$ gọi là lôgarit thập phân của $M$, kí hiệu là $\log M$ hoặc $\lg M$ (đọc là lốc của $M$).
+	\end{kttt}
+	\begin{kttt}[Số $\mathrm{e}$ và lôgarit tự nhiên]
+	\bf Bài toán lãi kép liên tục và số $\mathrm{e}$
+		$$
+		\mathrm{e}=\lim _{x \rightarrow+\infty}\left(1+\dfrac{1}{x}\right)^x \approx 2{,}7183 .
+		$$
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item {\bf Công thức lãi kép theo $N$ kì hạn} \\
+			Nếu đem gửi ngân hàng một số vốn ban đầu là $P$ theo thể thức lãi kép với lãi suất hằng năm không đổi là $r$ và chia mỗi năm thành $m$ kì tính lãi thì sau $t$ năm (tức là sau $t m=N$ kì hạn) số tiền thu được (cả vốn lẫn lãi) là
+			$$
+			A_m=P\left(1+\dfrac{r}{m}\right)^{N} .
+			$$
+			\item {\bf Công thức lãi kép liên tục}\\
+			Với số vốn ban đầu là $P$, theo thể thức lãi kép liên tục, lãi suất hằng năm không đổi là $r$ thì sau $t$ năm, số tiền thu được cả vốn lẫn lãi sẽ là
+			$$
+			A=P \mathrm{e}^{t r}.
+			$$
+		\end{itemize}
+	\end{kttt}
+	{\bf Lôgarit tự nhiên}
+	\begin{kttt}
+		Lôgarit cơ số e của một số dương $M$ gọi là lôgarit tự nhiên của $M$, kí hiệu là $\ln M$ (đọc là lôgarit Nêpe của $M$).
+	\end{kttt}
+\end{tomtat}
+%%%%%%%%%%
+\subsection{Các dạng bài tập}
+%===========
+\begin{dang}{Tính toán với lôgarit.}
+\end{dang}
+\begin{center}
+	{\bf VÍ DỤ MINH HỌA}\\
+	\tikz{\path[mauchuong] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{vd}%[1T6Y2-1]
+	Tính
+	\begin{listEX}[5]
+		\item $ \log_2 \dfrac{1}{4}$;
+		\item $ 9^{\log_3 5} $;
+		\item $ \log_3 \sqrt[3]{3}$;
+		\item $ \log_{\frac{1}{2}} 8 $;
+		\item $\log _4 8$;
+		\item $\log _2 \dfrac{1}{8}$;
+		\item $\log _{\sqrt{3}} 9$;
+		\item $ \log_9 27$;
+		\item $ \log_{\frac{1}{4}} 8$;	
+		\item $\log _{3} 9^{2}$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $ \log_2 \dfrac{1}{4}=\log_2 2^{-2}=-2$.
+			\item $ 9^{\log_3 5} =\left(3^2\right)^{\log_3 5}=3^{2\log_3 5}=\left(3^{\log_3 5}\right)^2=5^2=25$.
+			\item $ \log_3 \sqrt[3]{3}=\log_3 \left(3\right)^{\frac{1}{3}}=\dfrac{1}{3}\log_3 3=\dfrac{1}{3}$.
+			\item $ \log_{\frac{1}{2}} 8=\log_{2^{-1}} \left(2\right)^3=-3\log_2 2=-3 $.
+			\item 	$\log _4 8=\dfrac{\log _2 8}{\log _2 4}=\dfrac{\log _2 2^3}{\log _2 2^2}=\dfrac{3}{2}$.
+			\item $\log _2 \dfrac{1}{8}=\log _2 2^{-3}=-3$.
+			\item $\log _{\sqrt{3}} 9=\log _{\sqrt{3}}(\sqrt{3})^4=4$.	
+			\item $ \log_9 27=\log_{3^2} 3^3=\dfrac{3}{2}\log_3 3=\dfrac{3}{2}\cdot 1=\dfrac{3}{2} $.
+			\item $ \log_{\frac{1}{4}} 8=\log_{2^{-2}} 2^3=\dfrac{3}{-2}\log_2 2=-\dfrac{3}{2}\cdot 1=-\dfrac{3}{2}$.
+			\item $\log _{3} 9^{2}=2 \log _{3} 9=2 \log _{3} 3^{2}=2.2 . \log _{3} 3=4$.
+		\end{listEX}	
+	}
+\end{vd}
+\begin{vd}%[1T6B2-2]
+	Tính giá trị các biểu thức sau:
+	\begin{listEX}[3]
+		\item $\log_2 \dfrac{2}{3}+\log_2 12$;
+		\item $\log_3 \left(9^2\cdot 3^2\right)$;
+		\item $\log_5 \sqrt[3]{25}$;
+		\item $\log_5 4+\log_5 \dfrac{1}{4}$;
+		\item $\log_2 28-\log_2 7$;
+		\item $\log \sqrt{1000}$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item $ \log_2 \dfrac{2}{3}+\log_2 12=\log_2 \left(\dfrac{2}{3}\cdot 12\right)=\log_2 2^3=3\log_2 2=3\cdot 1=3$.
+			\item $ \log_3 \left(9^2\cdot 3^2\right)=\log_3 9^2+\log_3 3^2=2\log_3 3^2+2\log_3 3=2\cdot 2\log_3 3+2=4+2=6$.
+			\item $ \log_5 \sqrt[3]{25}=\log_5 25^{\dfrac{1}{3}}=\dfrac{2}{3}\log_5 5=\dfrac{2}{3}\cdot 1=\dfrac{2}{3}$.
+			\item $ \log_5 4+\log_5 \dfrac{1}{4}=\log_5 4+\log_5 4^{-1}=\log_5 4+(-1)\log_5 4=0$;
+			\item $ \log_2 28-\log_2 7=\log_2 \dfrac{28}{7}=\log_2 4=\log_2 2^2=2\log_2 2=2\cdot 1=2$;
+			\item $ \log \sqrt{1000}=\log 10^{\frac{3}{2}}=\dfrac{3}{2}\log 10=\dfrac{3}{2}\cdot 1=\dfrac{3}{2}$.
+		\end{listEX}
+	}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Tính trị của biểu thức $M=\log_{2}{2}+\log_{2}{4}+\log_{2}{8}+\ldots+\log_{2}{256}$.
+	\loigiai{
+		$M=\log _22+\log _24+\log _28+\ldots+\log _2256 \\
+		=\log _22+\log _22^2+\log _22^3+\ldots+\log _22^8=1+2+3+\ldots+8=\dfrac{8\cdot \left(8+1\right)}{2}=36$
+	}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Với $a>0$ và $a\neq 1$, tính giá trị của biểu thức:
+	\begin{listEX}[2]
+		\item $a^{8\log_{a^2}7}, \left(0<a\ne 1\right)$;
+		\item $\log_{\tfrac{1}{a}}\sqrt[3]{a^{7}}$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item Ta có: $a^{8\log_{a^{2}}7}=a^{4\log_a7}=a^{\log_a7^{4}}=7^4$.
+			\item 	$\log_{\tfrac{1}{a}}\sqrt[3]{a^7}=\log_{a^{-1}}{a^{\tfrac{7}{3}}}=\dfrac{\dfrac{7}{3}}{-1}\log_{a}{a}=-\dfrac{7}{3}$.
+		\end{listEX}
+	}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Cho $a$ là số thực dương khác $2$. Tính $I=\log_{\tfrac{a}{2}}\left(\dfrac{a^2}{4}\right)$.
+	\loigiai{
+		$I=\log_{\frac{a}{2}}\left(\dfrac{a}{2}\right)^2=2\log_{\tfrac{a}{2}}\left(\dfrac{a}{2}\right)=2$ (vì $a\neq 2$)
+	}
+\end{vd}
+%=============
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mauchuong] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Bài 1
+\begin{bt}%[1C6Y2-1]
+	Tính
+	\begin{listEX}[5]
+		\item $\log _{2} 8$;
+		\item $\log _{3} \dfrac{1}{9}$;
+		\item $\log _{3} 81$;
+		\item $\log _{10} \dfrac{1}{100}$;
+		\item $\log _{5} \sqrt[3]{5}$;
+		\item $4^{\log _{2} 7}$;
+		\item $\log _{4} \sqrt[5]{16}$;
+		\item $36^{\log _{6} 8}$;
+		\item $\log _{9} 3$;
+		\item $5^{\log _{125} 64}$.
+	\end{listEX}
+	\loigiai
+	{\begin{listEX}[2]
+			\item $\log _{2} 8=3$ vì $2^{3}=8$;
+			\item $\log _{3} \dfrac{1}{9}=-2$ vì $3^{-2}=\dfrac{1}{9}$.
+			\item $\log _3 81=4$ vì $2^{4}=81$;
+			\item $\log _{10} \dfrac{1}{100}=-2$ vì $10^{-2}=\dfrac{1}{100}$.
+			\item $\log _{5} \sqrt[3]{5}=\log _{5} 5^{\frac{1}{3}}=\dfrac{1}{3}$;
+			\item $4^{\log _{2} 7}=\left(2^{2}\right)^{\log _{2} 7}=\left(2^{\log _{2} 7}\right)^{2}=7^{2}=49$.
+			\item $\log _3 81=\log _3 3^4=4$;
+			\item $36^{\log _{6} 8}=\left(6^{2}\right)^{\log _{6} 8}=\left(6^{\log _{6} 8}\right)^{2}=8^{2}=64$;
+			\item $ \log _{9} 3=\log _{3^{2}} 3=\dfrac{1}{2} \log _{3} 3=\dfrac{1}{2}$;
+			\item $5^{\log _{125} 64}=5^{\log _{5^3} 2^6}=5^{2\log _{5} 2}=\left({5^{\log _{5} 2}}\right)^2=2^2=4$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 2
+\begin{bt}%[1K6YI-1]
+	Tính
+	\begin{listEX}[3]
+		\item $\log _4 2+\log _4 32$;
+		\item $\log _2 80-\log _2 5$;
+		\item $ \log_2 3\cdot \log_3 \dfrac{1}{4}$;
+		\item $ \log_4 5\cdot \log_5 6\cdot \log_6 8$;
+		\item $\log _{6} 9+\log _{6} 4$;
+		\item $\log _{5} 100-\log _{5} 20$;
+		\item $\ln \left(\sqrt{5}+2\right)+\ln \left(\sqrt{5}-2\right)$;
+		\item $\log 400-\log 4$;
+		\item $\log _{5} 15-2 \log _{5} \sqrt{3}$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item $\log _4 2+\log _4 32=\log _4(2 \cdot 32)=\log _4 64=\log _4 4^3=3 \log _4 4=3$.
+			\item $\log _2 80-\log _2 5=\log _2 \dfrac{80}{5}=\log _2 16=\log _2 2^4=4 \log _2 2=4$.
+			\item $ \log_2 3\cdot \log_3 \dfrac{1}{4}=\log_3 2\cdot \dfrac{\log_2 \dfrac{1}{4}}{\log_2 3}=\log_2 2^{-2}=-2\log_2 2=-2\cdot 1=-2$. 	
+			\item $ \log_4 5\cdot \log_5 6\cdot \log_6 8=\log_4 5\cdot \dfrac{\log_4 6}{\log_4 5} \cdot \dfrac{\log_4 8}{\log_4 6}=\log_4 8=\log_{2^2} (2^3)=\dfrac{3}{2}\log_2 2=\dfrac{3}{2}$.
+			\item $\log _{6} 9+\log _{6} 4=\log _{6}(9\cdot 4)=\log _{6} 36=2$;
+			\item $\log _{5} 100-\log _{5} 20=\log _{5} \dfrac{100}{20}=\log _{5} 5=1$.
+			\item $\ln \left(\sqrt{5}+2\right)+\ln \left(\sqrt{5}-2\right)=\ln \left(\left(\sqrt{5}+2\right)\cdot \left(\sqrt{5}-2\right)\right)=\ln 1=0$.
+			\item $\log 400-\log 4=\log\dfrac{400}{4}=\log 100=2$.
+			\item $\log _{5} 15-2 \log _{5} \sqrt{3}=\log _{5} 15-\log _{5}(\sqrt{3})^{2}=\log _{5} 15-\log _{5} 3=\log _{5} \dfrac{15}{3}=\log _{5} 5=1$.
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 3
+\begin{bt}%[1C6B2-1]
+	Tính
+	\begin{listEX}[2]
+		\item $\log _{4} 8+\log _{4} 12+\log _{4} \dfrac{32}{3}$;
+		\item $P=2 \log _3 5-\log _3 50+\dfrac{1}{2} \log _3 36$.
+	\end{listEX}
+	\loigiai
+	{\begin{listEX}[1]
+			\item $\log _{4} 8+\log _{4} 12+\log _{4} \dfrac{32}{3}=\log \left(8\cdot 12\cdot \dfrac{32}{3}\right)=\log_4 1024=\log_4 4^5=5$.
+			\item $P=\log_3 5^2-\log _3 50+\log _3 36^{\frac{1}{2}}=\log_3 25-\log _3 50+\log _3 6=\log_3\dfrac{25\cdot 6}{50}=\log_3 3=1$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 4
+\begin{bt}%[2D2B3]
+	Tính giá trị của biểu thức $A=\log_{2}{3}\cdot\log_{3}{4}\cdot\log_{4}{5}\ldots\log_{63}{64}$.
+	\loigiai{
+		$A=\log_{2}{3}\cdot\log_{3}{4}\cdot\log_{4}{5}\ldots\log_{63}{64}=\log_{2}{64}=6$.
+	}
+\end{bt}
+%%==========Bài 5
+\begin{bt}%[2D2B3]
+	Cho hai số thực dương $a,b$ thỏa mãn $\log_ab=2.$ Tính ${\displaystyle\log_{\tfrac{\sqrt a}b}\left(\sqrt[3]b\cdot a\right)}$.
+	\choice
+	{\True $-\dfrac{10}9$}
+	{$\dfrac23$}
+	{$\dfrac2{15}$}
+	{$-\dfrac29$}
+	\loigiai{
+		$$\begin{aligned}
+			\displaystyle\log_{\tfrac{\sqrt a}b}\left(\sqrt[3]b\cdot a\right)&=\log_{\tfrac{\sqrt{a}}{b}}{b^{\tfrac{1}{3}}}+\log_{\tfrac{\sqrt{a}}{b}}{a}=\dfrac{1}{3}\cdot\dfrac{1}{\log_{b}{\sqrt{a}}-\log_{b}{b}}+\dfrac{1}{\log_{a}{\sqrt{a}}-\log_{a}{b}}\\&=\dfrac{1}{3}\cdot\dfrac{1}{\dfrac{1}{2}\log_{b}{a}-1}+\dfrac{1}{\dfrac{1}{2}\log_{a}{a}-2}=\dfrac{1}{3}\cdot\dfrac{1}{\dfrac{1}{2}\cdot\dfrac{1}{2}-1}+\dfrac{1}{\dfrac{1}{2}\cdot 1-2}=-\dfrac{10}{9}
+		\end{aligned}$$
+	}
+\end{bt}
+%%==========Bài 6
+\begin{bt}%[2D2Y3]
+	Với $a>0$ và $a\neq 1$, tính giá trị của biểu thức:
+	\begin{listEX}[2]
+		\item $\log_a\dfrac{1}{a^2}$;
+		\item $\log_a\left( a\sqrt[5]{a\sqrt[3]{a\sqrt{a}}}\right)$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $\log_a\dfrac{1}{a^2}=\log_{a}{a^{-2}}=-2\log_{a}{a}=-2$.
+			\item $\log_a\left( a\sqrt[5]{a\sqrt[3]{a\sqrt{a}}}\right)=\log_{a}{a^{\tfrac{13}{10}}}=\dfrac{13}{10}\cdot\log_{a}{a}=\dfrac{13}{10}$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 7
+\begin{bt}%[2D2B3]
+	Với $a$, $b$ là các số thực dương tùy ý và $a$ khác $1$, đặt $P=\log_ab^3+\log_{a^2}b^6$. Mệnh đề nào dưới đây đúng?
+	\choice
+	{$P=9\log_ab$}
+	{$P=27\log_ab$}
+	{$P=15\log_ab$}
+	{\True $P=6\log_ab$}
+	\loigiai{
+		$P=\log_{a}b^{3}+\log_{a^{2}}b^{6}=3\log_{a}b+\dfrac{1}{2}.6\log_{a}b=6\log_{a}b$.
+	}
+\end{bt}
+%%%%%%%%%%
+\begin{dang}{Phân tích biểu thức lôgarit theo các lôgarit cho trước}
+\end{dang}
+\begin{center}
+	{\bf VÍ DỤ MINH HỌA}\\
+	\tikz{\path[mauchuong] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{vd}%[2D2B3]
+	Cho $\log_a b=2$ và $\log_a c=3$. Tính $P=\log_a \left(b^2 c^3\right)$.
+	\loigiai{
+		Ta có $P=\log_a \left(b^2 c^3\right)= 2\log_a b+3\log_a c=2.2+3.3=13$.
+	}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Cho $\log_c a=2$ và $\log_c b=4$. Tính $P=\log_a b^4$.
+	\loigiai{
+		Ta có $\dfrac{\log_c a}{\log_c b}=\log_a b=\dfrac{4}{2}=2 \Rightarrow 4\log_a b=\log_a b^4=8$. 
+	}
+\end{vd}
+\begin{vd}%[2D2K3-2]
+	Cho $\log_ax=2,\log_bx=3$ với $a,b$ là các số thực lớn hơn 1. Tính $P=\log_{\frac{a}{b^2}}x$.
+	\loigiai{
+		Từ giả thiết ta suy ra $0<x\ne 1$. \\
+		Ta có $P=\dfrac{1}{\log_x\dfrac{a}{b^2}}=\dfrac{1}{\log_xa-2\log_xb}$.\\
+		Mặt khác $\log_xa=\dfrac{1}{\log_ax}=\dfrac{1}{2},\log_xb=\dfrac{1}{\log_bx}=\dfrac{1}{3}$.\\
+		Thế vào $P$ ta được $P=\dfrac{1}{\dfrac{1}{2}-\dfrac{2}{3}}=-6$.\\
+		Vậy $P=-6$.}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Biết $\log_2x=a$, tính theo $a$ giá trị của biểu thức $P=\log_24x^2$.
+	\loigiai{Có $P=\log_24x^2=\log_24+\log_2x^2=2+2\log_2x=2+2a$.}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Biết $\log_25=a$, tính theo $a$ giá trị của biểu thức $P=\log_4500$.
+	\loigiai{Ta có $P=\log_4500=\log_{2^2}(2^2\cdot5^3)=1+\dfrac{3}{2}\log_25=\dfrac{3a+2}{2}$.
+	}
+\end{vd}
+\begin{vd}%[1T6B2-2]
+	Đặt $ \log_2 3=a $, $ \log_2 5=b $. Tính $ \log_9 10 $ theo $ a $ và $ b $.
+	\loigiai{
+		$ \log_9 10=\dfrac{\log_2 10}{\log_2 9}=\dfrac{\log_2 (2\cdot 5)}{\log_2 3^2}=\dfrac{\log_2 2+\log_2 5}{2\log_2 3}=\dfrac{1+b}{2a} $.
+	}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Đặt $a=\log_{12}6$, $b=\log_{12} 7$. Tính $\log_{2} 7$ theo $a$ và $b$.
+	\loigiai{
+		$\log_2 7=\dfrac{\log_{12}7}{\log_{12}2}=\dfrac{\log_{12}7}{\log_{12}\dfrac{12}{6}}=\dfrac{\log_{12}7}{1-\log_{12}6}=\dfrac{b}{1-a}$.
+	}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Cho $a = \log_25, b =\log_35$. Tính $\log_{24}600$ theo $a, b$
+	\loigiai{
+		Ta có $\log_{24} {600}=\dfrac{\log_5 {600}}{\log_5 {24}}=\dfrac{2+3\log_5 2 +\log_5 3}{3\log_5 2 +\log_5 3}=\dfrac{2+\dfrac{3}{a}+\dfrac{1}{b}}{\dfrac{3}{a}+\dfrac{1}{b}}=\dfrac{2ab+a+3b}{a+3b}.$
+	}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Cho $\log_2{7}=a$, $\log_3{7}=b$, tính $\log_6{7}$ theo $a$ và $b$.
+	\loigiai{
+		$\log_67=\dfrac{1}{\log_76}=\dfrac{1}{\log_72+\log_73}=\dfrac{1}{\dfrac{1}{a}+\dfrac{1}{b}}=\dfrac{ab}{a+b}$.
+	}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Cho $a=\log _3 15$, $b=\log _3 10$. Tính $\log _{\sqrt{3}} 50$ theo $a$ và $b$.
+	\loigiai{
+		Ta có $a=\log _315=1+\log _35 \Rightarrow \log _35=a-1$.
+		\\Vậy $\log _{\sqrt{3}}50=2 \log _350=2\left( {\log _3\left( {5 \cdot 10} \right)} \right)=2\left( {\log _35+\log _310} \right)=2\left( {a+b-1} \right)$.}
+\end{vd}
+\begin{vd}%[2D2B3]
+	Cho $\log_2 6 =a; \log_2 7 =b$. Tính $\log_3 7$ theo $a$ và $b$.
+	\loigiai{
+		$ \log_3 7 = \dfrac{\log_2 7}{\log_2 3} = \dfrac{\log_2 7}{\log_2 6 - 1} = \dfrac{b}{a-1}$.
+	}
+\end{vd}
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mauchuong] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Bài 8
+\begin{bt}%[2D2B3]
+	Cho $\log_a x =-1$ và $\log_a y =4$. Tính giá trị của $P=\log_a (x^2y^3)$.
+	\loigiai{
+		Ta có $P=\log_a (x^2y^3)= 2\log_a x +3 \log_a y =10$. 
+	}
+\end{bt}
+%%==========Bài 9
+\begin{bt}%[2D2K3]
+	Cho $\log_ax=3$, $\log_bx=4$ với $a$, $b$ là các số thực lớn hơn $1$. Tính $P=\log_{ab}x$.
+	\loigiai{Ta có $P=\log_{ab}x=\dfrac{1}{\log_xab}=\dfrac{1}{\log_xa+\log_xb}=\dfrac{1}{\frac{1}{3}+\frac{1}{4}}=\dfrac{12}{7}.$
+	}
+\end{bt}
+%%==========Bài 10
+\begin{bt}%[2D2B3]
+	Cho $\log _a b = 5$, $\log_a c = -3$. Tính giá trị biểu thức $\log_a \left( \dfrac{a^4 \sqrt[3]{b}}{c^2} \right)$.
+	\loigiai{
+		Ta có $\log_ab = 5 \Rightarrow b = a^5$, $\log_ac = -3 \Rightarrow c = a^{-3}$.\\
+		Vậy $\log_a \left( \dfrac{a^4 \sqrt[3]{b}}{c^2} \right) = \log_a\left(\dfrac{a^4\cdot a^{\frac{5}{3}}}{a^{-6}}\right) = \log_a a^{\frac{35}{3}} = \dfrac{35}{3}$.
+	}
+\end{bt}
+%%==========Bài 11
+\begin{bt}%[2D2Y3]
+	Biết $\log_6 a =2\, (0 <a \ne 1)$. Tính $I=\log_a 6$.
+	\loigiai{Ta có $I=\log_a 6 =\dfrac{1}{\log_6 a}=\dfrac{1}{2}$.}	
+\end{bt}
+%%==========Bài 12
+\begin{bt}%[2D2K3-2]
+	Biết $\log_{12}27=a$. Tính $\log_6 16$ theo $a$.
+	\loigiai{
+		Ta có 
+		$$\begin{aligned}
+			&a=\log_{12}27=3\log_{12}3=\dfrac{3}{\log_3 12}=\dfrac{3}{1+2\log_32}\Rightarrow \log_32=\dfrac{1}{2}\cdot\left(\dfrac{3}{a}-1\right)=\dfrac{3-a}{2a}.\\
+			\Rightarrow\ &\log_616=4\log_62=\dfrac{4}{\log_26}=\dfrac{4}{1+\log_23}=\dfrac{4}{1+\dfrac{2a}{3-a}}=\dfrac{4(3-a)}{3+a}.
+		\end{aligned}$$
+	}
+\end{bt}
+%%==========Bài 13
+\begin{bt}%[2D2B3]
+	Biết rằng $\log_6 \sqrt{a} = 2$. Tính $\log_6 a$.
+	\loigiai
+	{
+		Từ $\log_6 \sqrt{a} = 2$ suy ra $a>0$. Do đó: $\log_6 a = \log_6 (\sqrt{a})^2 = 2\log_6 \sqrt{a} = 2 \cdot 2 = 4$.
+	}
+\end{bt}
+%%==========Bài 14
+\begin{bt}%[2D2B3]
+	Cho $a,b$ là hai số thực dương, khác $1$. Đặt ${{\log}_{a}}b=2$ , tính giá trị của $P={{\log}_{{{a}^{2}}}}b-{{\log}_{\sqrt{b}}}{{a}^{3}}.$ 
+	\loigiai
+	{
+		Ta có: $P={{\log}_{{{a}^{2}}}}b-{{\log}_{\sqrt{b}}}{{a}^{3}}
+		=\dfrac{1}{2}{{\log}_{a}}b-6{{\log}_{b}}a
+		=\dfrac{1}{2}{{\log}_{a}}b-6\dfrac{1}{{{\log}_{a}}b}
+		=1-3=-2$.
+	}
+\end{bt}
+%%==========Bài 15
+\begin{bt}%[1T6K2-2]
+	Đặt $ \log_3 2=a $, $ \log_3 7=b $. Tính $ \log_{12} 21 $ theo $ a $ và $ b $.
+	\loigiai{
+		$ \log_{12} 21= \dfrac{\log_3 21}{\log_3 12}=\dfrac{\log_3 3+\log_3 7}{\log_3 3+\log_3 4}=\dfrac{1+b}{1+2a}$.
+	}
+\end{bt}
+%%==========Bài 16
+\begin{bt}%[2D2K3]
+	Đặt $\log_23=a;\log_25=b$. Tính $P=\log_3240$ theo $a$ và $b$.
+	\loigiai{
+		$\log_3 240 =4\cdot \log_3 2+\log_3 5+1=\dfrac{4+\log_2 5+\log_2 3}{\log_2 3}=\dfrac{a+b+4}{a}$.	
+	}
+\end{bt}
+%%==========Bài 17
+\begin{bt}%[2D2K3]
+	Đặt $a=\log_23$; $b=\log_35$. Tính $\log_{20}12$ theo $a$, $b$.
+	\loigiai{Ta có $\log_{20}12=\log_{20}3+2\log_{20}2=\dfrac{1}{\log_320}+\dfrac{2}{\log_220}=\dfrac{1}{\log_35+2\log_32}+\dfrac{2}{\log_25+2}=\dfrac{1}{\log_35+2\log_32}+\dfrac{2}{\log_23\cdot \log_35 +2}=\dfrac{1}{b+\dfrac{2}{a}}+\dfrac{2}{ab+2}=\dfrac{a+2}{ab+2}$.}
+\end{bt}
+%%==========Bài 18
+\begin{bt}%[2D2K3-2]
+	Với $\log_{27} 5 = a$, $\log_37 = b$ và $\log_23 =c $, tính $\log_6 35$ theo $a$ và $b$.
+	\loigiai{
+		Ta có: $\log_{27}5 = a\Leftrightarrow \dfrac{1}{3} \log_35 =a \Leftrightarrow \log_35 = 3a $. Khi đó
+		$$\log_{6} 35=\dfrac{\log_{3}35} {\log_{3} 6}
+		=\dfrac{\log_{3}5 + \log_{3}7} {\log_{3} 2+1}
+		=\dfrac{3a+b}{\dfrac{1}{c}+1}
+		=\dfrac{(3a+b)c} {1+c}.$$
+	}
+\end{bt}
+%%==========Bài 19
+\begin{bt}%[2D2B3]
+	Biết $a=\log_{30}3$ và $b=\log_{30}5$, tính $\log_{30}1350=a+2b+1$.
+	\loigiai{
+		Ta có:$\log_{30}1350=\log_{30}\left(30.3^{2}.5\right)=1+\log_{30}3^{2}+\log_{30}5=1+2\log_{30}3+\log_{30}5=1+2a+b$
+	}
+\end{bt}
+%%%%%%%%%%%%
+\begin{dang}{Tổng hợp biến đổi lôgarit nâng cao}
+\end{dang}
+\begin{center}
+	{\bf VÍ DỤ MINH HỌA}\\
+	\tikz{\path[mauchuong] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{vd}%[2D2K3-2]
+	Đặt $a=\ln3$, $b=\ln5$. Tính $I=\ln\dfrac{3}{4}+\ln\dfrac{4}{5}+\ln\dfrac{5}{6}+\cdots+\ln\dfrac{124}{125}$ theo $a$ và $b$.
+	\loigiai{
+		Ta có: $I=\ln\left(\dfrac{3}{4}\cdot\dfrac{4}{5}\cdot\dfrac{5}{6}\cdot\dfrac{124}{125}\right)=\ln\dfrac{3}{125}=\ln3-3\ln5=a-3b$.
+	}
+\end{vd}
+\begin{vd}%[2D2K3]
+	Với mọi số thực dương $a$ và $b$ thỏa mãn $a^2+b^2=8ab$, mệnh đề nào dưới đây đúng?
+	\choice{$\log (a+b)=\dfrac{1}{2}(\log a+\log b )$}
+	{$\log (a+b)=1+\log a+\log b $}
+	{\True $\log (a+b)=\dfrac{1}{2}(1+\log a+\log b )$}
+	{$\log (a+b)=\dfrac{1}{2}+\log a+\log b $}
+	\loigiai{
+		\[
+		a^2+b^2=8ab \Leftrightarrow (a+b)^2=10ab \Leftrightarrow \log (a+b)^2 =\log (10ab) \]
+		\[\Leftrightarrow \log (a+b)=\dfrac{1}{2}(1+\log a+\log b )\]
+	}
+\end{vd}
+\begin{vd}%[2D2K3-2]
+	Cho dãy $(u_n)$ là một cấp số nhân có tất cả các số hạng đều dương và có công bội $q$. Xét dãy $(v_n)$ với $v_n=\log_au_n$ ($\forall n\in\mathbb{N}^{\ast}$), trong đó $0<a\neq 1$. Xác định công sai $d$ của cấp số cộng $(v_n)$.
+	\loigiai{
+		Ta có $u_n=q\cdot u_{n-1}\Leftrightarrow \log_a u_n=\log_a\left(q\cdot u_{n-1}\right)=\log_aq+\log_a u_{n-1}\Leftrightarrow v_n=\log_a q+v_{n-1}$.\\
+		Do đó $\left(v_n\right)$ là cấp số cộng với công sai $d=\log_aq$.
+	}
+\end{vd}
+\begin{vd}%[2D2K3]
+	Cho $x, y$ là các số thực lớn hơn $1$ thỏa mãn $x^2+9y^2=6xy.$ Tính $M=\dfrac{1+\log_{12}x+\log_{12}y}{2\log_{12}(x+3y)}.$
+	\loigiai{
+		- Ta có $x^2+9y^2=6xy \Leftrightarrow (x+3y)^2=12xy$ nên $M=\dfrac{1+\log_{12}x+\log_{12}y}{2\log_{12}(x+3y)}=\dfrac{\log_{12}(12xy)}{\log_{12}(x+3y)^2}=1.$
+	}
+\end{vd}
+\begin{vd}%[2D2K3]
+	Cho $a,b,c$ là các số thực dương khác $1$ và thỏa mãn $a^{\log_37}=27, b^{\log_711}=49, c^{\log_{11}25}=\sqrt{11}$. Tính giá trị của biểu thức $T=a^{\log^2_37}+b^{\log^2_711}+c^{\log^2_{11}25}$.
+	\loigiai{
+		Từ giả thiết ta có:\\
+		$\log_37=\log_a27\Rightarrow\log_37=3\log_a3\Rightarrow \log^2_37=3\log_a7=\log_a7^3\Rightarrow a^{\log^2_37}=a^{\log_a7^3}=7^3$.\\
+		Tương tự: $b^{\log_711}=49\Rightarrow \log_711=2\log_b7\Leftrightarrow \log^2_711=\log_b11^2\Rightarrow b^{\log^2_711}=121$.\\
+		Và: $c^{\log_{11}25}=\sqrt{11}\Rightarrow \log_{11}25=\dfrac{1}{2}\log_c11\Rightarrow \log^2_{11}25=\dfrac{1}{2}\log_c25=\log_c 5\Rightarrow c^{\log^2_{11}25}=5$.\\
+		Do đó $T=343+121+5=469$.
+	}
+\end{vd}
+\begin{vd}%[2D2K3]
+	Cho $x$, $y$ là hai số thực dương, $x\ne 1$ thỏa mãn $\log_{\sqrt{x}}y=\dfrac{2y}{5}$, $\log_{\sqrt[3]{5}}x=\dfrac{15}{y}$. Tính giá trị của $P=y^2+x^2$.
+	\loigiai{
+		Ta có $\log_{\sqrt{x}}y=\dfrac{2y}{5}\Leftrightarrow 2\log_xy=\dfrac{2y}{5}\Leftrightarrow \log_xy=\dfrac{y}{5}\qquad (1)$.\\
+		Lại có $\log_{\sqrt[3]{5}}x=\dfrac{15}{y}\Leftrightarrow 3\log_5x=\dfrac{15}{y}\Leftrightarrow \log_5x=\dfrac{5}{y}\qquad (2)$.\\
+		Từ $(1)$ và $(2)$ ta có $\log_xy=\dfrac{1}{\log_5x}\Leftrightarrow \log_xy=\log_x5 \Leftrightarrow y=5$.
+		Suy ra $\log_xy=\dfrac{y}{5}\Rightarrow \log_x5=1\Leftrightarrow x=5$. Khi đó $P=x^2+y^2=50$.
+	}
+\end{vd}
+\begin{vd}%[2D2K3-2]
+	Cho hai số thực $x$, $y$ thỏa mãn $\log_4\left(x+y\right)+\log_4\left(x-y\right)\ge 1$. Tìm giá trị nhỏ nhất của biểu thức $P=2x-y$.
+	\loigiai{
+		Điều kiện $\heva{& x+y>0 \\& x-y>0}$. Từ đó suy ra $x>0$.\\ 
+		$\log_4\left(x+y\right)+\log_4\left(x-y\right)\ge 1\Leftrightarrow \log_4\left(x^2-y^2\right)\ge 1$$\Leftrightarrow x^2-y^2\ge 4$$\Leftrightarrow x\ge \sqrt{y^2+4}$ (do $x>0$).\\
+		Ta có $P=2x-y\ge 2\sqrt{y^2+4}-y$ với $y\in \mathbb{R}$.\\
+		Xét hàm số $f(y)=2\sqrt{y^2+4}-y$ với $y\in \mathscr{D}=\mathbb{R}$.\\
+		${f}'(y)=\dfrac{2y}{\sqrt{y^2+4}}-1=\dfrac{2y-\sqrt{y^2+4}}{\sqrt{y^2+4}}$; ${f}'(y)=0\Leftrightarrow 2y=\sqrt{y^2+4}\Leftrightarrow \heva{& y\ge 0 \\ & y^2=\dfrac{4}{3}}\Leftrightarrow y=\dfrac{2}{\sqrt{3}}$.
+		\\
+		Bảng biến thiên
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+				{$y$ /1.2,$f'(y)$ /0.6,$f(y)$ /2}
+				{$-\infty$,$\dfrac{2}{\sqrt{3}}$,$+\infty$}
+				\tkzTabLine{,-,$0$,+,}
+				\tkzTabVar{+/$+\infty$, -/$2\sqrt{3}$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên suy ra $\min\limits_{y\in\mathbb{R}}f(y)=2\sqrt{3}=f\left(\dfrac{2}{\sqrt{3}}\right)$.
+		\\
+		Suy ra $P\geq 2\sqrt{3}$. Dấu bằng xảy ra khi và chỉ khi $\begin{cases}
+			{x=\sqrt{y^2 + 4}}\\
+			{y=\dfrac{2}{\sqrt{3}}}
+		\end{cases}\Leftrightarrow\begin{cases}
+			{x=\dfrac{4}{\sqrt{3}}}\\
+			{y=\dfrac{2}{\sqrt{3}}.}
+		\end{cases}$\\
+		Vậy $\min P=2\sqrt{3}$ đạt được khi $(x ; y)=\left(\dfrac{4}{\sqrt{3}};\dfrac{2}{\sqrt{3}}\right)$.
+	}
+\end{vd}
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mauchuong] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Bài 20
+\begin{bt}%[2D2K3-1]
+	Cho $x=2018!$. Tính giá trị của biểu thức $A=-\dfrac{1}{\log_2x}-\dfrac{1}{\log_3x}-\cdots-\dfrac{1}{\log_{2018}x}$.
+	\loigiai{
+		\begin{eqnarray*}
+			A&=&-\dfrac{1}{\log_2x}-\dfrac{1}{\log_3x}-\cdots-\dfrac{1}{\log_{2018}x}\\
+			&=& -\left(\log_x2+\log_x3+\cdots+\log_x2018 \right) \\
+			&=&-\left(\log_x\left(2\cdot 3\cdot 4\cdot \cdots \cdot 2018 \right) \right)\\
+			&=& -\left(\log_x 2018!\right) \\
+			&=& -\left(\log_x x\right)=-1.
+		\end{eqnarray*}	
+}\end{bt}
+%%==========Bài 21
+\begin{bt}%[2D2K5-3]
+	Cho hai số thực dương $m$, $n$ thỏa mãn $\log_4 \left( \dfrac{m}{2} \right) = \log_6 n = \log_9 (m+n)$. Tính giá trị của biểu thức $P=\dfrac{m}{n}$.
+	\loigiai{Đặt $\log_4 \left( \dfrac{m}{2} \right) = \log_6 n = \log_9 (m+n) = t$. Suy ra $m=2 \cdot 4^t$, $n=6^t$, $m+n=9^t$.\\
+		Ta có $m+n=9^t \Leftrightarrow 2 \cdot 4^t + 6^t = 9^t \Leftrightarrow 2 \cdot \left( \dfrac{2}{3} \right)^{2t} + \left( \dfrac{2}{3} \right)^t - 1 = 0 \Leftrightarrow \left( \dfrac{2}{3} \right)^t = \dfrac{1}{2}$.\\
+		Vậy $P=\dfrac{m}{n} = \dfrac{2 \cdot 4^t}{6^t} = 2 \cdot \left( \dfrac{2}{3} \right)^t = 2 \cdot \dfrac{1}{2} = 1$.
+	}
+\end{bt}
+%%==========Bài 22
+\begin{bt}%[2D2K5]
+	Cho $x,y$ là các số thực dương thỏa mãn $\log_{25}\dfrac{x}{2} = \log_{15}y = \log_9\dfrac{x+y}{4}$ và $\dfrac{x}{y} = \dfrac{-a+\sqrt{b}}{2}$, với $a,b$ là các số nguyên dương. Tính $a+b$.
+	\loigiai{
+		%		Đặt $\heva{& \log_{25}\dfrac{x}{2} = t \\ & \log_{15} y = t \\ & \log_{9}\dfrac{x+y}{4} = t} \Leftrightarrow \heva{& \dfrac{x}{2} = 25^t \\ & y = 15^t \\ & \dfrac{x+y}{4} = 9^t}.$ Suy ra 
+		%		$\dfrac{x}{y} = 2\left(\dfrac{5}{3}\right)^t$ \\
+		%		Từ hệ phương trình ta có \\
+		%		$2.25^t+15^t-4.9^t = 0 \Leftrightarrow 2 \left(\dfrac{5}{3}\right)^{2t}+\left(\dfrac{5}{3}\right)^t-4=0 \Leftrightarrow \hoac{& { \left(\dfrac{5}{3}\right)^t = \dfrac{-1+\sqrt{33}}{4}} \\ & {\left(\dfrac{5}{3}\right)^t = \dfrac{-1- \sqrt{33}}{4} \text{(loại).}}}$ \\
+		%		$\Rightarrow \dfrac{x}{y} = \dfrac{-1+\sqrt{33}}{2}. $ Vậy $a+b=34$.
+	}
+\end{bt}
+%%==========Bài 23
+\begin{bt}%[2D2K3]
+	Cho các số thực $x$, $y$, $z$ khác $0$ thoả mãn $3^x=4^y=12^{-z}$. Tính giá trị của biểu thức $P=xy+yz+zx$.
+	\loigiai{
+		Đặt $t=3^x=4^y=12^{-z} \Rightarrow \heva{&{x=\log _3t}\\&{y=\log _4t}\\&{z=-\log _{12}t}}$.
+		\\Suy ra $P=\log _3t \cdot \log_4t -\log_3t \cdot \log _{12}t -\log _{12}t \cdot \log _4t=\log _3^2t \left( {\log_43-\log_{12}3- \log_43 \cdot \log_{12}3} \right) \\\Leftrightarrow P=\left( {\log _43-\dfrac{1}{1+\log _34}-\dfrac{\log _43}{1+\log _34}} \right) \cdot \log _3^2t =\dfrac{\log _43+1-1-\log _43}{1+\log _34} \cdot \log_3^2t=0$.}
+\end{bt}
+%%==========Bài 24
+\begin{bt}%[2D2K3]
+	Cho ba số thưc dương $x$, $y$, $z$ theo thứ tự lập thành cấp số nhân, đồng thời mỗi số thực dương $a, (a\ne 0)$ thì $\log_ax$, $\log_{\sqrt{a}}y$, $\log_{\sqrt[3]{a}}z$ theo thứ tự lập thành cấp số cộng. Tính giá trị của biểu thức $P=\dfrac{1959x}{y}+\dfrac{2019y}{z}+\dfrac{60z}{x}$.
+	\loigiai{Ta có $x, y, z>0$. Theo giả thiết ta có hệ:
+		$$\begin{cases}
+			xz&=y^2 \\
+			\log_ax+\log_{\sqrt[3]{a}}z&=2\log_{\sqrt{a}}y
+		\end{cases} \Leftrightarrow \begin{cases}
+			xz&=y^2 \\
+			xz^3&=y^4
+		\end{cases}\Leftrightarrow \begin{cases}
+			xz&=y^2 \\
+			z^2&=y^2
+		\end{cases} \Leftrightarrow x=y=z $$
+		Vậy $P=\dfrac{1959x}{y}+\dfrac{2019y}{z}+\dfrac{60z}{x}=1959+2019+60=4038$}
+\end{bt}
+%%==========Bài 25
+\begin{bt}%[2D2K3-2]
+	Cho biểu thức $P=\log_{a^{3}}\dfrac{a^2}{\sqrt{b}}-\log_{b}a^6$ (với $a,b$ là các số thực dương lớn hơn 1). Mệnh đề nào sau đây đúng?
+	\choice
+	{$P_{\min}=-\dfrac{11}{2}$}
+	{\True $P_{\max}=-\dfrac{4}{3}$}
+	{$P_{\min}=-\dfrac{4}{3}$}
+	{$P_{\max}=-\dfrac{11}{2}$}	
+	\loigiai{
+		Ta có: $P=\log_{a^{3}}\dfrac{a^2}{\sqrt{b}}-\log_{b}a^6=\dfrac{2}{3}-\dfrac{1}{6}\log_{a}b-6\log_{b}a$.\\
+		Đặt $t=\log_{a}b$, do $a,b>1$ nên $t>0$.\\
+		Ta được $P=\dfrac{2}{3}-\dfrac{t}{6}-\dfrac{6}{t}$
+		$\Rightarrow \dfrac{2}{3} -P=\dfrac{t}{6}+\dfrac{6}{t} \ge 2 \Rightarrow P \le -\dfrac{4}{3}$.\\
+		Dấu "=" xảy ra khi $\dfrac{t}{6}=\dfrac{6}{t} \Rightarrow t=6 \Leftrightarrow b=a^6$.\\
+		Vậy $P_{\max}=-\dfrac{4}{3}\Leftrightarrow b=a^6$ chẳng hạn $a=2, b=64$.
+	}
+\end{bt}
+%%==========Bài 26
+\begin{bt}
+	Xét các số thực dương $x,y$ thoả $2019^{2(x^2-y+2)}-\dfrac{4x+y+2}{(x+2)^2}=0$. Tìm giá trị nhỏ nhất của biểu thức $P=2y-4x$.
+	\loigiai{
+		Từ điều kiện suy ra 
+		$$2019^{2(x^2-y+2)}=\dfrac{4x+y+2}{(x+2)^2} \Leftrightarrow 2(x^2-y+2) =\log_{2019}\dfrac{4x+y+2}{(x+2)^2} \quad (1).$$
+		Đặt $a=4x+y+2$ và $b=(x+2)^2$ thì $(1)$ trở thành 
+		$$2(b-a)=\log_{2019}a-\log_{2019}b \Leftrightarrow a=b.$$
+		Với $a=b$ thì $4x+y+2=(x+2)^2 \Leftrightarrow y=x^2+2$.\\
+		Thay vào $P$, ta được $P=2x^2-4x+4=2(x-1)^2+2 \ge 2$. Suy ra $P_{\min}=2 $ khi $x=1$.
+	}
+\end{bt}
+%%==========Bài 27
+\begin{bt}%[2D2G4-4]
+	Cho dãy số $(u_n)$ thỏa mãn $\log u_1 + \sqrt{2 + \log u_1 - 2\log u_{10}}= 2\log u_{10}$ và $u_{n+1}=2u_{n}$ với mọi $n \ge 1$. Tìm giá trị nhỏ nhất của $n$ để $u_n>5^{100}$.
+	\loigiai{
+		Có $u_{n + 1}= 2u_n= 2^n u_1$. Xét $\log u_1 + \sqrt{2 + \log u_1 - 2\log u_{10}}= 2\log u_{10} \quad (*)$\\
+		Đặt $t =\log u_1 - 2\log u_{10}$, điều kiện $t\ge -2$.\\
+		Phương trình $(*)$ trở thành
+		$$\sqrt{2 + t}= - t\Leftrightarrow\heva{&t\leq 0\\&t^2 - t - 2 = 0}\Leftrightarrow t = - 1.$$
+		$t = - 1\Leftrightarrow\log u_1 - 2\log u_{10}= - 1$ (Với $\log u_{10}=\log\left(2^9u_1\right) = 9\log 2 + \log u_1$).\\
+		Suy ra $\log u_1= 1 - 18\log 2\Leftrightarrow u_1= 10^{1 - 18\log 2}$.\\
+		Mặt khác $$u_n= 2^{n - 1}u_1= 2^{n - 1}\cdot 10^{1 - 18\log 2}= 2^n\cdot 5\cdot 10^{- 18\log 2}> 5^{100}\Rightarrow n >\log_2\left(5^{99}\cdot 10^{18\log 2}\right)\approx 247{,}87.$$
+		Vậy giá trị nhỏ nhất của $n$ là $248$.
+	}
+\end{bt}
+%%==========Bài 28
+\begin{bt}%[2D2K3-2]
+	Giả sử $a, b$ là các số thực sao cho $x^3+y^3=a\cdot 10^{3z}+b\cdot 10^{2z}$ đúng với mọi các số thực dương $x,y,z$ thoả mãn $\log \left(x+y\right)=z$ và $\log \left(x^2+y^2\right)=z+1$. Tính giá trị của $a+b$.
+	\loigiai{
+		Ta có 
+		\begin{eqnarray*}
+			\heva{& {\log \left(x+y\right)=z} \\
+				& {\log \left(x^2+y^2\right)=z+1} 
+			}\Leftrightarrow \heva{& x+y=10^z \\
+				& x^2+y^2=10\cdot 10^z 
+			}\Rightarrow xy=\dfrac{{10}^{2z}-{10\cdot 10}^z}{2}.
+		\end{eqnarray*}
+		Khi đó
+		\begin{eqnarray*}
+			x^3+y^3=\left(x+y\right)\left(x^2+y^2-xy\right)=10^z\left({10\cdot 10}^z-\dfrac{{10}^{2z}-{10\cdot 10}^z}{2}\right)=15\cdot 10^{2z}-\dfrac{1}{2}\cdot 10^{3z}.
+		\end{eqnarray*}
+		Vậy $a=15,b=-\dfrac{1}{2}\Rightarrow a+b=\dfrac{29}{2}$.
+	}
+\end{bt}
+%==========
+\begin{dang}{Vận dụng}
+\end{dang}
+\begin{center}
+	{\bf VÍ DỤ MINH HỌA}\\
+	\tikz{\path[mauchuong] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{vd}%[1K6BI-3]
+	Độ pH của một dung dịch hoá học được tính theo công thức:
+	$$
+	\mathrm{pH}=-\log \left[\mathrm{H}^{+}\right] .
+	$$
+	trong đó $\left[\mathrm{H}^{+}\right]$ là nồng độ (tính theo $\mathrm{~mol} $/lít) của các ion hydrogen. Giá trị pH nằm trong khoảng từ $0$ đến $14$. Nếu $ \mathrm{pH}<7$ thì dung dịch có tính acid, nếu $\mathrm{pH}>7$ thì dung dịch có tính base, còn nếu $\mathrm{pH}=7$ thì dung dịch là trung tính.
+	\begin{enumerate}
+		\item Tính độ $\mathrm{pH}$ của dung dịch có nồng độ ion hydrogen bằng $0{,}01 \mathrm{~mol} /$lít;
+		\item Xác định nồng độ ion hydrogen của một dung dịch có độ $\mathrm{pH}=7{,}4$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Khi $\left[\mathrm{H}^{+}\right]=0{,}01$, ta có: $\mathrm{pH}=-\log 0,01=-\log 10^{-2}=2$.
+			\item Nồng độ ion hydrogen trong dung dịch đó là $\left[\mathrm{H}^{+}\right]=10^{-7{,}4}$.
+		\end{enumerate}
+	}
+\end{vd}
+\begin{vd}%[1K6KI-3]
+	Biết thời gian cần thiết (tính theo năm) để tăng gấp đôi số tiền đầu tư theo thể thức lãi kép liên tục với lãi suất không đổi $r$ mỗi năm được cho bởi công thức sau:
+	$$
+	t=\dfrac{\ln 2}{r}.
+	$$
+	Tính thời gian cần thiết để tăng gấp đôi một khoản đầu tư khi lãi suất là $6 \%$ mỗi năm (làm tròn kết quả đến chữ số thập phân thứ nhất).
+	\loigiai{
+		Ta có: $r=6 \%=0{,}06$. Do đó thời gian cần thiết để tăng gấp đôi khoản đầu tư là
+		$$
+		t=\dfrac{\ln 2}{r}=\dfrac{\ln 2}{0{,}06} \approx 11{,}6\, (\text {năm}) .
+		$$
+	}
+\end{vd}
+\begin{vd}%[1K6KI-3]
+	Bác An gửi tiết kiệm ngân hàng $100$ triệu đồng kì hạn $12$ tháng, với lãi suất không đổi là $6 \%$ một năm. Khi đó sau $n$ năm gửi thì tổng số tiền bác An thu được (cả vốn lẫn lãi) cho bởi công thức sau:
+	$$
+	A=100 \cdot(1+0{,}06)^n \text {(triệu đồng).}
+	$$
+	Hỏi sau ít nhất bao nhiêu năm, tổng số tiền bác An thu được là không dưới $150$ triệu đồng?
+	\loigiai{
+		Ta có: $A=100 \cdot(1+0{,}06)^n=100 \cdot 1{,}06^n$.\\
+		Với $A=150$, ta có: $100 \cdot 1{,}06^n=150$ hay $1{,}06^n=1{,}5$, tức là $n=\log _{1{,}06} 1{,}5 \approx 6{,}96$.\\
+		Vì gửi tiết kiệm kì hạn $12$ tháng (tức là $1$ năm) nên $n$ phải là số nguyên.\\ Do đó ta chọn $n=7$.\\
+		Vậy sau ít nhất $7$ năm thì bác An nhận được số tiền không dưới $150$ triệu đồng.
+	}
+\end{vd}
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mauchuong] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+%%==========Bài 29
+\begin{bt}%[1T6K2-3]
+	Trong hóa học, độ pH của một dung dịch được tính theo công thức $\text{pH}=-\log[\text{H}^+] $, trong đó $ [\text{H}^+] $ là nồng độ H$^+ $ (ion hydro) tính bằng mol/L. Các dung dịch có pH bé hơn $ 7 $ thì có tính acid, có pH lớn hơn $ 7 $ thì có tính kiềm, có pH bằng $ 7 $ thì trung tính.
+	\begin{listEX}[1]
+		\item Tính độ pH của dung dịch có nồng độ H$^+ $ là $ 0{,}0001 $ mol/L. Dung dịch này có tính acid, hay kiềm hay trung tính?
+		\item Dung dịch $ A $ có nồng độ H$^+ $ gấp đôi nồng độ H$^+ $ của dung dịch $ B $.\\
+		Độ pH của dung dịch nào lớn hơn và lớn hơn bao nhiêu? Làm tròn kết quả đến hàng phần nghìn.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item $ \text{pH}=-\log 0{,}0001=-\log 10^{-4} =4\log 10=4$.\\
+			Do $ 4<7 $ nên dung dịch có tính acid.
+			\item Kí hiệu pH$_A $, pH$_B $ lần lượt là độ pH của hai dung dịch $ A $ và $ B $; $ [\text{H}^+]_A $, $ [\text{H}^+]_B $ lần lượt là nồng độ của hai dung dịch $ A $ và $ B $. Ta có
+			$$\text{pH}_A=-\log[\text{H}^+]_A=-\log\left(2[\text{H}^+]_B\right)=-\log 2-\log[\text{H}^+]_B=-\log 2+\text{pH}_B.$$ 
+			Suy ra $ \text{pH}_B-\text{pH}_A=\log 2\approx 0{,}301 $.\\
+			Vậy dung dịch $ B $ có độ pH lớn hơn và lớn hơn khoảng $ 0{,}301 $.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 30
+\begin{bt}%[1T6K2-3]
+	Độ lớn $ M $ của một trận động đất theo thang Richter được tính theo công thức $ M=\log \dfrac{A}{A_0} $, trong đó $ A $ là biên độ lớn nhất ghi được bởi máy đo địa chấn, $ A_0 $ là biên độ tiêu chuẩn được sử dụng để hiệu chỉnh độ lệch gây ra bởi khoảng cách của máy đo địa chấn so với tâm chấn ($ \mathrm{A}_0=1 \mu m$).
+	\begin{listEX}[1]
+		\item Tính độ lớn của trận động đất có biên độ $A$ bằng
+		\begin{listEX}[2]
+			\item[i)] $ 10^{5{,}1}A_0 $;
+			\item[ii)] $ 65~000 A_0$. 
+		\end{listEX}
+		\item Một trận động đất tại địa điểm $ N $ có biên độ lớn nhất gấp ba lần biên độ lớn nhất của trận động đất tại địa điểm $ P $. So sánh độ lớn của hai trận động đất.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item Độ lớn của trận động đất có biên độ $ A $ là
+			\begin{listEX}[1]
+				\item[i)] $ 10^{5{,}1}A_0 \Rightarrow M=\log \dfrac{10^{5{,}1}A_0}{A_0}=5{,}1$;
+				\item[ii)] $ 65~000 A_0\Rightarrow M=\log \dfrac{65~000 A_0}{A_0} =\log (65\cdot 10^3)\approx 4{,}81 $. 
+			\end{listEX}
+			\item Gọi $ M_N $ và $ M_P $ lần lượt là độ lớn của các trận động đất tại địa điểm $ N $ và $ P $.\\
+			Gọi $ A $ là biên độ lớn nhất ghi được bởi máy đo địa chấn tại địa điểm $ P $. Ta có
+			$$M_P=\log \dfrac{A}{A_0};\quad M_N=\log \dfrac{3A}{A_0}=\log 3+\log \dfrac{A}{A_0}.$$
+			Do $ \log 3\approx 0{,}3>0 $ nên $ M_N>M_P $.
+		\end{listEX}
+	}
+\end{bt}
+%%%%%%%%%%%%
+\newpage
+\subsection{BÀI TẬP RÈN LUYỆN}
+%%==========Bài 31
+\begin{bt}%[1K6YI-1]
+	Tính
+	\begin{listEX}[4]
+		\item $\log _2 2^{-13}$;
+		\item $\ln \mathrm{e}^{\sqrt{2}}$;
+		\item $\log _8 16-\log _8 2$;
+		\item $\log _2 6 \cdot \log _6 8$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $\log _2 2^{-13}=-13\log_22=-13$;
+			\item $\ln \mathrm{e}^{\sqrt{2}}=\sqrt{2}\ln\mathrm{e}=\sqrt{2}$;
+			\item $\log _8 16-\log _8 2=\log_82+\log_88-\log_82=1$;
+			\item $\log _2 6 \cdot \log _6 8=\log_28=\log_22^3=3\log_22=3$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 32
+\begin{bt}%[1T6Y2-2]
+	Tính giá trị các biểu thức sau:
+	\begin{listEX}[4]
+		\item[a)] $ \log_{2} 16$;
+		\item[b)] $ \log_3 27$;
+		\item[c)] $ \log 1000 $;
+		\item[d)] $ 9^{\log_3 12} $.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item[a)] $ \log_{2} 16=\log_2 2^4=4\cdot \log_2 2=4\cdot 1=4$;
+			\item[b)] $ \log_3 27=\log_3 3^3=3 \cdot \log_3 3=3\cdot 1=3$;
+			\item[c)] $ \log 1000=\log 10^3=3\cdot \log 10=3\cdot 1=3 $;
+			\item[d)] $ 9^{\log_3 12} =\left(3^2\right)^{\log_3 12}=\left(3^{\log_3 12}\right)^2=12^2=144$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 33
+\begin{bt} %[1C6Y2-1]
+	Tính:
+	\begin{listEX}[3] 
+		\item $\log _{12} 12^{3}$;
+		\item $\log _{0,5} 0{,}25$;
+		\item $\log _{a} a^{-3} \;(a>0, a \neq 1)$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[3] 
+			\item $\log _{12} 12^{3}=3$;
+			\item $\log _{0{,}5} 0,25=\log _{0,5} 0{,}5^2=2$;
+			\item $\log _{a} a^{-3}=-3$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 34
+\begin{bt} %[1C6B2-1]
+	Tính:
+	\begin{listEX}[3] 
+		\item $8^{\log _{2} 5}$;
+		\item $\left(\dfrac{1}{10}\right)^{\log 81}$;
+		\item $5^{\log _{25} 16}$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1] 
+			\item $8^{\log _{2} 5}=\left(2^3\right)^{\log_25}=\left(2^{\log_25}\right)^3=5^3=125$;
+			\item $\left(\dfrac{1}{10}\right)^{\log 81}=\left(10^{-1}\right)^{\log 81}=\left(10^{\log 81}\right)^{-1}=81^{-1}=\dfrac{1}{81}$;
+			\item $5^{\log _{25} 16}=5^{\log _{5^2} 2^4}=5^{2\log _{5} 2}=\left(5^{\log_52}\right)^2=2^2=4$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 35
+\begin{bt}%[1T6B2-2]
+	Tính giá trị các biểu thức sau:
+	\begin{listEX}[3]
+		\item[a)] $ \log_{6} 9+\log_6 4$;
+		\item[b)] $ \log_5 2-\log_5 50$;
+		\item[c)] $ \log_3 \sqrt{5}-\dfrac{1}{2}\log_3 15 $. 
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item[a)] $ \log_{6} 9+\log_6 4=\log_6 (9\cdot 4)=\log_6 36=\log_6 6^2=2\log_6 6=2\cdot 1=2$;
+			\item[b)] $ \log_5 2-\log_5 50=\log_5 \dfrac{2}{50}=\log_5 \dfrac{1}{25}=\log_5 5^{-2}=-2\cdot \log_5 5=-2\cdot 1=-2$;
+			\item[c)] $ \log_3 \sqrt{5}-\dfrac{1}{2}\log_3 15=\log_3 \dfrac{\sqrt{5}}{\sqrt{15}}=\log_3 \dfrac{1}{\sqrt{3}}=\log_3 1-\log_3 3^{\frac{1}{2}}=0-\dfrac{1}{2}\log_3 3=0-\dfrac{1}{2}\cdot 1=-\dfrac{1}{2} $. 
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 36
+\begin{bt}%[1T6B2-2]
+	Tính giá trị các biểu thức sau:
+	\begin{listEX}[3]
+		\item[a)] $ \log_{2} 9 \cdot \log_3 4$;
+		\item[b)] $ \log_{25} \dfrac{1}{\sqrt{5}}$;
+		\item[c)] $ \log_2 3 \cdot \log_9 \sqrt{5}\cdot \log_5 4$. 
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item[a)] $ \log_{2} 9 \cdot \log_3 4=\log_2 9 \cdot \dfrac{\log_2 4}{\log_2 3}=\log_2 3^2 \cdot \dfrac{2\log_2 2}{\log_2 3}=2\log_2 3 \cdot \dfrac{2\cdot 1}{\log_2 3}=2\cdot 2=4$;
+			\item[b)] $ \log_{25} \dfrac{1}{\sqrt{5}}=\log_{5^2} (5^{\frac{-1}{2}})=\dfrac{1}{2}\cdot \dfrac{-1}{2}\log_5 5=-\dfrac{1}{4}\cdot 1=-\dfrac{1}{4}$;
+			\item[c)] $
+			\log_2 3 \cdot \log_9 \sqrt{5}\cdot \log_5 4=\log_2 3\cdot \dfrac{\log_2 \sqrt{5}}{\log_2 9}\cdot \log_5 2^2
+			=\log_2 3\cdot \dfrac{1}{2}\cdot \dfrac{\log_2 5}{2\log_2 3}\cdot 2\log_5 2=\dfrac{1}{2}\log_2 5\cdot \log_5 2=\dfrac{1}{2}$. 
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 37
+\begin{bt}%[1K6BI-2]
+	Rút gọn các biểu thức sau:
+	\begin{listEX}[2]
+		\item $A=\log _{\tfrac{1}{3}} 5+2 \log _9 25-\log _{\sqrt{3}} \dfrac{1}{5}$;
+		\item $B=\log _{a} M^2+\log _{a^2} M^4$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item $A=\log _{\dfrac{1}{3}} 5+2 \log _9 25-\log _{\sqrt{3}} \dfrac{1}{5}=-\log_35+2\log_35+2\log_35=3\log_35$;
+			\item $B=\log _{a} M^2+\log _{a^2} M^4=2\log_aM+\dfrac{4}{2}\log_aM=4\log_aM$.
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 38
+\begin{bt}%[2D2Y3-1]
+	Tính $P=\log_{2^{2018}}4-\dfrac{1}{1009}+\ln\mathrm{e}^{2018}$.
+	\loigiai{
+		Ta có $P=\log_{2^{2018}} 2^2-\dfrac{1}{1009}+2018\cdot\ln \mathrm{e}=\dfrac{1}{1009}-\dfrac{1}{1009}+2018=2018.$
+	}
+\end{bt}
+%%==========Bài 39
+\begin{bt}%[1K6BI-2]
+	Tính giá trị của các biểu thức sau:
+	\begin{listEX}[2]
+		\item $A=\log _2 3 \cdot \log _3 4 \cdot \log _4 5 \cdot \log _5 6 \cdot \log _6 7 \cdot \log _7 8$;
+		\item $B=\log _2 2 \cdot \log _2 4 \cdots \log _2 2^n$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item Áp dụng công thức $\log_ab\cdot\log_bc=\log_ac$, ta được\\$A=\log _2 3 \cdot \log _3 4 \cdot \log _4 5 \cdot \log _5 6 \cdot \log _6 7 \cdot \log _7 8=\log_28=\log_22^3=3$;
+			\item $B=\log _2 2 \cdot \log _2 4 \cdots \log _2 2^n=\log _2 2^1 \cdot \log _2 2^2 \cdots \log _2 2^n=1\cdot2\cdots n=n!$.
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 40
+\begin{bt}%[1K6BI-2]
+	Viết mỗi biểu thức sau thành lôgarit của một biểu thức (giả thiết các biểu thức đều có nghĩa):
+	\begin{enumerate}
+		\item $A=\ln \left(\dfrac{x}{x-1}\right)+\ln \left(\dfrac{x+1}{x}\right)-\ln \left(x^2-1\right)$; 
+		\item $B=21 \log _3 \sqrt[3]{x}+\log _3\left(9 x^2\right)-\log _3 9$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $A=\ln \left(\dfrac{x}{x-1}\right)+\ln \left(\dfrac{x+1}{x}\right)-\ln \left(x^2-1\right)=\ln\left[\dfrac{\dfrac{x}{x-1}\cdot\dfrac{x+1}{x}}{x^2-1}\right]$
+			\\Hay $A=\ln\left[\dfrac{x+1}{(x+1)(x-1)^2}\right]=-2\ln(x-1)$; 
+			\item $B=21 \log _3 \sqrt[3]{x}+\log _3\left(9 x^2\right)-\log _3 9=\log_3\dfrac{\left(\sqrt[3]{x}\right)^{21}\cdot9x^2}{9}=9\log_3x$.
+		\end{enumerate}
+	}
+\end{bt}
+%%==========Bài 41
+\begin{bt} %[1C6B2-1]
+	Cho $\log _{a} b=2$. Tính:
+	\begin{listEX}[3] 
+		\item $\log _{a}\left(a^{2} b^{3}\right)$;
+		\item $\log _{a} \dfrac{a \sqrt{a}}{b \sqrt[3]{b}}$;
+		\item $\log _{a}(2 b)+\log _{a}\left(\dfrac{b^{2}}{2}\right)$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1] 
+			\item $\log _{a}\left(a^{2} b^{3}\right)=\log _{a}a^2+\log _{a}b^3=2+3\log _{a}b=8$;
+			\item $\log _{a} \dfrac{a \sqrt{a}}{b \sqrt[3]{b}}=\log_a a\sqrt{a}-\log_ab\sqrt{b}=\log_aa^\frac{3}{2}-\log_ab^\frac{4}{3}=\dfrac{3}{2}-\dfrac{4}{3}\log_ab=-\dfrac{7}{6}$;
+			\item $\log _{a}(2 b)+\log _{a}\left(\dfrac{b^{2}}{2}\right)=\log_a2+\log_ab+\log_ab^2-\log_a2=\log_ab+2\log_ab=3\log_ab=6$.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 42
+\begin{bt} %[1C6K2-1]
+	Cho hai số thực dương $a, b$ thoả mãn $a^{3} b^{2}=100$. Tính giá trị của biểu thức $$P=3 \log a+2 \log b.$$
+	\loigiai{
+		Ta có: $a^{3} b^{2}=100$.\\
+		Suy ra $\log a^3b^2=\log 100\Leftrightarrow\log a^3+\log b^2=\log 10^2\Leftrightarrow3\log a+2\log b=2$.\\
+		Vậy $P=2$.
+	}
+\end{bt}
+%%==========Bài 43
+\begin{bt}%[1T6B2-2]
+	Tìm các giá trị của $ x $ để biểu thức sau có nghĩa
+	\begin{listEX}[2]
+		\item[a)] $ \log_3 (1-2x)$;
+		\item[b)] $ \log_{x+1} 5$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item[a)] $ \log_3 (1-2x)$ có nghĩa khi $ 1-2x>0\Leftrightarrow x<\dfrac{1}{2} $;
+			\item[b)] $ \log_{x+1} 5$ có nghĩa khi $ 0<x+1\neq 1\Leftrightarrow \heva{& x>-1 \\ & x\neq 0} $.
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 44
+\begin{bt}%[1T6B2-2]
+	Đặt $ \log 2=a $, $ \log 3=b $. Biểu thị các biểu thức sau theo $ a $ và $ b $.
+	\loigiai{
+		\begin{listEX}[1]
+			\item[a)] $ \log_4 9=\dfrac{\log 9}{\log 4}=\dfrac{\log 3^2}{\log 2^2}=\dfrac{2\log 3}{2\log 2}=\dfrac{b}{a}$;
+			\item[b)] $ \log_6 12=\dfrac{\log 12}{\log 6}=\dfrac{2\log 2+\log 3}{\log 2+\log 3}=\dfrac{2a+b}{a+b}$;
+			\item[c)] $ \log_5 6=\dfrac{\log 6}{\log 5}=\dfrac{\log 2+\log 3}{\log (2+3)}$.\\
+			Lại có $ \log 2=a\Rightarrow 10^a=2 $ và $ \log 3=b\Rightarrow 10^b=3 $. Do đó
+			$$ \log_5 6=\dfrac{\log 6}{\log 5}=\dfrac{\log 2+\log 3}{\log 10 -\log 2}=\dfrac{a+b}{1-a}.$$
+		\end{listEX}
+	}
+\end{bt}
+%%==========Bài 45
+\begin{bt}%[2D2K3]
+	Cho $\log_ab=5$. Tính giá trị của biểu thức $\log_{\sqrt{a}}\left(b^4\sqrt[3]{a}\right)$.
+	\loigiai{Ta có $\log_{\sqrt{a}}\left(b^4\sqrt[3]{a}\right)=2\log_ab^4+2\log_a\sqrt[3]{a}=8\log_ab+\dfrac{2}{3}=\dfrac{122}{3}$.}
+\end{bt}
+%%==========Bài 46
+\begin{bt}%[2D2K3-2]
+	Cho ba số $a+\log _23$, $a+\log _43$, $a+\log _83$ theo thứ tự lập thành một cấp số nhân. Tìm công bội của cấp số nhân đó.
+	\loigiai{
+		Theo giả thiết ta có $$\left(a+\log_43\right)^2=\left(a+\log_23\right)\left(a+\log_83\right).$$
+		Suy ra 
+		\begin{eqnarray*}
+			&&a^2+2a\log _43+\left(\log_43\right)^2=a^2+a\left(\log_23+\log_83\right)+\log _23\cdot \log _83\\
+			&\Leftrightarrow& a\log _23+\dfrac{1}{4}\left(\log_23\right)^2=a\dfrac{4}{3}\log _23+\dfrac{1}{3}\left(\log_23\right)^2\\
+			&\Leftrightarrow& \dfrac{1}{3}a=\left(\dfrac{1}{4}-\dfrac{1}{3}\right)\log _23\\
+			&\Leftrightarrow& a=-\dfrac{1}{4}\log _23.
+		\end{eqnarray*}	
+		Do đó $a+\log _23=\dfrac{3}{4}\log _23$ và $a+\log _43=\dfrac{1}{4}\log _23$. \\
+		Suy ra công bội của cấp số nhân bằng $\dfrac{1}{3}$.
+	}
+\end{bt}
+%%==========Bài 47
+\begin{bt}%[1K6KI-3]
+	Biết rằng khi độ cao tăng lên, áp suất không khí sẽ giảm và công thức tính áp suất dựa trên độ cao là $$ a=15500(5-\log p), $$ trong đó $a$ là độ cao so với mực nước biển (tính bằng mét) và $p$ là áp suất không khí (tính bằng pascal). Tính áp suất không khí ở đỉnh Everest có độ cao $8850 \mathrm{~m}$ so với mực nước biển.
+	\loigiai{Đỉnh Everest có độ cao $8850 \mathrm{~m}$ so với mực nước biển suy ra
+		$$8850=15500(5-\log p)\Leftrightarrow \log p=\dfrac{1373}{310}\Leftrightarrow p=26855{,}44\mathrm{~(pascal)}.$$
+		Áp suất không khí ở đỉnh Everest là $p=26855{,}44\mathrm{~(pascal)}$.
+	}
+\end{bt}
+%%==========Bài 48
+\begin{bt}%[1K6KI-3]
+	Mức cường độ âm $L$ đo bằng decibel ($\mathrm{dB}$) của âm thanh có cường độ $I$ (đo bằng oát trên mét vuông, kí hiệu là $\mathrm{W}/\mathrm{m}^2$) được định nghĩa như sau: $$ L(I)=10 \log \dfrac{I}{I_0}, $$ trong đó $I_0=10^{-12} \mathrm{~W}/\mathrm{m}^2$ là cường độ âm thanh nhỏ nhất mà tai người có thể phát hiện được (gọi là ngưỡng nghe). Xác định mức cường độ âm của mỗi âm sau:
+	\begin{enumerate}
+		\item Cuộc trò chuyện bình thường có cường độ $I=10^{-7} \mathrm{~W} / \mathrm{m}^2$.
+		\item Giao thông thành phố đông đúc có cường độ $I=10^{-3} \mathrm{~W} / \mathrm{m}^2$. 
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Cuộc trò chuyện bình thường có cường độ $I=10^{-7} \mathrm{~W} / \mathrm{m}^2$ có mức cường độ âm là
+			$$ L(I)=10 \log \dfrac{10^{-7}}{10^{-12}}=50~(\mathrm{dB}).$$ 
+			\item Giao thông thành phố đông đúc có cường độ $I=10^{-3} \mathrm{~W} / \mathrm{m}^2$
+			có mức cường độ âm là
+			$$ L(I)=10 \log \dfrac{10^{-3}}{10^{-12}}=90~(\mathrm{dB}).$$
+		\end{enumerate}
+	}
+\end{bt}
+
+%%==========Bài 49
+\begin{bt}%[1T6B2-3]
+	\begin{listEX}[1]
+		\item[a)] Nước cất có nồng độ H$^+ $ là $ 10^{-7} $ mol/L. Tính nồng độ pH của nước cất.
+		\item[b)] Một dung dịch có nồng độ H$^+ $ gấp $ 20 $ lần nồng độ H$^+ $ của nước cất. Tính pH của dung dịch đó. 
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item[a)] Ta có $ \text{pH}=-\log[\text{H}^+]=-\log 10^{-7} =7 $.
+			\item[b)] Nồng độ $ \text{H}^+ $ của dung dịch là $ 20\cdot 10^{-7} $ mol/L. Độ pH của dung dịch là $$ \text{pH}=-\log[20\cdot 10^{-7}]\approx 5{,}7 .$$ 
+		\end{listEX}
+	}
+\end{bt}
+
+%%==========Bài 50
+\begin{bt} %[1C6T2-3]
+	Trong nuôi trồng thuỷ sản, độ $\mathrm{pH}$ của môi trường nước sẽ ảnh hưởng đến sức khoẻ và sự phát triển của thuỷ sản. Độ $\mathrm{pH}$ thích hợp cho nước trong đầm nuôi tôm sú là từ $7{,}2$ đến $8{,}8$ và tốt nhất là trong khoảng từ $7{,}8$ đến $8{,}5$. Phân tích nồng độ $\left[\mathrm{H}^{+}\right]$ trong một đầm nuôi tôm sú, ta thu được $\left[\mathrm{H}^{+}\right]=8 \cdot 10^{-8}$ \textit{(Nguồn: \href{https://nongnghiep.farmvina.com}{https://nongnghiep.farmvina.com})}. Hỏi độ pH của đầm đó có thích hợp cho tôm sú phát triển không?
+	\loigiai{
+		Độ pH của đầm là: $\mathrm{pH}=-\log \left[\mathrm{H}^{+}\right]=-\log \left( 8\cdot 10^{-8}\right)\approx 7{,}1$.\\
+		Do vậy, độ pH của đầm không thích hợp cho tôm sú phát triển.
+	}
+\end{bt}
+%%==========Bài 51
+\begin{bt} %[1C6T2-3]
+	Một vi khuẩn có khối lượng khoảng $5 \cdot 10^{-13}$ gam và cứ 20 phút vi khuẩn đó tự nhân đôi một lần \textit{(Nguồn: Câu hỏi và bài tập vi sinh học, NXB ĐHSP, 2008)}. Giả sử các vi khuẩn được nuôi trong các điều kiện sinh trưởng tối ưu và mỗi con vi khuẩn đều tồn tại trong ít nhất 60 giờ. Hỏi sau bao nhiêu giờ khối lượng do tế bào vi khuẩn này sinh ra sẽ đạt tới khối lượng của Trái Đất (lấy khối lượng của Trái Đất là $6 \cdot 10^{27} \mathrm{gam}$) (làm tròn kết quả đến hàng đơn vị)?
+	\loigiai{
+		Số lần phân chia: $N=N_0 \cdot 2^n \Rightarrow n=\log_2\left(\dfrac{N}{N_0}\right)=\log_2\left(\dfrac{6 \cdot 10^{27}}{5 \cdot 10^{-13}}\right)=\log_2\left(1{,}2\cdot 10^{40}\right)\approx 133$.\\
+		Thời gian cần thiết là: $133: 3\approx 44{,}3$ giờ.\\
+		Vậy sau 45 giờ thì khối lượng do tế bào vi khuẩn này sinh ra sẽ đạt tới khối lượng của Trái Đất.
+	}
+\end{bt}

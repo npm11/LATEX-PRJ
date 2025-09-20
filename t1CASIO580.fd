@@ -1,0 +1,4 @@
+\ProvidesFile{t1CASIO580.fd}
+\DeclareFontFamily{T1}{CASIO580}{}
+\DeclareFontShape{T1}{CASIO580}{m}{n}{ <-> CASIO580}{}
+\pdfmapline{+CASIO580\space <CASIO580.ttf\space <T1-WGL4.enc}

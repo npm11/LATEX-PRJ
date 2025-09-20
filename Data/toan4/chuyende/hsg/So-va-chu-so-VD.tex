@@ -1,0 +1,532 @@
+\begin{name}
+	{BÀI TẬP VÍ DỤ}
+	{SỐ VÀ CHỮ SỐ}
+	{TOÁN 4}
+	{\namhoc}
+\end{name}
+
+\begin{dang}
+	{Bài toán lập số}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Gọi số cần tìm là $\overline{abc}$ ($a\ne 0$, $a$, $b$, $c<10$) (giả sử cần tìm số có ba chữ số)
+			\item Số cách chọn chữ số $a$ là $m$.
+			\item Số cách chọn chữ số $b$ là $n$.
+			\item Số cách chọn chữ số $c$ là $p$.
+			\item Số các số $\overline{abc}$ thỏa mãn yêu cầu đề bài là $m\times n\times p$
+		\end{listEX}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Cho $4$ chữ số $0$, $8$, $6$, $5$.  
+	Có thể tạo bao nhiêu số có $3$ chữ số từ các chữ số đã cho, giả sử rằng:  
+	\begin{enumerate}[a)]
+		\item Có thể lặp lại các chữ số?
+		\item Không được lặp lại các chữ số?
+	\end{enumerate}
+	\loigiai{
+	Gọi số có ba chữ số cần tìm là $\overline{abc}$.
+	\begin{enumerate}[a)]
+		\item Chọn chữ số $a$ có $3$ cách chọn (một trong ba số $8$, $6$, $5$, chữ số $a$ phải khác $0$).\\
+		Chọn chữ số $b$ có $4$ cách chọn.\\
+		Chọn chữ số $c$ có $4$ cách chọn.\\
+		Số các chữ số có $3$ chữ số thỏa mãn đề bài là $3\times 4\times 4 = 48$ (số).
+		\item Chọn chữ số $a$ có $3$ cách chọn (một trong ba số $8$, $6$, $5$, chữ số $a$ phải khác $0$).\\
+		Chọn chữ số $b$ có $3$ cách chọn.\\
+		Chọn chữ số $c$ có $2$ cách chọn.\\
+		Số các chữ số có $3$ chữ số thỏa mãn đề bài là $3\times 3\times 2 = 18$ (số).
+	\end{enumerate}
+	
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Bài toán chia hết}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Một số là bội của $a$ thì sẽ chia hết cho $a$.
+			\item Một số là bội của hai số $a$ và $b$ thì sẽ chia hết cho $ab$.
+		\end{listEX}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Tìm số nhỏ hơn $29$ và lớn hơn $0$ là bội của $3$ và $5$.
+	\loigiai{
+		Số là bội của $3$ và $5$ thì sẽ chia hết cho $15$.\\
+		Các số là bội của $3$ và $5$ là $15$; $30$; $45$; $\ldots$\\
+		Vì số đó nhỏ hơn $29$ nên số cần tìm là $15$.
+		
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Bài toán số trang sách}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Trang sách gồm trang chẵn và trang lẻ.
+			\item Số chữ số để đánh số trang.
+			\begin{itemize}
+				\item Từ $1$ đến $9$ có $9$ số có một chữ số, nên sử dụng $9\times 1 = 9$ chữ số.
+				\item Từ $10$ đến $99$ có $90$ số có hai chữ số, nên sử dụng $90\times 2=180$ chữ số.
+				\item $\ldots$
+			\end{itemize}
+		\end{listEX}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Khuê có một cuốn sách và cần dùng $240$ chữ số để đánh dấu số trang hết toàn bộ cuốn sách (bắt đầu từ $1$). Khuê đã đọc đến trang $78$ của cuốn sách đó. Hỏi Khuê cần đọc hết bao nhiêu trang nữa để hoàn thành cuốn sách đó? 
+	\loigiai{
+		Các trang có một chữ số là: $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$. Có $9$ trang. \\
+		Để đánh các trang có $1$ chữ số, ta dùng số chữ số là:
+		\[
+		1 \times 9 = 9 \, \text{(chữ số)}.
+		\]
+		Các trang có $2$ chữ số là: $10$, $11$, $12$, $\ldots$, $99$. Có số trang là:
+		\[
+		(99 - 10) : 1 + 1 = 90 \, \text{(trang)}.
+		\]
+		Số chữ số để đánh các trang có $2$ chữ số là:
+		\[
+		2 \times 90 = 180 \, \text{(chữ số)}.
+		\]
+		Số chữ số còn lại để đánh các trang có $3$ chữ số. Số chữ còn lại là:
+		\[
+		240 - (180 + 9) = 51 \, \text{(chữ số)}.
+		\]
+		Số trang có $3$ chữ số là:
+		\[
+		51 : 3 = 17 \, \text{(trang)}.
+		\]
+		Cuốn sách có số trang là:
+		\[
+		9 + 90 + 17 = 116 \, \text{(trang)}.
+		\]
+		Khuê cần đọc thêm số trang là:
+		\[
+		116 - 78 = 38 \, \text{(trang)}.
+		\]
+		Đáp số: $38$ trang.
+	}
+\end{vd}
+
+\begin{dang}
+	{Bài toán chữ số tận cùng của một tích}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định chữ số tận cùng của các thừa số.
+			\item Chia nhóm
+			\begin{itemize}
+				\item Chữ số $2$ ở hàng đơn vị ta chia nhóm $4$: 
+				\(\big(2 \times 2 \times 2 \times 2\big) = 16\)
+				\item Chữ số $3$ ở hàng đơn vị ta chia nhóm $4$: 
+				\(\big(3 \times 3 \times 3 \times 3\big) = 81\)
+				\item Chữ số $4$ ở hàng đơn vị ta chia nhóm $2$: 
+				\(\big(4 \times 4\big) = 16\)
+				\item Chữ số $7$ ở hàng đơn vị ta chia nhóm $4$: 
+				\(\big(7 \times 7 \times 7 \times 7\big) = 2\,401\)
+				\item Chữ số $8$ ở hàng đơn vị ta chia nhóm $4$: 
+				\(\big(8 \times 8 \times 8 \times 8\big) = 4\,096\)
+				\item Chữ số $9$ ở hàng đơn vị ta chia nhóm $2$: 
+				\(\big(9 \times 9\big) = 81\)
+			\end{itemize}
+			\item Xác định số thừa số của một dãy
+			\[
+			\text{Số thừa số của dãy} = \dfrac{\big(\text{Số cuối} - \text{Số đầu}\big)}{\text{khoảng cách}} + 1
+			\]
+			\[
+			\text{Khoảng cách} \;=\; \text{Số liền sau} \;-\; \text{Số liền trước}
+			\]
+			\item Chia số thừa số cho số phần tử trong nhóm để tìm số dư.
+			\item Xác định chữ số cuối cùng của một tích.
+		\end{listEX}
+	\end{pp}
+\begin{luuy}
+	\begin{itemize}
+		\item Để tìm quy luật số cuối cùng của một tích ta có thể tìm số tận cùng bằng cách nhân dần các số để tìm ra quy luật của số thứ tự.
+		\item Ví dụ $2\times2\times2\times2\cdots\times2$
+		\begin{center}			
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\foreach \i/\l in {0/2,1/4,2/8,3/6,4/2,5/4,6/8,7/6}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .7cm] (c\i) at (\i,0) {\l};
+					
+				}
+				\draw[-stealth] (c0.90) to[bend left = 30] node[midway,above] {$\times 2$} (c1.90);
+				\draw[-stealth] (c1.90) to[bend left = 30] node[midway,above] {$\times 2$} (c2.90);
+				\draw[-stealth] (c2.90) to[bend left = 30] node[midway,above] {$\times 2$} (c3.90);
+				\draw[-stealth] (c3.90) to[bend left = 30] node[midway,above] {$\times 2$} (c4.90);
+				\draw[-stealth] (c4.90) to[bend left = 30] node[midway,above] {$\times 2$} (c5.90);
+				\draw[-stealth] (c5.90) to[bend left = 30] node[midway,above] {$\times 2$} (c6.90);
+				\draw[-stealth] (c6.90) to[bend left = 30] node[midway,above] {$\times 2$} (c7.90);
+			\end{tikzpicture}
+		\end{center}
+		Vây số tận cùng của tích các thừa số này là lặp lại bộ số $(2,4,8,6)$.
+	\end{itemize}
+\end{luuy}
+\end{dang}
+
+\begin{vd}
+	Tìm chữ số tận cùng của tích: $12 \times 22 \times 32 \times \dots \times 152$.
+	\loigiai{
+		Số các thừa số của tích là:
+		\[
+		(152 - 12) : 10 + 1 = 15 \text{ (thừa số)}
+		\]
+		Ta có:
+		\[
+		15 : 4 = 3 \quad (\text{dư }3)
+		\]
+		Suy ra chữ số tận cùng của tích trên bằng chữ số tận cùng của:
+		\[
+		6 \times 2 \times 2 \times 2 = 48.
+		\]
+		Vậy, chữ số tận cùng của tích trên là: $8$.
+	}
+\end{vd}
+
+\begin{vd}
+	Tìm chữ số tận cùng của tích: $54 \times 64 \times 74 \times \dots \times 884$.
+	\loigiai{
+		Ta có lưu đồ
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\n{4}
+				\foreach \i/\l in {0/4,1/6,2/4,3/6,4/4,5/6,6/4,7/6}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = .7cm] (c\i) at (\i,0) {\l};
+				}
+				\draw[-stealth] (c0.90) to[bend left = 30] node[midway,above] {$\times \n$} (c1.90);
+				\draw[-stealth] (c1.90) to[bend left = 30] node[midway,above] {$\times \n$} (c2.90);
+				\draw[-stealth] (c2.90) to[bend left = 30] node[midway,above] {$\times \n$} (c3.90);
+				\draw[-stealth] (c3.90) to[bend left = 30] node[midway,above] {$\times \n$} (c4.90);
+				\draw[-stealth] (c4.90) to[bend left = 30] node[midway,above] {$\times \n$} (c5.90);
+				\draw[-stealth] (c5.90) to[bend left = 30] node[midway,above] {$\times \n$} (c6.90);
+				\draw[-stealth] (c6.90) to[bend left = 30] node[midway,above] {$\times \n$} (c7.90);
+			\end{tikzpicture}
+		\end{center}
+		Từ lưu đồ ta thấy số tận cùng của tích các thừa số này là sự lặp lại bộ hai số $(4,6)$
+		Số các thừa số của tích là:
+		\[
+		(884 - 54) : 10 + 1 = 84 \text{ (thừa số)}
+		\]
+		Ta có $84 : 2 = 42$
+		Vậy, tích có tận cùng là $6$.
+	\begin{luuy}
+		\begin{itemize}
+			\item Tích của các thừa số chẵn có chữ số tận cùng là $4$ thì tích có tận cùng là $6$; còn nếu các thừa số lẻ có chữ số tận cùng là $4$ thì tích có tận cùng là $4$.
+		\end{itemize}
+	\end{luuy}
+	}
+	
+\end{vd}
+
+
+\begin{dang}
+	{Bài toán số chữ số $0$ tận cùng của một tích}
+\begin{itemize}
+	\item Tích một số chẵn với một số có tận cùng là $5$ thì kết quả của tích có tận cùng là chữ số $0$.
+	\item Tích các thừa số trong đó có ít nhất một thừa số có tận cùng bằng $0$ thì tích đó có tận cùng là chữ số $0$.
+	\item Một số chẵn có thể phân tích thành tích của một hay nhiều thừa số $2$ với thừa số khác.
+	\item Trong một tích có chứa thừa số $2$ và có thừa số $5$, thì cứ một cặp thừa số $\bigl(2 \times 5\bigr)$ cho ta một chữ số $0$ tận cùng.
+	\item Tích chứa các thừa số đều là số lẻ trong đó có chứa thừa số là $5$ hoặc không có chứa thừa số $5$ thì tận cùng không có chữ số $0$.
+	\item Tích có chứa các thừa số chẵn (và các thừa số lẻ nhưng không chứa thừa số là $5$ hoặc khi phân tích các thừa số khác trong tích cũng không có thừa số là $5$) thì tích cũng không có chữ số $0$ tận cùng.
+	\item Tích có các thừa số chẵn và các thừa số lẻ, trong đó có chứa thừa số $5$ (hoặc khi phân tích có chứa thừa số là $5$).
+	\begin{enumerate}
+		\item \textbf{Trường hợp 1:}  
+		Số các thừa số $2$ và các thừa số $5$ trong một tích sau khi phân tích mà bằng nhau thì số chữ số $0$ tận cùng bằng chính số lượng của các thừa số $2$ hoặc thừa số $5$ trong tích đó.
+		\item \textbf{Trường hợp 2:}  
+		Nếu số thừa số $2$ ít hơn số thừa số $5$ tham gia trong tích (sau khi phân tích) thì số chữ số $0$ tận cùng của tích chính bằng số chữ số $2$ trong tích.
+		\item \textbf{Trường hợp 3:}  
+		Nếu số thừa số $5$ tham gia trong tích ít hơn số thừa số $2$ (sau khi phân tích) thì số chữ số $0$ tận cùng của tích chính bằng số thừa số $5$ tham gia trong tích.
+	\end{enumerate}
+\end{itemize}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Dồn các thừa số chẵn và các thừa số tận cùng bằng $5$ về một phía, 
+			các thừa số lẻ còn lại về một phía.
+			\item Phân tích các thừa số có tận cùng bằng $5$ thành các thừa số $5$ 
+			và các thừa số lẻ khác.
+			\item Phân tích các thừa số chẵn thành các thừa số chẵn khác $0$ nhỏ nhất (bằng $2$) và các thừa số khác.
+			\item Ghép các thừa số $2$ và các thừa số $5$ trong tích (sau khi phân tích) để tìm số cặp thừa số $(2 \times 5)$, rồi kết luận tích có bao nhiêu chữ số $0$ tận cùng. Trong tích có bao nhiêu cặp thừa số $2 \times 5$ thì có bấy nhiêu chữ số $0$ tận cùng.
+		\end{listEX}
+	\end{pp}
+
+\end{dang}
+
+
+\begin{vd}
+	Tích sau có tận cùng là bao nhiêu chữ số $0$:
+	\[
+	11 \times 13 \times 15 \times 17 \times 21 \times 25 \times 29 \times 31 \times 39\times 43 \times 57
+	\]
+	\loigiai{
+		\begin{phantich}
+			\begin{itemize}
+				\item Tích này chứa các thừa số đều là số lẻ
+				\item Tích có chứa thừa số $5$
+			\end{itemize}
+		\end{phantich}
+		Vậy số tận cùng của tích trên là $5$.\\
+		Do đó, tích trên không có chữ số $0$ nào ở tận cùng.
+	}
+\end{vd}
+
+\begin{vd}
+	Tích sau có tận cùng là bao nhiêu chữ số $0$:
+	\[
+	13 \times 17 \times 33 \times 39 \times 41 \times 49 \times 53 \times 57 \times 59
+	\]
+	
+	\loigiai{
+		\begin{phantich}
+			\begin{itemize}
+				\item Tích này chứa các thừa số đều là số lẻ.
+				\item Tích không có chứa thừa số $5$
+			\end{itemize}
+		\end{phantich}
+		Tích này có số tận cùng là số lẻ nên sẽ không có chữ số $0$ nào. 
+	}
+\end{vd}
+
+
+
+
+\begin{vd}
+	Tích sau có tận cùng là bao nhiêu chữ số $0$:
+	\[
+	14 \times 17 \times 22 \times 23 \times 24 \times 26 \times 27 \times 29
+	\]
+	
+	\loigiai{
+		\begin{phantich}
+			\begin{itemize}
+				\item Tích này chứa các thừa số lẻ và chẵn.
+				\item Tích không có chứa thừa số $5$
+			\end{itemize}
+		\end{phantich}
+		Vậy tích này không có chữ số $0$ nào ở tận cùng.
+	}
+\end{vd}
+
+
+\begin{vd}
+	Tích sau có tận cùng là bao nhiêu chữ số $0$:
+	\[
+	2 \times 3 \times 5 \times 10 \times 15 \times 16 \times 25 \times 35 \times 39 \times 41 \times 47
+	\]
+	
+	\loigiai{
+		\begin{listEX}[1]
+			\item Dồn các thừa số chẵn và các thừa số tận cùng bằng $5$ về một phía, 
+			các thừa số lẻ còn lại về một phía.
+			\[
+			2 \times 10 \times 16 \times 5 \times 15 \times 25 \times 35 \times 3 \times 39 \times 41 \times 47
+			\]
+			\item Phân tích các thừa số có tận cùng bằng $5$ thành các thừa số $5$ 
+			và các thừa số lẻ khác.
+			\[
+			2 \times 10 \times 16 \times 5 \times (3\times 5) \times (5\times5) \times (5\times7) \times 3 \times 39 \times 41 \times 47
+			\]
+			\item Phân tích các thừa số chẵn thành các thừa số chẵn khác $0$ nhỏ nhất (bằng $2$) và các thừa số khác.
+			\[
+			2 \times (2\times5) \times (2\times 2\times 2\times 2) \times 5 \times (3\times 5) \times (5\times5) \times (5\times7) \times 3 \times 39 \times 41 \times 47
+			\]
+			\item Đếm số $5$ và đếm số $2$ để xác định số cặp $(5\times 2)$ trong tích trên.
+			\begin{itemize}
+				\item Có $6$ số $2$.
+				\item Có $6$ số $5$.
+			\end{itemize}
+			Vậy có $6$ cặp $(5\times 2)$.\\
+			Suy ra tích trên có $6$ chữ số $0$ ở tận cùng.
+		\end{listEX}
+	}
+	
+\end{vd}
+
+
+\begin{vd}
+	Tích sau có tận cùng là bao nhiêu chữ số $0$:
+	\[
+	1 \times 2 \times 3 \times \dots \times 99 \times 100
+	\]
+	
+	\loigiai{
+		\textbf{Hướng dẫn:}\\
+		Các số chia hết cho $5$ là: $5, 10, 15, \dots, 100$.\\
+		Ta có:
+		\[
+		\bigl((100 - 5) : 5\bigr) + 1 = 20 \text{ (số)}
+		\]
+		Trong đó, các số $25, 50, 75, 100$ có thể phân tích thành $5^2$, nghĩa là mỗi số này đóng góp thêm $1$ thừa số $5$. Như vậy, có thêm $4$ thừa số $5$.\\[6pt]
+		Do số thừa số $2$ là rất lớn (bảo đảm đủ để ghép với $5$), nên tổng số cặp $(2 \times 5)$ là $20 + 4 = 24$.\\
+		Vậy, tích trên có tận cùng là $24$ chữ số $0$.
+	}
+	
+\end{vd}
+
+
+\begin{dang}
+	{Bài toán chữ số tận cùng của biểu thức}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định các tổng và tích trong biểu thức.
+			\item Tìm số tận cùng của tổng và của tích trong biểu theo quy tắc.
+			\item Xác định chữ số tận cùng của biểu thức.
+		\end{listEX}
+	\end{pp}
+	
+\end{dang}
+
+
+\begin{vd}
+	Không thực hiện các phép tính, hãy cho biết chữ số hàng đơn vị của mỗi kết quả sau:
+	
+	\begin{enumerate}[a)]
+		\item $\left(2011+2012+2013+\dots+2019\right)-\left(21+32+43+\dots+98+19\right)$ \item
+		\[
+		\left(12+23+34+\dots+89+91\right)
+		\times 91\times 73\times 55\times 37\times 19
+		\]
+		\item $123\times 235\times 347\times 457\times 561-71\times 73\times 75\times 77\times 79$
+	\end{enumerate}
+	\loigiai{
+	\begin{enumerate}[a)]
+		\item Biểu thức gồm hai tổng
+		\begin{itemize}
+			\item $\left(2\,011 + 2\,012 + 2\,013 + \dots + 2\,019\right)$ 
+			\item $\left(21 + 32 + 43 + \dots + 98 + 19\right)$ 
+		\end{itemize} 
+		Hai tổng này đều có chữ số hàng đơn vị là $5$. \\
+		Do đó, hiệu của hai tổng này có tận cùng $= 5 - 5 = 0$.
+		\item Biểu thức gồm một tổng và một tích
+		\begin{itemize}
+			\item $\left(12 + 23 + 34 + \dots + 89 + 91\right)$.
+			\item $91 \times 73 \times 55 \times 37 \times 19$.
+		\end{itemize}
+		Tổng có chữ số tận cùng bằng $5$.\\
+		Tích có chữ số tận cùng bằng $5$.\\
+		Nên kết quả cũng có tận cùng là $5$.
+		\item Biểu thức gồm hiệu hai tích
+		\begin{itemize}
+			\item $\left(123 \times 235 \times 347 \times 457 \times 561\right)$
+			\item $\left(71 \times 73 \times 75 \times 77 \times 79\right)$
+		\end{itemize}
+		Các thừa số 
+		$123$, $235$, $347$, $457$, $561$ đều có tận cùng là $5$.\\
+		Các thừa số
+		$71$, $73$, $75$, $77$, $79$ 
+		cũng có tận cùng là $5$.\\
+		Vì vậy, hiệu 
+		$\left(123 \times 235 \times 347 \times 457 \times 561\right)
+		- 
+		\left(71 \times 73 \times 75 \times 77 \times 79\right)$
+		cũng có chữ số tận cùng bằng $5 - 5 = 0$.
+	\end{enumerate}
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Bài toán liên quan tới chữ cái, hình học}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Quan sát tìm ra quy luật của các chữ, các hình.
+			\item Xác định các chữ số.
+		\end{listEX}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Dạng toán này đòi hỏi tư duy logic để loại bỏ các kết quả sai. 
+			\item Đối với phép cộng, số để nhớ cao nhất là $1$.
+			\item Đối với phép nhân số để nhớ cao nhất là $8$.
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+
+\begin{vd}[Pilympiad-V2-2025]
+	Trong hai phép tính sau, các chữ cái khác nhau đại diện cho các chữ số khác nhau:
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,inner sep=-2pt]
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (31) at (1,2) {};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (32) at (2,2) {$O$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (33) at (3,2) {$N$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (34) at (4,2) {$E$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (35) at (5,2) {};
+			
+			
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (20) at (0,1) {$+$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (21) at (1,1) {$F$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (22) at (2,1) {$O$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (23) at (3,1) {$U$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (24) at (4,1) {$R$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (26) at (5,1) {};
+			
+			
+			
+			
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (12) at (1,0) {$F$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (13) at (2,0) {$I$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (14) at (3,0) {$V$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (15) at (4,0) {$E$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (16) at (5,0) {};
+			
+			\draw (0,1)--++(5,0)
+			(0,0)--++(5,0)
+			
+			;
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,inner sep=-2pt]
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (31) at (1,2) {};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (32) at (2,2) {$O$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (33) at (3,2) {$N$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (34) at (4,2) {$E$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (35) at (5,2) {};
+			
+			
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (20) at (0,1) {$\times$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (21) at (1,1) {};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (22) at (2,1) {};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (23) at (3,1) {};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (24) at (4,1) {$4$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (26) at (5,1) {};
+			
+			
+			
+			
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (12) at (1,0) {$F$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (13) at (2,0) {$O$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (14) at (3,0) {$U$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (15) at (4,0) {$R$};
+			\node[rectangle, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm] (16) at (5,0) {};
+			
+			\draw (0,1)--++(5,0)
+			(0,0)--++(5,0)
+			
+			;
+		\end{tikzpicture}
+	\end{center}
+	Hỏi chữ $O$ đại diện cho chữ số nào?
+	\loigiai{
+	$E+R=\ldots E$ nên $R=0$.\\
+	$E\times 4=\ldots R$ nên $E=0$ (loại) hoặc $E=5$ (thỏa mãn).\\
+	Dựa vào phép tính cộng $O+O=FI$ hoặc $O+O+1=FI$ nên $F=1$.\\
+	Từ phép nhân ta thấy $4\times N$ sẽ được số $U$ nhớ $0$, $1$, $2$, $3$.
+	\begin{itemize}
+		\item $4\times O+3=FO$: Có $O=9$ thỏa mãn, suy ra $F=3$ (loại).
+		\item $4\times O+2=FO$: Có $O=6$ thỏa mãn, suy ra $F=2$ (loại).
+		\item $4\times O+1=FO$: Có $O=3$ thỏa mãn, suy ra $F=1$.
+		\item $4\times O+0=FO$: Không số nào thỏa mãn.
+	\end{itemize}
+	Vậy $O$ đại diện cho chữ số $3$.
+	}
+\end{vd}
+
+
+

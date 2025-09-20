@@ -1,0 +1,309 @@
+%=================================
+\begin{name}
+	{PHIẾU BÀI TẬP}
+	{PHÉP NHÂN SỐ TỰ NHIÊN}
+	{TOÁN 6 - CẤP ĐỘ A}
+	{\namhoc}
+\end{name}
+
+
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]
+\vspace*{1 cm}
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Học sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{ex}{0}
+\setcounter{ex}{0}
+\begin{ex}
+	Tam giác $ABC$ được gọi là tam giác đều khi có
+	\choice
+	{$AB=BC$}
+	{$AB > BC > CA$}
+	{\True $AB=BC=CA$}
+	{Ba góc không bằng nhau}
+	\loigiai{
+		Theo định nghĩa, tam giác đều là tam giác có $3$ cạnh bằng nhau. Vì vậy, phương án $AB=BC=CA$ là đáp án đúng.
+	}
+\end{ex}
+
+\begin{ex}
+	Số đo mỗi góc trong một tam giác đều là bao nhiêu?
+	\choice
+	{$90^{\circ}$}
+	{\True $60^{\circ}$}
+	{$45^{\circ}$}
+	{$180^{\circ}$}
+	\loigiai{
+		Một tính chất quan trọng của tam giác đều là có $3$ góc bằng nhau và mỗi góc đều bằng $60^{\circ}$.
+	}
+\end{ex}
+
+\begin{ex}
+	Một tam giác đều $MNP$ có độ dài cạnh $MN=7$\,cm. Hỏi độ dài cạnh $MP$ là bao nhiêu?
+	\choice
+	{$14$\,cm}
+	{$21$\,cm}
+	{\True $7$\,cm}
+	{$3{,}5$\,cm}
+	\loigiai{
+		Vì tam giác $MNP$ là tam giác đều nên tất cả các cạnh của nó đều bằng nhau. Do đó, $MN=NP=MP=7$\,cm.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong các tam giác có độ dài ba cạnh sau đây, tam giác nào là tam giác đều?
+	\choice
+	{$3$ cm, $4$ cm, $5$ cm}
+	{$5$ cm, $5$ cm, $6$ cm}
+	{\True $8$ cm, $8$ cm, $8$ cm}
+	{$7$ cm, $8$ cm, $9$ cm}
+	\loigiai{
+		Tam giác đều là tam giác có độ dài ba cạnh bằng nhau. Trong các phương án, chỉ có tam giác với độ dài các cạnh là $8$ cm, $8$ cm, $8$ cm thỏa mãn điều kiện này.
+	}
+\end{ex}
+
+\begin{ex}
+	Tính chu vi của một tam giác đều có cạnh dài $9$\,cm.
+	\choice
+	{$18$\,cm}
+	{$9$\,cm}
+	{\True $27$\,cm}
+	{$81$\,cm}
+	\loigiai{
+		Chu vi của tam giác đều được tính bằng cách lấy độ dài một cạnh nhân với $3$.
+		\\Vậy chu vi là: $9 \times 3 = 27$\,(cm).
+	}
+\end{ex}
+
+\begin{ex}
+	Chu vi của một tam giác đều là $30$\,cm. Hỏi độ dài một cạnh của tam giác đó là bao nhiêu?
+	\choice
+	{$30$\,cm}
+	{\True $10$\,cm}
+	{$15$\,cm}
+	{$3$\,cm}
+	\loigiai{
+		Chu vi của tam giác đều bằng độ dài cạnh nhân với $3$. Ngược lại, để tìm độ dài một cạnh, ta lấy chu vi chia cho $3$.
+		\\Vậy độ dài một cạnh là: $30 : 3 = 10$\,(cm).
+	}
+\end{ex}
+
+\begin{ex}
+	Hình nào sau đây là hình tam giác đều
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path (0:0) coordinate (B)
+			+(0:3) coordinate (C)
+			+(80:2.5) coordinate (A)
+			;
+			\draw (A)--(B)--(C)--cycle
+			;
+			\foreach \x/\g in {B/180,C/0,A/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $a$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\canh{3}
+			\path 
+			(0:0) coordinate (B)
+			+(0:\canh) coordinate (C)
+			++([turn]120:\canh) coordinate (A)
+			;
+			\draw (A)--(B)--(C)--cycle
+			;
+			\foreach \x/\g in {A/90,B/180,C/0}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $b$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			
+			\path 
+			(0,0) coordinate (A)
+			+(0:3) coordinate (B)
+			+(90:3) coordinate (C)
+			;
+			\draw (A)--(B)--(C)--cycle
+			pic[draw,angle radius = 8pt]{right angle = B--A--C}
+			;
+			\foreach \x/\g in {A/180,B/0,C/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $c$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			
+			\tikzset{
+				markx/.pic={\draw (45:.1)--(-135:.1) (-45:.1)--(135:.1);},
+				markl/.pic={\draw (90:.1)--(-90:.1);},
+				markll/.pic={
+					\draw[shift={(180:.02)}] (90:.1)--(-90:.1);
+					\draw[shift={(0:.02)}] (90:.1)--(-90:.1);
+				},
+				marklll/.pic={
+					\draw[shift={(180:.03)}] (90:.1)--(-90:.1);
+					\draw (90:.1)--(-90:.1);
+					\draw[shift={(0:.03)}] (90:.1)--(-90:.1);
+				}
+			}
+			\def\canhday{2}
+			\def\gocday{75}
+			\path 
+			(0:0) coordinate (B)
+			+(0:\canhday) coordinate (C)
+			(intersection of B--{$(B)!1mm!\gocday:(C)$} and C--{$(C)!1mm!-\gocday:(B)$}) coordinate (A)
+			;
+			\draw 
+			(A)--(B)--(C)--cycle
+%			pic[draw, angle radius = 12pt]{angle = C--B--A}
+%			pic[draw, angle radius = 12pt]{angle = A--C--B}
+			;
+			\foreach \x/\g in {A/90,B/180,C/0}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $d$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hình $a$}
+	{\True Hình $b$}
+	{Hình $c$}
+	{Hình $d$}
+	\loigiai{
+	Hình $a$ là tam giác đều.
+	}
+\end{ex}
+
+\begin{ex}
+	Một tấm biển báo giao thông hình tam giác đều có cạnh dài $35$\,cm. Người ta muốn viền nẹp xung quanh tấm biển báo đó. Hỏi đoạn nẹp cần có độ dài là bao nhiêu?
+	\choice
+	{$70$\,cm}
+	{$35$\,cm}
+	{$100$\,cm}
+	{\True $105$\,cm}
+	\loigiai{
+		Độ dài đoạn nẹp chính là chu vi của tấm biển báo.
+		\\Chu vi của tấm biển báo là: $35 \times 3 = 105$\,(cm).
+	}
+\end{ex}
+
+\begin{ex}
+	Bạn An uốn một sợi dây thép dài $60$\,cm vừa đủ thành một cái khung hình tam giác đều. Hỏi cạnh của cái khung đó dài bao nhiêu?
+	\choice
+	{$60$\,cm}
+	{\True $20$\,cm}
+	{$30$\,cm}
+	{$10$\,cm}
+	\loigiai{
+		Độ dài sợi dây thép chính là chu vi của khung hình tam giác đều.
+		\\Để tìm độ dài một cạnh, ta lấy chu vi chia cho $3$: $60 : 3 = 20$\,(cm).
+	}
+\end{ex}
+
+\begin{ex}
+	Một mảnh vườn hình tam giác đều có cạnh $15$\,m. Người ta muốn rào xung quanh vườn bằng $2$ vòng dây kẽm. Hỏi tổng chiều dài dây kẽm cần mua là bao nhiêu mét?
+	\choice
+	{$45$\,m}
+	{$30$\,m}
+	{\True $90$\,m}
+	{$60$\,m}
+	\loigiai{
+		Bước 1: Tính chu vi của mảnh vườn (chiều dài $1$ vòng dây).
+		\\$15 \times 3 = 45$\,(m).
+		\\Bước 2: Tính tổng chiều dài dây cho $2$ vòng.
+		\\$45 \times 2 = 90$\,(m).
+	}
+\end{ex}
+
+\begin{ex}
+	Một mái che ở quán cà phê có dạng hình tam giác đều cạnh $4$\,m. Người ta muốn lắp đèn led trang trí theo đường viền của mái che đó. Giá mỗi mét đèn led là $50\,000$ đồng. Hỏi chi phí để mua đủ đèn led là bao nhiêu?
+	\choice
+	{$200\,000$ đồng}
+	{$400\,000$ đồng}
+	{\True $600\,000$ đồng}
+	{$800\,000$ đồng}
+	\loigiai{
+		Bước 1: Tính chu vi của mái che để biết số mét đèn led cần mua.
+		\\Chu vi là: $4 \times 3 = 12$\,(m).
+		\\Bước 2: Tính tổng chi phí.
+		\\Lấy số mét đèn led nhân với giá tiền mỗi mét: $12 \times 50\,000 = 600\,000$\,(đồng).
+	}
+\end{ex}
+
+\begin{ex}
+	Từ một thanh sắt dài, một người thợ cắt ra để làm $3$ khung cửa sổ nhỏ hình tam giác đều giống hệt nhau, mỗi khung có cạnh là $40$\,cm. Hỏi người thợ đã dùng hết bao nhiêu xăng-ti-mét sắt?
+	\choice
+	{$120$\,cm}
+	{\True $360$\,cm}
+	{$240$\,cm}
+	{$400$\,cm}
+	\loigiai{
+	\begin{enumerate}
+		\item Bước 1: Tính chu vi của $1$ khung cửa sổ.
+		\\Chu vi $1$ khung là: $40 \times 3 = 120$\,(cm).
+		\item Bước 2: Tính tổng chiều dài sắt cho $3$ khung.
+		\\Tổng chiều dài sắt đã dùng là: $120 \times 3 = 360$\,(cm).
+	\end{enumerate}
+		
+	}
+\end{ex}
+\vspace*{1 cm}
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\textit{Học sinh trình bày lời giải chi tiết.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+
+\begin{bt}
+	Một xưởng thủ công mỹ nghệ sản xuất $120$ chiếc khung tranh hình tam giác đều. Mỗi khung tranh có cạnh dài $50$\,cm. Biết rằng giá mỗi mét gỗ để làm khung là $15\,000$ đồng. Hỏi tổng chi phí tiền gỗ để làm tất cả các khung tranh đó là bao nhiêu?
+	\loigiai{
+		\textbf{Tóm tắt}
+		\begin{itemize}
+			\item Số khung tranh: $120$ chiếc
+			\item Hình dạng: Tam giác đều
+			\item Cạnh mỗi khung: $50$\,cm
+			\item Giá gỗ: $15\,000$ đồng/m
+			\item Tổng chi phí: ? đồng
+		\end{itemize}
+		\textbf{Bài giải}
+		\\ Chu vi của một chiếc khung tranh là:
+		\[50 \times 3 = 150 \text{ (cm)}\]
+		Tổng chiều dài gỗ để làm $120$ chiếc khung tranh là:
+		\[150 \times 120 = 18\,000 \text{ (cm)}\]
+		Đổi $18\,000$\,cm = $180$\,m.
+		\\ Tổng chi phí tiền gỗ để làm tất cả các khung tranh là:
+		\[180 \times 15\,000 = 2\,700\,000 \text{ (đồng)}\]
+		\textbf{Đáp số:} $2\,700\,000$ đồng.
+	}
+\end{bt}
+
+
+\begin{bt}
+	Thành phố xây dựng $5$ bồn hoa công cộng giống hệt nhau. Viền của mỗi bồn hoa được trang trí bằng các viên gạch hình tam giác đều nhỏ. Các viên gạch này được ghép thành những hoa văn hình tam giác đều lớn, mỗi hoa văn lớn gồm $4$ viên gạch nhỏ. Biết rằng viền của mỗi bồn hoa cần đúng $30$ hoa văn lớn như vậy. Hỏi cần tổng cộng bao nhiêu viên gạch tam giác đều nhỏ để hoàn thành cả $5$ bồn hoa?
+	\loigiai{
+		\textbf{Tóm tắt}
+		\begin{itemize}
+			\item Số bồn hoa: $5$ bồn
+			\item Số hoa văn lớn mỗi bồn: $30$ hoa văn
+			\item Số gạch nhỏ mỗi hoa văn lớn: $4$ viên
+			\item Tổng số gạch nhỏ: ? viên
+		\end{itemize}
+		\textbf{Bài giải}
+		\\ Số viên gạch nhỏ cần thiết để trang trí cho một bồn hoa là:
+		\[30 \times 4 = 120 \text{ (viên)}\]
+		Tổng số viên gạch nhỏ cần thiết để trang trí cho cả $5$ bồn hoa là:
+		\[120 \times 5 = 600 \text{ (viên)}\]
+		\textbf{Đáp số:} $600$ viên gạch.
+	}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}
+
+

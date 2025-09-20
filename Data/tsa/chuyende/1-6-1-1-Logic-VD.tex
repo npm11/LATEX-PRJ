@@ -1,0 +1,934 @@
+%\section{XÁC SUẤT CÓ ĐIỀU KIỆN}
+\begin{name}
+	{BÀI TẬP VÍ DỤ}
+	{LOGIC}
+	{LOGIC}
+	{1.5.3.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+
+\begin{dang}
+{Sắp xếp có thứ tự của nhóm câu logic}
+\begin{listEX}[1]
+	\item Xác định số yếu tố ảnh hưởng và số lượng đối tượng để xếp.
+	Ví dụ: 
+	\begin{itemize}
+		\item Số yếu tố ảnh hưởng là $1$, số lượng đối tượng là $5$: Sắp xếp năm bạn $A$, $B$, $C$, $D$, $E$ vào năm vị trí đánh số từ $1$ đến $5$
+		\item Số yếu tố ảnh hưởng là $2$, số lượng đối tượng là $5$: Sắp xếp năm bạn học sinh $A$, $B$, $C$, $D$, $E$ trong đó $A$, $B$ là nam, $C$, $D$ và $E$ là học sinh nữ vào năm vị trí đánh số từ $1$ đến $5$ sao cho học sinh đứng cuối cùng là nữ, học sinh đứng giữa không được là nữ.
+	\end{itemize}
+	\item Kẻ bảng với số cột bằng số thứ tự cần sắp xếp
+	\item Tóm tắt
+	\begin{itemize}
+		\item Tóm tắt trực quan bằng ký hiệu các thông tin trong đề vào bảng.
+		\item Xác định nhanh đối tượng hoặc dữ kiện ràng buộc nhất.
+		\item Ghi những thông tin suy luận được từ đề vào bảng.
+	\end{itemize}
+	\item Liệt kê
+	\begin{itemize}
+		\item Đọc và trả lời câu hỏi dựa trên phần tóm tắt trực quan dữ kiện.
+		\item Liệt kê dựa trên dữ kiện ràng buộc nhất.
+		\item Với các câu hỏi có từ khóa, có thể sử dụng cách thử đáp án.
+	\end{itemize}
+\end{listEX}
+\begin{pp}{Suy luận}
+	\begin{listEX}[1]
+		\item Tóm tắt bài toán
+		\item
+	\end{listEX}
+\end{pp}
+\begin{luuy}
+	\begin{itemize}
+		\item Lập bảng phù hợp với những bài phức tạp. 
+		\item Ta có thể kết hợp suy luận với bảng để tóm tắt dữ kiện đã cho.
+		\item Sử dụng các kí hiệu.
+		\item Từ khóa: trước, ngay trước, sau, ngay sau, xếp trên $n$ vị trí, xếp sau $n$ vị trí, $\ldots$
+		\item Liệt kê
+		\begin{listEX}[1]
+			\item Liệt kê dữ kiện ràng buộc nhất.
+			\item Liệt kê theo đáp án (trắc nghiệm lựa chọn).
+		\end{listEX}
+	\end{itemize}
+\end{luuy}
+\end{dang}
+
+
+\Opensolutionfile{ans}[Ans/1D1TN-B1]
+
+
+\begin{vd}
+\noindent\textbf{Dựa vào thông tin dưới đây để trả lời các câu từ $1$ đến $4$:}\\
+Trong lễ hội mừng xuân của trường, năm giải thưởng trong một trò chơi (từ giải nhất đến giải năm) đã được trao cho năm bạn $M$, $N$, $P$, $Q$, $R$. Dưới đây là các thông tin ghi nhận được:
+\begin{itemize}
+	\item $N$ hoặc $Q$ được giải tư;
+	\item $R$ được giải cao hơn $M$;
+	\item $P$ không được giải ba.
+\end{itemize}
+\setcounter{ex}{0}
+\begin{ex}
+	Danh sách nào dưới đây có thể là thứ tự các bạn đoạt giải, từ giải nhất đến giải năm?
+	\choice
+	{$M$, $P$, $N$, $Q$, $R$}
+	{$P$, $R$, $N$, $M$, $Q$}
+	{\True $N$, $P$, $R$, $Q$, $M$}
+	{$R$, $Q$, $P$, $N$, $M$}
+	\loigiai{
+	\textbf{\textit{Cách 1:}} Lập bảng
+	\begin{center}
+		\begin{tabular}{|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{1cm}|}
+		\hline
+		& 1 & 2 & 3 & 4 & 5 & \\
+		\hline
+		$R>M$&  &  & $\xcancel{P}$ & ($N$, $Q$)  & & \\
+		\hline
+		$(A)$ & \cellcolor{red!10}$M$ & $P$ & $N$ & $Q$ & \cellcolor{red!10}$R$ & $\text{\ding{55}}$\\
+		\hline
+		$(B)$ & $P$ & $R$ & $N$ & \cellcolor{red!10}$M$ & $Q$ & $\text{\ding{55}}$\\
+		\hline
+		$(C)$ & $N$ & $P$ & $R$ & $Q$ & $M$ & $\text{\checkmark}$\\
+		\hline
+		$(D)$ & $R$ & $Q$ & \cellcolor{red!10}$P$ & $N$ & $M$ & $\text{\ding{55}}$\\
+		\hline
+	\end{tabular}
+	\end{center}
+	\textbf{\textit{Cách 1:}} Suy luận loại trừ
+	\begin{itemize}
+		\item Vì $P$ không đạt giải ba nên loại đáp án D.
+		\item $R$ được giải cao hơn $M$ nên loại đáp án A.
+		\item $N$ hoặc $Q$ đạt giải tư nên loại đáp án B.
+	\end{itemize}
+	
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $N$ được giải năm thì $M$ sẽ được giải nào?
+	\choice
+	{Giải nhất}
+	{Giải nhì}
+	{\True Giải ba}
+	{Giải tư}
+	\loigiai{
+	$N$ đạt giải $5$ nên $Q$ sẽ đạt giải $4$.
+	\begin{center}
+		\begin{tabular}{|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{1cm}|}
+			\hline
+			& 1 & 2 & 3 & 4 & 5 & \\
+			\hline
+			$R>M$&  &  & $\xcancel{P}$ & $Q$ & $N$ & \\
+			\hline
+			TH $(1)$ & $R$ & $M$ & \cellcolor{red!10}$P$ & $Q$ & $N$ & $\text{\ding{55}}$\\
+			\hline
+			TH $(2)$ & $R$ & $P$ & $M$ & $Q$ & $N$ & $\text{\checkmark}$\\
+			\hline
+			TH $(3)$ & $P$ & $R$ & $M$ & $Q$ & $N$ & $\text{\checkmark}$\\
+			\hline
+		\end{tabular}
+	\end{center}
+	Vậy, $M$ sẽ đạt giải $3$.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $M$ được giải nhì thì câu nào sau đây là \textbf{sai}?
+	\choice
+	{\True $R$ được giải nhất}
+	{$P$ không được giải tư}
+	{$N$ có thể được giải ba}
+	{\True $Q$ có thể được giải năm}
+	\loigiai{
+	$M$ đạt giải nhì nên $R$ sẽ phải đạt giải nhất.\\
+	$Q$ hoặc $N$ đạt giải tư và $P$ không đạt giải ba nên $P$ đạt giải năm.\\
+	Ta có bảng lúc này
+	\begin{center}
+		\begin{tabular}{|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{1cm}|}
+			\hline
+			& 1 & 2 & 3 & 4 & 5 & \\
+			\hline
+			$R>M$& $R$ & $M$ & $\xcancel{P}$ & ($Q$, $N$) & $P$ & \\
+			\hline
+			TH $(1)$ & $R$ & $M$ & $N$ & $Q$ & $P$ & $\text{\checkmark}$\\
+			\hline
+			TH $(2)$ & $R$ & $M$ & $Q$ & $N$ & $P$ & $\text{\checkmark}$\\
+			\hline
+		\end{tabular}
+	\end{center}
+	Từ bảng ta thấy $Q$ không thể nhận giải năm.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $P$ có giải cao hơn $N$ đúng $2$ vị trí thì danh sách nào nêu đầy đủ và chính xác các bạn có thể nhận được giải ba?
+	\choice
+	{$Q$, $N$}
+	{$M$, $Q$}
+	{$M$, $R$, $Q$}
+	{\True $M$, $R$, $Q$, $N$}
+	\loigiai{
+	\begin{center}
+		\begin{tabular}{|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{1cm}|}
+			\hline
+			& 1 & 2 & 3 & 4 & 5 & \\
+			\hline
+			$R>M$&  &  & $\xcancel{P}$ & ($Q$, $N$) &  & \\
+			\hline
+			TH $(1)$ &  &  & \cellcolor{red!30}$P$ &  & $N$ & $\text{\ding{55}}$\\
+			\hline
+			TH $(2)$ &  & $P$ &  & $N$ &  & $\text{\checkmark}$\\
+			\hline
+			TH $(3)$ & $P$ &  & $N$ &  &  & $\text{\checkmark}$\\
+			\hline
+			TH $(2.1)$ & $R$ & $P$ & $M$ & $N$ & $Q$ & $\text{\checkmark}$\\
+			\hline
+			TH $(2.2)$ & $R$ & $P$ & $Q$ & $N$ & $M$ & $\text{\checkmark}$\\
+			\hline
+			TH $(2.3)$ & $Q$ & $P$ & $R$ & $N$ & $M$ & $\text{\checkmark}$\\
+			\hline
+			TH $(3.1)$ & $P$ & $R$ & $N$ & $Q$ & $M$ & $\text{\checkmark}$\\
+			\hline
+		\end{tabular}
+	\end{center}
+	Từ bảng thống kê ta thấy $M$, $Q$, $R$ và $N$ có thể nhận giải ba.
+	}
+\end{ex}
+\end{vd}
+
+\begin{vd}
+\textbf{Dựa vào thông tin dưới đây để trả lời các câu từ $1$ đến $4$:}\\
+Một nhóm năm học sinh $M$, $N$, $P$, $Q$, $R$ xếp thành một hàng dọc trước một quầy nước giải khát.
+Dưới đây là các thông tin thu thập được từ các học sinh trên:
+\begin{itemize}
+	\item $M$, $P$, $R$ là nam; $N$, $Q$ là nữ;
+	\item $M$ đứng trước $Q$;
+	\item $N$ đứng ở vị trí thứ nhất hoặc thứ hai;
+	\item Học sinh đứng sau cùng là nam.
+\end{itemize}
+
+\setcounter{ex}{0}
+\begin{ex}
+	Thứ tự (từ đầu đến cuối) xếp hàng của các học sinh phù hợp với các thông tin được ghi nhận là
+	\choice
+	{\True $M$, $N$, $Q$, $R$, $P$}
+	{$N$, $M$, $Q$, $P$, $R$}
+	{$R$, $M$, $Q$, $N$, $P$}
+	{$R$, $N$, $P$, $M$, $Q$}
+	\loigiai{
+		Vì $M$ đứng trước $Q$ nên $M$ không thể đứng ở vị trí cuối cùng.\\
+		Ta có bảng thống kê
+		\begin{center}
+			\begin{tabular}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{.5cm}|}
+				\hline
+				& $1$ & $2$ & $3$ & $4$ & $5$ & \\
+				\hline
+				$M>Q$ ($\text{\Male}$ > $\text{\Female}$) & $N$ ($\text{\Female}$) & $N$ ($\text{\Female}$) &  &  & $M$, $P$, $R$ ($\text{\Male}$) & \\
+				\hline
+				$M>Q$ ($\text{\Male}$ > $\text{\Female}$) & $N$ ($\text{\Female}$) & $N$ ($\text{\Female}$) &  &  & $P$, $R$ ($\text{\Male}$) & \\
+				\hline
+				$(A)$ & $M$ & $N$ & $Q$ & $R$ & $P$ & $\text{\checkmark}$\\
+				\hline
+				$(B)$ & $N$ & $M$ & $Q$ & $P$ & \cellcolor{red!30}$Q$ & $\text{\ding{55}}$\\
+				\hline
+				$(C)$ & \cellcolor{red!30}$R$ & \cellcolor{red!30}$M$ & $Q$ & $N$ & $P$ & $\text{\ding{55}}$\\
+				\hline
+				$(D)$ & $R$ & $N$ & $P$ & $M$ & \cellcolor{red!30}$Q$ & $\text{\ding{55}}$\\
+				\hline
+			\end{tabular}
+		\end{center}
+	Vậy thứ tự học sinh là $M$, $N$, $Q$, $R$, $P$.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $P$ đứng ở vị trí thứ hai thì khẳng định nào sau đây là \textbf{sai}?
+	\choice
+	{$P$ đứng ngay trước $M$}
+	{\True $N$ đứng ngay trước $R$}
+	{$Q$ đứng trước $R$}
+	{$N$ đứng trước $Q$}
+	\loigiai{
+	Khi $P$ đứng ở vị trí thứ $2$ thì $N$ sẽ phải ở vị trí số $1$.\\
+	Ta có bảng thống kê
+	\begin{center}
+		\begin{tabular}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & \\
+			\hline
+			$M>Q$ ($\text{\Male}$ > $\text{\Female}$) & $N$ ($\text{\Female}$) & $N$ ($\text{\Female}$) &  &  & $M$, $P$, $R$ ($\text{\Male}$) & \\
+			\hline
+			$M>Q$ ($\text{\Male}$ > $\text{\Female}$) & $N$ ($\text{\Female}$) & $P$ ($\text{\Male}$) &  &  & $R$ ($\text{\Male}$) & \\
+			\hline
+			TH $(1)$ & $N$ & $P$ & $M$ & $Q$ & $R$ & $\text{\checkmark}$\\
+			\hline
+		\end{tabular}
+	\end{center}
+	Vậy $N$ không thể đứng ngay trước $R$.
+	}
+\end{ex}
+
+\begin{ex}
+	Hai vị trí nào sau đây phải là hai học sinh khác giới tính (nam - nữ)?
+	\choice
+	{Thứ hai và ba}
+	{Thứ hai và năm}
+	{\True Thứ ba và tư}
+	{Thứ ba và năm}
+	\loigiai{
+		\begin{center}
+			\begin{tabular}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{.5cm}|}
+				\hline
+				& $1$ & $2$ & $3$ & $4$ & $5$ & \\
+				\hline
+				$M>Q$ ($\text{\Male}$ > $\text{\Female}$) & $N$ ($\text{\Female}$) & $N$ ($\text{\Female}$) &  &  & $M$, $P$, $R$ ($\text{\Male}$) & \\
+				\hline
+				$M>Q$ ($\text{\Male}$ > $\text{\Female}$) & $N$ ($\text{\Female}$) & $N$ ($\text{\Female}$) &  &  & $P$, $R$ ($\text{\Male}$) & \\
+				\hline
+				TH $(1)$ &  & $N$($\text{\Female}$) &  &  & $P$, $R$ ($\text{\Male}$) & $\text{\checkmark}$\\
+				\hline
+				TH $(1.1)$ & $M$ ($\text{\Male}$) & \cellcolor{red!30}$N$($\text{\Female}$) & \cellcolor{red!30}$Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+				\hline
+				TH $(1.2)$ & $M$ ($\text{\Male}$) & $N$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+				\hline
+				TH $(1.3)$ & ($P$, $R$) ($\text{\Male}$) & $N$($\text{\Female}$) & $M$ ($\text{\Male}$) & $Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+				\hline
+				TH $(2)$ & $N$($\text{\Female}$) &  &  &  & $P$, $R$ ($\text{\Male}$) & $\text{\checkmark}$\\
+				\hline
+				TH $(2.1)$ & $N$($\text{\Female}$) & \cellcolor{red!30}$M$ ($\text{\Male}$) & $Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & \cellcolor{red!30}($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+				\hline
+				TH $(2.2)$ & $N$($\text{\Female}$) & $M$ ($\text{\Male}$) & \cellcolor{red!30}($P$, $R$) ($\text{\Male}$)  & $Q$($\text{\Female}$) & \cellcolor{red!30}($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+				\hline
+				TH $(2.3)$ & $N$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) &  $M$ ($\text{\Male}$) & $Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+				\hline
+			\end{tabular}
+		\end{center}
+		Từ bảng thống kê ta thấy hai vị trí thứ ba và thứ tư phải là hai học sinh khác giới.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu học sinh đứng thứ tư là nam thì câu nào sau đây \textbf{sai}?
+	\choice
+	{$R$ không đứng đầu}
+	{$N$ có thể đứng thứ hai}
+	{$M$ không đứng thứ ba}
+	{\True $P$ không đứng thứ tư}
+	\loigiai{
+	\begin{center}
+		\begin{tabular}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & \\
+			\hline
+			$M>Q$ ($\text{\Male}$ > $\text{\Female}$) & $N$ ($\text{\Female}$) & $N$ ($\text{\Female}$) &  &  & $M$, $P$, $R$ ($\text{\Male}$) & \\
+			\hline
+			$M>Q$ ($\text{\Male}$ > $\text{\Female}$) & $N$ ($\text{\Female}$) & $N$ ($\text{\Female}$) &  &  & $P$, $R$ ($\text{\Male}$) & \\
+			\hline
+			TH $(1)$ &  & $N$($\text{\Female}$) &  &  & $P$, $R$ ($\text{\Male}$) & $\text{\checkmark}$\\
+			\hline
+			TH $(1.1)$ & $M$ ($\text{\Male}$) & $N$($\text{\Female}$) & $Q$($\text{\Female}$) & \cellcolor{green!30}($P$, $R$) ($\text{\Male}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+			\hline
+			TH $(1.2)$ & $M$ ($\text{\Male}$) & $N$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+			\hline
+			TH $(1.3)$ & ($P$, $R$) ($\text{\Male}$) & $N$($\text{\Female}$) & $M$ ($\text{\Male}$) & $Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+			\hline
+			TH $(2)$ & $N$($\text{\Female}$) &  &  &  & $P$, $R$ ($\text{\Male}$) & $\text{\checkmark}$\\
+			\hline
+			TH $(2.1)$ & $N$($\text{\Female}$) & $M$ ($\text{\Male}$) & $Q$($\text{\Female}$) & \cellcolor{green!30}($P$, $R$) ($\text{\Male}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+			\hline
+			TH $(2.2)$ & $N$($\text{\Female}$) & $M$ ($\text{\Male}$) & ($P$, $R$) ($\text{\Male}$)  & $Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+			\hline
+			TH $(2.3)$ & $N$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) &  $M$ ($\text{\Male}$) & $Q$($\text{\Female}$) & ($P$, $R$) ($\text{\Male}$) & $\text{\checkmark}$\\
+			\hline
+		\end{tabular}
+	\end{center}
+	Từ bảng thống kê ta thấy $P$ có thể đứng thứ hai.
+	}
+\end{ex}
+\end{vd}
+
+\begin{vd}
+\textbf{Dựa vào thông tin dưới đây để trả lời các câu từ $1$ đến $4$:}\\
+Ban tổ chức một chương trình văn nghệ cần sắp xếp $7$ tiết mục $M$, $N$, $P$, $Q$, $R$, $S$, $T$ để biểu diễn. Thứ tự biểu diễn được thực hiện theo quy luật sau:
+\begin{itemize}
+	\item $P$ phải được biểu diễn ngay trước $Q$;
+	\item $T$ phải được biểu diễn sau $P$;
+	\item Có đúng $2$ tiết mục được biểu diễn xen giữa $M$ và $R$. Tiết mục $M$ có thể được biểu diễn trước hoặc sau $R$.
+\end{itemize}
+
+\setcounter{ex}{0}
+\begin{ex}
+	Nếu tiết mục $M$ được biểu diễn ở vị trí thứ hai thì tiết mục nào được biểu diễn ở vị trí thứ ba?
+	\choice
+	{$T$}
+	{$N$}
+	{\True $P$}
+	{$Q$}
+	\loigiai{
+	\begin{center}
+	\begin{longtable}{|>{\centering\arraybackslash}m{5cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{.5cm}|}
+		\hline
+		& $1$ & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ & \\
+		\hline
+		$P\mid Q$; $P\rightarrow T$; $M\overset{\text{(2)}}{\longleftrightarrow}R$ &  & $M$ &  &  &  &  &  &\\
+		\hline
+		$P\mid Q$; $P\rightarrow T$; $M\overset{\text{(2)}}{\longleftrightarrow}R$ &  & $M$ &  &  & $R$ &  &  &\\
+		\hline
+		TH $(1)$ &  & $M$ & $P$ & $Q$ & $R$ &  &  &\\
+		\hline
+		TH $(2)$ &  & $M$ &  &  & $R$ & $P$ & $Q$ &\\
+		\hline
+		TH $(1.1)$ & ($S$, $R$) & $M$ & $P$ & $Q$ & $R$ & ($T$, $S$, $N$) & ($T$, $S$, $N$) & $\text{\checkmark}$\\
+		\hline
+		TH $(2.1)$ & \cellcolor{red!30}($T$, $S$, $R$) & $M$ & \cellcolor{red!30}($T$, $S$, $R$) & \cellcolor{red!30}($T$, $S$, $R$) & $R$ & \cellcolor{red!30}$P$ & $Q$ & $\text{\ding{55}}$\\
+		\hline
+	\end{longtable}
+	\end{center}
+	}
+\end{ex}
+
+\begin{ex}
+	Tiết mục $T$ có thể được biểu diễn ở bất kỳ vị trí nào, trừ vị trí
+	\choice
+	{\True thứ hai}
+	{thứ ba}
+	{thứ tư}
+	{thứ năm}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{5cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ & \\
+			\hline
+			$P\mid Q\overset{\text{(0,1,2,3,4)}}{\longrightarrow} T$; $M\overset{\text{(2)}}{\longleftrightarrow}R$ &  &  &  &  &  &  &  &\\
+			\hline
+			TH $(1)$  & $P$ & $Q$ & ($T$) & ($T$) & ($T$) & ($T$) & ($T$) &\\
+			\hline
+			TH $(2)$  &  & $P$ & $Q$ & ($T$) & ($T$) & ($T$) & ($T$) &\\
+			\hline
+			TH $(3)$  &  &  & $P$ & $Q$ & ($T$) & ($T$) & ($T$) &\\
+			\hline
+			TH $(4)$  &  &  &  & $P$ & $Q$ & ($T$) & ($T$) &\\
+			\hline
+			TH $(5)$  &  &  &  &  & $P$ & $Q$ & ($T$) &\\
+			\hline
+		\end{longtable}
+	\end{center}
+	Vậy, $T$ có thể ở bất kỳ vị trí nào trừ vị trí thứ nhất và thứ hai.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu hai tiết mục $N$ và $S$ phải được xếp ở thứ tự xa nhau nhất thì các tiết mục thứ nhất, thứ hai và thứ ba có thể là
+	\choice
+	{$M$, $N$, $P$}
+	{$S$, $M$, $T$}
+	{\True $N$, $M$, $P$}
+	{$N$, $P$, $Q$}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{5cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ & \\
+			\hline
+			$P\mid Q\overset{\text{(0,1,2,3,4)}}{\longrightarrow} T$; $M\overset{\text{(2)}}{\longleftrightarrow}R$ &  &  &  &  &  &  &  &\\
+			\hline
+			$P\mid Q\overset{\text{(0,1,2,3,4)}}{\longrightarrow} T$; $M\overset{\text{(2)}}{\longleftrightarrow}R$; & ($N\leftrightarrow S$)  &  &  &  &  &  & ($S \leftrightarrow N$) &\\
+			\hline
+			TH $(1)$ & ($N\leftrightarrow S$)  & $P$ & $Q$ & ($M\leftrightarrow R$) & \cellcolor{red!30} & ($R\leftrightarrow M$) & ($S \leftrightarrow N$) & $\text{\ding{55}}$\\
+			\hline
+			TH $(2)$ & ($N\leftrightarrow S$)  & ($M\leftrightarrow R$) & $P$ & $Q$  & ($R\leftrightarrow M$) & $T$ & ($S \leftrightarrow N$) & $\text{\checkmark}$\\
+			\hline
+			TH $(3)$ & ($N\leftrightarrow S$)  & \cellcolor{red!30}$T$ & ($M\leftrightarrow R$) & $P$ & $Q$ & ($R\leftrightarrow M$) & ($S \leftrightarrow N$) & $\text{\ding{55}}$\\
+			\hline
+		\end{longtable}
+	\end{center}
+	So  sánh trường hợp $2$ với các đáp án để lựa chọn.
+	}
+\end{ex}
+
+\begin{ex}
+	Tiết mục $M$ được biểu diễn ở vị trí thứ mấy để có thể xác định được thứ tự biểu diễn của $Q$ một cách duy nhất?
+	\choice
+	{Thứ nhất}
+	{Thứ ba}
+	{Thứ năm}
+	{\True Thứ bảy}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{5cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{1cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ & \\
+			\hline
+			$P\mid Q\overset{\text{(0,1,2,3,4)}}{\longrightarrow} T$; $M\overset{\text{(2)}}{\longleftrightarrow}R$ &  &  &  &  &  &  &  &\\
+			\hline
+			TH $(A)$ & $M$  & ($P$) & ($Q$) & $R$ & ($P$) & ($Q$) &  & $\text{\ding{55}}$\\
+			\hline
+			TH $(B)$ & ($P$) & ($Q$) & $M$& ($P$) & ($Q$) & $R$ &  & $\text{\ding{55}}$\\
+			\hline
+			TH $(C)$ &  & $R$ & $P$ & $Q$ & $M$ &  &  & $\text{\checkmark}$\\
+			\hline
+			TH $(D)$ &  &  &  & $R$ &  &  & $M$ & \\
+			\hline
+			TH $(D.1)$ & $P$ & $Q$ &  & $R$ &  &  & $M$ & \\
+			\hline
+			TH $(D.2)$ &  & $P$ & $Q$ & $R$ &  &  & $M$ & \\
+			\hline
+		\end{longtable}
+	\end{center}
+	Vậy, $M$ ở vị trí thứ năm.
+	}
+\end{ex}
+
+\end{vd}
+
+
+
+\textbf{Dựa vào thông tin dưới đây để trả lời các câu từ $57$ đến $60$:}\\
+Một đoàn xe ngoại giao gồm $5$ xe chở $3$ nhà ngoại giao chạy nối đuôi nhau; mỗi xe gồm $1$ tài xế và tối đa $1$ nhà ngoại giao. Năm tài xế là $T$, $U$, $V$, $W$, $X$; ba nhà ngoại giao là $S$, $Y$, $Z$. Trong đó $S$, $T$, $U$, $V$ là nữ; $W$, $X$, $Y$, $Z$ là nam.
+\begin{itemize}
+	\item Hai xe đầu không chở nam.
+	\item Xe do tài xế $T$ lái ở phía sau xe chở $Z$ và phía trước xe do $W$ lái.
+\end{itemize}
+
+\setcounter{ex}{56}
+\begin{ex}
+	Câu nào dưới đây là đầy đủ và chính xác danh sách các xe có thể chở nữ?
+	\choice
+	{Các xe $1$, $2$}
+	{Các xe $1$, $2$, $4$}
+	{Các xe $1$, $2$, $3$, $4$}
+	{\True Các xe $1$, $2$, $4$, $5$}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & \\
+			\hline
+			\begin{tabular}{l}
+				$\underline{T}$; $\underline{U}$; $\underline{V}$; $W$; $X$\\
+				$\underline{S}$; $Y$; $Z$	
+			\end{tabular}
+			 & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ &$\rule{4mm}{1pt}$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$ & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			\begin{tabular}{l}
+				$\underline{T}$; $\underline{U}$; $\underline{V}$; $W$; $X$\\
+				$\underline{S}$; $Y$; $Z$	
+			\end{tabular}
+			& $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ &$X$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$ & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			& $(\underline{U},\underline{V})$ $(\underline{S})$ & $(\underline{U},\underline{V})$ $(\underline{S})$ &$X$ $Z$ & $\underline{T}$ $(\underline{S})$ & $W$ $(\underline{S})$ & \\
+			\hline
+		\end{longtable}
+	\end{center}
+	Giải thích bảng
+	\begin{itemize}
+		\item Dòng 1: Tóm tắt các dữ kiện đề bài đã cho: gạch chân là nữ, trong mỗi cột ứng với mỗi xe thì bên trái là lái xe, bên phải là nhà ngoại giao.
+		\item Dòng 2: Suy luận để bổ sung thêm dữ kiện vào bảng. Cụ thể là do $U$, $V$ sẽ lái xe $1$, $2$ và $T$ lái xe $4$ và $W$ lái xe $5$ nên xe thứ $3$ lái xe phải là $X$.
+		\item Dòng 3: Nhà ngoại giao nữ $S$ có thể đi xe $1$, $2$, $4$ hoặc $5$
+	\end{itemize}
+	Vậy danh sách xe có thể chở nữ là $1$, $2$, $4$, $5$.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $S$ ở xe số $5$ thì câu nào dưới đây có thể \textbf{sai}?
+	\choice
+	{$T$ và $Y$ đi cùng xe}
+	{$X$ và $Z$ đi cùng xe}
+	{$U$ và $V$ đi xe khác nhau}
+	{\True $V$ và $X$ đi cùng xe}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & \\
+			\hline
+			\begin{tabular}{l}
+				$\underline{T}$; $\underline{U}$; $\underline{V}$; $W$; $X$\\
+				$\underline{S}$; $Y$; $Z$	
+			\end{tabular}
+			& $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ &$\rule{4mm}{1pt}$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$ & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			\begin{tabular}{l}
+				$\underline{T}$; $\underline{U}$; $\underline{V}$; $W$; $X$\\
+				$\underline{S}$; $Y$; $Z$	
+			\end{tabular}
+			& $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ &$X$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$ & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			& $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$&$X$ $Z$ & $\underline{T}$ $Y$  & $W$ $\underline{S}$ & \\
+			\hline
+		\end{longtable}
+	\end{center}
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $S$ và $V$ trên $2$ xe kề nhau thì tài xế nào dưới đây chắc chắn không chở nhà ngoại giao nào?
+	\choice
+	{$T$}
+	{$U$}
+	{\True $V$}
+	{$W$}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & \\
+			\hline
+			\begin{tabular}{l}
+				$\underline{T}$; $\underline{U}$; $\underline{V}$; $W$; $X$\\
+				$\underline{S}$; $Y$; $Z$	
+			\end{tabular}
+			& $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ &$\rule{4mm}{1pt}$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$ & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			\begin{tabular}{l}
+				$\underline{T}$; $\underline{U}$; $\underline{V}$; $W$; $X$\\
+				$\underline{S}$; $Y$; $Z$	
+			\end{tabular}
+			& $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ &$X$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$ & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			TH $(1)$& $\underline{U}$ $\rule{4mm}{1pt}$ & $\underline{V}$ $\rule{4mm}{1pt}$&$X$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$  & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			TH $(1.1)$& $\underline{U}$ $\underline{S}$ & $\underline{V}$ $\rule{4mm}{1pt}$&$X$ $Z$ & $\underline{T}$ $(Y,Z)$  & $W$ $(Y,Z)$ & \\
+			\hline
+			TH $(2)$& $\underline{V}$ $\rule{4mm}{1pt}$ & $\underline{U}$ $\rule{4mm}{1pt}$&$X$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$  & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			TH $(2.1)$& $\underline{V}$ $\rule{4mm}{1pt}$ & $\underline{V}$ $\underline{S}$&$X$ $Z$ & $\underline{T}$ $(Y,Z)$  & $W$ $(Y,Z)$ & \\
+			\hline
+		\end{longtable}
+	\end{center}
+	Chỉ có tài xế $V$ là không trở nhà ngoại giao nào nếu $S$ và $V$ trên hai xe kề nhau.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu đúng là có $1$ xe ở giữa xe chở $S$ và xe do $U$ lái thì tài xế nào dưới đây chở $Y$?
+	\choice
+	{Xe $2$}
+	{Xe $3$}
+	{Xe $4$}
+	{\True Xe $5$}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{.5cm}|}
+			\hline
+			& $1$ & $2$ & $3$ & $4$ & $5$ & \\
+			\hline
+			\begin{tabular}{l}
+				$\underline{T}$; $\underline{U}$; $\underline{V}$; $W$; $X$\\
+				$\underline{S}$; $Y$; $Z$	
+			\end{tabular}
+			& $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ &$\rule{4mm}{1pt}$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$ & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			\begin{tabular}{l}
+				$\underline{T}$; $\underline{U}$; $\underline{V}$; $W$; $X$\\
+				$\underline{S}$; $Y$; $Z$	
+			\end{tabular}
+			& $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ & $(\underline{U},\underline{V})$ $\rule{4mm}{1pt}$ &$X$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$ & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			TH $(1)$& $\underline{U}$ $\rule{4mm}{1pt}$ & $\underline{V}$ $\rule{4mm}{1pt}$&$X$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$  & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			TH $(2)$& $\underline{V}$ $\rule{4mm}{1pt}$ & $\underline{U}$ $\rule{4mm}{1pt}$&$X$ $Z$ & $\underline{T}$ $\rule{4mm}{1pt}$  & $W$ $\rule{4mm}{1pt}$ & \\
+			\hline
+			TH $(1.1)$& $\underline{U}$ $\rule{4mm}{1pt}$ & \cellcolor{red!30}$\underline{V}$ $\rule{4mm}{1pt}$&\cellcolor{red!30}$X$ $Z$ & $\underline{T}$ $\underline{S}$  & $W$ $\rule{4mm}{1pt}$ & $\text{\ding{55}}$ \\
+			TH $(2.1)$& $\underline{V}$ $\rule{4mm}{1pt}$ & $\underline{U}$ $\rule{4mm}{1pt}$&$X$ $Z$ & $\underline{T}$ $\underline{S}$  & $W$ $Y$ & $\text{\checkmark}$ \\
+			\hline
+		\end{longtable}
+	\end{center}
+	
+	}
+\end{ex}
+
+
+
+\Closesolutionfile{ans}
+
+
+\begin{dang}
+	{Phân nhóm của nhóm câu logic}
+	\begin{listEX}[1]
+		\item Xác định số yếu tố ảnh hưởng và số lượng đối tượng để xếp.
+		Ví dụ: 
+		\begin{itemize}
+			\item Số yếu tố ảnh hưởng là $1$, số lượng đối tượng là $5$: Sắp xếp năm bạn $A$, $B$, $C$, $D$, $E$ vào năm vị trí đánh số từ $1$ đến $5$
+			\item Số yếu tố ảnh hưởng là $2$, số lượng đối tượng là $5$: Sắp xếp năm bạn học sinh $A$, $B$, $C$, $D$, $E$ trong đó $A$, $B$ là nam, $C$, $D$ và $E$ là học sinh nữ vào năm vị trí đánh số từ $1$ đến $5$ sao cho học sinh đứng cuối cùng là nữ, học sinh đứng giữa không được là nữ.
+		\end{itemize}
+		\item Kẻ bảng với số cột bằng số thứ tự cần sắp xếp
+		\item Tóm tắt
+		\begin{itemize}
+			\item Tóm tắt trực quan bằng ký hiệu các thông tin trong đề vào bảng.
+			\item Xác định nhanh đối tượng hoặc dữ kiện ràng buộc nhất.
+			\item Ghi những thông tin suy luận được từ đề vào bảng.
+		\end{itemize}
+		\item Liệt kê
+		\begin{itemize}
+			\item Đọc và trả lời câu hỏi dựa trên phần tóm tắt trực quan dữ kiện.
+			\item Liệt kê dựa trên dữ kiện ràng buộc nhất.
+			\item Với các câu hỏi có từ khóa, có thể sử dụng cách thử đáp án.
+		\end{itemize}
+	\end{listEX}
+	\begin{pp}{Suy luận}
+		\begin{listEX}[1]
+			\item Tóm tắt bài toán
+			\item
+		\end{listEX}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Lập bảng phù hợp với những bài phức tạp. 
+			\item Ta có thể kết hợp suy luận với bảng để tóm tắt dữ kiện đã cho.
+			\item Sử dụng các kí hiệu.
+			\item Từ khóa: trước, ngay trước, sau, ngay sau, xếp trên $n$ vị trí, xếp sau $n$ vị trí, $\ldots$
+			\item \lq\lq Có thể\rq\rq $\Rightarrow$ tìm được 1 trường hợp đúng.
+			\item \lq\lq luôn đúng \rq\rq, chứng minh giả định ngược lại có xảy ra được không
+			\begin{itemize}
+				\item Giả định ngược lại xảy ra thì mệnh đề luôn đúng sẽ là mệnh đề sai.
+				\item Giả định ngược lại không xảy ra thì mệnh đề luôn đúng sẽ là mệnh đề đúng.
+			\end{itemize}
+			\item Liệt kê
+			\begin{listEX}[1]
+				\item Liệt kê dữ kiện ràng buộc nhất.
+				\item Liệt kê theo đáp án (trắc nghiệm lựa chọn).
+			\end{listEX}
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+
+\textbf{Dựa vào thông tin dưới đây để trả lời các câu từ $1$ đến $4$:}\\
+Có hai giỏ trái cây, một giỏ màu xanh và một giỏ màu đỏ. Trong hai giỏ chứa $2$ quả táo, $2$ quả cam và $3$ quả xoài. Dưới đây là các thông tin của hai giỏ trái cây:
+\begin{itemize}
+	\item Mỗi giỏ chứa ít nhất $2$ quả.
+	\item Giỏ đỏ chứa ít nhất $1$ quả táo.
+	\item Nếu $3$ quả xoài được xếp cùng một giỏ thì $2$ quả táo được xếp trong giỏ còn lại.
+	\item Nếu có một giỏ chứa $2$ quả táo và $1$ quả xoài thì giỏ đó cũng chứa $2$ quả cam.
+\end{itemize}
+
+\setcounter{ex}{0}
+\begin{ex}
+	Nếu mỗi giỏ chứa $1$ quả cam thì số táo và xoài ở giỏ xanh có thể là
+	\choice
+	{$2$ táo và $2$ xoài}
+	{$1$ táo và $1$ xoài}
+	{$1$ táo và $3$ xoài}
+	{\True $2$ táo và $1$ xoài}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{4cm}|c|}
+		\hline
+		& Xanh & Đỏ &\\
+		\hline
+		$2$T+$2$C+$3$X& $2+$ & $2+$ & \\
+		&  & $1$T &\\
+		& $3$X + $\ldots$ & $2$T $+$ $\ldots$ &\\
+		& $2$X& $2$T $+$ $1$X $+$ $2$C &  \\
+		\hline
+		(A) & $2$T $+$ $2$X $+$ $1$C & $1$T $+$ $1$C & $\text{\ding{55}}$\\
+		\hline
+		(B) & $1$T $+$ $1$X $+$ $1$C & $1$T $+$ $1$C & $\text{\checkmark}$\\
+		\hline
+		(C) & $1$T $+$ $3$X $+$ $1$C & $2$T $+$ $1$C & $\text{\ding{55}}$\\
+		\hline
+		(D) & $2$T $+$ $1$X $+$ $1$C & $1$T $+$ $1$C & $\text{\ding{55}}$\\
+		\hline
+	\end{longtable}
+	\end{center}
+	$(A)$ loại vì khi đó hai giỏ có $3$ quả táo.\\
+	$(B)$ thỏa mãn vì $2$X còn lại có thể đặt sang bên giỏ đỏ.
+	$(C)$ loại vì hai giỏ có $3$ quả táo.
+	$(D)$ loại vì hai giỏ có $3$ quả táo.
+	}
+\end{ex}
+
+\begin{ex}
+	Phát biểu nào sau đây luôn đúng?
+	\choice
+	{\True Giỏ xanh chứa ít nhất $1$ quả xoài}
+	{Giỏ đỏ chứa ít nhất $1$ quả xoài}
+	{Giỏ xanh chứa ít nhất $1$ quả cam}
+	{Giỏ xanh chứa ít nhất một quả táo}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{4cm}|c|}
+			\hline
+			& Xanh & Đỏ &\\
+			\hline
+			$2$T+$2$C+$3$X& $2+$ & $2+$ & \\
+			&  & $1$T &\\
+			& $3$X + $\ldots$ & $2$T $+$ $\ldots$ &\\
+			& $2$X& $2$T $+$ $1$X $+$ $2$C &  \\
+			\hline
+			(A) Giỏ xanh không chứa quả xoài nào &  & $1$T $+$ $3$X & $\text{\ding{55}}$\\
+			\hline
+			(B) Giỏ đỏ không chứa quả xoài nào & $3$X $+$ $\ldots$ & $2$T $+$ $\ldots$ & $\text{\checkmark}$\\
+			\hline
+			(C) Giỏ xanh không chứa quả cam nào &  & $1$T $+$ $2$C & $\text{\checkmark}$\\
+			\hline
+			(D) Giỏ xanh không chứa quả táo nào &  & $2$T $+$ $\ldots$ & $\text{\checkmark}$\\
+			\hline
+		\end{longtable}
+	\end{center}
+	$(A)$ Khi đó $3$ xoài bên giỏ đỏ thì $2$ táo phải bên giỏ xanh, trường hợp này không thể xảy ra vì số táo bên đỏ luôn có $1$ quả. Như vậy, giả định của chúng ta không xảy ra nên giỏ xanh phải chứa ít nhất một quả xoài.\\
+	$(B)$ Khi đó giỏ xanh phải chứa $3$ quả xoài, do đó $2$ táo bên giỏ đỏ. Lúc này còn hai quả cam, chúng ta có thể xếp hết vào một giỏ đỏ hoặc xanh hoặc để mỗi giỏ một quả cam. Như vậy, giả định của chúng ta có thể xảy ra nên phát biểu giỏ đỏ chứa ít nhất một quả xoài là sai.\\
+	$(C)$ Trường hợp này có thể xảy ra khi giỏ xanh chứa $2$ quả xoài, giỏ đỏ chứa $2$ quả táo, $1$ quả xoài và $2$ quả cam.\\
+	$(D)$ Trường hợp này có thể xảy ra khi giỏ xanh chứa $2$ quả xoài, giỏ đỏ chứa $2$ quả táo, $1$ quả xoài và $2$ quả cam.\\
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $3$ quả xoài được xếp cùng một giỏ thì điều nào sau đây đúng?
+	\choice
+	{\True Có $3$ quả xoài cùng trong giỏ xanh}
+	{Mỗi giỏ chứa $1$ quả cam}
+	{Có $2$ quả cam cùng trong giỏ đỏ}
+	{\True Mỗi giỏ chứa $1$ quả táo}
+	\loigiai{
+		Nếu $3$ quả xoài cùng xếp một giỏ thì chắc chắn là phải nằm trong giỏ xanh.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu giỏ đó chứa đúng $2$ quả thì phát biểu nào sau đây luôn đúng?
+	\choice
+	{Cả $2$ quả táo đều thuộc giỏ đỏ}
+	{Mỗi giỏ chứa $1$ quả táo}
+	{\True Cả $2$ quả cam đều thuộc giỏ xanh}
+	{Cả $3$ quả xoài đều thuộc giỏ xanh}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{4cm}|c|}
+			\hline
+			& Xanh & Đỏ &\\
+			\hline
+			$2$T+$2$C+$3$X& $2+$ & $2+$ & \\
+			&  & $1$T &\\
+			& $3$X + $\ldots$ & $2$T $+$ $\ldots$ &\\
+			& $2$X& $2$T $+$ $1$X $+$ $2$C &  \\
+			\hline
+			(1) Giỏ đỏ chứa hai táo & $3$X + $2$C & $2$T & $\text{\checkmark}$\\
+			\hline
+			(2) Giỏ đỏ chứa $1$ táo $1$ xoài & $2$X $+$ $2$C + $1$T & $1$T + $1$X & $\text{\checkmark}$\\
+			\hline
+		\end{longtable}
+	\end{center}
+	Có hai trường hợp thỏa mãn khi giỏ đỏ chứa đúng $2$ quả.\\
+	Từ bảng thống kê ta thấy cả $2$ quả cam đều thuộc giỏ xanh.
+	}
+\end{ex}
+
+
+
+\textbf{Dựa vào các thông tin được cung cấp dưới đây để trả lời các câu từ $57$ đến $60$:}\\
+Có $6$ người sống ở các tầng khác nhau của một toà nhà $6$ tầng với các thông tin sau:
+\begin{itemize}
+	\item $H$ và $U$ ở căn hộ có $1$ phòng ngủ;
+	\item $J$, $S$ và $Y$ ở căn hộ có $2$ phòng ngủ;
+	\item $M$ ở căn hộ có $3$ phòng ngủ;
+	\item Căn hộ ở tầng $2$ có $2$ phòng ngủ;
+	\item $M$ sống ở tầng thấp hơn $S$;
+	\item $J$ sống ở tầng thấp hơn $U$;
+	\item Căn hộ ở tầng $5$ hơn căn hộ ở tầng $3$ một phòng ngủ.
+\end{itemize}
+
+\setcounter{ex}{56}
+\begin{ex}
+	Câu nào dưới đây không thể đúng?
+	\choice
+	{$Y$ sống ở tầng $2$}
+	{$M$ sống ở tầng $5$}
+	{\True $S$ sống ở tầng $3$}
+	{$J$ sống ở tầng $1$}
+	\loigiai{
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{3cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|}
+			\hline
+			& $1$ & $2$ $(2)$ & $3$ $(1,2)$ & $4$ & $5$ $(2,3)$ & $6$ \\
+			\hline
+			\begin{tabular}{l}
+				$1$ ngủ: $H$; $U$\\
+				$2$ ngủ: $J$; $S$, $Y$\\
+				$3$ ngủ: $M$\\
+				$S\rightarrow M$
+				$U\rightarrow J$
+			\end{tabular}
+			& $\xcancel{U}$  & $\xcancel{H}$; $\xcancel{U}$ & &  & $\xcancel{H}$; $\xcancel{U}$ & $\xcancel{M}$; $\xcancel{J}$\\
+			\hline
+			(A) &  & $Y$ & &  &  & \\
+			\hline
+			(A.1) & ($H$, $U$) & $Y$ & $J$ & ($U$, $H$) & $M$ & $S$\\
+			\hline
+			(B) &  &  &  &  & $M$ & \\
+			\hline
+			(C) &  &  & $S$ &  &  & \\
+			\hline
+			(D) & $J$ & $Y$ & ($H$; $U$) & $M$ & $S$ & ($H$; $U$)\\
+			\hline
+		\end{longtable}
+	\end{center}
+	\begin{itemize}
+		\item $(A)$ $Y$ sống ở tầng $2$, ta giả định $M$ sống ở tầng $5$ thì $S$ sẽ ở tầng $6$, $J$ sẽ ở tầng $3$, $H$ và $U$ sẽ ở tầng $1$ và $4$. Như vậy có thể xảy ra trường hợp này.\\
+		\item $(B)$ $M$ sống ở tầng $5$, như vậy sẽ xảy ra trường hợp như $(A.1)$. Trường hợp này có thể đúng.\\
+		\item $(C)$ khi $S$ sống ở tầng $3$ thì tầng $5$ sẽ phải có $3$ phòng ngủ nên $M$ sẽ sống ở đây. Tuy nhiên, $M$ phải sống ở tầng thấp hơn $S$ nên $M$ không thể ở tầng $5$. Trường hợp này không thể xảy ra.
+		\item $(D)$ $J$ ở tầng $1$ thì $Y$ sẽ ở tầng $2$, $S$ lúc này phải ở tầng $5$, $M$ sẽ ở tầng $4$, $H$ và $U$ sẽ ở tầng $1$ và $6$. Trường hợp này có thể đúng.
+	\end{itemize}
+	
+	}
+\end{ex}
+
+\begin{ex}
+	$H$ không thể sống ở tầng nào dưới đây?
+	\choice
+	{Tầng $3$}
+	{Tầng $6$}
+	{\True Tầng $5$}
+	{Tầng $4$}
+	\loigiai{
+	Từ bảng thống kê trên ta thấy $H$ không thể ở tầng $5$.
+	
+	
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $Y$ sống ở tầng $1$ thì hai người nào dưới đây không thể sống ở $2$ tầng kế nhau?
+	\choice
+	{$J$ và $U$}
+	{$M$ và $S$}
+	{\True $J$ và $M$}
+	{$H$ và $M$}
+	\loigiai{
+		$Y$ ở tầng $1$ (căn hộ $2$ phòng ngủ) $\Rightarrow$ tầng $2$ không thể chứa $J$ hoặc $M$ nếu không đảm bảo các điều kiện phòng.\\
+		$M$ phải ở tầng thấp hơn $S$, $J$ phải thấp hơn $U$.\\
+		$J$ và $M$ đều bị giới hạn tầng không liền nhau nếu xếp hợp lý các tầng.\\
+		$\Rightarrow$ Không thể ở tầng kế nhau.
+	}
+\end{ex}
+
+\begin{ex}
+	Nếu $S$ sống ở tầng $4$ thì câu nào dưới đây không thể đúng?
+	\choice
+	{$J$ ở tầng $2$ và $H$ ở tầng $3$}
+	{\True $Y$ ở tầng $2$ và $H$ ở tầng $3$}
+	{$Y$ ở tầng $2$ và $U$ ở tầng $3$}
+	{$J$ ở tầng $2$ và $U$ ở tầng $3$}
+	\loigiai{
+		$S$ ở tầng $4$ $\Rightarrow$ $M$ phải ở tầng thấp hơn $\Rightarrow$ tầng $1$, $2$ hoặc $3$.\\
+		Giả sử $Y$ ở tầng $2$ và $H$ ở tầng $3$, mà $H$ chỉ được ở căn hộ $1$ phòng ngủ, nhưng tầng $3$ phải lớn hơn tầng $5$ \textbf{theo chênh lệch 1 phòng ngủ} $\Rightarrow$ mâu thuẫn.\\
+		$\Rightarrow$ Câu không thể đúng là $Y$ ở tầng $2$ và $H$ ở tầng $3$.
+		\begin{center}
+			\begin{tikzpicture}
+			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			
+			\pic[scale=.1,opacity=1,rotate=0,anchor=south] (A) at (2,2) {chieuxahoaqua};
+			\begin{scope}
+				\clip (0,0) rectangle (1,1);
+				\pic[scale=.3,opacity=1,rotate=0,anchor=south] (A) at (0,0) {traitim};
+			\end{scope}
+			
+		\end{tikzpicture}
+		\end{center}
+		
+	}
+\end{ex}
+

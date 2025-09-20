@@ -1,0 +1,130 @@
+3.2.1 Vành Artin 
+Dể dịnh nghĩa vành Artin, tương tự như đối với vành Noether, ta bắt đầu từ mệnh đề sau đây.\\
+Mệnh đề 3.2.1. Cho $A$ là một vành giao hoán có đơn vị. Ta có hai khẳng định sau tuơng dương:\\
+(i) Mỗi tập khác rỗng các ideal của $A$đơn thức có phần tủ cực tiểu.\\
+(ii) Mỗi dãy giảm các ideal của $A: I_1\supset I_2\supset\cdots\supset I_n\supset\cdot\mathrm{~s}$đơn thức dừng, nghĩa là $I_k=I_{k+1}$ với mọi $k$ dủ lớn.\\
+Chứng minh. (i) $\Rightarrow$ (ii) Giả sử 
+$$I_1 \supset I_2 \supset\cdots\supset I_n \supset\cdot\mathrm{~s}$$
+ideal của $A$. Theo điều kiện (i), tập $\left\{I_i\mid i\ge 1\right\}$ có một phần tử cực tiểu, chẵng hạn $I_t$, khi đó $I_k=I_t$ với mọi $k\ge t$.\\
+(ii) $\Rightarrow$ (i) Giả sử $S$ là một tập khác rỗng các ideal của $A$. Vì $S$ là một tập khác rỗng, nên ta chọn được một ideal $I_1\in S$. Khi đó nếu $I_1$ không cực tiểu, thì tồn tại ideal $I_2$ trong $S$ thực sự chứa trong $I_1$. Cứ tiếp tục như vậy, nếu trong $S$ không có phần tử cực tiểu thì sẽ tồn tại một dãy giảm 
+$$I_1 \supset I_2 \supset\cdots\supset I_n \supset\cdot\mathrm{~s}$$
+
+
+không dừng các ideal của $A$, mâu thuẫn với (ii).\\
+Định nghĩa 3.2.2. Một vành giao hoán có đơn vị $A$ được gọi là một vành Artin nếu nó thoả mãn một trong hai điều kiện của Mệnh đề 3.2.1.\\
+Ví dụ\\
+	
+	(i) Mỗi trường đều là một vành Artin vì nó chỉ có hai ideal là 0 và chính nó.\\
+	(ii) Vành số nguyên $\mathbb{Z}$ không phải là một vành Artin vì nó có một dãy giảm thực sự các ideal không dừng:
+	$$\text{(2)} \supset\left(2^2\right) \supset\left(2^3\right) \cdots\supset\left(2^n\right) \supset\cdot\mathrm{~s}$$
+	(iii) Vânh đa thức $A[X]$ trên một vành giao hoán $A$ không là vành Artin, vì nó có một dãy giảm không dừng các ideal sau:
+	$$(X) \supset\left(X^2\right) \supset\left(X^3\right) \cdots\supset\left(X^n\right) \supset\cdot\mathrm{~s}$$
+
+
+
+
+Mệnh đề 3.2.4. Cho $A$ là một vành Artin. Ta có các tính chất sau 
+(i) Vành thương $A/I$ cũng là vành Artin với mọi ideal I của $A$.\\
+(ii) Vành dịa phương hoá $S^{-1} A$ cũng là vành Artin với mọi tập đóng nhân $S$ của $A$.\\
+Chứng minh. (i) Ta biết rằng mỗi ideal của $A/I$ đều có dạng $J/I$ trong đó $J$ là một ideal chứa $I$ của $A$. Nếu $A/I$ không là một vành Artin thì có một dãy giảm thưc sự các ideal của $A/I$:
+$$J_1 /I \supsetneq J_2 /I \supsetneq\cdots\supseteq J_n /I \supsetneq\cdot\mathrm{~s}$$
+Khi đó ta nhận được dãy giảm thực sự các ideal của $A: J_1\nsupseteq J_2\supsetneq\cdots\nsupseteq J_n\cdot\mathrm{~s}$. Điều này mâu thuẫn với $A$ là vành Artin.\\
+(ii) Cūng tương tự như chứng minh của (i), do mỗi ideal của $S^{-1} A$ đều có dạng $S^{-1} J$ với $J$ là ideal của $A$, nên từ một dãy giảm thực sự các ideal của $S^{-1} A$ ta sẽ nhận được một dãy giảm thực sự các ideal của $A$. Do đó $S^{-1} A$ là một vành Artin.\\
+Dưới đây chúng ta sẽ nghiên cứu một số tính chất đặc sắc của vành Artin. Trước hết ta có nhận xét sau:\\
+
+Nhận xét 3.2.5. Nếu $I$ là một ideal của vành Artin $A$ thì luôn tồn tại một số nguyên dương $k$ để ê $I^k=I^{k+1}=\cdot\mathrm{~s}$, bởi vì dãy giảm các ideal sau phải dừng:
+$$I \supseteq I^2 \supseteq\cdots\supseteq I^n \supseteq\cdot\mathrm{~s}$$
+Mệnh đề 3.2.6. Mọi ideal nguyên tố trong một vành Artin đều là một ideal cực dại.\\
+Chứng minh. Giả sử $P$ là một ideal nguyên tố trong vành Artin $A$, khi đó vành thương $B=A/P$ là một vành Artin và là một miền nguyên. Với một phần tử $a$ khác 0 bất kì của $B$, ta có một dãy giảm các ideal chính 
+$$(a) \supseteq\left(a^2\right) \supseteq\cdots\supseteq\left(a^n\right) \supseteq\ldots$$
+Do $B$ là Artin, nên tồn tại $t$ nguyên dương để $\left(a^t\right)=\left(a^{t+1}\right)$. 
+
+Điều này dẫn đến tồn tại phần tử $b\in B$ để $a^t=b a^{t+1}$. Bởi $B$ là một miền nguyên, nên đẳng thức này được giản ước thành $l=b a$, hay $a$ khả nghịch. Vậy $B$ là một trường, và do đó $P$ là một ideal cực đại.\\
+
+
+Nhận xét 3.2.7. Từ chứng minh của Mệnh đề 3.2.6, ta rút ra mọi miền nguyên Artin là một trường.\\
+Nhớ lại rằng linh căn của một vành là giao của tất cả các ideal nguyên tố, còn căn Jacobson là giao của tất cả các ideal cực đại của vành đó. Vì vậy từ Mệnh đề 3.2.6, ta lập tức thu được hệ quả sau.\\
+Hệ quả 3.2.8. Trong vành Artin, linh căn cũng là căn Jacobson.\\
+Mệnh đề 3.2.9. Mỗi vành Artin chỉ có hưuu hạn các ideal cực dại.\\
+Chứng minh. Giả sử $A$ là một vành Artin. Gọi $S$ tập tất cả các ideal của $A$ sao cho ideal đó có thể biểu diễn như là giao của một số hữu hạn các ideal cực đại của $A$. 
+Do $A$ Artin nên $S$ có phần tử cực tiểu, giả sử đó là ideal $I$. Giả sử $I=\mathfrak{m}_1\cap\cdots\cap\mathfrak{m}_n$. 
+Ta sẽ chứng minh rằng $\left\{m_1, \ldots,m_n\right\}$ chính là tập tất cả các ideal cực đại của $A$.\\
+
+
+
+Gọi $m$ là một ideal cực đại tùy ý của $A$, khi đó $I\supseteq m\cap I=m\cap m_1\cap\cdots\cap m_n\in S$. 
+
+
+Vì $I$ là phần tử cực tiểu trong $S$, nên $I=\mathfrak{m}\cap I$ hay $I=m_1\cap\cdots\cap\mathfrak{m}_n\subseteq m$.
+
+
+Bởi định lí tránh nguyên tố 1.4.2, tồn tại một $\mathfrak{m}_i\subseteq\mathfrak{m}$, và vì vậy $\mathfrak{m}_i=\mathfrak{m}$ do tính cực đại của $\mathfrak{m}_i$. 
+
+Như vậy mọi ideal cực đại $\mathfrak{m}$ của $A$ đều thuộc tập $\left\{m_1, \ldots,m_n\right\}$. Ta nhận được chứng minh.\\
+
+Mệnh đề 3.2.10. Trong một vành Artin thì linh căn là một ideal lũy linh.\\
+Chứng minh. Giả sử $I$ là linh căn của vành Artin $A$. Khi đó bởi Nhận xét 3.2.5 tồn tại $k$ để 
+$$I^k=I^{k+1}=\cdots=J$$
+Nếu $J=0$ thì $I^k=0$, do đó $I$ là một ideal luỹ linh. Giả sử $J\ne 0$. Gọi $S$ là tập tất cả các ideal $K$ của $A$ sao cho $KJ$ khác ideal không. Do $JJ=I^{2 k}=J\ne 0$, nên $S$ chứa $J$, tức là $S$ khác rỗng. Do $A$ Artin nên $S$ có phần tử cực tiểu. Gọi $K_0$ là một phần tử cực tiểu của $S$. Do $K_0J\ne 0$ nên tồn tại $b\in K_0$ sao cho $b J\ne 0$. Suy ra $K_0\supset(b)\in S$. Do tính cực tiểu của $K_0$ nên $K_0=(b)$. Chú ý rằng 
+$$(b J) J=(b) J^2=(b) J \ne 0$$
+nên $b J\in S$. Do $b J\subseteq(b)$ và tính cực tiểu của $(b)$, nên $b J=(b)$. Từ đó suy ra $b=b c$ với một $c\in J$ nào đó. Nhớ lại rằng $J=I^k\subseteq I$ nên $c$ là một phần tử luỹ linh, nghĩa là tồn tại $n$ nguyên dương để $c^n=0$. Từ dó ta nhận được 
+$$b=b c=(bc) c=b c^2=\cdots=b c^n=\cdots=0$$
+Vậy $b=0$, mâu thuẫn với $b J\ne 0$. Như vậy $J$ phải là ideal không. Mệnh đề được chứng minh xong.\\
+
+
+Định lí 3.2.11 (Định lí cấu trúc vành Artin). Mỗi vành Artin được phân tích thành một tích trụcc tiếp của một số hũu hạn các vành Artin địa phương.\\
+Chứng minh. Giả sử $A$ là một vành Artin. Bởi Mệnh dề $3.2.9,A$ chỉ có hữu hạn ideal cực đại. Gọi tập tất cả các ideal cực đại của $A$ là $\left\{m_1, \ldots,m_n\right\}$. Khi đó bởi Mệnh đề 3.2.8, linh căn của $A$ cũng là căn Jacobson, là ideal: $\mathcal{N}(A)=m_1\cap\cdots\cap m_n$. Theo Mệnh đề 3.2.10, $\mathcal{N}(A)$ luỹ linh, nghĩa là tồn tại số nguyên dương $d$ sao cho $\left(\bigcap_{i=1}^n m_i\right)^d=0$. Theo Hệ quả 1.5.11, Chương 1 thì $m_i,m_j$ là các ideal đối cực đại và $m_i^d,m_j^d$ cũng là các ideal đối cực đại với mọi $i\ne j$. Từ đó bởi Định lí 1.4.5, Chương 1 ta nhận được 
+$$\bigcap_{i=1}^n \mathfrak{m}_i^d=\prod_{i=1}^n \mathfrak{m}_i^d=\left(\prod_{i=1}^n \mathfrak{m}_i\right)^d=\left(\bigcap_{i=1}^n \mathfrak{m}_i\right)^d=0$$
+Theo Định lí Trung Hoa 1.4.7, ta có 
+$$A=A /\bigcap_{i=1}^n \mathfrak{m}_i^d \cong\prod_{i=1}^n\left(A /\mathfrak{m}_i^d\right)$$
+
+Cuối cùng, do $\sqrt{\mathfrak{m}_i^d}=\mathfrak{m}_i$ là ideal cực đại nên theo Hệ quả 1.5.8, Chương $1,A/\mathfrak{m}_i^d$ là một vành địa phương, và nó cũng là một vành Artin vì $A$ là vành Artin, với mọi $i=1,\ldots,n$. Vậy định lí đã được chứng minh.\\
+3.2.2 Module Artin 
+Đối ngẫu với các module Noether, ta cũng có mệnh đề dưới đây cho điều kiện chuỗi giảm các module con, chứng minh của nó tương tự như chứng minh Mệnh dề 3.2.1 đối với vành Artin.\\
+Mệnh đề 3.2.1. Cho $A$ là một vành giao hoán có dơn vị và M là một A-module. Khi đó các điều kiện dưới đây là tương dương:\\
+(i) Mỗi tập khác rỗng các module con của $M$đơn thức có phần tử cực tiểu.\\
+(ii) Mỗi dãy giảm các module con của $M$:
+$$M_1 \supset M_2 \supset\cdots\supset M_n \supset\cdots$$
+đều dừng, nghĩa là $M_k=M_{k+1}$ với mọi $k$ dủ lớn.\\
+
+Định nghĩa 3.2.2. Cho $A$ là một vành giao hoán có đơn vị. Khi đó $A$-module $M$ được gọi là một $A$-module Artin nếu nó thoả mãn một trong hai điều kiện của Mệnh đề 3.2.1.\\
+Ví dụ:
+	(i) Mỗi vành Artin đều là một module Artin trên chính nó.\\
+	(ii) $\mathbb{Z}$-module $\mathbb{Z}[X]$ không là một $\mathbb{Z}$-module Artin, vì nó có một dãy giảm không dừng các module con sau:
+	$$\mathbb{Z}[X] \supseteq X \mathbb{Z}[X] \supseteq\cdots\supseteq X^n \mathbb{Z}[X] \supseteq\cdots$$
+	(iii) Một module tự do là module Artin nếu và chỉ nếu nó có hạng hữu hạn. Đặc biệt, một không gian vectơ là module Artin nếu và chỉ nếu nó có chiều hữu hạn.\\
+	Tương tự như đối với các module Noether, ta cũng có tính chất trên dãy khớp ngắn của các module Artin như mệnh đề dưới đây.
+\\
+
+Mệnh đề 3.2.4. Cho $A$ là một vành giao hoán có đơn vị và một dãy khớp ngắn các A-module 
+$$0 \longrightarrow N \longrightarrow M \longrightarrow P \longrightarrow 0$$
+Khi đó $M$ là một module Artin nếu và chỉ nếu $N$ và $P$đơn thức cùng là các module Artin.\\
+Chứng minh. Giả sử $M$ là một module Artin, ta chứng minh $N,P$đơn thức là module Artin. Lấy một dãy giảm các module con trong $N$:
+$$N_1 \supset N_2 \supset\cdots\supset N_n \supset\cdot\mathrm{~s}$$
+thì ta nhận được một dãy giảm các module con trong $M$:
+$$f(N_1) \supset f(N_2) \supset\cdots\supset f(N_n) \supset\cdots.$$
+Vì $M$ Artin nên dãy này phải dừng, nghĩa là tồn tại $k$ để $f(N_m)=f(N_k)$ với mọi $m\ge k$. Do tính đơn cấu của $f$ ta suy ra $N_m=N_k$ với mọi $m\ge k$, hay dãy giảm các module con $N_n$ dừng. Vậy $N$ là Artin. Tương tự như vậy, mỗi dãy giảm các module con trong $P$đơn thức là ảnh của một dãy giảm các module con trong $M$ qua toàn cấu $\mathrm{~g}$. Vì mọi dãy giảm trong $M$ đều dừng, nên mọi dãy giảm trong $P$ phải dừng. Vậy $P$ cũng là Artin.\\
+Ngược lại, giả sử $N$ và $P$ đều là Artin, và lấy một dãy 
+$$M_1 \supset M_2 \supset\cdots\supset M_n \supset\cdots$$
+
+
+là một dãy giảm trong $M$. Khi đó ta nhận được hai dãy giảm 
+$$M_1 \cap\operatorname{Im} f \supset M_2 \cap\operatorname{Im} f \supset\cdots\supset M_n \cap\operatorname{Im} f \supset\cdot\mathrm{~s}$$
+và 
+$$M_1+\operatorname{Im} f /\operatorname{Im} f \supset M_2+\operatorname{Im} f /\operatorname{Im} f \supset\cdots\supset M_n+\operatorname{Im} f /\operatorname{Im} f \supset\cdot\mathrm{~s}$$
+các module con của $\operatorname{Im} f$ và $M/\operatorname{Im} f=M/\operatorname{Ker} g\cong P$ tương ứng. Do dãy là khớp nên $\operatorname{Im} f\cong $ N và $M/\operatorname{Im} f=M/\operatorname{Ker} g\cong P$. Từ giả thiết $N$ và $P$ là Artin, ta suy ra $\operatorname{Im} f$ và $M/\operatorname{Im} f$ cũng là các module Artin. Do đó tồn tại số tự nhiên $t$ để 
+$$M_k \cap\operatorname{Im} f=M_{k+1} \cap\operatorname{Im} f \text{và}~M_k+\operatorname{Im} f=M_{k+1}+\operatorname{Im} f$$
+với mọi $k\ge t$. Khi đó, bởi luật modular (xem Bài tập 2.2.4, Chương 2), ta nhận được 
+$$\begin{aligned}
+	M_k&=\left(M_k+\operatorname{Im} f\right) \cap M_k=\left(M_{k+1}+\operatorname{Im} f\right) \cap M_k\\
+	&=M_{k+1}+M_k \cap\operatorname{Im} f=M_{k+1}+M_{k+1} \cap\operatorname{Im} f\\
+	&=M_{k+1}
+\end{aligned}$$
+với mọi $k\ge t$. Vậy $M$ là Artin.\\
+Chứng minh hoàn toàn tương tự như chứng minh các Hệ quả 3.1.11{,}3.1.12{,}3.1.13 về tính chất của module Noether, ta thu được các hệ quả sau đây của Mệnh đề 3.2.4 về tính chất của module Artin.\\
+
+Hệ quả 3.2.5. Module con và module thương của một module Artin cũng là các module Artin.\\
+Hệ quả 3.2.6. Tổng trụcc tiếp của một họ hưu hạn các A-module Artin là mộtAmodule Artin.\\
+Hệ quả 3.2.7. Mỗi A-module hưuu hạn sinh trên vành Artin $A$ là một A-module Artin.\\
+3.3 Module có độ dài hữu hạn 
+Chúng ta biết rằng, mọi cơ sở của một không gian vectơ đều có cùng lực lượng, và từ đó chúng ta định nghĩa được chiều không gian vectơ, chính là lực lượng của sơ sở. Đối với cấu trúc module, thì chỉ có các module tự do mới có cơ sở, và ta có khái niệm hạng của module tự do, là mở rộng của khái niệm chiều không gian vectơ.\\

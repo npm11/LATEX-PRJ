@@ -1,0 +1,599 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{MỘT SỐ TÍNH CHẤT TRONG HÌNH HỌC PHẲNG}
+	{\chuyende}
+	{1.4.1.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Các đối tượng trong hình học phẳng}
+	\begin{listEX}[1]
+		\item Điểm
+		\begin{itemize}
+			\item Là đối tượng cơ bản nhất, không có kích thước.
+			\item Điểm thường được ký hiệu bằng các chữ cái in hoa như $A$, $B$, $C$, $\ldots$.
+		\end{itemize}
+		\item Đoạn thẳng
+		\begin{itemize}
+			\item Là đoạn nối hai điểm lại với nhau. 
+			\item Tên đoạn thẳng được viết bằng chữ in hoa.
+		\end{itemize}
+		\item Đường thẳng
+		\begin{itemize}
+			\item Là tập hợp vô hạn các điểm nằm trên một đường không cong.
+			\item Một đường thẳng được xác định bởi hai điểm bất kỳ.
+			\item Ký hiệu: $a$, $b$, $c$, hoặc $AB$ (khi đường thẳng đi qua hai điểm $A$ và $B$).
+			\item Hai đường thẳng có thể cắt nhau, song song hoặc trùng nhau.
+			\item Hai đường thẳng cắt nhau tại một điểm được gọi là giao điểm.
+		\end{itemize}
+		\item Tia
+		\begin{itemize}
+			\item Hình gồm điểm $O$ và một phần đường thẳng bị chia ra bởi điểm $O$ được gọi là một tia gốc $O$, còn gọi là một nửa đường thẳng gốc $O$.
+			\item Khi đọc (hay viết) tên một tia, phải đọc (hay viết) tên gốc trước.
+			\item Hai tia chung gốc $Ox$ và $Oy$ tạo thành một đường thẳng $xy$ gọi là hai tia đối nhau.
+			\item Mỗi điểm trên đường thẳng là gốc chung của hai tia đối nhau.
+			\item Hai tia trùng nhau có cùng gốc và có một điểm chung khác gốc 
+			\item Hai tia không trùng nhau còn được gọi là hai tia phân biệt.
+		\end{itemize}
+		\item Góc
+		\begin{itemize}
+			\item Góc (còn được gọi là góc hình học) là hình gồm hai tia chung gốc. 
+			\item Mỗi góc có một số đo, đơn vị đo góc hình học là độ hoặc radian. 
+			\item Số đo của một góc hình học không vượt quá $180^\circ$.
+			\item Khi $2$ đường thẳng song song, không cắt nhau tại điểm nào thì vẫn có góc. Góc giữa của chúng sẽ bằng $0$ và không có đỉnh xác định.
+			\item Một tia cũng là một góc, số đo tương ứng $0$ độ.
+			\item Nếu tia $OA$ nằm giữa $Oz$ và $Oy$ thì $A$ nằm trong góc $\widehat{zOy}$.
+			\item Hai góc kề nhau là $2$ góc có cạnh chung, $2$ cạnh còn lại sẽ nằm trên nửa mặt phẳng đối nhau.
+			\item Hai góc phụ nhau sẽ có tổng số đo bằng góc vuông.
+			\item Hai góc bù nhau, có tổng số đo bằng góc bẹt.
+			\item Hai góc kể bù chính là hai góc vừa bù nhau vừa kề nhau, tổng số đo bằng góc bẹt.
+			\item Hai tia đối nhau sẽ tạo thành góc bẹt.
+		\end{itemize}
+		\item Đường tròn
+		\begin{itemize}
+			\item Là tập hợp các điểm cách đều một điểm cố định (tâm) một khoảng không đổi (bán kính).
+			\item Ký hiệu $(O,R)$, trong đó $O$ là tâm, $R$ là bán kính.
+			\item Mọi bán kính của đường tròn đều bằng nhau.
+			\item Một đường kính chia đường tròn thành hai nửa bằng nhau.
+		\end{itemize}
+		\item Hình đa giác
+		\begin{itemize}
+			\item Đa giác lồi là đa giác luôn nằm trong một nửa mặt phẳng có bờ là đường thẳng chứa bất kì cạnh nào của đa giác đó.
+			\item Đa giác đều là đa giác có tất cả các cạnh bằng nhau và tất cả các góc bằng nhau.
+			\item Đa giác $n$ đỉnh $(n\ge 3)$ được gọi là hình $n$-giác hay hình $n$-cạnh.
+			\item Tổng các góc của đa giác $n$ cạnh bằng $(n-2)\cdot 180^\circ$.
+			\item Mỗi góc của đa giác đều $n$ cạnh bằng $\dfrac{(n-2)\cdot 180^\circ}{n}$.
+			\item Số các đường chéo của đa giác lồi $n$ cạnh bằng $\dfrac{n(n-3)}{2}$.
+		\end{itemize}
+	\end{listEX}
+	\subsubsection{Quan hệ song song}
+	\begin{itemize}
+		\item Hai đường thẳng $a$ và $b$ được gọi là song song nếu chúng không có điểm chung nào hoặc trùng nhau. Ký hiệu $a\parallel b$.
+		\item Hai đường thẳng song song nằm trên cùng một mặt phẳng và không bao giờ cắt nhau.
+		\item Khoảng cách giữa hai đường thẳng song song là không đổi tại mọi điểm.
+		\item Khi hai đường thẳng song song bị cắt bởi một đường thẳng thứ ba (đường cắt), các góc so le trong tạo thành sẽ bằng nhau.
+		\item Các góc đồng vị tạo bởi hai đường thẳng song song và đường cắt sẽ bằng nhau.
+		\item Tổng hai góc trong cùng phía tạo bởi hai đường thẳng song song và đường cắt bằng $180^\circ$.
+		\item Trong tam giác, đường trung bình song song với cạnh thứ ba và có độ dài bằng nửa cạnh đó.
+		\item \emph{Định lý Thales:} Nếu một đường thẳng song song với một cạnh của tam giác và cắt hai cạnh còn lại, nó sẽ chia hai cạnh đó thành các đoạn tỷ lệ.
+		\item \emph{Hệ quả của định lý Thales:} Nếu một đường thẳng cắt hai cạnh của tam giác và chia các đoạn thẳng trên hai cạnh đó thành tỷ lệ bằng nhau, thì đường thẳng này song song với cạnh còn lại.
+		\item Nếu $a\parallel b$ và $b\parallel c$, thì $a\parallel c$.
+	\end{itemize}
+	
+	\subsubsection{Các trường hợp bằng nhau của tam giác}
+	\begin{listEX}[1]
+		\item Trường hợp bằng nhau cạnh-cạnh-cạnh (c.c.c): Nếu ba cạnh của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau.
+		\item Trường hợp bằng nhau cạnh-góc-cạnh (c.g.c): Nếu hai cạnh và góc xen giữa của tam giác này bằng hai cạnh và góc xen giữa của tam giác kia thì hai tam giác đó bằng nhau.
+		\item Trường hợp bằng nhau góc-cạnh-góc (g.c.g): Nếu một cạnh và hai góc kề của tam giác này bằng một cạnh và hai góc kề của tam giác kia thì hai tam giác đó bằng nhau.
+	\end{listEX}
+	\subsubsection{Các trường hợp bằng nhau của tam giác vuông}
+	\begin{listEX}[1]
+		\item Nếu hai cạnh góc vuông của tam giác vuông này lần lượt bằng hai cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
+		\item Nếu một cạnh góc vuông và góc nhọn kề cạnh ấy của tam giác vuông này bằng một cạnh góc vuông và góc nhọn kề cạnh ấy của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
+		\item Nếu cạnh huyền và một góc nhọn của tam giác vuông này bằng cạnh huyền và một góc nhọn của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
+		\item Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
+	\end{listEX}
+	\subsubsection{Hai tam giác đồng dạng}
+	\begin{itemize}
+		\item Hai tam giác được gọi là đồng dạng nếu ba cạnh của tam giác này tỉ lệ với ba cạnh của tam giác kia 
+		\item Nếu hai cạnh của tam giác này tỉ lệ với hai cạnh của tam giác kia và hai góc tạo bởi các cặp cạnh đó bằng nhau thì hai tam giác đồng dạng với nhau 
+		\item Nếu hai góc của tam giác này lần lượt bằng hai góc của tam giác kia thì hai tam giác đó đồng dạng với nhau
+		\item Tính chất của hai tam giác đồng dạng
+		\begin{itemize}
+			\item Tỉ số hai đường cao, hai đường phân giác, hai đường trung tuyến, hai bán kính nội tiếp và ngoại tiếp, hai chu vi tương ứng sẽ bằng tỉ số đồng dạng nếu đó là $2$ tam giác đồng dạng 
+			\item Tỉ số diện tích của hai tam giác đồng dạng thì bằng bình phương tỉ số đồng dạng.
+		\end{itemize}
+	\end{itemize}
+	\subsubsection{Các tính chất cơ bản của tam giác}
+	\begin{listEX}[1]
+		\item Đường trung tuyến trong tam giác
+		\begin{itemize}
+			\item Đường trung tuyến chính là $1$ đoạn thẳng nối $1$ đỉnh của tam giác với trung điểm của cạnh đối diện đỉnh đó.
+			\item Cả $3$ đường trung tuyến của $1$ tam giác sẽ cắt nhau ở $1$ điểm duy nhất. Điểm đó sẽ cách đỉnh tam giác $1$ khoảng chính bằng độ dài đường trung tuyến đi qua đỉnh ấy.
+			\item Khi ba đường trung tuyến giao nhau ở $1$ điểm thì điểm đó sẽ được gọi là trọng tâm.
+			\item Đoạn thẳng nối $1$ đỉnh của tam giác với trọng tâm chính bằng $\dfrac{2}{3}$ trung tuyến ứng với đỉnh ấy.
+			\item Đối với tam giác vuông, đường trung tuyến của tam giác sẽ có hai tính chất khác biệt như sau
+			\begin{itemize}
+				\item Trong tam giác vuông, đường trung tuyến ứng với cạnh huyền sẽ bằng $1/2$ cạnh huyền và ngược lại.
+				\item Một tam giác $ABC$ có góc $A$ vuông, độ dài trung tuyến $AI$ sẽ bằng $BI$ và $IC$.
+			\end{itemize}
+			\item Độ dài đường trung tuyến trong một tam giác
+			\[\begin{aligned}
+				&m_a=\sqrt{\dfrac{b^2+c^2}{2}-\dfrac{a^2}{4}};\\
+				&m_b=\sqrt{\dfrac{a^2+c^2}{2}-\dfrac{b^2}{4}};\\
+				&m_c=\sqrt{\dfrac{b^2+a^2}{2}-\dfrac{c^2}{4}},
+			\end{aligned}\]
+			với $m_a$ là đường trung tuyến ứng với cạnh $a$ trong tam giác.
+		\end{itemize}
+		\item Đường trung trực trong tam giác
+		\begin{itemize}
+			\item Đường thẳng đi qua trung điểm của đoạn thẳng và vuông góc với đoạn thẳng gọi là đường trung trực của đoạn thẳng ấy.
+			\item Điểm nằm cách đều $2$ đầu của đoạn thẳng sẽ nằm trên đường trung trực của đoạn thẳng đó, ngược lại điểm nằm trên đường trung trực của $1$ đoạn thẳng sẽ cách đều $2$ đầu của đoạn thẳng đó.
+			\item Tâm của đường tròn ngoại tiếp của $1$ tam giác chính là giao điểm của $3$ đường trung trực.
+			\item Trong tam giác vuông, giao điểm của $3$ đường trung trực chính là trung điểm của cạnh huyền.
+		\end{itemize}
+		\item Đường phân giác trong tam giác
+		\begin{itemize}
+			\item Tam giác sẽ có $2$ đường phân giác đó là đường phân giác trong và đường phân giác ngoài. Đường phân giác trong của $1$ góc chính là đường thẳng chia góc đó thành $2$ góc bằng nhau. Đường phân giác ngoài của $1$ góc lại chính là đường thẳng chia góc kề bù của góc đó thành $2$ góc bằng nhau.
+			\item Đường phân giác trong và đường phân giác ngoài của $1$ góc luôn luôn vuông góc với nhau.
+			\item Tập hợp các điểm nằm trong $1$ góc và cách đều $2$ cạnh của góc đó thì nằm trên đường phân giác trong của góc đó và ngược lại.
+			\item Cả $3$ đường của tam giác sẽ cùng đi qua $1$ điểm, khoảng cách từ giao điểm này tới $3$ cạnh là bằng nhau hay điểm này chính là tâm của đường tròn nội tiếp tam giác.
+			\item Trong tam giác, đường phân giác của một góc chia cạnh đối diện thành hai đoạn thẳng tỉ lệ với hai cạnh kề hai đoạn ấy.
+		\end{itemize}
+		\item Đường cao trong tam giác
+		\begin{itemize}
+			\item Ba đường cao của một tam giác cùng đi qua một điểm, điểm này gọi là trực tâm của tam giác.
+			\item Trong tam giác cân:
+			\begin{itemize}
+				\item Đường cao tương ứng với cạnh đáy bất kỳ chính là đường trung tuyến của cạnh đó, như vậy đường cao của tam giác cân sẽ đi qua trung điểm của cạnh đáy 
+				\item Đường cao của tam giác cân chính là đường phân giác của góc ở đỉnh và đường trung trực của đáy tam giác.
+			\end{itemize}
+		\end{itemize}
+	\end{listEX}
+	\subsubsection{Hệ thức lượng trong tam giác}
+	\begin{listEX}[1]
+		\item \emph{Định lý cosin:}
+		\begin{itemize}
+			\item Định lí cosin: Với mọi tam giác $ABC$, nếu đặt $BC=a$, $CA=b$, $AB=c$ thì ta luôn có
+			\[\begin{aligned}
+				&a^2=b^2+c^2-2 b c \cos A;\\
+				&b^2=c^2+a^2-2 c a \cos B;\\
+				&c^2=a^2+b^2-2 a b \cos C. 
+			\end{aligned}\]
+			\item Hệ quả 
+			\[\begin{aligned}[t]
+				&\cos A=\dfrac{b^2+c^2-a^2}{2 b c}; \\
+				&\cos B=\dfrac{c^2+a^2-b^2}{2 c a}; \\
+				&\cos C=\dfrac{a^2+b^2-c^2}{2 a b}.
+			\end{aligned}\]
+		\end{itemize}
+		\item \emph{Định lý sin:}
+		\begin{itemize} 
+			\item Định lý: Với mọi tam giác $ABC$, đặt $BC=a$, $CA=b$, $AB=c$, ta có \[\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}=2R.\] 
+			trong đó $R$ là bán kính đường tròn ngoại tiếp tam giác $ABC$.
+			\item Hệ quả
+			\[\begin{aligned}
+				a=2 R \sin A&\qquad\qquad\sin A=\dfrac{a}{2R};\\
+				b=2 R \sin B&\qquad\qquad\sin B=\dfrac{b}{2R};\\
+				c=2 R \sin C&\qquad\qquad\sin C=\dfrac{c}{2R}.
+			\end{aligned}\]
+		\end{itemize}
+		\item Các công thức tính diện tích tam giác
+		\begin{listEX}[1]
+			\item $S=\dfrac{1}{2} a h_a=\dfrac{1}{2} b h_b=\dfrac{1}{2} c h_c$;
+			\item $S=\dfrac{1}{2} a b\sin C=\dfrac{1}{2} b c\sin A=\dfrac{1}{2} c a\sin B$;
+			\item $S=\dfrac{a b c}{4R}$;
+			\item $S=p r$;
+			\item $S=\sqrt{p(p-a)(p-b)(p-c)}$ (công thức Heron).
+		\end{listEX}
+	\end{listEX}
+	
+	\subsubsection{Đường tròn}
+	\begin{listEX}[1]
+		\item Tâm đối xứng và trục đối xứng của đường tròn
+		\begin{kttt}
+			\immini{
+				\begin{itemize}
+					\item Đường tròn tâm $O$, bán kính $R$ ($R>0$) là hình gồm tất cả các điểm trên mặt phẳng cách $O$ một khoảng bằng $R$. \item Đường tròn tâm $O$, bán kính $R$ được kí hiệu là $(O;R)$ hoặc $O$.
+					\item Khi không cần để ý đến bán kính ta kí hiệu đường tròn tâm $O$ là $(O)$.
+				\end{itemize}
+			}
+			{
+				\begin{tikzpicture}[scale=1,font=\footnotesize,line join=round,line cap=round,>=stealth]
+					\path (0,0) coordinate[label=below left:$O$] (O) 
+					(-30:1.5) coordinate (A);
+					\draw[mauchuong](O) let\p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+					\draw[-stealth,mauchuong] (O)--(A) node[pos=.5,above] {$R$};
+					\filldraw (O) circle (1pt);
+				\end{tikzpicture}
+			}
+		\end{kttt}
+		\begin{itemize}
+			\item Hai điểm được gọi là đối xứng với nhau qua điểm $O$ nếu $O$ là trung điểm của đoạn thẳng nối hai điểm đó. Ta quy ước điểm đối xứng với điểm $O$ qua $O$ cũng chính là $O$.
+			\item Điểm $O$ được gọi là \textit{tâm đối xứng} của hình $H$ nếu điểm đối xứng của mỗi điểm thuộc hình $H$ cũng thuộc hình $H$.
+		\end{itemize}
+		\begin{kttt}
+			\immini{
+				\begin{itemize}
+					\item Đường tròn là hình có tâm đối xứng. \item Tâm của đường tròn là tâm đối xứng của đường tròn đó.
+				\end{itemize}
+			}
+			{
+				\begin{tikzpicture}[scale=1,font=\footnotesize,line join=round,line cap=round,>=stealth]
+					\path (0,0) coordinate[label=above left:$O$] (O) 
+					(30:1.5) coordinate[label=above right:$A'$] (A')
+					($(A')!2!(O)$) coordinate[label=below left:$A$] (A);
+					\draw[mauchuong](O) let\p1=($(O)-(A')$) in circle ({veclen(\x1,\y1)});
+					\draw[mauchuong](A)--(A');
+					\filldraw(O) circle (1pt);
+				\end{tikzpicture}
+			}
+		\end{kttt}
+		\begin{kttt}
+			\immini{
+				\begin{itemize}
+					\item Đường tròn là hình có trục đối xứng. 
+					\item Bất kì đường kính nào cũng là trục đối xứng của đường tròn.
+				\end{itemize}
+			}
+			{
+				\begin{tikzpicture}[scale=1,font=\footnotesize,line join=round,line cap=round,>=stealth]
+					\path (0,0) coordinate[label=below left:$O$] (O) 
+					(150:1.5) coordinate[label=left:$A$] (A)
+					(30:1.5) coordinate[label=right:$A'$] (A')
+					(90:1.5) coordinate (B)
+					(-90:1.5) coordinate (B');
+					\draw[mauchuong](O) let\p1=($(O)-(A')$) in circle ({veclen(\x1,\y1)});
+					\coordinate[label=above left:$M$] (M) at (intersection of A--A' and B--B');
+					\draw[mauchuong](B)--(B') node[pos=.8,right] {$d$} (A)--(O)--(A')--cycle;
+					\filldraw(O) circle (1pt);
+					\pic [draw,angle radius=2.5mm,mauchuong] {right angle=O--M--A'};
+				\end{tikzpicture}
+			}
+		\end{kttt}
+		\item Vị trí tương đối của một điểm và đường tròn
+		\begin{itemize}
+			\item Nếu $A$ là một điểm của đường tròn $(O)$ ta viết $A \in (O)$. 
+			\item Khi đó, ta còn nói đường tròn $(O)$ \textit{đi qua} điểm $A$, hay điểm $A$ \textit{nằm trên} đường tròn $(O)$.
+		\end{itemize}
+		\begin{kttt}
+			\immini{
+				\begin{itemize}
+					\item Trên mặt phẳng cho đường tròn $(O;R)$ và điểm $M$. Khi đó, ta có các trường hợp sau có thể xảy ra
+					\begin{itemize}
+						\item Điểm $M$ \textit{nằm trên} đường tròn $(O;R)$ nếu $OM=R$.
+						\item Điểm $M$ \textit{nằm trong} đường tròn $(O;R)$ nếu $OM<R$.
+						\item Điểm $M$ \textit{nằm ngoài} đường tròn $(O;R)$ nếu $OM>R$.
+					\end{itemize}
+				\end{itemize}
+			}
+			{
+				\begin{tikzpicture}[line cap=round,line join=round,>=triangle 45,x=1.0cm,y=1.0cm]
+					\coordinate (tam) at (0,0);
+					\coordinate (A) at (-0.5,2);
+					\coordinate (B) at (15:1.5);
+					\coordinate (C) at (0.7,-0.5);
+					\def\bankinh{1.5}
+					\draw[mauchuong](tam) circle [radius=\bankinh];
+					\draw[mauchuong](tam)--(A) (B)--(tam)--(C);
+					\draw[mauchuong]($(tam)!1/2!(B)$) node[above] {$R$};
+					\fill (tam) circle[radius=1.5pt] node[below left] {O}
+					(A) circle[radius=1.5pt] node[above] {$M$}
+					(B) circle[radius=1.5pt] node[right] {$M$}
+					(C) circle[radius=1.5pt] node[below] {$M$}
+					;
+				\end{tikzpicture}
+			}
+		\end{kttt} 
+		\item Dây cung và đường kính
+		\begin{kttt}
+			\begin{itemize}
+				\item Đoạn thẳng nối hai điểm tùy ý của một đường tròn gọi là một \emph{dây} hay (\emph{dây cung}) của đường tròn.
+				\item	Mỗi dây đi qua tâm là một \emph{đường kính} của đường tròn. Dễ thấy đường kính của đường tròn bán kính $R$ có độ dài bằng $2R$.
+				\item Trong một đường tròn, đường kính là dây cung lớn nhất.
+			\end{itemize}	
+		\end{kttt}
+		\item Góc ở tâm, cung và số đo của một cung
+		\begin{kttt}
+			\immini{
+				\begin{itemize}
+					\item \emph{Góc ở tâm} là góc có đỉnh trùng với tâm của đường tròn.
+				\end{itemize}
+			}
+			{
+				\begin{tikzpicture}[declare function={r=1.8;ga=0;gb=72;},font=\footnotesize]
+					\path (0,0) coordinate (O) %tam
+					(ga:r) coordinate (A)
+					($(A)!-0.25!(O)$) coordinate (Ap)
+					(gb:r) coordinate (B)
+					($(B)!-0.25!(O)$) coordinate (Bp)
+					(35:1.15*r) coordinate (M)
+					(-165:0.9*r) coordinate (N)		;
+					\draw[mauchuong](O) circle (r)
+					(Ap)--(O)--(O)--(Bp);
+					\foreach \t/\g in {A/40,B/110,O/-120}{
+						\fill (\t) circle (1pt) node[shift={(\g:3mm)}]{$ \t $};	}
+					\path pic["$\alpha$", angle eccentricity=2,draw=mauchuong,angle radius=7pt]{angle= A--O--B};	
+					\node at (M) {$m$};
+					\node at (N) {$n$};			
+				\end{tikzpicture}
+			}
+		\end{kttt}
+		\begin{nx}
+			\begin{itemize}
+				\item Khi góc $\widehat{AOB}$ không bẹt thì cung nằm trong góc $\widehat{AOB}$ gọi là cung nhỏ. Khi đó cung $\wideparen{AmB}$ còn có thể ký hiệu là cung $\wideparen{AB}$. Cung còn lại $\wideparen{AnB}$ gọi là cung lớn. Khi $\widehat{AOB}$ bẹt thì mỗi cung $\wideparen{AB}$ được gọi là nửa đường tròn.
+				\item Ta còn nói góc $\widehat{AOB}$ chắn cung $\wideparen{AB}$ hay cung $\wideparen{AB}$ bị chắn bởi góc $\widehat{AOB}$.
+				\item Cung có số đo $n^\circ$ còn gọi là cung $n^\circ$. Cả đường tròn được coi là cung $360^\circ$. Đôi khi ta cũng coi một điểm là cung $0^\circ$.
+				\item Hai cung trên một đường tròn gọi là bằng nhau nếu chúng có cùng số đo.
+				\item Nếu $A$ là một điểm thuộc cung $\wideparen{BAC}$ thì $\text{sđ}\wideparen{BAC}=\text{sđ}\wideparen{BA}+\text{sđ}\wideparen{AC}$.
+			\end{itemize}
+		\end{nx}
+		\item Độ dài cung tròn
+		\begin{kttt}
+			\begin{itemize}
+				\item Tỉ số giữa chu vi và đường kính của một đường tròn luôn bằng một số vô tỉ không đổi gọi là số $\pi$ (đọc là pi). Ta có thể tìm được giá trị gần đúng của $\pi$ nhờ máy tính cầm tay. Trong đời sống, ta thường lấy $\pi \approx 3{,}14$.
+				\item Công thức tính độ dài $C$ của đường tròn $(O;R)$, đường kính $d=2R$ là
+				\[C=\pi d=2 \pi R.\quad\text(1)\]
+				\item Công thức tính độ dài $l$ của cung $n^{\circ}$ trên đường tròn $(O;R)$ là
+				\[l=\frac{n}{180} \pi R.\quad\text(2)\]
+			\end{itemize}
+			
+		\end{kttt}
+		\begin{nx}
+			\begin{itemize}
+				\item 	Từ hai công thức $(1)$ và $(2)$, ta được $l=\dfrac{n}{360} \pi d=\dfrac{n}{360} C$ hay $\dfrac{l}{C}=\dfrac{n}{360}$, nghĩa là tỉ số giữa độ dài cung $n^{\circ}$ và độ dài đường tròn (cùng bán kính) đúng bằng $\dfrac{n}{360}$.
+			\end{itemize}
+		\end{nx}
+		\item Hình quạt tròn và hình vành khuyên
+		\begin{kttt}
+			\immini{
+				\begin{itemize}
+					\item Hình quạt tròn là phần hình tròn giới hạn bởi một cung tròn và hai bán kính đi qua hai đầu mút của cung đó.
+				\end{itemize}
+			}{
+				\begin{tikzpicture}[declare function={r=1.5;}]
+					\path (0,0) coordinate (O);
+					\foreach \goc/\bankinh/\t in {30/r/A,-30/r/B}{
+						\path (\goc:\bankinh) coordinate (\t);
+					}
+					\draw[mauchuong](O) circle (r) ;
+					\draw[mauchuong][magenta,fill=mauchuong!30](B) arc (-30:30:r);
+					\draw[mauchuong][magenta,fill=mauchuong!30](A)--(O)--(B);
+					\foreach \t/\g in {A/30,B/-30,O/180}{
+						\draw[fill=mauchuong!30] (\t) circle (1pt) node[shift={(\g:7pt)},font=\footnotesize]{$ \t $};
+					}
+				\end{tikzpicture}
+			}
+		\end{kttt}
+		\begin{kttt}
+			\immini{
+				\begin{itemize}
+					\item Hình vành khuyên (còn gọi là hình vành khăn) là phần nằm giữa hai đường tròn có cùng tâm và bán kính khác nhau (còn gọi là hai đường tròn đồng tâm).
+				\end{itemize}
+			}{
+				\begin{tikzpicture}[declare function={r=1;R=1.5;}]
+					\path (0,0) coordinate (O);
+					\foreach \goc/\bankinh/\t in {0/r/A,-40/R/B}{
+						\path (\goc:\bankinh) coordinate (\t);
+					}
+					\draw[mauchuong][fill=mauchuong!20](O) circle (R);
+					\draw[mauchuong][fill=white](O) circle (r);
+					\draw[mauchuong](O)--(A) (O)--(B);
+					\foreach \t/\g in {A/30,B/-30,O/180}{
+						\draw[fill=mauchuong!10] (\t) circle (1pt) node[shift={(\g:7pt)},font=\footnotesize]{$ \t $};
+					}
+					\path (O)--(A)node[font=\footnotesize,midway, sloped, above]{$r$} (B)--(O)node[font=\footnotesize,midway, sloped, below]{$R$};
+					%				\draw[mauchuong](current bounding box.south) node[below]{Hình 5.16};
+				\end{tikzpicture}
+			}
+		\end{kttt}
+		\begin{kttt}
+			\begin{itemize}
+				\item Diện tích $S_{\mathrm{q}}$ của hình quạt tròn bán kính $R$ ứng với cung $n^{\circ}$ là
+				\[
+				S_{q}=\dfrac{n}{360} \pi R^{2}=\dfrac{l \cdot R}{2}. \quad\quad \mathrm{(3)}
+				\]
+				\item Diện tích $S_{\mathrm{v}}$ của hình vành khuyên tạo bởi hai đường tròn đồng tâm có bán kính $R$ và $r$.
+				\[
+				S_{v}=\pi\left(R^{2}-r^{2}\right)~(\text{với}~R>r). \quad \mathrm{(4)}
+				\]
+			\end{itemize}
+		\end{kttt}
+		\begin{nx}
+			\begin{itemize}
+				\item Công thức $(3)$ có thể viết là $S_{\mathrm{q}}=\dfrac{n}{360}S$ hay $\dfrac{S_{\mathrm{q}}}{S}=\dfrac{n}{360}=\dfrac{l}{C}$, nghĩa là
+				tỉ số giữa diện tích hình quạt tròn ứng với cung $n^{\circ}$ và diện tích hình tròn (cùng bán kính) đúng bằng $\dfrac{n}{360}$ và bằng tỉ số giữa độ dài cung $n^{\circ}$ và độ dài đường tròn.
+			\end{itemize}
+		\end{nx}
+		\item Vị trí tương đối của đường thẳng và đường tròn
+		\begin{kttt}
+			\begin{itemize}
+				\item Đường thẳng $a$ và đường tròn $(O)$ gọi là cắt nhau nếu chúng có đúng hai điểm chung.
+				\item Đường thẳng $a$ và đường tròn $(O)$ gọi là tiếp xúc với nhau nếu chúng có duy nhất một điểm chung $H$. Điểm chung ấy gọi là tiếp điểm. Khi đó, đường thẳng a còn gọi là tiếp tuyến của đường tròn $(O)$ tại $H$.
+				\item Đường thẳng $a$ và đường tròn $(O)$ gọi là không giao nhau nếu chúng không có điểm chung.
+			\end{itemize}
+		\end{kttt}
+		\begin{center}
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate[label=above:$O$] (O) at (0,0);
+				\coordinate[label=below left:$A$] (A) at ($(0,0)+(225:2cm)$);
+				\coordinate[label=below right:$B$] (B) at ($(0,0)+(-45:2cm)$);
+				\coordinate[label=below:$H$] (H) at ($(A)!0.5!(B)$);
+				\coordinate[label=above:$a$] (X) at ($(A)!-0.75!(H)$);
+				\coordinate (Y) at ($(B)!-0.75!(H)$);
+				\draw[mauchuong](O) circle[radius=2cm]; 
+				\draw[mauchuong](O)--(H)node[pos=.5,right]{$d$}--(B)-- (X) (H)--(A)-- (Y) (A)--(O)node[pos=.5,left]{$R$};
+				\foreach \diem in {A,B,O,H}\fill (\diem)circle(1pt); 
+				\draw[mauchuong]pic[angle radius=2mm,draw=mauchuong] {right angle =O--H--B};
+			\end{tikzpicture}\hspace{1cm}
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate[label=above:$O$] (O) at (0,0);
+				\coordinate[label=below:$H$] (H) at (0,-2);
+				\draw[mauchuong](O) circle[radius=2cm]; 
+				\draw[mauchuong](H)--(O)node[pos=.5,left]{$R$} (-2.25,-2)--(2.25,-2)node[above]{$a$};
+				\foreach \diem in {O,H}\fill (\diem)circle(1pt); 
+				\coordinate (B) at (1,-2);
+				\draw[mauchuong]pic[angle radius=2mm,draw=mauchuong] {right angle =O--H--B};
+			\end{tikzpicture}\hspace{1cm}
+			\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\coordinate[label=above:$O$] (O) at (0,0);
+				\coordinate[label=below:$H$] (H) at (0,-3);
+				\coordinate[label=below left:$A$] (A) at (0,-2);
+				\draw[mauchuong](O) circle[radius=2cm]; 
+				\draw[mauchuong](H)--(A)--(O)node[pos=.5,left]{$R$} (-2.25,-3)--(2.25,-3)node[above]{$a$};
+				\foreach \diem in {O,H,A}\fill (\diem)circle(1pt); 
+				\coordinate (B) at (1,-3);
+				\draw[mauchuong]pic[angle radius=2mm,draw=mauchuong] {right angle =O--H--B};
+			\end{tikzpicture}
+		\end{center}
+		\begin{nx}
+			\begin{itemize}
+				\item Đường thẳng $a$ và đường tròn $(O ; R)$ 
+				\begin{itemize}
+					\item cắt nhau khi $d<R$; 
+					\item tiếp xúc với nhau khi $d=R$;
+					\item không giao nhau khi $d>R$.
+				\end{itemize}
+			\end{itemize}
+		\end{nx}
+		\begin{kttt}[Dấu hiệu nhận biết tiếp tuyến của đường tròn]
+			\begin{itemize}
+				\item Nếu một đường thẳng đi qua một điểm nằm trên một đường tròn và vuông góc với bán kính đi qua điểm đó thì đường thẳng ấy là một tiếp tuyến của đường tròn.
+			\end{itemize}
+		\end{kttt}
+		\begin{kttt}[Hai tiếp tuyến cắt nhau của một đường tròn]
+			\immini{
+				\begin{itemize}
+					\item Nếu hai tiếp tuyến của đường tròn $(O)$ cắt nhau tại điểm $P$ thì:
+					\begin{itemize}
+						\item Điểm $P$ cách đều hai tiếp điểm;
+						\item $P O$ là tia phân giác của góc tạo bởi hai tiếp tuyến;
+						\item $OP$ là tia phân giác của góc tạo bởi hai bán kính qua hai tiếp điểm.
+					\end{itemize}
+				\end{itemize}
+			}
+			{\begin{tikzpicture}[scale=.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+					\coordinate[label=right:$O$] (O) at (0,0);
+					\coordinate[label=left:$P$] (C) at (-5,0);
+					\draw[name path=circleO,mauchuong] (O) circle[radius=2cm];
+					\path[name path=circleX] let \p1=($(O)-($(O)!.5!(C)$)$) in ($(O)!.5!(C)$) circle ({veclen(\x1,\y1)});
+					\path[name intersections={of= circleX and circleO}] coordinate (A) at (intersection-1) coordinate (B) at (intersection-2);
+					\draw[mauchuong](C)--(A)node[above]{$A$}node[pos=.5,sloped]{|}--(O)--(B)node[below]{$B$}--(C)node[pos=.5,sloped]{|}--(O) ;
+					\foreach \diem in {O,A,B,C}\fill (\diem)circle(1pt); 
+					\draw[mauchuong]pic[angle radius=2mm,draw=mauchuong] {right angle =O--A--C};
+					\draw[mauchuong]pic[angle radius=2mm,draw=mauchuong] {right angle =O--B--C};
+					\draw[mauchuong]pic[draw=mauchuong, angle eccentricity=1.5, angle radius=0.3cm]{angle=A--O--C};
+					\draw[mauchuong]pic[draw=mauchuong, angle eccentricity=1.5, angle radius=0.34cm]{angle=C--O--B};
+					\draw[mauchuong]pic[draw=mauchuong, angle eccentricity=1.5, angle radius=0.4cm]{angle=O--C--A};
+					\draw[mauchuong]pic[draw=mauchuong, angle eccentricity=1.5, angle radius=0.43cm]{angle=O--C--A};
+					\draw[mauchuong]pic[draw=mauchuong, angle eccentricity=1.5, angle radius=0.45cm]{angle=B--C--O};
+					\draw[mauchuong]pic[draw=mauchuong, angle eccentricity=1.5, angle radius=0.48cm]{angle=B--C--O};
+			\end{tikzpicture}}
+		\end{kttt}
+		\item Vị trí tương đối của hai đường tròn
+		\begin{kttt}
+			\begin{itemize}
+				\item Nếu hai đường tròn có đúng hai điểm chung thì ta nói đó là hai đường tròn cắt nhau. Hai điểm chung đó gọi là hai giao điểm của chúng.
+				\item Nếu hai đường tròn có duy nhất một điểm chung thì ta nói đó là hai đường tròn tiếp xúc nhau. Điểm chung gọi là tiếp điểm của chúng.
+				\item Nếu hai đường tròn không có điểm chung nào thì ta nói đó là hai đường tròn không giao nhau.
+			\end{itemize}
+		\end{kttt}
+		\begin{luuy}
+			\begin{itemize}
+				\item Người ta còn phân biệt hai trường hợp: hai đường tròn tiếp xúc ngoài và hai đường tròn tiếp xúc trong.
+				\begin{center}
+					\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+						\def\R{2.5}
+						\def\r{1}	
+						\path (0,0) coordinate (O)
+						(\R,0) coordinate (A)
+						(3.5,0) coordinate (O')
+						($(O') + (0:\r)$) coordinate (A');
+						\path[name path = dtO](O) let \p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+						\path[name path = dtO'](O') let \p1=($(O')-(A')$) in circle ({veclen(\x1,\y1)});
+						\path[name intersections = {of = dtO and dtO', by ={M}}];
+						\pgfresetboundingbox
+						\draw[mauchuong] (O) let \p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+						\draw[mauchuong!50] (O') let \p1=($(O')-(A')$) in circle ({veclen(\x1,\y1)});
+						\draw[mauchuong] (O)--(O');
+						\foreach \x/\g in {O/-90,O'/-90,A/150}\fill (\x) circle (1pt) + (\g:3mm) node{$\x$};
+						\path ($(current bounding box.south)+(0,-.5)$) node {Tiếp xúc ngoài};
+					\end{tikzpicture}\hspace*{1cm}
+					\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+						\def\R{2.5}
+						\def\r{1}	
+						\path (0,0) coordinate (O)
+						(\R,0) coordinate (A)
+						(1.5,0) coordinate (O')
+						($(O') + (0:\r)$) coordinate (A');
+						\path[name path = dtO](O) let \p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+						\path[name path = dtO'](O') let \p1=($(O')-(A')$) in circle ({veclen(\x1,\y1)});
+						%\path[name intersections = {of = dtO and dtO', by ={M}}];
+						\pgfresetboundingbox
+						\draw[mauchuong] (O) let \p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+						\draw[mauchuong!50] (O') let \p1=($(O')-(A')$) in circle ({veclen(\x1,\y1)});
+						\draw[mauchuong] (O)--(O');
+						\foreach \x/\g in {O/-90,O'/-90,A/0}\fill (\x) circle (1pt) + (\g:3mm) node{$\x$};
+						\path ($(current bounding box.south)+(0,-.5)$) node {Tiếp xúc trong};
+					\end{tikzpicture}
+				\end{center}
+				\item Nếu hai đường tròn tiếp xúc với nhau thì tiếp điểm thẳng hàng với hai tâm.
+				\item Người ta còn phân biệt hai trường hợp: hai đường tròn ngoài nhau và đường tròn này đựng đường tròn kia.
+				\begin{center}
+					\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+						\def\R{2.5}
+						\def\r{1}	
+						\path (0,0) coordinate (O)
+						(\R,0) coordinate (A)
+						(5.5,0) coordinate (O')
+						($(O') - (0:\r)$) coordinate (B);
+						\path[name path = dtO](O) let \p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+						\path[name path = dtO'](O') let \p1=($(O')-(B)$) in circle ({veclen(\x1,\y1)});
+						\draw[name path = dta,mauchuong] (O')--(O);
+						
+						\pgfresetboundingbox
+						\draw[mauchuong] (O) let \p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+						\draw[mauchuong!50] (O') let \p1=($(O')-(B)$) in circle ({veclen(\x1,\y1)});
+						\foreach \x/\g in {O/-90,O'/-90,A/45,B/135}\draw[fill=black](\x) circle (.05) + (\g:.4) node{$\x$};
+						\path ($(current bounding box.south)+(0,-.5)$) node {Hai đường tròn ngoài nhau};
+					\end{tikzpicture}
+					\begin{tikzpicture}[scale=.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+						\def\R{2.5}
+						\def\r{1}	
+						\path (0,0) coordinate (O)
+						(\R,0) coordinate (A)
+						(.5,0) coordinate (O')
+						($(O') + (0:\r)$) coordinate (B);
+						\path[name path = dtO](O) let \p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+						\path[name path = dtO'](O') let \p1=($(O')-(B)$) in circle ({veclen(\x1,\y1)});
+						\draw[name path = dta,mauchuong] (A)--(O);
+						
+						\pgfresetboundingbox
+						\draw[mauchuong] (O) let \p1=($(O)-(A)$) in circle ({veclen(\x1,\y1)});
+						\draw[mauchuong!50] (O') let \p1=($(O')-(B)$) in circle ({veclen(\x1,\y1)});
+						\foreach \x/\g in {O/-90,O'/90,A/0}\draw[fill=mauchuong](\x) circle (.05) + (\g:.4) node{$\x$};
+						\path ($(current bounding box.south)+(0,-.5)$) node {Hai đường tròn đựng nhau};
+					\end{tikzpicture}
+				\end{center}
+			\end{itemize}
+		\end{luuy}
+		\begin{nx}
+			\begin{itemize}
+				\item Hai đường tròn $\left(O;R\right)$ và $\left(O';R'\right)$ cắt nhau khi
+				\begin{center}
+					$R-R'<OO'<R+R'$ $\left(\text{với} \, R>R'\right)$.
+				\end{center}
+				\item Hai đường tròn $\left(O;R\right)$ và $\left(O';R'\right)$ tiếp xúc ngoài khi $OO'=R+R'$ và tiếp xúc trong khi $OO'=R-R'$ $\left(\text{với} \, R>R'\right)$.
+				\item Hai đường tròn $\left(O;R\right)$ và $\left(O';R'\right)$ ngoài nhau khi $OO'>R+R'$.
+				\item Đường tròn $\left(O;R\right)$ đựng đường tròn $\left(O';R'\right)$ khi $R>R'$ và $OO'<R-R'$. Đặc biệt khi $O$ trùng với $O'$ và $R \neq R'$ thì ta có hai đường tròn đồng tâm.
+			\end{itemize}
+		\end{nx}
+	\end{listEX}
+	
+	
+	
+\end{tomtat}

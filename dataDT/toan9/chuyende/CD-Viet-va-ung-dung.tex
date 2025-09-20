@@ -1,0 +1,1584 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{ĐỊNH LÝ VIÉT VÀ ỨNG DỤNG}
+	{TOÁN 9}
+	{Năm học: 2022-2023}
+\end{name}
+
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]	
+
+\subsection{Định lý Vi-ét}
+
+\begin{dang}
+	{Rút gọn biểu thức đối xứng liên quan đến các nghiệm}
+\textbf{\textit{Mô tả:}} Biến đổi rút gọn biểu thức để xuất hiện tổng và tích hai nghiệm.
+\begin{pp}
+	\begin{enumerate}
+		\item Kiểm tra tính đối xứng của biểu thức.
+		\item Áp dụng các phép biến đổi cơ bản để xuất hiện tổng và tích hai nghiệm.
+		\begin{itemize}
+			\item Rút nhân tử chung
+			\item Sử dụng hằng đẳng thức
+			\item Bình phương hai vế
+			\item Quy đồng rút gọn
+		\end{itemize}
+	\end{enumerate}
+\end{pp}
+
+\end{dang}
+
+\begin{vd}
+	Biến đổi các biểu thức sau để xuất hiện tổng và tích hai nghiệm $x_1$ và $x_2$.
+\begin{listEX}[2]
+	\item $A=x_1^2+x_2^2$
+	\item $B=(x_1-x_2)^2$
+	\item $C=x_1^3+x_2^3$
+	\item $D=x_1^4+x_2^4$
+	\item $E=\dfrac{1}{x_1}+\dfrac{1}{x_2}$
+	\item $F=\dfrac{x_1}{x_2}+\dfrac{x_2}{x_1}$
+	\item $G=\dfrac{1}{x_1^2}+\dfrac{1}{x_2^2}$
+	\item $H=(x_1-\alpha)(x_2-\alpha)$
+	\item $I=\dfrac{1}{x_1-\alpha}+\dfrac{1}{x_2-\alpha}$
+\end{listEX}
+\end{vd}
+
+
+\begin{bt}
+	Cho $x_1$; $x_2$ là hai nghiệm của phương trình bậc hai một ẩn. Hãy biến đổi các biểu thức sau về dạng tổng và tích hai nghiệm.
+	\begin{listEX}[2]
+		\item $A=\sqrt{x_1}+\sqrt{x_2}$
+		\item $B=x_1 \sqrt{x_2} + x_2 \sqrt{x_1}$
+		\item $C=\dfrac{x_1}{x_2} + \dfrac{x_2}{x_1} - 2$
+		\item $D=\dfrac{3x_1}{x_2} + \dfrac{3x_2}{x_1}$
+		\item $E=(x_1 + 1)(x_2 + 1) - (x_1 - x_2)^2$
+		\item $F=\dfrac{x_1}{x_2 + 2} + \dfrac{x_2}{x_1 + 2}$
+		\item $G=x_1^2 - x_1 x_2 + x_2^2$
+		\item $H=\dfrac{1}{x_1} + \dfrac{1}{x_2} - \dfrac{2\,025}{x_1 + x_2 - 2}$
+		\item $I=\dfrac{x_2 + 1}{1 - x_1} + \dfrac{x_1 + 1}{1 - x_2}$
+		\item $J=x_1^2 x_2 + x_2^2 x_1$
+		\item $K=\dfrac{x_1}{x_2 - 1} + \dfrac{x_2}{x_1 - 1}$
+		\item $L=\dfrac{x_1^2 + x_2^2}{\sqrt{x_1} + \sqrt{x_2}}$
+		\item $M=3x_1 x_2^2 + x_1 + x_2(3x_1^2 + 1)$
+	\end{listEX}
+\end{bt}
+
+
+\begin{bt}
+	Cho $x_1$; $x_2$ là hai nghiệm của phương trình bậc hai một ẩn và $x_1+x_2=\dfrac{1}{2}$. Hãy biến đổi biểu thức sau về dạng tổng và tích hai nghiệm
+	\[
+	A = (x_1 - x_2)^2 - x_1 \left(x_1 - \dfrac{1}{2}\right)
+	\]
+	
+\end{bt}
+
+
+
+
+
+\begin{dang}
+	{Có nghiệm thỏa mãn biểu thức đối xứng}
+	\textbf{\textit{Các phép biến đổi thường gặp}}
+	\begin{enumerate}[1)]
+		\item $x_1^2+x_2^2=(x_1+x_2)^2-2 x_1 x_2=S^2-2 P$
+		\item $(x_1-x_2)^2=(x_1+x_2)^2-4 x_1 x_2=S^2-4 P$
+		\item $x_1^3+x_2^3=(x_1+x_2)^3-3 x_1 x_2~(x_1+x_2)=S^3-3 S P$
+		\item $x_1^4+x_2^4=\left(x_1^2+x_2^2\right)^2-2 x_1^2 x_2^2=\left(S^2-2 P\right)^2-2 P^2$
+		\item $\dfrac{1}{x_1}+\dfrac{1}{x_2}=\dfrac{x_1+x_2}{x_1 x_2}=\dfrac{S}{P}$
+		\item $\dfrac{x_1}{x_2}+\dfrac{x_2}{x_1}=\dfrac{x_1^2+x_2^2}{x_1 x_2}=\dfrac{S^2-2 P}{P}$
+		\item $\dfrac{1}{x_1^2}+\dfrac{1}{x_2^2}=\dfrac{x_1^2+x_2^2}{x_1^2 x_2^2}=\dfrac{S^2-2 P}{P^2}$
+		\item $\left(x_1-\alpha\right)\left(x_2-\alpha\right)=x_1 x_2-\alpha(x_1+x_2)+\alpha^2$
+		\item $\dfrac{1}{x_1-\alpha}+\dfrac{1}{x_2-\alpha}=\dfrac{x_1+x_2-2 \alpha}{\left(x_1-\alpha\right)\left(x_2-\alpha\right)}=\dfrac{S-2 \alpha}{P-\alpha S+\alpha^2}$ 
+	\end{enumerate}
+	Phương pháp chung:
+	\begin{enumerate}[1)]
+		\item Tìm điều kiện để phương trình có nghiệm.
+		\item Viết hệ thức Viét.
+		\item Biến đổi biểu thức đã cho về dạng tổng và tích hai nghiệm.
+		\item Áp dụng hệ thức Viét.
+		\item Kiểm tra điều kiện và kết luận.
+	\end{enumerate}
+\end{dang}
+
+
+
+\begin{dang}
+	{Có nghiệm thỏa mãn biểu thức không đối xứng}
+	\textbf{\textit{Phương pháp chung:}}
+	
+\end{dang}
+
+
+
+\begin{dang}
+	{Bài toán liên quan tới dấu trị tuyệt đối}
+	\textbf{\textit{Công thức liên quan tới trị tuyệt đối}}
+	\begin{enumerate}[1)]
+		\item $|x|=\heva{&x~\text{nếu}~x\ge 0\\&-x~\text{nếu}~x<0}$
+		\item $\sqrt{A^2}=|A|$
+	\end{enumerate}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{enumerate}[1)]
+		\item Tìm điều kiện để phương trình có nghiệm.
+		\item Viết hệ thức Viét.
+		\item Đánh giá dấu của các nghiệm để phá dấu trị tuyệt đối (nếu có thể).
+		\item Biến đổi rút gọn biểu thức.
+		\item Áp dụng hệ thức Viét.
+		\item Kiểm tra điều kiện và kết luận.
+	\end{enumerate}
+\end{dang}
+
+%%==========Bài 5
+\begin{bt}[Đề thi vào 10 Hà Nội năm 2021]
+	Trong mặt phẳng tọa độ $O x y$, cho parabol $(P): y=x^2$ và đường thẳng 
+	$(d): y=2x+m-2$. Tìm tất cả các giá trị của $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt có hoành độ $x_1,x_2$ sao cho $|x_1-x_2|=2$.
+\end{bt}
+
+
+%
+%\begin{dang}
+%	{Bài toán min max}
+%	\begin{pp}
+	%		
+	%	\end{pp}
+%	
+%\end{dang}
+
+
+
+
+%%==========Bài 1
+\begin{bt}%[Kiểm tra học kì II - 2023 - Quận Cầu Giấy]
+	Cho phương trình $$x^2-2m x-3=0$$
+	\begin{enumerate}[a)]
+		\item Giải phương trình khi $m=-1$;
+		\item Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1$, $x_2$ thỏa mãn điều kiện $x_1<x_2$ và $|x_2|-|x_1|=2024$.  
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item $x=1$ hoặc $x=-3$
+			\item Điều kiện để phương trình có hai nghiệm phân biệt.\\
+			Hệ thức Viét: $\heva{&x_1+x_2=2m\\&x_1x_2=-3.}$\\
+			Do $x_1<x_2\Rightarrow x_1<0<x_2$, ta suy ra
+			$$|x_2|-|x_1|=2024\Leftrightarrow x_2+x_1=2024$$
+			Áp dụng Viét ta rút ra $m=1012$. 
+		\end{enumerate}
+	}
+\end{bt}
+
+
+
+
+
+
+
+
+
+
+
+
+%%==========Bài 2
+\begin{bt}
+	Cho phương trình $x^2+6x+6m-~\mathrm{m^2}=0$ (với $m$ là tham số). Tìm $m$ để phương trình đã cho có hai nghiệm $x_1,x_2$ thỏa mãn:
+	$$x_1^3-x_2^3+2 x_1^2+12 x_1+72=0$$
+	\loigiai{
+		Phương trình luôn có nghiệm với mọi giá trị của $m$.\\
+		Hệ thức Viét: $\heva{&x_1+x_2=-6\\&x_1 \cdot x_2=6 m-m^2}$
+		Biến đổi biểu thức
+		Theo bài ra ta có:
+		$$\begin{aligned}
+			&x_1^3-x_2^3+2x_1^2+12x_1+72=0\\
+			&\Leftrightarrow x_1^3-x_2^3+2 x_1^2+12 x_1+72=0\\
+			&\Leftrightarrow(x_1-x_2)\left(x_1^2+x_1 x_2+x_2^2\right)-2 x_1(-6-x_1)+72=0\\
+			&\Leftrightarrow(x_1-x_2)\left[(x_1+x_2)^2-x_1 x_2\right]-2 x_1 x_2+72=0.
+		\end{aligned}$$
+		Áp dụng hệ thức Viét để rút gọn
+		$$\begin{aligned}
+			&(x_1-x_2)\left(36-6 m+m^2\right)-2\left(6 m-m^2\right)+72=0\\
+			&\Leftrightarrow(x_1-x_2)\left(36-6 m+m^2\right)+2\left(m^2-6 m+36\right)=0\\
+			&\Leftrightarrow\left(m^2-6 m+36\right)(x_1-x_2+2)=0.
+		\end{aligned}$$
+		Vì
+		$m^2-6 ~m+36=(m-3)^2+27>0, \forall m \Rightarrow x_1-x_2+2=0$.\\
+		Ta có hệ phương trình: $\heva{&x_1+x_2=-6\\&x_1-x_2=-2}\Leftrightarrow \heva{&x_1=-4\\&x_2=2.}$\\
+		Suy ra $(-4) \cdot(-2)=6 m-m^2\Leftrightarrow m^2-6 m+8=0 \Rightarrow m=2;m=4$ (tmđk).
+	}
+\end{bt}
+
+
+
+\begin{dang}
+	{Không giải phương trình, tính giá trị biểu thức}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{enumerate}[1)]
+		\item Xác định tổng và tích hai nghiệm dựa trên hệ thức Viét.
+		\item Đánh giá sơ bộ dấu của các nghiệm, mối quan hệ tổng và tích các nghiệm.
+		\item Rút gọn biểu thức
+		\begin{enumerate}[$+$]
+			\item Đối với biểu thức đối xứng ta biến đổi về tổng và tích hai nghiệm.
+			\item Đối với các biểu thức không đối xứng, ta sử dụng mối quan hệ giữa các nghiệm, tổng, tích để rút gọn. 
+		\end{enumerate}
+		\item Tính giá trị biểu thức sau khi rút gọn.
+	\end{enumerate}
+\end{dang}
+
+
+%%==========Bài 3
+\begin{bt}
+	Cho phương trình $x^2+6x-4=0$ có hai nghiệm là $x_1,x_2$. Không giải phương trình, hãy tính giá trị của biểu thức: $$A=\left(x_1^3+6x_1^2-4x_1+x_2+1\right)\cdot\left(x_2^3+6x_2^2-4x_2+x_1+1\right)-|x_1|+|x_2|$$
+	\loigiai{
+		$x_1x_2=-4<0:$ phương trình có hai nghiệm trái dấu.\\ 
+		Nếu $x_1>x_2\Rightarrow x_1>0; x_2<0$:
+		$$A=(x_1+1)(x_2+1)-|x_1|+|x_2|=x_1 x_2+x_1+x_2+1-x_1-x_2=x_1 x_2+1=-4+1=-3.
+		$$
+		Nếu $x_1<x_2 \Rightarrow x_1<0;x_2>0$:
+		$$A=x_1 x_2+1+x_1+x_2-|x_1|+|x_2|=-4+1+2~(x_1+x_2)=-3+2\cdot(-6)=-15.$$
+		Vậy $A=\{-3;-15\}$
+		
+	}
+\end{bt}
+
+
+\subsection{TƯƠNG GIAO PARABOL VÀ ĐƯỜNG THẲNG}
+\begin{dang}
+	{Bài toán tương giao có nghiệm thỏa mãn biểu thức không đối xứng}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{enumerate}[1)]
+		\item Xét phương trình hoành độ giao điểm.
+		\item Tìm điều kiện để phương trình có hai nghiệm.
+		\item Xác định tổng và tích hai nghiệm theo hệ thức Viét.
+		\item Rút gọn biểu thức.
+		\item Kết hợp với hệ thức Viét để giải bài toán.
+		\item Kết luận.
+	\end{enumerate}
+\end{dang}
+
+%%==========Bài 4
+\begin{bt}%[KSCL9-L1-Phương Liệt-Thanh Xuân-2023]
+	Trong mặt phẳng tọa độ $Oxy$, cho Parabol $(P)\colon y=x^2$ và đường thẳng $(d)$: $y=m\cdot x+2$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Chứng minh rằng đường thẳng $(d)$ luôn cắt Parabol $(P)$ tại hai điểm phân biệt $A$, $B$ với mọi giá trị của $m$;
+		\item Gọi $x_1$, $x_2$ lần lượt là hoành độ của hai điểm $A$ và $B$. Tìm tất cả các giá trị $m$ để $x_1$, $x_2$ thỏa mãn điều kiện $x_1=2|x_2|$. 
+	\end{enumEX}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Tự chứng minh.
+			\item Phương trình có hai nghiệm trái dấu nên $x_1>0$; $x_2<0 \Rightarrow$ phá dấu trị tuyệt đối. \\
+			Đáp số: $m=1$.
+		\end{enumerate}
+		
+	}
+\end{bt}
+
+
+
+
+
+
+
+
+%%==========Bài 6
+\begin{bt}[Sưu tầm]
+	Cho phương trình: $x^2-4x+m^2+2=0$ ($m$ là tham số). Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn 
+	$$
+	\dfrac{x_1}{x_2}+\dfrac{x_1x_2+x_2^2}{2x_1}+\dfrac{x_2-x_1}{m^2+2}=3
+	$$
+	\loigiai{
+		Điều kiện để phương trình có hai nghiệm phân biệt $-\sqrt{2}<m<\sqrt{2}$.\\
+		Viết hệ thức Viét $\heva{&x_1+x_2=4\\&x_1x_2=m^2+2.}$\\
+		Phân tích biến đổi hệ thức yêu cầu
+		$$
+		\dfrac{x_1}{x_2}+\dfrac{x_1x_2+x_2^2}{2x_1}+\dfrac{x_2-x_1}{m^2+2}=3
+		$$
+		Để ý $x_1x_2=m^2+2$ và $x_1+x_2=4$, ta thấy
+		$$\dfrac{x_1}{x_2}+\dfrac{x_2 \cdot 4}{2 x_1}+\dfrac{x_2-x_1}{x_1 x_2}=3 \Leftrightarrow 3 x_1 x_2=x_1^2+2 x_2^2+x_2-x_1$$
+		Phương trình trên không có tính đối xứng nên khó có thể đưa về dạng chỉ có tổng và tích hai nghiệm.\\
+		Dựa vào mối quan hệ $x_1+x_2=4$, ta đưa được về phương trình theo $x_1$
+		$$
+		x_1^2-5x_1+6=0\Leftrightarrow x_1=2~\text{hoặc}~x_2=3.
+		$$
+		Với $x_1=2\Rightarrow x_2=2\Rightarrow$ loại.\\
+		Với $x_1=3\Rightarrow x_2=3\Rightarrow$ thỏa mãn.\\
+		Thay vào ta xác định được $m=\pm1$ 
+	}
+\end{bt}
+
+
+%%==========Bài 7
+\begin{bt}
+	Cho phương trình: $x^2-m x+3-m=0$ ($x$ là ẩn số). Tìm tất cả các giá trị của $m$ để phương trình có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn:
+	$$\left(x_1^2+3\right) \cdot(x_2+1)=12$$
+	\loigiai{
+		$\begin{aligned}
+			& S=x_1+x_2=m. \\
+			& P=x_1 \cdot x_2=3-m. \\
+			&\Rightarrow S+P=x_1+x_2+x_1 x_2=3. \\
+			& \left(x_1^2+3\right)\left(x_2+1\right)=12 \\
+			& \Leftrightarrow \left(x_1^2+x_1+x_2+x_1 x_2\right)\left(x_2+1\right)=12 \\
+			& x_1^2 x_2+x_1 x_2+x_2^2+x_2 x_2^2+x_1^2+x_2+x_1 x_2=12
+		\end{aligned}$	
+		
+	}
+\end{bt}
+
+
+
+\begin{dang}
+	{Hai nghiệm liên quan tới các yếu tố trong hình học phẳng}
+	Hai nghiệm là
+	\begin{enumerate}[$-$]
+		\item Độ dài hai cạnh của một hình chữ nhật.
+		\item Độ dài hai cạnh của tam giác vuông.
+	\end{enumerate}
+	\begin{note}
+		Hai nghiệm là độ dài các cạnh thì hai nghiệm đó phải dương.
+	\end{note}
+\end{dang}
+
+
+%%==========Bài 8
+\begin{bt}
+	Cho phương trình: $x^2-(m+5) x+3m+6=0$. (1)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tìm $m$ để phương trình (1) có hai nghiệm phân biệt;
+		\item Tìm $m$ để phương trình (1) có hai nghiệm phân biệt $x_1,x_2$ là độ dài hai cạnh của hình chữ nhật có đường chéo bằng 5.
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Kiểm tra học kì II - 2023 - THCS Ngô Sĩ Liên - Quận Hoàn Kiếm)}
+	\end{flushright}
+	\loigiai{
+		\begin{enumEX}[a)]{1} %Số cột
+			\item $m\ne1$
+			\item Giải điều kiện: $\heva{&x_1>0\\&x_2>0\\&x_1^2+x_2^2=25.}$\\
+			Đáp số: $m=2$.
+		\end{enumEX}	
+	}
+\end{bt}
+
+
+
+
+
+
+
+
+
+
+
+%%==========Bài 9
+\begin{bt}
+	Cho phương trình $x^2-2(m+1) x-m^2-3=0(*)$, với $m$ là tham số.
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình $(*)$ khi $m=0$;
+		\item Tìm tất cả các giá trị của tham số $m$ để phương trình $(*)$ có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn $$(x_1+x_2-6)^2(x_2-2x_1)=(x_1x_2+7)^2(x_1-2x_2)$$
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 - 2022 - Đà Nẵng)}
+	\end{flushright}
+	\loigiai{
+		\begin{enumEX}[a)]{1} %Số cột
+			\item $x_1=-1;x_2=3$
+			\item Điều kiện để có hai nghiệm phân biệt\\
+			Hệ thức Viét: $\heva{&x_1+x_2=2(m+1)\\&x_1x_2=-m^2-3.}$\\
+			Hệ thức đã cho của đề bài có tổng và tích hai nghiệm, ta sử dụng hệ thức Viét để biến đổi rút gọn
+			$$\begin{aligned}
+				&(x_1+x_2-6)^2(x_2-2 x_1)=(x_1 x_2+7)^2(x_1-2 x_2)\\
+				&\Leftrightarrow(2 m-4)^2(x_2-2 x_1)=\left(-m^2+4\right)^2(x_1-2 x_2)\\
+				&\Leftrightarrow 4(m-2)^2(x_2-2 x_1)=(m-2)^2(m+2)^2(x_1-2 x_2)\\
+				&\Leftrightarrow(m-2)^2\left[4(x_2-2 x_1)-(m+2)^2(x_1-2 x_2)\right]=0\\
+				&\Leftrightarrow\hoac{&m=2\\&4(x_2-2 x_1)=(m+2)^2(x_1-2 x_2).\qquad(1)}
+			\end{aligned}$$
+			Ta có: $x_1x_2=-m^2-3<0\forall m$\\
+			TH1: $x_1>0,x_2<0\Rightarrow\heva{&x_2-2x_1<0\Rightarrow 4(x_2-2x_1)<0\\&x_1-2x_2>0\Rightarrow(m+2)^2(x_1-2x_2)\ge 0}$
+			$\Rightarrow$. Phương trình (1) vô nghiệm\\
+			TH2:\\ $x_1<0,x_2>0\Rightarrow\heva{&x_2-2x_1>0\Rightarrow 4(x_2-2x_1)>0\\&x_1-2x_2<0\Rightarrow(m+2)^2(x_1-2x_2)\le 0}$
+			$\Rightarrow$. Phương trình (1) vô nghiệm.\\
+			Vậy $m=2$
+		\end{enumEX}
+	}
+\end{bt}
+
+
+
+
+
+
+
+
+
+
+
+
+
+%%==========Bài 10
+\begin{bt}
+	Cho phương trình bậc hai $x^2-2(m-1) x+m^2-3m-4=0$ ($m$ là tham số, $x$ là ẩn số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1;x_2$;
+		\item Đặt $A=x_1^2+x_2^2-x_1x_2$.  Tính $A$ theo $m$ và tìm $m$ để $A=18$.
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 An Giang năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 11
+\begin{bt}
+	Cho phương trình: $x^2-(m+2) x+m+1=0~ (1)$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình $(1)$ với $m=-3$;
+		\item Chứng tỏ phương trình (1) luôn có nghiệm với mọi số thực $m$;
+		\item Tìm $m$ để phương trình có hai nghiệm phân biệt $x_1;x_2$ là độ dài hai cạnh góc vuông của một tam giác vuông có độ dài đường cao ứng với cạnh huyền là $h=\dfrac{2}{\sqrt{5}}.$
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Bạc Liêu năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+%%==========Bài 12
+\begin{bt}
+	Cho phương trình $x^2-2(m+1) x+m^2+4=0(1)$ (với $m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình (1) với $m=2$;
+		\item Tìm các giá trị của $m$ để phương trình (1) có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn $x_1^2+2(m+1) x_2\le 2m^2+20.$
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Bắc Kạn năm 2021) }
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 13
+\begin{bt}
+	Gọi $x_1,x_2$ là hai nghiệm của phương trình $x^2-2(m-3) x-6m-7=0$ với $m$ là tham số. Tìm giá trị nhỏ nhất của biểu thức $$C=(x_1+x_2)^2+8x_1x_2.$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Bến Tre năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 14
+\begin{bt}
+	Cho phương trình $x^2+(m-2) x-8=0(1)$, với $m$ là tham số
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình (1) khi $m=4$;
+		\item Tìm $m$ để phương trình có hai nghiệm $x_1;x_2$ sao cho biểu thức $$Q=\left(x_1^2-1\right)\left(x_2^2-1\right)$$ đạt giá trị lớn nhất.
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Bình Phước năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 15
+\begin{bt}
+	Cho phương trình: $x^2+(2m-1) x+m^2-4m+7=0$. ($m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tìm $m$ để phương trình đã cho có nghiệm;
+		\item Tìm $m$ để phương trình đã cho có hai nghiệm âm phân biệt.
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Cà Mau năm 2021)}
+	\end{flushright} 
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 16
+\begin{bt}
+	Cho phương trình: $\left(m^2+m+1\right) x^2-\left(m^2+2m+2\right) x-1=0$ với $m$ là tham số. Giả sử $x_1$ và $x_2$ là các nghiệm của phương trình trên. Tìm giá trị lớn nhất và nhỏ nhất của biểu thức $S=x_1+x_2.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Cao Bằng năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 17
+\begin{bt}
+	Cho phương trình $x^2+4(m-1) x-12=0\left(*\right)$, với $m$ là tham số 
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình $\left(*\right)$ khi $m=2$;
+		\item Tìm tất cả các giá trị của tham số $m$ để phương trình $\left(*\right)$ có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn $$4|x_1-2|\sqrt{4-m x_2}=(x_1+x_2-x_1x_2-8)^2.$$
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Đà Nẵng năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 18
+\begin{bt}
+	Cho phương trình: $x^2-2mx-1=0(1)$ với $m$ là tham số. Tìm tất cả các giá trị của $m$ để phương trình (1) có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn $x_1^2+x_2^2-x_1x_2=7.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Đắc Nông năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 19
+\begin{bt}
+	Cho phương trình $x^2+5x-4=0$. Gọi $x_1;x_2$ là hai nghiệm của phương trình. Không giải phương trình, hăy tính giá trị biểu thức $$Q=x_1^2+x_2^2+6x_1x_2.$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Đồng Nai năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 20
+\begin{bt}
+	Biết rằng phương trình $x^2-x-3=0$ có hai nghiệm phân biệt $x_1,x_2$. Tính giá trị của biểu thức $C=x_1^2+x_2^2.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Đồng Tháp năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 21
+\begin{bt}
+	Cho phương trình $x^2-2m x+2m-2=0$, với $m$ là tham số. Tìm giá trị của $m$ để phương trình đã cho có hai nghiệm $x_1,x_2$ thỏa mãn $$x_1+3x_2=6.$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Gia Lai năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+%[Câu 13]
+
+
+
+
+
+
+
+
+
+
+%%==========Bài 22
+\begin{bt}
+	Cho phương trình $x^2-2(m+1) x+~\mathrm{m^2}=0$ ($m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình với $m=1$;
+		\item Tìm giá trị của $m$ để phương trình đã cho có hai nghiệm $x_1,x_2$ thỏa mãn: $x_1^2+x_2^2+6=4x_1x_2.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Hà Tĩnh năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 23
+\begin{bt}
+	Cho phương trình $x^2-2(m-1) x+m-3=0$ (với $m$ là tham số). Chứng minh rằng phương trình đã cho luôn có 2 nghiệm phân biệt $x_1;x_2$ với mọi $m$. Tìm các giá trị tham số của $m$ sao cho $|x_1-x_2|=4.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Hải Dương năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 24
+\begin{bt}
+	Cho phương trình $x^2-2(m+1) x+m^2+2=0$ (1) ($x$ là tham số, $m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình (1) khi $m=1$;
+		\item Xác định các giá trị của $m$ để phương trình (1) có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn điều kiện: $x_1^2+2(m+1) x_2=12m+2.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Hải Phòng năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 25
+\begin{bt}
+	Cho phương trình $x^2-4x+m-1=0$. Tìm $m$ để phương trình có hai nghiệm $x_1;x_2$ thỏa mãn $x_1^2+x_2^2=14.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Hòa Bình năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 26
+\begin{bt}
+	Trong mặt phẳng tọa độ $O x y$, cho hàm số $y=\dfrac{1}{2} x^2$ có đồ thị $(P)$ và đường thẳng $d$ có phương trình $y=x+\dfrac{1}{2} m^2+m+1$, với $m$ là tham số. Tìm $m$ để đường thẳng $d$ cắt $(P)$ tại 2 điểm phân biệt có hoành độ $x_1,x_2$ sao cho $x_1^3+x_2^3=68.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Hậu Giang năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+%%==========Bài 27
+\begin{bt}
+	Cho phương trình $x^2-2m x+(2m-3)=0$. Có bao nhiêu giá trị của $m$ để phương trình có hai nghiệm $x_1;x_2$ thỏa mãn $x_1^2+x_2^2=10.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Hưng Yên năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 28
+\begin{bt}
+	Trên mặt phẳng tọa độ, cho parabol $(P): y=x^2$ và đường thẳng (d): $y=2x+m^2-2\mathrm{~m}$ ($m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Biết $A$ là một điểm thuộc $(P)$ và có hoành độ $x_A=-2$. Xác định tọa độ điểm $A$;
+		\item Tìm tất cả các giá trị của $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt;
+		\item Xác định tất cả các giá trị của $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt có hoành độ lần lượt là $x_1$ và $x_2$ thỏa mãn điều kiện $x_1^2+2x_2=3m.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Khánh Hòa năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 29
+\begin{bt}
+	Cho phương trình $2x^2+4x+m=0$ ($m$ là tham số). Tìm tất cả các giá trị của $m$ để phương trình đã cho có hai nghiệm $x_1,x_2$ thỏa mãn $$x_1^2+x_2^2=10.$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Kiên Giang năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 30
+\begin{bt}
+	Cho phương trình $x^2-2(m-1) x+m=0(1)$ ($m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình (1) khi $m=3$;
+		\item Tìm $m$ để phương trình (1) có hai nghiệm $x_1,x_2$ thỏa mãn $x_1^2x_2+x x_2^2=4.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Kon Tum năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 31
+\begin{bt}
+	Tìm các giá trị của tham số $m$ để phương trình: $x^2-m x+m-2=0$ có hai nghiệm $x_1;x_2$ thỏa mãn: $x_1-x_2=2\sqrt{5}$.
+\end{bt}
+\begin{flushright}
+	\textit{(Đề thi vào 10 Lào Cai năm 2021)}
+\end{flushright}
+
+
+
+
+
+
+
+
+%%==========Bài 32
+\begin{bt}
+	Cho phương trình $x^2-2(m+1) x+m^2+2m=0$ (với $m$ là tham số). Tìm tất cả các giá trị của $m$ để phương trình có hai nghiệm phân biệt $x_1;x_2$ (với $x_1<x_2$) thỏa mãn: $|x_1|=3|x_2|.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Nam Định năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 33
+\begin{bt}
+	Cho phương trình $x^2-4x-3=0$ có hai nghiệm phân biệt $x_1,x_2$. Không giải phương trình, hãy tính giá trị biểu thức $T=\dfrac{x_1^2}{x_2}+\dfrac{x_2^2}{x_1}.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Nghệ An năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 34
+\begin{bt}
+	Cho phương trình $x^2-m x+m-1=0(1)$ với $m$ là tham số
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình (1) với $m=3$;
+		\item Chứng minh rằng phương trình (1) luôn có nghiệm với mọi $m$;
+		\item Gọi $x_1,x_2$ là hai nghiệm của phương trình $(1)$. Tìm giá trị của $m$ để biểu thức $P=x_1^2+x_2^2$ đạt giá trị nhỏ nhất.
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Ninh Bình năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 35
+\begin{bt}
+	Cho phương trình $x^2-6x+m+4=0$ (1) (với $m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình (1) khi $m=1$;
+		\item Tìm tất cả các giá trị của $m$ đề phương trình (1) có hai nghiệm $x_1,x_2$ thỏa mãn $2020(x_1+x_2)-2021x_1x_2=2014.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Quảng Bình năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 36
+\begin{bt}
+	Cho phương trình (ẩn $x$): $x^2-2(m+2) x+m^2+7=0$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tìm $m$ để phương trình có 2 nghiệm phân biệt;
+		\item Gọi $x_1,x_2$ là hai nghiệm phân biệt của phương trình. Tìm $m$ để $$x_1^2+x_2^2=x_1x_2+12.$$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Quảng Ngãi năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 37
+\begin{bt}
+	Cho phương trình $x^2-2x+m-1=0$, với $m$ là tham số
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình với $m=-2$;
+		\item Tìm các giá trị của tham số $m$ để phương trình có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn $x_1^2+x_2^2-3x_1x_2=2m^2+|m-3|.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Quảng Ninh năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 38
+\begin{bt}
+	Cho phương trình (ẩn $x$) $x^2-2m x+2m-1=0$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình khi $m=3$;
+		\item Tìm giá trị của $m$ để phương trình có hai nghiệm $x_1,x_2$ sao cho biểu thức $A=\dfrac{4(x_1x_2+1)}{x_1^2+x_2^2+2(2+x_1x_2)}$ đạt giá trị nhỏ nhất. 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Quảng Trị năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+%%==========Bài 39
+\begin{bt}
+	Cho hàm số $y=x^2$ có đồ thị $(P)$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Vẽ đồ thị $(P)$ trên mặt phẳng tọa độ $Oxy$;
+		\item Tìm giá trị của $m$ để đường thẳng $(d)$: $y=2x-3m$ (với $m$ là tham số) cắt đồ thị $(P)$ tại hai điểm phân biệt có hoành độ là $x_1,x_2$ thỏa mãn điều kiện $x_1x_2^2-x_2(3m+2x_1)=12.$
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Sóc Trăng năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+%%==========Bài 40
+\begin{bt}
+	Cho phương trình $x^2-m x+m-1=0(1)$ với $m$ là tham số.
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình (1) với $m=3$;
+		\item Chứng minh rằng phương trình (1) luôn có nghiệm với mọi $m$;
+		\item Gọi $x_1,x_2$ là hai nghiệm của phương trình $(1)$. Tìm giá trị của $m$ để biểu thức $P=x_1^2+x_2^2$ đạt giá trị nhỏ nhất.
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Ninh Bình năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+%%==========Bài 41
+\begin{bt}
+	Tìm $m$ để phương trình $x^2-2(m-1) x+m^2-3m+2=0$ có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn $x_1^2+x_2^2-3x_1x_2=0.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Tây Ninh năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 42
+\begin{bt}
+	Cho Parabol $(P): y=x^2$ và đường thẳng $(d): y=3m x+1-m^2$ ($m$ là tham số).
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tìm $m$ để $(d)$ đi qua điểm $A(1;-9)$;
+		\item Tìm $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt của hoành độ $x_1;x_2$ thỏa mãn $x_1+x_2=2x_1x_2.$
+	\end{enumEX} 
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Thái Bình năm 2020)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+%%==========Bài 43
+\begin{bt}
+	Cho phương trình $x^2-2x+m-1=0$ ($m$ là tham số). Tìm các giá trị của $m$ để phương trình có hai nghiệm $x_1,x_2$ thỏa mãn hệ thức $$x_1^4-x_1^3=x_2^4-x_2^3$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Thanh Hóa năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+%%==========Bài 44
+\begin{bt}
+	Cho phương trình $x^2-3x+m=0$ (1) ($x$ là ẩn số).
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình (1) khi $m=2$;
+		\item Tìm các giá trị của $m$ để phương trình (1) có nghiệm;
+		\item Tìm các giá trị của $m$ để phương trình (1) có nghiệm $x_1,x_2$ thoả mãn đẳng thức
+		$$x_1^3x_2+x_1x_2^3-2x_1^2x_2^2=5$$
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Thừa Thiên Huế năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+%%==========Bài 45
+\begin{bt}
+	Cho phương trình $x^2-2x+m-1=0$ ($x$ là ẩn, $m$ là tham số). Tìm $m$ để phương trình có 2 nghiệm phân biệt $x_1,x_2$ thỏa mãn $$x_1^2+x_2^2-x_1x_2+x_1^2x_2^2-14=0.$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Vĩnh Long năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+%%==========Bài 46
+\begin{bt}
+	Cho parabol $(P): y=x^2$ và đường thẳng $d: y=2x-\mathrm{~m}$ (với $m$ là tham số). Tìm tất cả các giá trị của tham số $m$ để đường thẳng $d$ cắt parabol $(P)$ tại hai điểm phân biệt có $A(x_1,y_1),B(x_2,y_2)$ sao cho $$y_1+y_2+x_1^2x_2^2=6(x_1+x_2).$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Vĩnh Phúc năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 47
+\begin{bt}
+	Cho Parabol $(P)$: $y=x^2$ và đường thẳng $(d)$: $y=(2m+1) x-2m$ với $m$ là tham số. Tìm $m$ để $(P)$ cắt $(d)$ tại 2 điểm phân biệt $A(x_1,y_1);B(x_2,y_2)$ sao cho $y_1+y_2-x_1x_2=1.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Bình Định năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 48
+\begin{bt}
+	Cho hàm số $y=2x^2$ có đồ thị $(P)$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Vẽ đồ thị $(P)$ trên mặt phẳng tọa độ $O x y$;
+		\item Tìm tất cả các giá trị của tham số $m$ để đường thẳng $(d): y=2mx+1$
+		cắt $(P)$ tại hai điểm phân biệt có hoành độ là $x_1;x_2$ thỏa mãn $x_1<x_2$ và $|x_1|-|x_2|=2021.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Bình Thuận năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+%%==========Bài 49
+\begin{bt}
+	Trong mặt phẳng tọa độ $O x y$, cho Parabol $(P): y=x^2$ và đường thẳng 
+	$(d): y=2(m-1) x-m+3$. Gọi $x_1,x_2$ lần lượt là hoành độ giao điểm của đường thẳng $(d)$ và Parabol $(P)$. Tìm giá trị nhỏ nhất của biểu thức $M=x_1^2+x_2^2.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 ĐĂK LĂK năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+%%==========Bài 50
+\begin{bt}
+	Cho phương trình: $x^2-(m+3) x+4m-4=0(1)$, với $m$ là tham số. Tìm $m$ để phương trình (1) có hai nghiệm phân biệt $x_1;x_2$ thỏa mãn $$\sqrt{x_1}+\sqrt{x_2}+x_1x_2=20.$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Bến Tre năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+%%==========Bài 51
+\begin{bt}
+	Cho phương trình: $x^2-2(m-3) x+3m^2-8m+5=0$, với $m$ là tham số.
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tìm $m$ để phương trình có 2 nghiệm trái dấu;
+		\item Tìm $m$ để phương trình có 2 nghiệm $x_1;x_2$ phân biệt thỏa mãn điều kiện:
+		$$x_1^2+2 x_2^2-3 x_1 x_2=x_1-x_2.$$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Bình Phước năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+%%==========Bài 52
+\begin{bt}
+	Cho parabol $(P):y=x^2$ và đường thẳng $(d):y=-2mx-2m$. Tìm tất cả giá trị của tham số $m$ sao cho $(d)$ cắt $(P)$ tại hai điểm phân biệt có hoành độ $x_1$ và $x_2$ thỏa mãn $|x_1|+|x_2|=2\sqrt{3}.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Cần Thơ năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 53
+\begin{bt}
+	Cho phương trình $x^4-(m+2) x^2+3m-3=0$ với $m$ là tham số. Tìm tất cả giá trị của $m$ để phương trình đã cho có bốn nghiệm phân biệt $x_1,x_2,x_3,x_4$ sao cho $x_1^4+x_2^4+x_3^4+x_4^4-2x_1x_2x_3x_4$ đạt giá trị nhỏ nhất
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên ĐĂK LĂK năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+%%==========Bài 54
+\begin{bt}
+	Cho phương trình $x^4-4(4m-1) x^2+9m=0$ ($m$ là tham số thực)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Giải phương trình khi $m=4$;
+		\item Tìm $m$ để phương trình đã cho có bốn nghiệm phân biệt $x_1,x_2,x_3,x_4$ trong đó có hai nghiệm $x_1,x_2$ thỏa mãn $x_1=\sqrt{3} x_2.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Đồng Nai năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 55
+\begin{bt}
+	Cho các phương trình (ẩn $x$) $a x^2-b x+c=0(1)$ và $c x^2-b x+a=0(2)$ với $a,b,c$ là các số thực dương thỏa mãn $a-b+4c=0$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Chứng minh các phương trình $(1)$ và $(2)$ đều có hai nghiệm dương phân biệt;
+		\item Gọi $x_1;x_2$ là hai nghiệm của phương trình $(1)$ và $x_3;x_4$ là hai nghiệm của phương trình (2). Tìm giá trị nhỏ nhất của biểu thức $$T=\dfrac{1}{x_1x_2x_3}+\dfrac{1}{x_2x_3x_4}+\dfrac{1}{x_3x_1x_1}+\dfrac{1}{x_4x_1x_2}.$$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Khánh Hòa năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 56
+\begin{bt}
+	Cho phương trình: $x^2+(m-1) x-m^2-2=0$ ($x$ là ẩn, $m$ là tham số). Tìm giá trị của $m$ để phương trình có hai nghiệm trái dấu thỏa mãn $2|x_1|-|x_2|=4.$ (biết $x_1<x_2$)
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Lâm Đồng năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+%%==========Bài 57
+\begin{bt}
+	Cho phương trình $x^2-2(m-1) x+2m-5=0$ (trong đó $m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Chứng minh rằng phương trình luôn có 2 nghiệm $x_1;x_2$ với mọi $m$;
+		\item Tìm tất cả các giá trị của $m$ để phương trình có 2 nghiệm $x_1;x_2$ thỏa mãn điều kiện: $\left(x_1^2-2m x_1+2m-1\right)\left(x_2^2-2m x_2+2m-1\right)<0.$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Lào Cai năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 58
+\begin{bt}
+	Trong mặt phẳng tọa độ $O x y$, cho parabol $(P): y=x^2$ và đường thẳng 
+	$(d): y=2m x-m+1$ (với $m$ là tham số). Tìm tất cả các giá trị của $m$ đề $(d)$ cắt $(P)$ tại hai điểm phân biệt có hoành độ $x_1,x_2$ thỏa mãn $|x_1-x_2|>\sqrt{3}$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Quảng Bình năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 59
+\begin{bt}
+	Tìm tất cả các giá trị của tham số $m$ để phương trình $x^2-5x+2m-2=0$ có hai nghiệm dương phân biệt $x_1;x_2$ thỏa mãn $$\sqrt{x_1^2-4x_1+2m-2}+\sqrt{x_2}=3.$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Quảng Ngãi năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 60
+\begin{bt}
+	Tìm $m$ để phương trình $x^3-(m+1) x^2-3x+m+3=0$ có ba nghiệm phân biệt $x_1;x_2;x_3$ sao cho biểu thức $$P=\dfrac{1}{(x_1+1)^4}+\dfrac{1}{(x_2+1)^4}+\dfrac{1}{(x_1+1)^4}$$
+	đạt giá trị nhỏ nhất.
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Quốc Học Huế)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 61
+\begin{bt}
+	Cho phương trình $x^2-2m x+m^2-m-11=0$ (1), với $m$ là tham số thực. Tìm các giá trị của $m$ để phương trình (1) có hai nghiệm $x_1,x_2$ thỏa mãn điều kiện 
+	$$3\left(x_1^2+x_2^2\right)+5 x_1 x_2=21.$$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Bạc Liêu năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 62
+\begin{bt}
+	Cho phương trình $x^2-2(m+1) x+m^2-3m+2=0$, với $m$ là tham số. Tìm $m$ để phương trình đã cho có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn $x_1+x_2=4x_1x_2.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Tin Gia Lai năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 63
+\begin{bt}
+	Cho phương trình $x^2-m x-2~\mathrm{m^2}=0$, với $m$ là tham số. Tìm tất cả giá trị $m$ để phương trình đã cho có hai nghiệm nguyên $x_1,x_2$ thỏa mãn $5x_1^2+8x_2^2=252.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Toán Gia Lai năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+
+
+
+
+
+
+%%==========Bài 64
+\begin{bt}
+	Cho phương trình $x^2+2(m-2) x+m^2-4m=0$ ($x$ là ẩn số, $m$ là tham số). Tìm tất cả các giá trị của tham số $m$ để phương trình có hai nghiệm phân biệt $x_1,x_2$ thỏa mãn điều kiện $\dfrac{3}{x_1}+x_2=\dfrac{3}{x_2}+x_1.$
+	\begin{flushright}
+		\textit{(Đề thi vào 10 chuyên Đồng Tháp năm 2021)}
+	\end{flushright}
+\end{bt}
+
+
+
+%%==========Bài 65
+\begin{bt}
+	Cho phương trình $x^2-(2m+1) x+m^2-6=0$ ($m$ là tham số). Tìm $m$ để phương trình có hai nghiệm trái dấu $x_1;x_2$ thỏa mãn $$x_1^2-6x_2^2+x_1=x_1x_2+3x_2$$
+	\loigiai{
+		Phương trình có 2 nghiệm trái dấu khi $x_1x_2=m^2-6<0\Leftrightarrow -\sqrt{6}<m<\sqrt{6}$.\\ 
+		Ta có\\
+		$$\begin{aligned}&x_1^2-6 x_2^2+x_1=x_1 x_2+3 x_2\\\Leftrightarrow&(x_1-3x_2)(x_1+2x_2+1)=0\\
+			\Leftrightarrow&\hoac{&x_1-3x_2=0(1)\\&x_1+2x_2+1=0(2)}
+		\end{aligned}$$
+		Ta thấy (1) suy ra $x_1;x_2$ cùng dấu nên loại.\\
+		Kết hợp (2) với hệ thức Viét ta dễ dàng tìm ra $m=0~\text{(thỏa mãn)}$ hoặc $m=-\dfrac{14}{9}~\text{(thỏa mãn)}$
+	}
+\end{bt}
+
+
+
+%%==========Bài 66
+\begin{bt}
+	Cho phương trình $x^2-(2m-1) x-m=0$ ($m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Chứng minh phương trình luôn có 2 nghiệm phân biệt với mọi giá trị của $m$;
+		\item Tìm các giá trị của tham số $m$ để phương trình có 2 nghiệm $x_1,x_2$ sao cho $\dfrac{x_1^2+x_2^2-7x_1x_2}{\sqrt{x_1x_2}-1}=1+\sqrt{x_1x_2}$. 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi thử vào 10 THCS Thị trấn Văn Điển - 2023)}
+	\end{flushright}
+\end{bt}
+
+
+%%==========Bài 67
+\begin{bt}
+	Trong mặt phẳng tọa độ $Oxy$, cho parabol $(P)\colon y=x^2$ và đường thẳng $(d)\colon y=x+m^2$ ($m$ là tham số)
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Chứng minh rằng $d$ luôn cắt $(P)$ tại hai điểm phân biệt;
+		\item Tìm các giá trị của $m$ để $d$ cắt $(P)$ tại hai điểm phân biệt có tọa độ $(x_1;y_1)$ và $(x_2;y_2)$ sao cho:
+		$$y_1+x_2^2+m=4$$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Đề thi vào 10 Archimedes - 2023)}
+	\end{flushright}
+\end{bt}
+
+
+%%==========Bài 68
+\begin{bt}
+	Cho phương trình: $x^2-2(n+1) x+n^2-2n+3=0$ (với $n$ là tham số). 
+	Tìm $n$ để phương trình có 2 nghiệm phân biệt $x_1,x_2$ thỏa mãn $$\dfrac{1}{x_1^2}-\dfrac{4x_2}{x_1}+3x_2^2=0$$
+	\begin{flushright}
+		\textit{(Đề thi thử vào 10 Lần 2 THCS Minh Khai - 2023)}
+	\end{flushright}
+\end{bt}
+
+\begin{dang}
+	{Tìm $m$ để đường thẳng $(d)$ cắt $(P)$ tại hai điểm $A$ và $B$ sao cho diện tích tam giác $OAB$ bằng một giá trị cho trước}
+	\begin{enumerate}[1)]
+		\item Điều kiện để đường thẳng $(d)$ cắt parabol $(P)$ tại hai điểm phân biệt
+		\begin{enumerate}[$+$]
+			\item Đường thẳng $(d): y=mx+n$ và parabol $(P): y=a x^2$ ($a$ khác 0) có phương trình hoành độ giao điểm là: $$a x^2=m x+n\Leftrightarrow a x^2-m x-n=0(1)$$
+			\item Để đường thẳng $(d)$ cắt parabol $(P)$ tại hai điểm phân biệt khi và chỉ khi phương trình (1) có hai nghiệm phân biệt hay $\Delta>0$
+		\end{enumerate}
+		\item Cách làm dạng toán Tìm $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt $A,B$ sao cho diện tích tam giác $OAB$ bằng một giá trị cho trước.
+		\begin{enumerate}[$+$]
+			\item $(d)$ cắt $(P)$ tại hai điểm phân biệt $A$ và $B$ có tọa độ $A(x_1;y_1)$ và $B(x_2;y_2)$ với $x_1$ và $x_2$ là nghiệm của phương trình hoành độ giao điểm giữa $(d)$ và $(P)$
+			\item Gọi $A'$ là hình chiếu của $A$ trên $Ox$, $B'$ là hình chiếu của $B$ trên $Ox$
+			\item Khi đó $A'(x_1;0)$ và $B'(x_2;0)$ và độ dài của $OA'=|x_1|;OB'=|x_2|$ và $AA'=|y_1|;|BB'|=|y_2|$
+			\item Để tính được diện tích của tam giác $OAB$ ta sẽ lấy hiệu giữa diện tích hình thang vuông $ABB'A'$ với tổng hai diện tích tam giác vuông $OAA'$ và tam giác vuông $OBB'$ để tính được diện tích tam giác $OAB$
+		\end{enumerate}
+	\end{enumerate} 
+\end{dang}
+
+
+
+%%==========Bài 69
+\begin{bt}
+	Cho đường thẳng $(d)\colon y=mx+1$ và parabol $(P)\colon y=\dfrac{1}{2} x^2$. Tìm $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt $A$ và $B$ sao cho tam giác $OAB$ có diện tích bằng $\dfrac{3}{2}$.
+	\loigiai{
+		Ta có $S_{OAB}=S_{ABB'A'}-S_{OAA'}-S_{OBB'}=\dfrac{3}{2}$\\
+		Biến đổi rút gọn ta được mối quan hệ $y_A x_B-x_A y_B=3 \Leftrightarrow x_B-x_A=1.$\\
+		Kết hợp với hệ thức Viét ta tìm được $m=\pm \dfrac{1}{2}.$
+		
+	}
+\end{bt}
+
+
+
+\begin{dang}
+	{Tìm điều điện $m$ để đường thẳng $(d)$ cắt parabol $(P)$ tại hai điểm $A$ và $B$ sao cho $AB$ có độ dài cho trước}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{enumEX}[$+$]{1} %Số cột
+		\item Bước 1. Tìm điều kiện để $(P)$ và $(d)$ cắt nhau tại hai điểm phân biệt.
+		\item Bước 2. Vì $A(x_1;y_1)$, $B(x_2;y_2)$ thuộc $(d)$, biểu diễn $y_1$, $y_2$ theo $x_1$, $x_2$ và $m$.
+		\item Bước 3. Vận dụng công thức: $A(x_1;y_1)$, $B(x_2;y_2)$ thì độ dài 
+		$AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\cdot$. \item Bước 4. Kết hợp với hệ thức Viét để tìm $m$
+		\item Bước 5. Nhận xét, kiểm tra điều kiện của $m$.
+	\end{enumEX}
+\end{dang}
+
+
+%%==========Bài 70
+\begin{bt}
+	Trong mặt phẳng tọa độ $Oxy$, Cho Parabol $(P)$ có phương trình $y=x^2$ và đường thẳng $(d)$ có phương trình $y=kx+1$ ($k$ là tham số). Tìm $k$ để đường thẳng $d$ cắt Parabol ($\left.P\right)$ tại hai điểm phân biệt $M$, $N$ sao cho $MN=2\sqrt{10}$
+	\begin{flushright}
+		\textit{(Thi học sinh giỏi Toán 9, tỉnh Bắc Ninh, năm học 2012-2013)}
+	\end{flushright}
+	\loigiai{
+		Xét phương trình hoành độ giao điểm
+		$$
+		x^2=kx+1(*)
+		$$
+		Dễ thấy phương trình luôn có hai nghiệm phân biệt $\forall k.$\\
+		Vì $M$, $N$ thuộc $(d)$ nên ta gọi tọa độ hai điểm này là $M(x_1;kx_1+1)$ và $N(x_2;kx_2+1)$.\\
+		Độ dài đoạn thẳng $MN$ là
+		$$M N^2=(x_2-x_1)^2+(y_2-y_1)^2 \Leftrightarrow(2 \sqrt{10})^2=(x_2-x_1)^2+k^2(x_2-x_1)^2$$
+		Biến đổi ta thu được
+		$$
+		\left(1+k^2\right)\left[\left(x_2+x_1\right)^2-4 x_2 x_1\right]=40
+		$$
+		Kết hợp với hệ thức Viét ta tìm được $k=\pm2$ (thỏa mãn điều kiện).
+	}
+\end{bt}
+
+
+%%==========Bài 71
+\begin{bt}
+	Trong cùng một hệ tọa độ, cho đường thẳng $d: y=x-2$ và Parabol $(P)\colon y=-x^2$. Gọi $A$ và $B$ là giao điểm của $d$ và $(P)$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tính độ dài $AB$;
+		\item Tìm $m$ để đường thẳng $(d')\colon y=-x+\mathrm{~m}$ cắt $(P)$ tại hai điểm $C$ và $D$ sao cho $CD=AB$ 
+	\end{enumEX}
+	\begin{flushright}
+		\textit{(Thi học sinh giỏi Toán 9, Tỉnh Thanh Hóa năm 2011-2012)}
+	\end{flushright}
+	\loigiai{
+		\begin{enumEX}[a)]{1} %Số cột
+			\item $AB=3\sqrt{2}$;
+			\item Tìm điều kiện để cắt tại hai điểm phân biệt.\\
+			Dựa vào công thức tính độ dài $CD$, ta biến đổi để áp dụng hệ thức Viét.\\
+			Đáp số: $m=-2.$
+		\end{enumEX}
+		
+	}
+	
+\end{bt}
+
+
+
+\begin{dang}
+	{Tìm điều điện $m$ để đường thẳng $(d)$ song song với một đường thẳng $(d')$ và tiếp xúc với parabol $(P)$}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{enumEX}[$+$]{1} %Số cột
+		\item Bước 1. Tìm hệ số góc $k'$ của đường thẳng $(d')$.
+		\item Bước 2. Vì $(d)$ song song với $(d')$ nên hệ số góc của $(d)$ phải bằng hệ số góc của $(d')$ hay $k=k'$.
+		\item Bước 3. Sử dụng điều kiện tiếp xúc (phương trình tương giao có nghiệm kép) để xác định tham số còn lại.
+		\item Bước 4. Kiểm tra điều kiện (nếu có).
+	\end{enumEX}
+\end{dang}
+
+
+%%==========Bài 72
+\begin{bt}
+	Cho Parabol $(P)$: $y=2x^2$. Trên $(P)$ lấy điểm $A$ có hoành độ bằng 1, điểm $B$ có hoành độ bằng 2. Tìm $m$ và $n$ để đường thẳng $(d)$: $y=mx+n$ tiếp xúc với Parabol $(P)$ và song song với đường thẳng $AB$
+	\begin{flushright}
+		\textit{(Thi học sinh giỏi Toán 9, Tỉnh Vĩnh Long, năm học 2011-2012)}
+	\end{flushright}
+	\loigiai{
+		Xác định tọa độ điểm $A$ và $B$ rồi suy ra phương trình đường thẳng $AB$ là $y=6x-4$.\\
+		$(d)$ song song với $AB$ nên $m=6$.\\
+		$(d)$ tiếp xúc với Parabol $(P)\Leftrightarrow 2x^2=6x+n$ có nghiệm kép 
+		$$\Leftrightarrow 2 x^2-6 x-n=0 ~\text{có nghiệm kép} \Leftrightarrow\Delta'=9+2 n=0 \Leftrightarrow n=-\dfrac{9}{2}$$
+		Vậy với $m=6,n=-\dfrac{9}{2}$ thì đường thẳng $(d)\colon y=mx+n$ tiếp xúc với Parabol $(P)$ và song song với đường thẳng $AB$.
+		
+	}
+\end{bt}
+
+
+
+\begin{dang}
+	{Cho đường thẳng $(d)$ cắt parabol $(P)$ tại hai điểm phân biệt $A$ và $B$. Tìm vị trí của $M$ trên cung $AOB$ để diện tích tam giác $MAB$ lớn nhất}
+	\textbf{\textit{Phương pháp 1:}}
+	\begin{enumEX}[$+$]{1} %Số cột
+		\item Bước 1. Viết phương trình đường thẳng $AB$.
+		\item Bước 2. Diện tích tam giác $MAB$ lớn nhất khi khoảng cách từ $M$ đến $AB$ lớn nhất.
+		\item Bước 3. Lập phương trình đường thẳng $(d)$ song song với $AB$ và tiếp xúc với $(P)$.
+		\item Bước 4. Điểm $M$ cần tìm chính là tiếp điểm của đường thẳng $(d)$ với $(P)$ (vì cung $AOB$ nằm giữa hai đường thẳng song song $(d)$ và $AB$).
+	\end{enumEX}
+	\textbf{\textit{Phương pháp 2:}}
+	\begin{enumEX}[$+$]{1} %Số cột
+		\item Bước 1. Gọi $C$, $D$, $N$ lần lượt là hình chiếu của $B$, $A$, $M$ trên trục hoành. 
+		\item Bước 2. Khi đó $ABCD$ ,  $AMND$, $BCNM$ là hình thang và $ABCD$ có diện tích xác định. 
+		\item Bước 3. Để diện tích tam giác $MAB$ lớn nhất khi và chi khi tổng diện tích $AMND$ và $BCMN$ có diện tích nhỏ nhất. \item Bước 4. Tính tất cả cách diện tích hình thang trên theo tọa độ đã biết và $m$.
+	\end{enumEX}
+\end{dang}
+
+
+
+%%==========Bài 73
+\begin{bt}
+	Cho Parabol $(P)\colon y=\dfrac{1}{4} x^2$ và đường thẳng $(d)\colon y=-\dfrac{1}{2} x+2$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Vẽ đồ thị của $(P)$ và $(d)$ trên cùng hệ trục $Oxy$;
+		\item Gọi $A,B$ là giao điểm của $(P)$ và $(d)$. Tìm điểm $M$ trên cung $AOB$ của $(P)$. Sao cho diện tích tam giác $MAB$ lớn nhất.
+	\end{enumEX}
+	\loigiai{
+		\begin{enumEX}[a)]{1} %Số cột
+			\item Học sinh tự làm
+			\item Tìm $(d')$ là đường thẳng song song với $(d)$ và tiếp xúc với $(P)$ $\Rightarrow (d')\colon y=-\dfrac{1}{2}x-\dfrac{1}{4}.$\\
+			Xác định tọa độ tiếp điểm $T\left(-1;\dfrac{1}{4}\right) \Rightarrow$ đây chính là tọa độ điểm $M$. 
+		\end{enumEX}
+	}
+\end{bt}
+
+
+%%==========Bài 74
+\begin{bt}
+	Cho Parabol $(P)\colon y=-x^2$ và đường thẳng $(d)\colon y=x-m$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tìm $m$ để đường thẳng $(d)$ cắt $(P)$ tại hai điểm phân biệt $A,B$ nằm ở hai phía của trục tung;
+		\item Với $m=2$. Tìm tọa độ của điểm $M$ trên $(P)$ ($M$ thuộc cung nhỏ $AB$) sao cho diện tích tam giác $MAB$ lớn nhất.
+	\end{enumEX}
+	
+\end{bt}
+
+
+\subsubsection{Parabol và đường thẳng}
+
+\begin{vd}
+	Trong mặt phẳng tọa độ $Oxy$ cho parabol $(P)\colon y=\dfrac{1}{2} x^2$ và đường thẳng 
+	$(d)\colon y=(m-1) x-m+2$~($m$ la tham số)
+	\begin{enumerate}[1)]
+		\item Chứng tỏ rằng với mọi giá trị của m, đường thẳng $(d)$ luôn cắt parabol $(P)$ tạ hai điểm phân biệt $A$ và $B$.
+		\item Tìm giá trị của $m$ để tam giác $AOB$ vuông tại $O$. 
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[1)]
+			\item Tự chứng minh
+			\item Tam giác $AOB$ vuông tại $O$ suy ra $AB^2=OA^2+OB^2 \Rightarrow \ldots \Rightarrow x_Ax_B+y_Ay_B=0.$
+		\end{enumerate}
+	}
+\end{vd}
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

@@ -1,0 +1,156 @@
+
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{TÍNH CHIA HẾT TRONG TẬP HỢP SỐ TỰ NHIÊN. ƯỚC CHUNG VÀ BỘI CHUNG}
+	{\chuyende}
+	{1.2.1.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Quan hệ chia hết}
+\begin{kttt}
+	\begin{itemize}
+		\item Cho hai số tự nhiên $a$ và $b$ ($b \ne 0$).
+		\begin{itemize}
+			\item 	Nếu có số tự nhiên $k$ sao cho $a = kb$ thì ta nói $a$ \emph{chia hết cho} $b$ và ký hiệu là $a : b$.
+			\item Nếu $a$ \emph{không chia hết cho} $b$ thì ta ký hiệu là $a \not \vdots\ b$.
+		\end{itemize}
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Trong một tích, nếu có một thừa số chia hết cho một số thì tích chia hết cho số đó. 
+	\end{itemize}
+\end{luuy}
+\subsubsection{Ước và bội}
+\begin{itemize}
+	\item Nếu có số tự nhiên $a$ chia hết cho $b$ thì ta nói $a$ là bội của $b$, còn $b$ là ước của $a$.
+	\item Tập hợp ước của $a$ là: $\mathrm{U}(a)$; tập hợp các bội của $b$ ký hiệu: $\mathrm{B}(b)$.
+	\item \textit{Ví dụ:}
+	\begin{itemize}
+		\item $\text{Ư}(30) = \{1; 2; 3; 5; 6; 10; 15; 30\}$
+		\item $\text{B}(2) = \{0; 2; 4; 6; 8; \ldots; 2k; \ldots\}$
+	\end{itemize}
+	\item Cách tìm ước và bội
+	\begin{itemize}
+		\item Muốn tìm các ước của $a$ ($a > 1$), ta lần lượt chia $a$ cho các số tự nhiên từ $1$ đến $a$ để xem $a$ chia hết cho những số nào thì các số đó là ước của $a$.
+		\item Ta có thể tìm các bội của một số khác $0$ bằng cách nhân số đó lần lượt với $0$; $1$; $2$; $3$; $\ldots$
+		\item Ví dụ:
+		\begin{itemize}
+			\item Tìm ước của $12$: chia $12$ cho các số từ $1$ đến $12$, ta được Ư$(12) = \{1, 2, 3, 4, 6, 12\}$.
+			\item Tìm bội của $5$: nhân $5$ với $0, 1, 2, \dots$, ta được B$(5) = \{0, 5, 10, 15, 20, \dots\}$.
+		\end{itemize}
+	\end{itemize}
+\end{itemize}
+
+\subsubsection{Tính chất chia hết của một tổng}
+\begin{kttt}[Tính chất 1]
+	\begin{itemize}
+		\item Nếu tất cả các số hạng của một tổng đều chia hết cho cùng một số thì tổng chia hết cho số đó.
+		\begin{itemize}
+			\item Nếu $a \div m$ và $b \div m$ thì $(a + b) \div m$.
+			\item Nếu $a \div m$, $b \div m$, $c \div m$ thì $(a + b + c) \div m$.
+		\end{itemize}
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Tính chất trên cũng đúng với một hiệu. Chẳng hạn, $30 \div 3$ và $18 \div 3$, suy ra $(30 - 18) \div 3$. 
+	\end{itemize}
+\end{luuy}
+\begin{kttt}[Tính chất 2]
+	\begin{itemize}
+		\item Nếu có một số hạng của một tổng không chia hết cho một số đã cho, còn các số hạng còn lại đều chia hết cho số đó thì tổng \emph{không} chia hết cho số đó.
+		\begin{itemize}
+			\item Nếu $a \div m$ và $b  \not \vdots\ m$ thì $(a + b)  \not \vdots\ m$.
+			\item Nếu $a \div m$, $b \div m$, $c  \not \vdots\ m$ thì $(a + b + c)  \not \vdots\ m$.
+		\end{itemize}
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Tính chất này cũng đúng với một hiệu. Chẳng hạn:
+		\begin{itemize}
+			\item $45 \div 5$ và $7  \not \vdots\ 5 \Rightarrow (45 - 7)  \not \vdots\ 5$
+			\item $15  \not \vdots\ 4$ và $8 \div 4 \Rightarrow (15 - 8)  \not \vdots\ 4$
+		\end{itemize}
+	\end{itemize}
+\end{luuy}
+\subsubsection{Dấu hiệu chia hết}
+\begin{listEX}[1]
+	\item \emph{Dấu hiệu chia hết cho $2$:} Các số có chữ số tận cùng là $0$, $2$, $4$, $6$, $8$ thì \emph{chia hết cho $2$}, và chỉ những số đó mới chia hết cho $2$.
+	\item \emph{Dấu hiệu chia hết cho $5$:} Các số có chữ số tận cùng là $0$ hoặc $5$ thì \emph{chia hết cho $5$}, và chỉ những số đó mới chia hết cho $5$.
+	\item \emph{Dấu hiệu chia hết cho $9$:} Các số có tổng các chữ số chia hết cho $9$ thì \emph{chia hết cho $9$}, và chỉ những số đó mới chia hết cho $9$.
+	\item \emph{Dấu hiệu chia hết cho $3$:} Các số có tổng các chữ số chia hết cho $3$ thì \emph{chia hết cho $3$}, và chỉ những số đó mới chia hết cho $3$.
+	\item \emph{Dấu hiệu chia hết cho $4$:} Các số có hai chữ số tận cùng tạo thành một số chia hết cho $4$ thì \emph{chia hết cho $4$}, và chỉ những số đó mới chia hết cho $4$.
+\end{listEX}
+\subsubsection{Ước chung và ước chung lớn nhất}
+\begin{itemize}
+	\item Số tự nhiên $n$ được gọi là ước chung của hai số $a$ và $b$ nếu $n$ vừa là ước của $a$ vừa là ước của $b$.
+	\item Số lớn nhất trong các ước chung được gọi là ước chung lớn nhất của $a$ và $b$.
+	\item Ta ký hiệu tập hợp các ước chung của $a$ và $b$ là ƯC$(a, b)$.
+	\item Tập hợp các ước chung lớn nhất của $a$ và $b$ ký hiệu ƯCLN$(a, b)$.
+	\item \textit{Ví dụ:} ƯC$(30, 48) = \{1; 2; 3; 6\}$, ƯCLN$(30, 48) = 6$.
+\end{itemize}
+\begin{luuy}
+\begin{itemize}
+	\item Ước chung của hai số là ước chung lớn nhất của chúng.
+	\item Hai số nguyên tố cùng nhau là hai số có ước chung lớn nhất bằng $1$.
+	\item Phân số tối giản là phân số có tử và mẫu là hai số nguyên tố cùng nhau.
+\end{itemize}
+\end{luuy}
+\begin{itemize}
+	\item Cách tìm ƯCLN
+	\begin{enumerate}
+		\item Phân tích các số ra thừa số nguyên tố.
+		\item Chọn ra các thừa số chung.
+		\item Lập tích các thừa số đã chọn, mỗi thừa số lấy với số mũ nhỏ nhất của nó. Tích đó là ƯCLN phải tìm.
+	\end{enumerate}
+\end{itemize}
+
+\subsubsection{Bội chung và bội chung nhỏ nhất}
+\begin{itemize}
+	\item Số tự nhiên $n$ được gọi là bội chung của hai số $a$ và $b$ nếu $n$ vừa là bội của $a$ vừa là bội của $b$.
+	\item Số nhỏ nhất khác $0$ trong các bội chung được gọi là bội chung nhỏ nhất của $a$ và $b$.
+	\item Ta ký hiệu tập hợp các bội chung của $a$ và $b$ là: BC$(a, b)$.
+	\item Tập hợp các bội chung nhỏ nhất của $a$ và $b$ ký hiệu BCNN$(a, b)$.
+	\item \textit{Ví dụ:} BC$(4, 5) = \{0; 20; 40; 60; \dots\}$, BCNN $(4, 5) = 20$.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Bội chung của nhiều số là bội chung nhỏ nhất của chúng.
+		\item Nếu các số đã cho từng đôi một nguyên tố cùng nhau (không cùng ước chung nào lớn hơn $1$), thì BCNN chính là tích của các số đó.
+		\item BCNN$(a, 1) = a$.
+		\item BCNN$(a, b, 1)$ $=$ BCNN$(a, b)$.
+	\end{itemize}
+\end{luuy}
+\begin{itemize}
+	\item Cách tìm BCNN:
+	\begin{enumerate}
+		\item Phân tích các số ra thừa số nguyên tố.
+		\item Chọn ra các thừa số chung và riêng.
+		\item Lập tích các thừa số đã chọn, mỗi thừa số lấy với số mũ lớn nhất của nó. Tích đó là BCNN phải tìm.
+	\end{enumerate}
+\end{itemize}
+\subsubsection{Phép chia có dư và định lý về phép chia có dư}
+\begin{listEX}[1]
+	\item Với hai số tự nhiên $a$ và $b$ ($b > 0$), luôn tồn tại duy nhất hai số tự nhiên $q$ và $r$ sao cho:
+	\[
+	a = bq + r \, \text{\textcolor{black}{với} } 0 \le r < b.
+	\]
+	Trong đó
+	\begin{itemize}
+		\item $q$ là thương;
+		\item $r$ là số dư;
+		\item $a$ chia cho $b$ được thương $q$ và dư $r$.
+	\end{itemize}
+	\item \emph{Định lý chia có dư:} Với mọi $a$, $b \in \mathbb{N}$ và $b\ne0$, tồn tại duy nhất $q$, $r \in \mathbb{N}$ sao cho
+	\[
+	a = bq + r,\ 0 \le r < b.
+	\]
+\end{listEX}
+\end{tomtat}

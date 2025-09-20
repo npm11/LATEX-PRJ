@@ -1,0 +1,185 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{MÔ HÌNH ĐỘNG HỌC PHÂN TỬ KHÍ}
+	{2.6.2.1}
+	{\namhoc}
+\end{name}
+\subsubsection{Chuyển động Brown và tương tác của các phân tử khí}
+\begin{center}
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%	\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,8);
+	
+	\fill[gray!30] (-.5,0) to[bend left = 30] (2.5,0)--cycle;
+	\draw (-.5,0) to[bend left = 30] (2.5,0)--cycle;
+	\fill[gray!30] (-.5,0) rectangle ++(3,-.2);
+	\draw(-.5,0) rectangle ++(3,-.2);
+	
+	
+	\draw (0,0) to[bend left = 30] (2,0)--++(0,3) to[bend left = -30] (0,3)--cycle;
+	
+	
+	\fill[orange!30] (0,0) to[bend left = 30] (2,0)--++(0,3) to[bend left = -30] (0,3)--cycle;
+	
+	
+	\fill[gray!30] (0,0)--(-2mm,0)--++(0,3)--++(2mm,0)--cycle;
+	\fill[gray!30] (2.2,0)--++(-2mm,0)--++(0,3)--++(2mm,0)--cycle;
+	\fill[gray!30] (0,3) to[bend left = 30] (2,3)--++(2mm,0) to[bend left = -35] (-2mm,3)--cycle;
+	
+	
+	
+	\draw (0,0)--(-2mm,0)--++(0,3)--++(2mm,0)--cycle;
+	\draw (2.2,0)--++(-2mm,0)--++(0,3)--++(2mm,0)--cycle;
+	\draw (0,3) to[bend left = 30] (2,3)--++(2mm,0) to[bend left = -35] (-2mm,3)--cycle;
+	
+	%Tấm kính
+	\fill[white,opacity=.5]
+	(-1,3)--++(4,0)--++(-.5,.5)--++(-3,0)--cycle
+	;
+	\draw[cyan]
+	(-1,3)--++(4,0)--++(-.5,.5)--++(-3,0)--cycle
+	;
+	
+	\fill[white,opacity=.5] (1,3.8) ellipse ({3mm} and {2mm});
+	\draw[cyan] (1,3.8) ellipse ({3mm} and {2mm});
+	\draw (.6,7)--++(0,-3.2) to[bend left = -30] ++(0.8,0)--++(0,3.2)--cycle;
+	\shade[cylinder] (.6,7)--++(0,-3.2) to[bend left = -30] ++(0.8,0)--++(0,3.2)--cycle;
+	
+	%Hạt khói
+	\foreach \x/\y in {1/1,.5/2,.3/1,.4/2.5,1.5/.3,1.6/1,1.2/1.7,1.3/2,1.65/2.7} \fill[white] (\x,\y) circle (1.5pt);
+	
+	\draw
+	(1.2,1.7) --++(0:3) node[right] {Khói}
+	(2.75,3.25)--++(0:1) node[right] {Nắp đậy thủy tỉnh}
+	(2.2,1)--++(0:1) node[right] {Ống thủy tinh đựng khói}
+	(1.2,5)--++(0:1) node[right] {Ống kính của kính hiển vi}
+	;
+	\draw[-stealth,orange,line width=3mm] (-3,1)--++(2,0) node[midway,below,black] {Ánh sáng};
+	\path ($(current bounding box.south)+(0,-.5)$) node {\textit{Sơ đồ thí nghiệm quan sát chuyển động Brown trong không khí}};
+	
+\end{tikzpicture}
+\begin{tikzpicture}[line join=bevel,scale=.5]
+\foreach \r [count=\i] in {3}{
+	\begin{scope}[shift={(5*\i,0)}]
+		\filldraw[blue, fill=black!20] (0,0) circle[radius=\r];
+		\clip (0,0) circle[radius=\r];
+		\draw[red, scale=\r] (0,0) coordinate(start) \foreach \x in {1,...,1000} { -- ++(0.05*rand, 0.05*rand)} coordinate(end);
+		\fill (start) circle[radius=2pt] node[above]{$X_0$};
+		\fill (end) circle[radius=2pt] node[above]{$X_t$};
+	\end{scope}
+}
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}
+	\item Chuyển động Brown
+	\begin{itemize}		
+		\item Chuyển động Brown không chỉ xảy ra trong chất lỏng mà xảy ra cả trong chất khí.
+		\item Chất khí được cấu tạo từ các phân tử chuyển động hỗn loạn, không ngừng.
+		\item Nhiệt độ của khí càng cao thì tốc độ chuyển động hỗn loạn của các phân tử khí càng lớn. Ở điều kiện tiêu chuẩn ($T=273$\,K và $p=1$\,atm), các phân tử khí chuyển động với tốc độ trung bình khoảng $400$\,m/s.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong khi chuyển động hỗn loạn, các phân tử khí không ngừng va chạm với nhau và va chạm với thành bình nên tốc độ chuyển động của chúng không ngừng thay đổi.
+			\item Do đó, khi nói tới tốc độ phân tử ở trên thì ta phải hiểu đó chính là \textit{tốc độ trung bình của các phân tử}.
+			$$\overline{v}=\dfrac{v_1+v_2+\cdots+v_n}{n}$$ 
+		\end{itemize}
+	\end{luuy}
+	\item Tương tác giữa các phân tử khí
+	\begin{itemize}
+		\item Giữa các phân tử khí cũng có lực đẩy và lực hút, gọi chung là lực liên kết. 
+		\item Vì khoảng cách giữa các phân tử khí rất lớn nên lực liên kết giữa các phân tử khí rât yếu so với thể lỏng và thể rắn.
+	\end{itemize}
+\end{enumerate}
+
+\subsubsection{Mô hình động học phân tử chất khí}
+\immini{
+\begin{enumerate}
+	\item Chất khí được cấu tạo từ các phân tử có kích thước rất nhỏ so với khoảng cách giữa chúng. Lực liên kết giữa các phân tử ở thể khí rất yếu so với ở thể lỏng và thể rắn.
+	\item Các phân tử khí chuyển động hỗn loạn, không ngừng. Chuyển động này càng nhanh thì nhiệt độ của khí càng cao.
+	\item Khi chuyển động hỗn loạn, các phân tử khí va chạm với nhau và với thành bình. Khi va chạm với thành bình, các phân tử khí tác dụng lực, gây áp suất lên thành bình.
+\end{enumerate}
+}
+{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%	\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+	%Phân tử khí
+	
+	\node[circle, line width = .2 mm,ball color=cyan] (1) at (2,1) {};
+	\draw[-stealth,orange] (1.-150)--++(-150:3mm)--++(135:7mm)--++(40:4mm);
+	\node[circle, line width = .2 mm,ball color=cyan] (2) at (2.2,3.8) {};
+	\draw[-stealth,orange] (2.70)--++(70:5mm)--++(-70:12mm);
+	\node[circle, line width = .2 mm,ball color=cyan] (3) at (3,2) {};
+	\draw[-stealth,orange] (3.40)--++(40:5mm);
+	\node[circle, line width = .2 mm,ball color=cyan] (5) at (5,3) {};
+	\draw[-stealth,orange] (5.45)--++(45:5mm)--++(100:3mm)--++(-130:6mm);
+	\node[circle, line width = .2 mm,ball color=cyan] (4) at (5,1.8) {};
+	\draw[-stealth,orange] (4.-170)--++(-170:8mm);
+	
+	\node[circle, line width = .2 mm,ball color=cyan] (6) at (3,3) {};
+	\draw[-stealth,orange] (6.-150)--++(-150:8mm);
+	\node[circle, line width = .2 mm,ball color=cyan] (7) at (4,5) {};
+	\draw[-stealth,orange] (7.180)--++(180:7mm);
+	
+	\node[circle, line width = .2 mm,ball color=cyan] (8) at (3.2,.8) {};
+	\draw[-stealth,orange] (8.-80)--++(-80:5mm)--++(80:8mm);
+	
+	\node[circle, line width = .2 mm,ball color=cyan] (9) at (4,3) {};
+	\draw[-stealth,orange] (9.-60)--++(-60:8mm);
+	
+	\node[circle, line width = .2 mm,ball color=cyan] (10) at (1,3) {};
+	\draw[-stealth,orange] (10.-50)--++(-50:11mm);
+	
+	\def \canh{4}
+	\path 
+	(0:0) coordinate (D')
+	+(90:\canh) coordinate (D)
+	+(0:\canh) coordinate (C')
+	+(40:.6*\canh) coordinate (A')
+	($(C')+(D)-(D')$) coordinate (C)
+	($(D)+(A')-(D')$) coordinate (A)
+	($(C')+(A')-(D')$) coordinate (B')
+	($(C)+(A)-(D)$) coordinate (B)
+	;
+	\draw[dashed] 
+	(A')--(A) (A')--(B') (A')--(D')
+	;
+	\draw 
+	(A)--(B)--(B')--(C')--(D')--(D)--cycle
+	(C)--(B) (C)--(D) (C)--(C')
+	;
+	\draw[left color =cyan!30,opacity=.5] (D)--(C)--(C')--(D')--cycle;
+	\draw[left color =cyan!30,opacity=.5] (A)--(D)--(C)--(B)--cycle;
+	\draw[left color =cyan!30,opacity=.5] (C)--(C')--(B')--(B)--cycle;
+	
+\end{tikzpicture}
+
+
+}
+
+\subsubsection{Mô hình khí lí tưởng}
+
+\begin{enumerate}
+	\item Các phân tử khí được coi là các \textit{chất điểm}, không tương tác với nhau khi chưa va chạm.
+	\item Các phân tử khí tương tác khi va chạm với nhau và va chạm với thành bình. Các va chạm này là va chạm hoàn toàn \textit{đàn hồi}.
+\end{enumerate}
+
+
+\subsubsection{Lượng chất}
+\begin{itemize}
+	\item Lượng chất chứa trong một vật được xác định dựa vào số phân tử được chứa trong vật đó.
+	\item Đơn vị đo lượng chất là mol và được định nghĩa như sau:
+	\textit{Mol} là lượng chất trong đó chứa số phân tử (hoặc nguyên tử) bằng:
+	\[
+	N_A \approx 6{,}02 \cdot 10^{23}\ \text{mol}^{-1}
+	\]
+	$N_A$ được gọi là \textbf{số Avogadro} (số phân tử trong $1$ mol chất).
+	\item Khối lượng mol của một chất là khối lượng của $1$ mol chất đó, được kí hiệu là $M$.
+	\item Nếu một mẫu vật chất có khối lượng $m$, chứa $N$ phân tử thì số mol $n$ của mẫu vật đó được xác định:
+	\[
+	n = \dfrac{N}{N_A} = \dfrac{m}{M}
+	\]
+	\item Thể tích của một mol một chất gọi là \textit{thể tích mol} của chất ấy ở điều kiện tiêu chuẩn (đktc: $0^\circ$C, $1$\,atm). Thể tích mol của mọi chất khí đều bằng nhau và bằng:
+	\[
+	22{,}4\ \text{lít} = 0{,}0224\ \text{m}^3
+	\]
+\end{itemize}
+
+

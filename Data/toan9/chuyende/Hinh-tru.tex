@@ -1,0 +1,665 @@
+%\setcounter{chapter}{8}
+%\chapter{HÌNH TRỤ. HÌNH NÓN. HÌNH CẦU}
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÌNH TRỤ}
+	{TOÁN 9}
+	{\namhoc}
+\end{name}
+
+%\section{HÌNH TRỤ}
+\subsection{Thể tích hình trụ}
+%Hoạt động 3
+
+\begin{hoatdong}\,
+	Trong một thí nghiệm, bạn Mai thả một khối sắt hình trụ có chiều cao $h=6{,}5$ cm, bán kính đáy $r=3{,}5$ cm vào một bình chia độ đang chứa $500$ ml nước. Sau khi khối sắt chìm hẳn xuống, bạn Mai thấy mực nước trong bình tăng lên vạch $750$ ml. Biết $1$ ml $=1$ cm$^3$.
+	\begin{center}
+		\definecolor{aqua}{rgb}{0.0, 1.0, 1.0}
+		\begin{tikzpicture}[line join=round, line cap=round,scale=.8,transform shape]
+			\clip (-6,-3) rectangle (13,5);
+			
+			\tikzset{coc_do_1/.pic={
+					\draw[fill=aqua!50] (0,0) arc (0:180:2.6 cm and .45 cm)--(-5.2,-2) 
+					arc (180:360:2.6 cm and .45 cm)--cycle
+					;
+					\draw[fill=aqua] (0,0) arc (0:360:2.6 cm and .45 cm);
+					\fill[aqua] (0,-2) arc (0:360:2.6 cm and .45 cm);
+					\def\N{ 
+						\foreach \i in {0,1,2,3}{
+							(0,2-\i)
+							..controls +(-150:.3) and +(10:.3) ..(-.8,1.75-\i)
+							(0,2-\i-.2)
+							..controls +(-150:.1) and +(10:.1) ..(-.4,1.75-\i-.1)
+							(0,2-\i-.4)
+							..controls +(-150:.1) and +(10:.1) ..(-.4,1.75-\i-.3)
+							(0,2-\i-.6)
+							..controls +(-150:.1) and +(10:.1) ..(-.4,1.75-\i-.5)
+							(0,2-\i-.8)
+							..controls +(-150:.1) and +(10:.1) ..(-.4,1.75-\i-.7)
+						}
+						;
+					}
+					\draw[black]\N;
+					
+					\draw (-5.2,-2)--(-5.2,4)arc (180:540:3.1 cm and .33 cm) 
+					(1,4)
+					..controls +(-150:.3) and +(50:.5) ..(0,3.2)--(0,0)
+					;
+					\node at (-.5,2.5) {ml};
+					\node at (.5,-1) {$250$};
+					\node at (.5,0) {$500$};
+					\node at (.5,1) {$750$};
+					\node at (.5,2) {$1000$};
+					
+					
+					\draw[fill=gray!50] (-1.6,.8) arc (0:-180:1 cm and .3 cm)--(-3.6,3) arc (180:360:1 cm and .3 cm)--cycle;
+					\draw[fill=gray!35] (-1.6,3) arc (0:360:1 cm and .3 cm);
+			}}
+			
+			\tikzset{coc_do_2/.pic={
+					\draw[fill=aqua!50] (0,1) arc (0:180:2.6 cm and .45 cm)--(-5.2,-2) 
+					arc (180:360:2.6 cm and .45 cm)--cycle
+					;
+					\draw[fill=aqua] (0,1) arc (0:360:2.6 cm and .45 cm);
+					\fill[aqua] (0,-2) arc (0:360:2.6 cm and .45 cm);
+					\def\N{ 
+						\foreach \i in {0,1,2,3}{
+							(0,2-\i)
+							..controls +(-150:.3) and +(10:.3) ..(-.8,1.75-\i)
+							(0,2-\i-.2)
+							..controls +(-150:.1) and +(10:.1) ..(-.4,1.75-\i-.1)
+							(0,2-\i-.4)
+							..controls +(-150:.1) and +(10:.1) ..(-.4,1.75-\i-.3)
+							(0,2-\i-.6)
+							..controls +(-150:.1) and +(10:.1) ..(-.4,1.75-\i-.5)
+							(0,2-\i-.8)
+							..controls +(-150:.1) and +(10:.1) ..(-.4,1.75-\i-.7)
+						}
+						;
+					}
+					\draw[black]\N;
+					\draw (-5.2,-2)--(-5.2,4)arc (180:540:3.1 cm and .33 cm) 
+					(1,4)
+					..controls +(-150:.3) and +(50:.5) ..(0,3.2)--(0,0)
+					;
+					\node at (-.5,2.5) {ml};
+					\node at (.5,-1) {$250$};
+					\node at (.5,0) {$500$};
+					\node at (.5,1) {$750$};
+					\node at (.5,2) {$1000$};
+					\draw[fill=gray!50] (-1.6,-2) arc (0:-180:1 cm and .3 cm)--(-3.6,.2) arc (180:360:1 cm and .3 cm)--cycle;
+					\draw[fill=gray!35] (-1.6,.2) arc (0:360:1 cm and .3 cm);
+			}}
+			\path
+			(0,0)pic[scale=1]{coc_do_1} (11,0)pic[scale=1]{coc_do_2};
+		\end{tikzpicture}
+	\end{center}
+	\begin{enumerate}
+		\item Dựa vào mực nước tăng lên trong bình, hãy tính thể tích của khối sắt.
+		\item Gọi $S$ là diện tích đáy của khối sắt. So sánh tích $S\cdot h$ với kết quả ở câu a) và rút ra nhận xét.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Mực nước tăng lên trong bình là $250$ ml.\\
+			Suy ra thể tích của khối sắt hình trụ là $250$ cm$^3$.
+			\item Diện tích đáy của khối sắt là $12{,}25\pi$ m$^3$.\\
+			Ta thấy tích $S\cdot h = 79{,}625\pi \approx 250$ m$^3$, xấp xỉ với kết quả câu a).
+			\begin{nx}
+				Vì khối sắt chìm hẳn trong bình nước nên thể tích của khối sắt chính bằng thể tích của nước bị khối sắt chiếm chỗ.
+			\end{nx}
+		\end{enumerate}
+	}
+\end{hoatdong}
+\begin{kttt}{Công thức tính thể tích hình trụ}
+	Thể tích, kí hiệu là $V$, của hình trụ được tính theo công thức:
+	\[V=\pi r^2h\]
+	với $r$ là bán kính đáy và $h$ là chiều cao của hình trụ.
+\end{kttt}
+%===>Ví dụ 3
+\begin{vd}
+	Một khối sắt hình trụ có bán kính đáy $4$ cm và chiều cao $1{,}5$ được nung chảy và đúc thành một khối sắt hình trụ mới với bán kính đáy $2$ cm.
+	\begin{enumerate}
+		\item Tính thể tích của khối sắt ban đầu.
+		\item Tính chiều cao của khối sắt mới, bỏ qua sự hao hụt trong quá trình đúc.
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				\def\a{1.5};\def\b{0.3};\def\c{1.2};
+				%\fill[white] ($(2,0)+(90:\c)$) arc(0:360:2 cm and 0.5 cm);
+				\draw (-1.8,0) arc(180:360:1.8 cm and 0.5 cm)
+				($(1.8,0)+(90:\c)$) arc(0:360:1.8 cm and 0.5 cm)
+				(1.8,0)--++(90:\c)node[pos=.5,right]{$1{,}5$} (-1.8,0)--++(90:\c);
+				\draw (0,\c)--(1.8,\c)node[pos=.5,above] {$4$};
+				\fill[red] (0,\c) circle (.07);
+				\draw (current bounding box.south) node[below] {a)};
+			\end{tikzpicture} \qquad
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,rotate=90]
+				\def\a{1.5};\def\b{0.3};\def\c{2};
+				%\fill[pink] ($(1,0)+(90:\c)$) arc(0:360:1 cm and .3 cm);
+				\draw (-1.2,0) arc(180:360:1.2 cm and .3 cm)
+				($(1.2,0)+(90:\c)$) arc(0:360:1.2 cm and .3 cm)
+				(1.2,0)--++(90:\c) (-1.2,0)--++(90:\c);
+				\draw[dashed] (-1.2,0) arc (180:0:1.2 cm and .3 cm);
+				\draw (0,\c)--(-1.2,\c)node[pos=.4,right=-.05] {$2$};
+				\fill[red] (0,\c) circle (.07);
+				\draw (current bounding box.south) node[below] {b)};
+			\end{tikzpicture}
+		\end{center}
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Thể tích khối sắt ban đầu: $V=\pi\cdot 4^2\cdot 1{,}5=24\pi$ (cm$^3$).
+			\item Thể tích khối sắt mới bằng thể tích khối sắt ban đầu.\\
+			Gọi $h$ (cm) là chiều cao của khối sắt mới.\\
+			Thể tích của khối sắt mới: $V=\pi\cdot 2^2\cdot h=24\pi$ cm$^3$.\\
+			Chiều cao của khối sắt mới: $h=\dfrac{24\pi}{\pi\cdot 2^2}=6$ (cm).
+		\end{enumerate}
+	}
+\end{vd}
+%===>Luyện tập 3
+
+\begin{luyentap}
+	Tính chiều cao và thể tích của một hình trụ có bán kính đáy bằng $5$ cm và diện tích xung quanh bằng $30\pi$ cm$^2$.
+	\loigiai{
+		\begin{itemize}
+			\item Chiều cao của hình trụ là $h=\dfrac{S_\text{xq}}{2\pi r}=\dfrac{30\cdot \pi}{2\cdot\pi\cdot 5}=3$ cm.
+			\item Thể tích của hình trụ là $V=\pi r^2h=\pi\cdot 5^2\cdot 3=75\pi$ cm$^3$.
+		\end{itemize}
+	}
+\end{luyentap}
+%===>Vận dụng 2
+\begin{vandung}
+	Tính thể tích nhựa cần dùng để sản xuất đoạn ống nhựa có kích thước như hình bên.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\def\a{1.5};\def\b{0.3};\def\c{4};
+			\fill[white] ($(2,0)+(90:\c)$) arc(0:360:2 cm and 0.5 cm);
+			\fill[white] (90:\c) ellipse (\a cm and \b cm);
+			\draw[dashed] (0,0) ellipse (\a cm and \b cm)
+			(1.8,0) arc(0:180:1.8 cm and 0.5 cm)
+			(\a,0)--++(90:\c)node[pos=0.5,right=.3cm]{$4$ cm}
+			(-\a,0)--++(90:\c)
+			;
+			\draw (-1.8,0) arc(180:360:1.8 cm and 0.5 cm)
+			(90:\c) ellipse (\a cm and \b cm)
+			($(1.8,0)+(90:\c)$) arc(0:360:1.8 cm and 0.5 cm)
+			(1.8,0)--++(90:\c) (-1.8,0)--++(90:\c);
+			\draw[|<->|](-1.8,-.8)--(1.8,-.8)node[pos=0.5,below]{$3$ cm}
+			;
+			\draw[|-|](1.5,-.5)--(1.8,-.5)node[pos=0.5,right=.1cm]{$0{,}3$ cm}
+			;
+			%\draw[dashed] (-1.5,\c)--++(180:0.3)node[pos=0.2,above=-0.1cm]{\scriptsize $b$};
+			%\foreach \y in {0,\c}{\fill (0,\y) circle (1.5pt);}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{itemize}
+			\item Thể tích của hình trụ lớn là $\pi\cdot 1{,}5^2\cdot 4=9\pi$ cm$^3$.
+			\item Thể tích của hình trụ bé là $\pi\cdot 1{,}35^2\cdot 4= 7{,}29\pi$ cm$^3$.
+			\item Phần thể tích nhựa cần dùng để sản xuất đoạn ống nhựa là $$9\pi-7{,}29\pi=1{,}71\pi  \text{ cm}^3.$$
+		\end{itemize}
+	}
+\end{vandung}
+\subsection{Tạo lập hình trụ}
+%Hoạt động 4
+\begin{kttt}\,
+	Tạo lập hình trụ có bán kính đáy $3$ cm và chiều cao $5$ cm theo các bước sau:
+	\begin{listEX}[1]
+		\item Cắt hai miếng bìa hình tròn có bán kính bằng $3$ cm và một miếng bìa hình chữ nhật có chiều rộng $5$ cm, chiều dài bằng chu vi của miếng bìa hình tròn vừa cắt.
+		\item Dùng băng dính để dán các miếng bìa tại để được một hình trụ.
+	\end{listEX}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\draw (0,0) rectangle (4,2)node[pos=0.5,right=2]{$5$};
+			\draw (1,2.5) circle (.5);
+			\draw (1,2.5)--(1.5,2.5)node[pos=0.5,above=-.05]{$3$};
+			\draw (3,-.5) circle (.5);
+			\draw (3,-.5)--(3.5,-.5)node[pos=0.5,above=-.05]{$3$};
+			\draw (current bounding box.south) node[below] {a)};
+		\end{tikzpicture}\qquad \qquad \qquad
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\def\c{1.7};
+			\draw[dashed]
+			(.7,0) arc(0:180:.7 cm and .4 cm)
+			;
+			\draw (-.7,0) arc(180:360:.7 cm and .4 cm)
+			($(.7,0)+(90:\c)$) arc(0:360:.7 cm and .4 cm)
+			(.7,0)--++(90:\c)node[pos=0.5,right]{$5$} (-.7,0)--++(90:\c);
+			;
+			\draw (0,\c)--(.7,\c)node[pos=0.5,above=-.05]{$3$};
+			\draw[dashed] (0,0)--(.7,0)node[pos=0.5,above=-.05]{$3$};
+			\draw (current bounding box.south) node[below=1cm] {b)};
+		\end{tikzpicture}
+	\end{center}
+\end{kttt}
+%===>Luyện tập 4
+\begin{luyentap}
+	Tạo lập hình trụ có bán kính đáy $2{,}5$ cm và chiều cao $4$ cm.
+	\loigiai{
+		Tạo lập hình trụ theo hai bước ở trên.
+	}
+\end{luyentap}
+%===>Vận dụng 3
+\begin{vandung}
+	Tính diện tích xung quanh và thể tích của hình trụ có hình khai triển như hình bên dưới. Lấy $\pi \approx \dfrac{22}{7}$.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.2]
+			\draw (0,0) rectangle (4,2)node[pos=0.5,right=2.4]{$20$ cm};
+			\path (2,2)node[below]{$44$ cm};
+			\draw (2,2.5) circle (.5);
+			\draw (2,2.5)--(2,3)node[pos=0.5,right=-.1]{\tiny $7$ cm};
+			\draw (2,-.5) circle (.5);
+			%	\draw (current bounding box.south) node[below] {Hình 9.11};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{itemize}
+			\item Diện tích xung quanh của hình trụ là $$S_\text{xq}=2\pi rh=2\cdot \dfrac{22}{7}\cdot 7\cdot 20 \approx 880 \text{ cm}^2.$$
+			\item Thể tích của hình trụ là $$V=\pi r^2h=\dfrac{22}{7}\cdot 7^2\cdot 20\approx 3\,080 \text{ cm}^3.$$
+		\end{itemize}
+	}
+\end{vandung}
+
+%===>Bài tập 9.1
+\begin{bt}
+	Tìm tên gọi thích hợp cho các ô $\boxed?$ trong hình dưới đây.
+	\loigiai{
+		\begin{center}
+			\definecolor{ecru}{rgb}{0.76, 0.7, 0.5}
+			\definecolor{amber}{rgb}{1.0, 0.49, 0.0}
+			\definecolor{alizarin}{rgb}{0.82, 0.1, 0.26}%màu chữ
+			\definecolor{arylideyellow}{rgb}{0.91, 0.84, 0.42}
+			\definecolor{deepcarminepink}{rgb}{0.94, 0.19, 0.22}
+			\definecolor{ashgrey}{rgb}{0.7, 0.75, 0.71}
+			\definecolor{anti-flashwhite}{rgb}{0.95, 0.95, 0.96}
+			\begin{tikzpicture}[line join=round, line cap=round,scale=.9,transform shape]
+				\clip (-4,-4) rectangle (4,2);
+				
+				\tikzset{kttt/.pic={
+						
+						\draw[fill=arylideyellow](3,0) --(3,-2.1)   arc (0:-180:3.2 cm and 1.5cm)--(-3.4,-2.1)--(-3.4,0) --cycle
+						;
+						\def\H{ 
+							(-.3,-2)
+							..controls +(-15:.35) and +(30:.35) ..(1.8,-1.5)
+							..controls +(-125:.35) and +(30:.25) ..(2,-2.5)
+							..controls +(120:.35) and +(30:.25) ..(.3,-2.8)
+							..controls +(100:.35) and +(-30:.25) ..cycle
+							;
+						}
+						\fill[deepcarminepink!80] \H;
+						\draw \H;
+						%=======================
+						
+						\draw[fill=ashgrey](3,0)  arc (0:360:3.2 cm and 1.5cm);
+						\draw(2.8,0)  arc (0:360:3 cm and 1.3cm);
+						\draw(2,0)  arc (0:360:2.2 cm and 1cm);
+						\draw(1.4,0)  arc (0:360:1.6 cm and .6cm);
+						
+						\draw[fill=anti-flashwhite](.8,-1.1)
+						..controls +(-10:.6) and +(-15:.3) ..(2.3,-.2)
+						..controls +(165:.2) and +(25:.4) ..(1.7,-.68)
+						..controls +(-155:.7) and +(170:.2) ..cycle 
+						;
+						
+						\def\M{ 
+							(1,0)
+							..controls +(-175:1) and +(175:1.3) ..(1.3,-.7) 
+							..controls +(-30:.7) and +(-20:1) ..(1.9,-.3)
+							..controls +(120:.3) and +(5:.2) ..cycle
+							;
+						}
+						\fill[anti-flashwhite] \M;
+						\draw[black]\M;
+						
+						\draw[fill=ashgrey,rotate=-8.5](1.72,-.17)  arc (0:360:.58 cm and .28cm);
+						\draw (.7,-.5)
+						..controls +(35:.1) and +(-120:.35) ..(1.38,-.12);
+						\def\N{ 
+							(1.65,-.68)
+							..controls +(-10:.6) and +(-15:.3) ..(2,-.45) 
+							..controls +(165:.2) and +(45:.2) ..(1.78,-.55) 
+							..controls +(-135:.2) and +(170:.2) ..cycle
+							;
+						}
+						\fill[ashgrey] \N;
+						\draw[black]\N;
+						
+				}}
+				
+				\tikzset{ca/.pic={
+						%===========Vẽ cá
+						%vây
+						\def\V{ 
+							(-.35,.74)
+							..controls +(120:.12) and +(40:.22) ..(-.7,.72)--cycle
+							(-.7,.32)
+							..controls +(-170:.1) and +(10:.1) ..(-.95,.3)
+							..controls +(60:.1) and +(-140:.1) ..(-.85,.45)--(-.65,.4)--cycle
+							(-.3,.32)
+							..controls +(-170:.1) and +(10:.1) ..(-.45,.1)
+							..controls +(-40:.1) and +(-110:.1) ..(-.1,.37)--cycle
+							;
+						}
+						\fill[amber] \V;
+						\draw\V;
+						
+						%-----------------
+						\def\C{ 
+							(-1.25,.83)
+							..controls +(-45:.2) and +(130:.2) ..(-1,.58)
+							..controls +(35:.2) and +(130:.52) ..(.05,.52)
+							..controls +(-90:.1) and +(-110:.1) ..(.05,.52)--(.04,.44)
+							..controls +(-150:.5) and +(-40:.2) ..(-1,.53)
+							..controls +(-140:.1) and +(40:.1) ..(-1.3,.42)
+							..controls +(60:.2) and +(-55:.2) ..cycle
+							;
+						}
+						
+						\fill[amber] \C;
+						\draw\C;
+						%-----------------
+						\def\Cn{ 
+							(-1,.57)
+							..controls +(35:.1) and +(130:.4) ..(.01,.52)
+							..controls +(-140:.4) and +(-40:.2) ..cycle
+							;
+						}
+						%\draw[ecru!70!black]\Cn;
+						\fill[amber!70] \Cn;
+						\draw (-.3,.7)
+						..controls +(-120:.1) and +(120:.2) ..(-.3,.34);
+						
+						\draw[fill=white] (-.22,.55) circle (.08);
+						\draw[fill=black] (-.22,.55) circle (.048);
+						
+				}}
+				
+				\path
+				(0,0)pic[scale=1]{kttt} (-.5,-3.7)pic[xslant=.3,yslant=-.2,scale=2]{ca};
+				\node[rotate=13,right,white,scale=1.8,inner sep=0,align=left,
+				font=\fontfamily{phv}\selectfont] at (.1,-2.3) 
+				{TALIA};
+				\node[rotate=13,right,alizarin,scale=.8,inner sep=0,align=left,
+				font=\fontfamily{phv}\selectfont] at (.5,-3) 
+				{CÁ SỐT CÀ};
+			\end{tikzpicture} \qquad
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1.5]
+				\def\c{1.3};
+				\draw (-1.8,0) arc(180:360:1.8 cm and 0.5 cm)
+				($(1.8,0)+(90:\c)$) arc(0:360:1.8 cm and 0.5 cm)
+				(1.8,0)--++(90:\c)(-1.8,0)--++(90:\c);
+				\draw[dashed] (-1.8,0) arc(180:0:1.8 cm and 0.5 cm);
+				\draw[->] (1,\c)--(2,\c)node[right] {$\boxed?$};
+				\draw[->] (1.1,\c-.8)--(2,\c-.8)node[right] {$\boxed?$};
+				\draw[<->] (-1.8,\c-2)--(1.8,\c-2)node[pos=.5,below] {$\boxed?$};
+				\draw[<->] (-2,\c-1.4)--(-2,\c)node[pos=.5,left] {$\boxed?$};
+			\end{tikzpicture}
+		\end{center}
+		\loigiai{
+			Các ô $\boxed?$ từ trái qua và trên xuống lần lượt là
+			\begin{enumEX}{4}
+				\item[] Chiều cao.
+				\item[] Đường kính.
+				\item[] Mặt đáy.
+				\item[] Mặt bên.
+			\end{enumEX}
+		}
+	}
+\end{bt}
+
+
+\subsection{BÀI TẬP}
+%%=====Bài 1
+\begin{bt}%[MaT-SGK9-Moi]%[Dương Công Tạo - Nguyễn Trần Anh Tuán]
+	Tìm các số và đơn vị thích hợp trong các ô \fbox{$?$} để hoàn thành bảng $9.1$.
+	\begin{center}
+		\renewcommand{\arraystretch}{1.5} 
+		\begin{tabular}{|l*{3}{|c}|}
+			\hline
+			Chiều cao của hình trụ& $25$ mm& \fbox{$?$}& $3$ dm\\
+			\hline
+			Bán kính đáy của hình trụ& $8$ mm& $5$ cm& \fbox{$?$}\\
+			\hline
+			Diện tích xung quanh của hình trụ& \fbox{$?$}& $60\pi$ cm$^2$& \fbox{$?$}\\
+			\hline
+			Diện tích toàn phần của hình trụ& \fbox{$?$}& \fbox{$?$}& \fbox{$?$}\\
+			\hline
+			Thể tích của hình trụ& \fbox{$?$}& \fbox{$?$}& \fbox{$?$}\\
+			\hline
+		\end{tabular}
+	\end{center}
+	\loigiai{
+		Dựa vào các công thức
+		\begin{itemize}
+			\item 	Diện tích xung quanh của hình trụ là $S_{xq}=2\pi\cdot rh$.
+			\item 	Diện tích toàn phần của hình trụ là $S_{tp}=2\pi\cdot rh+2\pi\cdot r^2$.
+			\item 	Thể tích của hình trụ là $V=\pi\cdot r^2h$.
+		\end{itemize}
+		Ta có bảng kết quả sau
+		\begin{center}
+			\renewcommand{\arraystretch}{1.5} 
+			\begin{tabular}{|l*{3}{|c}|}
+				\hline
+				Chiều cao của hình trụ& $25$ mm& $\color{red}6$ cm& $3$ dm\\
+				\hline
+				Bán kính đáy của hình trụ& $8$ mm& $5$ cm&$\color{red}4$ dm\\
+				\hline
+				Diện tích xung quanh của hình trụ& $\color{red}400\pi$ mm$^2$& $60\pi$ cm$^2$& $\color{red}56\pi$  dm$^2$\\
+				\hline
+				Diện tích toàn phần của hình trụ& $\color{red}528\pi$ mm$^2$&$\color{red}110\pi$  cm$^2$& $\color{red}55\pi$  dm$^2$\\
+				\hline
+				Thể tích của hình trụ& $\color{red}1600\pi$ mm$^3$&$\color{red}150\pi$ cm$^3$& $48\pi$ dm$^3$\\
+				\hline
+			\end{tabular}
+		\end{center}
+	}
+\end{bt}
+
+%%=====Bài 2
+\begin{bt}%[MaT-SGK9-Moi]%[Dương Công Tạo - Nguyễn Trần Anh Tuán]
+	Từ một tấm bìa hình chữ nhật với độ dài hai cạnh là $20$ cm, $15$ cm có thể cuộn lại và dùng băng dính dán thành hình trụ A hoặc hình trụ B (không có nắp) như Hình $9.13$.
+	\begin{center}	
+		\begin{tikzpicture}[line cap=butt,line join=miter,>=stealth]
+			\def\a{3.5}	\def\b{2.75}
+			\path 	(0:0) coordinate (A)
+			++(0:\b) coordinate (B)
+			++(90:\a) coordinate (C)
+			($(C)-(B)+(A)$) coordinate (D)
+			($(D)!.5!(A)$)node[left]{$20$} coordinate (M)
+			($(B)!.5!(C)$) coordinate (N)
+			($(M)!1.05!(N)$) coordinate (Nt)
+			($(M)!1.75!(N)$) coordinate (N')
+			($(M)!.5!(C)$)node{X} coordinate (O)
+			($(M)!.5!(B)$)node{Y} coordinate (O');
+			\draw[dashed] 	(M)--(N);
+			\draw[->,ultra thick](Nt)--(N');
+			\draw	(A)--(B)--(C)--(D)--cycle;
+			\draw[draw=none] 	(A)--(B) node[pos=0.5,sloped,below]{$15$}; 
+		\end{tikzpicture}\hspace{1.2cm}
+		\begin{tikzpicture}
+			\def\h{3.5}
+			\def\a{1}
+			\def\b{.5}
+			\def\gA{30}
+			\def\gB{-80}	
+			\path 	(180:\a) arc (180:\gA:{\a} and {\b}) coordinate (A)
+			(180:\a) arc (180:\gB:{\a} and {\b}) coordinate (B)
+			(0:0) coordinate (O)
+			\foreach \x in {A,B,O}{($(\x)+(90:\h)$) coordinate (\x_1)};
+			\path ($(O)!.5!(O_1)$)node{A} coordinate (O')
+			($(A)!.5!(A_1)$)node[right=5pt]{$20$ hoặc} coordinate (I);
+			\draw[dashed] (180:\a) arc(180:0:{\a} and {\b});
+			\draw (180:\a) arc(180:360:{\a} and {\b});
+			\draw ($(180:\a)+(90:\h)$) arc (180:0:{\a} and {\b});
+			\draw ($(180:\a)+(90:\h)$) arc (180:360:{\a} and {\b});	
+			\draw (180:\a)--($(180:\a)+(90:\h)$) (0:\a)--($(0:\a)+(90:\h)$);
+		\end{tikzpicture}\hspace{1cm}
+		\begin{tikzpicture}
+			\def\h{2.5}
+			\def\a{1.5}
+			\def\b{.75}
+			\def\gA{30}
+			\def\gB{-80}	
+			\path 	(180:\a) arc (180:\gA:{\a} and {\b}) coordinate (A)
+			(180:\a) arc (180:\gB:{\a} and {\b}) coordinate (B)
+			(0:0) coordinate (O)
+			\foreach \x in {A,B,O}{($(\x)+(90:\h)$) coordinate (\x_1)};
+			\path ($(O)!.5!(O_1)$)node{B} coordinate (O')
+			($(A)!.5!(A_1)$)node[right=5pt]{$15$} coordinate (I);
+			\draw[dashed] (180:\a) arc(180:0:{\a} and {\b});
+			\draw (180:\a) arc(180:360:{\a} and {\b});
+			\draw ($(180:\a)+(90:\h)$) arc (180:0:{\a} and {\b});
+			\draw ($(180:\a)+(90:\h)$) arc (180:360:{\a} and {\b});	
+			\draw (180:\a)--($(180:\a)+(90:\h)$) (0:\a)--($(0:\a)+(90:\h)$);
+		\end{tikzpicture}
+	\end{center}
+	\begin{enumerate}
+		\item Hãy so sánh thể tích của hình trụ A và B. Giải thích câu trả lời của em.
+		\item Nếu cắt tấm bìa thành hai phần X, Y bằng nhau và tạo thành hai hình trụ (không có nắp) có cùng chiều cao $15$ cm thì tổng thể tích của hai hình trụ này có lớn hơn thể tích của hình trụ B không? Vì sao?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item 
+			\begin{itemize}
+				\item Hình trụ A có 
+				\begin{itemize}
+					\item Chiều cao $h=20$ cm.
+					\item Chu vi đáy $15$ cm suy ra bán kính đáy $r=\dfrac{15}{2\pi}$.\\
+					Khi đó, thể tích của hình trụ A là $V_{A}=\pi\cdot \left(\dfrac{15}{2\pi}\right)^2\cdot 20=\dfrac{1\,125}{\pi}\approx 358{,}1$ cm$^3$.
+				\end{itemize}
+				\item Hình trụ B có 
+				\begin{itemize}
+					\item Chiều cao $h=15$ cm.
+					\item Chu vi đáy $20$ cm suy ra bán kính đáy $r=\dfrac{10}{\pi}$.\\
+					Khi đó, thể tích của hình trụ B là $V_{B}=\pi\cdot \left(\dfrac{10}{\pi}\right)^2\cdot 15=\dfrac{1500}{\pi}\approx 477{,}5$ cm$^3$.
+				\end{itemize}
+			\end{itemize}
+			Vậy $V_{A}<V_{B}$.
+			\item Xét hình trụ X, ta có 
+			\begin{itemize}
+				\item Chiều cao $h=15$ cm.
+				\item Chu vi đáy $10$ cm suy ra bán kính đáy $r=\dfrac{5}{\pi}$.\\
+				Khi đó, thể tích của hình trụ X là $V_{X}=\pi\cdot \left(\dfrac{5}{\pi}\right)^2\cdot 15\approx 119{,}4$ cm$^3$.\\
+				Suy ra tổng thể tích hai hình trụ X và Y là $V=238{,}8$ cm$^3$.
+			\end{itemize}
+			Vậy $V<V_B$.
+		\end{enumerate}
+	}
+\end{bt}
+
+%%=====Bài 3
+\begin{bt}%[MaT-SGK9-Moi]%[Dương Công Tạo - Nguyễn Trần Anh Tuán]
+	\immini{Một cái thớt gỗ hình trụ có đường kính đáy $40$ cm, dày $5$ cm như Hình 9.14.
+		\begin{enumerate}
+			\item Tính thể tích khối gỗ dùng để làm thớt.
+			\item Khối lượng riêng của gỗ thớt là $D=500$ kg/m$^3$. Hỏi cái thớt nặng bao nhiêu gam (làm tròn kết quả đến hàng phần mười), biết khối lượng $m$ (kg) của một vật có thể tích $V$ (m$^3$) là $m=D\cdot V$?
+	\end{enumerate}}
+	{\begin{tikzpicture}[line join = round, line cap=round,>=stealth,font=\footnotesize,scale=1]
+			
+			\definecolor{redwood}{HTML}{D58B8F}
+			\tikzset{
+				pics/.cd,
+				disc/.style = {
+					code = {
+						\fill [white] ellipse [x radius = 2, y radius = 2/3];
+						\path [left color = redwood!80, right color = redwood!80,
+						middle color = redwood!50] 
+						(-2+.05,-1.1) arc (180:360:2-.05 and 2/3-.05*2/3) -- cycle;
+						\path [top color = redwood!50, bottom color = white] 
+						(0,.05*2/3) ellipse [x radius = 2-.05, y radius = 2/3-.05*2/3];
+						\path [left color = redwood!50, right color = redwood!50,
+						middle color = white] (-2,0) -- (-2,-1) arc (180:360:2 and 2/3)
+						-- (2,0) arc (360:180:2 and 2/3);
+						\foreach \r in {225,315}
+						\foreach \i [evaluate = {\s=30;}] in {0,2,...,30}
+						\fill [redwood, fill opacity = 3/50] 
+						(0,0) -- (\r+\s-\i:2 and 2/3) -- ++(0,-1) 
+						arc (\r+\s-\i:\r-\s+\i:2 and 2/3) -- ++(0,1) -- cycle;
+						\foreach \r in {45,135}
+						\foreach \i [evaluate = {\s=30;}] in {0,2,...,30}
+						\fill [redwood, fill opacity = 1/50] 
+						(0,0) -- (\r+\s-\i:2 and 2/3) 
+						arc (\r+\s-\i:\r-\s+\i:2 and 2/3)  -- cycle;
+					}
+				} 
+			}
+			\path (0,0)  pic[yscale=0.65] {disc};
+			\node at (0,-1.5)  {Hình $9.14$};
+	\end{tikzpicture}}
+	\loigiai{
+		\begin{enumerate}
+			\item Xét cái thớt gỗ hình trụ, ta có
+			\begin{itemize}
+				\item đường kính đáy $40$ cm nên bán kính $r=20$ cm.
+				\item  chiều cao $h=5$ cm.
+			\end{itemize}
+			Khi đó,  thể tích khối gỗ dùng để làm thớt là $V=\pi\cdot 20^2\cdot 5=2000\pi$ cm$^3=0{,}002$  m$^3$.
+			\item Khối lượng cái thớt là $m=500\cdot 0{,}002=1$ kg $=1000$ gam.
+		\end{enumerate}
+		
+	}
+\end{bt}
+
+%%=====Bài 4
+\begin{bt}%[MaT-SGK9-Moi]%[Dương Công Tạo - Nguyễn Trần Anh Tuán]
+	\immini{Hình 9.1 là một tủ chứa đồ. Biết cung $CDE$ là nửa đường tròn.
+		\begin{enumerate}
+			\item Tính thể tích của tủ đồ.
+			\item Người ta muốn sơn tất cả các mặt ngoài của tủ (kể cả đáy). Hỏi diện tích cần sơn là bao nhiêu mét vuông (làm tròn kết quả đến hàng phần mười)?
+	\end{enumerate}}
+	{\begin{tikzpicture}[line cap=round, line join=round,>=stealth, scale=0.4]
+			\path 
+			(0,0) coordinate (A)
+			(5,0) coordinate (D)
+			(140:5.6465)+(5,2.8) coordinate (x)
+			;
+			\coordinate (y) at ($(x)-(3,2.2)$);
+			\coordinate (B) at ($(A)-(3,2.2)$);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (A') at ($(A)+(0,5)$);
+			\coordinate (B') at ($(B)+(A')-(A)$);
+			\coordinate (C') at ($(C)+(A')-(A)$);
+			\coordinate (D') at ($(D)+(A')-(A)$);
+			\fill[green] (B)--(C)--(C') arc (0:180: 2.5 and 2)--(B')--cycle;
+			\fill[green] (C)--(D)--(D') arc (0:180: 2.5 and 2)--(A')--cycle;
+			\fill[green] ($(B')+(0,0)$)--($(A')+(0,-1)$)--($(x)+(0,0)$)--($(y)+(0,0)$)--cycle;
+			\draw 
+			(B) node[below]{$A$}
+			(C) node[below]{$B$}
+			(D) node[above right]{$G$}
+			(A') node[above]{$D$}
+			(B') node[above left]{$E$}
+			(C') node[below right]{$C$}
+			(D') node[above right]{$H$}
+			;
+			\draw (C') arc (0:180: 2.5 and 2);
+			%	\draw (D') arc (0:180: 2.5 and 2);
+			\draw (B)--(B') (C)--(C') (D)--(D') (B)--(C) (C)--(D) (B')--(C') (C')--(D') 
+			($(C')!1/2!(B')+(0,2)$)--($(C)!1/2!(B)$)
+			($(C)!1/2!(B)+(0.2,3)$) circle(4pt)
+			($(C)!1/2!(B)+(-0.2,3)$) circle(4pt)
+			;
+			\path (B)--(B')node[pos=0.5,left]{$90$ cm}
+			(B)--(C)node[pos=0.5,below]{$60$ cm}
+			(D)--(C)node[pos=0.5,right]{$40$ cm};
+			\node at (0,-4.5){Hình $9.1$};
+	\end{tikzpicture}}
+	\loigiai{
+		\begin{enumerate}
+			\item Tủ chứa đồ gồm
+			\begin{itemize}
+				\item Phần thân là hình hộp chữ nhật có các kích thướt $6\,\mathrm{dm}\times 4\,\mathrm{dm}\times 9\,\mathrm{dm}$ nên có thể tích \[V_1=6\cdot 4\cdot 9=216\;\mathrm{dm}^3.\]
+				\item  Nửa hình trụ với bán kính đáy $r=3$ dm, chiều cao $h=4$ dm nên có thể tích \[V_2=\dfrac{1}{2}\pi\cdot 3^2\cdot 4=18\pi\mathrm{dm}^3.\]
+			\end{itemize}
+			Vậy thể tích của tủ đồ là $V=V_1+V_2=\left(216+18\pi\right)\approx 272{,}5\;\mathrm{dm}^3$.
+			\item Người ta muốn sơn tất cả các mặt ngoài của tủ (kể cả đáy) thì phải sơn mặt xung quanh của tủ chứa đồ. Khi đó
+			\begin{itemize}
+				\item Diện tích xung của phần thân (hình hộp chữ nhật) là \[S_{xq}=2\cdot(6+4)\cdot 9=180\,\mathrm{dm}^2=1{,}8\,\mathrm{m}^2.\]
+				\item  Diện tích xung phần nốc (nửa hình trụ) \[S'_{xq}=\pi\cdot3\cdot 4=12\pi\,\mathrm{dm}^2\approx0{,}4\,\mathrm{m}^2.\]
+			\end{itemize}
+			Vậy diện tích cần sơn là $1{,}8+0{,}4\approx 2{,}2\,\mathrm{m}^2$.
+		\end{enumerate}
+		
+	}
+\end{bt}
+

@@ -1,0 +1,262 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÀM SỐ LƯỢNG GIÁC}
+	{\chuyende}
+	{1.1.8.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Định nghĩa hàm số lượng giác}
+\begin{kttt}
+	\begin{itemize}
+		\item Quy tắc đặt tương ứng mỗi số thực $x$ với số thực sin $x$ được gọi là hàm số sin, kí hiệu là $y=\sin x$.
+		Tập xác định của hàm số sin là $\mathbb{R}$.
+		\item Quy tắc đặt tương ứng mỗi số thực $x$ với số thực $\cos x$ được gọi là hàm số côsin, kí hiệu là $y=\cos x$.
+		Tập xác định của hàm số côsin là $\mathbb{R}$.
+		\item Hàm số cho bằng công thức $y=\dfrac{\sin x}{\cos x}$ được gọi là hàm số tang, kí hiệu là $y=\tan x$.
+		Tập xác định của hàm số tang là $\mathbb{R} \backslash\left\{\dfrac{\pi}{2}+k \pi \Big| k \in \mathbb{Z} \right\}$.
+		\item  Hàm số cho bằng công thức $y=\dfrac{\cos x}{\sin x}$ được gọi là hàm số côtang, kí hiệu là $y=\cot x$.
+		Tập xác định của hàm số côtang là $\mathbb{R} \backslash \left \{k \pi \Big| k \in \mathbb{Z} \right \}$.
+	\end{itemize}
+\end{kttt}
+
+
+
+\subsubsection{Hàm số chẵn, hàm số lẻ, hàm số tuần hoàn}
+\begin{kttt}[Hàm số chẵn, hàm số lẻ]
+	\begin{itemize}
+		\item Cho hàm số $y=f(x)$ có tập xác định là $\mathscr{D}$.
+		\begin{itemize}
+			\item Hàm số $f(x)$ được gọi là \textbf{hàm số chẵn} nếu $\forall x \in \mathscr{D}$ thì $-x \in \mathscr{D}$ và $f(-x)=f(x)$. Đồ thị của một hàm số chẵn nhận trục tung là trục đối xứng.
+			\item Hàm số $f(x)$ được gọi là \textbf{hàm số lẻ} nếu $\forall x \in \mathscr{D}$ thì $-x \in \mathscr{D}$ và $f(-x)=-f(x)$. Đồ thị của một hàm số lẻ nhận gốc toạ độ là tâm đối xứng.
+		\end{itemize}
+	\end{itemize}
+\end{kttt}
+
+\begin{nx}
+	\begin{itemize}
+		\item Để vẽ đồ thị của một hàm số chẵn (tương ứng, lẻ), ta chỉ cần vẽ phần đồ thị của hàm số với những $x$ dương, sau đó lấy đối xứng phần đồ thị đã vẽ qua trục tung (tương ứng, qua gốc tọa độ), ta sẽ được đồ thị của hàm số đã cho.
+	\end{itemize}
+\end{nx}
+
+\begin{kttt}[Hàm số tuần hoàn]
+	\begin{itemize}
+		\item Hàm số $y=f(x)$ có tập xác định $\mathscr{D}$ được gọi là \emph{hàm số tuần hoàn} nếu tồn tại số $T \neq 0$ sao cho với mọi $x \in \mathscr{D}$ ta có
+		\begin{itemize}
+			\item $x+T \in \mathscr{D}$ và $x-T \in \mathscr{D}$;
+			\item $f(x+T)=f(x)$.
+		\end{itemize}
+		\item Số $T$ dương nhỏ nhất thỏa mãn các điều kiện trên (nếu có) được gọi là \emph{chu kì} của hàm số tuần hoàn đó.
+	\end{itemize}
+
+\end{kttt}
+
+\begin{nx}
+	\begin{itemize}
+		\item  Các hàm số $y=\sin x$ và $y=\cos x$ tuần hoàn với chu kì $2 \pi$. Các hàm số $y=\tan x$ và $y=\cot x$ tuần hoàn với chu kì $\pi$.
+		\item Để vẽ đồ thị của một hàm số tuần hoàn với chu kì $T$, ta chỉ cần vẽ đồ thị của hàm số này trên đoạn $[a; a+T]$, sau đó dịch chuyển song song với trục hoành phần đồ thị đã vẽ sang phải và sang trái các đoạn có độ dài lần lượt là $T$, $2 T$, $3 T$, $\ldots$ ta được toàn bộ đồ thị của hàm số.
+	\end{itemize}
+\end{nx}
+\begin{luuy}
+	\begin{itemize}
+		\item Tổng quát, người ta chứng minh được các hàm số $y=A \sin \omega x$ và $y=A \cos \omega x$ $(\omega>0)$ là những hàm số tuần hoàn với chu kì $T=\dfrac{2 \pi}{\omega}$.
+		\item Chu kỳ của hàm $y = \sin(ax) + \cos(bx)$ là bội chung nhỏ nhất của $\dfrac{2\pi}{|a|}$ và $\dfrac{2\pi}{|b|}$.
+	\end{itemize}
+\end{luuy}
+
+\subsubsection{Đồ thị và tính chất của hàm số $y=\sin x$}
+\begin{kttt}
+	Hàm số $y=\sin x$:
+	\begin{itemize}
+		\item   Có tập xác định là $\mathbb{R}$ và tập giá trị là $[-1 ; 1]$;
+		\item Là hàm số lẻ và tuần hoàn với chu kì $2 \pi$;
+		\item Đồng biến trên mỗi khoảng $\left(-\dfrac{\pi}{2}+k 2 \pi ; \dfrac{\pi}{2}+k 2 \pi\right)$ và nghịch biến trên mỗi khoảng \\
+		$\left(\dfrac{\pi}{2}+k 2 \pi ; \dfrac{3 \pi}{2}+k 2 \pi\right)$, $k \in \mathbb{Z}$;
+		\item Có đồ thị đối xứng qua gốc toạ độ và gọi là một \emph{đường hình sin}.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[thick,>=stealth,x=1cm,y=1cm,scale=1] 
+			\draw[->] (-5,0) -- (5,0) node[below] {\small $x$};
+			\draw[->] (0,-2.4) -- (0,2.4) node[right] {\small $y$};
+			\draw[thick,samples=100,domain=-5:5,mauchuong] plot(\x,{2*sin((\x)*180/pi)});
+			\draw (-3.17,0) node[below left] {$-\pi$};
+			\draw (pi,0) node[below left] {$\pi$};
+			\draw[dashed] (-1.57,-2)--(-1.57,0) node[above] {$-\dfrac{\pi}{2}$};
+			\draw[dashed] (1.57,2)--(1.57,0) node[below] {$\dfrac{\pi}{2}$};
+			\draw[dashed] (-5,2)--(5,2);
+			\draw[dashed] (-5,-2)--(5,-2);
+		\end{tikzpicture}
+	\end{center}
+\end{kttt}
+
+\subsubsection{Đồ thị và tính chất của hàm số $y=\cos x$}
+\begin{kttt}
+	Hàm số $y=\cos x$:
+	\begin{itemize}
+		\item    Có tập xác định là $\mathbb{R}$ và tập giá trị là $[-1 ; 1]$;
+		\item    Là hàm số chẵn và tuần hoàn với chu kì $2 \pi$;
+		\item    Đồng biến trên mỗi khoảng $(-\pi+k 2 \pi ; k 2 \pi)$ và nghịch biến trên mỗi khoảng $(k 2 \pi ; \pi+k 2 \pi), k \in \mathbb{Z}$;
+		\item    Có đồ thị là một đường hình sin đối xứng qua trục tung.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[thick,>=stealth,x=1cm,y=1cm,scale=0.9] 
+			\draw[->] (-5,0) -- (5,0) node[below] {\small $x$};
+			\draw[->] (0,-2.4) -- (0,2.4) node[right] {\small $y$};
+			\draw[thick,samples=100,domain=-5:5,mauchuong] plot(\x,{2*cos((\x)*180/pi)});
+			\draw[dashed] (-pi,-2)--(-pi,0) node[above] {$-\pi$};
+			\draw[dashed] (pi,-2)--(pi,0) node[above] {$\pi$};
+			\draw (-1.57,0) node[below right] {$-\dfrac{\pi}{2}$};
+			\draw (1.57,-0.2) node[below] {$\dfrac{\pi}{2}$};
+			\draw[dashed] (-5,2)--(5,2);
+			\draw[dashed] (-5,-2)--(5,-2);
+		\end{tikzpicture}
+	\end{center}
+\end{kttt}
+
+\subsubsection{Đồ thị và tính chất của hàm số $y=\tan x$}
+\begin{kttt}
+	Hàm số $y=\tan x$:
+	\begin{itemize}
+		\item    Có tập xác định là $\mathbb{R} \backslash\left\{\dfrac{\pi}{2}+k \pi \Big| k \in \mathbb{Z} \right\}$ và tập giá trị là $\mathbb{R}$;
+		\item    Là hàm số lẻ và tuần hoàn với chu kì $\pi$;
+		\item    Đồng biến trên mỗi khoảng $\left(-\dfrac{\pi}{2}+k \pi ; \dfrac{\pi}{2}+k \pi\right)$, $k \in \mathbb{Z}$;
+		\item    Có đồ thị đối xứng qua gốc toạ độ.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\draw[->] (-5,0) -- (5.25,0) node[below] {$x$};
+			\draw[->] (0,-4) -- (0,3) node[right] {$y$};
+			\draw (0,0) node[below right] {$O$};
+			\clip (-5,-3) rectangle (5,3);
+			\draw[thick,samples=100,domain=-1.325:1.36,mauchuong] plot(\x,{tan((\x)*180/pi)});
+			\draw (-3.17,0) node[above left] {$-\pi$};
+			\draw (pi,0) node[below] {$\pi$};
+			\draw (-1.57,0) node[above left] {$-\dfrac{\pi}{2}$};
+			\draw (1.57,-0.2) node[below right] {$\dfrac{\pi}{2}$};
+			\draw[dashed] (1.57,-4)--(1.57,5);
+			\draw[dashed] (-1.57,-4)--(-1.57,5);
+			\draw[dashed] (-4.71,-4)--(-4.71,5);
+			\draw[dashed] (4.71,-4)--(4.71,5);
+			\draw[thick,samples=100,domain=1.82:4.5,mauchuong] plot(\x,{tan((\x)*180/pi)});
+			\draw[thick,samples=100,domain=-4.46:-1.79,mauchuong] plot(\x,{tan((\x)*180/pi)});
+			
+		\end{tikzpicture}
+	\end{center}
+\end{kttt}
+
+\subsubsection{Đồ thị và tính chất của hàm số $y=\cot x$}
+\begin{kttt}
+	Hàm số $y=\cot x$:
+	\begin{itemize}
+		\item    Có tập xác định là $\mathbb{R} \backslash\{k \pi \mid k \in \mathbb{Z} \}$ và tập giá trị là $\mathbb{R}$; 
+		\item    Là hàm số lẻ và tuần hoàn với chu kì $\pi$;
+		\item    Nghịch biến trên mỗi khoảng $(k \pi ; \pi+k \pi), k \in \mathbb{Z}$;
+		\item    Có đồ thị đối xứng qua gốc toạ độ.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\draw[->] (-6.5,0) -- (6.5,0) node[below] {$x$};
+			\draw[->] (0,-4) -- (0,3) node[left] {$y$};
+			\draw (0,0) node[below right] {$O$};
+			\clip (-6.5,-3) rectangle (6.5,3);
+			\draw[thick,samples=100,domain=0.21:2.9,mauchuong] plot(\x,{cot((\x)*180/pi)});
+			
+			\draw[thick,samples=100,domain=0.21:2.9,mauchuong] plot(\x-pi,{cot((\x)*180/pi)});
+			
+			\draw[thick,samples=100,domain=0.21:2.9,mauchuong] plot(\x+pi,{cot((\x)*180/pi)});
+			
+			\draw[thick,samples=100,domain=0.21:2.9,mauchuong] plot(\x-2*pi,{cot((\x)*180/pi)});
+			
+			\draw (-3.17,0) node[above left] {$-\pi$};
+			\draw (pi,0) node[below left] {$\pi$};
+			\draw (-1.57,0) node[above] {$-\dfrac{\pi}{2}$};
+			\draw (1.57,-0.2) node[below] {$\dfrac{\pi}{2}$};
+			\draw (-4.71,-0.2) node[below] {$-\dfrac{3\pi}{2}$};
+			\draw (4.71,0.2) node[above] {$\dfrac{3\pi}{2}$};
+			\draw[dashed] (pi,-4)--(pi,5);
+			\draw[dashed] (-pi,-4)--(-3.1,5);
+			\draw[dashed] (6.28,-4)--(6.28,5);
+			\draw[dashed] (-6.28,-4)--(-6.28,5);			
+		\end{tikzpicture}
+	\end{center}
+\end{kttt}
+\subsubsection{Một số phép biến đổi đồ thị}
+\begin{itemize}
+	\item Từ đồ thị hàm số $y=f(x)$, suy ra đồ thị hàm số $y=f(x)+a$ bằng cách tịnh tiến đồ thị $y=f(x)$ lên trên trục hoành $a$ đơn vị nếu $a>0$ và tịnh tiến xuống phía dưới trục hoành $a$ đơn vị nếu $a<0$.
+	\item Từ đồ thị hàm số $y=f(x)$, suy ra đồ thị hàm số $y=f(x+a)$ bằng cách tịnh tiến đồ thị $y=f(x)$ sang phải trục hoành $a$ đơn vị nếu $a>0$ và tịnh tiến sang trái trục hoành $a$ đơn vị nếu $a<0$.
+	\item Từ đồ thị $y=f(x)$, suy ra đồ thị $y=-f(x)$ bằng cách lấy đối xứng đồ thị $y=f(x)$ qua trục hoành.
+	\item Đồ thị $y=|f(x)|=\heva{&f(x),\text{ nếu } f(x)\ge 0\\&-f(x),\text{ nếu } f(x)<0}$ 
+	\begin{listEX}[1]
+		\item Giữ nguyên phần đồ thị $y=f(x)$ phía trên trục hoành.
+		\item Lấy đối xứng $y=f(x)$ phía dưới trục hoành qua trục hoành.
+	\end{listEX}
+	\item Đồ thị hàm số $y=f(|x|)$
+	\begin{listEX}[1]
+		\item Giữ nguyên phần đồ thị của $(C)$ nằm bên phải trục tung. 
+		\item Lấy đối xứng qua trục tung phần đồ thị $(C)$ nằm bên phải trục tung.
+	\end{listEX}
+	\item Đồ thị hàm $y=|f (|x|)|$.
+	\begin{listEX}[1]
+		\item Vẽ đồ thị hàm $y_1=f (|x|)$ có đồ thị $(C_1)$
+		\begin{itemize}
+			\item Giữ nguyên phần đồ thị của $(C)$ nằm bên phải trục tung 
+			\item Lấy đối xứng qua trục tung phần đồ thị $(C)$ nằm bên phải trục tung 
+		\end{itemize}
+		\item Vẽ đồ thị hàm $y_2=|y_1|$ có đồ thị $(C_2)$
+		\begin{itemize}
+			\item Giữ nguyên phần đồ thị của $(C_1)$ nằm trên trục hoành.
+			\item Lấy đối xứng qua trục hoành phần đồ thị $(C_1)$ nằm dưới trục hoành.
+		\end{itemize}
+	\end{listEX}
+	\item Đồ thị hàm $y=|u (x)|\cdot v (x)$.
+	\begin{listEX}[1]
+		\item Giữ nguyên phần đồ thị của $(C)$ nằm trên miền $u(x)>=0$.
+		\item Lấy đối xứng qua trục hoành phần đồ thị $(C)$ nằm trên miền $u (x)<0$.
+	\end{listEX}
+\end{itemize}
+
+\subsubsection{Sơ đồ mối liên hệ giữa các hàm số}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%		\draw[gray,xstep = 1, ystep = 1] (0,0) grid (5,5);
+		
+		
+		\node[rectangle, line width = .2 mm,draw, rounded corners = 2pt, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (0) at (0,0) {$y=f(x)$};
+		
+		\node[rectangle, line width = .2 mm,draw, rounded corners = 2pt, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (1) at (6,4) {$y=f(x-a)$};
+		
+		\node[rectangle, line width = .2 mm,draw, rounded corners = 2pt, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (2) at (6,0) {$y=f(x-a)+b$};
+		
+		\node[rectangle, line width = .2 mm,draw, rounded corners = 2pt, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (3) at (6,-4) {$y=f(x)+b$};
+		
+		\node[rectangle, line width = .2 mm,draw, rounded corners = 2pt, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (4) at (-6,4) {$y=-f(x)$};
+		
+		\node[rectangle, line width = .2 mm,draw, rounded corners = 2pt, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (5) at (-6,0) {$y=-f(-x)$};
+		
+		\node[rectangle, line width = .2 mm,draw, rounded corners = 2pt, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (6) at (-6,-4) {$y=f(-x)$};
+		
+		
+		
+		
+		\draw[-stealth] (0.north east)--(1.180) node[midway,sloped,yshift=3mm] {Tịnh tiến theo véctơ $(a;0)$};
+		\draw[-stealth] (0.0)--(2.180) node[midway,sloped,yshift=3mm] {Tịnh tiến theo véctơ} node[midway,sloped,yshift=-3mm] {$\overrightarrow{v}=(a;b)$};
+		\draw[-stealth] (1.-90)--(2.90) node[midway, right, text width= 1.5 cm] {Tịnh tiến theo $Oy$ véctơ $(0;b)$};
+		\draw[-stealth] (3.90)--(2.-90) node[midway, right, text width= 1.5 cm] {Tịnh tiến theo véctơ $(a;0)$};
+		\draw[-stealth] (0.south east)--(3.180) node[midway,sloped,yshift=-3mm] {Tịnh tiến theo véctơ $(0;b)$};
+		
+		\draw[-stealth] (0.north west)--(4.0) node[midway,sloped,yshift=-3mm] {Đối xứng qua $Ox$};
+		\draw[-stealth] (0.180)--(5.0) node[midway,sloped,yshift=-3mm] {Đối xứng qua gốc $O$};
+		\draw[-stealth] (0.south west)--(6.0) node[midway,sloped,yshift=3mm] {Đối xứng qua $Oy$};
+		
+		\draw[-stealth] (6.90)--(5.-90) node[midway, left, text width= 1.5 cm] {Đối xứng qua $Ox$};
+		\draw[-stealth] (4.-90)--(5.90) node[midway, left, text width= 1.5 cm] {Đối xứng qua $Oy$};
+		
+		
+	\end{tikzpicture}
+\end{center}
+
+\end{tomtat}

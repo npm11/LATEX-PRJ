@@ -1,0 +1,1534 @@
+\chapter{Một số ứng dụng của phép tính đạo hàm}
+Trong cuộc sống thường nhật, chúng ta có cần nhiều kiến thức toán học như những gì chúng ta đã được học trong trường phổ thông, cao đẳng, đại học hay không?
+
+Trong chương này chúng tôi sẽ sử dụng phép tính đạo hàm để giải quyết một số bài toán trong các tình huống thực tiễn, trong vật lý, trong sinh học và trong kinh tế học.
+
+Những bài toán đó sẽ phần nào trả lời được câu hỏi nêu trên.
+\section{Ứng dụng của phép tính đạo hàm trong một số tình huống thực tiễn}
+Trong phần đầu của chương 2 này, chúng tôi sẽ trình bày một số bài toán thực tiễn liên quan đến việc thiết kế các vườn rau, ao cá; việc tiết kiệm vật liệu khi thiết kế hình dạng của các vật dụng trong thực tiễn, nhất là các vật có dạng hình trụ. Tiếp đến là cacsbaif toán liên quan đến việc xẻ gỗ sao cho hiệu quả; việc in hình trên các tấm áp-phích; việc thiết kế các con mương trong thủy lợi và thiết kế các máng nước mưa; việc xây cầu sao cho hiệu quả kinh tế nhất. Một số bài toán trong chương này cũng đề cập đến việc tiết kiệm sức lực cũng như thời gian trong quá trình di chuyển; việc chọn đúng vị trí đứng để xem hình ảnh trên các bức tường hoặc quan sát các chuyển động sao cho đạt được kết quả tối ưu nhất.
+\begin{bt}
+\immini{Có một góc ao gồm bờ ngang, bờ dọc và một chiếc cọc được cắm sẵn tại vị trí $A$ cách bờ ngang  là $5$ m và cách bờ dọc là $12$ m (như hình vẽ). Người ta muốn giăng lưới theo một đường thẳng từ một vị trí trên bờ ngang đến một vị trí trên bờ dọc và phải đi qua chiếc cọc tại $A$ để nuôi cá. Hỏi diện tích nhỏ nhất có thể giăng được là bao nhiêu?}{
+\begin{tikzpicture}[scale=.6]
+\path
+(0,0) coordinate (I)
+(6,2.5) coordinate (A)
+(0,6) coordinate (C)
+(0,2.5) coordinate (J)
+(6,0) coordinate (K)
+(intersection of I--K and A--C) coordinate (B)
+; 
+\draw 
+(B)--(C) 
+(I)--(C) node[pos=.5,sloped,above]{Bờ dọc}--++(90:1) 
+(I)--(K)node[pos=.5,sloped,above]{Khu nuôi cá}
+--(B)node[pos=-.5,sloped,below]{Bờ ngang}--++(0:1)
+;
+\fill (A) circle (.05) node[above right]{$A$};
+\end{tikzpicture}
+}
+\loigiai{
+\immini{Giả sử các số liệu của bài toán được cụ thể hóa như trên hình vẽ. Do hai tam giác $AJC$ và $BKA$ đồng dạng nên $\frac{CJ}{AK}=\frac{AJ}{BK}$.
+
+$\Leftrightarrow \frac{x}{5}=\frac{12}{BK}\Leftrightarrow BK=\frac{60}{x}$.
+
+Như vậy diện tích khu nuôi cá là:}{
+\begin{tikzpicture}[scale=.6]
+\path
+(0,0) coordinate (I)
+(6,2.5) coordinate (A)
+(0,6) coordinate (C)
+(0,2.5) coordinate (J)
+(6,0) coordinate (K)
+(intersection of I--K and A--C) coordinate (B)
+; 
+\draw 
+(B)--(C) 
+(I)--(J)--(C)node[pos=.5,left]{$x$}--++(90:1) 
+(I)--(K)--(B)--++(0:1)
+(K)--(A) node[pos=.5,left]{$5$}
+--(J) node[pos=.5,above]{$12$}
+;
+\fill (A) circle (.05);
+\foreach \x/\g in {A/60,B/-90,K/-90,I/-135,J/180,C/180}\path (\x)++(\g:.5) node{$\x$};
+\end{tikzpicture}
+}
+
+$S(x)=\frac{1}{2}\left(x+5\right)\left(\frac{60}{x}+12\right)=\frac{1}{2}\left( 60+12x+\frac{300}{x}+60\right)=\left(6x+\frac{150}{x}\right)+60$.
+
+Ta có $S'(x)=6-\frac{150}{x^{2}}\Rightarrow S'(x)=0\Leftrightarrow 6-\frac{150}{x^{2}}=0\Leftrightarrow x^{2}=25\Leftrightarrow x=5$.
+
+Đạo hàm đổi dấu từ âm sang dương tại $x=5$ nên $S(x)$ đạt giá trị nhỏ nhất tại $x=5$ và $S(5)=120$.
+
+Vậy diện tích nhỏ nhất có thể giăng lưới được là $S=120$(m$^{2}$).
+}
+\begin{nx}
+	Trong trường hợp này, $J$ chính là trung điểm của đoạn thẳng $CI$ và $A$ cũng chính là trung điểm của đoạn thẳng $CB$
+\end{nx}
+\end{bt} 
+
+\begin{bt}
+\immini{
+Một bác nông dân dự định dùng $180$ m lưới sắt để rào một khu đất hình chữ nhật có chiều dài song song với một bức tường đã có sẵn. Bác chỉ cần rào  $3$ mặt vì mặt thứ $4$ sẽ được tận dụng vào bức tường (như hình vẽ). hỏi diện tích lớn nhất bác có thể rào được là bao nhiêu?
+}{
+\begin{tikzpicture}
+\draw 
+(-3,0) rectangle (3,-.5)
+(-1.5,0)--(-1.5,3)--(1.5,3)--(1.5,0)
+;
+\path
+(0,1) node{Khu đất}
+(0,-.5) node[fill=white]{Bức tường}
+;
+\end{tikzpicture}
+}
+
+\loigiai{
+Gọi $x$ (m) là độ dài của cạnh song song với bức tường. Như vậy độ dài của mỗi cạnh trong hai cạnh còn lại là $\frac{180-x}{2}$ (m). Khi đó diện tích của khu đất sẽ là $S(x)=x\cdot \frac{180-x}{2}=\frac{180x-x^{2}}{2}$.
+
+Ta có $S'(x)=\frac{180-2x}{2}\Rightarrow S'(x)=0\Leftrightarrow x=90$.
+
+Đạo hàm đổi dấu từ dương sang âm tại $x=90$ nên $S(x)$ đạt giá trị lớn nhất tại $x=90$ và $S(90)=4050$. Vậy diện tích lớn nhất có thể rào được là $4050$ (m$^{2}$).
+}
+\nhanxet{Vì $x=90$ nên hai cạnh còn lại, mỗi cạnh dài $\frac{180-90}{5}=45$ (m). Do đó khu đất là một hình chữ nhật có chiều dài gấp đôi chiều rộng.}
+\end{bt}
+
+\begin{bt}
+Cần phải thiết kế các thùng dạng hình trụ có nắp đậy để đựng các sản phẩm có dung tích $V$(cm$^{3}$). Hãy xác định các kích thước của thùng để tiết kiệm được vật liệu nhất.
+\loigiai{
+\immini{
+Gọi đường kính của thùng là $2x$ (cm) ($x>0$) và chiều cao là $h$ (như hình vẽ). Khi đó ta có diện tích của đáy thùng và nắp thùng là $S_{1}=2\pi x^{2}$ và diện tích xung quanh của thùng là $S_{2}=2\pi xh=2\pi x\frac{V}{\pi x^{2}}=\frac{2V}{x}$.
+}{
+\begin{tikzpicture}
+\draw[dashed] (-1,0)--(1,0) arc (0:180: {1} and {.3});
+\draw 
+(0,2) ellipse ({1} and {.3})
+(-1,2)--(-1,0) arc (180:360:{1} and {.3})--(1,2)
+;
+\draw[stealth-stealth] (-1,-1)--(1,-1) node[pos=.5,above]{$x$};
+\draw[stealth-stealth] (1.5,0)--(1.5,2) node[pos=.5,right]{$h$};
+\end{tikzpicture}
+}
+
+Do đó, diện tích toàn phần của thùng là $S(x)=S_{1}+S_{2}=2\pi x^{2}+\frac{2V}{x}$.
+
+Ta có $S'(x)=4\pi x-\frac{2V}{x^{2}}\Rightarrow S'(x)=0\Leftrightarrow 4\pi x-\frac{2V}{x^{2}}=0\Leftrightarrow x^{3}=\frac{V}{2\pi}\Leftrightarrow x=\sqrt[3]{\frac{V}{2\pi}}$.
+
+Do đạo hàm đổi dấu từ âm sang dương tại $x=\sqrt[3]{\frac{V}{2\pi}}$ nên $S(x)$ đạt giá trị nhỏ nhất tại $x=\sqrt[3]{\frac{V}{2\pi}}$ và
+
+$S\left(\sqrt[3]{\frac{V}{2\pi}}\right)=2\pi\left(\sqrt[3]{\frac{V}{2\pi}}\right)^{3}+\frac{2V}{\sqrt[3]{\frac{V}{2\pi}}}=\sqrt[3]{2\pi V^{3}}+\sqrt[3]{16\pi V^{2}}=3\sqrt[3]{2\pi V^{2}}$. Khi đó, 
+
+$h=\frac{V}{\pi x^{2}}=V:\pi\sqrt[3]{\frac{V^{2}}{4}}=\sqrt[3]{\frac{4V}{\pi}}$. Vậy để tiết kiệm được vật liệu nhất thì kích thước của thùng là $x=\sqrt[3]{\frac{V}{2\pi}}$ và $h=\sqrt[3]{\frac{4V}{\pi}}=2x$.
+}
+\nhanxet{vì $h=2x$ nên trong trường hợp này, thùng là một hình trụ có chiều cao dài bằng đường kính của đáy.}
+\end{bt}
+
+\begin{bt}
+\immini{
+Từ một khúc gỗ tròn hình trụ có đường kính $d$, ta cần xẻ thành một chiếc xà có thiết diện ngang là hình vuông và $4$ miếng phụ có thiết diện là hình chữ nhật (như hình vẽ).
+
+hãy xác định kích thước của các miếng phụ để diện tích sử dụng theo thiết diện ngang là lớn nhất? 
+}{
+\begin{tikzpicture}
+\def\r{1.5}\def\ga{20}\def\gb{30}
+\path
+(0:0) coordinate (O)
+(45:\r) coordinate (x1)
+(135:\r) coordinate (x2)
+(225:\r) coordinate (x3)
+(315:\r) coordinate (x4)
+(180-\ga:\r) coordinate (A)
+(\ga:\r) coordinate (B)
+($(A)!2!(O)$) coordinate (C)
+($(B)!2!(O)$) coordinate (D)
+(90-\gb:\r) coordinate (M)
+(90+\gb:\r) coordinate (N)
+($(M)!2!(O)$) coordinate (P)
+($(N)!2!(O)$) coordinate (Q)
+
+;
+\draw (0:0) circle (\r);
+\draw[pattern=north east lines] (A)--(B)--(C)--(D)--cycle (M)--(N)--(P)--(Q)--cycle;
+\draw[fill=white] (x1) rectangle (x3);
+\draw[dashed] (A)--(B) (C)--(D) (B)--(D);
+\end{tikzpicture}
+}
+
+\loigiai{
+\immini{
+Gọi $x$, $y$ ($x,y>0$) lần lượt là chiều rộng và chiều dài của miếng phụ (như hình vẽ). Vì $d$ là đường kính của khúc gỗ nên thiết diện ngang của thanh xà là hình vuông có cạnh $\frac{d}{\sqrt{2}}$. Khi đó, giá trị lớn nhất của $x$ sẽ là $\frac{d-\frac{d}{\sqrt{2}}}{2}=\frac{(2-\sqrt{2})d}{4}$ 
+}{
+\begin{tikzpicture}
+\def\r{1.5}\def\ga{20}\def\gb{30}
+\path
+(0:0) coordinate (O)
+(45:\r) coordinate (x1)
+(135:\r) coordinate (x2)
+(225:\r) coordinate (x3)
+(315:\r) coordinate (x4)
+(180-\ga:\r) coordinate (A)
+(\ga:\r) coordinate (B)
+($(A)!2!(O)$) coordinate (C)
+($(B)!2!(O)$) coordinate (D)
+(90-\gb:\r) coordinate (M)
+(90+\gb:\r) coordinate (N)
+($(M)!2!(O)$) coordinate (P)
+($(N)!2!(O)$) coordinate (Q)
+(A)++(0:2mm) coordinate (ax)
+(A)++(-90:6mm) coordinate (ay)
+;
+\draw (0:0) circle (\r);
+\draw[pattern=north east lines] (A)--(B)--(C)--(D)--cycle (M)--(N)--(P)--(Q)--cycle;
+\draw[fill=white] (x1) rectangle (x3);
+\draw[dashed] (A)--(B) (C)--(D) (B)--(D) node[pos=.5, sloped, above]{$d$};
+\foreach \x/\g in {A/150,B/30,C/-30,D/210}\path (\x)+(\g:.4) node{$\x$};
+\draw[-stealth] ($(ax)+(135:1)$) node[above]{$x$}--(ax);
+\draw[-stealth] ($(ay)+(135:1)$) node[left]{$y$}--(ay);
+\end{tikzpicture}
+}
+
+và giá trị lớn nhất của $y$ là $\frac{d}{2}$ hay 
+
+$\begin{cases}0<x<\frac{(2-\sqrt{2})d}{4} \\ 0<y<\frac{d}{2}\end{cases}$
+
+Xét tam giác vuông $ABD$, ta có $\left(2x+\frac{d}{\sqrt{2}}\right)^{2}+y^{2}=d^{2}$
+
+$\Leftrightarrow y=\frac{1}{\sqrt{2}}\sqrt{d^{2}-8x^{2}-4\sqrt{2}xd}$.
+
+Vậy diện tích theo thiết diện ngang của miếng phụ là $S=S(x)=xy$
+
+$S(x)=\frac{x}{\sqrt{2}}\sqrt{d^{2}-8x^{2}-4\sqrt{2}xd}$ với $0<x<\frac{(2-\sqrt{2})d}{4}$.
+
+Ta có $S'(x)=\frac{1}{\sqrt{2}}\sqrt{d^{2}-8x^{2}-4\sqrt{2}xd}-\frac{x}{\sqrt{2}}\cdot\frac{2\sqrt{2}d+8x}{\sqrt{d^{2}-8x^{2}-4\sqrt{2}xd}}$
+
+$\Rightarrow S'(x)=0\Leftrightarrow \frac{1}{\sqrt{2}}\sqrt{d^{2}-8x^{2}-4\sqrt{2}xd}=\frac{x}{\sqrt{2}}\cdot\frac{2\sqrt{2}d+8x}{\sqrt{d^{2}-8x^{2}-4\sqrt{2}xd}}$
+
+$\Leftrightarrow d^{2}-8x^{2}-4\sqrt{2}xd=x(2\sqrt{2}d+8x)\Leftrightarrow d^{2}-8x^{2}-4\sqrt{2}xd=2\sqrt{2}dx+8x^{2}$
+
+$\Leftrightarrow 16x^{2}-6\sqrt{2}dx-d^{2}=0\Leftrightarrow\left[\begin{array}{l} x_{1}=\frac{\left(\sqrt{34}-3\sqrt{2}\right)d}{16} \\[10pt] x_{2}=\frac{\left(-\sqrt{34}-3\sqrt{2}\right)d}{16}\end{array}\right.$
+
+Do $0<x<\frac{(2-\sqrt{2})d}{4}$ nên $x_{1}=\frac{(34-3\sqrt{2})d}{16}$ thỏa mãn. Vì đạo hàm đổi dấu  từ dương sang âm tại $x_{1}=\frac{(34-3\sqrt{2})d}{16}$ nên $S(x)$ đạt giá trị lớn nhất tại $x_{1}=\frac{(34-3\sqrt{2})}{16}\simeq 0,10d$, khi đó $\simeq 0,42d$.
+
+Vậy để diện tích sử dụng theo thiết diện ngang của các miếng phụ là lớn nhất thì kích thước của nó nên là $0,10d\times 0,42d$.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Người ta dùng một đĩa tròn bằng nhôm để làm một cái phễu bằng cách cắt đi một hình quạt của đĩa này và gấp phần còn lại thành một hình nón (như hình vẽ). Cung tròn của hình quạt bị cắt đi phải bằng bao nhiêu độ để hình nón có thể tích lớn nhất?
+}{
+\begin{tikzpicture}
+\def\goc{10}
+\def\a{1}\def\b{.25}
+\path
+(180:\a) arc (180:180+\goc:{\a} and {\b}) coordinate (M)--([turn]0:1mm) coordinate (mt)
+(0:\a) arc (0:-\goc:{\a} and {\b}) coordinate (N)--([turn]0:1mm) coordinate (nt)
+(intersection of M--mt and N--nt) coordinate (S)
+(-3,-.5) coordinate (O)
+;
+\draw (0:0) ellipse ({\a} and {\b}) (M)--(S)--(N);
+\draw (O) circle (1.25);
+\draw[pattern=north east lines] (O)--++(0:1.25) arc (0:60:{1.25})--cycle;
+\end{tikzpicture}
+}
+
+\loigiai{
+\immini{
+Gọi $x$ là chiều dài cung tròn của phần đĩa được gấp thành hình nón. Khi đó, bán kính $R$ của đĩa sẽ là đường sinh của hình nón và chu vi đáy của hình nón được xác định bởi đẳng thức $x=2\pi r\Rightarrow r=\frac{x}{2\pi}$.
+}{
+\begin{tikzpicture}
+\def\goc{15}
+\def\a{1.5}\def\b{.5}
+\path
+(180:\a) arc (180:180+\goc:{\a} and {\b}) coordinate (M)--([turn]0:1mm) coordinate (mt)
+(0:\a) arc (0:-\goc:{\a} and {\b}) coordinate (N)--([turn]0:1mm) coordinate (nt)
+(intersection of M--mt and N--nt) coordinate (S)
+(0:0) coordinate (O)
+;
+\draw[dashed] (S)--(O) node[pos=.5,left]{$h$}--(0:\a)node[pos=.5,above]{$r$};
+\draw (O) ellipse ({\a} and {\b}) (M)--(S)--(N) node[pos=.5,right]{$R$};
+\fill (O) circle (.05);
+\end{tikzpicture}
+}
+
+Gọi chiều cao của hình nón là $h$ thì $h=\sqrt{R^{2}-r^{2}}=\sqrt{R^{2}-\frac{x^{2}}{4\pi^{2}}}$. Như vậy, thể tích khối nón sẽ là:
+
+$V=\frac{1}{3}h\pi r^{2}=\frac{\pi}{3}\left(\frac{x}{2\pi}\right)^{2}\sqrt{R^{2}-\frac{x^{2}}{4\pi^{2}}}=\frac{1}{24\pi^{2}}\sqrt{4\pi^{2}R^{2}-x^{2}}$. Ta có:
+
+$V'=\frac{1}{24\pi^{2}}\left[2x\sqrt{4\pi^{2}R^{2}-x^{2}}+\frac{-x^{3}}{\sqrt{4\pi^{2}R^{2}-x^{2}}}\right]\Rightarrow V'=0\Leftrightarrow2\sqrt{4\pi^{2}R^{2}-x^{2}}=\frac{x^{2}}{\sqrt{4\pi^{2}R^{2}-x^{2}}}$
+
+$\Leftrightarrow 2(4\pi^{2}R^{2}-x^{2})=x^{2}\Leftrightarrow x=\frac{2\sqrt{6}}{3}\pi R$. 
+
+Đây là điểm cực đại vì khi đi qua giá trị này, đạo hàm đổi dấu từ dương sang âm. Do vậy, $V$ đạt giá trị lớn nhất khi và chỉ khi $x=\frac{2\sqrt{6}}{3}\pi R$. Từ đó suy ra số đo của góc ở tâm chắn cung có chiều dài $x$ là khoảng $294^{\circ}$ và do đó cung hình quạt bị cắt đi gần $66^{\circ}$.
+}
+\nhanxet{Trong trường hợp này, góc bị cắt đi gần bằng $20\%$ của cả cái đĩa.}
+\end{bt}
+
+\begin{bt}
+Lề trên và lề dưới của một tấm áp-phích là $6$ cm/lề và lề hai bên là $4$ cm/lề. Diện tích của nội dung in nằm trên tấm áp-phích là $384$ cm$^{2}$. Hãy tìm các kích thước của tấm áp-phích để nó có diện tích nhỏ nhất.
+\loigiai{
+\immini{
+Giả sử các số liệu của bài toán được cụ thể hóa như trên hình vẽ. Khi đó ta có $xy=384\Rightarrow y=\frac{384}{x}$.
+
+Vì diện tích của tấm áp-phích là $A(x)=(x+8)(y+12)$ nên:
+
+$A(x)=(x+8)\left(\frac{384}{x}+12\right)=384+12x+\frac{3072}{x}+96$.
+}{
+\begin{tikzpicture}[>=stealth]
+\draw 
+(-2,-2) rectangle (2,2)
+(-1.25,-1) rectangle (1.25,1)
+;
+\draw[stealth-stealth] (-2,0)--(-1.25,0) node[pos=.5,above]{$4$};
+\draw[stealth-stealth] (0,1)--(0,2) node[pos=.5,left]{$6$};
+\draw[|<->|] (3,-2)--(3,2) node[pos=.5,fill=white]{$y+12$};
+\path 
+(0,-.75) node{$x$}
+(1,0) node{$y$}
+(0,-1.75) node{$x+8$}
+;
+\end{tikzpicture}
+}
+ Từ đó suy ra  $A'(x)=12-\frac{3072}{x^{2}}\Rightarrow A'(x)=0\Leftrightarrow x^{2}=256\Leftrightarrow x=16$. Do đó đạo hàm $A'(x)$ đổi dấu từ âm sang dương tại $x=16$ nên $A(x)$ đạt giá trị nhỏ nhất tại $x=16$ và $A(16)=864$. Kích thước cảu tấm áp-phích lúc này là $x=24$ và $y=36$.
+}
+\end{bt}
+
+\begin{bt}
+Một hàng rào cao $8$ ft (fit) chạy song song với một tòa nhà cao tầng, cách tòa nhà $4$ ft. Tìm chiều dài của chiếc thang ngắn nhất để bắc được từ bờ tường tòa nhà, qua hàng rào và chạm vào mặt đất.
+\loigiai{
+Giả sử các số liệu của bài toán được cụ thể hóa như trên hình vẽ. 
+
+Khi đó ta có $L(\theta)=\frac{8}{\sin \theta}+\frac{4}{\cos\theta}$, $0<\theta<\frac{\pi}{2}$.
+
+Như vậy, $L'(\theta)=\frac{-8\cos\theta}{\sin^{2}\theta}+\frac{4\sin\theta}{\cos^{2}\theta}\Rightarrow L'(\theta)=0$ 
+\immini{
+$\Leftrightarrow\frac{-8\cos\theta}{\sin^{2}\theta}+\frac{4\sin\theta}{\cos^{2}\theta}=0\Leftrightarrow \tan^{3}\theta=2$
+
+$\Leftrightarrow\tan\theta=\sqrt[3]{2}\Leftrightarrow\theta=\arctan\sqrt[3]{2}$.
+
+Vì $L'(\theta)$ đổi dấu từ âm sang dương tại $\theta=\arctan \sqrt[3]{2}$ nên hàm số $L(\theta)$ đạt giá trị cực tiểu tại $\theta=\arctan\sqrt[3]{2}$ và 
+
+$L(\arctan\sqrt[3]{2})=8\frac{\sqrt{1+\sqrt[3]{3}}}{\sqrt[3]{2}}+4\sqrt{1+\sqrt[3]{4}}$
+
+$\simeq 16,65$ ft.
+}{
+\begin{tikzpicture}[>=stealth]
+\path
+(0,0) coordinate (O)
+(1,2) coordinate (A)
+(0,2.5) coordinate (B)
+(1,0) coordinate (t)
+(intersection of A--B and O--t) coordinate (C)
+;
+\draw (0,3)|-(6,0) (B)--(C)
+($(O)!(A)!(B)$)--(A) node[pos=.5,below]{$4$}
+(A)--($(O)!(A)!(t)$) node[pos=.5,left]{$8$}
+pic["$\theta$",angle radius=1.75cm]{angle =A--C--O}
+;
+\draw[|<->|] ($(B)+(60:.35)$)--($(C)+(60:.35)$) node[pos=.5,sloped,fill=white]{$l$};
+\end{tikzpicture}
+}
+Vậy chiều dài ngắn nhất có thể của chiếc thang để bắc được từ bờ tường tòa nhà, qua hàng rào và chạm mặt đất là khoảng $16,65$ ft.
+}
+\nhanxet{Trong trường hợp này, chiều dài của chiếc thang dài hơn hai lần chiều cao của bức tường  một chút.}
+\end{bt}
+
+\begin{bt}
+\immini{
+Một ống thép nằm dọc theo tiền sảnh rộng $3$ m cần được đưa vào để đặt dọc theo tiền sảnh $2$ m nhưng nó bị cản trở bởi một góc tường của ngôi nhà (như hình vẽ).
+
+Hỏi chiều dài dài nhất của ống thép là bao nhiêu để ống thép này có thể đưa vào được?
+}{
+\begin{tikzpicture}[>=stealth]
+\path
+(0:0) coordinate (O)
+(-90:2) coordinate (A)
+(0:5) coordinate (B)
+($(A)!.35!(B)$) coordinate (C)
+;
+\clip (-.5,-3) rectangle (6,0);
+\draw (O)--(A)--([turn]0:2) (O)--(B)--([turn]0:2)
+(B)--(A)
+(C)--++(-90:3) (C)--++(0:5)
+pic["$\theta$",angle radius=1.5cm]{angle=B--A--O}
+;
+\draw[<->] (-90:2.5)--++(0:1.75) node[pos=.5,fill=white]{$3$};
+\draw[<->] (0:5.5)--++(-90:1.25) node[pos=.5,fill=white]{$2$};
+\end{tikzpicture}
+}
+\loigiai{
+Nếu ống thép khi đưa vào có một đầu chạm vào một bức tường và ta xoay sở được để đầu kia không cần chạm tường thì bài toán trở nên tầm thường. Nếu như cả hai đầu đều phải chạm vào tường thì trong trường hợp này, bài toán của đề ra sẽ trở thành bài toán tìm giá trị nhỏ nhất của ống thép sao cho hai đầu mút của nó đều phải chạm vào tường và ống thép phải chạm vào góc tạo bởi hai bức tường bên trong ngôi nhà.
+\immini{
+Giả sử các số liệu của bài toán được cụ thể hóa như trên hình vẽ ($0\leq\theta\leq \frac{\pi}{2}$), thế thì ống thép có hai đầu chạm được vào hai bức tường của tiền sảnh thì khi $\theta\rightarrow 0$ hoặc $\theta\rightarrow \frac{\pi}{2}$ ta sẽ có $AB\rightarrow \infty$.
+
+Do vậy ta sẽ tìm góc $\theta$ để cho độ dài $AB$ là nhỏ nhất. Lúc đó ống thép $AB$ sẽ được đưa từ sảnh $3$ m vào sảnh $2$ m mà không bị một cản trở nào.
+}{
+\begin{tikzpicture}
+\path
+(0:0) coordinate (O)
+(3,-2) coordinate (C)
+(0,-4.25) coordinate (A)
+(3,0) coordinate (t)
+(intersection of A--C and O--t) coordinate (B)
+;
+\draw[dashed] 
+(0,-2)--(C) node[pos=.5,above]{$3$}
+(C)--(3,0) node[pos=.5,left]{$2$}
+;
+\draw
+(O)--(A)--([turn]0:.5)
+(O)--(B)node[above]{$B$}--([turn]0:.5)
+(A) node[left]{$A$}--(C) node[pos=.5,below]{$L_{1}$}--(B) node[pos=.5,below]{$L_{2}$} 
+pic["$\theta$",angle radius=1.5cm]{angle=B--A--O}
+; 
+\clip (0,-4.5) rectangle ($(B)+(0:.5)$);
+\draw (C) node[below right]{$C$}--++(4,0) (C)--++(0,-3);
+\end{tikzpicture}
+}
+Ta có độ dài $AB=L_{1}+L_{2}=\frac{3}{\sin\theta}+\frac{2}{\cos\theta}=L(\theta)$.
+
+Vậy $L'(\theta)=\frac{-3\cos\theta}{\sin^{2}\theta}+\frac{2\sin\theta}{\cos^{2}\theta}$.
+
+Do đó $L'(\theta)=0\Leftrightarrow\frac{-3\cos\theta}{\sin^{2}\theta}+\frac{2\sin\theta}{\cos^{2}\theta}=0\Leftrightarrow3\cos^{3}\theta=2\sin^{3}\theta\Leftrightarrow\tan\theta=\sqrt[3]{1,5}\Leftrightarrow\theta=\arctan(\sqrt[3]{1,5})$.
+
+Do đạo hàm đổi dấu từ âm sang dương tại $\theta=\arctan(\sqrt[3]{1,5})$ nên hàm $L(\theta)$ đạt giá trị nhỏ nhất tại $\theta=\arctan(\sqrt[3]{1,5})$ và giá trị nhỏ nhất đó là 
+
+$L(\theta)=\frac{3}{\sin\theta}+\frac{2}{\cos\theta}=\sqrt[3]{1+\frac{1}{\sqrt[3]{1,5^{2}}}}+2\sqrt{1+\sqrt[3]{1,5^{2}}}\simeq 7,02$ m.
+
+Vậy chiều dài tối đa của ống thép để có thể di chuyển được từ sảnh $3$ m vào sảnh $2$ m là ống thép dài $\simeq 7,02$ m.
+}
+\nhanxet{Việc lý giải như trên là đang xét trong trường hợp ống thép phải song song với sàn của ngôi nhà. Nếu sảnh còn có chiều cao thà $a$ thì ta có thể nghiêng ống thép trong quá trình di chuyển và do đó chiều dài tối đa của ống thép để có thể di chuyển  được từ sảnh $3$ m vào sảnh $2$ m sẽ là $\sqrt{a^{2}+7,02^{2}}$ m.}
+\end{bt}
+
+\begin{bt}
+Giả sử có một con mương dẫn nước có diện tích thiết diện ngang là $S$ và $l$ là độ dài đường biên giới hạn của thiết diện này. Khi đó con mương được gọi là có dạng ``thủy động học'' nếu với $S$ xác định, $l$ là nhỏ nhất. Trong lĩnh vực thủy lợi thì người ta thường thiết kế các con mương có dạng ``thủy động học''. Vậy với một con mương có thiết diện ngang là hình chữ nhật và có diện tích $S$ thì cần xác định các kích thước của mương dẫn nước như thế nào để có dạng ``thủy động học''?
+\loigiai{
+\immini{
+Gọi $x$, $y$ lần lượt là chiều rộng và chiều cao của con mương (như hình vẽ). Theo bài ra ta có $S=xy$ và $l=2y+x$.
+
+Do đó, $l(x)=\frac{2S}{x}+x$. 
+}{
+\begin{tikzpicture}
+\fill[gray!50](0,0)--++(1,0)--++(0,-1)--++(2,0)--++(0,1)--++(1,0)--++(0,-.2)--++(-.8,0)--++(0,-1)--++(-2.4,0)--++(0,1)--++(-.8,0)--cycle;
+\draw (0,0)--++(1,0)--++(0,-1) node[pos=.5,right]{$y$}--++(2,0)node[pos=.5,above]{$x$}--++(0,1)--++(1,0);
+\end{tikzpicture}
+}
+Ta có $l'(x)=1-\frac{2S}{x^{2}}\Rightarrow l'(x)=0\Leftrightarrow \frac{2S}{x^{2}}=1$
+
+$\Leftrightarrow x^{2}=2S\Rightarrow x=\sqrt{2S}$.
+
+Do đạo hàm đổi dấu từ âm sang dương tại $x=\sqrt{2S}$ nên $l(x)$ đạt giá trị nhỏ nhất tại $x=\sqrt{2S}$ và $l(\sqrt{2S})=\frac{2S}{\sqrt{2S}}+\sqrt{2S}=2\sqrt{2S}$, $y=\frac{S}{x}=\sqrt{\frac{S}{2}}$.
+
+Vậy với một con mương có thiết diện ngang là hình chữ nhật có diện tích $S$ thì để nó có dạng ``thủy động học'', chúng ta cần xác định các kích thước của nó là $x=\sqrt{2S}$ và $y=\sqrt{\frac{S}{2}}$.
+}
+\nhanxet{Vì $x=\sqrt{2S}$ và $y=\sqrt{\frac{S}{2}}$ nên $x=2y$, do đó trong trường hợp này, chiều rộng của con mương dài gấp đôi chiều cao của nó.}
+\end{bt}
+
+\begin{bt}
+\immini{
+Một máng nước mưa được làm từ một tấm kim loại rộng $30$ cm bằng cách uốn cong hai phía của tấm kim loại với kích thước bằng $\frac{1}{3}$ tấm kim loại sao cho nó tạo thành một góc $\theta$ (như hình vẽ). Hỏi phải chọn $\theta$ bằng bao nhiêu để máng chứa được lượng nước mưa tối đa?
+}{
+\begin{tikzpicture}[>=stealth,scale=1.2]
+\draw
+(-2.25,0)--(2.25,0)
+(-.75,0)--++(135:1.5) (.75,0)--++(45:1.5) 
+(-1,0) arc (180:135:.25) (1,0) arc (0:45:.25)
+(-1,0)++(150:.5) node{$\theta$}
+(1,0)++(30:.5) node{$\theta$}
+;
+\draw[|<->|] (-2.25,-.5)--++(1.5,0) node[pos=.5,below]{$10$ cm};
+\draw[|<->|] (-.75,-.5)--++(1.5,0) node[pos=.5,below]{$10$ cm};
+\draw[|<->|] (.75,-.5)--++(1.5,0) node[pos=.5,below]{$10$ cm};
+\end{tikzpicture}
+}
+
+\loigiai{
+\immini{
+Giả sử các số liệu của bài toán được cụ thể hóa  như trên hình vẽ. Khi đó, việc tìm $\theta$ để máng chứa được lượng nước mưa tối đa tương đương với việc tìm $\theta$ để diện tích thiết diện của mặt cắt ngang có giá trị lớn nhất.
+}{
+\begin{tikzpicture}[>=stealth,scale=1.2]
+\draw
+(-2.25,0)--(-.75,0) coordinate (M) node[pos=.5,below]{$10$}--(.75,0) coordinate(N) node[pos=.5,below]{$10$}--(2.25,0)node[pos=.5,below]{$10$}
+(-.75,0)--++(135:1.5)coordinate (A)  node[pos=.75,left]{\footnotesize $10$} (.75,0)--++(45:1.5) coordinate (B) 
+(-1,0)++(150:.5) node{$\theta$}
+(1,0)++(30:.5) node{$\theta$}
+($(A)!(M)!(B)$) coordinate (I)
+($(A)!(N)!(B)$) coordinate (K)
+pic[draw,angle radius=2mm]{right angle=M--I--A}
+pic[draw,angle radius=2mm]{right angle=N--K--B}
+;
+\draw[dashed] 
+(A)--(B)node[pos=.2,above]{$d$}
+(M)--(I) node[pos=.5,right]{$h$}
+(N)--(K)
+;
+\end{tikzpicture}
+}
+
+Vì thiết diện là một hình thang cân nên diện tích thiết diện là 
+
+$A(\theta)=\frac{1}{2}h(10+20+2d)=10h+hd=10\cdot 10\sin\theta+10\cos\theta\cdot 10\sin\theta$
+
+$=100(\sin\theta+\cos\theta\sin\theta)$ với $0\leq\theta\leq \frac{\pi}{2}$.
+
+Ta có $A'(\theta)=100(\cos\theta+\cos^{2}\theta-\sin^{2}\theta)=100(2\cos^{2}\theta+\cos\theta-1)$
+
+$A'(\theta)=100(2\cos\theta-1)(\cos\theta+1)=0\Leftrightarrow \cos\theta=\frac{1}{2}\Leftrightarrow\theta=\frac{\pi}{3}$ (do $\cos\theta\geq 0$).
+
+Do $A(0)=0$; $A\left(\frac{\pi}{2}\right)=100$; $A\left(\frac{\pi}{3}\right)=75\sqrt{3}\simeq 130$ nên $A(\theta)$ đạt giá trị lớn nhất khi $\theta=\frac{\pi}{3}$.
+
+Vậy $\theta=\frac{\pi}{3}=60^{\circ}$ thì máng chứa được lượng nước tối đa.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Hai thành phố $A$ và $B$ cách nhau một con sông. Người ta dự định xây dựng một cây cầu $EF$ bắc qua sông, biết rằng thành phố $A$ cách con sông một khoảng $5$ km và thành phố $B$ cách con sông một khoảng là $7$ km (như hình vẽ), biết tổng độ dài $HF+FK=24$ km. 
+}{
+\begin{tikzpicture}
+\path
+(-2,3) coordinate (A)
+(6,0) coordinate (B)
+(0,3) coordinate (H)
+(3,0) coordinate (K)
+(0,2) coordinate (E)
+(3,2) coordinate (F)
+;
+\draw 
+(A)--(H) node[pos=.5,above]{$5$ km}
+(K)--(B) node[pos=.5,below]{$7$ km}
+(A)--(E)--(F)--(B)
+(0,-1)--(0,4) (3,-1)--(3,4)
+pic[draw,angle radius=2mm]{right angle=A--H--E}
+pic[draw,angle radius=2mm]{right angle=B--K--F}
+;
+\foreach \x/\g in {A/180,B/0,H/0,E/45,K/180,F/45}\path (\x)+(\g:.4) node{$\x$};
+\end{tikzpicture}
+}
+Hỏi cây cầu $EF$ cần được đặt ở đâu để đường đi từ thành phố $A$ đến thành phố $B$ theo đường $AEFB$ là ngắn nhất?
+\loigiai{
+Đặt $HE=x$ ($0\leq x\leq 24$) thì $FK=24-x$. Khi đó $AE=\sqrt{x^{2}+25}$; $BF=\sqrt{(24-x)^{2}+49}=\sqrt{x^{2}-48x+625}$.
+
+Vì độ dài cầu $EF$ là không đổi nên để đường đi từ thành phố $A$ đến thành phố $B$ là ngắn nhất theo con đường $AEFB$ thì $AE+FB$ phải ngắn nhất. Ta có $L(x)=\sqrt{x^{2}+25}+\sqrt{x^{2}-48x+625}$ thì
+
+$L'(x)=\frac{x}{\sqrt{25+x^{2}}}+\frac{-24+x}{\sqrt{x^{2}-48x+625}}\Rightarrow L'(x)=0$
+
+$\Leftrightarrow\frac{x}{\sqrt{25+x^{2}}}=\frac{-24+x}{\sqrt{x^{2}-48x+625}}$
+
+$\Leftrightarrow x^{2}(625-48x+x^{2})=(576-48x+x^{2})(25+x^{2})$
+
+$\Leftrightarrow x^{2}+50x-600=0\Leftrightarrow\left[\begin{array}{l}x=10 \\ x=-60\end{array}\right.$
+
+Vì $0\leq x\leq 24$ nên ta chỉ lấy nghiệm $x=10$. Do đạo hàm đổi dấu từ âm sang dương tại $x=10$ nên $L(x)$ đạt giá trị nhỏ nhất tại $x=10$ và:
+
+$L(10)=\sqrt{25+100}+\sqrt{625-48\cdot 10+100}=\sqrt{125}+\sqrt{245}=12\sqrt{5}\simeq 26,8$ km.
+
+Khi đó $AE=5\sqrt{5}$. Vậy cây cầu nên đặt cách thành phố $A$ một khoảng là $AE=5\sqrt{5}\simeq 11,2$ km thì đường đi từ thành phố $A$ đến thành phố $B$ theo đường $AEFB$ là ngắn nhất.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Có hai chiếc cột cao $10$ m và $30$ m lần lượt được đặt tại hai vị trí $A$ và $B$. Biết khoảng cách giữa hai cột bằng $24$ m. Người ta chọn một cái chốt ở vị trí $M$ trên mặt đất nằm giữa đoạn thẳng nối hai chân cột  để giăng dây nối đến hai đỉnh $C$, $D$ của cột (như hình vẽ). Hỏi nên đặt chốt ở vị trí nào để tổng độ dài của hai sợi dây là ngắn nhất?
+}{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (A)
+(4,0) coordinate (B)
+(0,1.25) coordinate (C)
+(4,3.75) coordinate (D)
+(.75,0) coordinate (M)
+;
+\draw 
+(A)--(B)--(D) node[pos=.5,right]{$30$}--(M)--(C)--cycle node[pos=.5,left]{$10$}
+(0,-.75)--(4,-.75) node[pos=.5,fill=white]{$24$}
+;
+\foreach \x/\g in {A/210,B/-30,D/30,C/150,M/-90}\path (\x)+(\g:.4) node{$\x$};
+\end{tikzpicture}
+}
+\loigiai{
+Đặt $AM=x$ với $0<x<24$ thì $MB=24-x$. Khi đó, tổng độ dài sợi dây cần dùng sẽ là:
+
+$CM+MD=\sqrt{10^{2}+x^{2}}+\sqrt{30^{2}+(24-x)^{2}}$
+
+$=\sqrt{100+x^{2}}+\sqrt{1476-48x+x^{2}}=f(x)$.
+
+Ta có $f'(x)=\frac{x}{\sqrt{100+x^{2}}}+\frac{-24+x}{\sqrt{1476-48x+x^{2}}}=0$
+
+$\Leftrightarrow \frac{x}{\sqrt{100+x^{2}}}=\frac{-24+x}{\sqrt{1476-48x+x^{2}}}$
+
+$\Leftrightarrow x^{2}(1476-48x+x^{2})=(576-48x+x^{2})(100+x^{2})$
+
+$\Leftrightarrow x^{2}+6x-72=0\Leftrightarrow \left[\begin{array}{l} x=6 \\ x=-12\end{array}\right.$
+
+Vì $0<x<24$ nên ta chỉ lấy nghiệm $x=6$. Do đạo hàm đổi dấu từ âm sang dương tại $x=6$ nên $f(x)$ đạt giá trị nhỏ nhất tại $x=6$ và
+
+$f(6)=\sqrt{100+36}+\sqrt{1476-48\cdot 6+36}=\sqrt{136}+\sqrt{1224}=8\sqrt{34}\simeq 46,65$ m.
+
+Vậy đặt chốt ở vị trí $M$ sao cho $AM=6$ m; $BM=18$ m thì tổng đội dài hai sợi dây là ngắn nhất.
+}
+\nhanxet{Vì $BM=3AM$ và $BD=3AC$ nên trong trường hợp này, tỷ số giữa $AM$ và $BM$ bằng tỷ số giữa chiều cao của các cọc đặt tại $A$ và $B$ tương ứng.}
+\end{bt}
+
+\begin{bt}
+\immini{
+Một người muốn di chuyển từ vị trí $A$ tới vị trí $B$ về phía hạ lưu trên bờ đối diện của một con sông. Người đó có thể chèo thuyền của mình theo hướng vuông góc với bờ sông để đến  $C$ và sau đó chạy bộ đến điểm
+}{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (A)
+(0,-2) coordinate (C)
+(3,-2) coordinate (D)
+(6,-2) coordinate (B)
+;
+\draw
+(-2,0) rectangle (7,-2)
+(D)--(A)--(B)
+(4,-1) node{Sông}
+(A) node[above]{$A$}
+(B) node[below]{$B$}
+(C) node[below]{$C$}
+;
+\draw[stealth-stealth] (A)--(C) node[pos=.5,left]{$3$km};
+\draw[stealth-stealth] (0,-3)--(6,-3) node[pos=.5,fill=white]{$8$km};
+\end{tikzpicture}
+}
+$B$, hoặc có thể chèo thuyền trực tiếp đến $B$, hoặc có thể chèo thuyền đến một điểm $D$ nào đó nằm giữa $C$ và $B$ rồi sau đó chạy bộ đến $B$ (như hình vẽ). Biết vận tốc chèo thuyền là $6$ km/h, vận tốc chạy bộ là $8$ km, con sông rộng $3$ km và quãng đường $CB=8$ km. Biết tốc độ của dòng nước là không đáng kể so với tốc độ chèo thuyền. Vậy người này nên đi như thế nào để thời gian đến $B$ là ít nhất?
+\loigiai{
+Giả sử người đó cần chèo thuyền đến một điểm $D$ nào đó mà $CD=x$ ($0<x<8$). Như vậy, quãng đường chạy bộ $DB=8-x$ và quãng đường chèo thuyền là $AD=\sqrt{9+x^{2}}$. Do đó thời gian chạy bộ là $\frac{8-x}{8}$ và thời gian chèo thuyền là $\frac{\sqrt{9+x^{2}}}{6}$. Như vậy tổng thời gian mà người đó cần đi từ $A$ đến $B$ là
+
+$T(x)=\frac{\sqrt{9+x^{2}}}{6}+\frac{8-x}{8}$. Ta có
+
+$T'(x)=\frac{x}{6\sqrt{9+x^{2}}}-\frac{1}{8}\Rightarrow T'(x)=0\Leftrightarrow\frac{x}{6\sqrt{9+x^{2}}}=\frac{1}{8}\Leftrightarrow 4x=3\sqrt{9+x^{2}}\Leftrightarrow 16x^{2}=9(9+x^{2})$
+
+$\Leftrightarrow 7x^{2}=81\Leftrightarrow x^{2}=\frac{81}{7}\Leftrightarrow x=\frac{9}{\sqrt{7}}\simeq 3,4$ km.
+
+Do đạo hàm đổi dấu từ âm sang dương tại $x=\frac{9}{\sqrt{7}}$ nên $T(x)$ đạt giá trị nhỏ nhất tại $x=\frac{9}{\sqrt{7}}$ và
+
+$T\left(\frac{9}{\sqrt{7}}\right)=\frac{\sqrt{9+\frac{81}{7}}}{6}+\frac{8-\frac{9}{\sqrt{7}}}{8}=\frac{2\sqrt{7}}{7}+\frac{56-9\sqrt{7}}{56}=\frac{56+7\sqrt{7}}{56}=\frac{8+\sqrt{7}}{8}$.
+
+Vậy người này nên chèo thuyền đến điểm $D$ cách $C$ một khoảng $3,4$ km rồi chạy bộ về $B$. Lúc đó tổng thời gian để người đó đi là $t=1+\frac{\sqrt{7}}{8}\simeq 1,33$ giờ.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Một người đứng tại điểm $A$ trên bờ của một cái hồ hình tròn có bán kính $R$ và muốn đi đến  điểm $B$ đối diện với điểm $A$ ở bờ bên kia với thời gian nhanh nhất (như hình vẽ). Người này có thể chèo thuyền với vận tốc $u$ từ $A$ đến $C$ rồi đi đến $B$ với vận tốc là $v$. Hỏi người đó nên chọn $C$ ở vị trí nào trên cung $AB$?
+}{
+\begin{tikzpicture}
+\def\r{2}\def\goc{40}
+\path
+(0:0) coordinate (O)
+(180:\r) coordinate (A)
+(0:\r) coordinate (B)
+(\goc:\r) coordinate (C)
+($(A)!(O)!(C)$) coordinate (D)
+;
+\draw 
+(A)--(B) (A)--(C)--(O) node[pos=.5,below]{$R$}--(D) (O) circle (\r)
+pic["$\alpha$",angle radius=1.5cm]{angle =O--A--C}
+;
+\foreach \x/\g in {A/180,B/0,C/\goc,D/135}\fill (\x) circle (.04)+(\g:.4) node{$\x$};
+\end{tikzpicture}
+}
+\loigiai{
+Giả sử lúc đầu người đó chèo thuyền từ $A$ đến $C$, sau đó đi bộ từ $C$ đến $B$. Đặt góc $\widehat{CAB}=\alpha$ thì ta có góc $\widehat{COB}=2\alpha$. Kẻ $OD\perp AC$. Khi đó chiều dài của phần con đường băng qua hồ là $AC=2AD=2R\cos\alpha$ và chiều dài của phần con đường dọc theo bờ hồ cung $CB=2\alpha R$, ở đây góc $\alpha$ được đo bằng radian và thỏa mãn điều kiện $0\leq\alpha\leq\frac{\pi}{2}$. Như vậy, tổng thời gian của người đó đi từ $A$ đến $B$ hết 
+
+$t=t(\alpha)=\frac{AC}{u}+\frac{CB}{v}=\frac{2R\cos\alpha}{u}+\frac{2\alpha R}{v}=2R\left(\frac{\cos\alpha}{u}+\frac{\alpha}{v}\right)$.
+
+Ta có $t'(\alpha)=2R\left(-\frac{\sin\alpha}{u}+\frac{1}{v}\right)=2R\left(\frac{1}{v}-\frac{\sin\alpha}{u}\right)$.
+
+Vậy $t'(\alpha)=0\Leftrightarrow\frac{1}{v}-\frac{\sin\alpha}{u}=0\Leftrightarrow\sin\alpha=\frac{u}{v}\Rightarrow \alpha=\arcsin \frac{u}{v}$.
+
+Do đạo hàm đổi dấu từ dương sang âm tại $\alpha=\arcsin\frac{u}{v}$ nên hàm số đạt cực đại tại $\alpha=\arcsin\frac{u}{v}$. Như vậy, hàm số $t(\alpha)$ đạt giá trị nhỏ nhất chỉ xảy ra tại $\alpha=0$ hoặc $\alpha=\frac{\pi}{2}$.
+
+Ta có $t(0)=2R\left(\frac{\cos 0}{u}+\frac{0}{v}\right)=\frac{2R}{u}$; $f\left(\frac{\pi}{2}\right)=2R\left(\frac{\cos\frac{\pi}{2}}{u}+\frac{\pi}{2v}\right)=\frac{\pi R}{v}$.
+
+Trường hợp $\alpha=0$ ứng với chuyển động trên mặt nước dọc theo đường thẳng $AOB$ còn trường hợp $\alpha=\frac{\pi}{2}$ mô tả chuyển động đi bộ dọc theo hình bán nguyệt $ACB$.
+
+Để so sánh thời gian nào ít hơn trong các trường hợp này, chúng ta phải so sánh mối quan hệ giữa các vận tốc $u$ và $v$.
+
+\begin{itemize}
+\item Nếu $\frac{u}{v}>\frac{2}{\pi}$ thì $t(0)=\frac{2R}{u}<t\left(\frac{\pi}{2}\right)=\frac{\pi R}{v}$. Điều này có nghĩa là chèo thuyền toàn bộ trên mặt nước với vận tốc $u$ sẽ mất ít thời gian hơn so với đi bộ trên mặt đất với vận tốc $v$.
+\item Ngược lại, nếu $\frac{u}{v}<\frac{2}{\pi}$ thì sự di chuyển dọc theo bờ hồ sẽ nhanh hơn.
+\item Trong trường hợp $\frac{u}{v}=\frac{2}{\pi}$ thì đi theo cả hai tuyến đường sẽ có thời gian giống nhau.
+\end{itemize}
+}
+\end{bt}
+
+\begin{bt}
+Một nhà địa chất học đang ở điểm $A$ trên sa mạc lúc $12$ giờ. Anh ta muốn đến điểm $B$ cách $A$ một khoảng là $70$ km và thời gian trễ nhất phải có mặt tại điểm $B$ là lúc $14$ giờ. Trong sa mạc thì xe anh ta chỉ có thể di chuyển với vận tốc tối đa là $30$ km/h. Vì vậy nếu anh ta đi thẳng từ $A$ đến $B$ thì sẽ không đến đúng giờ. May mắn thay, trên sa mạc có một con đường nhựa song song với đường nối $AB$ và cách $AB$ một khoảng $BK=10$ km (như hình vẽ).
+
+\centerline{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (H)
+(8,0) coordinate (K)
+(0,3) coordinate (A)
+(8,3) coordinate (B)
+(2,0) coordinate (C)
+(6,0) coordinate (D)
+;
+\draw 
+(-3,0)--(H) node[pos=.5,above]{Đường nhựa}node[below]{$H$}
+--(C) node[pos=.5,above]{$x$} node[below]{$C$}
+--(D)node[below]{$D$}--(K)node[below]{$K$} node[pos=.5,above]{$x$}--++(0:1)
+(H)--(A) node[above left]{$A$}
+--(B) node[pos=.5,above]{$70$ km}
+--(K) node[pos=.5,right]{$10$ km}
+(A)--(C) (D)--(B)
+($(A)!.5!(K)$) node{Sa mạc}
+;
+\end{tikzpicture}
+}
+
+Trên đường nhựa này thì xe của nhà địa chất học có thể di chuyển với vận tốc tối đa là $50$ km/h. Nếu nhà địa chất đi theo con đường gấp khúc $ACDB$ mà ở đó $HC=DK$ thì liệu người đó có thể chọn được điểm $C$ và $D$ thích hợp để đi đến $B$ kịp giờ hay không?
+\loigiai{
+Đặt $HC=DK=x$ ($0<x<70$). Do quãng đường từ $A$ đến $C$ và từ $D$ đến $B$ là $\sqrt{10^{2}+x^{2}}$ nên thời gian ít nhất có thể đi trên hai quãng đường này là $t_{1}=2\frac{\sqrt{100+x^{2}}}{30}$. Mặt khác, ta có quãng đường từ $C$ đến $D$ là $CD=70-2x$ nên thời gian ít nhất  có thể đi từ $C$ đến $D$ là $t_{2}=\frac{70-2x}{50}$.
+
+Vậy tổng thời gian mà nhà địa chất cần đi từ $A$ đến $B$ theo đường gấp khúc $ACDB$ là 
+
+$t_{1}+t_{2}2\frac{\sqrt{100+x^{2}}}{30}+\frac{70-2x}{50}=\frac{\sqrt{100+x^{2}}}{15}+\frac{35-x}{25}=T(x)$.
+
+Ta có $T'(x)=\frac{x}{15\sqrt{100+x^{2}}}-\frac{1}{25}\Rightarrow T'(x)=0\Leftrightarrow \frac{x}{15\sqrt{100+x^{2}}}=\frac{1}{25}\Leftrightarrow5x=3\sqrt{x^{2}+100}$.
+
+$\Leftrightarrow 25x^{2}=9x^{2}+900\Leftrightarrow 16x^{2}=900\Leftrightarrow x=\frac{15}{2}$.
+
+Do đạo hàm đổi dấu từ âm sang dương tại $x=\frac{15}{2}$ nên $T(x)$ đạt giá trị nhỏ nhất tại $x=\frac{15}{2}$ và khi đó
+
+$T\left(\frac{15}{2}\right)=\frac{\sqrt{\left(\frac{15}{2}\right)^{2}+100}}{15}+\frac{35-\frac{15}{2}}{25}=\frac{29}{15}$.
+
+Như vậy, nếu nhà địa chất chọn điểm $C$ và điểm $D$ trên đường nhựa sao cho $HC=DK=7,5$ km thì tổng thời gian mà nhà địa chất đi từ $A$ đến $B$ theo đường gấp khúc $ACDB$ sẽ là $\frac{29}{15}$ giờ và như vậy người đó vẫn còn $4$ phút để nghỉ ngơi trước khi bắt đầu công việc tại điểm $B$. 
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Một bức tranh có chiều cao $h$ treo trên tường, cạnh dưới cách tầm mắt của người ngắm tranh một khoảng $d$ (như hình vẽ). Hỏi người ngắm tranh phải đứng cách tường bao xa để có góc $\theta$ lớn nhất?
+}{
+\begin{tikzpicture}
+\draw (0,0)--(6,0)--(6,1) node[pos=.5,right]{$d$}--(6,3) node[pos=.5,right]{$h$}--(0,0) --(6,1)
+(20:1.5) node{$\theta$};
+\end{tikzpicture}
+}
+\loigiai{
+Do $0<\theta<\frac{\pi}{2}$ nên góc $\theta$ lớn nhất khi và chỉ khi $\tan\theta$ lớn nhất. Gọi khoảng cách từ chân tường đến vị trí của người ngắm tranh là $x$ m với $x>0$, khi đó góc $\theta$ là một hàm số của $x$ và có giá trị $\theta (x)=\arctan\left(\frac{h+d}{x}\right)-\arctan\left(\frac{d}{x}\right)$. Do đó
+
+$\theta '(x)=-\frac{1}{1+\left(\frac{h+d}{x}\right)^{2}}\cdot\frac{h+d}{x^{2}}+\frac{1}{1+\left(\frac{d}{x}\right)^{2}}\cdot\frac{d}{x^{2}}=\frac{h+d}{x^{2}+(h+d)^{2}}+\frac{d}{x^{2}+d^{2}}$
+
+$=\frac{h^{2}d+hd^{2}-hx^{2}}{\left[x^{2}(h+d)^{2}\right] (x^{2}+d^{2})}=0\Leftrightarrow x=\sqrt{d(h+d)}$.
+
+Do đạo hàm $\theta '(x)$ đổi dấu từ dương sang âm tại $x=\sqrt{d(h+d)}$ nên hàm số $\theta (x)$ đạt giá trị lớn nhất tại $x=\sqrt{d(h+d)}$ và giá trị đó là $\theta (x)=\arctan\sqrt{\frac{h+d}{d}}-\arctan\sqrt{\frac{d}{h+d}}$.
+
+\immini{
+Chẳng hạn ta lấy $d=1,8$m; $h=1,4$ m (như hình vẽ) thì
+
+$x=AO=\sqrt{1,8\cdot (1,8+1,4)}=\sqrt{5,76}=2,4$ m
+
+và khi đó góc ngắm
+
+$\theta=\arctan\sqrt{\frac{3,2}{1,8}}-\arctan\sqrt{\frac{1,8}{3,2}}$
+
+$=\arctan\frac{4}{3}-\arctan\frac{3}{4}\simeq 0,284$
+}{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (A)
+(0,1.8) coordinate (B)
+(0,3.2) coordinate (C)
+(2,0) coordinate (O)
+;
+\draw[dashed] (O) node[below]{$O$}--(A) node[below left]{$A$}--(B) node[pos=.5,left]{$1,8$};
+\draw 
+(B) node[left]{$B$}--(C) node[above left]{$C$} node[pos=.5,left]{$1,4$}--(O)--(B)
+pic[draw,angle radius=1cm]{angle=C--O--B}
+pic["$\theta$",angle radius=2cm]{angle=C--O--B}
+;
+\end{tikzpicture}
+}
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Một người quan sát đứng tại điểm $P$, cách xa đường đua một đơn vị độ dài. Hai vận động viên xuất phát từ điểm $S$ và chạy dọc đường đua (như hình vẽ). Biết vận động viên thứ nhất chạy nhanh gấp ba lần vận động viên thứ hai, hãy tìm góc quan sát $\theta$ lớn nhất giữa hai vận động viên mà người quan sát đứng ở $P$ nhìn thấy được.
+}{
+\begin{tikzpicture}[>=stealth]
+\path
+(0,0) coordinate (S)
+(0,3) coordinate (P)
+(4,0) coordinate (M)
+(1.3,0) coordinate (N)
+;
+\draw 
+(P) node[left]{$P$}--(S) node[left]{$S$} node[pos=.5,left]{$l$}
+--(N) node[pos=.5,above]{$t$}--(M)--(P)--(N)
+pic["$\theta$",angle radius=1.75cm]{angle=N--P--M}
+pic["$\psi$",angle radius=2cm]{angle=S--P--N}
+;
+\draw[|<->|] (0,-.5)--(4,-.5) node[pos=.5,fill=white]{$3t$};
+\end{tikzpicture}
+}
+\loigiai{
+Vì góc quan sát $\theta$ có tính chất $0<\theta<\frac{\pi}{2}$ nên việc tìm góc $\theta$ lớn nhất tương đương với việc tìm góc $\theta$ để $\tan\theta$ lớn nhất. Vì vận động viên thứ nhất chạy nhanh gấp $3$ lần vận động viên thứ hai nên khi vận động viên thứ hai cách $S$ một khoảng bằng $t$ thì vận động viên thứ nhất cách $S$ một khoảng là $3t$. Giả sử ta có góc tạo bởi giữa tia $PS$ và hướng từ mắt người quan sát đến người thứ hai là $\psi$ (như hình vẽ), khi đó ta có
+
+$\frac{3t}{1}=\tan(\psi +\theta)=\frac{\tan\psi +\tan\theta}{1-\tan\psi\tan\theta}=\frac{t+\tan\theta}{1-t\tan\theta}\Leftrightarrow \tan\theta=\frac{2t}{1+3t^{2}}$.
+
+Đặt $f(t)=\tan\theta=\frac{2t}{1+3t^{2}}$ thì $f'(t)=\frac{2(1+3t^{2})-12t^{2}}{(1+3t^{2})^{2}}=\frac{2(1-3t^{2})}{(1+3t^{2})}$.
+
+Do vậy $f'(t)=0\Leftrightarrow t=\frac{1}{\sqrt{3}}$ (do $t>0$). Vì $f'(t)$ đổi dấu từ dương sang âm tại $t=\frac{1}{\sqrt{3}}$ nên $f(t)$ đạt giá trị lớn nhất tại $t=\frac{1}{\sqrt{3}}$. Khi đó $\tan\theta=\frac{2\cdot\frac{1}{\sqrt{3}}}{1+3\cdot\frac{1}{3}}=\frac{1}{\sqrt{3}}\Rightarrow\theta=\frac{\pi}{6}$.
+
+Vậy góc quan sát $\theta$ lớn nhất giữa hai vận động viên mà người quan sát đứng ở $P$ nhìn thấy được là $\theta=\frac{\pi}{6}$.
+}
+\nhanxet{Trong trường hợp này, từ $3t=\tan (\psi+\theta)\Rightarrow\tan\left(\psi+\frac{\pi}{6}\right)\Rightarrow \psi=\frac{\pi}{6}$. Điều này có nghĩa là góc quan sát giữa điểm xuất phát và vận động viên thứ hai của người quan sát đứng ở $P$ cũng là $\frac{\pi}{6}$.}
+\end{bt}
+\section{Ứng dụng của phép tính vi phân trong Vật lý}
+Ngoài các ứng dụng của phép tính đạo hàm trong việc giải quyết một số bài toán thông thường trong thực tiễn như trong mục 1. thì phép tính đạo hàm còn được ứng dụng rất hiệu quả  trong việc giải quyết một số bài toán liên quan  đến vật lý. Đó là những bài toán liên quan đến vận tốc của dòng chảy, đến lực tác động vào một vật, đến công suất dòng điện,\ldots và đặc biệt là liên quan đến  mối quan hệ giữa cường độ ánh sáng của nguồn sáng và vật được chiếu sáng. Trong thực tế, việc nên đặt một vật cách nguồn sáng  xa bao nhiêu không chỉ để ứng dụng trong việc  nhìn rõ vật mà còn có nhiều ứng dụng như điều chỉnh nhiệt độ  trong quá trình ấp trứng trong công nghiệp, thắp sáng cho cây trồng vào ban đêm để năng suất cao hơn,\ldots Từ các nghiên cứu về ánh sáng, các nhà khoa học cũng nghiên cứu mối quan hệ giữa các cường độ âm thanh để tìm các vị trí lắp đặt loa trong một căn phòng sao cho hợp lý. Sau đây là một số bài toán minh họa cho các ứng dụng quan trong này.
+\begin{bt}
+\immini{
+Một hình trụ chứa một lượng chất lỏng có chiều cao $h$ được đặt trên một mặt phẳng nằm ngang (như hình vẽ). Khi ta mở một lỗ nhỏ ở bên hình thì chất lỏng sẽ chảy ra ngoài. Để tia chất lỏng bắn ra xa nhất thì ta nên mở lỗ  nhỏ ở vị trí nào trên bình?
+}{
+\begin{tikzpicture}
+\def\a{.75}
+\def\h{2}
+\path
+(0:0) coordinate (A)
+++(60:1.5) coordinate (B)
+++(0:6) coordinate (C)
+(A)++(0:6) coordinate (D)
+(A)++(20:2.5) coordinate (x)
+++(90:\h) coordinate (y)
+++(90:1) coordinate (z)
+(x)++(0:2*\a) coordinate (x1)
+(z)++(0:2*\a) coordinate (z1)
+(y)++(0:2*\a) coordinate (y1)
+($(x1)!.5!(y1)$) coordinate (v)
+(intersection of B--C and x--y) coordinate (t)
+(intersection of B--C and x1--y1) coordinate (t1)
+(x1)++(0:\h) coordinate (m)
+;
+\fill[gray!30] (A)--(B)--(C)--(D)--cycle;
+\draw (A)--(B)--(t) (t1)--(C)--(D)--(A);
+\draw[dashed] (x) arc (180:0:{\a} and {.25*\a}) (t)--(t1);
+\fill[blue!50,opacity=.5] (x)--(y) arc (180:0:{\a} and {.25*\a})--(x1) arc (360:180:{\a} and {.25*\a});
+\draw[dashed]  (y) arc (180:0:{\a} and {.25*\a});
+\draw
+(x)--(z) (x1)--(z1) (x1) arc (360:180:{\a} and {.25*\a})
+(z) arc (180:540:{\a} and {.25*\a})
+(y) arc (180:360:{\a} and {.25*\a})
+;
+\draw[-stealth] (v)--++(0:.75) node[pos=.5,above]{$\overrightarrow{v}$};
+\draw ($(x)+(180:1)$)--($(y)+(180:1)$) node[pos=.5,right]{$h$};
+\path (x1)--(v) node[pos=.65,right]{$x$};
+\draw[dashed] (v) to[out=0, in =90] (m);
+\clip (A)--(B)--(C)--(D);
+\draw[dashed] (x) --(x1)--(m)node[pos=.5,below]{$y$}--++(0:1);
+\end{tikzpicture}
+}
+\loigiai{
+Ta có vận tốc dòng chảy của chất lỏng qua lỗ được mô tả bởi Định luật Torricelli $v=\sqrt{2g(h-x)}$, trong đó $x$ là chiều cao của lỗ so với bề mặt nằm ngang, $h-x$ là độ sâu của cột chất lỏng tính từ mặt trên của chất lỏng  đến lỗ nhỏ bên bình, $g$ là gia tốc trọng trường. Tầm bay xa của chất lỏng được mô tả bằng các phương trình giống như chuyển động của một chất điểm. Trong trường hợp này, thời gian mà chất lỏng chảy ra từ lỗ nhỏ đến bề mặt nằm ngang là $t=\sqrt{\frac{2x}{g}}$ và tầm bay xa là $y=vt=v\cdot\sqrt{\frac{2x}{g}}\qquad (1)$.
+
+Thay $v=\sqrt{2g(h-x)}$ vào $(1)$ ta có $y=y(x)=\sqrt{2g(h-x)}\sqrt{\frac{2x}{g}}=2\sqrt{hx-x^{2}}$.
+
+Như vậy, tầm bay xa $y$ là một hàm số với biến số là độ cao $x$ của lỗ nhỏ.
+
+Ta có  $y'(x)=\left(2\sqrt{hx-x^{2}}\right)'=2\cdot\frac{1}{2\sqrt{hx-x^{2}}}\cdot (hx-x^{2})'=\frac{h-2x}{\sqrt{hx-x^{2}}}$.
+
+$y'(x)=0\Leftrightarrow \frac{h-2x}{\sqrt{hx-x^{2}}}=0\Leftrightarrow\begin{cases}h-2x=0 \\ h-x\neq 0\end{cases}\Rightarrow x=\frac{h}{2}$.
+
+Vì đạo hàm đổi dấu từ dương sang âm tại $x=\frac{h}{2}$ nên hàm số $y(x)$ đạt giá trị lớn nhất tại giá trị $x=\frac{h}{2}$. Do đó lỗ nhỏ được mở phải đặt chính xác ở chính giữa cột chất lòng.
+
+Vì $y_{\max}=2\sqrt{h\cdot\frac{h}{2}-\left(\frac{h}{2}\right)^{2}}=2\sqrt{\frac{h^{2}}{2}-\frac{h^{2}}{4}}=2\sqrt{\frac{h^{2}}{4}}=h$ nên trong trường hợp này, tia chất lỏng được bắn ra xa nhất và khoảng cách bắn ra này đúng bằng chiều cao của cột chất lỏng.
+
+}
+\end{bt}
+
+\begin{bt}
+Một vật thể có khối lượng $W$ được kéo theo phương nằm ngang bằng một sợi dây thừng cột  vào vật thể. Nếu dây thừng tạo thành một góc  $\theta$ so với mặt phẳng nằm ngang thì dộ lớn của lực kéo này  là $F(\theta)=\frac{\mu W}{\mu \sin\theta+\cos\theta}$ trong đó $\mu$ là hằng số, được gọi là hệ số ma sát. Hỏi $\theta$ nhận giá trị bao nhiêu thì $F$ đạt giá trị nhỏ nhất?
+\loigiai{
+Ta cần tìm giá trị nhỏ nhất của $F$ với điều kiện $0\leq \theta\leq \frac{\pi}{2}$. Ta có:
+
+$F(0)=\frac{\mu W}{\mu \sin\theta+\cos\theta}\Rightarrow F'(\theta)=\frac{-\mu W(\mu\cos\theta-\sin\theta)}{(\mu\sin\theta+\cos\theta)^{2}}$.
+
+Khi đó $F'(\theta)>0\Leftrightarrow \mu\cos\theta-\sin\theta>0\Leftrightarrow\mu<\tan\theta\Leftrightarrow \theta>\tan^{-1}\mu$. Do đó, $F(\theta)$ giảm trên khoảng $(0,\tan^{-1}\mu)$ và tăng trên $\left(\tan^{-1}\mu;\frac{\pi}{2}\right)$. Vậy $F(\theta)$ đạt giá trị nhỏ nhất khi $\theta=\tan^{-1}\mu$.
+
+Ta có $\theta=\tan^{-1}\mu\Leftrightarrow \mu=\tan\theta=\sqrt{\frac{1}{\cos^{2}\theta-1}}\Leftrightarrow \cos^{2}\theta=\frac{1}{\mu^{2}+1}$.
+
+$\Leftrightarrow \cos\theta=\frac{1}{\sqrt{\mu^{2}+1}}$ nên giá trị nhỏ nhất đó của hàm $F$ tại $\theta$ là 
+
+$F(\theta)=\frac{\mu W}{\mu \sin\theta+\cos\theta}=\frac{\mu W}{\mu (\mu\cos\theta)+\cos\theta}=\frac{\mu W}{(\mu^{2}+1)\cos\theta}=\frac{\mu W}{\sqrt{\mu^{2}+1}}$.
+}
+\end{bt}
+\begin{bt}
+Nếu một điện trở $R(\Omega)$ được nối với ắc-quy $E(V)$ có điện trở trong là $r(\Omega)$ thì công suất điện (tính bằng $W$) của điện trở ngoài là $P=\frac{E^{2}R}{(R+r)^{2}}$. Nếu $E$ và $r$ cố định nhưng $R$ biến thiên thì công suất $P$ đạt cực đại khi nào?
+\loigiai{
+Ta có $P(R)=\frac{E^{2}R}{(R+r)^{2}}$
+
+$\Rightarrow P'(R)=\frac{E^{2}(R+r)^{2}-E^{2}R\cdot 2(R+r)}{(R+r)^{2}}=\frac{E^{2}r^{2}-E^{2}R^{2}}{(R+r)^{2}}=\frac{E^{2}(r-R)}{(R+r)^{2}}$.
+
+Do đó, $P'(R)=0\Leftrightarrow R=r$. Vì đạo hàm đổi dấu từ dương sang âm tại $R=r$ nên hàm số $P(R)$đạt giá trị lớn nhất tại giá trị này. Do vậy, công suất $P$ đạt cực đại khi $R=r$ và giá trị cực đại là $P(R)=P(r)=\frac{E^{2}r}{4r^{2}}=\frac{E^{2}}{4r}$. 
+}
+\end{bt}
+
+\begin{bt}
+Cho hai nguồn sáng, một nguồn có cường độ ánh sáng gấp $t$ lần nguồn kia ($t>0$), được đặt nhau cách $a$ m. Khi đó, ta nên đặt vật thể ở đâu trên đoạn thẳng nối hai nguồn sáng này để nó nhận được cường độ ánh sáng chiếu tới là nhỏ nhất?
+\loigiai{
+Giả sử có một nguồn sáng có cường độ là $k$ và nguồn sáng còn lại có cường độ là $tk$. Gọi khoảng cách từ vật thể đến nguồn sáng có cường độ $tk$ là $x$ ($0<x<a$, đơn vị của $x$ là m). Theo giả thiết thì tổng cường độ ánh sáng mà vật nhận được là $l(x)=\frac{tk}{x^{2}}+\frac{k}{(a-x)^{2}}$ với $0<x<a$. Khi đó ta có
+
+$l'(x)=\frac{-2tk}{x^{2}}+\frac{2k}{(a-x)^{2}}=0\Leftrightarrow t(a-x)^{2}=x^{3}\Leftrightarrow \sqrt[3]{t}(a-x)=x\Leftrightarrow x=\frac{a\sqrt[3]{t}}{1+\sqrt[3]{t}}$ (m).
+
+Vì trong khoảng $(0;a)$, đạo hàm đổi dấu từ âm sang dương tại $x=\frac{a\sqrt[3]{t}}{1+\sqrt[3]{t}}$ nên hàm số $l(x)$ đạt giá trị nhỏ nhất tại giá trị này.
+
+Vậy để vật thể nhận được cường độ ánh sáng ít nhất thì ta cần đặt vật thể các nguồn sáng  có cường độ $tk$ là $\frac{a\sqrt[3]{t}}{1+\sqrt[3]{t}}$ (m) và cách nguồn sáng có cường độ $k$ một khoảng là $a-\frac{a\sqrt[3]{t}}{1+\sqrt[3]{t}}=\frac{a}{1+\sqrt[3]{t}}$ (m).
+}
+
+\nhanxet{
+\begin{itemize}
+\item Giả sử cả hai nguồn sáng đều có cường độ ánh sáng giống nhau, tức là $t=l$, khi đó để vật thể nhận được cường độ ánh sáng ít nhất thì ta cần đặt vật thể cách hai nguồn sáng một khoảng là $\frac{a}{2}$ (m) hay vật thể được đặt ở trung điểm của đoạn thẳng nối hai nguồn sáng.
+\item Nếu chúng ta quan tâm đến vị trí đặt vật thể để nó nhận được cường độ ánh sáng nhiều nhất thì lúc này, vật thể được đặt sát vào nguồn sáng có cường độ lớn hơn.
+
+\end{itemize}
+}
+\end{bt}
+
+Bây giờ, chúng ta sẽ xét một trường hợp phức tạp hơn là vật không được đặt trên đoạn thẳng nối hai nguồn sáng mà được đặt trên một đoạn thẳng song song với đoạn thẳng nối hai nguồn sáng. trong trường hợp như vậy thì các kết quả thu được khá thú vị. Chúng ta sẽ tiếp tục xem xét bài toán dưới đây.
+\begin{bt}
+Cho hai nguồn sáng có cường độ ánh sáng giống nhau được đặt cách nhau $10$ m. Một vật thể được đặt tại điểm $P$ trên đoạn thẳng $AB$ nằm song song với đường thẳng nối hai nguồn sáng cách đường thẳng này một khoảng cách là $d$ m (như hình vẽ.
+\immini{
+ Khi đó, ta nên đặt vật thể ở đâu trên đoạn $AB$ để nó nhận được cường độ ánh sáng chiếu tới là nhỏ nhất?
+}{
+\begin{tikzpicture}
+\def\d{2}
+\path
+(0:0) coordinate (A)
+(0:8) coordinate (B)
+(0:4) coordinate (P)
+(A)++(-90:\d) coordinate (x)
+(B)++(-90:\d) coordinate (y)
+($(A)!.8!(B)$) coordinate (t)
+;
+\draw[|<->|] ($(A)+(-90:.5)$)--($(P)+(-90:.5)$) node[pos=.5,fill=white]{$x$};
+\draw[|<->|] ($(x)+(-90:.5)$)--($(y)+(-90:.5)$) node[pos=.5,fill=white]{$10$ m};
+\draw[|<->|] (t)--++(-90:\d) node[pos=.5,fill=white]{$d$ m};
+\draw (A) node[above]{$A$}--(P) node[above]{$P$}--(B)node[above]{$B$} (x)--(y);
+\foreach \x in {A,B,P,x,y}\fill (\x) circle (.04);
+\end{tikzpicture}
+}
+\loigiai{
+Trước hết, không mất tính tổng quát, để cho đơn giản trong việc tính toán về sau, ta sẽ quy ước các nguồn sáng có cường độ là $k=1$, vật thể được đặt tại điểm $P$ cách $A$ một khoảng là $x$ m, $0\leq x\leq 10$.
+
+Khi đó, tổng cường độ ánh sáng chiếu đến vật thể là
+
+$I_{d}(x)=\frac{1}{x^{2}+d^{2}}+\frac{1}{(10-x)^{2}+d^{2}}=\frac{1}{x^{2}+d^{2}}+\frac{1}{x^{2}-20x+d^{2}+100}$
+
+$I'_{d}(x)=\frac{-2x}{(x^{2}+d^{2})^{2}}-\frac{1(x-10)}{(x^{2}-20x+d^{2}+100)^{2}}$.
+
+Vì việc xét dấu của đạo hàm $I'_{d}(x)$ bằng phương pháp tính toán thuần túy lý thuyết rất khó khăn nên ta chỉ xem xét về một số trường hợp giá trị cụ thể của $d$ và việc xét dấu của đạo hàm sẽ được giải bằng phương pháp đồ thị.
+\begin{itemize}
+\item Xét $d=5$ m, khi đó ta có $I_{5}(x)=\frac{1}{x^{2}+25}+\frac{1}{x^{2}-20x+125}$ và
+
+$I'_{5}(x)=\frac{-2x}{(x^{2}+25)^{2}}-\frac{2(x-10)}{(x^{2}-20x+125)^{2}}$. 
+
+Vẽ đồ thị của các hàm số $I_{5}(x)$ và $I'_{5}(x)$ với $0\leq x\leq 10$ ta được:
+
+\parbox[m]{.4\textwidth}{\centering
+\begin{tikzpicture}[scale=.5]
+\draw 
+(0,0) node[left]{$0$}--(10,0) node[right]{$10$} (0,-3) rectangle (10,3)
+(0,3) node[above left]{$0,005$}
+(0,-3) node[below left]{$-0,006$}
+(5,0) node[above left]{$5$}
+(7,1.75) node[left]{$I'_{5}(x)$}
+(0,1) parabola bend (2.5,-1.5) (5,0) parabola bend (7.5,1.5) (10,-1)
+;
+\foreach \x in {2,4,6,8}\draw (\x,.1)--++(0,-.2);
+\path (current bounding box.north) node[above]{Đồ thị của hàm số $I'_{5}(x)$};
+\end{tikzpicture}
+}\hfill\parbox[m]{.4\textwidth}{\centering
+\begin{tikzpicture}[scale=.5]
+\draw 
+(0,0) node[left]{$0$}--(10,0) node[right]{$10$} (0,-1) rectangle (10,5)
+(0,5) node[above left]{$0,005$}
+(0,-1) node[below left]{$-0,001$}
+(5,3.25) node[above]{$I_{5}(x)$}
+(0,4) .. controls +(10:1) and +(180:1.5) .. (5,3)
+.. controls +(0:1.5) and +(170:1) .. (10,4)
+;
+\foreach \x in {2,4,6,8}\draw (\x,.1)--++(0,-.2);
+\path (current bounding box.north) node[above]{Đồ thị của hàm số $I_{5}(x)$};
+\end{tikzpicture}
+}
+
+Dựa vào đồ thị của hàm số $I'_{5}(x)$ thì ta thấy tại $x=5$, đạo hàm đổi dấu từ âm sang dương nên hàm số $I_{5}(x)$ đạt cực tiểu tại $x=5$. Hơn nữa, dựa vào đồ thị của hàm số $I_{5}(x)$ thì ta thấy hàm số đạt giá trị nhỏ nhất tại $x=5$ và 
+
+$I_{5}(5)=\frac{5^{2}+25}+\frac{1}{5^{2}-20\cdot 5+125}=\frac{1}{50}+\frac{1}{50}=\frac{1}{25}$. 
+
+Điều này có nghĩa là nếu vật thể được đặt tại trung điểm của đoạn thẳng $AB$ thì vật thể nhận được cường độ ánh sáng ít nhất từ hai nguồn sáng.
+\item Xét $d=10$ m, khi đó ta có
+
+$I_{10}(x)=\frac{1}{x^{2}+100}+\frac{1}{x^{2}-20x+200}$ và $I'_{10}(x)=\frac{-2x}{(x^{2}+100)^{2}}-\frac{2(x-10)}{(x^{2}-20x+200)^{2}}$
+
+Vẽ đồ thị của các hàm số $I_{10}(x)$ và $I'_{10}(x)$ với $0\leq x\leq 10$ ta được:
+
+\parbox[m]{.4\textwidth}{\centering
+\begin{tikzpicture}[scale=.5]
+\draw 
+(0,0) node[left]{$0$}--(10,0) node[right]{$10$} (0,-3) rectangle (10,3)
+(0,3) node[above left]{$0,006$}
+(0,-3) node[below left]{$-0,006$}
+(5,0) node[above left]{$5$}
+(2,2.25) node[right]{$I'_{10}(x)$}
+(0,2.5)..controls +(-70:1) and +(170:1) .. (5,0) 
+.. controls +(-10:1) and +(110:1)..(10,1)
+;
+\foreach \x in {2,4,6,8}\draw (\x,.1)--++(0,-.2);
+\path (current bounding box.north) node[above]{Đồ thị của hàm số $I'_{10}(x)$};
+\end{tikzpicture}
+}\hfill\parbox[m]{.4\textwidth}{\centering
+\begin{tikzpicture}[scale=.5]
+\draw 
+(0,0) node[above left]{$0$}--(10,0) node[right]{$10$} (0,0) rectangle (10,6)
+(0,6) node[above left]{$0,017$}
+(0,0) node[below left]{$0,014$}
+(7,4) node[above]{$I_{10}(x)$}
+(0,1.5) to[out=60, in=120] (10,1.5)
+;
+\foreach \x in {2,4,6,8}\draw (\x,.1)--++(0,-.2);
+\path (current bounding box.north) node[above]{Đồ thị của hàm số $I_{10}(x)$};
+\end{tikzpicture}
+}
+
+Dựa vào đồ thị  của hàm số $I'_{10}(x)$ thì ta thấy tại $x=5$, đạo hàm đổi dấu từ dương sang âm nên hàm số $I_{10}(x)$ đạt cực đại tại $x=5$. Hơn nữa, dựa vào đồ thị của hàm số $I_{10}(x)$ thì ta thấy hàm số đạt giá trị lớn nhất tại $x=5$ và
+
+$I_{10}(5)=\frac{1}{5^{2}+100}+\frac{1}{5^{2}-20\cdot 5+200}=\frac{1}{125}+\frac{1}{125}=\frac{2}{125}$.
+
+Điều này có nghĩa là nếu vật thể được đặt tại trung điểm của đoạn thẳng  $AB$ thì vật thể nhận được cường độ ánh sáng nhiều nhất từ hai nguồn sáng.
+
+Giá trị nhỏ nhất $I_{10}(x)$ đạt được tại các điểm $x=0$ và $x=10$, giá trị nhỏ nhất là $I_{10}(0)=I_{10}(10)=\frac{3}{200}$.
+
+Như vậy, trong trường hợp này để vật thể nhận được cường độ ánh sáng ít nhất từ hai nguồn sáng thì cần đặt vật thể  tại $A$ hoặc tại $B$.
+
+\item Từ hai kết quả ở trên, ta thấy giá trị nhỏ nhất của cường độ ánh sáng chiếu đến vật thể thay đổi từ vị trí trung điểm của đoạn thẳng $AB$ trong trường hợp $d=5$ đến vị trí hai đầu mút của đoạn $AB$ trong trường hợp $d=10$. Như vậy, sẽ có một giá trị $d$ nào đó ($5<d<10$) mà vật thể nhận được cường độ ánh sáng ít nhất tại trung điểm của đoạn thẳng $AB$ và tại đầu mút của đoạn thẳng này. Giá trị $d$ đó phải thỏa mãn phương trình $I_{d}(0)=I_{d}(10)=I_{d}(5)$. Ta có
+\begin{align*}
+I_{d}(0)=I_{d}(10)=I_{d}(5)&\Leftrightarrow \frac{1}{d^{2}}+\frac{1}{d^{2}+100}=\frac{2}{d^{2}+25} \\
+&\Leftrightarrow (d^{2}+25)(d^{2}+100)+d^{2}(d^{2}+25)=2d^{2}(d^{2}+100) \\
+&\Leftrightarrow d^{4}+125d^{2}+2500+d^{4}+25d^{2}=2d^{4}+200d^{2} \\
+&\Leftrightarrow d^{2}=50\Leftrightarrow d=5\sqrt{2} \\
+\end{align*}
+Như vậy, điểm mà tại đó giá trị nhỏ nhất của cường độ ánh sáng đến vật thể thay đổi đột ngột từ trung điểm đến các điểm cuối của đoạn thẳng $AB$ xảy ra khi $d=5\sqrt{2}\simeq 7,07$ m.
+\end{itemize}
+}
+\nhanxet{Bằng lý luận tương tự, ta cũng có thể nghiên cứu về các vị trí của điểm $P$ trên đoạn thẳng $AB$ sao cho cường độ ánh sáng đến vật thể là lớn nhất.}
+\end{bt}
+
+Sau đây, chúng ta chuyển sang một tình huống khác là đèn sẽ được đặt trên cao. Đây là tình huống diễn ra nhiều trong thực tế. Chẳng hạn như trong hệ thống giao thông, tại các giao lộ mà có vòng xoay giao thông thì người ta phải đặt các cột đèn ở chính giữa vòng xoay đó để chiếu sáng cho giao lộ. Theo cách hiểu thông thường, chúng ta sẽ nghĩ rằng, cột đèn càng thấp thì cường độ ánh sáng tại các điểm trên giao lộ sẽ càng lớn. Do đó, chỉ cần thiết kế cột đèn càng thấp càng tốt. Tuy nhiên trên thực tế, khi cột đèn càng thấp xuống thì những điểm ở gần cột đèn sẽ nhận được cường độ ánh sáng càng nhiều nhưng những điểm ở xa cột đèn lại tối hơn. Nhất là những điểm ở đường biên của vòng xoay. Rõ ràng, điều chúng ta mong muốn là cường độ ánh sáng không chỉ lớn tại các vị trí gần cột đèn mà còn phải lớn tại cả các điểm trên đường biên của vòng xoay để đảm bảo an toàn cho việc giao thông. Như vậy, một câu hỏi tự nhiên được đặt ra là: Với bán kính cho trước của vòng xoay giao thông thì cột đèn cần cao bao nhiêu là hợp lí? chúng ta hãy xem xét bài toán mới sau đây:
+
+\begin{bt}
+\immini{
+Một cột điện cao áp với chiều cao $h$ m có gắn một chiếc đèn ở đỉnh và được đặt chính giữa  tại một vòng xoay có hình tròn bán kính $20$ m (như hình vẽ). Để các điểm biên trên vòng xoay nhận được cường độ ánh sáng nhiều nhất thì cột đèn phải có chiều cao là bao nhiêu?
+}{
+\begin{tikzpicture}
+\def\a{3.5}\def\b{1.5}\def\h{3.5}
+\draw[fill=gray!30] (0:0) ellipse ({\a} and {.25*\a});
+\draw 
+(0,0) ellipse ({\b} and {.25*\b})
+(0:0)--(90:\h) node[pos=.4,left]{$h$}
+--(0:\a) node[right]{$P$} node[pos=.5,above right]{$d$}--cycle node[pos=.5,above]{$20$}
+(.2,\h-.5) node{$\theta$}
+;
+\end{tikzpicture}
+}
+\loigiai{
+Giả sử nguồn sáng có cường độ ánh sáng là $k$, khi đó độ sáng tại một điểm bất kỳ trên vòng xoay cách nguồn sáng một khoảng cách $d$ là $I=\frac{k\cos\theta}{d^{2}}=\frac{k\cdot\frac{h}{d}}{d^{2}}=k\frac{h}{d^{2}}$. Để các điểm biên trên vòng xoay nhận được cường độ ánh sáng nhiều nhất thì hàm số
+
+$I(h)=k\frac{h}{\left(\sqrt{20^{2}+h^{2}}\right)^{3}}=k\frac{h}{\left(\sqrt{400+h^{2}}\right)^{3}}$ phải đạt giá trị lớn nhất. Ta có
+
+$I'(h)=k\frac{(400+h^{2})^{\frac{3}{2}}-\frac{3}{2}\cdot h(400+h^{2})^{\frac{1}{2}}\cdot 2h}{(400+h^{2})^{3}}=k\frac{(400+h^{2})^{\frac{1}{2}}(400+h^{2}-3h^{2})}{(400+h^{2})^{3}}$
+
+$=k\frac{(400-2h^{2})}{(400+h^{2})^{\frac{5}{2}}}$.
+
+Vậy $I'(h)=0\Leftrightarrow 400-2h^{2}=0\Leftrightarrow h=10\sqrt{2}$. Do đó, để các điểm biên trên vòng xoay nhận được nhiều ánh sáng nhất thì cột đèn cần phải có chiều cao là $h=10\sqrt{2}\simeq 14,1$ m. 
+}
+\nhanxet{
+Trong trường hợp bán kính của vòng xoay là $\alpha$ thì bằng cách lý luận tương tự như trên, để các điểm biên của vòng xoay nhận được nhiều ánh sáng nhất thì cột đèn cần phải có chiều cao là $h=\frac{\alpha\sqrt{2}}{2}$.
+
+\immini{Giả sử nguồn sáng có cường độ ánh sáng là $k$, được treo trên cao cách mặt đất một khoảng là $h$, thế thì vật được chiếu sáng tại điểm $P$ có cường độ ánh sáng là $I=\frac{k\cos\theta}{d^{2}}$, trong đó góc $\theta$ và khoảng cách $d$ được thể hiện như trong hình vẽ. 
+}{
+\begin{tikzpicture}
+\def\a{2}\def\b{1}
+\draw[fill=gray!30] (0:0) ellipse ({\a} and {.25*\a});
+\draw 
+(0,0) ellipse ({\b} and {.25*\b})
+(0:0)--(90:2) node[pos=.5,left]{$h$}
+--(0:\a) node[right]{$P$} node[pos=.5,above right]{$d$}--cycle
+(.2,1.5) node{$\theta$}
+;
+\end{tikzpicture}
+} 
+
+Trong trường hợp $h=0$, tức là nguồn sáng để sát trên mặt đất thì $\theta=0$ và do đó $\cos\theta=1$. Khi đó, vật được chiếu sáng tại điểm $P$ có cường độ ánh sáng  là $I=\frac{k}{d^{2}}$, tức là cường độ ánh sáng của vật được chiếu sáng tỉ lệ thuận với cường độ ánh sáng của nguồn sáng và tỷ lệ nghịch với bình phương khoảng cách từ vật đến nguồn sáng.
+}
+\end{bt}
+\section{Ứng dụng của phép tính vi phân trong sinh học}
+Ngoài các ứng dụng trong thực tiễn hay trong vật lý, phép tính đạo hàm còn có nhiều  ứng dụng khác để nghiên cứu  các hiện tượng  sinh học, chẳng hạn như tính lượng ni-tơ hợp lí để bón cho cánh đồng, tính cường độ ánh sáng thích hợp cho cây quang hợp. Nghiên cứu vận tốc bơi ngược dòng của cá, cách xây tổ của con ong, đường bay hiệu quả nhất của các loài  chim và cấu tạo hệ thống mạch máu trong cơ thể người,\ldots
+\begin{bt}
+Mô hình sử dụng cho một sản lượng $Y$ của một nông vụ được biểu diễn dưới dạng hàm số theo nồng độ ni-tơ $N$ có trong đất (đo bằng đơn vị thích hợp) được cho bởi hàm số $Y=\frac{kN}{1+N^{2}}$, trong đó $k$ là một hằng số dương. Hỏi mức độ ni-tơ nào là tốt nhất cho cánh đồng?
+\loigiai{
+Ta có $Y$ là một hàm số của biến $N$ nên ta cần tìm $N$ để $Y$ đạt giá trị lớn nhất với điều kiện $N\ge 0$.
+
+Do $Y'=\frac{k(1+N^{2})-2kN^{2}}{(1+N^{2})^{2}}=\frac{k(1-N^{2})}{(1+N^{2})^{2}}=\frac{k(1-N)(1+N)}{(1+N^{2})^{2}}$
+
+nên $Y'>0\Leftrightarrow 0\leq N\leq 1$ và $Y'<0\Leftrightarrow N>1$. Do đạo hàm đổi dấu từ dương sang âm tại $N=1$ nên $Y$ đạt giá trị lớn nhất khi $N=1$ và $Y(1)=\frac{k}{2}$. Vậy chúng ta cần bón một lượng ni-tơ $N=1$ thì tốt nhất cho cánh đồng.
+}
+\end{bt}
+\begin{bt}
+Tốc dộ quang hợp (tính bằng mg carbon/m$^{3}$/h) của một loài thực vật nổi được mô hình hóa bằng hàm số $P=\frac{100I}{I^{2}+I+4}$, trong đó $I$ là cường độ ánh sáng. Hỏi với cường độ ánh sáng là bao nhiêu thì $P$ cực đại?
+\loigiai{
+Ta có $P$ là một hàm số của biến $I$ nên ta cần tìm $I$ để $P$ đạt giá trị lớn nhất với điều kiện $I\geq 0$.
+
+Do $P'=\frac{100(I^{2}+I+4)-100I(2I+1)}{(I^{2}+I+4)^{2}}=\frac{-100(I^{2}-4)}{(I^{2}+I+4)^{2}}=\frac{-100(I+2)(I-2)}{(I^{2}+I+4)^{2}}$ nên 
+
+$P'>0\Leftrightarrow 0\leq I\leq 2$ và $P'<0\Leftrightarrow I>2$. Do đạo hàm đổi dấu từ dương sang âm tại $I=2$ nên $P$ đạt giá trị lớn nhất khi $I=2$ và $P(2)=20$.
+
+Vậy để $P$ cực đại thì cường độ ánh sáng cần có là $I=2$.
+}
+\end{bt}
+\begin{bt}
+Khi một con cá bơi trong dòng nước với một khoảng cách nào đó thì nó sẽ cố gắng tối thiểu hóa năng lượng cần thiết để bơi. Nếu vận tốc dòng nước chảy là $u$ (m/s) và vận tốc bơi ngược dòng của con cá là $v$ (m/s) ($v>u$) thì để bơi ngược dòng được một khoảng cách $L$, con cá cần một năng lượng là $E(v)=\alpha v^{3}\cdot\frac{L}{v-u}$, trong đó $\alpha$ là hằng số tỷ lệ. Để phải bỏ ra mọt năng lượng ít nhất thì con cá cần bơi một vận tốc bằng bao nhiêu?
+\loigiai{
+Ta có
+
+$E(v)=\alpha v^{2}\cdot \frac{L}{v-u}\Rightarrow E'(v)=\alpha L\frac{(v-u)\cdot 3v^{2}-v^{3}}{(v-u)^{2}}=0$
+
+$\Leftrightarrow 3(v-u)v^{2}-v^{3}=0\Leftrightarrow v=\frac{3}{2}u$.
+
+Do đạo hàm đổi dấu từ âm sang dương tại $v=\frac{3}{2}u$ nên $E(v)$ đạt giá trị nhỏ nhất tại giá trị này. Vì vậy, để phải bỏ ra một năng lượng ít nhất thì con cá cần bơi một vận tốc $v=\frac{3}{2}u$.
+
+{\itshape Lưu ý:} Kết quả này được kiểm tra lại bằng thực nghiệm. Trong thực tế, một con cá bơi ngược dòng  thường có vận tốc lớn hơn vận tốc dòng nước $50\%$.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Trong một tổ ong, một lỗ ong là một lăng kính lục giác, một đầu mở  còn một đầu tạo thành góc tam diện (như hình vẽ). Ong xây các lỗ này như là cách làm tối thiểu hóa diện tích bề mặt, vì vậy sẽ sử dụng lượng sáp ong ít nhất để xây tổ. Nghiên cứu về các lỗ ong này cho thấy góc đỉnh $\theta$ nhất quán một cách đáng kinh 
+}{
+\begin{tikzpicture}
+\def\a{1.25}
+\def\h{4}
+\path
+(0:0) coordinate (o)
+(0:\a) coordinate (a)
+(25:.75*\a) coordinate (b)
+++(180:\a) coordinate (c)
+($(a)!2!(o)$) coordinate (d)
+($(b)!2!(o)$) coordinate (e)
+($(c)!2!(o)$) coordinate (f)
+(o)++(90:\h) coordinate (o1)
+(a)++(90:.6*\h) coordinate (a1)
+(b)++(90:.75*\h) coordinate (b1)
+(c)++(90:.6*\h) coordinate (c1)
+(d)++(90:.7*\h) coordinate (d1)
+(e)++(90:.6*\h) coordinate (e1)
+(f)++(90:.7*\h) coordinate (f1)
+;
+\fill[gray!30] (a)--(a1)--(b1)--(o1)--(d1)--(d)--(e)--(f)--cycle;
+\foreach \x/\y in {b/b1,c/c1,o/o1,a/d,b/e,c/f,b1/c1,c1/d1,a/b,b/c,c/d}\draw[dashed] (\x)--(\y);
+\fill[yellow!50,opacity=.5] (a)--(a1)--(f1)--(f) (d)--(d1)--(e1)--(e) (o1)--(b1)--(a1)--(f1);
+\fill[yellow!50,opacity=.3] (e)--(e1)--(f1)--(f) (o1)--(d1)--(e1)--(f1);
+\foreach \x/\y in {a/a1,d/d1,e/e1,f/f1,a/f,f/e,e/d,d1/o1,d1/e1,e1/f1,f1/a1,a1/b1,b1/o1,f1/o1}\draw (\x)--(\y);
+\path
+(current bounding box.south) node[below]{$S$}
+(a) node[below right, align=center]{mặt trước \\ lỗ ong}
+(d1) node[above left, align=center]{mặt sau \\ lỗ ong}
+(b1) node[right, align=center]{góc tam \\ diện $\theta$}
+;
+\end{tikzpicture}
+}
+ngạc. Dựa trên cấu trúc hình học của lỗ ong, chúng ta chứng minh được diện tích bề  mặt $S$ của lỗ ong là $S=6sh-\frac{3}{2}s^{2}\cot\theta+\frac{3\sqrt{3}}{2}s^{2}\cdot\frac{1}{\sin\theta}$, trong dó $s$ là chiều dài các cạnh của lục giác, $h$ là chiều cao, $s$ và $h$ đều là hằng số. Vậy để tối thiểu hóa diện tích bề mặt, con ong đã xây một góc $\theta$ bằng bao nhiêu?
+\loigiai{
+Do $S=6sh-\frac{3}{2}s^{2}\cot\theta+\frac{3\sqrt{3}}{2}s^{2}\cdot\frac{1}{\sin\theta}$ nên
+
+$S'(\theta)=\frac{3}{2}s^{2}\cdot\frac{1}{\sin^{2}\theta}-3s^{2}\cdot\frac{\sqrt{3}}{2}\cdot\frac{\cos\theta}{\sin^{2}\theta}=\frac{3}{2}s^{2}\cdot\frac{1}{\sin^{2}\theta}(1-\sqrt{3}\cos\theta)$
+
+$S'(\theta)=0\Leftrightarrow \cos\theta=\frac{1}{\sqrt{3}}\Leftrightarrow \theta=\arccos\left(\frac{1}{\sqrt{3}}\right)\simeq 0,995$. Vì đạo hàm đổi dấu từ âm sang dương khi $\cos\theta=\frac{1}{\sqrt{3}}$ nên $S$ đạt giá trị nhỏ nhất tại giá trị này. Vậy để tối thiểu hóa diện tích bề mặt, con ong đã xây một góc $\theta \simeq 0,995$(rad)$\simeq 55^{\circ}$.
+
+Khi $\cos\theta =\frac{1}{\sqrt{3}}$ thì $\cot\theta=\frac{1}{\sqrt{2}}$ và $\frac{1}{\sin\theta}=\frac{\sqrt{3}}{\sqrt{2}}$ nên diện tích bề mặt trong trường hợp này sẽ là
+
+$S=6sh-\frac{3}{2}s^{2}\cdot\frac{1}{\sqrt{2}}+\frac{3\sqrt{3}}{2}s^{2}\cdot \frac{\sqrt{3}}{\sqrt{2}}=6sh+\frac{6}{2\sqrt{2}}s^{2}=6s\left(h+\frac{1}{2\sqrt{2}}s\right)$.
+}
+\end{bt}
+\begin{bt}
+\immini{
+Theo các nhà điểu cầm học, khi bay ngang qua mặt nước, chim phải tiêu tốn năng lượng  hơn so với khi bay ngang qua đất liền và theo bản năng, chim luôn chọn đường bay ít tiêu tốn năng lượng nhất.
+}{
+\begin{tikzpicture}
+\path
+(0:0) coordinate (B)
+(90:3) coordinate (S)
+(0:2.5) coordinate (C)
+(0:6.5) coordinate (D)
+;
+\draw[dashed] (B) node[below left]{$B$}--(S) node[above]{Đảo} node[pos=.5,left]{$5$ km} (B)--(C) node[above right]{$C$};
+\draw (S)--(C)--(D) node[above right]{$D$} node[below right]{Tổ};
+\draw[|<->|] (0,-.75)--(6.5,-.75) node[pos=.5,fill=white]{$13$ km};
+\foreach \x in {S,B,C,D}\fill (\x) circle (.04);
+\end{tikzpicture}
+}
+ Một con chim cất cánh từ đảo cách điểm $B$ trên bờ $5$ km (như hình vẽ) bay đến điểm $C$ trên bờ và sau đó bay dọc theo bờ biển cho đến tổ $D$. Giả sử con chim chọn đường bay theo bản năng sao cho tối thiểu hóa năng lượng tiêu thụ. Điểm $B$ và điểm $D$ cách nhau $13$ km.
+\begin{enumerate}[a)]
+\item Giả sử năng lượng dùng để bay qua vùng nước nhiều gấp $1,4$ lần năng lượng bay qua vùng đất liền thì con chim phải bay đến điểm $C$ nằm ở đâu để năng lượng mà nó tiêu thụ là nhỏ nhất trong hành trình bay về tổ?
+\item Gọi $W$ và $L$ lần lượt là năng lượng (J/km) mà con chim sử dụng để bay qua vùng nước và đất liền. Tỷ số $\frac{W}{L}$ lớn cho chúng ta biết gì về chuyến bay của con chim? Tỷ số đó nhỏ thì thế nào? Xác định tỷ số $\frac{W}{L}$ tương ứng với năng lượng tiêu thụ nhỏ nhất.
+\item Tỷ lệ $\frac{W}{L}$ phải là bao nhiêu để chú chim bay thẳng từ tổ của nó ở điểm $D$? tỷ số $\frac{W}{L}$ là bao nhiêu để chú chim bay đến điểm $B$ rồi bay dọc bờ biển về điểm $D$?
+\item Nếu các nhà điểu cầm học quan sát thấy một loài chim đến bờ biển cách điểm $B$ khoảng $4$ km, hỏi năng lượng mà nó đã dùng để bay qua vùng nước cao gấp mấy lần so với năng lượng dùng bay qua vùng đất liền?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Giả sử $k$ là năng lượng mà con chim phải bỏ ra khi nó bay được $1$ km trên đất liền thì năng lượng mà nó phải bỏ ra  khi nó bay được $1$ km trên mặt nước là $1,4$k.
+\immini{
+Đặt $BC=x$, khi đó tổng năng lượng  mà nó phải bỏ ra để bay từ đảo về đến tổ sẽ là $E(x)=1,4k\sqrt{25+x^{2}}+k(13-x)$ với $0\leq x\leq 13$.
+
+Ta có $E'(x)=\frac{1,4kx}{\sqrt{25+x^{2}}}-k$
+}{
+\begin{tikzpicture}
+\path
+(0:0) coordinate (B)
+(90:3) coordinate (S)
+(0:1.5) coordinate (C)
+(0:6.5) coordinate (D)
+;
+\draw (B) node[below left]{$B$}--(S) node[above]{Đảo} node[pos=.5,left]{$5$} (B)--(C) node[above right]{$C$} node[pos=.5,below]{$x$};
+\draw (S)--(C) node[pos=.5,right]{$\sqrt{x^{2}+25}$}--(D) node[above right]{$D$}node[pos=.5,below]{$13-x$};
+\foreach \x in {B,C,D}\fill (\x) circle (.04);
+\end{tikzpicture}
+}
+
+$\Rightarrow E'(x)=0\Leftrightarrow 1,4kx=k\sqrt{25+x^{2}}\Leftrightarrow 1,96x^{2}=25+x^{2}$,
+
+suy ra $x^{2}=\frac{5}{\sqrt{0,96}}\simeq 5,1$. 
+
+Lúc này, $E(5,1)=1,4k\sqrt{25+5,1^{2}}+k(13-5,1)\simeq 17,9k$.
+
+Với $x=13$ thì $E(13)=1,4k\sqrt{25+13^{2}}\simeq 19,5k$.
+
+Với $x=0$ thì $E(0)=1,4k\sqrt{25}+13k=20k$.
+
+Do dó, để tổng năng lượng mà nó phải bỏ ra để bay từ đảo về đến tổ là nhỏ nhất thì nó phải bay đến tại một điểm $C$ cách $B$ một khoảng $5,1$ km.
+\item Nếu $\frac{W}{L}$ lớn thì con chim sữ bay tới điểm $C$ gần điểm $B$ hơn điểm $D$ để tối thiểu hóa năng lượng trong thời gian bay qua vùng nước. Nếu $\frac{W}{L}$ nhỏ thì con chim sẽ bay tới điểm $C$ gần điểm $D$ hơn điểm $B$ để tối thiểu hóa khoảng cách bay. Ta có 
+
+$E(x)=W\sqrt{25+x^{2}}+L(13-x)\Rightarrow E'(x)=\frac{Wx}{\sqrt{25+x^{2}}}-L=0\Leftrightarrow \frac{W}{L}=\frac{\sqrt{25+x^{2}}}{x}$.
+
+Với quan hệ giữa $W$ và $L$ này thì cũng lý luận tương tự như câu a), ta có tổng năng lượng mà nó phải bỏ ra để bay từ đảo về tổ là nhỏ nhất khi nó bay đến điểm $C$ cách $B$ một khoảng là $x$ nếu tỷ số $\frac{W}{L}=\frac{\sqrt{25+x^{2}}}{x}$.
+\item Nếu bay thẳng trực tiếp tới $D$ thì $x=13$ km, khi đó $\frac{W}{L}=\frac{\sqrt{25+13^{2}}}{13}\simeq 1,07$. Nếu bay trực tiếp tới $B$ thì giá trị $\frac{W}{L}$ không tồn tại nhưng ta có $\lim\limits_{x\to 0^{+}}\frac{W}{L}=\infty$. Điều này có nghĩa  là nếu chim bay đến một điểm trên bờ mà gần $B$ thì tổng của năng lượng phải bỏ ra là nhỏ nhất khi tỷ số $\frac{W}{L}$ rất lớn. 
+\item Khi một loài chim bay đến bờ cách điểm $B$ khoảng $4$ km thì $\frac{W}{L}=\frac{\sqrt{25+4^{2}}}{4}\simeq 1,6$, tức năng lượng mà nó dùng để bay qua vùng nước cao khoảng $1,6$ lần so với năng lượng mà nó dùng để bay qua đất liền.
+\end{enumerate}
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Hệ thống mạch máu chứa các mạch máu gồm động mạch chính, động mạch con, mao mạch và tĩnh mạch để giúp đưa máu từ tim đến các cơ quan và ngược lại.
+}{
+\begin{tikzpicture}
+\def\a{8}
+\path
+(0:0) coordinate (B)
+(5,3) coordinate (C)
+(5,0) coordinate (D)
+(-3,0) coordinate (A)
+($(A)!.6!(B)$) coordinate (m1)
+($(B)!.5!(C)$) coordinate (m2)
+;
+\fill[left color=gray!30,right color=gray!60,middle color=gray!10,rotate=31] ($(B)+(90:.5)$) rectangle ($(C)+(-90:.5)$);
+\fill[gray!30,rotate=31] (C) ellipse ({.15} and {.5});
+\fill[top color=gray!30,bottom color=gray!60,middle color=gray!10] ($(A)+(90:.7)$) rectangle ($(D)+(-90:.7)$); 
+\fill[top color=gray!30,bottom color=gray!60,middle color=gray!10] (A) ellipse ({.25} and {.7}) (D) ellipse ({.25} and {.7});
+\draw[dashed]
+(A) node[above]{$A$}--(D) node[below]{$D$}
+(B) node[below]{$B$}--(C) node[above right]{$C$}
+(m1)++(90:1.5) node{Mạch máu chính}
+(B)++(15:1) node{$\theta$}
+;
+
+\draw[|<->|] ($(A)+(0,-1)$)--($(D)+(0,-1)$) node[pos=.5,fill=white]{$a$};
+\draw[|<->|] ($(D)+(1,0)$)--($(C)+(1,0)$) node[pos=.5,fill=white]{$b$};
+\draw[|<->|] (m1)--++(90:.7) node[pos=.5,right]{$r_{1}$};
+\draw[|<->|] (m2)--++(120:.5) node[pos=.5,above right]{$r_{2}$};
+\foreach \x in {A,B,C,D}\fill (\x) circle (.05);
+\end{tikzpicture}
+}
+
+Hệ thống này hoạt động để tối thiểu hóa năng lượng mà tim sử dụng trong quá trình bơm máu. Đặc biệt, năng lượng này giảm khi sức cản của máu giảm. Định luật Poiseuille đưa ra công thức tính sức cản $R$ của máu là $R=D\frac{L}{r^{4}}$, trong đó $L$ và $r$ lần lượt là độ dài và bán kính của mạch máu. $C$ là một hằng số dương xác định bởi dộ nhớt của máu. Một mạch máu có bán kính $r_{1}$ phân nhánh với một góc $\theta$ tạo thành một mạch máu nhỏ hơn với bán kính $r_{2}$ (như hình vẽ). 
+\begin{enumerate}[a)]
+\item Sử dụng định luật Poiseuille để chứng minh rằng sức cản của máu theo con đường $ABC$ là $R=C\left(\frac{a-b\cos\theta}{r_{1}^{4}}+\frac{b}{r_{2}^{4}\sin\theta}\right)$, trong đó $a$ và $b$ là các khoảng cách cho như trong hình.
+\item Chứng minh rằng sức cản này nhỏ nhất khi $\cos\theta=\frac{r_{2}^{4}}{r_{1}^{4}}$.
+\item Tìm góc phân nhánh tối ưu (chính xác đến độ) khi bán kính của mạch máu nhỏ bằng $\frac{2}{3}$ bán kính của mạch máu chính.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Với các số liệu đã cho trong hình vẽ, ta có $\sin\theta=\frac{b}{BC}\Rightarrow BC=\frac{b}{\sin\theta}$.
+
+Mặt khác, ta có $\cos\theta=\frac{BD}{BC}=\frac{a-AB}{BC}\Rightarrow BC=\frac{a-AB}{\cos\theta}$ nên
+
+$b\frac{1}{\sin\theta}=(a-AB)\frac{1}{\cos\theta}\Rightarrow a-AB=b\cos\theta\Rightarrow AB=a-b\cos\theta$.
+
+Vậy tổng sức cản của máu là 
+
+$R(\theta)=C\frac{AB}{r_{1}^{4}}+C\frac{BC}{r_{2}^{4}}=C\left(\frac{a-b\cos\theta}{r_{1}^{4}}+\frac{b}{r_{2}^{4}\sin\theta}\right)$.
+\item Ta có $R'(\theta)=C\left(\frac{b}{r_{1}^{4}\sin^{2}\theta}-\frac{b\cos\theta}{r_{2}^{4}\sin^{2}\theta}\right)=Cb\frac{1}{\sin^{2}\theta}\left(\frac{1}{r_{1}^{4}}-\frac{\cos\theta}{r_{2}^{4}}\right)$.
+
+Do đó
+
+$R'(\theta)=0\Leftrightarrow \frac{1}{r_{1}^{4}}-\frac{\cos\theta}{r_{2}^{4}}\Leftrightarrow \frac{r_{2}^{4}}{r_{1}^{4}}=\cos\theta$. Vì $R'(\theta)>0\Leftrightarrow \frac{1}{r_{1}^{4}}>\frac{\cos\theta}{r_{2}^{4}}\Leftrightarrow \cos\theta<\frac{r_{2}^{4}}{r_{1}^{4}}$
+
+và $R'(\theta)<0\Leftrightarrow \frac{1}{r_{1}^{4}}<\frac{\cos\theta}{r_{2}^{4}}\Leftrightarrow \cos\theta>\frac{r_{2}^{4}}{r_{1}^{4}}$ nên $R(\theta)$ đạt giá trị nhỏ nhất khi $\cos\theta=\frac{r_{2}^{4}}{r_{1}}^{4}$.
+\item Khi $r_{2}=\frac{2}{3}r_{1}$ thì $\cos\theta=\left(\frac{2}{3}\right)^{4}\Rightarrow \theta=\arccos\left(\frac{2}{3}\right)^{4}\simeq 79^{\circ}$.
+\end{enumerate}
+}
+\end{bt}
+\section{Ứng dụng của phép tính vi phân trong kinh tế}
+Ở phần này, ngoài các kiến thức cơ bản đã được đề cập trong Chương 1, trước khi đưa ra các bài toán liên quan đến việc ứng dụng của phép tính vi phân trong kinh tế, chúng tôi sẽ đề cập thêm một số khái niệm liên quan đến các hàm trong kinh tế học
+\begin{enumerate}
+\item Giả sử $C(x)$ là tổng chi phí mà một công ty bỏ ra để sản xuất $x$ đơn vị của một sản phẩm nào đó. Hàm số $C(x)$ được gọi là {\itshape hàm chi phí}. Nếu số lượng sản phẩm được sản xuất tăng lên từ $x_{1}$ đến $x_{2}$ thì chi phí gia tăng là $\Delta C=C(x_{2})-C(x_{1})$ và tốc độ biến thiên trung bình của chi phí là $\frac{\Delta C}{\Delta x}=\frac{C(x_{2})-C(x_{1})}{x_{2}-x_{1}}=\frac{C(x+\Delta x)-C(x)}{\Delta x}$.
+
+Giới hạn của tỷ số $\frac{\Delta C}{\Delta x}$ khi $\Delta x\to 0$ là tốc độ biến thiên tức thời của chi phí theo số sản phẩm được sản xuất mà các nhà kinh tế học gọi là hàm {\itshape chi phí cận biên} (hoặc {\itshape chi phí lề}). Như vậy, hàm chi phí cận biên là $\lim\limits_{\Delta x\to 0}\frac{\Delta C}{\Delta x}=\frac{dC}{dx}$.
+
+Do $X$ thường chỉ lấy các giá trị nguyên nên khái niệm $\Delta x\to 0$ là không có nghĩa, do đó ta thường cho $\Delta x=1$ và $n$ đủ lớn để $\Delta x$ nhỏ so với $n$, khi đó $C'(n)\simeq C(n+1)-C(n)$.
+
+Như vậy, chi phí cận biên để sản xuất ra $n$ đơn vị sản phẩm xấp xỉ bằng chi phí để sản xuất thêm một đơn vị sản phẩm.
+
+Thông thường, hàm chi phí thường được biểu diễn bằng một đa thức $C(x)=a+bx+cx^{2}+dx^{3}$, trong đó $a$ biểu thị các chi phí chung như tiền thuê, phí nhiên liệu, phí bảo trì và những hệ số khác biểu thị chi phí nguyên vật liệu, nhân công,\ldots (chi phí nguyên vật liệu có thể tỉ lệ với $x$ nhưng chi phí nhân công có thể phụ thuộc một phần vào các lũy thừa cao hơn của $x$ do các chi phí làm thêm giờ và sự tăng giảm năng suất khi liên quan đến sản xuất quy mô lớn).
+
+{\itshape Ví dụ:} Một công ty đã tính được hàm chi phí (tính bằng đôla) khi sản xuất ra $x$ sản phẩm là $C(x)=10000+5x+0,01x^{2}$. Thế thì, hàm chi phí cận biên là $C'(x)=5+0,02x$. Do đó, chi phí cận biên khi mức sản xuất $500$ đơn vị sản phẩm là $C'(500)=5+0,02\times 500=15$ (\$)/sản phẩm. Đây là mức tăng của chi phí theo mức sản xuất $500$ sản phẩm và cho phép ta dự báo được chi phí của sản phẩm thứ $501$. Trên thực tế, chi phí khi sản xuất sản phẩm thứ $501$ là 
+
+$C(501)-C(500)=\left[10000+5\cdot 501+0,01\cdot 501^{2}\right]-\left[10000+5\cdot 500+0,01\cdot 500^{2}\right]$ \\ $=15,01$ (\$). Do đó, $C'(500)\simeq C(501)-C(500)$.
+\item Gọi $p(x)$ là giá trên mỗi đơn vị sản phẩm mà công ty quy định nếu bán được $x$ đơn vị. Khi đó, $p(x)$ được gọi là {\itshape hàm cầu} (hay {\itshape hàm giá cả}) và ta hi vọng đó là một hàm số nghịch biến theo $x$. Nếu $x$ đơn vị sản phẩm được bán và giá mỗi đơn vị là $p(x)$ thì tổng doanh thu sẽ là $R(x)=xp(x)$ và $R(x)$ được gọi là {\itshape hàm doanh thu}. Đạo hàm $R'(x)$ của hàm doanh thu $R(x)$ được gọi là {\itshape hàm doanh thu cận biên} (nó chính là tốc độ biến thiên của doanh thu đối với số đơn vị sản phẩm được bán ra).
+
+Nếu ta bán ra được $x$ đơn vị sản phẩm, thì lợi tức tổng cộng là $P(x)=R(x)-C(x)$ và $P(x)$ được gọi là {\itshape hàm lợi nhuận}. Đạo hàm của hàm số lợi nhuận $P'(x)$ là {\itshape hàm lợi nhuận cận biên}.
+
+Sau đây là một số bài toán liên quan đến việc ứng dụng của phép tính vi phân trong kinh tế.
+\end{enumerate}
+\begin{bt}
+Một cửa hàng  đã bán ra $200$ máy ghi đĩa DVD mỗi tuần với giá $350$ (\$)/một máy. Thông tin từ cuộc khảo sát thị trường cho biết nếu người mua được giảm $10$ (\$)/một máy thì số lượng đầu đĩa bán ra sẽ tăng $20$ chiếc/tuần. Tìm hàm cầu và hàm doanh thu. Để tối đa hóa doanh thu thì cửa hàng cần đưa ra mức giảm giá là bao nhiêu?
+\loigiai{
+Nếu $x$ là số máy đĩa DVD được bán mỗi tuần sau khi giảm giá thì doanh số tăng thêm là $x-200$. Với mỗi $20$ đơn vị sản phẩm bán thêm được thì giá sản phẩm lại phải giảm đi $10$ (\$). Vậy cứ bán thêm được một sản phẩm thì giá sẽ giảm đi $\frac{1}{20}\cdot 10$ và hàm cầu sẽ là $p(x)=350-\frac{10}{20}(x-200)=450-\frac{1}{2}x$. Do đó, hàm doanh thu là $R(x)=xp(x)=450x-\frac{1}{2}x$. Vì $R'(x)=450-x$ nên $R'(x)=0\Leftrightarrow x=450$. Do đạo hàm đổi dấu từ dương sang âm tại $x=450$ nên giá trị $x$ này cho ta giá trị lớn nhất của hàm doanh thu. Khi đó, giá của mỗi sản phẩm cần bán sau khi đưa ra mức giảm giá là $p(450)=450-\frac{1}{2}\cdot 450=225$.
+
+Như vậy, để tối đa hóa doanh thu thì cửa hàng cần đưa ra mức giảm giá là $350-225=125$ (\$).
+}
+\end{bt}
+
+\begin{bt}
+Nếu $C(x)$ là chi phí sản xuất $x$ đơn vị của một loại sản phẩm thì {\itshape chi phí trung bình} trên mỗi đơn vị là $c(x)=\frac{C(x)}{x}$.
+\begin{enumerate}[a)]
+\item Chứng minh rằng nếu chi phí trung bình là tối thiểu thì chi phí cận biên sẽ bằng với chi phí trung bình.
+\item Cho $C(x)=16000+200x+4x^{\frac{3}{2}}$ (\$), hãy tìm chi phí, chi phí trung bình, chi phí cận biên nếu mức sản xuất là $1000$ đơn vị sản phẩm. Để tối thiểu hóa được chi phí trung bình thì mức sản xuất là bao nhiêu?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Từ $c(x)=\frac{C(x)}{x}$, ta có $c'(x)=\frac{xC'(x)-C(x)}{x^{2}}$. 
+
+Do đó, $c'(x)=0\Leftrightarrow xC'(x)-C(x)=0\Leftrightarrow C'(x)=\frac{C(x)}{x}=c(x)$ hay chi phí cận biên sẽ bằng với chi phí trung bình.
+\item Vì $C(x)=16000+200x+4x^{\frac{3}{2}}$ nên $c(x)=\frac{16000+200x+4x^{\frac{3}{2}}}{x}$ và \\ $C'(x)=200+6x^{\frac{1}{2}}$.
+
+Do đó:
+\begin{itemize}
+\item Chi phí sản xuất đối với $1000$ đơn vị sản phẩm là
+
+$C(1000)=16000+200\cdot 1000+4\cdot 1000^{\frac{3}{2}}=216000+40000\sqrt{10}$ \\ $\simeq 342491$ (\$).
+\item Chi phí trung bình nếu mức sản xuất đối với $1000$ đơn vị sản phẩm là \\ $c(1000)\simeq 34249$ (\$).
+\item Chi phí cận biên nếu mức sản xuất đối với $1000$ đơn vị sản phẩm là \\ $C'(1000)\simeq 38974$ (\$).
+\item Để mức sản xuất tối thiểu hóa được chi phí trung bình thì theo câu a) ta có \\ $C'(x)=c(x)$ hay $\frac{16000+200x+4x^{\frac{3}{2}}}{x}=200+6x^{\frac{1}{2}} $ \\ $\Leftrightarrow x^{\frac{3}{2}}=8000\Leftrightarrow x=400$ sản phẩm và khi đó, chi phí trung bình tối thiểu sẽ là $c(400)\simeq 320$ (\$).
+\end{itemize}
+\end{enumerate}
+}
+\end{bt}
+
+\begin{bt}
+\begin{enumerate}[a)]
+\item Chứng minh rằng nếu hàm lợi nhuận $P(x)$ đạt cực đại thì doanh thu cận biên bằng với chi phí cận biên.
+\item Nếu $C(x)=16000+500x-1,6x^{2}+0,004x^{3}$ là hàm chi phí và $p(x)=1700-7x$ là hàm cầu, hãy tìm mức sản xuất để tối đa hóa lợi nhuận.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Hàm lợi nhuận là $P(x)=R(x)-C(x)$. Để lợi nhuận đạt giá trị cực đại thì chúng ta cần tìm các điểm tới hạn của $P(x)$, tức là những điểm mà tại đó $P'(x)=0$. Nhưng $P'(x)=R'(x)-C'(x)=0\Leftrightarrow R'(x)=C'(x)$, điều này có nghĩa là doanh thu cận biên bằng chi phí cận biên.
+\item Vì $p(x)=1700-7x$ nên $R(x)=xp(x)=x(1700-7x)=1700x-7x^{2}$. Để tối đa hóa lợi nhuận thì theo câu a) ta có 
+
+$R'(x)=C'(x)\Leftrightarrow 1700-14x=500-3\cdot 2x+0,012x^{2}\Leftrightarrow x=100$. Ta có $R''(100)=-14<-0,8=C''(100)$ nên $P''(100)=R''(100)-C''(100)<0$ hay $x=100$ là giá trị mà tại đó $P(x)$ đạt giá trị cực đại.
+\end{enumerate}
+}
+\end{bt}
+\begin{bt}
+Một đội bóng đá chơi trong một sân vận động có sức chứa $55000$ khán giả. Với giá vé $100$ ngàn đồng, lượng khán giả  trung bình là $27000$. Khi giá vé giảm xuống còn $80$ ngàn đồng thì lượng khán giả trung bình tăng lên $33000$.
+\begin{enumerate}[a)]
+\item Tìm hàm cầu, giả sử rằng đó là hàm tuyến tính.
+\item Giá vé bao nhiêu thì doanh thu đạt tối đa?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Do hàm cầu là hàm tuyến tính nên $p(x)=ax+b$.
+
+Mặt khác, $p(27000)=100000$ và $p(33000)=80000$ nên 
+
+$\begin{cases}27000a+b=100000 \\ 33000a+b=80000\end{cases}$
+
+$\Leftrightarrow \begin{cases}6000a=-2000 \\ 33000a+b=80000\end{cases}\Leftrightarrow\begin{cases}a=\frac{-10}{3}\\[10pt] b=190000\end{cases}$. Vậy $p(x)=\frac{-10}{3}x+190000$.
+\item Tổng doanh thu
+
+$R(x)=xp(x)=\frac{-10}{3}x^{2}+190000x\Rightarrow R'(x)=\frac{-20}{3}x+190000=0$
+
+$\Leftrightarrow x=28500$. Do
+$R''(x)=\frac{-20}{3}<0$ nên tổng doanh thu đạt giá trị lớn nhất khi $x=28500$ và giá vé trong trường hợp này là 
+
+$p(28500)=\frac{-10}{3}\cdot 28500+190000=95000$ đồng. 
+\end{enumerate}
+}
+\end{bt}
+\begin{bt}
+Trong suốt mấy tháng hè, Nam làm và bán vòng cổ trên bãi biển. Mùa hè năm ngoái anh bán với giá $100$ ngàn đồng/chiếc và bán được $20$ chiếc/ngày. Khi anh tăng giá lên $10$ ngàn đồng/chiếc, thì anh thấy doanh số bán giảm đi $2$ chiếc/ngày.
+\begin{enumerate}[a)]
+\item Tìm hàm cầu, giả sử rằng đó là hàm tuyến tính.
+\item Nếu vật liệu làm chiếc vòng tốn khoảng $60$ ngàn đồng/chiếc thì Nam nên bán với giá bao nhiêu để tối đa hóa được lợi nhuận?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Do hàm cầu là hàm tuyến tính nên $p(x)=ax+b$. Mặt khác $p(20)=100000$ và $p(18)=110000$ nên 
+
+$\begin{cases}20a+b=100000 \\ 18a+b =110000\end{cases}\Leftrightarrow \begin{cases}2a=-10000 \\ 18a+b=110000\end{cases}\Leftrightarrow\begin{cases}a=-5000 \\ b=200000\end{cases}$.
+
+Vậy $p(x)=-5000x+200000$. Khi đó, hàm doanh thu 
+
+$R(x)=xp(x)=-5000x^{2}+200000x$. 
+\item Theo giả thiết thì hàm chi phí $C(x)=60000x$ nên hàm lợi nhuận
+
+$P(x)=R(x)-C(x)=-5000x^{2}+200000x-60000x=-5000x^{2}+140000x$.
+
+$\Rightarrow P'(x)=-10000x+140000=0\Leftrightarrow x=14$. Do $P''(x)=-10000<0$ nên giá bán để lợi nhuậnđạt giá trị lớn nhất khi $x=14$ và giá bán trong trường hợp này là $p(14)=-5000\cdot 14+200000=130000$ đồng.
+\end{enumerate}
+}
+\end{bt}
+\begin{bt}
+Một nhà sản xuất bán $1000$ chiếc TV màn hình phẳng/tuần với giá $450$ \$/chiếc. Một cuộc khảo sát thị trường cho thấy nếu người mua được giảm giá $10$\$/chiếc thì số lượng TV bán được sẽ tăng thêm $100$ chiếc/tuần.
+\begin{enumerate}[a)]
+\item Tìm hàm cầu, giả sử rằng đó là hàm tuyến tính.
+\item Công ty cần đưa ra mức giảm giá là bao nhiêu để tối đa hóa doanh thu?
+\item Nếu hàm chi phí hàng tuần là $C(x)=68000+150x$ thì nhà sản xuất cần đưa ra mức giảm giá bao nhiêu để tối đa hóa lợi nhuận?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Do hàm cầu là hàm tuyến tính nên $p(x)=ax+b$. Mặt khác, $p(1000)=450$ và $p(1100)=440$ nên
+
+$\begin{cases}1000a+b=450 \\ 1100a+b=440\end{cases}\Leftrightarrow \begin{cases}100a=-10 \\ 1100a+b=440\end{cases}\Leftrightarrow\begin{cases}a=\frac{-1}{10} \\ b=550\end{cases}$.
+
+Vậy $p(x)=\frac{-1}{10}x+550$.
+\item $R(x)=xp(x)=\frac{-1}{10}x^{2}+550x\Rightarrow R'(x)=-\frac{1}{5}x+550=0\Rightarrow x=2750$
+
+Do đạo hàm đổi dấu từ dương sang âm tại $x=2750$ nên giá trị $x$ này cho ta giá trị lớn nhất của hàm $R(x)$. Do $p(2750)=\frac{-1}{10}\cdot 2750+550=275$ nên để tối đa hóa doanh thu thì nhà sản xuất cần đưa ra mức giảm giá là
+
+$450-275=175$ (\$).
+\item Ta có $C(x)=68000+150x$
+
+$\Rightarrow P(x)=R(x)-C(x)=\frac{-1}{10}x^{2}+550x-68000-150x$
+
+$\Rightarrow P(x)=\frac{-1}{10}x^{2}+400x-68000\Rightarrow P'(x)=\frac{-1}{5}x+400=0\Rightarrow x=2000$. Do đạo hàm đổi dấu từ dương sang âm tại $x=2000$ nên giá trị $x$ này cho ta giá trị lớn nhất của hàm $P(x)$. Vì $p(2000)=350$ nên để tối đa hóa doanh thu thì nhà sản xuất cần đưa ra mức giảm giá là $450-350=100$ (\$). 
+\end{enumerate}
+}
+\end{bt}
+
+\begin{bt}
+Quản lý một tổ hợp căn hộ biết rằng tất cả căn hộ sẽ có người thuê hết nếu phí cho thuê là $800$\$/tháng. Khảo sát thị trường cho thấy rằng bình quân sẽ có một căn hộ trống nếu giá cho thuê tăng thêm $10$\$/căn hộ. Hỏi quản lý cần đưa ra giá cho thuê là bao nhiêu thì sẽ tối đa hóa doanh thu?
+
+\loigiai{
+Gọi $x$ là số căn hộ trống nếu giá cho thuê tăng thêm $10$\$/căn hộ. Khi đó, số căn hộ có người thuê là $100-x$. Do đó, hàm tổng doanh thu là 
+
+$R(x)=(800+10x)(100-x)=-10x^{2}+200x+80000$ với $0\leq x\leq 100$.
+
+Ta có $R'(x)=-20x+200=0\Rightarrow x=10$. Vì $R''(x)=-20<0$ nên hàm $R(x)$ đạt giá trị lớn nhất tại $x=10$ và $R(10)=81000$. Như vậy tổng doanh thu sẽ đạt giá trị lớn nhất khi người đó cho thuê $90$ căn hộ với giá $900$\$/tháng.
+}
+\end{bt}
+\begin{bt}
+Người ta muốn sản xuất một cái thùng dạng hình hộp chữ nhật không có nắp và có thể tích là $10$ m$^{3}$. Cạnh đáy của thùng có chiều dài gấp đôi chiều rộng. Vật liệu dùng làm mặt đáy tốn $500000$ đồng/m$^{2}$. Vật liệu dùng làm các mặt bên tốn $300000$ đồng/m$^{2}$. Tìm chi phí thấp nhất để sản xuất chiếc thùng này.
+\loigiai{
+Giả sử kích thước của thùng ở đáy là $w$ và $2w$, chiều cao là $h$, khi đó thể tích của thùng là $V=2w\cdot 2w\cdot h=2w^{2}h$. Theo giả thiết ta có $10=2w^{2}h$ hay $h=\frac{5}{w^{2}}$. Vậy tổng chi phí để sản xuất chiếc thùng là 
+
+$C(w)=500000\cdot 2w^{2}+300000(2\cdot 2wh+2hw)=1000000w^{2}+1800000wh$ 
+
+$=10000000w^{2}+\frac{9000000}{w}$.
+
+Ta có $C'(w)=2000000w-\frac{9000000}{w^{2}}=\frac{2000000w^{2}-9000000}{w^{2}}=0\Rightarrow w=\sqrt[3]{\frac{9}{2}}$.
+
+Vì $C'(w)>0\Leftrightarrow w>\sqrt[3]{\frac{9}{2}}$ và $C'(w)<0\Leftrightarrow 0<w<\sqrt[3]{\frac{9}{2}}$ nên $C(w)$ đạt giá trị nhỏ nhất tại $w=\sqrt[3]{\frac{9}{2}}$ và giá trị nhỏ nhất đó là 
+
+$C\left(\sqrt[3]{\frac{9}{2}}\right)=1000000\left(\sqrt[3]{\frac{9}{2}}\right)^{2}+\frac{9000000}{\sqrt[3]{\frac{9}{2}}}\simeq 8177043$.
+
+Như vậy chi phí thấp nhất để sản xuất chiếc thùng là $8177043$ đồng.
+} 
+\end{bt}
+
+\begin{bt}
+Khi một con tàu ra khơi, chi phí nhiên liệu tỷ lệ với bình phương vận tốc (dặm/giờ) của nó. Bên cạnh đó, còn có chi phí cố định (phần chi phí không phụ thuộc vào vận tốc) bằng $p$ (đôla/giờ). Hỏi ở vận tốc nào thì tổng chi phí cho một dặm là thấp nhất?
+\loigiai{
+Theo đề ra, ta có chi phí biến đổi (phần chi phí phụ thuộc  vào vận tốc) được biểu thị là $q=kv^{2}$, ở đây $v$ là vận tốc của con tàu (dặm/giờ) và $k$ là một hệ số nào đó ($k>0$). Như vậy, tổng chi phí cho một giờ chạy trên biển  được biểu thị bằng công thức $C=p+q=p+kv^{2}$.
+
+Vì trong một giờ, tàu đi được quãng đường bằng $v$ (dặm) nên chi phí cho mỗi dặm xác định bởi công thức $C_{1}=C_{1}(v)=\frac{C}{v}=\frac{p+kv^{2}}{v}=\frac{p}{v}+kv$.
+
+Như vậy, chi phí cho mỗi dặm là một hàm số của vận tốc $v$. Ta có
+
+$C_{1}(v)=\left(\frac{p}{v}+kv\right)'=-\frac{p}{v^{2}}+k=\frac{kv^{2}-p}{v^{2}}$; 
+
+$C'_{1}(v)=0\Leftrightarrow \frac{kv^{2}-p}{v^{2}}=0\Leftrightarrow\begin{cases}kv^{2}-p=0 \\ v^{2}\neq 0\end{cases}\Leftrightarrow v=\sqrt{\frac{p}{k}}$.
+
+Với giá trị này của $v$, hàm số $C_{1}(v)$ đạt cực tiểu do đạo hàm đổi dấu từ âm sang dương khi đi qua điểm này. Do đó, ở vận tốc này, chi phí cho mỗi dặm sẽ là thấp nhất và bằng $C_{1}=\frac{p}{v}+kv=\frac{p}{\sqrt{p}{k}}=k\sqrt{\frac{p}{k}}=2\sqrt{kp}$.
+}
+\end{bt}
+
+\begin{bt}
+Có một con sông rộng $2$ km chảy từ hướng Tây xuống hướng Đông. Một nhà máy lọc dầu được đặt ở bờ Bắc của con sông. Người ta muốn lắp một đường ống dẫn dầu tới các kho chứa dầu đặt ở bờ Nam con sông, cách nhà máy $6$ km về hướng Đông. Chi phí lắp đặt ống dẫn là $4$ tỷ VNĐ/1 km trên mặt đất để nối đến điểm $P$ ở bờ Bắc và $8$ tyt VNĐ/1 km nếu lắp ống dưới dòng sông nối thẳng từ điểm $P$ đến kho chứa dầu ở bờ Nam. Để tối thiểu hóa chi phí làm đường ống thì điểm $P$ nên được đặt ở vị trí nào?
+\loigiai{
+\immini{ 
+Gọi khoảng cách từ điểm $P$ đến điểm đối diện với kho chứa dầu qua con sông là $x$ ($0\leq x\leq 6$)
+
+Khi đó, số km cần lắp đặt trên mặt đất là $6-x$ còn số  
+}{
+\begin{tikzpicture}
+\draw[dashed] (6,0)--(4.5,2) node[pos=.5,left]{$\sqrt{x^{2}+4}$} (6,0)--(6,2);
+\draw 
+(-1,0)--(7.5,0) (-1,2)--(7.5,2)
+(6,0) rectangle +(.3,-.4) (6.5,0) rectangle +(.3,-.4) (7,0) rectangle +(.3,-.4)
+(0,2) rectangle +(-.3,.5)
+(4.5,2.3) node[above]{$P$}
+;
+\draw[|<->|] (6.25,0)--(6.25,2)node[pos=.5,right]{$2$};
+\draw[|<->|] (0,-.5)--(6,-.5)node[pos=.5,fill=white]{$6$};
+\draw[|<->|] (0,2.3)--(4.5,2.3)node[pos=.5,above]{$6-x$};
+\draw[|<->|] (4.5,2.3)--(6,2.3)node[pos=.5,above]{$x$};
+\path 
+(0,2.4) node[above]{Nhà máy lọc dầu}
+(6.75,-.5) node[below]{Kho chứa dầu}
+;
+\end{tikzpicture}
+}
+
+km cần lắp đặt trên sông là $\sqrt{x^{2}+4}$ (như hình vẽ). Vì vậy, tổng chi phí để lắp đặt đường ống được tính theo đơn vị tỷ đồng là 
+
+$C(x)=4(6-x)+8\sqrt{x^{2}+4}=8\sqrt{x^{2}+4}-4x+24$.
+
+Ta có $C'(x)=\frac{8x}{\sqrt{x^{2}+4}}-4\Rightarrow C'(x)=0\Leftrightarrow \frac{8x}{\sqrt{x^{2}+4}}=4\Leftrightarrow 2x=\sqrt{x^{2}+4}$
+
+$\Leftrightarrow 4x^{2}=x^{2}+4\Leftrightarrow x=\frac{2\sqrt{3}}{3}$. Vì $C'(x)$ đổi dấu từ âm sang dương tại điểm $x=\frac{2\sqrt{3}}{3}$ nên hàm số $C(x)$ đạt giá trị nhỏ nhất tại $x=\frac{2\sqrt{3}}{3}$ và giá trị nhỏ nhất là 
+
+$C\left(\frac{2\sqrt{3}}{3}\right)=\frac{24\sqrt{3}+72}{3}\simeq 38$ (tỷ VNĐ).
+
+Vậy để tối thiểu hóa chi phí làm đường ống thì điểm $P$ nên được đặt cách nhà máy lọc dầu là $6-\frac{2\sqrt{3}}{3}\simeq 4,85$ km về phía đông.
+}
+\end{bt}
+
+\begin{bt}
+Một doanh nghiệp sản xuất ô tô có hàm sản xuất là hàm Cobb-Douglas $Q=K^{\frac{2}{3}}L^{\frac{1}{3}}$ trong đó $K$, $L$ lần lượt là ký hiệu số đơn vị vốn tư bản và số đơn vị lao động mà doanh nghiệp thuê, $Q$ ký hiệu số ô tô sản xuất ra được. Giả sử giá thuê một đơn vị vốn tư bản là $w_{k}$, giá thuê một đơn vị lao động là $w_{l}$ và ngoài chi phí tuê lao động và vốn tư bản, doanh nghiệp còn phải chịu một chi phí cố định là $C_{0}$. Khi đó hàm số $C=w_{k}K+w_{l}L+C_{0}$ mô tả tổng chi phí mà doanh nghiệp phải bỏ ra, thường được gọi là {\itshape hàm chi phí sản xuất}. Năm nay, doanh nghiệp dự định sản xuất $2000$ chiếc ô tô. Để chi phí sản xuất là thấp nhất, chúng ta cần thuê bao nhiêu đơn vị vốn tư bản và bao nhiêu đơn vị lao động trong năm nay, biết rằng $C_{0}=100$, $w_{l}=4$ và $w_{k}=8$?
+\loigiai{
+Theo yêu cầu của bài toán thì chúng ta cần tìm $K$ và $L$ sao cho $C=8K+4L+100$ đạt giá trị nhỏ nhất với điều kiện ràng buộc là $2000=K^{\frac{2}{3}}L^{\frac{1}{3}}$ hay $L=\frac{2000^{3}}{K^{2}}$.
+
+Như vậy $C(K)=8K+4\cdot \frac{2000^{3}}{K^{2}}+100$ với điều kiện $K>0$.
+
+Ta có $C'(K)=8-8\cdot\frac{2000^{3}}{K^{3}}\Rightarrow C'(K)=0\Leftrightarrow 8=8\cdot\frac{2000^{3}}{K^{3}}\Leftrightarrow K=2000$.
+
+Do đạo hàm đổi dấu từ âm sang dương tại $K=2000$. Vậy để chi phí sản xuất thấp nhất thì trong năm nay, chúng ta sẽ thuê $2000$ đơn vị vốn tư bản và $2000$ đơn vị lao động.
+}
+\end{bt}

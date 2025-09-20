@@ -1,0 +1,159 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{ÁP SUẤT KHÍ THEO MÔ HÌNH ĐỘNG HỌC PHÂN TỬ. QUAN HỆ GIỮA ĐỘNG NĂNG PHÂN TỬ VÀ NHIỆT ĐỘ}
+	{2.6.2.5}
+	{\namhoc}
+\end{name}
+
+\subsubsection{Áp suất khí theo mô hình động học phân tử}
+\begin{center}
+	\colorlet{mydarkblue}{blue!50!black}
+	\colorlet{myblue}{blue!30}
+	\colorlet{mydarkred}{red!60!black}
+	\colorlet{myred}{red!30}
+	\colorlet{mydarkgreen}{green!60!black}
+	\colorlet{mygreen}{green!30}
+	\colorlet{mydarkorange}{yellow!40!red}
+	\colorlet{myorange}{yellow!80!red}
+	\colorlet{myyellow}{yellow!80}
+	\colorlet{mygrey}{black!15}
+	\colorlet{mydarkgrey}{black!50}
+	
+	\tikzstyle{piston}=[blue!40!black,top color=blue!40!black!30,bottom color=blue!40!black!30,
+	middle color=blue!50!black!15,shading angle=0]
+	\tikzstyle{walldark}=[blue!25!black,top color=blue!20!black!12,bottom color=blue!20!black!20,shading angle=-30]
+	\tikzstyle{wall}=[blue!20!black,top color=blue!35!black!6,bottom color=blue!25!black!12,shading angle=30]
+	
+	% GAS MOLECULE with vector
+	\tikzset{
+		gasparticle/.pic={
+			\tikzset{/gasparticle/.cd,#1}
+			\draw[-{Latex[length=4,width=3]},cyan,thick] (0,0) -- (\vec);
+			\node[circle,fill,inner sep=1.5,ball color=orange] at (0,0) {};
+		}
+		/gasparticle/.search also={/tikz},
+		/gasparticle/.cd,
+		vec/.store in=\vec, vec={90:0.5},
+	}
+	
+	\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth, line width=1pt]%<DTools>
+		%Gán số liệu.
+%		\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+		
+		\def\canhOC{4};\def\canhHO{2};\def\gocHOC{-130};\def\h{4};\def\xdinhF{0};
+		
+		
+		%Gán tọa độ.
+		\coordinate (O) at (0,0);
+		\coordinate (H) at ($(O)+(\gocHOC:\canhHO)$);
+		\coordinate (D) at ($(H)+(0:\canhOC)$);
+		\coordinate (C) at ($(O)+(0:\canhOC)$);
+		\coordinate (F) at ($(O)+(\xdinhF,\h)$);
+		\coordinate (E) at ($(H)+(\xdinhF,\h)$);
+		\coordinate (A) at ($(D)+(\xdinhF,\h)$);
+		\coordinate (B) at ($(C)+(\xdinhF,\h)$);
+		\draw[-stealth] (C)--++(1,0) node[above] {$x$};
+		\draw[-stealth] (F)--++(0,1) node[left] {$y$};
+		\draw[-stealth] (H)--++(-130:1) node[left] {$z$};
+		\path (A)--(B) node[midway,above left] {$l$};
+		
+		\pic at (2,1) {gasparticle={vec={0:1}}};
+		\pic at (-.2,1) {gasparticle={vec={180:1}}};
+		
+		%Vẽ khối lẳng trụ OHDC.FEAB.
+		\draw (F)--(E)--(H)--(D)--(A)--(B)--cycle (E)--(A) (B)--(C)--(D);
+		\draw[dashed] (O)--(C) (F)--(O)--(H);
+		%Gán nhãn.
+		\foreach \x/\y in {O/180, H/180, D/0, C/-45, F/180, E/180, A/0, B/0}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+	\end{tikzpicture}
+\end{center}
+\begin{enumerate}
+	\item \textbf{Tác dụng của một phân tử khí lên thành bình} 
+	\begin{itemize}
+		\item Xét một lượng khí gồm $N$ phân tử chứa trong một bình lập phương có cạnh $l$, trong hệ tọa độ vuông góc $Oxyz$. 
+		\item Một phân tử khối lượng $m$ chuyển động thẳng đều song song với trục $Ox$ với tốc độ $v$ tới va chạm đàn hồi. 
+		\item Sau va chạm, phân tử chuyển động theo chiều ngược lại với tốc độ có cùng độ lớn $v$ tới thành bình đối diện.
+		\begin{luuy}
+			\begin{itemize}
+				\item Chuyển động của phân tử khí giữa hai lần va chạm liên tiếp có thể được coi là \textbf{chuyển động thẳng đều} vì trong mô hình khí lí tưởng, chúng ta giả định rằng:
+				\begin{itemize}
+					\item Các phân tử khí có kích thước rất nhỏ so với khoảng cách giữa chúng.
+					\item Lực tương tác giữa các phân tử (lực hút, đẩy) là không đáng kể, chúng chỉ tương tác khi va chạm.
+					\item Bỏ qua tác dụng của trọng lực lên các phân tử.
+				\end{itemize}
+				\item Do không có lực nào tác dụng lên phân tử giữa các lần va chạm, theo \textbf{Định luật I Newton}, phân tử sẽ duy trì trạng thái chuyển động của mình, tức là chuyển động thẳng với vận tốc không đổi.
+			\end{itemize}
+		\end{luuy}
+		\item \textbf{Thời gian $\Delta t$ giữa hai va chạm liên tiếp}
+		\begin{itemize}
+			\item Để một phân tử va chạm với thành bình $ABCD$ hai lần liên tiếp, nó phải thực hiện một hành trình khứ hồi:
+			\begin{enumerate}
+				\item Di chuyển từ thành $ABCD$ đến thành đối diện, quãng đường là $l$.
+				\item Va chạm với thành đối diện và bay ngược lại thành $ABCD$, quãng đường là $l$.
+			\end{enumerate}
+			\item Tổng quãng đường phân tử đi được giữa hai lần va chạm vào cùng một thành là $2l$. Với tốc độ không đổi là $v$, thời gian cho hành trình này là:
+			\[ \Delta t = \dfrac{\text{Quãng đường}}{\text{Tốc độ}} = \dfrac{2l}{v} \]
+		\end{itemize}
+		\item \textbf{Độ biến thiên động lượng ($\Delta p$):}
+		\begin{itemize}
+			\item Động lượng của phân tử ngay trước khi va chạm với thành $ABCD$: $p_1 = mv$.
+			\item Sau khi va chạm đàn hồi, phân tử bật ngược lại với cùng tốc độ nhưng ngược chiều, nên động lượng lúc sau là: $p_2 = -mv$.
+			\item Độ biến thiên động lượng của phân tử là: $\Delta p = p_2 - p_1 = -mv - mv = -2mv$.
+		\end{itemize}
+		\item \textbf{Lực do thành bình tác dụng lên phân tử ($F_{\text{tb}}$):}
+		\begin{itemize}
+			\item Áp dụng công thức xung lượng của lực: $F \cdot \Delta t = \Delta p$.
+			\[ F_{\text{tb}} \cdot \dfrac{2l}{v} = -2mv \]
+			\[ \Rightarrow F_{\text{tb}} = \dfrac{-2mv \cdot v}{2l} = -\dfrac{mv^2}{l} \]
+		\end{itemize}
+		\item \textbf{Lực do phân tử tác dụng lên thành bình ($F_{\text{pt}}$):}
+		\begin{itemize}
+			\item Theo \textbf{Định luật III Newton}, lực mà phân tử tác dụng lên thành bình có cùng độ lớn nhưng ngược chiều với lực mà thành bình tác dụng lên phân tử:
+			\[ F_{\text{pt}} = -F_{\text{tb}} = - \left(-\dfrac{mv^2}{l}\right) = \dfrac{mv^2}{l} \]
+		\end{itemize}
+		\item \textbf{Áp suất ($p_m$) do một phân tử tác dụng lên thành bình:}
+		\begin{itemize}
+			\item Áp suất là lực tác dụng trên một đơn vị diện tích.
+			\item Suy ra 
+			\[ p_m =\dfrac{F}{S}=\dfrac{mv^2}{l}\cdot \dfrac{1}{l^2}= \dfrac{m}{V}v^2. \]
+			trong đó
+			\begin{itemize}
+				\item $v$: tốc độ chuyển động của phân tử.
+				\item $V$: thể tích lượng khí.
+			\end{itemize}
+		\end{itemize}
+	\end{itemize}
+	\item \textbf{Tác dụng của $N$ phân tử khí lên thành bình} 
+	\begin{itemize}
+		\item Trung bình mỗi phân tử tác dụng lên thành bình một áp suất
+		\[ \overline{p_m} = \dfrac{m}{V}\cdot \overline{v^2}. \]
+		\begin{itemize}
+			\item Trong đó $\overline{v^2}$ là trung bình của các bình phương tốc độ
+			\[ \overline{v^2} = \dfrac{v_1^2+v_2^2+\cdots+v_N^2}{N}. \]
+			\item Áp suất khí tác dụng lên thành bình (tương ứng với $\dfrac{1}{3}$ lượng phân tử khí di chuyển theo hướng $Ox$)
+			\[ p = \dfrac{N}{3}\overline{p_m} = \dfrac{1}{3}\dfrac{Nm}{V}\overline{v^2} = \dfrac{1}{3}\rho\overline{v^2} = \dfrac{2}{3}\mu\overline{E_\text{đ}}. \]
+			Trong đó
+			\begin{itemize}
+				\item $\rho$: khối lượng riêng của khí (kg/m$^3$).
+				\item $\mu = \dfrac{N}{V}$: mật độ phân tử.
+				\item $\overline{E_\text{đ}} = \dfrac{m\overline{v^2}}{2}$: động năng trung bình của phân tử.
+			\end{itemize}
+		\end{itemize}
+	\end{itemize}
+\end{enumerate}
+
+\subsubsection{Mối quan hệ giữa động năng phân tử và nhiệt độ}
+\begin{itemize}
+	\item Động năng trung bình của phân tử được xác định bằng hệ thức
+	\[ \overline{E_\text{đ}} = \dfrac{3}{2}\dfrac{R}{N_A}T = \dfrac{3}{2}kT. \]
+	\item Hằng số $k$ gọi là hằng số Boltzmann: $k = 1{,}38\cdot 10^{-23}$\,J/K.
+	\item Từ hệ thức trên, rút ra kết luận
+	\begin{itemize}
+		\item Động năng trung bình của phân tử tỉ lệ thuận với nhiệt độ tuyệt đối.
+		\item Các khí có bản chất khác nhau, khối lượng khác nhau nhưng nhiệt độ như nhau thì động năng trung bình của các phân tử bằng nhau.
+		\item Động năng trung bình của phân tử khí càng lớn thì nhiệt độ của khí càng cao.
+		\item Vì $\overline{E_\text{đ}}$ tỉ lệ thuận với $T$ nên ta có thể coi nhiệt độ tuyệt đối là số đo động năng trung bình của phân tử theo một đơn vị khác.
+	\end{itemize}
+\end{itemize}
+
+
+

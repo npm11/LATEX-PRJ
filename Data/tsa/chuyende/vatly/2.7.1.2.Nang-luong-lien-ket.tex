@@ -1,0 +1,179 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{NĂNG LƯỢNG LIÊN KẾT}
+	{2.7.1.2}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\subsubsection{Lực hạt nhân}
+\immini{
+	\begin{itemize}
+		\item Lực tương tác giữa các nucleon trong hạt nhân là lực hút, gọi là lực hạt nhân.
+		\item \textbf{Đặc điểm}
+		\begin{itemize}
+			\item Lực hạt nhân không phải là lực tĩnh điện; không phụ thuộc vào điện tích của nucleon.
+			\item Bán kính tác dụng của lực hạt nhân cỡ $10^{-15}$\,m.
+			\item So với lực điện từ, lực hấp dẫn thì lực hạt nhân có cường độ rất lớn.
+		\end{itemize}
+	\end{itemize}
+}
+{
+	\includegraphics[width=4cm]{image/tsa/3.1.7.2.01}
+}
+
+\subsubsection{Năng lượng liên kết}
+\begin{center}
+	\begin{tikzpicture}[scale=.7, font=\footnotesize,line join=round, line cap=round, >=stealth,transform shape]
+		
+		%Hệ trục Oxy và hàm số cần vẽ
+		\def\xmin{0}     \def\xmax{13}
+		\def\ymin{0}       \def\ymax{11}
+		\def\teny{$E_\text{lkr}$ (MeV)}
+		\def\tenx{$A$}
+		\path
+		(.1,1.11) coordinate (H)
+		(.2,7.07) coordinate (He)
+		(.6,7.68) coordinate (C)
+		(.8,7.98) coordinate (O)
+		(2.8,8.79) coordinate (Fe)
+		(3.15,8.75) coordinate (Cu)
+		(5.35,8.55) coordinate (Ag)
+		(9.85,7.92) coordinate (Au)
+		(11.9,7.57) coordinate (U)
+		(0.35,5.61) coordinate (Li)
+		(.45,6.46) coordinate (Be)
+		(.55,6.93) coordinate (B)
+		(.7,7.48) coordinate (N)
+		(.95,7.78) coordinate (F)
+		(1,8.03) coordinate (Ne)
+		(1.75,8.52) coordinate (Cl)
+		(3.75,8.67) coordinate (As)
+		(4.45,8.65) coordinate (Y)
+		(4.8,8.65) coordinate (Mo)
+		(5.6,8.57) coordinate (Cd)
+		(6.5,8.46) coordinate (Te)
+		(7.05,8.35) coordinate (Pr)
+		(8.2,8.27) coordinate (Dy)
+		(8.9,8.16) coordinate (Hf)
+		(10.45,7.85) coordinate (Bi)
+		;
+		\draw (H)--++(30:1cm) node[above right] {$^2$H};
+		\draw (Li)--++(-10:1cm) ++(-10:5mm) node {$^7$Li};
+		\draw (Be)--++(-30:.5cm)++(-30:5mm) node {$^9$Be};
+		\draw (B)--++(-20:1cm)++(-20:5mm) node {$^{11}$B};
+		\draw (He)--++(5:1cm)++(5:5mm) node {$^{4}$He};
+		\draw (N)--++(5:1.5cm)++(5:3mm) node {$^{14}$N};
+		\draw (O)--++(90:.6cm)++(90:3mm) node {$^{16}$O};
+		\draw (C)--++(100:.5cm)++(100:3mm) node {$^{12}$C};
+		\draw (Ne)--++(80:1cm)++(80:3mm) node {$^{20}$Ne};
+		\draw (F)--++(10:.5cm)++(10:3mm) node {$^{19}$F};
+		\draw (Cl)--++(70:.5cm)++(70:3mm) node {$^{35}$Cl};
+		\draw (Fe)--++(70:.5cm)++(70:3mm) node {$^{56}$Fe};
+		\draw (Cu)--++(60:1cm)++(60:3mm) node {$^{63}$Cu};
+		\draw (As)--++(-80:1cm)++(-80:3mm) node {$^{75}$As};
+		\draw (Y)--++(80:1cm)++(80:3mm) node {$^{89}$Y};
+		\draw (Mo)--++(-80:1cm)++(-80:3mm) node {$^{96}$Mo};
+		\draw (Ag)--++(80:1cm)++(80:3mm) node {$^{107}$Ag};
+		\draw (Cd)--++(-60:1cm)++(-60:3mm) node {$^{112}$Cd};
+		\draw (Te)--++(80:1cm)++(80:3mm) node {$^{130}$Te};
+		\draw (Pr)--++(-80:1cm)++(-80:3mm) node {$^{141}$Pr};
+		\draw (Dy)--++(80:1cm)++(80:3mm) node {$^{164}$Dy};
+		\draw (Hf)--++(-80:1cm)++(-80:3mm) node {$^{178}$Hf};
+		\draw (Au)--++(80:1cm)++(80:3mm) node {$^{197}$Au};
+		\draw (Bi)--++(-80:1cm)++(-80:3mm) node {$^{209}$Bi};
+		\draw (U)--++(120:1cm)++(120:3mm) node {$^{238}$U};
+		
+		
+		\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+		
+		%Vẽ hệ trục
+		\draw[->] (\xmin,0)--(0,0) node[below left]{$O$}--(\xmax,0) node[below]{\tenx};
+		\draw[->] (0,\ymin)--(0,\ymax) node[left]{\teny};
+		%Vẽ các điểm trên trục Ox
+		\foreach \x/\l in {1/20,2/40,3/60,4/80,5/100,6/120,7/140,8/160,9/180,10/200,11/220,12/240}
+		\draw[thin] (\x,4pt)--(\x,0pt) + (-90:3mm) node {$\l$};
+		
+		%Vẽ các điểm trên trục Oy
+		\foreach \y/\l in {1/1,2/2,3/3,4/4,5/5,6/6,7/7,8/8,9/9,10/10}
+		\draw[thin] (4pt,\y)--(0pt,\y) + (180:5mm) node {$\l$};
+		\foreach \x/\g in {H/-90,He/180,C/90,O/0,Fe/-90,Cu/-90,Ag/-90,Au/90,U/90,Li/90,Be/90,B/90,N/90,F/0,Ne/0,Cl/0,As/0,Y/0,Mo/0,Cd/0,Te/0,Pr/0,Dy/0,Hf/0,Bi/0}\fill[red] (\x) circle (1.5pt)+(\g:3mm) node{};
+	\end{tikzpicture}
+\end{center}
+\begin{itemize}
+	\item Năng lượng liên kết hạt nhân bằng năng lượng tối thiểu để tách toàn bộ số nucleon ra khỏi hạt nhân.
+	\item Năng lượng liên kết riêng hạt nhân là năng lượng liên kết tính cho một nucleon
+	\[
+	E_{\text{lkr}} = \dfrac{E_{\text{lk}}}{A}
+	\]
+	\item Năng lượng liên kết riêng càng lớn, hạt nhân càng bền vững.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Thực tế các hạt nhân có số khối $A$ trong khoảng $50$ u đến $90$ u có năng lượng liên kết riêng lớn nhất ($\Delta E_0\approx 8{,}8$ MeV/1 nucleon) nên bền hơn các hạt nhân có số khối ngoài khoảng.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Độ hụt khối}
+\begin{itemize}
+	\item Độ chênh lệch giữa tổng khối lượng của các nucleon tạo thành hạt nhân và khối lượng $m_\text{X}$ của hạt nhân gọi là độ hụt khối của hạt nhân, kí hiệu $\Delta m$
+	\[
+	\Delta m = [Zm_p + (A - Z)m_n] - m_\text{X}.
+	\]
+\end{itemize}
+\vspace*{-18pt}
+\subsubsection{Mối liên hệ giữa năng lượng và khối lượng}
+\vspace*{-6pt}
+\begin{itemize}
+	\item Theo thuyết tương đối của Einstein, một vật khối lượng $m$ thì cũng có năng lượng tương ứng là $E$ và ngược lại
+	\[
+	E = m c^2.
+	\]
+	Trong đó
+	\begin{itemize}
+		\item $E$: năng lượng (J)
+		\item $m$: khối lượng (kg)
+		\item $c$: tốc độ ánh sáng trong chân không ($c \approx 3\cdot 10^8$\,m/s)
+	\end{itemize}
+	\item Một vật có khối lượng $m_0$ ở trạng thái nghỉ sẽ có năng lượng nghỉ:
+	\[
+	E_0 = m_0 c^2
+	\]\vspace*{-18pt}
+	\item Khối lượng tương đối tính của vật có khối lượng $m$\vspace*{6pt}
+	\[
+	m = \dfrac{m_0}{\sqrt{1 - \dfrac{v^2}{c^2}}}
+	\]\vspace*{-6pt}
+	khi $v<<c$ thì $m\approx m_0$.
+	\item Năng lượng toàn phần của hạt khi chuyển động bằng năng lượng nghỉ của hạt cộng với động năng của hạt
+	\[
+	E=E_0+K = m_0c^2+K.
+	\]\vspace*{-12pt}
+	\item Động năng của vật
+	\[
+	K = E - E_0 = (m - m_0)c^2.
+	\]\vspace*{-12pt}
+	\item Năng lượng liên kết của hạt nhân được xác định bởi công thức
+	\[
+	E_{\text{lk}} = E_2 - E_1 = [Zm_p + (A - Z)m_n - m_\text{X}]c^2 = \Delta m c^2.
+	\]	
+\end{itemize}
+%\vspace*{-18pt}
+\begin{luuy}
+	\begin{itemize}
+		\item Khi tính năng lượng liên kết nếu đơn vị của độ hụt khối là (kg) thì ta sẽ tính như sau:
+		\[
+		\Delta E \, (\text{J}) = \Delta m c^2 = \Delta m\, (\text{kg}) \cdot (3 \cdot 10^8)^2.
+		\]\vspace*{-12pt}
+		\item Khi tính năng lượng liên kết nếu đơn vị của độ hụt khối là (u) thì ta sẽ tính như sau:
+		\[
+		\Delta E \, (\text{MeV}) = \Delta m c^2 = \Delta m \cdot 931{,}5.
+		\]\vspace*{-12pt}
+		\item Khi tính năng lượng liên kết nếu đơn vị của độ hụt khối là $\dfrac{\text{MeV}}{c^2}$ thì ta sẽ tính như sau:
+		\[
+		\Delta E \, (\text{MeV}) = \Delta m c^2 = \Delta m \left( \dfrac{\text{MeV}}{c^2} \right) \cdot c^2.
+		\]
+	\end{itemize}
+\end{luuy}\vspace*{-18pt}

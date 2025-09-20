@@ -1,0 +1,205 @@
+\chapter{Một số vấn đề liên quan đến phép tính đạo hàm}
+Khi cho một đường cong có phương trình $y=f(x)$ thì bài toán tìm phương trình tiếp tuyến của đường cong tại điểm $P$ là một bài toán được các nhà toán học rất quan tâm. Bài toán tiếp tuyến đã mở ra một ngành mới của giải tích toán học, đó là phép tính đạo hàm. Những ý tưởng chủ yếu của phép đạo hàm là do nhà toán học Pháp Pierre Fermat (1601-1665) khai sinh và các nhà toán học Anh John Wallis (1616-1703), Isaac Barrow (1630-1677), Isaac Newton (1642-1727) và nhà toán học Đức Gottfried Leibniz (1646-1716) phát triển. Trước khi đi vào xem xét các bài toán  có ứng dụng của phép tính đạo hàm trong Chương 2, chúng tôi trình bày những vấn đề cơ bản nhất về định nghĩa của đạo hàm và một số tính chất cơ bản của nó.
+\section{Định nghĩa đạo hàm và ví dụ}
+\subsection{Định nghĩa}
+Cho hàm số $f(x)$ xác định trong khoảng $(a;b)$.
+\begin{itemize}
+\item Khi đó, ta nói rằng hàm số $f(x)$ {\itshape khả vi (có đạo hàm) tại điểm $c\in (a;b)$} nếu tồn tại giới hạn $\lim\limits_{x\to c}\frac{f(x)-f(c)}{x-c}=A$ trong đó $x\neq c$. {\itshape Số $A$ được gọi là đạo hàm} của hàm số $f(x)$ tại điểm $x_{0}=c$ và kí hiệu là $f'(c)$. Như vậy $f'(c)=\lim\limits_{x\to c}\frac{f(x)-f(c)}{x-c}$.
+\item Nếu $f(x)$ khả vi (có đạo hàm) tại mọi điểm $x_{0}\in (a;b)$ thì ta nói rằng $f(x)$ khả vi trong khoảng $(a;b)$.
+\item Nếu có sự tồn tại của giới hạn một phía như là $\lim\limits_{x\to c^{+}}\frac{f(x)-f(c)}{x-c}=A$ (hoặc $\lim\limits_{x\to c^{-}}\frac{f(x)-f(c)}{x-c}=A$) trong đó $x\neq c$ thì ta nói hàm số $f(x)$ {\itshape khả vi (có đạo hàm) bên phải (hoặc bên trái) tại điểm $c$. Số $A$ được gọi là đạo hàm bên phải (hoặc bên trái)} của hàm số $f(x)$ tại điểm $x_{0}=c$ và kí hiệu là $f'_{+}(c)$ (hoặc $f'_{-}(c)$.)
+\end{itemize}
+\subsection{Nhận xét}
+\begin{itemize}
+\item Nếu đặt $x-c=\Delta_{x}$, thì ta có $f'(c)=\lim\limits_{\Delta_{x}\to 0}\frac{f(c+\Delta_{x})-f(c)}{\Delta_{x}}$, điều này có nghĩa là đạo hàm của hàm số $f(x)$ tại $c$ chính là giới hạn của tỷ số giữa số gia của hàm số và số gia của đối số.
+\item Nếu hàm sô $f(x)$ khả vi tại điểm $c\in (a;b)$ thì $f'(c)=A\Leftrightarrow f'_{+}(c)=f'_{-}(c)=A$.
+\end{itemize}
+\subsection{Các ví dụ}
+\begin{vd}
+Xét tính khả vi và tìm đạo hàm của hàm số $f(x)=x^{2}$ tại $x_{0}=c$.
+\loigiai{
+Với mọi $c\in\mathbb{R}$ thì $\lim\limits_{x\to c}\frac{f(x)-f(c)}{x-c}=\lim\limits_{x\to c}\frac{x^{2}-c^{2}}{x-c}=\lim\limits_{x\to c}(x+c)=2c$.
+
+Do giới hạn này tồn tại nên hàm số $f(x)$ khả vi tại $c\in\mathbb{R}$ và do đó khả vi trên toàn trục số thực. Đạo hàm của hàm số $f(x)$ tại điểm $x_{0}=c$ là $f'(c)=2c$.
+}
+\end{vd}
+\begin{vd}
+Tìm dạo hàm của hàm số $f(x)=\sin x$ tại $x_{0}=c$
+\loigiai{
+Ta có: \begin{align*}
+f'(c)&=\lim\limits_{x\to c}\frac{f(x)-f(c)}{x-c} \\
+&=\lim\limits_{x\to c}\frac{\sin x-\sin c}{x-c} \\
+&=\lim\limits_{x\to c}\frac{2\cos\frac{x+c}{2}\sin\frac{x-c}{2}}{x-c} \\
+&=\lim\limits_{x\to c}\left[\cos\frac{x+c}{2}\cdot\frac{\sin\frac{x-c}{2}}{\frac{x-c}{2}}\right] \\
+&=\lim\limits_{x\to c}\cos\frac{x+c}{2}\cdot\lim\limits_{x\to c}\frac{\sin\frac{x-c}{2}}{\frac{x-c}{2}}=\cos c
+\end{align*}.
+
+Vậy $f'(c)=\cos c$.
+}
+\end{vd}
+\begin{vd}
+Cho hàm số $f(x)=\begin{cases} 2x & \text{khi }x\leq 0 \\ 2x-x^{2} & \text{khi } 0<x<2 \\ 2-x &\text{khi } x\geq 2\end{cases}$. Tính $f'(0)$ và $f'(2)$.
+\loigiai{
+\begin{itemize}
+\item Xét tại $x=0$, ta có:
+
+$f'_{-}(0)=\lim\limits_{x\to 0^{-}}\frac{f(x)-f(0)}{x-0}=\lim\limits_{x\to 0^{-}}\frac{2x-0}{x}=2$ và
+
+$f'_{+}(0)=\lim\limits_{x\to 0^{+}}\frac{f(x)-f(0)}{x-0}=\lim\limits_{x\to 0^{+}}\frac{2x-x^{2}-0}{x}=\lim\limits_{x\to 0^{+}}(2-x)=2$.
+
+Vì $f'_{-}(0)=f'_{+}(0)=2$ nên hàm số $f(x)$ khả vi tại $x=0$ và $f'(0)=2$.
+\item Xét tại $x=2$, ta có:
+
+$f'_{-}2=\lim\limits_{x\to 2^{-}}\frac{f(x)-f(2)}{x-2}=\lim\limits_{x\to 2^{-}}\frac{2x-x^{2}-0}{x-2}=\lim\limits_{x\to 2^{-}}(-x)=2$.
+
+$f'_{+}(2)=\lim\limits_{x\to 2^{+}}\frac{f(x)-f(2)}{x-2}=\lim\limits_{x\to 2^{+}}\frac{2-x-0}{x-2}=-1$.
+
+Vì $f'_{-}(2)\neq f'_{+}(2)$ nên hàm số $f(x)$ không khả vi tại $x=2$, tức là không tồn tại đạo hàm $f'(2)$.
+\end{itemize}
+}
+\end{vd}
+
+\section{Một số tính chất của đạo hàm}
+\subsection{Định lý:}
+Cho $f(x)$ và $g(x)$ là hai hàm số xác định và khả vi trên $(a;b)$, khi đó $f(x)+g(x)$ và $f(x)g(x)$ cũng khả vi trên $(a;b)$. Hơn nữa, nếu $g(x)\neq 0$ thì $\frac{f(x)}{g(x)}$ cũng khả vi trên $(a;b)$ và ta có:
+\begin{enumerate}[a)]
+\item $\left[f(x)+g(x)\right]'=f'(x)+g'(x)$.
+\item $\left[f(x)g(x)\right]'=f'(x)g(x)+f(x)g'(x)$.
+\item $\left[\frac{f(x)}{g(x)}\right]'=\frac{f'(x)g(x)-f(x)g'(x)}{\left[g(x)\right]^{2}}$.
+\end{enumerate}
+\subsection{Định lý:}
+Giả sử hàm số $u=g(x)$ xác định trong khoảng $(a;b)$, lấy giá trị trong khoảng $(c;d)$. Hàm số $g(x)$ khả vi tại $c\in (a;b)$. Hàm số $y=f(u)$ xác định trong khoảng $(c;d)$ và khả vi tại $u_{c}=g(c)$.
+
+Khi đó, hàm hợp $y=f(g(x))$ khả vi tại $c$ và $y'=\left[f(g(x))\right]'=f'(g(x))\cdot g'(x)$.
+\subsection{Định lý:}
+Giả sử hàm số $f(x)$ có đạo hàm trên khoảng $D$ nào đó. Khi đó:
+\begin{enumerate}[a)]
+\item Nếu $f'(x)>0$ với mọi $x\in D$ thì hàm số đồng biến trên khoảng $D$.
+\item Nếu $f'(x)<0$ với mọi $x\in D$ thì hàm số nghịch biến trên khoảng $D$.
+\item Nếu $f'(x)=0$ với mọi $x\in D$ thì hàm số không đổi trên khoảng $D$.
+\end{enumerate}
+\subsection{Định lý Fermat\protect\footnote{Pierre de Fermat sinh ngày 17 tháng 8 năm 1601 (hay 1607?) tại Pháp và mất ngày 12 tháng 01 năm 1665. Ông là một học giả nghiệp dư vĩ đại, một nhà toán học nổi tiếng và là cha đẻ của lý thuyết số hiện đại. Xuất thân từ một gia đình khá giả, ông học ở Toulouse và lấy bằng cử nhân luật dâ sự rồi làm chánh án. Ngoài những người trong gia đình và bạn bè thật thân thiết với ông thì chẳng ai biết ông vô cùng say mê toán học. Mãi sau khi ông mất, người con trai mới in dần các công trình toán học của cha kể từ năm 1670. Đến năm 1896, hầu hết các tác phẩm của Fermat được ấn hành thành 4 tập. Qua đó, người đời vô cùng ngạc nhiên và khâm phục trước sức đóng góp lớn lao của ông dành cho toán học. Chính ông là người sáng lập ra lý thuyết số hiện đại, trong đó có hai định lý nổi tiếng là Định lý nhỏ Fermat và Định lý lớn Fermat (hay còn gọi là Định lý cuối cùng của Fermat). Câu chuyện về định lý cuối cùng của Fermat là câu chuyện độc nhất vô nhị trong lịch sử toán học thế giới. Định lý được công bố từ năm 1637 và các nhà toán học đã cố gắng giải bài toán này trong suốt hơn 350 năm nhưng đều thất bại. Cuối cùng, nhà toán học Andrew Wiles (một người gốc Anh, định cư ở Mỹ) sau hơn 7 năm làm việc trong cô độc và 1 năm dày vò trong cô đơn đã công bố lời giải vào mùa hè năm 1993 và sửa lại vào năm 1994 với lời giải đầy đủ dài hơn 200 trang. \\ Trong lĩnh vực hình học, ông phát triển phương pháp tọa độ, lập phương trình đường thẳng và các đường cong bậc hai. \\ Trong lĩnh vực giải tích, ông nêu các quy tắc lấy đạo hàm của hàm mũ với số mũ hữu tỷ bất kỳ, tìm cực trị, tính tích phân những hàm mũ với số mũ phân số và số mũ âm. \\ Mặc dù Fermat hoạt động khoa học rất kiên trì và giàu nhiệt huyết, các thành quả toán học mà ông để lại cho đời là quá lớn lao nhưng trong suốt cuộc đời của mình, Pierre de Fermat vẫn không coi việc nghiên cứu toán là nghề chính thức mà nghề chính của ông là nghề luật sư}}
+Giả sử hàm số $f(x)$ đạt cực trị tại điểm $x_{0}$. Khi đó nếu $f(x)$ có đạo hàm tại $x_{0}$ thì $f'(x_{0})=0$.
+\subsection{Định lý:} Giả sử hàm số $f(x)$ liên tục trên khoảng $(a;b)$ chứa điểm $x_{0}$ và có đạo hàm trên các khoảng $(a;x_{0})$ và $(x_{0};b)$. Khi đó:
+\begin{enumerate}[a)]
+\item Nếu $f'(x)<0$ với mọi $x\in (a;x_{0})$ và $f'(x)>0$ với mọi $x\in (x_{0};b)$ thì hàm số $f(x)$ đạt cực tiểu tại $x_{0}$.
+\item Nếu $f'(x)>0$ với mọi $x\in (a;x_{0})$ và $f'(x)<0$ với mọi $x\in (x_{0};b)$ thì hàm số đạt cực đại tại $x_{0}$.
+\end{enumerate}
+\subsection{Định lý:}
+Giả sử hàm số $f(x)$ có đạo hàm cấp 1 trên khoảng $(a;b)$ chứa điểm $x_{0}$, $f'(x_{0})=0$ và $f(x)$ có đạo hàm cấp hai khác $0$ tại điểm $x_{0}$. Khi đó:
+\begin{enumerate}[a)]
+\item Nếu $f''(x_{0})<0$ thì hàm số $f(x)$ đạt cực đại tại điểm $x_{0}$.
+\item Nếu $f''(x_{0})>0$ thì hàm số $f(x)$ đạt cực tiểu tại điểm $x_{0}$.
+\end{enumerate}
+\section{Vi phân}
+\immini{
+Cho hàm số $f(x)$ khả vi trên $(a;b)$ và một số thông tin được cho như trong hình vẽ. Khi đó:
+
+$\mathrm{d}x$ được gọi là {\itshape vi phân của biến $x$}
+
+$\mathrm{d}y=\frac{\mathrm{d}y}{\mathrm{d}x}\mathrm{d}x=f'(x)\mathrm{d}x$ được gọi là {\itshape vi phân của hàm số $f(x)$} lấy tại điểm $x$.
+}{
+\begin{tikzpicture}[scale=.75]
+\def\f(#1){2*ln(#1)}
+\def\fs(#1){2/(#1)}
+\def\a{2}\def\b{2.25}
+\path
+(\a,{\f(\a)}) coordinate (A)
+(\a+\b,{\f(\a+\b)}) coordinate (B)
+(\a,0) coordinate (x1)
+(\a+\b,0) coordinate (x2)
+($(x2)!(A)!(B)$) coordinate (C)
+;
+\draw[-stealth] (0,-1)--(0,5) node[right]{$y$};
+\draw[-stealth] (-1,0)--(6,0) node[below]{$x$};
+\draw 
+(A)--(x1) (C)--(x2)
+(A)--(C) node[pos=.5,below]{$\mathrm{d}x=\Delta x$}
+(C)--(B) node[pos=.5, right]{$\Delta y$}
+(x1) node[below]{$x$}
+(x2) node[below]{$x+\Delta x$}
+(5.5,{\f(5.5)}) node[above]{$y=f(x)$}
+;
+\foreach \x in {A,B,C}\fill (\x) circle (2pt);
+\clip (-1,-1) rectangle (6,5);
+\draw[smooth] plot[domain=.25:6](\x,{\f(\x)})
+plot[domain=0:6] (\x,{\fs(\a)*(\x-\a)+\f(\a)})
+;
+\end{tikzpicture}
+}
+
+\section{Các định lý giá trị trung gian và trung bình}
+\subsection{Định lý Darboux\protect\footnote{Jean-Gaston Darboux (1842-1917), nhà toán học người Pháp}}
+\begin{enumerate}[a)]
+\item Giả sử hàm $f(x)$ liên tục trên đoạn đóng $[a;b]$. Khi đó với bất kỳ giá trị $y$ nằm giữa các giá trị $f(a)$ và $f(b)$ tồn tại điểm $c\in [a;b]$ sao cho $f(c)=y$.
+\item Cho $I\subset \mathbb{R}$ là khoảng đóng, $f:I\rightarrow \mathbb{R}$ là hàm thực khả vi.
+
+Với $a$, $b\in I$, $a<b$, lúc đó với mỗi $y$ nằm trong khoảng giữa $f'(a)$ và $f'(b)$ sẽ tồn tại $c\in (a;b)$ sao cho $f(c)=y$.
+\end{enumerate}
+
+\centerline{
+\begin{tikzpicture}
+\draw[-stealth] (-1,0)--(8,0) node[below]{$x$};
+\draw[-stealth] (0,-1)--(0,6) node[left]{$y$};
+\draw[dashed] 
+(.75,0) node[below]{$a$}--(.75,5.5)
+(6,0) node[below]{$b$}--(6,5.5)
+;
+\draw [smooth,thick]
+(.75,1.5) parabola bend (1.25,1) (2.5,3)
+parabola bend (4,5) (5,4) 
+parabola bend (5.5,3.5) (6,4)
+;
+\draw
+(1.25,0) node[below]{$x_{1}$}|-(0,1) node[left]{$\alpha$}
+(2.5,0) node[below]{$c$}|-(0,3) node[left]{$y$}
+(4,0) node[below]{$x_{2}$}|-(0,5) node[left]{$\beta$}
+;
+\end{tikzpicture}
+}
+\subsection{Định lý Rolle\protect\footnote{Michel Rolle (1652-1719), nhà toán học người Pháp}}
+Năm 1691 Rolle đưa ra định lý sau mang tên ông:
+
+Giả sử hàm $f(x): [a;b]\rightarrow \mathbb{R}$ liên tục trên $[a;b]$, khả vi trong $(a;b)$ và $f(a)=f(b)$. Khi đó tồn tại điểm $c\in (a;b)$ để $f'(c)=0$.
+\subsection{Định lý Lagrange\protect\footnote{Joseph-Louis Lagrange (1736-1813), nhà toán học người Pháp}}
+Giả sử hàm $f:[a;b]\rightarrow \mathbb{R}$ liên tục trên $[a;b]$, khả vi trong $(a;b)$. Khi đó tồn tại điểm $c\in (a;b)$ sao cho $$f'(c)=\frac{f(b)-f(a)}{b-a}.$$
+
+\parbox[b]{.4\textwidth}{
+\begin{tikzpicture}
+\draw[-stealth] (-1,0)--(4,0) node[below]{$x$};
+\draw[-stealth] (0,-1)--(0,3) node[left]{$y$};
+\draw[smooth,shift={(2,0)}] plot[domain=-1.2:1.2] (\x,{(\x)^4-2*(\x)^2+2});
+\draw[dashed] (1,2)--(3,2) (2,2)--(2,0) node[below]{$c$}
+(1,1)--(1,0) node[below]{$a$}
+(3,1)--(3,0) node[below]{$b$}
+; 
+\draw (1,1)--(3,1);
+\end{tikzpicture}
+}\hfill\parbox[b]{.4\textwidth}{
+\begin{tikzpicture}
+\def\f(#1){-.5*(#1)^3+1.5*(#1)^2+1}
+\def\dh(#1){-1.5*(#1)^2+3*(#1)}
+\def\a{-.25}\def\b{2.4}\def\c{1.75}
+\pgfmathsetmacro\dhc{-1.5*\c^2+3*\c}
+\draw[-stealth] (-1,0)--(5,0) node[below]{$x$};
+\draw[-stealth] (0,-1)--(0,4) node[left]{$y$};
+\begin{scope}[shift={(1,0)}]
+\draw[dashed]
+(\a,0) node[below]{$a$}|-(-1,{\f(\a)}) node[left]{$f(a)$}
+(\b,0) node[below]{$b$}|-(-1,{\f(\b)}) node[below left]{$f(b)$}
+(\c,0) node[below]{$c$}|-(-1,{\f(\c)})node[above left]{$f(c)$}
+;
+\draw[smooth] 
+plot[domain=\a:\b](\x,{\f(\x)})
+(\a,{\f(\a)}) --(\b,{\f(\b)})
+plot[domain=\c-1:\c+1](\x,{\dhc*(\x-\c)+\f(\c)})
+;
+\fill 
+(\a,{\f(\a)}) circle (.05) node[above left]{$A$}
+(\b,{\f(\b)}) circle (.05) node[above right]{$B$}
+(\c,{\f(\c)}) circle (.05) 
+;
+\end{scope}
+\end{tikzpicture}
+}
+
+{\itshape Nhận xét:} Định lý Rolle là trường hợp riêng của định lý Lagrange.

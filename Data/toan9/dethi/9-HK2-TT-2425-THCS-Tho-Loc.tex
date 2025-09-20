@@ -1,0 +1,83 @@
+\begin{name}
+	{ĐỀ THI THỬ}
+	{VÀO 10}
+	{TOÁN 9 - THCS THỌ LỘC}
+	{\namhoc}
+\end{name}
+
+\begin{ex}\textbf{\textit{(1,5 điểm)}}
+	\begin{enumerate}
+		\immini{
+		\item Trong đợt thi đua dịp kỷ niệm $94$ năm thành lập Đoàn TNCS Hồ Chí Minh, Liên đội phát động thu gom kế hoạch nhỏ. Số vỏ lon các lớp khối $9$ được biểu diễn trên biểu đồ.
+		\begin{enumerate}[a)]
+			\item Tính tổng số vỏ lon khối $9$ đã thu gom được.
+			\item Tính tỉ số phần trăm số vỏ lon thu gom được của lớp $9B$ so với số vỏ lon của cả khối $9$ (làm tròn đến hai chữ số thập phân).
+		\end{enumerate}
+		}
+		{
+		\begin{tikzpicture}
+			\begin{axis}[
+				title={Số lượng thu gom vỏ lon},
+				ybar,                                    % kiểu biểu đồ cột
+				symbolic x coords={9A, 9B, 9C, 9D},      % các giá trị trục x
+				xtick=data,                              % hiển thị các mốc trục theo dữ liệu
+				xlabel={Lớp},                            % nhãn trục x
+				ylabel={Số lượng (chiếc)},                % nhãn trục y
+				bar width=20pt,                          % độ rộng cột (có thể điều chỉnh)
+				nodes near coords,                       % hiển thị số liệu trên các cột
+				enlarge x limits=0.3,                     % phóng to lề bên trái, phải một chút
+				]
+				\addplot coordinates {
+					(9A,274)
+					(9B,280)
+					(9C,370)
+					(9D,516)
+				};
+			\end{axis}
+		\end{tikzpicture}
+		}
+		\item Viết ngẫu nhiên một số tự nhiên có hai chữ số lớn hơn $40$.
+		\begin{enumerate}[a)]
+			\item Tìm số phần tử của tập hợp $M$ gồm các kết quả có thể xảy ra.
+			\item Tính xác suất để số được chọn có tổng các chữ số bằng $9$.
+			\item Tính xác suất để số được chọn là tổng của hai số tự nhiên liên tiếp.
+		\end{enumerate}
+	\end{enumerate}
+\end{ex}
+
+\begin{ex}\textbf{\textit{(1,5 điểm)}}
+	Cho hai biểu thức $A = \dfrac{x + 3}{x - 2}$ và $B = \dfrac{x^3 + 3x^2 + 6x}{x^2 - 4}$ với $x > 0$, $x \neq 2$.
+	\begin{enumerate}
+		\item Tính giá trị của biểu thức $A$ khi $x = 16$.
+		\item Rút gọn biểu thức $B$.
+		\item So sánh $\dfrac{A}{B}$ với $3$.
+	\end{enumerate}
+\end{ex}
+
+\begin{ex}\textbf{\textit{(2,5 điểm)}}
+	\begin{enumerate}
+		\item Năm ngoái, hai xã thu hoạch được $770$ tấn thóc. Năm nay, xã $A$ thu hoạch vượt mức $15\%$, xã $B$ vượt mức $20\%$ so với năm ngoái, nên tổng cộng thu hoạch vượt $133$ tấn so với năm ngoái. Tính sản lượng thóc năm ngoái của mỗi xã.
+		\item Bạn Mai dùng $100\,000$ đồng để mua hai loại vở: loại I giá $7\,000$ đồng/quyển, loại II giá $5\,000$ đồng/quyển. Biết Mai đã mua $5$ quyển loại II. Hỏi nhiều nhất Mai mua được bao nhiêu quyển loại I?
+		\item Cho phương trình $x^2 + 5x + m = 0$ biết một nghiệm là $\dfrac{-13 - \sqrt{5}}{2}$. Tính tổng bình phương hai nghiệm của phương trình.
+	\end{enumerate}
+\end{ex}
+
+\begin{ex}\textbf{\textit{(4,0 điểm)}}
+	\begin{enumerate}
+		\item Một công viên có dạng hình quạt tròn tâm $O$, bán kính $OA = 50$\,m, góc ở tâm $\widehat{AOB} = 72^{\circ}$.
+		\begin{enumerate}[a)]
+			\item Tính chiều dài hàng rào xung quanh công viên.
+			\item Biết người ta trồng cỏ trên $30\%$ diện tích công viên. Tính diện tích trồng cỏ (làm tròn đến hai chữ số thập phân, lấy $\pi \approx 3{,}14$).
+		\end{enumerate}
+		\item Cho đường tròn tâm $O$, đường kính $PQ$. Gọi $D$ là trung điểm $OQ$, từ $D$ kẻ dây $AB$ vuông góc $PQ$. Lấy điểm $M$ bất kỳ trên cung nhỏ $AP$. Dây $MQ$ cắt $AB$ tại $I$.
+		\begin{enumerate}[a)]
+			\item Chứng minh bốn điểm $D$, $I$, $M$, $P$ cùng thuộc một đường tròn.
+			\item Chứng minh $QI \cdot QM = QB^2$ và tính $\widehat{APB}$.
+			\item Gọi $C$ thuộc $MB$ sao cho $AM = CM$. Xác định vị trí điểm $M$ để tổng $S = MP + MA$ lớn nhất.
+		\end{enumerate}
+	\end{enumerate}
+\end{ex}
+
+\begin{ex}\textbf{\textit{(0,5 điểm)}}
+	Một hình hộp chữ nhật có chiều cao $8$\,cm, diện tích xung quanh là $192$\,cm$^2$. Tìm kích thước đáy để thể tích của hình hộp là lớn nhất.
+\end{ex}

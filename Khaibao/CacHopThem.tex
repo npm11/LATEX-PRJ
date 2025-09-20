@@ -1,0 +1,309 @@
+\tikzset{laphuong/.pic={
+	\path[pic actions,line join=round]
+	(0,0)--++(27.5:r)--++(152.5:r)--+(-152.5:r)--cycle
+	(0,0)--++(0,-r)--++(152.5:r)--+(0,r)--cycle
+	(0,0)--++(0,-r)--++(27.5:r)--+(0,r)--cycle;
+}}
+\usetikzlibrary{matrix}
+\newtcolorbox{kttrongtam}{
+enhanced,breakable,
+before skip=6pt,after skip=6pt,
+boxsep=9pt,
+left=1cm,
+right=0.25cm,
+bottom=0pt,
+frame empty,
+frame hidden,
+arc=7pt,
+colback=orange!7,
+sharp corners,
+rounded corners=south,
+colframe=orange!35,
+boxrule=0pt,
+borderline north={9pt}{0pt}{orange!65},
+drop fuzzy shadow=gray!75,
+overlay unbroken and first ={
+\fill[orange,drop shadow={opacity=0.25,shadow xshift=1pt, shadow yshift=-1.5pt,shadow scale=1.05}] (frame.north west) coordinate (A)--+(2,0)--($(A)+(0,-1.25)$)--cycle;
+\path ($(A)+(0.65,-0.15)$) coordinate (B) node{
+\begin{tikzpicture}[x=3.65pt,y=3.65pt,xscale=-1]
+\draw[thick,orange,fill=white] (-1,-4) to[out=50,in=-90,looseness=1.4] (-1,-3) to[out=-160,in=0]
+(-2,-3.2) to[out=180,in=-120] (-2.7,-2) to[out=120,in=-120] (-2.9,-1.5)
+to[out=120,in=-120] (-2.95,-1.1) to[out=60,in=-30] (-3.2,-0.9)
+to[out=150,in=-120] (-3,0.4) to[out=60,in=-90] (-3,1.2)
+to[out=90,in=90,looseness=1.8] (3.3,1.2)
+to[out=-90,in=90,looseness=0.8] (2,-2)
+to[out=-90,in=150,looseness=0.8] (3.2,-4) -- cycle;
+\end{tikzpicture}
+};
+\tikzset{declare function={r=0.275;}}
+\path (B) pic[fill=orange,draw=white]{laphuong};
+}
+}
+
+\newenvironment{trithuc}{\begin{kt}}{\end{kt}}
+%\newenvironment{tomtath}{\begin{kttrongtam}}{\end{kttrongtam}}
+
+
+%%%=======================================================%%%
+\newtcolorbox{phantich}{
+   		   boxsep=3pt,
+   		   left=3pt,
+   		   top=9pt,
+   		   enhanced,
+   		   breakable,
+   		   right=3pt,
+   		   boxrule=0.65pt, %độ dày của khung
+   		   colframe=mauchuong!15, %màu của khung
+   		   grow to left by=-3pt,
+   		   before skip=5pt,
+		   interior style={left color=mauchuong!7,right color=white},
+		   frame empty,
+%   		   code={\refstepcounter{ex}},
+   		   title={\faGg\ Phân tích}, %nhãn của hộp
+   		   coltitle=white, %màu của nhãn của hộp	
+   		   fonttitle=\bfseries\sffamily,
+		   attach boxed title to top left={xshift=-7pt,yshift=-\tcboxedtitleheight/2},		  
+   		   underlay boxed title={
+   					\path[fill=black] (title.south west)--++(7.1pt,0)--+(0,-7.1pt)--cycle;
+   				},
+   		 sharp corners,
+   		 underlay={
+   			\path[even odd rule,left color=black,right color=gray] {($(frame.north west)+(-0.65pt,0.65pt)$) rectangle  ($(frame.south east)+(0.65pt,-0.65pt)$)}
+   			{[rounded corners=3pt]($(frame.north west)+(0.65pt,-0.65pt)$) rectangle  ($(frame.south east)+(-0.65pt,0.65pt)$)};
+			\path (title.north west) coordinate (A) (title.south west) coordinate (B)
+					(title.north east) coordinate (C);   				
+ 			\path[left color=gray,right color=gray!10] let \p1=($(A)-(B)$),  	
+ 					\n1={veclen(\p1)}
+ 					in (A) -- (C) arc (90:-90:{\n1/2})-- (B) -- cycle
+ 					($(B)!0.5!(C)+(0.65pt,-0.65pt)$) node[font=\bfseries\sffamily,text=gray]{\faGg\ Phân tích}
+ 					($(B)!0.5!(C)$) node{\tcbtitle}; 
+   		},		
+    }
+    
+  %%%============================Tính chất=========================%%%
+  \newtcolorbox{hopgoc}[1][Định lý]{enhanced,breakable,notitle,
+     frame empty,
+     colframe=white,
+     colback=cyan!10,
+     sharp corners,
+     rounded corners=southeast,
+     arc=15pt,
+     interior style={left color=cyan!15,right color=cyan!10},
+     left=0.65cm,right=6pt,top=6pt,bottom=6pt,before skip=19pt,
+      overlay unbroken and first ={
+  	    \draw[line width=1pt,teal] ([shift={(-1pt,-1pt)}]frame.north east) coordinate (A)--
+  	    ($([yshift=-1pt]frame.north west)+(0.75,0)+(1pt,0)$) coordinate (B) arc (0:-90:0.75) coordinate (C)
+  	    --([shift={(1pt,1pt)}]frame.south west) coordinate (D);
+  	    \foreach \ten in {A,B,C,D}{\fill[teal] (\ten) circle (1.75pt);}
+  		\path ($(B)!0.5!(C)+(135:0.4)$) node{\includegraphics[width=1cm]{Khaibao/Icon/Bulb.pdf}};
+  		\path ($(B)+(0,-2pt)$) node[font=\sffamily\bfseries,text=teal,anchor=south west]{#1};
+      },
+      overlay middle and last={
+  	    \draw[line width=1pt,teal] ([shift={(-1pt,-1pt)}]frame.north east) coordinate (A)--
+  	    ($([yshift=-1pt]frame.north west)+(0.75,0)+(1pt,0)$) coordinate (B) arc (0:-90:0.75) coordinate (C)
+  	    --([shift={(1pt,1pt)}]frame.south west) coordinate (D);
+  	    \foreach \ten in {A,B,C,D}{\fill[teal] (\ten) circle (1.75pt);}
+  		\path ($(B)!0.5!(C)+(135:0.4)$) node{\includegraphics[width=1cm]{Khaibao/Icon/Bulb.pdf}};
+      } 
+  }
+  
+  \newcounter{tc}[section]
+  \newenvironment{tc}{\refstepcounter{tc}\begin{hopgoc}[Tính chất \thetc]}{\end{hopgoc}}
+  
+  \newcounter{hq}[section]
+  \newenvironment{hq}{\refstepcounter{hq}\begin{hopgoc}[Hệ quả \thehq]}{\end{hopgoc}}
+ 
+ 
+ 
+
+
+\newcommand{\name}[4]{
+	%	\newpage
+%	\setcounter{ex}{0}
+%	\setcounter{bt}{0}
+%	\setcounter{vd}{0}
+%	\setcounter{section}{0}
+%	\setcounter{subsection}{0}
+%	\setcounter{subsubsection}{0}
+%	\setcounter{dang}{0}
+%	\begin{center}
+%		\fontsize{24}{20}\selectfont \fmmfamily \ldots\ldots\ldots\ldots\ldots, ngày \ldots tháng \ldots năm 20\ldots
+%		\vspace{3mm}
+%	\end{center}
+%		 {\fontsize{20}{11}\selectfont \fmmfamily Họ và tên:\rule{.4\linewidth}{.5pt}}
+%		\hfill \hfill {\fontsize{20}{11}\selectfont \fmmfamily Lớp:\rule{3 cm}{.5pt}}
+	\begin{tcolorbox}[boxrule=1pt,arc=2mm,breakable,colframe=black,colback=mauchuong!1,before skip=2mm,after skip=2mm]\color{mauchuong}
+		\begin{center}
+			{\fontsize{12}{20}\selectfont\MakeUppercase{#1}}\\[6pt]%Không đánh số
+			{\fontsize{14}{20}\selectfont \MakeUppercase{#2}}\\[2pt]
+			\tikz{\path[mauchuong] (0,0)  to [ornament=88] +(0.4\textwidth,0);}\\[2pt]
+			{\color{mauchuong} \MakeUppercase{#3}}\\[2pt]
+%			{\MakeUppercase{#4}}
+			{\fontsize{11}{11}\selectfont #4}
+		\end{center}
+	\end{tcolorbox}
+}
+	%%--- Phần note đầu đề
+%	\notename
+%	\vspace*{0.5cm}
+%	\addcontentsline{toc}{section}{\hspace*{-4.2cm}\sf Chuyên đề \thedeso: #2} % đưa MT vào mục lục
+	%	\addcontentsline{toc}{section}{\hspace*{-4.2cm}\sf Đề số \thedeso: #1 SỐ \thedeso} % đưa MT vào mục lục
+	
+%%--Sang trang 
+%\BeforeBeginEnvironment{name}{
+%	\ifnum\the\value{deso}>0
+%	\newpage
+%	\fi
+%}
+
+
+\newtcolorbox{vd*}[1][]{enhanced,breakable,
+	attach boxed title to top left={xshift=-4.5mm,yshift=-0.5mm},
+	fonttitle=\bfseries\sffamily,
+	title={
+		\if\relax\detokenize{#1}\relax
+		{\color{green!75!black}VÍ DỤ: }
+		\else
+		{\color{green!75!black}VÍ DỤ: \ (\MakeLowercase{#1})}
+		\fi
+	},
+	boxed title style={empty,arc=0pt,outer arc=0pt,boxrule=0pt},
+	frame empty,
+	frame hidden,	
+	sharp corners,
+	%   interior empty,
+	interior style={draw=none,fill=none},
+	left=3pt,right=0pt,top=0pt,bottom=0pt,
+	overlay unbroken and first ={
+		\draw[line width=1pt,green!75!black] (frame.north west)--(frame.south west);
+		\fill[green!75!black] (frame.north west) circle (1.5pt);
+		\fill[green!75!black] (frame.south west) circle (1.5pt);
+	},
+	overlay middle and last={
+		\draw[line width=1pt,green!75!black] (frame.north west)--(frame.south west);
+		\fill[green!75!black] (frame.north west) circle (1.5pt) 
+		+(0,6pt) node[anchor=west,text=green!75!black,font=\small\bfseries]{Tiếp theo ví dụ \thevd};
+		\fill[green!75!black] (frame.south west) circle (1.5pt);
+	}   
+}
+
+
+\AtBeginEnvironment{vd*}{%
+	\def\maudapan{white}%
+	\Opensolutionfile{ansbook}[Ansbook/Tam]%
+	\renewcommand{\loigiai}[1]{%
+		\par\noindent%
+		\textcolor{green!75!black}{\textbf{\fmmfamily \LARGE Hướng dẫn giải:}}\\
+		#1
+	}
+}
+\AtEndEnvironment{vd*}{\Closesolutionfile{ansbook}}
+
+
+
+%Định lý
+\newtcolorbox{dl*}[1][]{enhanced,breakable,
+	attach boxed title to top left={xshift=-4mm,yshift=-0.5mm},
+	code={\refstepcounter{dl}},
+	fonttitle=\bfseries\sffamily,
+	title={
+		\if\relax\detokenize{#1}\relax
+		{\color{mausection}ĐỊNH LÝ }
+		\else
+		{\color{mausection}ĐỊNH LÝ\ (\MakeLowercase{#1})}
+		\fi
+	},
+	boxed title style={empty,arc=0pt,outer arc=0pt,boxrule=0pt},
+	frame empty,
+	frame hidden,	
+	sharp corners,
+	%   interior empty,
+	interior style={draw=none,fill=none},
+	left=3pt,right=0pt,top=0pt,bottom=0pt,
+	overlay unbroken and first ={
+		\draw[line width=1pt,mauchuong!75!black] (frame.north west)--(frame.south west);
+		\fill[mauchuong!75!black] (frame.north west) circle (1.5pt);
+		\fill[mauchuong!75!black] (frame.south west) circle (1.5pt);
+	},
+	overlay middle and last={
+		\draw[line width=1pt,mauchuong!75!black] (frame.north west)--(frame.south west);
+		\fill[mausection] (frame.north west) circle (1.5pt) 
+		+(0,6pt) node[anchor=west,text=mausection,font=\small\bfseries]{Tiếp theo định lý};
+		\fill[mausection] (frame.south west) circle (1.5pt);
+	}   
+}
+
+%Hộp kiến thức
+\newcounter{kttt}
+%%%===================================================%%%
+\NewTColorBox[use counter=kttt]{kttt}{+O{}}{
+	enhanced,breakable,
+	colback=white,
+	fonttitle=\bfseries\sffamily\color{white},
+	title={\faKey \ Kiến thức trọng tâm},
+	colframe=mauchuong,
+	colbacktitle=white,
+	fonttitle=\bfseries,
+	attach boxed title to top left=
+	{yshift=-2mm-\tcboxedtitleheight,yshifttext=2mm-\tcboxedtitleheight/2},
+	boxed title style={
+		outer arc=0pt,
+		arc=0pt,
+		top=3pt,
+		bottom=3pt,
+		left=0pt,
+		right=0pt,
+		frame hidden,
+	},
+	overlay unbroken and first={
+		\path
+		($ (title.north west) +(-2pt,0pt)$) coordinate (A)
+		($ (title.south west) +(-2pt,3pt)$) coordinate (B)
+		($ (title.south east)+(3pt,3pt) $) coordinate (C)
+		($ (title.north east)+(3pt,0) $) coordinate (D)
+		(frame.north east) coordinate (E)
+		(frame.south east) coordinate (F)
+		(intersection of A--D and E--F) coordinate (At)
+		(intersection of B--C and E--F) coordinate (Bt)
+		;
+		
+		\path[fill=mauchuong!25,rounded corners=3pt](A)--(B)--($(Bt)!5pt!(B)$)--($(At)!5pt!(A)$)--cycle;
+		\path[fill=mauchuong!70!black,rounded corners=2pt](A)--(B)--([xshift=3pt]C)--([xshift=3pt]D)--cycle;   
+		\path[left color=white,right color=white!80,rounded corners=3pt,draw=black]([xshift=-2pt]A)--([xshift=-2pt]B)--(C)--(D)--cycle;
+		
+		\path ($ (A)!0.5!(B) +(9pt,0)$) node[anchor=west,font=\color{black}\bfseries\sffamily\selectfont]{{\faKey\ Kiến thức trọng tâm}};
+		
+		\path ($ (C)!0.5!(D) +(5pt,0)$) node[anchor=west,font=\color{mauchuong}\small\bfseries]{#1};
+	},
+	top=\tcboxedtitleheight
+}
+
+
+\newcommand{\oli}[1]{
+	\vspace*{12pt}
+	\begin{center}
+		%		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1,draw=mautuongphan,fill=mautuongphan]
+			\def\sodong{#1}
+			\foreach \i in {1,...,\sodong}
+			{
+				\begin{center}
+					\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1,draw=mauchuong,fill=mauchuong]
+					\draw[gray!30,step=.25,ultra thin] (0,\i) grid +(17,1);
+					\draw[thin] (0,\i) grid +(17,1);
+				\end{tikzpicture}\\[-1pt]
+				\end{center}
+			}%\vspace*{-22 pt}
+			\begin{center}
+				\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1,draw=mauchuong,fill=mauchuong]
+				\draw[gray!30,step=.25,ultra thin] (0,0) grid +(17,1);
+				\draw[thin] (0,0) grid +(17,1);
+				\path (0,0);
+				\node[xshift=0mm,yshift=5 mm,opacity=1] (myfirstpic) at (16.5,0) {\includegraphics[width=.5cm]{Image/ttt.png}};
+			\end{tikzpicture}
+			\end{center}\\[12pt]
+			%			\draw[gray!50] (0,0) grid (\linewidth,\sodong);
+			%			\node[] (myfirstpic) at (\linewidth,0) {\includegraphics[width=.9cm]{Images/ttt.pdf}};
+			%		\end{tikzpicture}
+	\end{center}
+}
+

@@ -1,0 +1,743 @@
+
+\subsection{TÓM TẮT LÝ THUYẾT}
+\subsubsection{Khái niệm chung}
+\begin{enumEX}[1)]{1}
+	\item \textbf{\textit{Chất điểm:}} Một vật có kích thước rất nhỏ so với chiều dài quỹ đạo chuyển động của vật gọi là chất điểm. Trên hình vẽ, chất điểm được biểu diễn bằng một điểm hình học.
+	\item \textbf{\textit{Quỹ đạo:}} Đường đi của một vật gọi là quỹ đạo chuyển động của vật.
+	\item \textbf{\textit{Hệ quy chiếu:}}
+	\begin{itemize}
+		\item Để xác định vị trí của một vật phải chọn hệ quy chiếu.
+		\item Hệ quy chiếu bao gồm hệ tọa độ (một chiều, hai chiều\ldots) gắn với vật mốc, đồng hồ và gốc thời gian.
+		\item Hệ quy chiếu = Hệ tọa độ (1D; 2D; 3D) + vật mốc + đồng hồ và gốc thời gian.
+	\end{itemize}
+	\item \textbf{\textit{Thời điểm:}} Thời điểm là trị số chỉ một lúc nào đó theo mốc thời gian và theo đơn vị thời gian đã chọn.
+	\item \textbf{\textit{Độ dịch chuyển và quãng đường:}}
+	\begin{itemize}
+		\item Độ dời của vật chuyển động thẳng là độ biến thiên tọa độ của vật:
+		$\Delta x=x_2-x_1$
+		\item Quãng đường di chuyển của vật là chiều dài phần quỹ đạo mà vật vạch được khi chuyển động.
+	\end{itemize}
+	\item Vận tốc và tốc độ: Để biết một vật chuyển động nhanh hay chậm trong khoảng thời gian $\Delta t$ người ta dùng khái niệm tốc độ và vận tốc:\\
+	\begin{itemize}
+		\item Tốc độ trung bình=quãng đường vật chuyển động: thời gian vật thực hiện quãng đường.\\
+		\item Vận tốc trung bình=độ dời: thời gian vật thực hiện độ dời.\\
+	\end{itemize}
+
+\end{enumEX}
+\subsubsection{Chuyển động thẳng đều}
+\begin{enumEX}[1)]{1}
+	\item Định nghia: Chuyển động thẳng đều là chuyển động thẳng, trong đó vật thực hiện được những độ đời bằng nhau trong những khoảng thời gian bằng nhau bất kì.
+	\item Vận tốc của chuyển động thẳng đều
+	\begin{itemize}
+		\item Vận tốc: $v=\dfrac{\Delta x}{\Delta t}=$ const 
+		\item Vectơ vận tốc có:
+		\begin{itemize}
+			\item Gốc (điểm đặt) trên vật chuyển động.
+			\item Hướng trùng với hướng của chuyển động.
+			\item Độ dài tỉ lệ với $v$ theo một tỉ xích chọn trước.
+		\end{itemize}
+	\end{itemize}
+	\item Phương trình chuyển động thẳng đều: $x=x_0+v(t-t_0)$.\\
+	với: $x_0$ là tọa độ ban đầu $\left(t=t_0\right)$ của vật; $x$ là tọa độ của vật tại thời điểm $t$; $v$ là vận tốc của vật.
+	\begin{note}
+		\begin{itemize}
+			\item Với chuyển động thẳng đều (không đồi chiều) thì 
+			\begin{itemize}
+				\item Độ dịch chuyển $=$ Quãng đường: $\Delta x=S$.\\
+				\item Độ lớn vận tốc $=$ tốc độ: $|v|=\dfrac{s}{t-t_0}$.\\
+			\end{itemize}
+			\item Lúc đó $s=|v|(t-t_0)$.
+			\begin{itemize}
+				\item Chọn gốc thời gian $t_0=0$ thì: $x=x_0+v t$ và $s=|x-x_0|=|v|t$.
+				\item Thường ta chỉ xét chuyển động thẳng đều không đổi chiều chuyển động.
+			\end{itemize}
+		\end{itemize}
+	\end{note}
+	\item Đồ thị của chuyển động thẳng đều
+	\begin{itemize}
+		\item Đồ thị tọa độ $-$ thời gian $(x(t))$ là đường thẳng có độ dốc (hệ số góc là $v$ ($v>0$: đồ thị hướng lên, $v<0$: đồ thị hướng xuống), với:
+		$$\tan\alpha=\dfrac{x-x_0}{t}=v$$
+		\begin{center}
+			\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+				\def\teny{$x$ (m)}
+				\def\tenx{$t$ (s)}
+				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (7,7);
+				\path
+				(0,2) coordinate (1) node[left] {$x_0$}
+				(6,6) coordinate (2) node[above left] {$x=x_0+vt$}
+				;
+				
+				\draw[->] (0,0) node[below left]{$O$}--(7,0) node[above right]{\tenx};
+				\draw[->] (0,0)--(0,7) node[above right]{\teny};
+				\draw[ultra thick,cyan] (1)--(2);
+			\end{tikzpicture}
+		\end{center}
+		\item Đồ thị vận tốc $-$ thời gian $(v(t))$ của chuyển động thẳng đều là đường thẳng song song với trục thời gian ($v>0$: đồ thị nằm trên trục thời gian, $v<0$: đồ thị nằm dưới trục thời gian).
+		\begin{center}
+			\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+				\def\teny{$x$ (m)}
+				\def\tenx{$t$ (s)}
+				\draw[gray!50,xstep = 1, ystep = 1] (0,-3) grid (7,3);
+				\path
+				(0,2) coordinate (1) 
+				(0,-2) coordinate (2)
+				;
+				
+				\draw[->] (0,0) node[below left]{$O$}--(7,0) node[above right]{\tenx};
+				\draw[->] (0,-3)--(0,3) node[above right]{\teny};
+				\draw[ultra thick,cyan] (1)--++(6,0) node[above] {$v>0$};
+				\draw[ultra thick,cyan] (2)--++(6,0) node[below] {$v<0$};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+	\end{itemize}
+\end{enumEX}
+\subsubsection{Tính tương đối của chuyển động. Công thức cộng vận tốc}
+\begin{enumEX}[1)]{1}
+	\item Tính tương đối của chuyển động: Chuyển động hay đứng yên đều có tính tương đối, nó phụ thuộc vào hệ quy chiếu ta chọn. Do đó tọa độ, vận tốc $v$à quĩ đạo của vật đều có tính tương đối.\\
+	\item Công thức cộng vận tốc: Gọi:
+	\begin{itemize}
+		\item $\vec{v}_{13}$ là vectơ vận tốc tuyệt đối (vận tốc của vật 1 so với vật 3).
+		\item $\vec{v}_{12}$ là vectơ vận tốc tương đối (vận tốc của vật 1 so với vật 2).
+		\item $\vec{v}_{23}$ là vectơ vận tốc kéo theo (vận tốc của vật 2 so với vật 3).
+	\end{itemize}
+	Ta có $\vec{v}_{13}=\vec{v}_{12}+\vec{v}_{23}$
+\end{enumEX}
+\begin{luuy}
+	\begin{itemize}
+		\item Ta luôn có: $\left|v_{12}-v_{23}\right|\le v_{13}\le v_{12}+v_{23}$.
+		\begin{center}
+			
+			
+			\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+				\path 
+				(0:0) coordinate (D)
+				+(0:5) coordinate (C)
+				+(65:3) coordinate (A)
+				($(A)+(C)-(D)$) coordinate (B)
+				;
+				\draw[dashed] 
+				(A)--(B)--(C)
+				;
+				\draw[-stealth] (D)--(A);
+				\draw[-stealth] (D)--(B);
+				\draw[-stealth] (D)--(C);
+				\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{};
+				\path
+				(B) node[right] {$\vec{v_{13}}$}
+				(A) node[left] {$\vec{v_{12}}$}
+				(C) node[below] {$\vec{v_{23}}$}
+				;
+				\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = C--D--A};
+			\end{tikzpicture}
+		\end{center}
+		\item Các trường hợp riêng:
+		\begin{itemize}
+			\item $\vec{v_{12}}$ cùng hướng với $\vec{v_{23}}: v_{13}=v_{12}+v_{23}$.\\
+			\item $\vec{v_{12}}$ ngược hướng với $\vec{v_{23}}: v_{13}=\left|v_{12}-v_{23}\right|$.\\
+			\item $\vec{v_{12}}$ vuông góc với $\vec{v_{23}}: v_{13}=\sqrt{v_{12}^2+v_{23}^2}$.\\
+		\end{itemize}
+	\end{itemize}
+	
+\end{luuy}
+\subsection{CHÚ Ý}
+\begin{enumEX}[2)]{1}
+	\item Cần phân biệt các khái niệm: đường đi và độ dịch chuyển; tốc độ và vận tốc; thời gian và thời điểm.\\
+	\item Việc chọn hệ quy chiếu khi giải các bài toán động học là tùy ý nhưng phải chọn sao cho phù hợp để việc giải bài toán được đơn giản. Cụ thể, việc chọn hệ quy chiếu gồm: chọn hệ tọa độ (gốc tọa độ, trục tọa độ, chiều dương) và gốc thời gian. Sau đó, dựa vào hệ quy chiếu đã chọn xác định giá trị và dấu của các đại lượng $x_0,t_0$ và $v$.
+	\item Nhiều bài toán động học có thể được giài bằng cả hai phương pháp: phương pháp đại số và phương pháp đồ thị. Việc sử dụng kỹ thuật đồ thị có thể làm cho việc giải bài toán đơn giản hơn, khi sử dụng kỹ thuật này cần chú ý:
+	\begin{itemize}
+		\item với đồ thị tọa độ-thời gian: các vật chuyển động với cùng vận tốc thì đồ thị sẽ có cùng độ dốc (cùng hệ số gó\item nên sẽ song song nhau $\left(\alpha_1=\alpha_2\right)$; vật nào có vận tốc lớn hơn thì đồ thị sẽ có độ dốc (hệ số gó\item lớn hơn: $\alpha_1>\alpha_2$ thì vật 1 có vận tốc lớn hơn vật $2\dots$.
+		\item +với đồ thị vận tốc-thời gian: diện tích hình chữ nhật giới hạn bởi v và $t$ trên đồ thị chính là độ dời (quãng đường nếu vật chuyển động không đổi chiều): $s=|v|t$.
+	\end{itemize}
+	\item Khi sử dụng công thức cộng vận tốc cần xác định đúng đâu là vận tốc tuyệt đối, đâu là vận tốc tương đối và đâu là vận tốc kéo theo; góc giữa vectơ vận tốc tương đối và vectơ vận tốc kéo theo để sử dụng đúng công thức cộng vận tốc cho từng bài toán cụ thề. Chú ý: $\vec{v}_{12}=-\vec{v}_{21}$ và $\left|\vec{v}_{12}\right|=\left|\vec{v}_{21}\right|$.\\
+	\item Đối với bài toán xác định khoảng cách giữa hai vật, để tìm khoảng cách ngắn nhất giữa hai vật có thể dựa vào các tính chất sau:\\
+	\begin{itemize}
+		\item tính chất không âm của một bình phương: $z=(a-b)^2\ge 0\Rightarrow z=z_{\min}=0$ khi $a=b$. \item tính chất của tam thức bậc hai: $f(x)=a x^2+b x+c$: khi $a>0$ thì $f(x)=f(x)_{\min}$ khi $x=-\dfrac{b}{2a}$ và 
+		$$f(x)=f(x)_{\min}=\sqrt{-\dfrac{\Delta}{4 a}}=\sqrt{-\dfrac{b^2-4 a c}{4 a}}$$
+	\end{itemize}
+	\item Các hệ thức trong tam giác\\
+	\immini{
+	\begin{itemize}
+		\item Định lý hàm số cosin:
+		Cho tam giác $ ABC$ có $ BC=a$, $ AC=b$ và $ AB=c$.
+		\begin{itemize}
+			\item $ a^2=b^2+c^2-2bc\cdot \cos A$;
+			\item $ b^2=c^2+a^2-2ca\cdot \cos B$;
+			\item $ c^2=a^2+b^2-2ab\cdot \cos C$.
+		\end{itemize}
+		\item Định lý hàm số sin
+			$$ \dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}=2R$$
+	\end{itemize}
+	}
+	{
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+		\path (0:0) coordinate (B)
+		+(0:5) coordinate (C)
+		+(70:3) coordinate (A)
+		(B)--(C) node[midway,below] {$a$}
+		(B)--(A) node[midway,left] {$c$}
+		(A)--(C) node[midway,right=1mm] {$b$}
+		
+		;
+		\draw (A)--(B)--(C)--cycle
+		pic[draw, thin, angle radius = 12pt]{angle = B--A--C}
+		pic[draw, thin, angle radius = 12pt,double]{angle = C--B--A}
+		pic[draw, thin, angle radius = 12pt]{angle = A--C--B}
+		pic[draw, double, cap = butt, angle radius = 13.5pt]{angle = A--C--B}
+		
+		;
+		\foreach \x/\g in {B/180,C/0,A/90}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+	
+	
+	}
+\end{enumEX}
+\subsection{CÁC DẠNG BÀI TẬP}
+\begin{dang}
+	{Quãng đường đi được trong chuyển động thẳng đều}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{itemize}
+		\item Chọn hệ quy chiếu (chiều dương, gốc thời gian) thích hợp.
+		\item Sử dụng công thức: $s=v(t-t_0)$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi hai vật chuyển động cùng chiều, độ giảm khoảng cách giữa hai vật là $|s_2-s_1|$; 
+			\item Khi hai vật chuyển động ngược chiều, độ giảm khoảng cách giữa hai vật là $s_2+s_1$.
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+
+
+\begin{dang}
+	{Gặp nhau giữa các vật trong chuyển động thẳng đều}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{itemize}
+		\item Chọn hệ quy chiếu (chiều dương, gốc tọa độ, gốc thời gian) thích hợp.
+		\item Sử dụng phương trình chuyển động: $x=x_0+v(t-t_0)$ cho các vật.
+		\item Từ điều kiện gặp nhau: $x_1=x_2$, suy ra: vị trí gặp nhau, thời điểm gặp nhau.
+	\end{itemize}
+\end{dang}
+
+\begin{dang}
+	{Đồ thị của chuyển động thẳng đều}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{itemize}
+		\item Vẽ đồ thị $x=t$.
+		\item Xác định 2 điểm của đồ thị: $M(x_1;t_1);N(x_2;t_2)$.
+		\item Vẽ đường thẳng qua $MN$.
+		\begin{luuy}
+			Cần quan tâm tới giới hạn đồ thị
+		\end{luuy}
+		\item Xác định đặc điểm chuyển động:
+		\begin{itemize}
+			\item Đồ thị hướng lên $(v>0)$: vật chuyển động theo chiều $(+)$; đồ thị hướng xuống $(v<0)$: vật chuyển động theo chiều $(-)$.
+			\item Hai đồ thị song song: hai vật chuyển động cùng chiều và cùng vận tốc.
+			\item Hai đồ thị cắt nhau: giao điểm là vị trí hai vật gặp nhau.
+			\item Vận tốc của vật: $v=\dfrac{x_2-x_1}{t_2-t_1}$.
+			\item Khoảng cách hai vật: $|x_2-x_1|$.
+		\end{itemize}
+	\end{itemize}
+\end{dang}
+
+\begin{dang}
+	{Tính tương đối của chuyển động}
+	\textbf{\textit{Phương pháp chung:}}
+	\begin{itemize}
+		\item Chọn hệ quy chiếu thích hợp.
+		\item Sử dụng công thức cộng vận tốc $\vec{v}_{13}=\vec{v}_{12}+\vec{v}_{23}$. 
+		\begin{luuy}
+			Các trường hợp đặc biệt: cùng chiều, ngược chiều, vuông góc.
+		\end{luuy}
+		\item Phối hợp với các công thức khác để giải.
+	\end{itemize}
+\end{dang}
+
+
+
+\subsection{LUYỆN TẬP}
+
+\begin{bt}
+	Năm 1946, người ta đo khoảng cách Trái Đất $-$ Mặt Trăng bằng kĩ thuật phản xạ sóng radar. Tín hiệu radar phát đi từ Trái Đất truyền với vận tốc $c=3\cdot 10^8$ m/s phản xạ trên bề mặt của Mặt Trăng và trở lại Trái Đất. Tín hiệu phản xạ được ghi nhận sau $2{,}5$ s kể từ lúc truyền. Coi Trái Đất và Mặt Trăng có dạng hình cầu bán kính lần lượt là $R_\text{Đ}=6400$ km và $R_T=1740$ km. Hãy tính khoảng cách $d$ giữa hai tâm.\\
+	(Ghi chú: Nhờ các thiết bị phản xạ tia laser, người ta đo được khoảng cách này với độ chính xác tới centimet).
+	\loigiai{
+	$D=\dfrac{s}{2}=\dfrac{c\cdot t}{2}$.\\
+	$d=D+R_\text{Đ}+R_T=383140$ km.
+	
+	}
+\end{bt}
+
+
+\begin{bt}
+	Một ca-nô rời bến chuyền động thẳng đều. Thoạt tiên, ca-nô chạy theo hướng Nam-Bắc trong thời gian $2$ phút $40$ giây rồi tức thì rẽ sang hướng Đông-Tây và chạy thêm $2$ phút với vận tốc như trước và dừng lại. Khoảng cách từ nơi xuất phát tới nơi dừng là $1$ km.\\
+Tính vận tốc của ca-nô.
+\loigiai{
+Ta có: $2$ phút $40$ giây $=160$ s; $2$ phút $=120$ s; $1$ km $=1000$ m.\\
+Gọi $A$ là điểm xuất phát, $B$ là điểm bắt đầu rẽ và $C$ là điểm dừng lại của ca-nô. \\
+Ta có:\\
+$$\begin{aligned}
+	&A C^2=A B^2+B C^2\\
+	&\Rightarrow AC^2=(v t_1)^2+(v t_2)^2\\
+	&\Rightarrow v=\dfrac{A C}{\sqrt{t_1^2+t_2^2}}=\dfrac{1000}{\sqrt{160^2+120^2}}=5 ~\mathrm{m/s}\\
+	&=18 ~\mathrm{km/s}
+\end{aligned}$$
+Vậy: Vận tốc của ca-nô là $v=18$ km/h.\\
+}
+\end{bt}
+
+
+\begin{bt}
+	Một người đứng tại $A$ trên một bờ hồ. Người này muốn tới $B$ trên mặt hồ nhanh nhất.
+	Cho các khoảng cách như trên hình vẽ. Biết rằng người này có thể bơi thẳng với vận tốc $v_1$ và  chạy thẳng dọc theo bờ hồ với vận tốc $v_2$. Hãy xác định cách mà người này phải theo:
+	\begin{itemize}
+		\item hoặc bơi thẳng từ $A$ đến $B$.
+		\item hoặc chạy dọc theo bờ hồ một đoạn rồi sau đó bơi thẳng tới $B$.
+	\end{itemize}
+	Biết vận tốc khi bơi luôn nhỏ hơn vận tốc chạy dọc theo bờ hồ $\left(v_1<v_2\right)$.
+	\loigiai{
+	Vì $v_1<v_2$ nên thời gian bơi đoạn AB không thể là thời gian nhỏ nhất, do đó ta loại trường hợp này. \\
+	Giả sử người đó đi theo đường gấp khúc ADB (hình vẽ).\\
+	Thời gian đi theo đoạn $ADB$ là 
+	$$t=\dfrac{s-x}{v_2}+\dfrac{\sqrt{d^2+x^2}}{v_1}=\dfrac{v_1 s-v_1 x+v_2 \sqrt{d^2+x^2}}{v_1 v_2}$$
+	Vì $v_1,v_2$ và s có giá trị xác định nên thời gian $t=t_{\min}$ khi:\\
+	$$\begin{aligned}
+		&y=y_{\min}=\left(-v_1 x+v_2 \sqrt{d^2+x^2}\right)_{\min}\\
+		&\Rightarrow y+v_1 x=v_2 \sqrt{d^2+x^2}\\
+		&\Rightarrow y^2+2 y v_1 x+v_1^2 x^2=v_2^2\left(d^2+x^2\right) \Rightarrow x^2-\dfrac{2 y v_1}{v_2^2-v_1^2} x+\dfrac{v_2^2 d^2-y^2}{v_2^2-v_1^2}=0 
+	\end{aligned}$$
+	Phương trình này có:
+	$$\begin{aligned}
+		&\Delta'=\left(\dfrac{y v_1}{v_2^2-v_1^2}\right)^2-\left(\dfrac{v_2^2 d^2-y^2}{v_2^2-v_1^2}\right)=\dfrac{y^2 v_1^2-\left(v_2^2-v_1^2\right)\left(v_2^2 d^2-y^2\right)}{\left(v_2^2-v_1^2\right)^2}\\
+		&\Rightarrow\Delta'=\dfrac{y^2 v_1^2-v_2^4 d^2+v_2^2 y^2+v_1^2 v_2^2 d^2-v_1^2 y^2}{\left(v_2^2-v_1^2\right)^2}=\dfrac{v_2^2\left[y^2+\left(v_1^2-v_2^2\right) d^2\right]}{\left(v_2^2-v_1^2\right)^2}
+	\end{aligned}$$
+	Để bài toán có nghĩa thì $\Delta'\ge 0\Rightarrow y^2+\left(v_1^2-v_2^2\right) d^2\ge 0$.
+	$$\Rightarrow y^2 \ge\left(v_2^2-v_1^2\right) d^2$$
+	$\Rightarrow y=y_{\min}=d\sqrt{v_2^2-v_1^2}$ khi $\Delta'=0$ và $x=\dfrac{y v_1}{v_2^2-v_1^2}=\dfrac{d v_1\sqrt{v_2^2-v_1^2}}{v_2^2-v_1^2}=\dfrac{d v_1}{\sqrt{v_2^2-v_1^2}}$.\\
+	Nếu $s\le x=\dfrac{d v_1}{\sqrt{v_2^2-v_1^2}}$ thì cần phải bơi thẳng từ $A$ đến $B$.\\
+	Nếu $s\ge x=\dfrac{d v_1}{\sqrt{v_2^2-v_1^2}}$ thì cần phải chạy trên bờ hồ một đoạn $AD=s-\dfrac{d v_1}{\sqrt{v_2^2-v_1^2}}$ rồi bơi theo đường $DB$ theo hướng hợp với phương $BC$ một góc $\alpha$ thỏa $\sin\alpha=\dfrac{v_1}{v_2}$.\\
+	}
+\end{bt}
+
+\begin{bt}
+	Hai tàu $A$ và $B$ cách nhau một khoảng cách $a$ đồng thời chuyển động thẳng đều với cùng độ lớn $v$ của vận tốc từ hai nơi trên một bờ hồ thẳng. Tàu $A$ chuyển động theo hướng vuông góc với bờ trong khi tàu $B$ luôn luôn hướng về phía tàu $A$. Sau một thời gian đủ lâu, tàu $B$ và tàu $A$ chuyển động trên cùng một đường thẳng nhưng cách nhau một khoảng không đổi. Tính khoảng cách này.
+	\loigiai{
+	Gọi $B'$ là hình chiếu của B trên phương $x x'$ (phương chuyền động của tàu A). \\
+	Tại thời điểm $t$, giả sử góc hợp bởi phương $x x'$ và đường nối hai tàu $AB$ là $\alpha$.\\
+	Ta có: $v_A=v_B=v;v_{B'}=v\cos\alpha$.\\
+	Theo phương AB, tàu $B$ đang tiến lại gần tàu $A$ với tốc độ $v(1-\cos \alpha)$.\\
+	Theo phương $xx'$ tàu $A$ đang đi xa tàu $B$ với tốc độ $v(1-\cos\alpha)$.\\
+	$\Rightarrow v_{BA}=v_{AB'}$, nghĩa là $B$ lại gần $A$ bao nhiêu thì $A$ ra xa $B'$ bấy nhiêu $\Rightarrow B A+B' A=\text{const}~(1)$.\\
+	Ban đầu, ta có: $AB=a$; $B' A=0\left(A \equiv B'\right) \Rightarrow B A+B' A=a~(2)$.\\
+	Khi hai tàu ở trên cùng đường thẳng thì $B\equiv B'$
+	$\Rightarrow B A=B' A=d~(3)$.\\
+	Từ $(2)$ và $(3)$ suy ra: $d=\dfrac{a}{2}$.\\
+	Vậy khi hai tàu chuyển động trên cùng một đường thẳng với khoảng cách không đổi thì khoảng cách đó là $d=\dfrac{a}{2}$.\\
+	}
+\end{bt}
+
+
+\begin{bt}
+	Trên mặt biển có hai tàu thủy chạy thẳng và đều. Chiếc thứ nhất lúc giữa trưa ở cách một cù lao nhỏ $40$ dặm về phía Bắc, chuyển động với tốc độ $15$ dặm/giờ và hướng về phía Tây. Chiếc thứ hai lúc $8$ giờ sáng cùng ngày ở cách cù lao $100$ dặm về phía Tây và chạy với tốc độ $15$ dặm/giờ hướng về phía Nam. Khoảng cách tối thiểu của hai tàu bằng bao nhiêu và thời điểm nào thì xảy ra điều này?
+	\begin{flushright}
+		(\textit{Trích đề thi Olympic Vật lí Liên bang Nga, 2002})
+	\end{flushright}
+	\loigiai{
+	Chọn gốc tọa độ $O$ tại giao điểm quỹ đạo hai tàu, các trục tọa độ trùng với quỹ đạo hai tàu; gốc thời gian lúc $8$ h; mỗi đơn vị độ dài bằng $20$ dặm.\\
+	Quỹ đạo hai tàu như hình vẽ, với:\\
+	$A'$ là vị trí tàu thứ nhất lúc $12$ h, $A_0$ là vị trí tàu thứ nhất lúc $8$ h:\\
+	$A_0A'=4.15=60$ dặm.\\
+	$B_0$ là vị trí tàu thứ hai lúc $8$ h.\\
+	Vì tốc độ hai tàu như nhau nên:
+	$\overline{OA}+\overline{OB}=\overline{A_0O}+\overline{OB_0}=10$. (đơn vị độ dài)\\
+	Khoảng cách giữa hai tàu:
+	$$\overline{A B}^2=\overline{O A}^2+\overline{O B}^2=2 \overline{O A}^2-20 \cdot\overline{O A}+10^2=2 \overline{O B}^2-20 \cdot\overline{O B}+10^2$$
+	Đặt $\overline{OA}=x$ (hoặc $\overline{OB}=x$), ta được $y=2x^2-20x+100$.
+	$$\Rightarrow y=y_{\min} \Leftrightarrow x=-\dfrac{b}{2 a}=-\dfrac{(-20)}{2\cdot 2}=5 ~\text{(đơn vị độ dài)}$$
+	$\Rightarrow\overline{OA}=\overline{OB}=5\cdot 20=100$ dặm.\\
+	Khoảng cách tối thiểu của hai tàu là 
+	$\overline{AB}_{\text{min}}=\sqrt{2\cdot 100^2-20\cdot 100+100}=141$ dặm.\\
+	Thời điểm có khoảng cách tối thiểu đó là: $t=12$ h trưa.\\
+	
+	
+	
+	}
+\end{bt}
+
+\begin{bt}
+	Một máy bay bay đi và về giữa hai địa điểm $A$ và B. Khoảng cách giữa $A$ và $B$ là $L$ và máy bay có vận tốc không đổi $V$. Ngoài ra, có gió nhẹ với vận tốc $v$.
+	\begin{listEX}[1]
+		\item Tính tổng thời gian của chuyến bay nếu gió thổi dọc theo $AB$.
+		\item Tính tổng thời gian của chuyến bay nếu gió có phương vuông góc với $AB$.
+		\item Viết biểu thức tính tổng thời gian của chuyến bay, nếu gió có phương bất kì. Chú ý nếu có gió thổi theo bất kì phương nào, thời gian bay tăng lên.
+	\end{listEX}
+	\begin{flushright}
+		(\textit{Trích đề thi Olympic Vật lí Canada, 1998})
+	\end{flushright}
+	\loigiai{
+	\begin{listEX}[1]
+		\item Tổng thời gian của chuyến bay nếu gió thổi dọc theo $AB$.\\
+		Ta có: $T_1=t_1+t_2=\frac{L}{V+v}+\frac{L}{V-v}=\frac{2 L V}{V^2-v^2}$.\\
+		Vậy: Tổng thời gian của chuyến bay nếu gió thổi dọc theo $AB$ là $T_1=\dfrac{2 L V}{V^2-v^2}$
+		\item Tổng thời gian của chuyến bay nếu gió thổi theo hướng vuông góc với $AB$.\\
+		Ta có: $T_2=\frac{L}{\sqrt{V^2-v^2}}+\frac{L}{\sqrt{V^2-v^2}}=\frac{2 L V}{\sqrt{V^2-v^2}}$.\\
+		Vậy: Tổng thời gian của chuyến bay nếu gió thổi theo theo hướng vuông góc với $AB$ là $T_2=\frac{2 L V}{\sqrt{V^2-v^2}}$.
+		\item Biểu thức tính tổng thời gian của chuyến bay nếu gió có phương bất kì 
+		Gọi $\alpha$ là góc hợp bởi hướng máy bay và hướng $AB;\theta$ là góc hợp bởi hướng gió và hướng AB.\\
+		Ta có: $V\cos\alpha+v\cos\theta=v_1;V\cos\alpha-v\cos\theta=v_2;V\sin\alpha+v\sin\theta=0$.\\
+		Khi bay đi: $t_1=\dfrac{L}{v_1}=\dfrac{L}{V\cos\alpha+v\cos\theta}$.\\
+		Khi bay về: $t_2=\dfrac{L}{v_2}=\dfrac{L}{V\cos\alpha-v\cos\theta}$.\\
+		Tổng thời gian đi và về: $T=t_1+t_2=\dfrac{L}{V\cos\alpha+v\cos\theta}+\dfrac{L}{V\cos\alpha-v\cos\theta}$.\\
+		$\Leftrightarrow T=\dfrac{L(V\cos\alpha-v\cos\theta)+L(V\cos\alpha+v\cos\theta)}{V^2\cos^2\alpha-v^2\cos^2\theta}=\dfrac{2LV\cos\alpha}{V^2\cos^2\alpha-v^2\cos^2\theta}$.\\
+		Thay $\cos\alpha=\sqrt{1-\sin^2\alpha};V\sin\alpha=-v\sin\theta$ (từ (1)), ta được 
+		$$T=\dfrac{2 L V \sqrt{1-\dfrac{v^2}{V^2} \sin^2 \theta}}{V^2-v^2 \sin^2 \theta-v^2 \cos^2 \theta}=\dfrac{2 L V}{V^2-v^2} \sqrt{1-\dfrac{v^2}{V^2} \sin^2 \theta}$$
+		Vậy: Tổng thời gian của chuyến bay nếu gió có phương hợp với $AB$ một góc $\theta$ là 
+		$$T=\dfrac{2 L V}{V^2-v^2} \sqrt{1-\dfrac{v^2}{V^2} \sin^2 \theta}$$
+	\end{listEX}
+	
+	}
+	
+\end{bt}
+
+
+\begin{bt}
+	Một xe khởi hành từ $A$ lúc $9$ giờ để về $B$ theo hướng chuyển động thẳng đều với vận tốc $36$ km/h. Nửa giờ sau, một xe đi từ $B$ về $A$ với vận tốc $54$ km/h. Cho $AB=108$ km. Xác định thời điểm và vị trí hai xe gặp nhau.
+	\loigiai{
+	Chọn gốc tọa độ tại $A$, trục tọa độ $AB$, chiều dương từ $A$ đến B; gốc thời gian lúc $9$ giờ. Ta có: $x_{01}=0$; $v_1=36$ km/h; $t_{01}=0$; $x_{02}=AB=108$ km; $v_2=-54$ km/h; $t_{02}=0{,}5$h.\\
+	Phương trình chuyển động của hai xe:
+	$$\begin{aligned}
+		&\text{Xe 1: } x_1=x_{01}+v_1\left(t-t_{01}\right)=36 t\\
+		&\text{Xe 2: } x_2=x_{02}+v_2\left(t-t_{02}\right)=108-54(t-0,5)
+	\end{aligned}$$
+	Hai xe gặp nhau khi $x_1=x_2$.\\
+	$$\begin{aligned}
+		&\Rightarrow 36 t=108-54(t-0{,}5)\\
+		&\Rightarrow t=1{,}5~\mathrm{h}\\
+		&\Rightarrow x=x_1=36 \cdot 1{,}5=54~\mathrm{km}
+	\end{aligned}$$
+	Vậy: Hai xe gặp nhau lúc $(9+1{,}5)=10{,}5=10$ giờ $30$ phút, nơi gặp nhau cách $A$ $54$ km.
+	}
+\end{bt}
+
+\begin{bt}
+	 Lúc $7$ giờ có một xe khởi hành từ $A$ chuyển động về $B$ theo chuyển động thẳng đều với vận tốc $40$ km/h. Lúc $7$ giờ $30$ phút một xe khác khởi hành từ $B$ đi về $A$ theo chuyển động thẳng đều với vận tốc $50$ km/h. Cho $AB=110$ km.
+	\begin{listEX}[1]
+		\item Xác định vị trí của mỗi xe và khoảng cách giữa chúng lúc $8$ giờ và lúc $9$ giờ.
+		\item Hai xe gặp nhau lúc mấy giờ? ở đâu?
+	\end{listEX}
+	\loigiai{
+	Chọn gốc tọa độ $Ot$ại $A$, trục tọa độ là đường thẳng $AB$, chiều dương từ $A$ đến B; gốc thời gian lúc $7$ giờ.\\
+	Ta có: $x_{01}=0$; $v_1=40$~km/h; $t_{01}=0$; $x_{02}=AB=110$ km; $v_2=-50$ km/h; $t_{02}=0{,}5h$.\\
+	Phương trình chuyển động của hai xe là 
+	$$\begin{aligned}
+		&x_1=x_{01}+v_1\left(t-t_{01}\right)=40 t\\
+		&x_2=x_{02}+v_2\left(t-t_{02}\right)=110-50(t-0{,}5)=135-50 t 
+	\end{aligned}$$
+	\begin{listEX}[1]
+		\item Vị trí của mỗi xe và khoảng cách giữa chúng lúc $8$ giờ và lúc $9$ giờ.\\
+		Lúc $8$ giờ: $t=8-7=1h$:\\
+		Vị trí hai xe: $x_1=40\cdot 1=40$ km; $x_2=135-50\cdot 1=85$ km.\\
+		Khoảng cách hai xe: $d=|x_2-x_1|=|85-40|=45$ km.\\
+		Lúc $9$ giờ: $t'=9-7=2~\mathrm{h}$:\\
+		Vị trí hai xe: $x_1'=40\cdot 2=80$ km; $x_2'=135-50\cdot 2=35$ km.\\
+		Khoảng cách hai xe: $d'=\left|x_2'-x_1'\right|=|80-45|=35$ km.\\
+		\item Vị trí và thời điểm hai xe gặp nhau\\
+		Hai xe gặp nhau khi: $x_1=x_2$.\\
+		$$\begin{aligned}
+			&\Rightarrow 40 t=135-50 t\\
+			&\Rightarrow t=1{,}5~\mathrm{h}=1 ~\text{giờ}~ 30~ \text{phút}\\
+			&\Rightarrow x=x_1=40\cdot 1{,}5=60 ~\mathrm{km}
+		\end{aligned}$$
+		Vậy: Hai xe gặp nhau vào lúc $(7$ giờ$+1$ giờ $30$ phút $)=8$ giờ $30$ phút, vị trí gặp nhau cách $A$ là $60$ km.
+	\end{listEX}
+	
+	}
+\end{bt}
+
+\begin{bt}
+	Lúc $8$ giờ một người đi xe đạp với vận tốc đều $12$ km/h gặp một người đi bộ ngược chiều với vận tốc đều $4$ km/h trên cùng đoạn đường thẳng. Tới $8$ giờ $30$ phút người đi xe đạp dừng lại, nghỉ $30$ phút rồi quay trở lại đuổi theo người đi bộ với vận tốc có độ lớn hơn như trước. Xác định thời điểm và nơi người đi xe đạp đuổi kịp người đi bộ.
+	\loigiai{
+	Chọn gốc tọa độ $O$ tại vị trí người đi xe đạp dừng lại nghỉ, trục tọa độ là quỹ đạo chuyển động của hai người, chiều dương là chiều chuyển động của người đi bộ; gốc thời gian lúc $9$ giờ. \\
+	Lúc đó người đi bộ cách nơi dừng lại của người đi xe là: $x_{02}=12\cdot 0{,}5+4\cdot 1=10$ km.\\
+	Ta có: $x_{01}=0$; $v_1=12$ km/h; $t_{01}=0$; $x_{02}=10$ km; $v_2=4$ km/h; $t_{02}=0$.\\
+	Phương trình chuyển động của hai người là 
+	$$\begin{aligned}
+		&x_1=x_{01}+v_1\left(t-t_{01}\right)=12 t\\
+		&x_2=x_{02}+v_2\left(t-t_{02}\right)=10+4 t 
+	\end{aligned}$$
+	Hai người gặp nhau khi: $x_1=x_2$.
+	$$\begin{aligned}
+		&\Rightarrow 12 t=10+4 t\\
+		&\Rightarrow t=\dfrac{10}{8}=1{,}25 h=1~\text{giờ}~15~ \text{phút}\\
+		&\Rightarrow x=x_1=12\cdot 1{,}25=15~\mathrm{km}.
+	\end{aligned}$$
+	Vậy: Người đi xe đạp đuổi kịp người đi bộ lúc ($9$ giờ $+1$ giờ $15$ phút) $=10$ giờ $15$ phút, vị trí gặp nhau cách chỗ dừng lại của người đi xe đạp là $15$ km hay cách chỗ gặp trước là $(15-6)=9$ km.\\
+	
+	}
+\end{bt}
+
+\begin{bt}
+	\immini{
+	Chuyển động của ba xe $(1)$, $(2)$, $(3)$ có đồ thị tọa độ $-$ thời gian như hình bên ($x$ tính bằng km, $t$ tính bằng h).
+	\begin{listEX}[1]
+		\item Nêu đặc điểm chuyển động của mỗi xe.
+		\item Lập phương trình chuyển động của mỗi xe.
+		\item Xác định vị trí và thời điểm gặp nhau bằng đồ thị.
+	\end{listEX}
+	Kiểm tra lại bằng phép tính.
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{7};\def\ymax{4.5};
+			%Gán tọa độ.
+			\coordinate (O) at (0,0);
+			\draw[gray!50,xstep = .5, ystep = .5] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Trục Oxy.
+			\draw[->] (\xmin,0)--(\xmax,0) node[below]{$t$ (h)};
+			\draw[->] (0,\ymin)--(0,\ymax) node[left]{$x$ (km)};
+			\fill (O) node[below left]{$O$} circle(1pt);
+			
+			\foreach \x/\l in {1/1,2/2,3/3,4/4,5/5,6/6} \draw[thin] (\x,2pt)--(\x,-2pt) node[below]{$\l$};
+			
+			\foreach \y/\l in {1/20,2/40,3/60,4/80} \draw[thin] (2pt,\y)--(-2pt,\y) node[left]{$\l$};
+			
+			%Giới hạn đồ thị.
+			\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+			%Vẽ đồ thị.
+			
+			\draw[thick,cyan] 
+			(0,4)--(6,0)
+			(1,1)--(5,3)
+			(0,2)--(4,4)
+			;
+			\draw[dashed,thin]
+			(0,1)-|(1,0)
+			(0,4)-|(4,0)
+			(0,2.5)--++(4,0)
+			;
+			\path 
+			(6,0) node[above] {$(1)$}
+			(5,3) node[above] {$(2)$}
+			(4,4) node[right] {$(3)$}
+			;
+		\end{tikzpicture}
+		
+	}
+	\loigiai{
+	\begin{listEX}[1]
+		\item Đặc điểm chuyển động của mỗi xe
+		\begin{itemize}
+			\item Xe (1) chuyển động thẳng đều, ngược chiều với chiều dương của trục tọa độ từ vị trí cách gốc tọa độ $80$ km với vận tốc:
+			$$v_1=\dfrac{0-80}{6-0}=-13{,}33 ~\mathrm{km/h} $$
+			\item Xe (2) chuyển động thẳng đều, cùng chiều với chiều dương của trục tọa độ từ vị trí cách gốc tọa độ $20$ km và xuất phát sau xe (1) một giờ với vận tốc:
+			$$v_2=\dfrac{50-20}{4-1}=10 ~\mathrm{km/h} $$
+			\item Xe (3) chuyển động thẳng đều, cùng chiều với chiều dương của trục tọa độ từ vị trí cách gốc tọa độ $40$ km và xuất phát cùng lúc với xe $(1)$ với vận tốc:
+			$$v_3=\dfrac{80-40}{4-0}=10 ~\mathrm{km/h} $$
+		\end{itemize} 
+		\item Phương trình chuyển động của mỗi xe
+		\begin{itemize}
+			\item Xe $(1)$: $x_1=x_{01}+v_1\left(t-t_{01}\right)=80-13,33t$.
+			\item Xe $(2)$: $ x_2=x_{02}+v_2\left(t-t_{02}\right)=20+10(t-1)=10+10t$.
+			\item Xe $(3)$: $x_3=x_{03}+v_3\left(t-t_{03}\right)=40+10t$.
+		\end{itemize}
+		\item Vị trí và thời điểm gặp nhau bằng đồ thị: Trên đồ thị, ta thấy:
+		\begin{itemize}
+			\item Xe $(1)$ gặp xe $(2)$ lúc $3$ h, vị trí gặp nhau cách $O$ khoảng $40$ km.
+			\item Xe $(1)$ gặp xe $(3)$ lúc $1{,}7$ h, vị trí gặp nhau cách $O$ khoảng $57$ km.
+		\end{itemize}
+		Kiểm tra lại bằng phép tính:
+		\begin{itemize}
+			\item Xe $(1)$ gặp xe $(2)$ khi: $x_1=x_2\Leftrightarrow 80-13{,}33t=10+10t$.\\
+			$\Rightarrow t=\dfrac{70}{23{,}33}=3h$.\\
+			$\Rightarrow x_{12}=x_2=10+10\cdot 3=40\mathrm{~km}$.
+			\item Xe (1) gặp xe (3) khi: $x_1=x_3\Leftrightarrow 80-13{,}33t=40+10t\mid$.\\
+			$\Rightarrow t=\dfrac{40}{23{,}33}=1{,}7h$.\\
+			$\Rightarrow x_{13}=x_3=40+10\cdot 1{,}7=57\mathrm{~km}$.
+		\end{itemize}
+		Vậy: Kết quả tính toán giống như kết quả xác định trên đồ thị.
+	\end{listEX}
+	
+	}
+	
+\end{bt}
+
+\begin{bt}
+	Giữa hai bến sông $A$, $B$ có hai tàu chuyển thư chạy thẳng đều. Tàu đi từ $A$ chạy xuôi dòng, tàu đi từ $B$ ngược dòng. Khi gặp nhau và chuyển thư, mỗi tàu tức thì trở lại bến xuất phát. Nếu khởi hành cùng lúc thì tàu từ $A$ đi và về mất $3$ giờ, tàu từ $B$ đi về mất $1$ giờ $30$ phút. Hỏi nếu thời gian đi và về của hai tàu bằng nhau thì tàu từ $A$ phải khởi hành trễ hơn tàu từ $B$ bao lâu?
+	Cho biết:
+	\begin{itemize}
+		\item Vận tốc mỗi tàu đối với nước như nhau và không đổi lúc đi cũng như lúc về.
+		\item Khi xuôi dòng, vận tốc dòng nước làm tàu chạy nhanh hơn; khi ngược dòng, vận tốc dòng nước làm tàu chạy chậm hơn.
+	\end{itemize}
+
+	\begin{listEX}[1]
+		\item Giải bài toán bằng đồ thị.
+		\item Giải bài toán bằng phương trình.
+	\end{listEX}
+	
+\end{bt}
+
+\begin{bt}
+	Hằng ngày có một xe hơi đi từ nhà máy tới đón một kĩ sư tại trạm đến nhà máy làm việc. Một hôm, viên kĩ sư tới trạm sớm hơn $1$ giờ nên anh đi bộ hướng về nhà máy. Dọc đường anh ta gặp chiếc xe tới đón mình và cả hai tới nhà máy sớm hơn bình thường $10$ phút.
+	Coi các chuyển động là thẳng đều có độ lớn vận tốc nhất định, hãy tính thời gian mà viên kĩ sư đã đi bộ từ trạm tới khi gặp xe.
+\end{bt}
+
+\begin{bt}
+	Ba người đang ở cùng một nơi và muốn có mặt tại một sân vận động cách đó 48 km. Đường đi thẳng. Họ có một chiếc xe đạp chỉ có thể chở thêm một người. Ba người giải quyết bằng cách hai người đi xe đạp khởi hành cùng lúc với người đi bộ; tới một vị trí thích hợp, người được chở bằng xe đạp xuống xe đi bộ tiếp, người đi xe đạp quay về gặp người đi bộ từ đầu và chở người này quay ngược trở lại.
+	Ba người đến sân vận động cùng lúc.
+	\begin{listEX}[1]
+		\item Vẽ đồ thị của các chuyển động. Coi các chuyển động là thẳng đều mà vận tốc có độ lớn không đổi là $12$ km/h cho xe đạp, $4$ km/h cho đi bộ.
+		\item Tính sự phân bố thời gian và quãng đường.
+	\end{listEX}
+\end{bt}
+
+\begin{bt}
+	Trên một tuyến xe ô tô các xe coi như chuyển động thẳng đều với vận tốc $30 $ km/h; hai chuyến xe liên tiếp khởi hành cách nhau $10$ phút. Một người đi xe đạp nguợc lại gặp hai chuyến xe liên tiếp cách nhau $7$ phút $30$ giây.
+	Tính vận tốc người đi xe đạp.
+\end{bt}
+
+\begin{bt}
+	Một chiếc phà chạy xuôi dòng từ $A$ đến $B$ mất $3$ giờ; khi chạy về mất $6$ giờ. Hỏi nếu phà tắt máy trôi theo dòng nước thì từ $A$ đến $B$ mất bao lâu?
+\end{bt}
+
+
+\begin{bt}
+	Một thuyền đi từ $A$ đến bến $B$ cách nhau $6$ km rồi lại trở về $A$. Biết rằng vận tốc thuyền trong nước yên lặng là $5 $ km/h, vận tốc nước chảy là $1 $ km/h. Tính thời gian chuyển động của thuyền.
+\end{bt}
+
+\begin{bt}
+	Một thang cuốn tự động đưa khách từ tầng trệt lên lầu trong $1$ phút. Nếu thang ngừng thì khách phải đi bộ lên trong $3$ phút. Hỏi nếu thang chạy mà khách vẫn bước lên thì mất bao lâu?
+\end{bt}
+
+\begin{bt}
+	Một tàu ngầm đang lặn xuống theo phương thẳng đứng với vận tốc đều $v$. Để dò đáy biển, máy SONAR trên tàu phát một tín hiệu âm kéo dài trong thời gian $t_0$ hướng xuống đáy biển. Âm truyền trong nước với vận tốc đều $u$, phản xạ ở đáy biển (coi như nằm ngang) và truyền trở lại tàu. Tàu thu được tín hiệu âm phản xạ trong thời gian $t$. Tính vận tốc lặn của tàu.
+\end{bt}
+
+\begin{bt}
+	Một thuyền máy chuyển động thẳng đều ngược dòng gặp một bè trôi xuôi dòng. Sau khi gặp nhau $1$ giờ, động cơ của thuyền bị hỏng và phải sửa mất $30$ phút.
+	Trong thời gian sửa, thuyền máy trôi xuôi dòng. Sau khi sửa xong động cơ, thuyền máy chuyển động thẳng đều xuôi dòng với vận tốc so với nước như trước. Thuyền máy gặp bè cách nơi gặp lần trước $7{,}5$ km. Tính vận tốc chảy của nước (coi như không đổi).
+\end{bt}
+
+\begin{bt}
+	Một ca-nô chạy qua sông xuất phát từ $A$, mũi hướng tới điểm $B$ ở bờ bên kia. $AB$ vuông góc với bờ sông. Nhưng do nước chảy nên khi đến bên kia, ca-nô lại ở $C$ cách $B$ đoạn $BC=200$ m. Thời gian qua sông là $1$ phút $40$ s. Nếu người lái giữ cho mũi ca-nô chếch $60^\circ$ so với bờ sông và mở máy chạy như trước thì ca-nô tới đúng vị trí $B$. Hãy tính:
+	\begin{listEX}[1]
+		\item Vận tốc nước chảy và vận tốc ca-nô.
+		\item Bề rộng của dòng sông.
+		\item Thời gian qua sông của ca-nô lần sau.
+	\end{listEX}
+	
+\end{bt}
+
+\begin{bt}
+	Ở một đoạn sông thẳng, dòng nước có vận tốc $v_2$, một thuyền chuyển động đều có vận tốc so với nước luôn luôn là $v_1$ (độ lớn) từ $A$.
+\begin{itemize}
+	\item Nếu người lái hướng mũi thuyền theo $B$ thì sau $10$ phút, thuyền tới $C$ phía hạ lưu với $BC=120$ m.
+	\item Nếu người lái hướng mũi thuyền về phía thượng lưu theo góc lệch $\alpha$ thì sau $12$ phút $30$ giây thuyền tới đúng $B$.
+	\end{itemize}
+	\begin{listEX}[1]
+		\item Tính vận tốc của thuyền và bề rộng của sông.
+		\item Xác định góc lệch $\alpha$.
+	\end{listEX}
+	
+\end{bt}
+
+\begin{bt}
+	Ở một đoạn sông thẳng, dòng nước có vận tốc $v_0$, một người từ vị trí $A$ ở bờ sông này muốn chèo thuyền tới vị trí $B$ ở bờ sông bên kia (hình vẽ).
+	Cho: $AC=b$; $CB=a$. Tính độ lớn nhỏ nhất của vận tốc thuyền so với nước mà người này phải chèo đều để có thể tới được $B$.
+\end{bt}
+
+\begin{bt}
+	Quả cầu M được treo vào đinh $A$ vắt qua ròng rọc di động B như hình vẽ. B chuyển động đều trên đuờng thẳng nằm ngang qua $A$ với vận tốc $\vec{v}$ hướng đi xa 
+	A. Định vận tốc của M đối với các hệ quy chiếu sau:
+	\begin{listEX}[1]
+		\item gắn với ròng rọc.
+		\item gắn với tường.
+	\end{listEX}
+	
+\end{bt}
+
+\begin{bt}
+	Hai chiếc tàu chuyển động với cùng vận tốc đều $v$ hướng đến $O$ theo các quỹ đạo là những đường thẳng hợp với nhau góc $\alpha=60^\circ$. Xác định khoảng cách nhỏ nhất giữa các tàu. Cho biết ban đầu chúng cách O những khoảng $l_1=20$ km và $l_2=30$ km.
+\end{bt}
+
+\begin{bt}
+	Hai vật chuyển động với các vận tốc không đổi trên hai đường thẳng vuông góc. Cho $v_1=30$ m/s; $v_2=20$ m/s. Tại thời điểm khoảng cách giữa hai vật nhỏ nhất thì vật $(1)$ cách giao điểm của hai quỹ đạo đoạn $s_1=500$ m. Hỏi lúc đó vật $(2)$ cách giao điểm trên đoạn $s_2$ là bao nhiêu?
+\end{bt}
+
+\begin{bt}
+	Có hai vật $M_1$ và $M_2$ thoạt đầu cách nhau khoảng $l$. Cùng lúc hai vật chuyển động thẳng đều, $M_1$ chạy về B với vận tốc $v_1$, $M_2$ chạy về $C$ với vận tốc $v_2$. Tính khoảng cách ngắn nhất giữa hai vật và thời gian để đạt khoảng cách này kể từ lúc bắt đầu chuyển động.
+\end{bt}
+
+\begin{bt}
+	Một máy bay có vận tốc đều trong không khí yên tĩnh là v. Máy bay này bay theo chu vi của một hình vuông cạnh a. Hãy lập biểu thức của thời gian mà máy bay này bay hết một vòng của hình vuông nói trên trong mỗi trường hợp sau:
+	\begin{listEX}[1]
+		\item gió thổi với vận tốc không đổi $u<v$ dọc theo cạnh.
+		\item gió thổi với vận tốc không đổi $u<v$ dọc theo đường chéo.
+	\end{listEX}
+	
+\end{bt}
+
+\begin{bt}
+	Hai tàu $A$ và B ban đầu cách nhau một khoảng cách $l$. Chúng chuyển động thẳng đều cùng một lúc với các vận tốc có độ lớn lần lượt là $v_1$, $v_2$.\\
+	Tàu $A$ chuyển động theo hướng $AC$ tạo với $AB$ góc $\alpha$ như hình vẽ.
+	\begin{listEX}[1]
+		\item Hỏi tàu $B$ phải đi theo hướng nào để có thể gặp tàu $A$. Sau bao lâu kể từ lúc chúng ở các vị trí $A$ và $B$ thì hai tàu gặp nhau?
+		\item Muốn hai tàu gặp nhau ở $H$ thì các độ lớn vận tốc $v_1$, $v_2$ phải thỏa điều kiện gì?
+	\end{listEX}
+
+\end{bt}
+
+\begin{bt}
+	Một xe buýt chuyển động thẳng đều trên đường với vận tốc $v_1=16$ m/s. Một hành khách đứng cách đường đoạn $a=60$ m. Người này nhìn thấy xe buýt vào thời điểm xe cách người một khoảng $b=400$ m.
+	\begin{listEX}[1]
+		\item Hỏi người phải chạy theo hướng nào để tới được đường cùng lúc hoặc trước khi xe buýt tới đó biết rằng vận tốc đều của người là $v_2=4\mathrm{~m/s}$.\\
+		\item Nếu muốn gặp được xe với vận tốc nhỏ nhất thì người phải chạy theo hướng nào? Vận tốc nhỏ nhất là bao nhiêu?
+	\end{listEX}
+	
+\end{bt}
+
+\begin{bt}
+	\immini{
+	Từ một tấm ảnh chụp trên máy bay người ta thấy đường ray xe lửa và những làn khói phát ra từ các đầu máy chuyển động thẳng đều là những đoạn thẳng như hình vẽ.\\
+	Biết đầu máy thứ I chạy với vận tốc $80 $ km/h trên đường ray I. Đầu máy thứ hai chạy với vận tốc $60 $ km/h trên đường ray II. Tìm vận tốc chuyển động của các đầu máy thứ III trên đường ray III.
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+			%Gán số liệu.
+			\def\xmin{0};\def\ymin{0};\def\xmax{7};\def\ymax{4.5};
+			%Gán tọa độ.
+			\coordinate (O) at (0,0);
+%			\draw[gray!50,xstep = .5, ystep = .5] (\xmin,\ymin) grid (\xmax,\ymax);
+			
+			%Giới hạn đồ thị.
+			%\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+			%Vẽ đồ thị.
+			
+			\draw[thick,cyan] 
+			(0,0)--(0,4) coordinate (7)  
+			(0,2) coordinate (9)  --++(120:2) coordinate (8)  
+			(0,0)--++(45:5) coordinate (3)  
+			(0,0)--++(6,0) coordinate (4)  
+			(4,0) coordinate (5) --++(30:2) coordinate (6)  
+			;
+			\path
+			(6,0) node[above] {Ray I}
+			(6,1) node[above] {Làn khói I}
+			(4,3.5) node[above] {Ray III}
+			(4,3) node[above,xshift=3mm] {Làn khói III}
+			(0,4) node[above] {Ray II}
+			(-1,4) node {Làn khói II}
+			;
+			\draw[thin] pic[draw, angle radius = 16pt, "$30^\circ$", angle eccentricity = 1.6]{ angle = 4--5--6};
+			\draw[thin] pic[draw,double, angle radius = 16pt, "$45^\circ$", angle eccentricity = 1.6]{ angle = 4--O--3};
+			
+			\draw[thin] pic[draw, angle radius = 12pt]{angle = 7--9--8};
+		\end{tikzpicture}
+		
+	}
+	
+\end{bt}

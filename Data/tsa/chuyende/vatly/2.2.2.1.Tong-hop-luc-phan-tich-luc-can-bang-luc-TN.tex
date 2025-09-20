@@ -1,0 +1,996 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{TỔNG HỢP LỰC - PHÂN TÍCH LỰC - CÂN BẰNG LỰC}
+	{2.2.2.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\bf TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\[12pt]
+	(\textit{Mỗi câu hỏi thí sinh chỉ chọn một đáp án})\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2216-TN]
+\setcounter{ex}{0}
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	Khi có hai vec tơ lực $\overrightarrow{F_1}$ và $\overrightarrow{F_2}$ đồng quy, tạo thành hai cạnh của một hình bình hành thì vectơ tổng hợp lực $\overrightarrow{F}$ có thể
+	\choice
+	{có điểm đặt tại $1$ đỉnh bất kỳ của hình bình hành}
+	{\True có phương trùng với đường chéo của hình bình hành}
+	{có độ lớn $F=F_1+F_2$}
+	{cùng chiều với $\overrightarrow{F}_1$ hoặc $\overrightarrow{F}_2$}
+	\loigiai{
+		Theo quy tắc hình bình hành để tổng hợp hai lực đồng quy, vectơ hợp lực $\vec{F}$ được biểu diễn bằng vectơ đường chéo của hình bình hành mà có chung gốc với hai vectơ lực thành phần $\vec{F}_1$ và $\vec{F}_2$. Do đó, hợp lực sẽ có điểm đặt tại điểm đồng quy và có phương trùng với đường chéo của hình bình hành.
+		\\- Độ lớn $F = F_1 + F_2$ chỉ đúng khi hai lực cùng phương, cùng chiều.
+		\\- Hướng của hợp lực nằm giữa hướng của hai lực thành phần.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}
+	Hình vẽ biểu diễn đúng lực tổng hợp của hai lực $\overrightarrow{F_1}$, $\overrightarrow{F_2}$ là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%           \draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(0,0) coordinate (1)
+			+(0:2) coordinate (2)
+			+(60:3) coordinate (3)
+			;
+			
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(2) node[midway,below] {$\overrightarrow{F_1}$};
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(3) node[midway,left] {$\overrightarrow{F_2}$};
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (2)--(3) node[midway,right] {$\overrightarrow{F}$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%           \draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(0,0) coordinate (1)
+			++(0:3) coordinate (2)
+			+(90:2) coordinate (3)
+			;
+			
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(2) node[midway,below] {$\overrightarrow{F}$};
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(3) node[midway,above left] {$\overrightarrow{F_1}$};
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (2)--(3) node[midway,right] {$\overrightarrow{F_2}$};
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%           \draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(0,0) coordinate (1)
+			+(180:2) coordinate (2)
+			+(90:3) coordinate (3)
+			($(2)+(3)-(1)$) coordinate (4)
+			
+			;
+			
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(2) node[midway,below] {$\overrightarrow{F_1}$};
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(3) node[midway,above right] {$\overrightarrow{F_2}$};
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(4) node[midway,right] {$\overrightarrow{F}$};
+			\draw[dashed] (2)--(4)--(3);
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%           \draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(0,0) coordinate (1)
+			+(0:3) coordinate (2)
+			+(-30:3) coordinate (3)
+			($(2)+(3)-(1)$) coordinate (4)
+			
+			;
+			
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(2) node[midway,above] {$\overrightarrow{F_1}$};
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(3) node[midway,below left] {$\overrightarrow{F}$};
+			\draw[-{Stealth[length=12pt, width=5pt]},thick] (1)--(4) node[midway,below right] {$\overrightarrow{F_2}$};
+			\draw[dashed] (2)--(4)--(3);
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hình $1$}
+	{Hình $2$}
+	{\True Hình $3$}
+	{Hình $4$}
+	\loigiai{
+		Để tổng hợp hai lực đồng quy $\vec{F}_1$ và $\vec{F}_2$ bằng quy tắc hình bình hành, ta thực hiện các bước sau:
+		\begin{itemize}
+			\item Vẽ hai vectơ lực $\vec{F}_1$ và $\vec{F}_2$ có chung điểm đặt.
+			\item Vẽ một hình bình hành với hai cạnh là hai vectơ này.
+			\item Vectơ hợp lực $\vec{F}$ là vectơ đường chéo của hình bình hành, có cùng điểm đặt với hai lực ban đầu.
+		\end{itemize}
+		Chỉ có Hình 3 biểu diễn đúng theo quy tắc này.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}
+	Chọn ý sai. Lực được biểu diễn bằng một vectơ có
+	\choice
+	{gốc của vectơ là điểm đặt của lực}
+	{chiều của vectơ là chiều của lực}
+	{độ dài của vectơ biểu thị độ lớn của lực}
+	{\True phương luôn vuông góc với quỹ đạo chuyển động}
+	\loigiai{
+		Một vectơ lực được đặc trưng bởi 4 yếu tố: điểm đặt (gốc của vectơ), phương, chiều (chiều của vectơ), và độ lớn (tỉ lệ với độ dài của vectơ).
+		\\Phương của lực không nhất thiết phải vuông góc với quỹ đạo. Ví dụ, khi một vật rơi tự do, phương của trọng lực trùng với phương của quỹ đạo chuyển động.
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}
+	Lực đặc trưng cho điều gì sau đây?
+	\choice
+	{Năng lượng của vật nhiều hay ít}
+	{Vật có khối lượng lớn hay bé}
+	{\True Tương tác giữa vật này lên vật khác}
+	{Vật chuyển động nhậnh hay chậm}
+	\loigiai{
+		Theo định nghĩa, **lực** là một đại lượng vật lý đặc trưng cho mức độ mạnh hay yếu của **sự tương tác** giữa các vật. Sự tương tác này có thể gây ra gia tốc hoặc làm vật bị biến dạng.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}
+	Độ lớn của hợp lực hai lực đồng qui hợp với nhau góc $\alpha$ là:
+	\choice
+	{\True $F=\sqrt{F_1^2+F_2^2+2F_1F_2\cos\alpha}$}
+	{$F=\sqrt{F_1^2+F_2^2-2F_1F_2\cos\alpha}$}
+	{$F=\sqrt{F_1^2+F_2^2+F_1F_2\cos\alpha}$}
+	{$F=\sqrt{F_1^2+F_2^2+2F_1F_2}$}
+	\loigiai{
+		Đây là công thức tổng quát được suy ra từ quy tắc hình bình hành và định lý hàm số cosin trong tam giác. Công thức này cho phép tính độ lớn của hợp lực $\vec{F}$ từ độ lớn của hai lực thành phần $\vec{F}_1$, $\vec{F}_2$ và góc $\alpha$ tạo bởi chúng.
+	}
+\end{ex}
+%%%=============EX_6=============%%%
+\begin{ex}
+	Chọn phát biểu sai về tổng hợp và phân tích lực.
+	\choice
+	{Hợp lực thay thế cho nhiều lực đồng thời tác dụng vào vật và cho cùng hiệu quả}
+	{Tổng hợp một hệ lực tác dụng đồng thời vào vật ta dùng quy tắc đa giác lực hay dùng nối tiếp quy tắc hình bình hành}
+	{Phép tổng hợp lực là ngược lại với phép phân tích lực}
+	{\True Một lực tác dụng chỉ có thể phân tích thành một cặp lực thành phần duy nhất vuông góc với nhau}
+	\loigiai{
+		Một lực có thể được phân tích thành vô số cặp lực thành phần. Tuy nhiên, trên một hệ trục tọa độ vuông góc cho trước, một lực chỉ có thể được phân tích thành một cặp lực thành phần duy nhất theo hai trục đó. Phát biểu D là sai vì nó không nói rõ điều kiện "trên một hệ trục cho trước", ngụ ý rằng chỉ có một cặp lực thành phần duy nhất trong mọi trường hợp.
+	}
+\end{ex}
+%%%=============EX_7=============%%%
+\begin{ex}
+	Điều kiện nào sau đây đủ để hệ $3$ lực tác dụng lên cùng $1$ vật rắn là cân bằng?
+	\choice
+	{Ba lực đồng quy}
+	{Ba lực đồng phẳng và đồng quy}
+	{Ba lực đồng phẳng}
+	{\True Hợp lực của $2$ trong ba lực cân bằng với lực thứ ba}
+	\loigiai{
+		Điều kiện cân bằng của một vật là hợp lực của tất cả các lực tác dụng lên nó phải bằng không: $\vec{F_1} + \vec{F_2} + \vec{F_3} = \vec{0}$.
+		\\Nếu ta viết lại biểu thức này, ta có $\vec{F_1} + \vec{F_2} = -\vec{F_3}$. Điều này có nghĩa là hợp lực của $\vec{F_1}$ và $\vec{F_2}$ là một vectơ có cùng độ lớn nhưng ngược chiều với $\vec{F_3}$, tức là chúng cân bằng nhau. Đây là điều kiện đủ để kết luận hệ lực cân bằng. Các điều kiện đồng quy, đồng phẳng là điều kiện cần nhưng chưa đủ.
+	}
+\end{ex}
+%%%=============EX_8=============%%%
+\begin{ex}
+	Chọn phát biểu sai:
+	\choice
+	{Đơn vị của lực là Newton (N)}
+	{Phân tích lực là thay thế một lực bằng hai hay nhiều lực có tác dụng giống hệt như lực đó}
+	{\True Luôn có thể phân tích lực theo hai phương bất kì}
+	{Phân tích lực là phép làm ngược lại với tổng hợp lực}
+	\loigiai{
+		Chỉ khi biết một lực có tác dụng cụ thể theo hai phưong nào thì mới phân tích lực theo hai phương ấy
+	}
+\end{ex}
+%%%=============EX_9=============%%%
+\begin{ex}
+	Các lực tác dụng lên một vật gọi là cân bằng khi
+	\choice
+	{\True hợp lực của tất cả các lực tác dụng lên vật bằng không}
+	{hợp lực của tất cả các lực tác dụng lên vật là hằng số}
+	{vật chuyển động với gia tốc không đổi}
+	{vật đứng yên}
+	\loigiai{
+		Điều kiện cân bằng của một vật là vectơ hợp lực của tất cả các lực tác dụng lên nó phải bằng không ($\sum \vec{F} = \vec{0}$). Khi đó, vật sẽ không có gia tốc, dẫn đến việc nó sẽ đứng yên hoặc chuyển động thẳng đều. Việc vật đứng yên chỉ là một trong hai trạng thái của cân bằng.
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}
+	Cho hai lực $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ đồng quy. Điều kiện nào sau đây để độ lớn hợp lực của hai lực bằng tổng của $F_1+F_2$?
+	\choice
+	{Hai lực song song ngược chiều}
+	{Hai lực vuông góc nhau}
+	{Hai lực hợp với nhau góc $60^{\circ}$}
+	{\True Hai lực song song cùng chiều}
+	\loigiai{
+		Độ lớn của hợp lực được tính bằng công thức: $F^2 = F_1^2 + F_2^2 + 2F_1F_2\cos(\alpha)$.
+		Hợp lực có độ lớn $F = F_1 + F_2$ khi và chỉ khi $\cos(\alpha) = 1$, điều này xảy ra khi góc $\alpha = 0^{\circ}$. Góc bằng 0° có nghĩa là hai lực cùng phương và cùng chiều (hay song song cùng chiều).
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}
+	Hai lực trực đối là hai lực
+	\choice
+	{tác dụng vào cùng một vật}
+	{không bằng nhau về độ lớn}
+	{bằng nhau về độ lớn nhưng không nhất thiết phải cùng giá}
+	{\True có cùng độ lớn, cùng phương, ngược chiều tác dụng vào hai vật khác nhau}
+	\loigiai{
+		Theo định luật III Newton, hai lực trực đối (lực và phản lực) là cặp lực có đủ các đặc điểm sau:
+		\begin{itemize}
+			\item Cùng phương (cùng giá)
+			\item Ngược chiều
+			\item Cùng độ lớn
+			\item Tác dụng vào hai vật khác nhau
+		\end{itemize}
+		Điểm cuối cùng là đặc điểm quan trọng để phân biệt với hai lực cân bằng.
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}
+	Hai lực cân bằng không thể có
+	\choice
+	{\True cùng hướng}
+	{cùng phương}
+	{cùng giá}
+	{cùng độ lớn}
+	\loigiai{
+		Hai lực cân bằng là hai lực tác dụng vào cùng một vật, có cùng độ lớn, cùng phương (cùng giá) nhưng phải ngược chiều để có thể triệt tiêu lẫn nhau. Do đó, chúng không bao giờ có thể cùng hướng.
+	}
+\end{ex}
+%%%=============EX_13=============%%%
+\begin{ex}
+	Phát biểu nào sau đây là đúng khi nói về mối quan hệ của hợp lực $\overrightarrow{F}$, của hai lực $\overrightarrow{F_1}$ và $\overrightarrow{F_2}$?
+	\choice
+	{$F$ không bao giờ bằng $F_1$ hoặc $F_2$}
+	{$F$ không bao giờ nhỏ hơn $F_1$ hoặc $F_2$}
+	{$F$ luôn luôn lớn hơn $F_1$ và $F_2$}
+	{\True Ta luôn có hệ thức $\left|F_1-F_2\right|\leq F\leq F_1+F_2$}
+	\loigiai{
+		Độ lớn của hợp lực $F$ luôn nằm trong một khoảng nhất định, phụ thuộc vào góc giữa hai lực thành phần:
+		\begin{itemize}
+			\item $F$ đạt giá trị lớn nhất là $F_{\text{max}} = F_1 + F_2$ khi hai lực cùng chiều ($\alpha = 0^{\circ}$).
+			\item $F$ đạt giá trị nhỏ nhất là $F_{\text{min}} = |F_1 - F_2|$ khi hai lực ngược chiều ($\alpha = 180^{\circ}$).
+		\end{itemize}
+		Đối với mọi góc khác, độ lớn của $F$ sẽ nằm giữa hai giá trị cực trị này.
+	}
+\end{ex}
+%%%=============EX_14=============%%%
+\begin{ex}
+	Điều nào sau đây sai khi nói về đặc điểm của hai lực cân bằng?
+	\choice
+	{\True Cùng chiều}
+	{Cùng giá}
+	{Ngược chiều}
+	{Cùng độ lớn}
+	\loigiai{
+		Hai lực cân bằng phải thỏa mãn ba điều kiện: cùng độ lớn, cùng giá (cùng phương, cùng điểm đặt) và ngược chiều. Phát biểu "Cùng chiều" là trái ngược với định nghĩa của hai lực cân bằng.
+	}
+\end{ex}
+%%%=============EX_15=============%%%
+\begin{ex}
+	Cho hai lực đồng quy có độ lớn bằng $7$\,N và $11$\,N. Giá trị của hợp lực có thể là giá trị nào trong các giá trị sau đây?
+	\choice
+	{$19$\,N}
+	{\True $15$\,N}
+	{$3$\,N}
+	{$2$\,N}
+	\loigiai{
+		Độ lớn của hợp lực $\vec{F}$ của hai lực $\vec{F_1}$ và $\vec{F_2}$ luôn nằm trong khoảng:
+		\[|F_1 - F_2| \le F \le F_1 + F_2\]
+		Áp dụng vào bài toán, ta có:
+		\[|7 - 11| \le F \le 7 + 11\]
+		\[4\,\text{N} \le F \le 18\,\text{N}\]
+		Trong các đáp án, chỉ có $15$\,N nằm trong khoảng giá trị này.
+	}
+\end{ex}
+%%%=============EX_16=============%%%
+\begin{ex}
+	Cho hai lực đồng quy có độ lớn bằng $8$\,N và $12$\,N. Giá trị của hợp lực không thể là giá trị nào trong các giá trị sau đây?
+	\choice
+	{$19$\,N}
+	{$4$\,N}
+	{\True $21$\,N}
+	{$7$\,N}
+	\loigiai{
+		Độ lớn của hợp lực $\vec{F}$ của hai lực $\vec{F_1}$ và $\vec{F_2}$ luôn nằm trong khoảng:
+		\[|F_1 - F_2| \le F \le F_1 + F_2\]
+		Áp dụng vào bài toán, ta có:
+		\[|8 - 12| \le F \le 8 + 12\]
+		\[4\,\text{N} \le F \le 20\,\text{N}\]
+		Trong các đáp án, giá trị $21$\,N nằm ngoài khoảng này, do đó hợp lực không thể có độ lớn là $21$\,N.
+	}
+\end{ex}
+%%%=============EX_17=============%%%
+\begin{ex}
+	Có hai lực đồng quy $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$. Gọi $\alpha$ là góc hợp bởi $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ và $\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}$. Nếu $F=F_1+F_2$ thì
+	\choice
+	{\True $\alpha=0^{\circ}$}
+	{$\alpha=90^{\circ}$}
+	{$\alpha=180^{\circ}$}
+	{$0<\alpha<90^{\circ}$}
+	\loigiai{
+		Độ lớn của hợp lực đạt giá trị cực đại $F_{\text{max}} = F_1 + F_2$ khi hai lực thành phần cùng phương, cùng chiều. Điều này tương ứng với góc giữa hai vectơ lực bằng $0^{\circ}$.
+	}
+\end{ex}
+%%%=============EX_18=============%%%
+\begin{ex}
+	Có hai lực đồng quy $\overrightarrow{F_1}$ và $\overrightarrow{F_2}$. Gọi $\alpha$ là góc hợp bởi $\overrightarrow{F_1}$ và $\overrightarrow{F_2}$ và $\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}$. Nếu $F=|F_1-F_2|$ thì
+	\choice
+	{$\alpha=0^{\circ}$}
+	{$\alpha=90^{\circ}$}
+	{\True $\alpha=180^{\circ}$}
+	{$0<\alpha<90^{\circ}$}
+	\loigiai{
+		Độ lớn của hợp lực đạt giá trị cực tiểu $F_{\text{min}} = |F_1 - F_2|$ khi hai lực thành phần cùng phương, ngược chiều. Điều này tương ứng với góc giữa hai vectơ lực bằng $180^{\circ}$.
+	}
+\end{ex}
+%%%=============EX_19=============%%%
+\begin{ex}
+	Cho hai lực đồng qui có cùng độ lớn $600$\,N. Hỏi góc giữa $2$ lực bằng bao nhiêu thì hợp lực cũng có độ lớn bằng $600$\,N?
+	\choice
+	{$\alpha=0^{\circ}$}
+	{$\alpha=90^{\circ}$}
+	{$\alpha=180^{\circ}$}
+	{\True $120^{\circ}$}
+	\loigiai{
+		Đây là một trường hợp đặc biệt của quy tắc hình bình hành. Khi hai lực thành phần có độ lớn bằng nhau ($F_1 = F_2 = F_0$), độ lớn hợp lực được tính bằng công thức $F = 2F_0\cos(\alpha/2)$.
+		\\Theo đề bài, $F = F_0 = 600$\,N. Ta có:
+		\[600 = 2 \cdot 600 \cdot \cos(\alpha/2)\]
+		\[\Rightarrow \cos(\alpha/2) = \dfrac{1}{2}\]
+		\[\Rightarrow \alpha/2 = 60^{\circ} \Rightarrow \alpha = 120^{\circ}.\]
+	}
+\end{ex}
+%%%=============EX_20=============%%%
+\begin{ex}
+	Có hai lực đồng quy $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$. Gọi $\alpha$ là góc hợp bởi $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ và $\overrightarrow{F}=\overrightarrow{F}_1+\overrightarrow{F}_2$. Nếu $F=\sqrt{F_1^2+F_2^2}$ thì
+	\choice
+	{$\alpha=0^{\circ}$}
+	{\True $\alpha=90^{\circ}$}
+	{$\alpha=180^{\circ}$}
+	{$0<\alpha<90^{\circ}$}
+	\loigiai{
+		Công thức tổng quát là $F^2 = F_1^2 + F_2^2 + 2F_1F_2\cos(\alpha)$.
+		\\Để công thức này trở thành $F^2 = F_1^2 + F_2^2$ (định lý Pythagoras), thì số hạng $2F_1F_2\cos(\alpha)$ phải bằng $0$.
+		\\Vì $F_1$ và $F_2$ khác không, điều này đòi hỏi $\cos(\alpha) = 0$, suy ra $\alpha = 90^{\circ}$. Đây là trường hợp hai lực vuông góc với nhau.
+	}
+\end{ex}
+%%%=============EX_21=============%%%
+\begin{ex}
+	Cho hai lực đồng qui có độ lớn $F_1=F_2=30$\,N. Góc tạo bởi hai lực là $120^{\circ}$. Độ lớn của hợp lực là
+	\choice
+	{$60$\,N}
+	{$30\sqrt{2}$\,N}
+	{\True $30$\,N}
+	{$15\sqrt{3}$\,N}
+	\loigiai{
+		Áp dụng công thức cho trường hợp đặc biệt khi hai lực có độ lớn bằng nhau:
+		\[F = 2F_1\cos(\alpha/2)\]
+		Thay số vào, ta có:
+		\[F = 2 \cdot 30 \cdot \cos(120^{\circ}/2) = 60 \cdot \cos(60^{\circ}) = 60 \cdot \dfrac{1}{2} = 30\,\text{N}.\]
+	}
+\end{ex}
+%%%=============EX_22=============%%%
+\begin{ex}
+	Hai lực $F_1=F_2$ hợp với nhau một góc $\alpha$. Hợp lực của chúng có độ lớn
+	\choice
+	{$F=F_1+F_2$}
+	{$F=F_1-F_2$}
+	{$F=2F_1\cos\alpha$}
+	{\True $F=2F_1\cos\dfrac{\alpha}{2}$}
+	\loigiai{
+		Đây là công thức rút gọn cho trường hợp đặc biệt khi hai lực thành phần có độ lớn bằng nhau. Khi đó, hình bình hành lực trở thành một hình thoi, và có thể dùng lượng giác để suy ra công thức này một cách dễ dàng.
+	}
+	\end{ex}
+%%%=============EX_23=============%%%
+\begin{ex}
+	Hợp lực của hai lực có độ lớn $3$\,N và $4$\,N có độ lớn $5$\,N. Góc giữa hai lực đó bằng bao nhiêu?
+	\choice
+	{\True $90^{\circ}$}
+	{$60^{\circ}$}
+	{$30^{\circ}$}
+	{$45^{\circ}$}
+	\loigiai{
+		Ta nhận thấy độ lớn của các lực thỏa mãn định lý Pythagoras:
+		\[3^2 + 4^2 = 9 + 16 = 25 = 5^2\]
+		\[ \Rightarrow F_1^2 + F_2^2 = F^2 \]
+		Mối quan hệ này chỉ đúng khi hai lực thành phần vuông góc với nhau, tức là góc giữa chúng bằng $90^{\circ}$.
+	}
+\end{ex}
+%%%=============EX_24=============%%%
+\begin{ex}
+	Chiếc đèn điện được treo trên trần nhà bởi hai sợi dây như hình vẽ. Đèn chịu tác dụng của
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			\def\h{-2}
+			\def\l{4}
+			\path
+			(0,0) coordinate (O)
+			+(0,\h) coordinate (A)
+			+(\l,0) coordinate (B)
+			;
+			\fill[pattern = north east lines] (O) rectangle ++(\l,.2);
+			\draw[thick] (O)--(B);
+			\draw (0,0) --++(2,-1.5) coordinate (M) --++(2,1.5);
+			
+			\node[star, star points =  5, star point height=.5cm, star point ratio = 1.5, draw = black, text = black, anchor = center, minimum size = 1 cm,fill=gray!20, outer sep = 0 pt, rotate = 0] (s) at (M) {};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$1$ lực}
+	{$2$ lực}
+	{\True $3$ lực}
+	{$4$ lực}
+	\loigiai{
+		Các lực tác dụng trực tiếp lên chiếc đèn bao gồm:
+		\begin{enumerate}
+			\item Trọng lực (lực hút của Trái Đất) hướng thẳng xuống.
+			\item Lực căng của sợi dây thứ nhất.
+			\item Lực căng của sợi dây thứ hai.
+		\end{enumerate}
+		Vậy, có tổng cộng $3$ lực tác dụng lên đèn.
+	}
+\end{ex}
+%%%=============EX_25=============%%%
+\begin{ex}
+	\immini{
+		Trọng lực $\overrightarrow{P}$ tác dụng vào xe đang chuyển động trên đường tròn như hình vẽ. Phân tích $\overrightarrow{P}=\overrightarrow{P}_t+$ $\overrightarrow{P}_n$, với $\overrightarrow{P}_t$ hướng theo tiếp tuyến đường tròn và $\overrightarrow{P}_n$ hướng vào tâm đường tròn. Kết luận nào sau đây đúng?
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			
+			\draw (0,3) arc (90:150:3);
+			\path
+			(120:3.18) coordinate (X)
+			+(-90:2) coordinate (P)
+			(0,0) coordinate (O)
+			($(O)!(P)!(X)$) coordinate (Pn)
+			($(X)!1mm!-90:(Pn)$) coordinate (1)
+			($(1)!(P)!(X)$) coordinate (Pt)
+			($(Pt)!2.5!(X)$) coordinate (V)
+			
+			;
+			
+			\node[rotate=29] at (X) {
+				\begin{center}
+					\includegraphics[width=1cm]{image/tsa/2.2.2.1.02.png}
+				\end{center}
+			};
+			\draw[-stealth,cyan] (X)--(P) node[below] {$\overrightarrow{P}$};
+			\draw[-stealth,orange] (X)--(Pn) node[right] {$\overrightarrow{P_n}$};
+			\draw[-stealth,orange] (X)--(Pt) node[above left] {$\overrightarrow{P_t}$};
+			\draw[-stealth,orange] (X)--(V) node[above right] {$\overrightarrow{v}$};
+			\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = P--X--Pn};
+			\fill (X) circle (1.5pt);
+			\draw[dashed,thin] (Pt)--(P)--(Pn);
+			%\foreach \x/\g in {Pn/90,Pt/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+	\choice
+	{$P_n=P\sin\alpha$}
+	{$\overrightarrow{P_t}$ đóng vai trò lực cản tác dụng vào xe}
+	{$\overrightarrow{P_n}$ là lực gây ra gia tốc hướng tâm của xe}
+	{\True $\overrightarrow{P_t}$ đóng vai trò lực kéo xe xuống dốc}
+	\loigiai{
+		Trong phân tích này:
+		\begin{itemize}
+			\item Thành phần $\vec{P}_n$ (pháp tuyến) hướng vào tâm, ép xe vào mặt đường cong và góp phần tạo ra gia tốc hướng tâm, nhưng không phải là lực duy nhất gây ra nó (còn có phản lực của mặt đường).
+			\item Thành phần $\vec{P}_t$ (tiếp tuyến) có phương trùng với phương chuyển động, có tác dụng làm thay đổi độ lớn vận tốc của xe. Nó chính là thành phần của trọng lực kéo xe chạy xuống theo con dốc cong.
+		\end{itemize}
+		- A sai vì $P_n$ là cạnh kề góc $\alpha$, do đó $P_n = P\cos\alpha$.
+		- B sai vì $\vec{P}_t$ là lực gây ra gia tốc, không phải lực cản.
+	}
+\end{ex}
+%%%=============EX_26=============%%%
+\begin{ex}
+	Cho hai lực đồng quy có độ lớn $F_1=40$\,N, $F_2=30$\,N. Độ lớn của hai lực khi chúng hợp nhau một góc $0^{\circ}$ là
+	\choice
+	{\True $70$\,N}
+	{$50$\,N}
+	{$60$\,N}
+	{$40$\,N}
+	\loigiai{
+		Khi hai lực hợp với nhau một góc $0^{\circ}$, chúng cùng phương và cùng chiều.
+		\\Độ lớn của hợp lực lúc này đạt giá trị cực đại và bằng tổng độ lớn của hai lực thành phần:
+		\[F = F_1 + F_2 = 40 + 30 = 70\,(\text{N}).\]
+	}
+\end{ex}
+%%%=============EX_27=============%%%
+\begin{ex}
+	Cho hai lực đồng quy có độ lớn $F_1=40$\,N, $F_2=30$\,N. Độ lớn của hai lực khi chúng hợp nhau một góc $60^{\circ}$ là
+	\choice
+	{$7\sqrt{3}$\,N}
+	{\True $10\sqrt{37}$\,N}
+	{$3\sqrt{7}$\,N}
+	{$73\sqrt{10}$\,N}
+	\loigiai{
+		Áp dụng công thức tổng quát của hợp lực:
+		\[F^2=F_1^2+F_2^2+2F_1F_2\cos\alpha\]
+		Thay số vào, ta có:
+		\[F^2 = 40^2 + 30^2 + 2 \cdot 40 \cdot 30 \cdot \cos60^{\circ}\]
+		\[F^2 = 1600 + 900 + 2400 \cdot \dfrac{1}{2} = 2500 + 1200 = 3700\]
+		\[\Rightarrow F = \sqrt{3700} = 10\sqrt{37}\,(\text{N}).\]
+	}
+\end{ex}
+%%%=============EX_28=============%%%
+\begin{ex}
+	Hai người công nhân khiêng một thùng hàng nặng $100$\,kg bằng một đòn dài $2$\,m, người thứ nhất đặt điểm treo của vật cách vai mình $1{,}2$\,m. Bỏ qua trọng lượng của đòn gánh và lấy $g=10$\,m/s$^2$, mỗi người chịu một lực là
+	\choice
+	{\True $P_1=400$\,N; $P_2=600$\,N}
+	{$P_1=500$\,N; $P_2=400$\,N}
+	{$P_1=200$\,N; $P_2=300$\,N}
+	{$P_1=500$\,N; $P_2=300$\,N}
+	\loigiai{
+		Trọng lượng của thùng hàng là $P=mg=100 \cdot 10=1000$\,N.
+		\\Gọi $P_1, P_2$ là lực tác dụng lên vai người thứ nhất và thứ hai.
+		\\Gọi $d_1=1{,}2$\,m là khoảng cách từ vật đến vai người thứ nhất.
+		\\Khoảng cách từ vật đến vai người thứ hai là $d_2 = 2 - 1{,}2 = 0{,}8$\,m.
+		\\Theo điều kiện cân bằng, ta có $P_1 + P_2 = P = 1000$\,N.
+		\\Áp dụng quy tắc hợp lực song song (hay quy tắc đòn bẩy):
+		\[P_1 \cdot d_1 = P_2 \cdot d_2\]
+		\[\Rightarrow P_1 \cdot 1{,}2 = (1000 - P_1) \cdot 0{,}8\]
+		\[\Rightarrow 1{,}2 P_1 = 800 - 0{,}8 P_1 \Rightarrow 2 P_1 = 800 \Rightarrow P_1 = 400\,\text{N}.\]
+		\[\Rightarrow P_2 = 1000 - 400 = 600\,\text{N}.\]
+	}
+\end{ex}
+%%%=============EX_29=============%%%
+\begin{ex}
+	Một vật có khối lượng $6$\,kg được treo như hình vẽ và được giữ yên bằng dây $OB$ và thanh đồng chất $OA$. Biết $OA$ và $OB$ hợp với nhau một góc $135^{\circ}$. Lực căng của dây $OA$ và $OB$ lần lượt bằng
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(3,0) coordinate (O)
+			(0,3) coordinate (B)
+			(6,0) coordinate (A)
+			;
+			\draw[thick] (B)--(O)--(A);
+			\draw[thick] (0,-1)--++(0,5);
+			\fill[pattern = north east lines] (0,-1) rectangle ++(-.2,5);
+			\draw[thick] (6,-1)--++(0,5);
+			\fill[pattern = north east lines] (6,-1) rectangle ++(.2,5);
+			
+			
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (c) at (3,-1) {};
+			\draw (O)--(c.90);
+			\foreach \x/\g in {O/200,B/0,A/135}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			\draw[thin] pic[draw, angle radius = 12pt, "$135^\circ$", angle eccentricity = 1.5]{ angle = A--O--B};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $60$\,N; $60\sqrt{2}$\,N}
+	{$20$\,N; $60\sqrt{3}$\,N}
+	{$30$\,N; $60\sqrt{3}$\,N}
+	{$50$\,N; $60\sqrt{2}$\,N}
+	\loigiai{
+		Lấy $g=10$\,m/s$^2$. Trọng lượng của vật là $P = mg = 6 \cdot 10 = 60$\,N.
+		\\Tại điểm $O$, vật cân bằng dưới tác dụng của 3 lực: trọng lực $\vec{P}$, lực căng dây $\vec{T}_{OA}$ và $\vec{T}_{OB}$.
+		\\Chọn hệ trục tọa độ $Oxy$ với trục $Ox$ nằm ngang (trùng với $OA$), trục $Oy$ thẳng đứng.
+		\\Vì $OA$ và $OB$ hợp với nhau góc $135^{\circ}$ mà $OA$ nằm ngang, nên $OB$ hợp với phương thẳng đứng một góc $135^{\circ} - 90^{\circ} = 45^{\circ}$.
+		\\Chiếu các lực lên trục $Oy$:
+		\[T_{OB} \cdot \cos(45^{\circ}) - P = 0 \Rightarrow T_{OB} = \dfrac{P}{\cos(45^{\circ})} = \dfrac{60}{\sqrt{2}/2} = 60\sqrt{2}\,(\text{N}).\]
+		Chiếu các lực lên trục $Ox$:
+		\[-T_{OA} + T_{OB} \cdot \sin(45^{\circ}) = 0 \Rightarrow T_{OA} = T_{OB} \cdot \sin(45^{\circ}) = 60\sqrt{2} \cdot \dfrac{\sqrt{2}}{2} = 60\,(\text{N}).\]
+	}
+\end{ex}
+%%%=============EX_30=============%%%
+\begin{ex}
+	Cho một vật có khối lượng $3$\,kg được treo như hình vẽ. với dây treo hợp với phương thẳng đứng một góc $30^{\circ}$. Biết $g=10$\,m/s$^2$. Lực căng của dây và lực tác dụng của vật lên tường là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(1.5,0) coordinate (O)
+			+(120:3) coordinate (B)
+			(0,0) coordinate (A)
+			;
+			
+			\draw[thick] (0,-1)--++(0,5);
+			\fill[pattern = north east lines] (0,-1) rectangle ++(-.2,5);
+			
+			
+			
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 3cm] (c) at (1.5,0) {};
+			
+			\foreach \x/\g in {O/200,B/0}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			\draw[thick] (B)--(O);
+			\draw[thin] pic[draw, angle radius = 28pt, "$30^\circ$", angle eccentricity = 1.2]{ angle = A--B--O};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$20\sqrt{2}$\,N; $60$\,N}
+	{\True $20\sqrt{3}$\,N; $10\sqrt{3}$\,N}
+	{$30$\,N; $60\sqrt{3}$\,N}
+	{$50$\,N; $60\sqrt{2}$\,N}
+	\loigiai{
+		Trọng lượng của vật là $P = mg = 3 \cdot 10 = 30$\,N.
+		\\Vật cân bằng dưới tác dụng của $3$ lực: trọng lực $\vec{P}$, lực căng dây $\vec{T}$, và phản lực $\vec{N}$ của tường.
+		\\Chọn hệ trục tọa độ $Oxy$ với $Ox$ nằm ngang, $Oy$ thẳng đứng.
+		\\Chiếu các lực lên trục $Oy$:
+		\[T \cdot \cos(30^{\circ}) - P = 0 \Rightarrow T = \dfrac{P}{\cos(30^{\circ})} = \dfrac{30}{\sqrt{3}/2} = 20\sqrt{3}\,(\text{N}).\]
+		Chiếu các lực lên trục Ox:
+		\[N - T \cdot \sin(30^{\circ}) = 0 \Rightarrow N = T \cdot \sin(30^{\circ}) = 20\sqrt{3} \cdot \dfrac{1}{2} = 10\sqrt{3}\,(\text{N}).\]
+		Lực mà vật tác dụng lên tường là lực nén, trực đối với phản lực $\vec{N}$ nên có cùng độ lớn.
+	}
+\end{ex}
+%%%=============EX_31=============%%%
+\begin{ex}
+	Khi có hai vectơ lực $\overrightarrow{F}_1$, $\overrightarrow{F}_2$ đồng quy, tạo thành hai cạnh của một hình bình hành thì vectơ tổng hợp lực $\overrightarrow{F}$ có thể
+	\choice
+	{có điểm đặt tại $1$ đỉnh bất kì của hình bình hành}
+	{có phương trùng với cạnh của hình bình hành}
+	{\True có độ lớn $F=F_1+F_2$}
+	{cùng chiều với $\overrightarrow{F}_1$ hoặc $\overrightarrow{F}_2$}
+	\loigiai{
+		Theo quy tắc hình bình hành, hợp lực $\vec{F}$ có phương của đường chéo. Tuy nhiên, độ lớn của nó có thể nhận một giá trị trong khoảng $|F_1 - F_2| \le F \le F_1 + F_2$.
+		\\Do đó, trường hợp $F = F_1 + F_2$ là một trường hợp có thể xảy ra khi hai lực cùng phương, cùng chiều (góc hợp bởi chúng bằng $0^{\circ}$).
+	}
+\end{ex}
+%%%=============EX_32=============%%%
+\begin{ex}
+	Phát biểu nào sau đây về phép tổng hợp lực là sai?
+	\choice
+	{Xét về mặt toán học, tổng hợp lực là phép cộng các véctơ lực cùng tác dụng lên một vật}
+	{Lực tổng hợp có thể được xác định bằng quy tắc hình bình hành}
+	{\True Độ lớn của lực tổng hợp có thể lớn hơn tổng độ lớn của hai lực thành phần}
+	{Tổng hợp lực là phép thay thế các lực tác dụng đồng thời vào cùng một vật bằng một lực có tác dụng giống hệt các lực ấy}
+	\loigiai{
+		Độ lớn của hợp lực $F$ luôn bị giới hạn trong khoảng $|F_1 - F_2| \le F \le F_1 + F_2$.
+		\\Giá trị lớn nhất mà độ lớn hợp lực có thể đạt được là $F_1 + F_2$. Do đó, hợp lực không bao giờ có thể lớn hơn tổng độ lớn của các lực thành phần.
+	}
+\end{ex}
+%%%=============EX_33=============%%%
+\begin{ex}
+	Muốn cho một vật đứng yên dưới tác dụng của nhiều lực thì hợp lực của các lực tác dụng lên nó phải
+	\choice
+	{không đổi}
+	{thay đổi}
+	{\True bằng không}
+	{khác không}
+	\loigiai{
+		Theo điều kiện cân bằng (và định luật I Newton), một vật sẽ đứng yên (hoặc chuyển động thẳng đều) khi và chỉ khi hợp lực của tất cả các lực tác dụng lên nó bằng không ($\sum \vec{F} = \vec{0}$).
+	}
+\end{ex}
+%%%=============EX_34=============%%%
+\begin{ex}
+	Lực $\overrightarrow{F}$ được phân tích thành hai thành phần vuông góc $\overrightarrow{F}_x$ và $\overrightarrow{F}_y$. Gọi $\theta$ là góc tạo bởi lực $\overrightarrow{F}$ và thành phần $\overrightarrow{F}_x$. Giá trị $F_x$ thoả mãn biểu thức nào sau đây?
+	\choice
+	{$F_x=F\cdot\sin\theta$}
+	{\True $F_x=F\cdot\cos\theta$}
+	{$F_x=F\cdot\tan\theta$}
+	{$F_x=F\cdot\cot\theta$}
+	\loigiai{
+		Khi phân tích lực $\vec{F}$ thành hai thành phần vuông góc $\vec{F}_x$ và $\vec{F}_y$, chúng tạo thành một tam giác vuông với $\vec{F}$ là cạnh huyền.
+		\\Vì $\theta$ là góc giữa $\vec{F}$ và $\vec{F}_x$, nên $\vec{F}_x$ là cạnh kề của góc $\theta$. Theo định nghĩa lượng giác, $\cos\theta = \dfrac{\text{kề}}{\text{huyền}} = \dfrac{F_x}{F}$.
+		\\Suy ra, $F_x = F \cdot \cos\theta$.
+	}
+\end{ex}
+%%%=============EX_35=============%%%
+\begin{ex}
+	Một chất điểm chịu tác dụng đồng thời của hai lực $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ thì hợp lực $\overrightarrow{F}$ của chúng luôn có độ lớn thoả mãn hệ thức
+	\choice
+	{$F=F_1-F_2$}
+	{$F=F_1+F_2$}
+	{\True $\left|F_1-F_2\right|\leq F\leq F_1+F_2$}
+	{$F^2=F_1^2+F_2^2$}
+	\loigiai{
+		Độ lớn của hợp lực phụ thuộc vào góc giữa hai lực thành phần và luôn bị giới hạn trong một khoảng xác định:
+		\begin{itemize}
+			\item Cực đại là $F_1+F_2$ (khi hai lực cùng chiều).
+			\item Cực tiểu là $|F_1-F_2|$ (khi hai lực ngược chiều).
+		\end{itemize}
+		Do đó, bất đẳng thức $|F_1-F_2| \le F \le F_1+F_2$ luôn đúng.
+	}
+\end{ex}
+%%%=============EX_36=============%%%
+\begin{ex}
+	Hợp lực của hai lực $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ hợp với nhau một góc $\alpha$ có độ lớn thoả mãn hệ thức
+	\choice
+	{$F=F_1+F_2$}
+	{$F=F_1-F_2$}
+	{$F^2=F_1^2+F_2^2-2F_1F_2\cos\alpha$}
+	{\True $F^2=F_1^2+F_2^2+2F_1F_2\cos\alpha$}
+	\loigiai{
+		Đây là công thức tổng quát được suy ra từ quy tắc hình bình hành và áp dụng định lý hàm số cosin. Nó cho phép xác định độ lớn của hợp lực dựa trên độ lớn hai lực thành phần và góc xen giữa chúng.
+	}
+\end{ex}
+%%%=============EX_37=============%%%
+\begin{ex}
+	Hai lực đồng quy $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ vuông góc nhau thì hợp lực $\overrightarrow{F}$ của chúng có độ lớn thoả mãn hệ thức
+	\choice
+	{$F=F_1+F_2$}
+	{$F=F_1-F_2$}
+	{$F^2=F_1^2+F_2^2-2F_1F_2\cos\alpha$}
+	{\True $F^2=F_1^2+F_2^2$}
+	\loigiai{
+		Trong công thức tổng quát $F^2=F_1^2+F_2^2+2F_1F_2\cos\alpha$, khi hai lực vuông góc thì góc $\alpha = 90^{\circ}$.
+		\\Vì $\cos(90^{\circ}) = 0$, nên số hạng $2F_1F_2\cos\alpha$ triệt tiêu, và công thức trở thành $F^2=F_1^2+F_2^2$ (định lý Pythagoras).
+	}
+\end{ex}
+%%%=============EX_38=============%%%
+\begin{ex}
+	Quy tắc hợp lực của hai lực song song cùng chiều.
+	\choice
+	{$\heva{&F_1-F_2=F\\&\dfrac{F_1}{F_2}=\dfrac{d_1}{d_2}\text{chia trong}}$}
+	{\True $\heva{&F_1+F_2=F\\&\dfrac{F_1}{F_2}=\dfrac{d_2}{d_1}\text{chia trong}}$}
+	{$\heva{&F_1+F_2=F\\&\dfrac{F_1}{F_2}=\dfrac{d_1}{d_2}\text{chia trong}}$}
+	{$\heva{&F_1-F_2=F\\&\dfrac{F_1}{F_2}=\dfrac{d_2}{d_1}\text{chia trong}}$}
+	\loigiai{
+		Hợp lực của hai lực song song cùng chiều có độ lớn bằng tổng độ lớn hai lực thành phần ($F=F_1+F_2$) và giá của hợp lực chia khoảng cách giữa hai giá theo tỉ lệ nghịch với độ lớn hai lực ($\dfrac{F_1}{F_2}=\dfrac{d_2}{d_1}$).
+	}
+\end{ex}
+%%%=============EX_39=============%%%
+\begin{ex}
+	Một chất điểm chịu tác dụng của 2 lực $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ có độ lớn lần lượt là $3$\,N, $4$\,N. Biết $\overrightarrow{F}_1$ vuông góc với $\overrightarrow{F}_2$, khi đó hợp lực của hai lực $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ có độ lớn là
+	\choice
+	{$1$\,N}
+	{$7$\,N}
+	{\True $5$\,N}
+	{$25$\,N}
+	\loigiai{
+		Vì hai lực $\vec{F}_1$ và $\vec{F}_2$ vuông góc với nhau, ta áp dụng định lý Pythagoras để tìm độ lớn hợp lực:
+		\[F = \sqrt{F_1^2 + F_2^2} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\,(\text{N}).\]
+	}
+\end{ex}
+%%%=============EX_40=============%%%
+\begin{ex}
+	Một chất điểm chịu tác dụng của $2$ lực $F_1=6$\,N, $F_2=8$\,N. Để hợp lực của chúng là $10$\,N thì góc giữa 2 lực đó bằng
+	\choice
+	{\True $90^{\circ}$}
+	{$30^{\circ}$}
+	{$45^{\circ}$}
+	{$60^{\circ}$}
+	\loigiai{
+		Từ công thức hợp lực $F^2=F_1^2+F_2^2+2F_1F_2\cos\alpha$, ta suy ra:
+		\[\cos\alpha = \dfrac{F^2 - F_1^2 - F_2^2}{2F_1F_2}\]
+		Thay số vào, ta có:
+		\[\cos\alpha = \dfrac{10^2 - 6^2 - 8^2}{2 \cdot 6 \cdot 8} = \dfrac{100 - 36 - 64}{96} = \dfrac{0}{96} = 0\]
+		Vậy $\alpha = 90^{\circ}$.
+	}
+\end{ex}
+%%%=============EX_41=============%%%
+\begin{ex}
+	Cho $2$ lực đồng quy có cùng độ lớn $10$\,N. Hợp lực có độ lớn bằng $5$\,N. Góc giữa $2$ lực đồng quy là
+	\choice
+	{$95^{\circ}$}
+	{\True $151^{\circ}$}
+	{$135^{\circ}$}
+	{$110^{\circ}$}
+	\loigiai{
+		Áp dụng công thức $F^2=F_1^2+F_2^2+2F_1F_2\cos\alpha$:
+		\[5^2 = 10^2 + 10^2 + 2 \cdot 10 \cdot 10 \cdot \cos\alpha\]
+		\[25 = 100 + 100 + 200\cos\alpha\]
+		\[200\cos\alpha = 25 - 200 = -175\]
+		\[\cos\alpha = \dfrac{-175}{200} = -0{,}875\]
+		\[\Rightarrow \alpha \approx 151^{\circ}.\]
+	}
+\end{ex}
+%%%=============EX_42=============%%%
+\begin{ex}
+	Hai lực song song cùng chiều có độ lớn lần lượt bằng $F_1=12$\,N và $F_2=16$\,N có giá cách nhau 14 cm. Giá của hợp lực của chúng cách lực
+	\choice
+	{$F_1$ $6$ cm, cách lực $F_2$ $8$ cm}
+	{\True $F_1$ $8$ cm, cách lực $F_2$ $6$ cm}
+	{$F_1$ $42$ cm, cách lực $F_2$ $56$ cm}
+	{$F_1$ $56$ cm, cách lực $F_2$ $42$ cm}
+	\loigiai{
+		Gọi $d_1, d_2$ lần lượt là khoảng cách từ giá của hợp lực đến giá của các lực $F_1, F_2$. Ta có hệ phương trình:
+		\[\heva{
+			& \dfrac{F_1}{F_2} = \dfrac{d_2}{d_1} \Rightarrow \dfrac{12}{16} = \dfrac{d_2}{d_1} \Rightarrow 3d_1 = 4d_2 \\
+			& d_1+d_2=14\,\text{cm}
+		}\]
+		Giải hệ phương trình trên, ta được:
+		\[\Rightarrow\heva{
+			&d_1=8\,\text{cm}\\
+			&d_2=6\,\text{cm}
+		}.\]
+	}
+\end{ex}
+%%%=============EX_43=============%%%
+\begin{ex}
+	Một chất điểm đứng yên dưới tác dụng của ba lực $\overrightarrow{F}_1,\overrightarrow{F}_2$ và $\overrightarrow{F}_3$ có độ lớn lần lượt là $F_1=4$\,N, $F_2=5$\,N và $F_3=6$\,N. Hợp lực của hai lực $\overrightarrow{F}_1$, $\overrightarrow{F}_2$ có độ lớn bằng
+	\choice
+	{$9$\,N}
+	{$1$\,N}
+	{\True $6$\,N}
+	{Không xác định được}
+	\loigiai{
+		Vì chất điểm đứng yên, điều kiện cân bằng được áp dụng:
+		\[\vec{F}_1+\vec{F}_2+\vec{F}_3=\vec{0}\]
+		Suy ra, hợp lực của hai lực $\vec{F}_1$ và $\vec{F}_2$ là $\vec{F}_{12} = \vec{F}_1+\vec{F}_2 = -\vec{F}_3$.
+		\\Điều này có nghĩa là hợp lực $\vec{F}_{12}$ và lực $\vec{F}_3$ là hai lực trực đối, chúng có cùng độ lớn.
+		\\Vậy, $F_{12} = F_3 = 6$\,N.
+	}
+\end{ex}
+%%%=============EX_44=============%%%
+\begin{ex}
+	Một vật có trọng lượng $P$ đứng cân bằng nhờ hai dây $OA$ làm với trần một góc $60^{\circ}$ và $OB$ nằm ngang như hình vẽ. Bỏ qua trọng lượng của dây treo vật. Độ lớn lực căng của dây $OA$ bằng
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(3,0) coordinate (O)
+			+(120:1) coordinate (3)
+			(0,3) coordinate (1)
+			(3,3) coordinate (2)
+			(intersection of 1--2 and O--3) coordinate (B)
+			(6,0) coordinate (A)
+			;
+			\draw[thick] (B)--(O)--(A);
+			\draw[thick] (0,3)--++(6,0);
+			\fill[pattern = north east lines] (0,3) rectangle ++(6.2,.2);
+			\draw[thick] (6,-1)--++(0,4);
+			\fill[pattern = north east lines] (6,-1) rectangle ++(.2,4);
+			
+			
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (c) at (3,-1) {$P$};
+			\draw (O)--(c.90);
+			\foreach \x/\g in {O/200,B/-120,A/135}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			\draw[thin] pic[draw, angle radius = 12pt, "$60^\circ$", angle eccentricity = 1.7]{ angle = O--B--2};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$P$}
+	{\True $\dfrac{P}{\sqrt{3}}$}
+	{$\sqrt{3}P$}
+	{$2P$}
+	\loigiai{
+		Vật cân bằng dưới tác dụng của $3$ lực: trọng lực $\vec{P}$, lực căng dây $\vec{T}_{OA}$ (nằm ngang) và lực căng dây $\vec{T}_{OB}$.
+		\\Góc dây $OB$ hợp với trần (phương ngang) là $60^{\circ}$.
+		\\Chọn hệ trục tọa độ $Oxy$ với $Ox$ nằm ngang, $Oy$ thẳng đứng.
+		\\Chiếu các lực lên trục $Oy$, ta có:
+		\[T_{OB}\sin(60^{\circ}) - P = 0 \Rightarrow T_{OB} = \dfrac{P}{\sin(60^{\circ})} = \dfrac{P}{\sqrt{3}/2} = \dfrac{2P}{\sqrt{3}}.\]
+		Chiếu các lực lên trục $Ox$, ta có:
+		\[-T_{OA} + T_{OB}\cos(60^{\circ}) = 0 \Rightarrow T_{OA} = T_{OB}\cos(60^{\circ}) = \left(\dfrac{2P}{\sqrt{3}}\right) \cdot \dfrac{1}{2} = \dfrac{P}{\sqrt{3}}.\]
+		Câu hỏi yêu cầu tìm lực căng dây $OA$, đáp án đúng là $\dfrac{P}{\sqrt{3}}$.
+	}
+\end{ex}
+%%%=============EX_45=============%%%
+\begin{ex}
+	Một đèn tín hiệu giao thông được treo ở một ngã tư nhờ một dây cáp có trọng lượng không đáng kể. Hai đầu dây cáp được giữ bằng hai cột $AB$ và $A'B'$, cách nhau $8$\,m. Đèn nặng $70$\,N, được treo vào điểm giữa điểm $O$ của dây cáp, là dây võng xuống $0{,}5$\,m tại điểm giữa như hình vẽ.\\
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\path
+			(3,4) coordinate (3)
+			(0,5) coordinate (1) node[above] {$B$}
+			(6,5) coordinate (2) node[above] {$B'$}
+			;
+			\draw[ultra thick] 
+			(0,0) node[left] {$A$} --++ (0,5)
+			(6,0) node[right] {$A'$}--++(0,5)
+			;
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = .5cm, minimum height = 1.2cm, rotate = 0] (r) at (3,3) {};
+			\fill[red,draw=black] (3,3.35) circle (4pt);
+			\fill[yellow,draw=black] (3,3) circle (4pt);
+			\fill[green,draw=black] (3,2.65) circle (4pt);
+			\draw[thick] (1)--(3)--(2);
+			\draw[thin] (3)--(r.90);
+			
+			\draw[<->,dashed] (3)--++(3,0) node[midway,below] {$4$\,m};
+			\draw[<->,dashed] (6.5,4)--++(0,1) node[midway,right] {$0{,}5$\,m};
+			
+		\end{tikzpicture}
+	\end{center}
+	Độ lớn lực kéo của mỗi nửa dây gần giá trị nào nhất sau đây?
+	\choice
+	{\True $280$\,N}
+	{$242$\,N}
+	{$225$\,N}
+	{$294$\,N}
+	\loigiai{
+		Gọi $T_1$ và $T_2$ là lực căng ở mỗi nửa sợi dây. Do đèn treo ở chính giữa nên $T_1 = T_2 = T$.
+		\\Tại điểm treo, đèn cân bằng nên hợp lực của các lực tác dụng lên nó bằng không. Chiếu lên phương thẳng đứng, ta có tổng thành phần thẳng đứng của hai lực căng phải cân bằng với trọng lượng của đèn.
+		\[2 T_y = P\]
+		Gọi $\alpha$ là góc mà mỗi nửa dây hợp với phương ngang. Thành phần thẳng đứng của mỗi lực căng là $T_y = T\sin\alpha$.
+		\[\Rightarrow 2T\sin\alpha = P\]
+		Từ hình học, ta có tam giác vuông với cạnh kề là $4$\,m và cạnh đối là $0{,}5$\,m. Cạnh huyền (chiều dài nửa sợi dây) là $\sqrt{4^2 + (0{,}5)^2} = \sqrt{16{,}25}$\,m.
+		\[\sin\alpha = \dfrac{\text{đối}}{\text{huyền}} = \dfrac{0{,}5}{\sqrt{16{,}25}}\]
+		Thay vào phương trình cân bằng:
+		\[2 \cdot T \cdot \dfrac{0{,}5}{\sqrt{16{,}25}} = 70\]
+		\[\Rightarrow T = 70 \cdot \sqrt{16{,}25} \approx 282{,}17\,(\text{N}).\]
+		Giá trị này gần với $280$\,N nhất.
+	}
+\end{ex}
+%%%=============EX_46=============%%%
+\begin{ex}
+	Một vật có khối lượng $1$\,kg được giữ yên trên một mặt phẳng nghiêng bởi một sợi dây song song với đường dốc chính như hình vẽ.Biết $\alpha=60^{\circ}$. Cho $g=9{,}8$\,m/s$^2$. Bỏ qua ma sát giữa vật và mặt phẳng nghiêng. Lực căng dây có độ lớn là\\
+	\textbf{(HÌNH VẼ)}
+	\choice
+	{$9{,}8$\,N}
+	{$4{,}9$\,N}
+	{$19{,}6$\,N}
+	{\True $8{,}5$\,N}
+	\loigiai{
+		Các lực tác dụng lên vật gồm: trọng lực $\vec{P}$, lực căng dây $\vec{T}$, và phản lực $\vec{N}$ của mặt phẳng nghiêng.
+		\\Vật đứng yên nên hợp lực bằng không: $\vec{P} + \vec{T} + \vec{N} = \vec{0}$.
+		\\Chọn hệ trục tọa độ có trục $Ox$ song song với mặt phẳng nghiêng, hướng lên. Chiếu phương trình cân bằng lên trục $Ox$:
+		\[T - P_x = 0 \Rightarrow T = P_x\]
+		Thành phần $P_x$ là thành phần của trọng lực song song với mặt phẳng nghiêng, được tính bằng:
+		\[P_x = P\sin\alpha = mg\sin\alpha\]
+		Thay số vào, ta có:
+		\[T = 1 \cdot 9{,}8 \cdot \sin60^{\circ} = 9{,}8 \cdot \dfrac{\sqrt{3}}{2} \approx 8{,}49\,(\text{N}).\]
+		Giá trị này gần với $8{,}5$\,N nhất.
+	}
+\end{ex}
+%%%=============EX_47=============%%%
+\begin{ex}
+	Một chất điểm đứng yên dưới tác dụng của ba lực có độ lớn lần lượt là $F_1$, $F_2$ và $F_3=50\sqrt{3}$\,N. Biết góc hợp giữa hai véctơ lực $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ là $120^{\circ}$. Trong số các giá trị hợp lý của $F_1$ và $F_2$, giá trị cực đại $F_2$ là
+	\choice
+	{$50$\,N}
+	{$170$\,N}
+	{\True $100$\,N}
+	{$200$\,N}
+	\loigiai{
+		Vì vật đứng yên nên $\vec{F}_1 + \vec{F}_2 + \vec{F}_3 = \vec{0}$, suy ra $\vec{F}_1 + \vec{F}_2 = -\vec{F}_3$.
+		\\Về độ lớn, hợp lực của $\vec{F}_1$ và $\vec{F}_2$ phải bằng $F_3$:
+		\[F_{12}^2 = F_3^2 \Rightarrow F_1^2 + F_2^2 + 2F_1F_2\cos(120^{\circ}) = (50\sqrt{3})^2\]
+		\[F_1^2 + F_2^2 - F_1F_2 = 7500\]
+		Ta có thể coi đây là một phương trình bậc hai theo biến $F_1$: $F_1^2 - F_2 \cdot F_1 + (F_2^2 - 7500) = 0$.
+		\\Để phương trình có nghiệm $F_1$ (tức là tồn tại một lực $F_1$ thỏa mãn), biệt thức $\Delta$ phải lớn hơn hoặc bằng 0:
+		\[\Delta = (-F_2)^2 - 4(1)(F_2^2 - 7500) \ge 0\]
+		\[F_2^2 - 4F_2^2 + 30000 \ge 0\]
+		\[30000 \ge 3F_2^2 \Rightarrow F_2^2 \le 10000 \Rightarrow F_2 \le 100\,\text{N}.\]
+		Vậy giá trị cực đại của $F_2$ là $100$\,N.
+	}
+\end{ex}
+%%%=============EX_48=============%%%
+\begin{ex}
+	Có ba lực đồng phẳng, đồng quy lần lượt là $\overrightarrow{F}_1$ và $\overrightarrow{F}_2$ và $\overrightarrow{F}_3$. Trong đó $\overrightarrow{F}_1$ ngược hướng với $\overrightarrow{F}_3$. Đặt $\overrightarrow{F}_{12}=\overrightarrow{F}_1+\overrightarrow{F}_2$ và $\overrightarrow{F}_{23}=\overrightarrow{F}_2+\overrightarrow{F}_3$ thì $\overrightarrow{F}_{12}$ vuông góc với $\overrightarrow{F}_{23}$ và có độ lớn tương ứng $40$\,N và $30$\,N. Độ lớn lực $\overrightarrow{F}_2$ có giá trị nhỏ nhất gần giá trị nào nhất sau đây?
+	\choice
+	{\True $25$\,N}
+	{$60$\,N}
+	{$26$\,N}
+	{$30$\,N}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%				\draw[gray!50,xstep = 1, ystep = 1] (-2,0) grid (5,5);
+				\def\mot{F_{23}}
+				\def\hai{F_{12}}
+				\def\ba{F_{2}}
+				\def\bon{F_1}
+				
+				\path
+				(0,0) coordinate (0)
+				+(0:3) coordinate (1)
+				+(90:3) coordinate (2)
+				($(2)!.3!(1)$) coordinate (3)
+				($(2)+(0)-(3)$) coordinate (4)
+				($(4)+(1)-(2)$) coordinate (5)
+				($(1)!(0)!(2)$) coordinate (H)
+				
+				;
+				%%Hệ quy chiếu
+				%\draw[->] (-1,0)--(0,0) node[below left]{$O$}--(3,0) node[above right]{$x$};
+				%\draw[->] (0,-1)--(0,3) node[above right]{$y$};
+				%Kí hiệu vecto
+				\foreach \x/\g/\l in {1/0/\mot,2/90/\hai,3/60/\ba,4/180/\bon} \path ($(\x)+(\g:4mm)$) node{$\overrightarrow{\l}$};
+				\draw[-stealth,cyan] (0)--(3);
+				\draw[-stealth,orange] (0)--(2);
+				\draw[-stealth,thick,orange] (0)--(1);
+				\draw[-stealth,thick,cyan] (0)--(4);
+				\draw[-stealth,thick,cyan] (0)--(5) node[below]{$\overrightarrow{F_3}$};
+				\draw[dashed,thin] (5)--(1)--(2)--(4);
+				\draw (0)--(H) node[above right]{$H$}
+				pic[draw, thin, angle radius = 6pt]{right angle = 0--H--1}
+				
+				;
+				\fill (0) circle (2pt);
+			\end{tikzpicture}
+			
+			
+		\end{center}
+		Ta có $\vec{F}_{12} - \vec{F}_{23} = (\vec{F}_1 + \vec{F}_2) - (\vec{F}_2 + \vec{F}_3) = \vec{F}_1 - \vec{F}_3$.
+		\\Vì $\vec{F}_{12} \perp \vec{F}_{23}$, độ lớn của hiệu vectơ $\vec{F}_{12} - \vec{F}_{23}$ được tính bằng định lý Pythagoras:
+		\[|\vec{F}_{12} - \vec{F}_{23}| = \sqrt{F_{12}^2 + F_{23}^2} = \sqrt{40^2 + 30^2} = 50\,\text{N}.\]
+		Do đó, $|\vec{F}_1 - \vec{F}_3| = 50$\,N.
+		\\Giá trị của $F_2$ đạt cực tiểu khi vectơ $\vec{F}_2$ vuông góc với phương của $\vec{F}_1$ và $\vec{F}_3$. Giá trị cực tiểu này bằng độ dài đường cao hạ từ đỉnh chung của $\vec{F}_{12}$ và $\vec{F}_{23}$ xuống cạnh huyền của tam giác vuông có hai cạnh góc vuông là $F_{12}=40$\,N và $F_{23}=30$\,N.
+		\\Áp dụng hệ thức lượng trong tam giác vuông:
+		\[\dfrac{1}{F_{2,\text{min}}^2} = \dfrac{1}{F_{12}^2} + \dfrac{1}{F_{23}^2} = \dfrac{1}{40^2} + \dfrac{1}{30^2} = \dfrac{1}{1600} + \dfrac{1}{900} = \dfrac{2500}{1440000}\]
+		\[\Rightarrow F_{2,\text{min}}^2 = \dfrac{1440000}{2500} = 576 \Rightarrow F_{2,\text{min}} = \sqrt{576} = 24\,\text{N}.\]
+		Giá trị này gần với $25$\,N nhất.
+	}
+\end{ex}
+\Closesolutionfile{ansbook}

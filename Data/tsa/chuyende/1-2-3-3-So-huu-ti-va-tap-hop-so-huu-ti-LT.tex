@@ -1,0 +1,243 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{SỐ HỮU TỈ VÀ TẬP HỢP SỐ HỮU TỈ}
+	{\chuyende}
+	{1.2.3.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\begin{tomtat}
+	\subsubsection{Số hữu tỉ}
+	\begin{kttt}
+		\begin{itemize}
+			\item \emph{Số hữu tỉ} là số viết được dưới dạng phân số $\dfrac{a}{b}$ với $a$, $b \in \mathbb{Z}$, $b \ne 0$.
+			\item Tập hợp các số hữu tỉ được kí hiệu là $\mathbb{Q}$. 
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Mỗi số hữu tỉ đều có một số đối. Số đối của số hữu tỉ $\dfrac{a}{b}$ là số hữu tỉ $-\dfrac{a}{b}$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Biểu diễn số hữu tỉ trên trục số}
+	\begin{itemize}
+		\item Các bước biểu diễn số hữu tỉ
+		\begin{listEX}[1]
+			\item Viết số hữu tỉ dưới dạng phân số $\dfrac{a}{b}$ với $a \in \mathbb{Z}$, $b \in \mathbb{Z} \setminus \{0\}$.
+			\item Xác định hai số nguyên liên tiếp giữa đó số hữu tỉ nằm (nếu cần).
+			\item Chia khoảng đơn vị (khoảng giữa hai vạch số nguyên liên tiếp) thành $b$ phần bằng nhau.
+			\item Đếm từ gốc (hoặc điểm mốc gần nhất), lấy $a$ phần theo chiều dương nếu $a > 0$, hoặc theo chiều âm nếu $a < 0$.
+			\item Đặt điểm biểu diễn tại vị trí đó, ghi nhãn nếu cần.
+		\end{listEX}
+		\item Biểu diễn số $\dfrac{3}{4}$ trên trục số
+		\begin{listEX}[1]
+			\item Viết dưới dạng phân số: $\dfrac{3}{4}$.
+			\item Vì $0 < \dfrac{3}{4} < 1$ nên nằm giữa $0$ và $1$.
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					\pgfmathsetmacro \a{1}
+					\pgfmathsetmacro \b{4}
+					\pgfmathsetmacro \c{3/2}
+					\pgfmathsetmacro \d{sqrt(5)}
+					
+					\path
+					(\a,0) coordinate (A)
+					(\b,0) coordinate (B)
+					(\c,0) coordinate (C)
+					(\d,0) coordinate (D)
+					;
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-5}     \def\xmax{5}
+					
+					
+					\def\tenx{$x$}
+					%Vẽ các điểm trên trục Ox
+					%Vẽ các điểm trên trục Ox
+					\foreach \x in {-4,-3,-2,-1,1,2,3,4}
+					\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {$\x$};
+					\foreach \x in {0}
+					\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+					
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below]{$O$}--(\xmax,0) node[below]{\tenx};
+					
+					%\foreach \x/\l in {A/A,B/B,C/\dfrac{3}{2},D/\sqrt{5}}\fill[magenta] (\x) circle (1.5pt) node[above] {} node[above]{$\l$};
+					\draw[ultra thick,magenta] (0,0)--(1,0);
+				\end{tikzpicture}
+			\end{center}
+			\item Chia đoạn từ $0$ đến $1$ thành $4$ phần bằng nhau.
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					\pgfmathsetmacro \a{1}
+					\pgfmathsetmacro \b{4}
+					\pgfmathsetmacro \c{3/2}
+					\pgfmathsetmacro \d{sqrt(5)}
+					
+					\path
+					(\a,0) coordinate (A)
+					(\b,0) coordinate (B)
+					(\c,0) coordinate (C)
+					(\d,0) coordinate (D)
+					;
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-5}     \def\xmax{5}
+					
+					
+					\def\tenx{$x$}
+					%Vẽ các điểm trên trục Ox
+					%Vẽ các điểm trên trục Ox
+					\foreach \x in {-4,-3,-2,-1,1,2,3,4}
+					\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {$\x$};
+					\foreach \x in {0}
+					\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+					
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below]{$O$}--(\xmax,0) node[below]{\tenx};
+					
+					%\foreach \x/\l in {A/A,B/B,C/\dfrac{3}{2},D/\sqrt{5}}\fill[magenta] (\x) circle (1.5pt) node[above] {} node[above]{$\l$};
+					\draw[ultra thick,magenta] (0,0)--(1,0);
+					
+					\foreach \x in {0.25,.5,.75}
+					\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+					
+					
+				\end{tikzpicture}
+			\end{center}
+			\item Đi từ $0$ lấy $3$ phần: vị trí cần biểu diễn là điểm thứ $3$.
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+					\pgfmathsetmacro \a{1}
+					\pgfmathsetmacro \b{4}
+					\pgfmathsetmacro \c{3/2}
+					\pgfmathsetmacro \d{sqrt(5)}
+					
+					\path
+					(\a,0) coordinate (A)
+					(\b,0) coordinate (B)
+					(\c,0) coordinate (C)
+					(\d,0) coordinate (D)
+					;
+					%Hệ trục Oxy và hàm số cần vẽ
+					\def\xmin{-5}     \def\xmax{5}
+					
+					
+					\def\tenx{$x$}
+					%Vẽ các điểm trên trục Ox
+					%Vẽ các điểm trên trục Ox
+					\foreach \x in {-4,-3,-2,-1,1,2,3,4}
+					\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {$\x$};
+					\foreach \x in {0}
+					\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+					
+					%Vẽ hệ trục
+					\draw[->] (\xmin,0)--(0,0) node[below]{$O$}--(\xmax,0) node[below]{\tenx};
+					
+					%\foreach \x/\l in {A/A,B/B,C/\dfrac{3}{2},D/\sqrt{5}}\fill[magenta] (\x) circle (1.5pt) node[above] {} node[above]{$\l$};
+					\draw[ultra thick,magenta] (0,0)--(1,0);
+					
+					\foreach \x in {0.25,.5,.75}
+					\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+					\fill[magenta] (.75,0) circle(1.5pt) node[below] {$\dfrac{3}{4}$};
+					\draw[dashed, thin,-stealth] (0,0) to[bend left = 60] node[above,midway] {$3$ phần} (.75,0);
+					
+				\end{tikzpicture}
+			\end{center}
+		\end{listEX}
+		
+	\end{itemize}
+	\subsubsection{Thứ tự trong tập hợp số hữu tỉ}
+	\begin{kttt}
+		\begin{itemize}
+			\item Ta có thể so sánh hai số hữu tỉ bất kì bằng cách viết chúng dưới dạng phân số rồi so sánh hai phân số đó.
+			\item Với hai số hữu tỉ $a$, $b$ bất kì, ta luôn có hoặc $a = b$ hoặc $a < b$ hoặc $a > b$.
+			\item Cho ba số hữu tỉ $a$, $b$, $c$. Nếu $a < b$ và $b < c$ thì $a < c$ (tính chất bắc cầu).
+			\item Trên trục số, nếu $a < b$ thì điểm $a$ nằm trước điểm $b$. 
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trên trục số, các điểm nằm trước gốc $O$ biểu diễn \textit{số hữu tỉ âm} (tức số hữu tỉ nhỏ hơn $0$)
+			\item Trên trục số, các điểm nằm sau gốc $O$ biểu diễn \textit{số hữu tỉ dương} (tức số hữu tỉ lớn hơn $0$). 
+			\item Số $0$ không là số hữu tỉ dương, cũng không là số hữu tỉ âm.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Cộng trừ hai số hữu tỉ}
+	\begin{kttt}
+		\begin{itemize}
+			\item Ta có thể cộng, trừ hai số hữu tỉ bằng cách viết chúng dưới dạng phân số rồi áp dụng quy tắc cộng, trừ phân số.
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Mỗi số hữu tỉ đều viết được dưới dạng phân số với mẫu dương.
+			\item Phép cộng số hữu tỉ cũng có tính chất giao hoán, kết hợp giống phép cộng phân số.
+			\item Hai số đối nhau luôn có tổng bằng $0$: \[a + (-a) = 0.\]
+			\item Nếu hai số hữu tỉ đều được cho dưới dạng số thập phân thì ta áp dụng quy tắc cộng và trừ đối với số thập phân.
+			\item Trong tập các số hữu tỉ $\mathbb{Q}$, ta cũng có quy tắc dấu ngoặc tương tự như trong tập các số nguyên $\mathbb{Z}$.
+			\item Trong tập hợp số hữu tỉ $\mathbb{Q}$, ta có thể đổi chỗ các số hạng, đặt dấu ngoặc để nhóm các số hạng một cách tùy ý, tương tự như tập hợp các số nguyên $\mathbb{Z}$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Nhân, chia hai số hữu tỉ}
+	\begin{kttt}
+		\begin{itemize}
+			\item Ta có thể nhân, chia hai số hữu tỉ bằng cách viết chúng dưới dạng phân số rồi áp dụng quy tắc nhân, chia phân số.
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Ta có thể nhân, chia hai số hữu tỉ bằng cách viết chúng dưới dạng phân số rồi áp dụng quy tắc nhân, chia phân số.
+			\item Phép nhân các số hữu tỉ cũng có các tính chất của phép nhân phân số.
+			\item Nếu hai số hữu tỉ đều được cho dưới dạng số thập phân thì ta có thể áp dụng quy tắc nhân và chia đối với số thập phân, chẳng hạn:
+			\begin{itemize}
+				\item $1{,}25 \cdot (-4{,}6) = -(1{,}25 \cdot 4{,}6) = -5{,}75$;
+				\item $7{,}8 \div (-0{,}13) = -(7{,}8 \div 0{,}13) = -60$
+			\end{itemize}
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Lũy thừa với số mũ tự nhiên của số hữu tỉ}
+	\begin{listEX}[1]
+		\item Lũy thừa với số mũ tự nhiên của số hữu tỉ
+		\begin{kttt}
+			\begin{itemize}
+				\item Luỹ thừa bậc $n$ của một số hữu tỉ $x$, kí hiệu $x^n$, là tích của $n$ thừa số $x$ (với $n$ là số tự nhiên lớn hơn $1$):
+				\[
+				x^n = \underbrace{x \cdot x \cdot x \cdots x}_{n\ \text{\textcolor{black}{thừa số}}} \quad (x \in \mathbb{Q},\ n \in \mathbb{N},\ n > 1),
+				\]
+				$x^n$ đọc là \lq\lq $x$ mũ $n$\rq\rq\ hoặc \lq\lq luỹ thừa bậc $n$ của $x$\rq\rq.
+				$x$ gọi là \emph{cơ số}, $n$ gọi là \emph{số mũ}.
+				\item \emph{Quy ước:} $x^0 = 1$ ($x \ne 0$); $x^1 = x$.
+			\end{itemize}
+		\end{kttt}
+		\begin{luuy}
+			\begin{itemize}
+				\item Luỹ thừa của một tích bằng tích các luỹ thừa \[(x \cdot y)^n = x^n \cdot y^n.\]
+				\item Luỹ thừa của một thương bằng thương các luỹ thừa \[\left(\dfrac{x}{y}\right)^n = \dfrac{x^n}{y^n}.\] 
+			\end{itemize}
+		\end{luuy}
+		\item Các quy tắc nhân và chia luỹ thừa cùng cơ số
+		\begin{kttt}
+			\begin{itemize}
+				\item Khi nhân hai luỹ thừa cùng cơ số, ta giữ nguyên cơ số và cộng hai số mũ:
+				\[
+				x^m \cdot x^n = x^{m+n}.
+				\]
+				\item Khi chia hai luỹ thừa cùng cơ số khác $0$, ta giữ nguyên cơ số và lấy số mũ của luỹ thừa bị chia trừ số mũ của luỹ thừa chia:
+				\[
+				\dfrac{x^m}{x^n} = x^{m-n}. \quad (x \ne 0,\ m \ge n)
+				\]
+			\end{itemize}
+		\end{kttt}
+		\item Lũy thừa của lũy thừa
+		\begin{kttt}
+			\begin{itemize}
+				\item Khi tính luỹ thừa của một luỹ thừa, ta giữ nguyên cơ số và nhân hai số mũ
+				\[
+				\left(x^m\right)^n = x^{m \cdot n}.
+				\]
+		\end{itemize}	\end{kttt}
+	\end{listEX}
+\end{tomtat}

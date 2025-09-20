@@ -1,0 +1,1158 @@
+\begin{name}{DẠNG BÀI}
+	{CÔNG THỨC BAYES}
+	{1.5.3.4.2}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\Huge \fmmfamily PHƯƠNG PHÁP}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\begin{itemize}
+	\item Giả sử $A$ và $B$ là hai biến cố ngẫu nhiên thoả mãn $\mathrm{P}(A) > 0$ và $0 < \mathrm{P}(B) < 1$. Khi đó
+	\[\mathrm{P}(B|A)=\dfrac{\mathrm{P}(B)\mathrm{P}(A|B)}{\mathrm{P}(B)\mathrm{P}(A|B)+\mathrm{P}(\overline{B})\mathrm{P}(A|\overline{B})}\] gọi là \textbf{\textit{công thức Bayes}}.
+\end{itemize}
+\begin{luuy}
+	Với $\mathrm{P}(A) > 0$, công thức $\mathrm{P}(B|A)=\dfrac{\mathrm{P}(B)\mathrm{P}(A|B)}{\mathrm{P}(A)}$ cũng được gọi là công thức Bayes.
+\end{luuy}
+%\newpage
+\begin{center}{\Huge \fmmfamily VÍ DỤ MẪU}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+%%%=============VD_1=============%%%
+\begin{vd}%[2D5N2-3]
+	Cho hai biến cố $A$, $B$ sao cho $\mathrm{P}(A) = 0{,}6$; $\mathrm{P}(B)=0{,}4$; $\mathrm{P}(A|B) = 0{,}3$. Tính $\mathrm{P}(B|A)$.
+	\loigiai{
+		Áp dụng công thức Bayes, ta có
+		\[\mathrm{P}(B|A)=\dfrac{\mathrm{P}(B)\cdot \mathrm{P}(A|B)}{\mathrm{P}(A)}=\dfrac{0{,}4\cdot 0{,}3}{0{,}6}=0{,}2.\]
+	}
+\end{vd}
+%%%=============VD_2=============%%%
+\begin{vd}%[2D5H2-3]
+	Kết quả khảo sát tại một xã cho thấy có $20 \%$ cư dân hút thuốc lá. Tỉ lệ cư dân thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp trong số những người hút thuốc lá và không hút thuốc lá lần lượt là $70\%$, $15\%$. Giả sử ta gặp một cư dân của xã, gọi $A$ là biến cố \lq\lq Người đó có hút thuốc lá\rq\rq\, và $B$ là biến cố \lq\lq Người đó thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp\rq\rq.
+	\begin{enumerate}
+		\item Vẽ sơ đồ hình cây.
+		\item Nếu ta gặp một cư dân của xã thì xác suất người đó thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp là bao nhiêu?
+		\item  Nếu ta gặp một cư dân của xã thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp thì xác suất người đó có hút thuốc lá là bao nhiêu?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có sơ đồ hình cây sau.
+			\begin{center}
+				\begin{tikzpicture}[scale=.3,>=stealth,every node/.style={shape=rectangle,draw,rounded corners, color=blue, fill=blue!10}]
+					%-------------
+					\tikzstyle{block} = [rectangle, draw, fill=blue!10, rounded corners, text centered, text width = 10em, minimum height = 2em]
+					%-------------
+					\node (c1) {Gặp một cư dân};
+					\node (c2) [above right = 2cm of c1]{$A$};
+					\node (c3) [ below right= 2cm of c1]{$\overline{A}$};
+					\node (c4) [above right = 1cm of c2]{$B$} ;
+					\node (c5) [below right = 1cm of c2]{$\overline{B}$};
+					\node (c6) [ above right =1cm of c3]{$B$};
+					\node (c7) [ below right = 1cm of c3]{$\overline{B}$};
+					%--------------
+					\draw
+					(17.5,15) node[right] {\text{Kết quả}}
+					(20,11.3) node[right] {$AB$}
+					(20,2.5) node[right] {$A\overline{B}$}
+					(20,-2.5) node[right] {$\overline{A}B$}
+					(20,-11.5) node[right] {$\overline{A} \,\,\overline{B}$};
+					%--------------
+					\draw
+					(25,15) node[right] {\text{Xác suất}}
+					(25,11.3) node[right] {$0{,}14$}
+					(25,2.5) node[right] {$0{,}06$}
+					(25,-2.5) node[right] {$0{,}12$}
+					(25,-11.5) node[right] {$0{,}68$};
+					%------------
+					\draw[->] (c1.east) --node[above left]{$0{,}2$} (c2.west);
+					\draw[->] (c1.east) --node[below left]{$0{,}8$} (c3.west);
+					\draw[->] (c2.east) --node[above left]{$0{,}7$} (c4.west);
+					\draw[->] (c2.east) --node[below left]{$0{,}3$} (c5.west);
+					\draw[->] (c3.east) --node[above left]{$0{,}15$} (c6.west);
+					\draw[->] (c3.east) -- node[below left]{$0{,}85$} (c7.west);
+				\end{tikzpicture}
+			\end{center}
+			\item Ta có $\mathrm{P}(B)=\mathrm{P}(A) \cdot \mathrm{P}(B | A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}\left(B | \overline{A}\right)=0{,}14+0{,}12=0{,}26$.\\
+			Vậy nếu ta gặp một cư dân của xã thì xác suất người đó thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp là $26\%$.
+			\item Theo công thức Bayes, ta có $\mathrm{P}\left(A | B\right)=\dfrac{\mathrm{P}(A)\cdot \mathrm{P}\left(B| A\right)}{\mathrm{P}(B)}=\dfrac{0{,}14}{0{,}26} \approx 0{,}54$.\\
+			Vậy nếu ta gặp một cư dân của xã thường xuyên gặp các vấn đề sức khoẻ về đường hô hấp thì xác suất người đó có hút thuốc lá là khoảng $54\%$.
+		\end{enumerate}
+	}
+\end{vd}
+%%%=============VD_3=============%%%
+\begin{vd}%[2D5H2-3]
+	Giả sử có một loại bệnh mà tỉ lệ người mắc bệnh là $0{,}1\%$. Giả sử có một loại xét nghiệm, mà ai mắc bệnh khi xét nghiệm cũng có phản ứng dương tính, nhưng tỉ lệ phản ứng dương tính giả là $5\%$ (tức là trong số những người không bị bệnh có $5\%$ số người xét nghiệm lại có phản ứng dương tính).
+	\begin{enumerate}
+		\item Vẽ sơ đồ cây biểu thị tình huống trên.
+		\item Khi một người xét nghiệm có phản ứng dương tính thì khả năng mắc bệnh của người đó là bao nhiêu phần trăm (làm tròn kết quả đến hàng phần trăm).
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Xét hai biến cố
+			\begin{itemize}
+				\item[] $K$: \lq\lq Người được chọn ra không mắc bệnh\rq\rq.
+				\item[] $D$: \lq\lq Người được chọn ra có phản ứng dương tính\rq\rq.
+			\end{itemize}
+			Do tỉ lệ người mắc bệnh là là $0,1\%=0{,}001$ nên $\mathrm{P}(K)=1-0{,}001 = 0{,}999$.\\
+			Trong số những người không mắc bệnh có $5\%$ số người có phản ứng dương tính nên \break $\mathrm{P}(D|K) = 5\% = 0{,}05$. Vì ai mắc bệnh khi xét nghiệm cũng có phản ứng dương tính nên $\mathrm{P}\left(\overline{K}\right)=1$.\\
+			Ta có sơ đồ cây biểu thị tình huống đã cho
+			\begin{center}
+				\begin{tikzpicture}[->,>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+					\def\xmot{4}
+					\def\xhai{8}
+					\node (O) at (0,0){};
+					\node (B) at (\xmot,1){$K$};
+					\node (B1) at (\xmot,-1){$\overline{K}$};
+					\node (BA) at (\xhai,2){$D$};
+					\node (BA1) at (\xhai,0.3){$\overline{D}$};
+					\node (B1A) at (\xhai,-0.3){$D$};
+					\node (B1A1) at (\xhai,-1.75){$\overline{D}$};
+					
+					\foreach \x/\y/\p/\l in
+					{
+						O/B/above/$\mathrm{P}(K)=0{,}999$,
+						B/BA/above/$\mathrm{P}(D|K)=0{,}05$,
+						B/BA1//,
+						O/B1/below/$\mathrm{P}\left(\overline{K}\right)=0{,}001$,
+						B1/B1A/above/$\mathrm{P}\left(D|\overline{K}\right)=1$,
+						B1/B1A1//
+					}
+					{
+						\draw[->] (\x)--(\y)node[midway,\p,scale=0.8,sloped]{\l};
+					}
+				\end{tikzpicture}
+			\end{center}
+			\item Ta thấy rằng khả năng mắc bệnh của một người xét nghiệm có phản ứng dương tính chính là $\mathrm{P}\left(\overline{K}|D\right)$. Áp dụng công thức Bayes, ta có:
+			\[\mathrm{P}\left(\overline{K}|D\right)=\dfrac{\mathrm{P}\left(\overline{K}\right)\cdot \mathrm{P}\left(D|\overline{K}\right)}{\mathrm{P}\left(\overline{K}\right)\cdot \mathrm{P}\left(D|\overline{K}\right) + \mathrm{P}(K)\cdot\mathrm{P}(D|K)}=\dfrac{0{,}001\cdot 1}{0{,}001\cdot 1 + 0{,}999 \cdot 0{,}05}\approx 1{,}96\%.\]
+			Vậy xác suất mắc bệnh của một người xét nghiệm có phản ứng dương tính là $1{,}96\%$.
+		\end{enumerate}
+	}
+\end{vd}
+%%%=============VD_4=============%%%
+\begin{vd}%[2D5H2-3]
+	Một nhà máy có hai phân xưởng I và II. Phân xưởng I sản xuất $40\%$ số sản phẩm
+	và phân xưởng II sản xuất $60\%$ số sản phẩm. Tỉ lệ sản phẩm bị lỗi của phần xưởng I
+	là $2\%$ và của phân xưởng II là $1\%$.
+	\begin{listEX}
+		\item  Kiểm tra ngẫu nhiên 1 sản phẩm của nhà máy và tính xác suất để sản phẩm đó bị lỗi.
+		\item Biết rằng sản phẩm được chọn bị lỗi. Hỏi xác suất sản phẩm đó do phân xưởng nào
+		sản xuất cao hơn?
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}
+			\item  Gọi $A$ là biến cố “Sản phẩm bị lỗi” và $B$ là biến cố “Sản phẩm lấy ra do phân xưởng I
+			sản xuất”.\\
+			Do phân xưởng I sản xuất $40\%$ số sản phẩm và phân xưởng II sản xuất $60\%$ số sản phẩm nên
+			\[\mathrm{P}(B)=0{,}4 \text{ và } \mathrm{P}(\overline{B})=1-0{,}4=0{,}6.\]
+			Do tỉ lệ sản phẩm bị lỗi của phân xưởng I là $2\%$ và của phân xưởng II là $1\%$ nên
+			\[\mathrm{P}(A|B)=0{,}02 \text{ và } \mathrm{P}(A|\overline{B})=0{,}01.\]
+			Xác suất để sản phẩm lấy ra bị lỗi là
+			\[\mathrm{P}(A)=\mathrm{P}(B)\mathrm{P}(A|B)+\mathrm{P}(\overline{B})\mathrm{P}(A|\overline{B})=0{,}4\cdot0{,}02+0{,}6 \cdot 0{,}01=0{,}014.\]
+			\item Nếu sản phẩm lấy ra bị lỗi thì xác suất sản phẩm đó do phân xưởng I sản xuất là
+			\[\mathrm{P}(B|A)=\dfrac{\mathrm{P}(B)\mathrm{P}(A|B)}{\mathrm{P}(A)}=\dfrac{0{,}4 \cdot 0{,}02}{0{,}014}=\dfrac{4}{7}.\]
+			Nếu sản phẩm lấy ra bị lỗi thì xác suất sản phẩm đó do phân xưởng II sản xuất là
+			\[\mathrm{P}(\overline{B}|A)=1-\mathrm{P}(B|A)=\dfrac{3}{7}.\]
+			Vậy nếu sản phẩm lấy ra bị lỗi thì xác suất sản phẩm đó do phân xưởng I sản xuất cao hơn
+			xác suất sản phẩm đó do phân xưởng II sản xuất.
+		\end{listEX}
+	}
+\end{vd}
+%%%=============VD_5=============%%%
+\begin{vd}%[2D5H2-3]
+	\immini{Một loại xét nghiệm nhanh SARS-CoV-2 cho
+		kết quả dương tính với $76,2\%$ các ca thực sự
+		nhiễm virus và kết quả âm tính với $99,1\%$ các
+		ca thực sự không nhiễm virus (nguồn: https://
+		tapchiyhocvietnam.vn/index.php/vmj/article/
+		view/2124/1921). Giả sử tỉ lệ người nhiễm virus
+		SARS-CoV-2 trong một cộng đồng là $1\%$.}{
+		\includegraphics[width=4cm]{image/tsa/1.5.3.4.01.png}
+	}
+	Một người làm xét nghiệm và nhận được kết quả dương tính.
+	Tính xác suất người đó thực sự nhiễm virus (kết quả làm tròn đến hàng phần nghìn).
+	\loigiai{
+		Gọi $A$ là biến cố “Người làm xét nghiệm có kết quả dương tính” và $B$ là biến cố
+		“Người làm xét nghiệm thực sự nhiễm virus”.\\
+		Do xét nghiệm cho kết quả dương tính với $76,2\%$ các ca thực sự nhiễm virus nên $\mathrm{P}(A|B)=0{,}762$.\\
+		Do xét nghiệm cho kết quả âm tính với $99,1\%$ các ca thực sự không nhiễm virus nên
+		$\mathrm{P}(\overline{A}|\overline{B})=0{,}991$. Suy ra \[\mathrm{P}(A|\overline{B})=1-0{,}991=0{,}009.\]
+		Do tỉ lệ người nhiễm virus trong cộng đồng là $1\%$ nên $\mathrm{P}(B)=0,01$ và $\mathrm{P}(\overline{B}) = 0,99$.
+		Áp dụng công thức xác suất toàn phần, ta có xác suất người làm xét nghiệm có kết quả
+		dương tính là \[\mathrm{P}(A)=\mathrm{P}(B)\mathrm{P}(A|B)+\mathrm{P}(\overline{B})\mathrm{P}(A|\overline{B})=0{,}01\cdot0{,}762+0{,}99\cdot0{,}009=0{,}01653.\]
+		Xác suất một người thực sự nhiễm virus khi người đó có kết quả xét nghiệm dương tính
+		là $\mathrm{P}(B|A)$. Ta có \[\mathrm{P}(B|A)=\dfrac{\mathrm{P}(B)\mathrm{P}(A|B)}{\mathrm{P}(A)}=\dfrac{0{,}01\cdot0{,}762}{0{,}01653}\approx0{,}461.\]}
+\end{vd}
+%%%=============VD_6=============%%%
+\begin{vd}%[2D5N2-3]
+	Cho $\mathrm{P}(A)=\dfrac{2}{5}$; $\mathrm{P}\left( B\mid A\right)=\dfrac{1}{3}$; $\mathrm{P}\left(B\mid \overline{A}\right)=\dfrac{1}{4}$. Giá trị của $\mathrm{P}(A\mid B)$ là
+	\choice
+	{$\dfrac{7}{17} $}
+	{\True $ \dfrac{8}{17}$}
+	{$ \dfrac{5}{17}$}
+	{$ \dfrac{9}{17}$}
+	\loigiai{Áp dụng công thức Bayes ta có
+		\[\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)}{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)+\mathrm{P}\left( \overline{A}\right) \cdot \mathrm{P}\left( B\mid \overline{A}\right) }=\dfrac{\dfrac{2}{5}\cdot \dfrac{1}{3}}{\dfrac{2}{5}\cdot \dfrac{1}{3}+\dfrac{3}{5}\cdot \dfrac{1}{4}}=\dfrac{8}{17}.\]
+	}
+\end{vd}
+%%%=============VD_7=============%%%
+\begin{vd}%[2D5H2-3]
+	\immini{Cho sơ đồ hình cây như hình bên. Biết $\mathrm{P}(A)=0{,}6$. Tính $\mathrm{P}(A \mid B)$.
+		\choice
+		{$\dfrac{6}{11}$}
+		{$\dfrac{7}{11}$}
+		{$\dfrac{8}{11}$}
+		{\True $\dfrac{9}{11}$}}
+	{
+		\begin{tikzpicture}[scale=.2,>=stealth]
+			\tikzstyle{block} = [rectangle, draw, fill=blue!10\text{,} rounded corners, text centered, text width = 10em, minimum height = 2em]
+			\node (c1) {};
+			\node (c2)[above right = 1.5cm of c1] {$A$};
+			%			\node at (0.5,5){\fbox{$0\text{,}7$}};
+			%			\node at (0.5,-5){\fbox{$0\text{,}3$}};
+			\node (c3) [below right= 1.5cm of c1]{$\overline{A}$};
+			\node at (12,11.5){\fbox{$0\text{,}9$}};
+			\node (c4) at (21.5, 12){$B$};
+			\node (c5) at (21.5, 2){$\overline{B}$};
+			\node at (12,3){\fbox{$0\text{,}1$}};
+			\node (c6) at (21.5, -4){$B$};
+			\node at (12,-4){\fbox{$0\text{,}3$}};
+			\node (c7) at (21.5, -14){$\overline{B}$};
+			\node at (12,-13){\fbox{$0\text{,}7$}};
+			\draw[->] (c1.east) -- (c2.west);
+			\draw[->] (c1.east) -- (c3.west);
+			\draw[->] (c2.east) -- (c4.west);
+			\draw[->] (c2.east) -- (c5.west);
+			\draw[->] (c3.east) -- (c6.west);
+			\draw[->] (c3.east) -- (c7.west);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Theo công thức Bayes ta có
+		\begin{eqnarray*}
+			\mathrm{P}\left( {A|B} \right) &=& \dfrac{{\mathrm{P}\left( A \right) \mathrm{P}\left( {B|A} \right)}}{{P\left( B \right)}} \\
+			&=& \dfrac{{\mathrm{P}\left( A \right)\mathrm{P}\left( {B|A} \right)}}{\mathrm{P}(A) \cdot P\mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})} \\
+			&=& \dfrac{0{,}6 \cdot 0{,}9}{0{,}6 \cdot 0{,}9+0{,}4 \cdot 0{,}3} = \dfrac{9}{11}.
+		\end{eqnarray*}
+	}
+\end{vd}
+%%%=============VD_8=============%%%
+\begin{vd}%[2D5H2-3]
+	Một bệnh viện có hai phòng khám là phòng A và phòng B với khả năng lựa chọn của bệnh nhân là như nhau. Tỉ lệ bệnh nhân nam có ở phòng A và phòng B lần lượt là $60\%$ và $40\%$. Một người bệnh được chọn ngẫu nhiêu từ hai phòng khám và biết người này là nam, xác suất để người bệnh được chọn đến từ phòng A là
+	\choice
+	{\True $0{,}6$}
+	{$0{,}5$}
+	{$0{,}4$}
+	{$0{,}3$}
+	\loigiai{Một người bệnh được chọn ngẫu nhiên từ hai phòng khám.\\
+		Gọi $X$ là biến cố \lq \lq Người đó đến từ phòng khám A\rq \rq \, và $Y$, $\overline{Y}$ lần lượt là biến cố \lq \lq Người đó là nam\rq \rq \; và \lq \lq Người đó không là nam\rq \rq.\\
+		Ta có sơ đồ hình cây sau
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,scale=0.8]
+				%Khung 1
+				\draw (-3.5,-1) rectangle (2.2,0);
+				\draw (-0.8,-0.5) node{Bệnh nhân được chọn} ;
+				%Mui ten 1,2
+				\draw [->] (2.2,-0.5)--(3.8,1.6) node[pos=0.5,sloped,above]{$0{,}5$};
+				\draw [->] (2.2,-0.5)--(3.8,-2.6) node[pos=0.5,sloped,below]{$0{,}5$};
+				%Khung 2.1
+				\draw (3.8,1.1) rectangle (5.1,2.1);
+				\draw (8.9/2,1.6) node{$X$} ;
+				%Khung 2.2
+				\draw (3.8,-2.1) rectangle (5.1,-3.1);
+				\draw (8.9/2,-2.6) node{$\overline{X}$} ;
+				%Mui ten 3,4
+				\draw [->] (5.1,1.6)--(6.5,2.6) node[pos=0.5,sloped,above]{$0{,}6$};
+				\draw [->] (5.1,1.6)--(6.5,0.6) node[pos=0.5,sloped,below]{$0{,}4$};
+				%Mui ten 5,6
+				\draw [->] (5.1,-2.6)--(6.5,-1.6) node[pos=0.5,sloped,above]{$0{,}4$};
+				\draw [->] (5.1,-2.6)--(6.5,-3.6) node[pos=0.5,sloped,below]{$0{,}6$};
+				%Khung 3.1
+				\draw (6.5,2.2) rectangle (7.7,3.2);
+				\draw (7.1,5.4/2) node{$Y$} ;
+				%Khung 3.2
+				\draw (6.5,1.2) rectangle (7.7,0.2);
+				\draw (7.1,1.4/2) node{$\overline{Y}$} ;
+				%Khung 3.3
+				\draw (6.5,-1.1) rectangle (7.7,-2.1);
+				\draw (7.1,-3.2/2) node{$Y$} ;
+				%Khung 3.3
+				\draw (6.5,-2.9) rectangle (7.7,-3.9);
+				\draw (7.1,-3.4) node{$\overline{Y}$} ;
+				%Kết quả
+				\draw (9.5,3.7) node{\textbf{Kết quả}};
+				\draw (9.5,2.7) node{$XY$};
+				\draw (9.5,0.7) node{$X \overline{Y}$};
+				\draw (9.5,-1.6) node{$\overline{X}Y$};
+				\draw (9.5,-3.4) node{$\overline{X} \,\,\overline{Y}$};
+				%Xác suất
+				\draw (12.5,3.7) node{\textbf{Xác suất}};
+				\draw (12.5,2.7) node{$0{,}3$};
+				\draw (12.5,0.7) node{$0{,}2$};
+				\draw (12.5,-1.6) node{$0{,}2$};
+				\draw (12.5,-3.4) node{$0{,}3$};
+			\end{tikzpicture}
+		\end{center}
+		Theo công thức Bayes, ta có \[\mathrm{P}(X|Y)=\dfrac{\mathrm{P}(X)\mathrm{P}(Y|X)}{\mathrm{P}(X)\mathrm{P}(Y|X)+\mathrm{P}(\overline{X})\mathrm{P}(Y|\overline{X})}=\dfrac{0{,}3}{0{,}3+0{,}2}=0{,}6.\]
+		Vậy với một người bệnh được chọn ngẫu nhiêu từ hai phòng khám và biết người này là nam, xác suất để người đó đến từ phòng A là $0{,}6$.}
+\end{vd}
+%%%=============VD_9=============%%%
+\begin{vd}%[2D5H2-3]
+	Một thống kê cho thấy tỉ lệ dân số mắc bệnh hiểm nghèo $Y$ là $0{,}5 \%$. Bà $N$ đi xét nghiệm bệnh hiểm nghèo $Y$ và nhận được kết quả là âm tính. Biết rằng, nếu mắc bệnh hiểm nghèo $Y$ thì với xác suất $0{,}94$ xét nghiệm là dương tính; nếu không bị bệnh hiểm nghèo $Y$ thì với xác suất $0{,}97$ xét nghiệm là âm tính.
+	\choiceTF
+	{Trước khi tiến hành xét nghiệm xác suất không mắc bệnh hiểm nghèo $Y$ của bà N là $0{,}005$}
+	{\True Xác suất để bà N có xét nghiệm là âm tính nếu bà N không bị bệnh $Y$ là $0{,}97$}
+	{Xác suất để bà N có xét nghiệm là âm tính nếu bà $N$ bị bệnh $Y$ là $0{,}94$}
+	{\True Sau khi xét nghiệm cho kết quả âm tính, xác suất không mắc bệnh hiểm nghèo $Y$ của bà N là $0{,}997$}
+	\loigiai{
+		Gọi $A$ là biến cố: ``Bà N bị bệnh hiểm nghèo Y''; $B$ là biến cố: ``Xét nghiệm cho kết quả dương tính''.
+		\begin{itemchoice}
+			\itemch Sai.\\
+			Trước khi tiến hành xét nghiệm, xác suất không mắc bệnh hiểm nghèo Y của bà N là \[\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=1-0{,}005=0{,}995 \text {. }\]
+			\itemch Đúng.\\
+			$\mathrm{P}(\overline{B} \mid \overline{A})$ là xác suất để bà N có xét nghiệm là âm tính nếu bà N không bị bệnh $Y$.\\
+			Theo đề bài ta có:\[\mathrm{P}(\overline{B} \mid \overline{A})=0{,}97.\]
+			\itemch Sai.\\
+			$\mathrm{P}(\overline{B} \mid A)$ là xác suất để bà N có xét nghiệm là âm tính nếu bà N bị bệnh $Y$.\\
+			Theo đề bài ta có:
+			\[\mathrm{P}(\overline{B} \mid A)=1-0{,}94=0{,}06.\]
+			\itemch Đúng.\\
+			Ta cần tính $\mathrm{P}(\overline{A} \mid \overline{B})$.\\
+			Theo công thức Bayes ta có
+			\[\mathrm{P}(\overline{A} \mid \overline{B})=\frac{\mathrm{P}(\overline{A}) \cdot \mathrm{P}(\overline{B} \mid \overline{A})}{\mathrm{P}(\overline{A}) \cdot \mathrm{P}(\overline{B} \mid \overline{A})+\mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)}=\frac{0{,}995 \cdot 0{,}97}{0{,}995 \cdot 0{,}97+0{,}005 \cdot 0{,}06} \approx 0{,}997.\]
+		\end{itemchoice}
+	}
+\end{vd}
+%%%=============VD_10=============%%%
+\begin{vd}%[2D5H2-3]
+	Trong một kì thi tốt nghiệp trung học phổ thông, một tỉnh X có $80 \%$ học sinh lựa chọn tổ hợp A00 (gồm các môn Toán, Vật lí, Hoá học). Biết rằng, nếu một học sinh chọn tổ hợp A00 thì xác suất để học sinh đó đỗ đại học là 0{,}6; còn nếu một học sinh không chọn tổ hợp A00 thì xác suất để học sinh đó đỗ đại học là $0{,}7$. Chọn ngẫu nhiên một học sinh của tỉnh X đã tốt nghiệp trung học phổ thông trong kì thi trên. Biết rằng học sinh này đã đỗ đại học. Tính xác suất để học sinh đó chọn tổ hợp A00. (làm tròn hai chữ số thập phân)
+	\par\shortans{$0{,}77$}
+	\loigiai{Gọi $A$ là biến cố: ``Học sinh đó chọn tổ hợp A00''; $B$ là biến cố: ``Học sinh đó đỗ đại học''.\\
+		Ta cần tính $\mathrm{P}(A \mid B)$. Theo công thức Bayes, ta cần biết: $\mathrm{P}(A), \mathrm{P}(\overline{A}), \mathrm{P}(B \mid A)$ và $\mathrm{P}(B \mid \overline{A})$.\\
+		Ta có:
+		\begin{itemize}
+			\item $\mathrm{P}(A)=0{,}8; \mathrm{P}(\overline{A})=1-\mathrm{P}(A)=1-0{,}8=0{,}2$.\\
+			\item $\mathrm{P}(B \mid A)$ là xác suất để một học sinh đỗ đại học với điều kiện học sinh đó chọn tổ hợp $A 00$.\\
+			Suy ra $\mathrm{P}(B \mid A)=0{,}6$.
+			\item $\mathrm{P}(B \mid \overline{A})$ là xác suất để một học sinh đỗ đại học với điều kiện học sinh đó không chọn tổ hợp $\mathrm{A} 00$. Suy ra $\mathrm{P}(B \mid \overline{A})=0{,}7$.
+		\end{itemize}
+		Thay vào công thức Bayes ta được:
+		\[\mathrm{P}(A \mid B)=\frac{\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)}{\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})}=\frac{0{,}8 \cdot 0{,}6}{0{,}8 \cdot 0{,}6+0{,}2 \cdot 0{,}7} \approx 0{,}77.\]}
+\end{vd}
+\newpage
+\begin{center}{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\textit{Thí sinh trình bày lời giải chi tiết.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+%%%=============BT_1=============%%%
+\begin{bt}%[2D5H2-3]
+	Bạn Nam tham gia một gian hàng trò chơi dân gian trong hội xuân của trường. Trò chơi có hai lượt chơi. Xác suất để Nam thắng ở lượt chơi thứ nhất là $0{,}6$. Nếu Nam thắng ở lượt chơi thứ nhất thì xác suất Nam thắng ở lượt chơi thứ hai là $0{,}8 $. Ngược lại, nếu Nam thua ở lượt chơi thứ nhất thì xác suất Nam thắng ở lượt chơi thứ hai là $0{,}3$.
+	\begin{listEX}
+		\item Vẽ sơ đồ hình cây mô tả các khả năng xảy ra và xác suất tương ứng khi Nam tham gia trò chơi này.
+		\item 	Biết Nam đã thắng ở lượt chơi thứ hai, tính xác suất Nam thắng ở lượt chơi thứ nhất.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}
+			\item Sơ đồ hình cây
+			\begin{center}
+				\begin{tikzpicture}[scale=.3,>=stealth,every node/.style={color=blue}]
+					%-------------
+					\tikzstyle{block} = [rectangle, draw, fill=blue!20, rounded corners, text centered, text width = 10em, minimum height = 2em]
+					%-------------
+					\node (c1) [block] {Trò chơi};
+					\node (c2) [block, above right = 3cm of c1]{Nam thắng lượt chơi thứ nhất};
+					\node (c3) [block, below right= 3cm of c1]{Nam thua lượt chơi thứ nhất };
+					\node (c4) [block,above right = 1.5cm of c2]{Nam thắng lượt chơi thứ hai};
+					\node (c5) [block,below right = 1.5cm of c2]{Nam thua lượt chơi thứ hai};
+					\node (c6) [block, above right =1.5cm of c3]{Nam thắng lượt chơi thứ hai};
+					\node (c7) [block, below right = 1.5cm of c3]{Nam thua lượt chơi thứ hai};
+					%--------------
+					\draw[->] (c1.east) -- (c2.west);
+					\draw[->] (c1.east) -- (c3.west);
+					\draw[->] (c2.east) -- (c4.west);
+					\draw[->] (c2.east) -- (c5.west);
+					\draw[->] (c3.east) -- (c6.west);
+					\draw[->] (c3.east) -- (c7.west);
+					\draw ($(c1.east)!.5!(c2.west)$) node [below right=-.1]{\color{red}$\mathrm{P}(A) =0{,}6$};
+					\draw ($(c1.east)!.5!(c3.west)$) node [above right=-.1]{\color{red}$\mathrm{P}(\overline{A}) =0{,}4$};
+					\draw ($(c2.east)!.5!(c4.west)$) node [below right=-.1]{\color{red}$\mathrm{P}(B|A) =0{,}8$};
+					\draw ($(c2.east)!.5!(c5.west)$) node [above right=-.1]{\color{red}$\mathrm{P}(\overline{B}|A) =0{,}2$};
+					\draw ($(c3.east)!.5!(c6.west)$) node [below right=-.1]{\color{red}$\mathrm{P}(B|\overline{A}) =0{,}3$};
+					\draw ($(c3.east)!.5!(c7.west)$) node [above right=-.1]{\color{red}$\mathrm{P}(\overline{B}|\overline{A}) =0{,}7$};
+				\end{tikzpicture}
+			\end{center}
+			\item
+			Công thức Bayes cho sự kiện $A$ và $B$ là $\mathrm{P}(A | B)=\dfrac{\mathrm{P}(B | A) \cdot \mathrm{P}(A)}{\mathrm{P}(B)}	$.\\
+			Trong đó
+			\begin{itemize}
+				\item $A$ là Nam thắng ở lượt chơi thứ nhất.
+				\item $B$ là Nam thắng ở lượt chơi thứ hai.
+				\item $\mathrm{P}(A)$: Xác suất Nam thắng ở lượt chơi thứ nhất $0{,}6$.
+				\item $\mathrm{P}(B | A)$: Xác suất Nam thắng ở lượt chơi thứ hai khi đã thắng ở lượt chơi thứ nhất $0{,}8$.
+				\item $\mathrm{P}(B | \overline{A})$: Xác suất Nam thắng ở lượt chơi thứ hai khi đã thua ở lượt chơi thứ nhất $0.3$.
+			\end{itemize}
+			Công thức Bayes:
+			\[
+			\begin{aligned}[t]
+				\mathrm{P}(A | B)&=\dfrac{\mathrm{P}(B | A) \cdot \mathrm{P}(A)}{\mathrm{P}(B | A) \cdot \mathrm{P}(A)+\mathrm{P}(B | \overline{A}) \cdot \mathrm{P}(\overline{A})} \\
+				& =\dfrac{0{,}8 \cdot 0{,}6}{0{,}8 \cdot 0{,}6+0{,}3 \cdot 0{,}4} \\
+				& = \dfrac{0{,}48}{0{,}48+0{,}12} \\
+				& = \dfrac{0{,}48}{0{,}6} \\
+				& = 0{,}8.
+			\end{aligned}
+			\]
+			Vậy, xác suất Nam thắng ở lượt chơi thứ nhất khi đã thắng ở lượt chơi thứ hai là khoảng $0{,}8$ hoặc $80 \%$.
+		\end{listEX}
+	}
+\end{bt}
+%%%=============BT_2=============%%%
+\begin{bt}%[2D5H2-3]
+	Trong một kì sát hạch lái xe có $65 \%$ thí sinh nam. Biết rằng $80 \%$ thí sinh nam và $70\% $ thí sinh nữ đỗ kì sát hạch này.
+	\begin{listEX}
+		\item Tính tỉ lệ thí sinh đỗ kì sát hạch này.
+		\item Chọn ngẫu nhiên một thí sinh đã đỗ kì sát hạch. Tính xác suất thí sinh đó là nữ.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}
+			\item Xét các biến cố sau
+			\begin{itemize}
+				\item[] $D$: \lq\lq Thí sinh đỗ kì sát hạch\rq\rq
+				\item[] $M$: \lq\lq Thí sinh là nam giới\rq\rq\,
+				\item[] $\overline{M}$: \lq\lq Thí sinh là nữ giới\rq\rq\,
+				\item[] $D|M$: \lq\lq Thí sinh nam đỗ kì sát hạch\rq\rq\,
+				\item[] $D|\overline{M}$: \lq\lq Thí sinh nữ đỗ kì sát hạch\rq\rq\,.
+			\end{itemize}
+			Theo đề bài ta có
+			\begin{center}
+				$\mathrm{P}(M) =0{,}65$;  $\mathrm{P}(D|M) =0{,}8$; $\mathrm{P}(\overline{M}) =0{,}35$; $\mathrm{P}(D|\overline{M}) =0{,}7$.
+			\end{center}
+			Theo công thức xác suất toàn phần, ta có
+			\begin{align*}
+				\mathrm{P}(D) &= \mathrm{P}(M) \cdot \mathrm{P}(D|M) + \mathrm{P}(\overline{M}) \cdot \mathrm{P}(D|\overline{M}).
+			\end{align*}
+			Thay vào giá trị đã cho
+			\begin{align*}
+				\mathrm{P}(D) &= 0{,}65 \cdot 0{,}8 + 0{,}35 \cdot 0{,}7 \\
+				&= 0{,}765.
+			\end{align*}
+			\item Xác suất một thí sinh đỗ là nữ\\
+			Để tính xác suất này, ta sử dụng công thức Bayes
+			\begin{align*}
+				\mathrm{P}(\overline{M}|D) &= \dfrac{\mathrm{P}(D|\overline{M}) \cdot \mathrm{P}(\overline{M})}{\mathrm{P}(D)}.
+			\end{align*}
+			Thay vào giá trị đã cho và kết quả tính được ở trên
+			\begin{align*}
+				\mathrm{P}(\overline{M}|D) &= \dfrac{0{,}7 \cdot 0{,}35}{0{,}765} \\
+				&\approx 0{,}321.
+			\end{align*}
+			Vậy, xác suất một thí sinh đỗ kì sát hạch là nữ là khoảng $0{,}321$, hay chấp nhận được là khoảng $32{,}1\%$.
+		\end{listEX}
+	}
+\end{bt}
+%%%=============BT_3=============%%%
+\begin{bt}%[2D5H2-3]
+	Năm $2001$, Cộng đồng châu Âu có làm một đợt kiểm tra rất rộng rãi các con bò để phát hiện những con bị bệnh bò điên. Không có xét nghiệm nào cho kết quả chính xác $100 \%$. Một loại xét nghiệm, mà ở đây ta gọi là xét nghiệm $A$ cho kết quả như sau: khi con bò bị bệnh bò điên thì xác suất để có phản ứng dương tính trong xét nghiệm A là $70 \%$ còn khi con bò không bị bệnh thì xác suất để có phản ứng dương tính trong xét nghiệm $A$ là $10 \%$. Biết rằng tỉ lệ bò bị mắc bệnh bò điên ở Hà Lan là $13$ con trên $1~000~000$ con \textit{(Nguồn: F. M. Dekking et al., Amodern introduction to probability and statistics Understanding why and how, Springer, $2005$)}. Hỏi khi một con bò ở Hà Lan có phản ứng dương tính với xét nghiệm $A$ thì xác suất để nó bị mắc bệnh bò điên là bao nhiêu?
+	\loigiai{
+		Xét hai biến cố\\
+		$N$: \lq\lq Con bò được chọn bị nhiễm bệnh\rq\rq.\\
+		$D$: \lq\lq Con bò được chọn có phản ứng dương tính\rq\rq.\\
+		Khi đó, ta có\\
+		\[\mathrm{P}(N)=\dfrac{13}{1 000 000}=0{,}000013; \qquad \mathrm{P}(\overline{N})=1-\mathrm{P}(N)=0{,}999987;\]
+		\[\mathrm{P}(D|N)=70\%=0{,}7; \qquad \mathrm{P}(D|\overline{N})=10\%=0{,}1.\]
+		Áp dụng công thức Bayes, ta có\\
+		$\mathrm{P}(N|D)=\dfrac{\mathrm{P}(D|N) \cdot \mathrm{P}(N)}{\mathrm{P}(N) \cdot \mathrm{P}(D|N)+\mathrm{P}(\overline{N})\mathrm{P}(D|\overline{N})}=\dfrac{0{,}7 \cdot 0{,}000013}{0{,}7 \cdot 0{,}000013+0{,}1 \cdot 0{,}999987}\approx 0{,}009\%$.
+	}
+\end{bt}
+%%%=============BT_4=============%%%
+\begin{bt}%[2D5H2-3]
+	\immini{Khi phát hiện một vật thể bay, xác suất một hệ thống radar phát
+		cảnh báo là $0{,}9$ nếu vật thể bay đó là mục tiêu thật và là $0{,}05$
+		nếu đó là mục tiêu giả. Có $99\%$ các vật thể bay là mục tiêu giả.
+		Biết rằng hệ thống radar đang phát cảnh báo khi phát hiện một
+		vật thể bay. Tính xác suất vật thể đó là mục tiêu thật.}{\includegraphics[scale=0.7]{image/tsa/1.5.3.4.02.png}}\loigiai{Gọi $ A $ là biến cố \lq\lq Hệ thống radar phát cảnh báo\rq\rq \, và $ B $ là biến cố \lq\lq Vật thể bay là mục tiêu thật\rq\rq.\\
+		Do xác suất một hệ thống radar cảnh báo nếu vật thể bay là mục tiêu thật là $ 0{,}9 $ nên $ \mathrm{P}(A|B)=0{,}9 $. \\
+		Do xác suất một hệ thống radar cảnh báo nếu vật thể bay là mục tiêu giả là $ 0{,}05 $ nên $ \mathrm{P}(A|\overline{B})=0{,}05 $. \\
+		Do có $ 99\% $ các vật thể bay là mục tiêu giả nên $ \mathrm{P}(\overline{B})=0{,}99 $ và $ \mathrm{P}(B)= 0{,}01$.\\
+		Áp dụng công thức xác suất toàn phần, ta có xác suất để hệ thống radar phát cảnh báo là
+		\[ \mathrm{P}(A)=\mathrm{P}(B)\mathrm{P}(A|B)+\mathrm{P}(\overline{B})\mathrm{P}(A|\overline{B})=0{,}01 \cdot 0{,}9+0{,}99 \cdot 0{,}05= 0{,}9595\]
+		Xác suất vật bay là mục tiêu thật khi hệ thống radar đang phát cảnh báo là $ \mathrm{P}(B|A) $. Ta có
+		\[ \mathrm{P}(B|A)=\dfrac{\mathrm{P}(B)\mathrm{P}(A|B)}{\mathrm{P}(A)}=\dfrac{0{,}01 \cdot 0{,}9}{0{,}9595}=\dfrac{18}{1919}. \]}
+\end{bt}
+%%%=============BT_5=============%%%
+\begin{bt}%[2D5H2-3]
+	Trong một kho rượu có 30\% là rượu loại I. Chọn ngẫu nhiên một chai rượu đưa cho ông Tùng, một người sành rượu, để nếm thử. Biết rằng, một chai rượu loại I có xác suất 0{,}9 để ông Tùng xác nhận là loại I; một chai rượu không phải loại I có xác suất 0{,}95 để ông Tùng xác nhận đây không phải là loại I. Sau khi nếm, ông Tùng xác nhận đây là rượu loại I. Tính xác suất để chai rượu đúng là rượu loại I.
+	\loigiai{Xét biến cố $A$: \lq\lq Chai rượu đó là chai rượu loại I\rq\rq. Xét biến cố $B$: \lq\lq Ông Tùng xác nhận chai rượu đó là rượu loại I\rq\rq.\\
+		Ta cần tính $\mathrm{P}(A\mid B)$.
+		Áp dụng công thức Bayes
+		\[\mathrm{P}(A\mid B) = \dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)}{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A) + \mathrm{P}(\overline{A})\cdot \mathrm{P}(B \mid \overline{A})}.\]
+		\begin{itemize}
+			\item Tính $P\mathrm{P}(A)$: Đây là chai rượu đó là chai rượu loại I. Vậy $\mathrm{P}(A)=0{,}3$.
+			\item Tính $\mathrm{P}(\overline{A})$: $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=0{,}7$.
+			\item Tính $\mathrm{P}(B \mid A)$: Đây là xác suất ông Tùng xác nhận đúng một chai rượu loại I là một chai rượu loại I. Vậy $\mathrm{P}(B \mid A)=0{,}9$.
+			\item Tính $\mathrm{P}(B \mid \overline{A})$: Đây là xác suất ông Tùng xác nhận sai một chai rượu không phải loại I là một chai rượu loại I. Vậy $\mathrm{P}(B \mid \overline{A})=1-0{,}95=0{,}05$.
+		\end{itemize}
+		Vậy ta có
+		\[\mathrm{P}(A\mid B) = \dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)}{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A) + \mathrm{P}(\overline{A})\cdot \mathrm{P}(B \mid \overline{A})}=\dfrac{0{,}3\cdot 0{,}9}{0{,}3\cdot 0{,}9+0{,}7\cdot 0{,}01}=\dfrac{270}{277}\approx 0{,}975.\]
+		Vậy xác suất để chai rượu mà ông Tùng xác nhận là rượu loại I đúng là rượu loại I là khoảng $0{,}975$.}
+\end{bt}
+%%%=============BT_6=============%%%
+\begin{bt}%[2D5H2-3]
+	Một loại linh kiện do hai nhà máy số I, số II cùng sản xuất. Tỉ lệ phế phẩm của các nhà máy I, II lần lượt là $4\%$; $3\%$. Trong một lô linh kiện để lẫn lộn $80$ sản phẩm của nhà máy số I và $120$ sản phẩm của nhà máy số II. Một khách hàng lấy ngẫu nhiên một linh liện từ lô hàng đó.
+	\begin{enumerate}
+		\item Tính xác suất để linh kiện được lấy ra là linh kiện tốt.
+		\item Giả sử linh kiện được lấy ra là linh kiện phế phẩm. Xác suất linh kiện đó do nhà máy nào sản xuất là cao nhất?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Xét các biến cố
+			\begin{itemize}
+				\item[] $A$: \lq\lq Linh kiện lấy ra là linh kiện tốt\rq\rq.
+				\item[] $B_1$: \lq\lq Linh kiện lấy ra là linh kiện từ nhà máy số I\rq\rq.
+				\item[] $B_2$: \lq\lq Linh kiện lấy ra là linh kiện từ nhà máy số II\rq\rq.
+			\end{itemize}
+			Theo đề bài, ta có
+			\begin{listEX}[2]
+				\item[] $\mathrm{P}(A|B_1) =1 - 0{,}04 = 0{,}96$.
+				\item[] $\mathrm{P}\left(A|B_2\right) = 1-0{,}03 = 0{,}97$.
+				\item[] $\mathrm{P}(B_1)=\dfrac{80}{200}=0{,}4$.
+				\item[] $\mathrm{P}\left(B_2\right) = \dfrac{120}{200}=0{,}6$.
+			\end{listEX}
+			Khi đó áp dụng công thức xác suất toàn phần, ta có
+			\[\mathrm{P}(A) = \mathrm{P}(A|B_1)\cdot \mathrm{P}(B_1) + \mathrm{P}\left(A|B_2\right)\cdot\mathrm{P}\left(B_2\right)=0{,}96\cdot 0{,}4 + 0{,}97\cdot 0{,}6=0{,}966.\]
+			\item Ta có $\mathrm{P}\left(\overline{A}\right)=1-\mathrm{P}(A) = 0{,}034$.\\
+			Áp dụng công thức Bayes, ta có
+			\begin{itemize}
+				\item $\mathrm{P}\left(B_1|\overline{A}\right)=\dfrac{\mathrm{P}\left(\overline{A}|B_1\right)\cdot \mathrm{P}(B_1)}{\mathrm{P}\left(\overline{A}\right)} = \dfrac{0{,}04\cdot 0{,}4}{0{,}034} = \dfrac{8}{17}\approx 0{,}048$.
+				\item $\mathrm{P}\left(B_2|\overline{A}\right)=\dfrac{\mathrm{P}\left(\overline{A}|B_2\right)\cdot \mathrm{P}(B_2)}{\mathrm{P}\left(\overline{A}\right)} = \dfrac{0{,}03\cdot 0{,}6}{0{,}034} = \dfrac{8}{167}\approx 0{,}054$.
+			\end{itemize}
+			Vậy với điều kiện linh kiện lấy ra là linh kiện phế phẩm thì xác suất linh kiện đó do nhà máy I sản xuất là cao nhất.
+		\end{enumerate}
+	}
+\end{bt}
+%%%=============BT_7=============%%%
+\begin{bt}%[2D5V2-3]
+	Một nghiên cứu đã chỉ ra rằng tỉ lệ người bị lao phổi trong nhóm $X$ những người mắc phải hội chứng suy giảm miễn dịch $ {H}$ là $15{,}2 \%$. Kết quả nghiên cứu về một số triệu chứng lâm sàng như có ho trong vòng bốn tuần, hoặc có bị sốt trong vòng bốn tuần, hoặc ra mồ hôi ban đêm từ ba tuần trở lên của nhóm $X$ cho thấy.
+	\begin{itemize}
+		\item Trong số những người mắc bệnh lao phổi, có $93{,}2 \%$ trường hợp có ít nhất một triệu chứng;
+		\item Trong số những người không mắc bệnh lao phổi, có $35{,}8 \%$ trường hợp không có triệu chứng nào.
+	\end{itemize}
+	Nếu bác sĩ gặp một bệnh nhân thuộc nhóm $X$ và bệnh nhân đó có ít nhất một triệu chứng trên thì xác suất bệnh nhân này mắc bệnh lao phổi là bao nhiêu?
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Người bị lao phổi\lq\lq.\\
+		$\overline{A}$ là biến cố \lq\lq Người không mắc lao phổi\lq\lq.\\
+		$B$ là biến cố \lq\lq Những người có ít nhất một triệu chứng\rq\rq.\\
+		$\overline{B}$ là biến cố \lq\lq Những người không có triệu chứng\rq\rq.\\
+		Ta có $\mathrm{P}(A)=0{,}152$. \\
+		Khi đó, xác suất những người không mắc lao phổi là \[\mathrm{P}\left(\overline{A}\right)=1-0{,}152=0{,}848.\]
+		Ta có xác suất những người có ít một triệu chứng trong những người mắc lao phổi là \[\mathrm{P}\left(B|A\right)=0{,}932.\]
+		Khi đó, xác suất những người không có triệu chứng trong những người mắc lao phổi là  \[\mathrm{P}\left(\overline{B}|A\right)=1-0{,}932=0{,}068.\]
+		Mặt khác, ta có xác suất những người không có triệu chứng  \[\mathrm{P}\left(\overline{B}|\overline{A}\right)=0{,}358.\]
+		Khi đó, xác suất những người có ít nhất một triệu chứng trong những người không mắc bệnh lao phổi là \[\mathrm{P}\left(B|\overline{A}\right)=1-0{,}358=0{,}642.\]
+		Ta có $\mathrm{P}(B)=\mathrm{P}\left(B|A\right)\cdot \mathrm{P}(A)+\mathrm{P}\left(B|\overline{A}\right)\cdot \mathrm{P}\left(\overline{A}\right)=0{,}932\cdot 0{,}152+0{,}642\cdot 0{,}848=0{,}68608$.\\
+		Theo công thức Bayes, ta có $\mathrm{P}(A|B)=\dfrac{\mathrm{P}(A)\cdot\mathrm{P}\left(B|A\right)}{\mathrm{P}(B)}=\dfrac{0{,}152\cdot 0{,}932}{0{,}68608}\approx 0{,}2065$.
+	}
+\end{bt}
+%%%=============BT_8=============%%%
+\begin{bt}%[2D5V2-3]
+	Có hai hộp đựng các viên bi cùng kích thước và khối lượng. Hộp thứ nhất chứa $5$ viên bi đỏ và $5$ viên bi xanh, hộp thứ hai chứa $6$ viên bi đỏ và $4$ viên bi xanh. Lấy ngẫu nhiên một viên bi từ hộp thứ nhất chuyển sang hộp thứ hai, sau đó lấy ra ngẫu nhiên một viên bi từ hộp thứ hai (giả sử viên bi được lấy ra từ hộp thứ hai là bi đỏ). Tính xác suất viên bi đỏ đó là của hộp thứ nhất.
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Viên bi được lấy ra từ hộp thứ hai là bi đỏ\rq\rq.\\
+		$B$ là biến cố \lq\lq Viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là viên bi đỏ\rq\rq.\\
+		$\overline{B}$ là biến cố \lq\lq Viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi xanh\rq\rq.\\
+		Ta có $\mathrm{P}(B)=\dfrac{5}{10}=\dfrac{1}{2}$; $\mathrm{P}(\overline{B})=\dfrac{5}{10}=\dfrac{1}{2}$.\\
+		Nếu viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi đỏ thì sau khi chuyển, hộp thứ hai có $7$ bi đỏ và $4$ bi xanh. Do đó $\mathrm{P}(A\mid B) =\dfrac{7}{11}$.\\
+		Nếu viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi xanh thì sau khi chuyển, hộp thứ hai có $6$ bi đỏ và $5$ bi xanh. Do đó $\mathrm{P}(A\mid B)=\dfrac{6}{11}$.\\
+		Áp dụng công thức xác suất toàn phần ta có
+		\[\mathrm{P})(A) = \mathrm{P}(B) \cdot \mathrm{P}(A\mid B) + \mathrm{P}(\overline{B}) \cdot \mathrm{P}(A\mid \overline{B}) = \dfrac{1}{2} \cdot \dfrac{7}{11} + \dfrac{1}{2}\cdot \dfrac{6}{11} = \dfrac{13}{22}.\]
+		Xác suất viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là viên bi đỏ khi biết viên bi lấy ra từ hộp thứ hai là bi đỏ là
+		\[\mathrm{P}(B\mid A) =\dfrac{\mathrm{P}(B) \cdot \mathrm{P}(A\mid B)}{\mathrm{P}(A)} = \dfrac{\dfrac{1}{2} \cdot \dfrac{6}{11}}{\dfrac{13}{22}} = \dfrac{6}{13}.\]
+	}
+\end{bt}
+%%%=============BT_9=============%%%
+\begin{bt}%[2D5V2-3]
+	Có hai chiếc hộp, hộp I có $5$ viên bi màu trắng và $5$ viên bi màu đen; hộp II có $6$ viên bi màu trắng và $4$ viên bi màu đen. Các viên bi có cùng kích thước và khối lượng. Lấy ngẫu nhiên đồng thời hai viên bi từ hộp I bỏ sang hộp II. Sau đó lấy ngẫu nhiên một viên bi từ hộp II.
+	\begin{enumerate}
+		\item Tính xác suất để viên bi được lấy ra là viên bi màu trắng.
+		\item Giả sử viên bi được lấy ra là viên bi màu trắng. Tính xác suất viên bi màu trắng đó thuộc hộp I.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Xét các biến cố
+			\begin{itemize}
+				\item[] $A$: \lq\lq Viên bi lấy ra là viên màu trắng\rq\rq.
+				\item[] $B_1$: \lq\lq 2 viên bi lấy ra từ hộp I có màu trắng\rq\rq.
+				\item[] $B_2$: \lq\lq 2 viên bi lấy ra từ hộp I có màu đen\rq\rq.
+				\item[] $B_3$: \lq\lq 2 viên bi lấy ra từ hộp I có cả hai màu đen trắng\rq\rq.
+			\end{itemize}
+			Ta có
+			\[\mathrm{P}(B_1) = \dfrac{\mathrm{C}^2_{5}}{\mathrm{C}^2_{10}}=\dfrac{2}{9};\quad
+			\mathrm{P}(B_2) = \dfrac{\mathrm{C}^2_5}{\mathrm{C}^2_{10}}=\dfrac{2}{9};\quad
+			\mathrm{P}(B_3) = \dfrac{\mathrm{C}^1_5\cdot\mathrm{C}^1_5}{\mathrm{C}^2_{10}}=\dfrac{5}{9}.
+			\]
+			Áp dụng công thức xác suất toàn phần, ta có
+			\allowdisplaybreaks
+			\begin{eqnarray*}
+				\mathrm{P}(A)
+				&=& \mathrm{P}(A|B_1)\cdot \mathrm{P}(B_1) + \mathrm{P}(A|B_2)\cdot\mathrm{P}(B_2) + \mathrm{P}(A|B_3)\cdot\mathrm{P}(B_3)\\
+				&=& \dfrac{\mathrm{C}^2_8}{\mathrm{C}^2_{12}}\cdot \dfrac{2}{9} + \dfrac{\mathrm{C}^2_{6}}{\mathrm{C}^2_{12}}\cdot \dfrac{2}{9} + \dfrac{\mathrm{C}^2_7}{\mathrm{C}^2_{12}}\cdot \dfrac{5}{9}\\
+				&=& \dfrac{14}{33}\cdot \dfrac{2}{9} + \dfrac{5}{22}\cdot \dfrac{2}{9} + \dfrac{7}{22}\cdot \dfrac{5}{9}\\
+				&=& \dfrac{191}{594}.
+			\end{eqnarray*}
+			\item Từ yêu cầu, ta cần tìm $\mathrm{P}(B_1|A) + \mathrm{P}(B_3|A)$.\\
+			Áp dụng công thức Bayes, ta có
+			\allowdisplaybreaks
+			\begin{eqnarray*}
+				\mathrm{P}(B_1|A) + \mathrm{P}(B_3|A)
+				&=& \dfrac{\mathrm{P}(A|B_1)\cdot \mathrm{P}(B_1)}{\mathrm{P}(A)} + \dfrac{\mathrm{P}(A|B_3)\cdot \mathrm{P}(B_3)}{\mathrm{P}(A)}\\
+				&=& \dfrac{\dfrac{14}{33}\cdot \dfrac{2}{9}}{\dfrac{191}{594}} + \dfrac{\dfrac{7}{22}\cdot \dfrac{5}{9}}{\dfrac{191}{594}}\\
+				&=& \dfrac{161}{191}.
+			\end{eqnarray*}
+		\end{enumerate}
+	}
+\end{bt}
+\newpage
+\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/15342-TN]
+\setcounter{ex}{0}
+
+%%%=============EX_1=============%%%
+\begin{ex}%[2D5N2-3]
+	Theo công thức Bayes ta có
+	\choice
+	{$\mathrm{P}\left( {A|B} \right) = \dfrac{{\mathrm{P}\left( B \right)\mathrm{P}\left( {B|A} \right)}}{{\mathrm{P}\left( A \right)}}$}
+	{$\mathrm{P}\left( {B|A} \right) = \dfrac{{\mathrm{P}\left( A \right)\mathrm{P}\left( {B|A} \right)}}{{\mathrm{P}\left( B \right)}}$}
+	{\True $\mathrm{P}\left( {A|B} \right) = \dfrac{{\mathrm{P}\left( A \right)\mathrm{P}\left( {B|A} \right)}}{{\mathrm{P}\left( B \right)}}$}
+	{$\mathrm{P}\left( {A|B} \right) = \dfrac{{\mathrm{P}\left( B \right)\mathrm{P}\left( {A|B} \right)}}{{\mathrm{P}\left( A \right)}}$}
+	\loigiai{
+		Theo công thức Bayes ta có $\mathrm{P}\left( {A|B} \right) = \dfrac{{\mathrm{P}\left( A \right)\mathrm{P}\left( {B|A} \right)}}{{\mathrm{P}\left( B \right)}}$.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}%[2D5N2-3]
+	Theo công thức Bayes ta có
+	\choice
+	{$\mathrm{P}(A \mid \overline{B})=\dfrac{\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)}{\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})}$}
+	{$\mathrm{P}(A \mid \overline{B})=\dfrac{\mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)}{\mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})}$}
+	{$\mathrm{P}(A \mid \overline{B})=\dfrac{\mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)}{\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})}$}
+	{\True $\mathrm{P}(A \mid \overline{B})=\dfrac{\mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)}{\mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(\overline{B} \mid \overline{A})}$}
+	\loigiai{
+		Theo công thức Bayes ta có $\mathrm{P}(A \mid \overline{B})=\dfrac{\mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)}{\mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(\overline{B} \mid \overline{A})}$.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}%[2D5H2-3]
+	Cho $\mathrm{P}(A)=\dfrac{4}{5}$; $\mathrm{P}\left( B\mid A\right)=\dfrac{2}{3}$; $\mathrm{P}\left(B\mid \overline{A}\right)=\dfrac{1}{4}$. Giá trị của $\mathrm{P}(A\mid B)$ là
+	\choice
+	{$\dfrac{33}{35} $}
+	{\True $ \dfrac{32}{35}$}
+	{$ \dfrac{9}{35}$}
+	{$ \dfrac{26}{35}$}
+	\loigiai{Áp dụng công thức Bayes ta có
+		\[\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)}{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)+\mathrm{P}\left( \overline{A}\right) \cdot \mathrm{P}\left( B\mid \overline{A}\right) }=\dfrac{\dfrac{4}{5}\cdot \dfrac{2}{3}}{\dfrac{4}{5}\cdot \dfrac{2}{3}+\dfrac{1}{5}\cdot \dfrac{1}{4}}=\dfrac{32}{35}.\]
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}%[2D5H2-3]
+	\immini[thm]{Cho sơ đồ hình cây như hình bên. Biết $\mathrm{P}(A)=0{,}48$. Tính $\mathrm{P}(A \mid B)$ là
+		\choice
+		{$\dfrac{26}{49}$}
+		{\True $\dfrac{36}{49}$}
+		{$\dfrac{15}{39}$}
+		{$\dfrac{36}{59}$}}
+	{
+		\begin{tikzpicture}[scale=.2,>=stealth]
+			\tikzstyle{block} = [rectangle, draw, fill=blue!10\text{,} rounded corners, text centered, text width = 10em, minimum height = 2em]
+			\node (c1) {};
+			\node (c2)[above right = 1.5cm of c1] {$A$};
+			%			\node at (0.5,5){\fbox{$0\text{,}7$}};
+			%			\node at (0.5,-5){\fbox{$0\text{,}3$}};
+			\node (c3) [below right= 1.5cm of c1]{$\overline{A}$};
+			\node at (12,11.5){\fbox{$0\text{,}6$}};
+			\node (c4) at (21.5, 12){$B$};
+			\node (c5) at (21.5, 2){$\overline{B}$};
+			\node at (12,3){\fbox{$0\text{,}4$}};
+			\node (c6) at (21.5, -4){$B$};
+			\node at (12,-4){\fbox{$0\text{,}2$}};
+			\node (c7) at (21.5, -14){$\overline{B}$};
+			\node at (12,-13){\fbox{$0\text{,}8$}};
+			\draw[->] (c1.east) -- (c2.west);
+			\draw[->] (c1.east) -- (c3.west);
+			\draw[->] (c2.east) -- (c4.west);
+			\draw[->] (c2.east) -- (c5.west);
+			\draw[->] (c3.east) -- (c6.west);
+			\draw[->] (c3.east) -- (c7.west);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Theo công thức Bayes ta có
+		\begin{eqnarray*}
+			\mathrm{P}\left( {A|B} \right) &=& \dfrac{{\mathrm{P}\left( A \right)\mathrm{P}\left( {B|A} \right)}}{{\mathrm{P}\left( B \right)}} \\
+			&=& \dfrac{{\mathrm{P}\left( A \right) \mathrm{P}\left( {B|A} \right)}}{\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})} \\
+			&=& \dfrac{0{,}48 \cdot 0{,}6}{0{,}48 \cdot 0{,}6+0{,}52 \cdot 0{,}2} = \dfrac{36}{49}.
+		\end{eqnarray*}
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}%[2D5H2-3]
+	\immini[thm]{Cho sơ đồ hình cây như hình bên. Biết $\mathrm{P}(A)=0{,}72$. Tính $\mathrm{P}(A \mid \overline{B})$ là
+		\choice
+		{\True $\dfrac{9}{16}$}
+		{$\dfrac{16}{25}$}
+		{$\dfrac{9}{25}$}
+		{$\dfrac{3}{16}$}}
+	{
+		\begin{tikzpicture}[scale=.2,>=stealth]
+			\tikzstyle{block} = [rectangle, draw, fill=blue!10\text{,} rounded corners, text centered, text width = 10em, minimum height = 2em]
+			\node (c1) {};
+			\node (c2)[above right = 1.5cm of c1] {$A$};
+			%			\node at (0.5,5){\fbox{$0\text{,}7$}};
+			%			\node at (0.5,-5){\fbox{$0\text{,}3$}};
+			\node (c3) [below right= 1.5cm of c1]{$\overline{A}$};
+			\node at (12,11.5){\fbox{$0\text{,}6$}};
+			\node (c4) at (21.5, 12){$B$};
+			\node (c5) at (21.5, 2){$\overline{B}$};
+			\node at (12,3){\fbox{$0\text{,}4$}};
+			\node (c6) at (21.5, -4){$B$};
+			\node at (12,-4){\fbox{$0\text{,}2$}};
+			\node (c7) at (21.5, -14){$\overline{B}$};
+			\node at (12,-13){\fbox{$0\text{,}8$}};
+			\draw[->] (c1.east) -- (c2.west);
+			\draw[->] (c1.east) -- (c3.west);
+			\draw[->] (c2.east) -- (c4.west);
+			\draw[->] (c2.east) -- (c5.west);
+			\draw[->] (c3.east) -- (c6.west);
+			\draw[->] (c3.east) -- (c7.west);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Theo công thức Bayes ta có
+		\begin{eqnarray*}
+			\mathrm{P}\left( {A|\overline{B}} \right) &=& \dfrac{{\mathrm{P}\left( A \right) \mathrm{P}\left( {\overline{B}|A} \right)}}{{\mathrm{P}\left( \overline{B} \right)}} \\
+			&=& \dfrac{{\mathrm{P}\left( A \right) \mathrm{P}\left( {\overline{B}|A} \right)}}{\mathrm{P}(A) \cdot \mathrm{P}(\overline{B}\mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(\overline{B} \mid \overline{A})} \\
+			&=& \dfrac{0{,}72 \cdot 0{,}4}{0{,}72 \cdot 0{,}4+0{,}28 \cdot 0{,}8} = \dfrac{9}{16}.
+		\end{eqnarray*}
+	}
+\end{ex}
+%Bt 6.18
+
+%%%=============EX_6=============%%%
+\begin{ex}%[2D5H2-3]
+	Cho $A$, $B$ là các biến cố thỏa mãn $\mathrm{P}(\overline{A}\,. \overline{B})=0{,}35$, $\mathrm{P}(A)=0{,}25$, $\mathrm{P}(B)=0{,}6$. Giá trị của $\mathrm{P}(A|B)$ bằng
+	\choice
+	{$\dfrac{1}{5}$}
+	{\True$\dfrac{1}{3}$}
+	{$\dfrac{7}{15}$}
+	{$\dfrac{2}{3}$}
+	\loigiai{
+		Ta có $\mathrm{P}\left( {\overline {A} \,.\overline{B} } \right) = \mathrm{P}\left( {\overline A } \right)\mathrm{P}\left( {\overline B |\overline A } \right) \Rightarrow \mathrm{P}\left( {\overline B |\overline A } \right) = \dfrac{{\mathrm{P}\left( {\overline {A}\,.\overline{B} } \right)}}{{\mathrm{P}\left( {\overline A } \right)}} = \dfrac{{0{,}35}}{{0{,}75}} = \dfrac{7}{{15}}.$ \\
+		Suy ra $\mathrm{P}\left( {B|\overline A } \right) = 1 - \dfrac{7}{{15}} = \dfrac{8}{{15}}$.\\
+		Theo công thức xác suất toàn phần, ta có
+		\[
+		\begin{array}{l}
+			\mathrm{P}\left( B \right) = \mathrm{P}\left( {B|A} \right) \mathrm{P}\left( A \right) + \mathrm{P}\left( {B|\overline A } \right) \mathrm{P}\left( {\overline A } \right)\\
+			\Rightarrow \mathrm{P}\left( {B|A} \right) = \dfrac{{\mathrm{P}\left( B \right) - \mathrm{P}\left( {B|\overline A } \right) \mathrm{P}\left( {\overline A } \right)}}{{\mathrm{P}\left( A \right)}} = \dfrac{{0{,}6 - \dfrac{8}{{15}} \cdot 0{,}75}}{{0{,}25}} = 0{,}8.
+		\end{array}
+		\]
+		Theo công thức Bayes, ta được
+		\[\mathrm{P}\left( {A|B} \right) = \dfrac{{\mathrm{P}\left( A \right) \mathrm{P}\left( {B|A} \right)}}{{\mathrm{P}\left( B \right)}} = \dfrac{{0{,}25 \cdot 0{,}8}}{{0{,}6}} = \dfrac{1}{3}.\]}
+\end{ex}
+%Bt 6.19
+
+%%%=============EX_7=============%%%
+\begin{ex}%[2D5V2-3]
+	Một bệnh viện đang xét nghiệm cho một số bệnh nhân để xác định liệu họ có nhiễm virus $X$ hay không. Xác suất để một bệnh nhân bị nhiễm virus $X$ là $0{,}05$. Khi xét nghiệm, nếu một bệnh nhân bị nhiễm thì xác suất để kết quả xét nghiệm dương tính là $0{,}95$. Nếu một bệnh nhân không bị nhiễm thì xác suất để kết quả xét nghiệm âm tính là $0{,}98$. Một bệnh nhân được chọn ngẫu nhiên và có kết quả xét nghiệm dương tính. Xác suất để bệnh nhân đó thực sự bị nhiễm virus $X$ là
+	\choice
+	{$\dfrac{133}{2000}$}
+	{$\dfrac{19}{400}$}
+	{\True $\dfrac{5}{7}$}
+	{$\dfrac{2}{7}$}
+	\loigiai{Một bệnh nhân đến một bệnh viên để xét nghiệm.\\
+		Gọi $A$ là biến cố \lq \lq Bệnh nhân bị nhiễm virus $X$\rq \rq \, và $B$, $\overline{B}$ lần lượt là biến cố \lq \lq Kết quả xét nghiệm dương tính\rq \rq \; và \lq \lq Kết quả xét nghiệm âm tính\rq \rq.\\
+		Ta xét sơ đồ hình cây như sau
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,scale=0.8]
+			%Khung 1
+			\draw (-5.5,-1) rectangle (2.2,0);
+			\draw (-1.6,-0.5) node{Bệnh nhân được xét nghiệm} ;
+			%Mui ten 1,2
+			\draw [->] (2.2,-0.5)--(3.8,1.6) node[pos=0.5,sloped,above]{$0{,}05$};
+			\draw [->] (2.2,-0.5)--(3.8,-2.6) node[pos=0.5,sloped,below]{$0{,}95$};
+			%Khung 2.1
+			\draw (3.8,1.1) rectangle (5.1,2.1);
+			\draw (8.9/2,1.6) node{$A$} ;
+			%Khung 2.2
+			\draw (3.8,-2.1) rectangle (5.1,-3.1);
+			\draw (8.9/2,-2.6) node{$\overline{A}$} ;
+			%Mui ten 3,4
+			\draw [->] (5.1,1.6)--(6.5,2.6) node[pos=0.5,sloped,above]{$0{,}95$};
+			\draw [->] (5.1,1.6)--(6.5,0.6) node[pos=0.5,sloped,below]{$0{,}05$};
+			%Mui ten 5,6
+			\draw [->] (5.1,-2.6)--(6.5,-1.6) node[pos=0.5,sloped,above]{$0{,}02$};
+			\draw [->] (5.1,-2.6)--(6.5,-3.6) node[pos=0.5,sloped,below]{$0{,}98$};
+			%Khung 3.1
+			\draw (6.5,2.2) rectangle (7.7,3.2);
+			\draw (7.1,5.4/2) node{$B$} ;
+			%Khung 3.2
+			\draw (6.5,1.2) rectangle (7.7,0.2);
+			\draw (7.1,1.4/2) node{$\overline{B}$} ;
+			%Khung 3.3
+			\draw (6.5,-1.1) rectangle (7.7,-2.1);
+			\draw (7.1,-3.2/2) node{$B$} ;
+			%Khung 3.3
+			\draw (6.5,-2.9) rectangle (7.7,-3.9);
+			\draw (7.1,-3.4) node{$\overline{B}$} ;
+			%Kết quả
+			\draw (9.5,3.7) node{\textbf{Kết quả}};
+			\draw (9.5,2.7) node{$AB$};
+			\draw (9.5,0.7) node{$A\overline{B}$};
+			\draw (9.5,-1.6) node{$\overline{A}B$};
+			\draw (9.5,-3.4) node{$\overline{A}\,.\overline{B}$};
+			%Xác suất
+			\draw (12.5,3.7) node{\textbf{Xác suất}};
+			\draw (12.5,2.7) node{$0{,}0475$};
+			\draw (12.5,0.7) node{$0{,}0025$};
+			\draw (12.5,-1.6) node{$0{,}019$};
+			\draw (12.5,-3.4) node{$0{,}931$};
+		\end{tikzpicture}
+		\end{center}
+		Theo công thức Bayes, ta có \[\mathrm{P}(A|B)=\dfrac{\mathrm{P}(A) \mathrm{P}(B|A)}{\mathrm{P}(A) \mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})}=\dfrac{0{,}0475}{0{,}0475+0{,}019}=\dfrac{5}{7}.\]
+		Vậy với một bệnh nhân có kết quả xét nghiệm dương tính, xác suất để bệnh nhân đó thực sự bị nhiễm virus $X$ là $\dfrac{5}{7}$.}
+\end{ex}
+%Bt 6.20
+
+%%%=============EX_8=============%%%
+\begin{ex}%[2D5V2-3]
+	Ở một địa phương $X$, xác suất để một người lớn trên $40$ tuổi mắc bệnh ung thư là $0{,}05$. Xác suất bác sĩ chẩn đoán đúng một người mắc bệnh ung thư là $0{,}78$ và chẩn đoán sai (không bị ung thư nhưng được chẩn đoán mắc bệnh) là $0{,}06$. Xác suất để một người thật sự mắc bệnh ung thư khi nhận được kết quả chẩn đoán bị ung thư bằng
+	\choice
+	{\True$0{,}40625$}
+	{$0{,}096$}
+	{$0{,}904$}
+	{$0{,}59375$}
+	\loigiai{Một bệnh nhân trên $40$ tuổi ở địa phương X đến bác sĩ để khám bệnh ung thư.\\
+		Gọi $A$ là biến cố \lq \lq Người đó mắc bệnh ung thư\rq \rq \, và $B$, $\overline{B}$ lần lượt là biến cố \lq \lq Bác sĩ chẩn đoán người đó bị ung thư\rq \rq \;và \lq \lq Bác sĩ chẩn đoán người đó không bị ung thư\rq \rq.\\
+		Ta xét sơ đồ hình cây như sau
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,scale=0.8]
+			%Khung 1
+			\draw (-5.5,-1) rectangle (2.2,0);
+			\draw (-1.5,-0.5) node{Bệnh nhân được chẩn đoán} ;
+			%Mui ten 1,2
+			\draw [->] (2.2,-0.5)--(3.8,1.6) node[pos=0.5,sloped,above]{$0{,}05$};
+			\draw [->] (2.2,-0.5)--(3.8,-2.6) node[pos=0.5,sloped,below]{$0{,}95$};
+			%Khung 2.1
+			\draw (3.8,1.1) rectangle (5.1,2.1);
+			\draw (8.9/2,1.6) node{$A$} ;
+			%Khung 2.2
+			\draw (3.8,-2.1) rectangle (5.1,-3.1);
+			\draw (8.9/2,-2.6) node{$\overline{A}$} ;
+			%Mui ten 3,4
+			\draw [->] (5.1,1.6)--(6.5,2.6) node[pos=0.5,sloped,above]{$0{,}78$};
+			\draw [->] (5.1,1.6)--(6.5,0.6) node[pos=0.5,sloped,below]{$0{,}22$};
+			%Mui ten 5,6
+			\draw [->] (5.1,-2.6)--(6.5,-1.6) node[pos=0.5,sloped,above]{$0{,}06$};
+			\draw [->] (5.1,-2.6)--(6.5,-3.6) node[pos=0.5,sloped,below]{$0{,}94$};
+			%Khung 3.1
+			\draw (6.5,2.2) rectangle (7.7,3.2);
+			\draw (7.1,5.4/2) node{$B$} ;
+			%Khung 3.2
+			\draw (6.5,1.2) rectangle (7.7,0.2);
+			\draw (7.1,1.4/2) node{$\overline{B}$} ;
+			%Khung 3.3
+			\draw (6.5,-1.1) rectangle (7.7,-2.1);
+			\draw (7.1,-3.2/2) node{$B$} ;
+			%Khung 3.3
+			\draw (6.5,-2.9) rectangle (7.7,-3.9);
+			\draw (7.1,-3.4) node{$\overline{B}$} ;
+			%Kết quả
+			\draw (9.5,3.7) node{\textbf{Kết quả}};
+			\draw (9.5,2.7) node{$AB$};
+			\draw (9.5,0.7) node{$A\overline{B}$};
+			\draw (9.5,-1.6) node{$\overline{A}B$};
+			\draw (9.5,-3.4) node{$\overline{A}\,.\overline{B}$};
+			%Xác suất
+			\draw (12.5,3.7) node{\textbf{Xác suất}};
+			\draw (12.5,2.7) node{$0{,}039$};
+			\draw (12.5,0.7) node{$0{,}011$};
+			\draw (12.5,-1.6) node{$0{,}057$};
+			\draw (12.5,-3.4) node{$0{,}893$};
+		\end{tikzpicture}
+		\end{center}
+		Theo công thức Bayes, ta có \[\mathrm{P}(A|B)=\dfrac{\mathrm{P}(A) \mathrm{P}(B|A)}{\mathrm{P}(A) \mathrm{P}(B|A)+\mathrm{P}(\overline{A}) \mathrm{P}(B|\overline{A})}=\dfrac{0{,}039}{0{,}039+0{,}057}=0{,}40625.\]
+		Vậy xác suất để một người thật sự mắc bệnh ung thư khi nhận được kết quả chẩn đoán bị ung thư bằng $0{,}40625$.}
+\end{ex}
+\Closesolutionfile{ans}
+
+\newpage
+\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+	\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ansbook}[Ansbook/15342-TF]
+\setcounter{ex}{0}
+
+%%%=============EX_9=============%%%
+\begin{ex}%[2D5N2-3]
+	Giả sử $A$ và $B$ là hai biến cố ngẫu nhiên với $0<\mathrm{P}(A)<1$ và $0<\mathrm{P}(B)<1$. Các công thức sau đây đúng hay sai?
+	\choiceTF
+	{\True $\mathrm{P}(A|B)=\dfrac{\mathrm{P}(A) \mathrm{P}(B|A)}{\mathrm{P}(A) \mathrm{P}(B|A)+\mathrm{P}(\overline{A}) \mathrm{P}(B|\overline{A})}$}
+	{$\mathrm{P}(B|A)=\dfrac{\mathrm{P}(B)\mathrm{P}(A|B)}{\mathrm{P}(\overline{A})}$}
+	{\True $\mathrm{P}(B|\overline{A})=\dfrac{\mathrm{P}(B)\mathrm{P}(\overline{A}|B)}{\mathrm{P}(\overline{A})}$}
+	{\True $\mathrm{P}(\overline{A}|B)=\dfrac{\mathrm{P}(\overline{A}) \mathrm{P}(B|\overline{A})}{\mathrm{P}(A) \mathrm{P}(B|A)+\mathrm{P}(\overline{A}) \mathrm{P}(B|\overline{A})}$}
+	\loigiai{
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}%[2D5H2-3]
+	\immini{Trong Y học, để chẩn đoán bệnh X nào đó, người ta thường dùng một xét nghiệm. Xét nghiệm dương tính, tức là xét nghiệm đó kết luận một người mắc bệnh X. Xét nghiệm âm tính, tức là xét nghiệm đó kết luận một người không mắc bệnh X. Vì không có một xét nghiệm nào tuyệt đối đúng nên trên thực tế có thể xảy ra hai sai lầm sau:
+	}{\includegraphics[width=4cm]{image/tsa/1.5.3.4.03.png}}
+	\begin{itemize}
+		\item Xét nghiệm dương tính nhưng thực tế người xét nghiệm không mắc bệnh. Ta gọi đây là dương tính giả.
+		\item Xét nghiệm âm tính nhưng thực tế người xét nghiệm lại mắc bệnh. Ta gọi đây là âm tính giả. Ông M đi xét nghiệm bệnh hiểm nghèo X. Biết rằng, nếu một người mắc bệnh X thì với xác suất $0{,}95$ xét nghiệm cho dương tính; nếu một người không bị bệnh X thì với xác suất $0{,}01$ xét nghiệm cho dương tính.\\
+		Xét nghiệm của ông M cho kết quả dương tính. Ông M hoảng hốt khi nghĩ rằng mình có xác suất $0{,}95$ mắc bệnh hiểm nghèo X.
+	\end{itemize}
+	Gọi $A$ là biến cố: \lq\lq Ông M mắc bệnh hiểm nghèo X\rq\rq; $B$ là biến cố: \lq\lq Xét nghiệm cho kết quả dương tính\rq\rq.\\
+	Thống kê cho thấy tỉ lệ dân số mắc bệnh hiểm nghèo X là $0{,}2 \%$.
+	\choiceTF
+	{Trước khi tiến hành xét nghiệm, xác suất mắc bệnh hiểm nghèo X của ông M là $0{,2}$}
+	{\True Xác suất xét nghiệm cho kết quả dương tính khi ông M mắc bệnh hiểm nghèo X là $0{,}95$}
+	{Xác suất xét nghiệm cho kết quả dương tính khi ông M không mắc bệnh hiểm nghèo X là $0{,}05$}
+	{\True Sau khi xét nghiệm cho kết quả dương tính, xác suất mắc bệnh hiểm nghèo X của ông M là $\dfrac{95}{594}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai.\\
+			Tỉ lệ dân số mắc bệnh hiểm nghèo X là $0{,}2 \%$. Vậy trước khi tiến hành xét nghiệm, xác suất mắc bệnh hiểm nghèo X của ông M là $0,002$.
+			\itemch Đúng.\\
+			Xác suất xét nghiệm cho kết quả dương tính khi ông M mắc bệnh hiểm nghèo X là $\mathrm{P}(B\mid A) =0{,}95$.
+			\itemch Sai.\\
+			Xác suất xét nghiệm cho kết quả dương tính khi ông M không mắc bệnh hiểm nghèo X là $\mathrm{P}(B\mid \overline{A})= 0{,}01$.
+			\itemch Đúng.\\
+			Sau khi xét nghiệm cho kết quả dương tính, xác suất mắc bệnh hiểm nghèo X của ông M là
+			\begin{eqnarray*}
+				\mathrm{P}(A \mid B) & = & \dfrac{\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)}{\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})} \\
+				& = & \dfrac{0{,}002 \cdot 0{,}95}{0{,}002 \cdot 0{,}95+(1-0{,}002) \cdot 0{,}01} \\
+				& = & \dfrac{95}{594}.
+			\end{eqnarray*}
+		\end{itemchoice}
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}%[2D5H2-3]
+	Trong một trường học, tỉ lệ học sinh nữ là $52\%$. Tỉ lệ học sinh nữ và tỉ lệ học sinh nam
+	tham gia câu lạc bộ nghệ thuật lần lượt là $18\%$ và $15\%$. Gặp ngẫu nhiên 1 học sinh của trường.
+	\choiceTF
+	{\True Xác suất học sinh đó tham gia câu lạc bộ nghệ thuật nếu là học sinh nữ là $0{,}18$}
+	{\True Xác suất học sinh đó tham gia câu lạc bộ nghệ thuật nếu là học sinh nam là $0{,}15$}
+	{\True Xác suất học sinh đó có tham gia câu lạc bộ nghệ thuật là $0{,}1656$}
+	{Biết rằng học sinh có tham gia câu lạc bộ nghệ thuật. Xác suất học sinh đó là nam là $\dfrac{13}{23}$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Học sinh đó là nữ\rq\rq \,và $B$ là biến cố \lq\lq Học sinh đó tham gia câu lạc bộ nghệ thuật\rq\rq.\\
+		Do tỉ lệ học sinh nữ là $52\%$ nên $\mathrm{P}(A)=0{,}52$ và $\mathrm{P}(\overline{A})=1-0{,}52=0{,}48$.\\
+		Do tỉ lệ học sinh nữ và tỉ lệ học sinh nam tham gia câu lạc bộ nghệ thuật lần lượt là $18\%$ và $15\%$ nên
+		\begin{center}
+			$\mathrm{P}(B|A)=0{,}18$ và $\mathrm{P}(B|\overline{A})=0{,}15$.
+		\end{center}
+		\begin{itemchoice}
+			\itemch Đúng.\\
+			Do tỉ lệ học sinh nữ tham gia câu lạc bộ nghệ thuật là $18\%$ nên xác suất học sinh đó tham gia câu lạc bộ nghệ thuật nếu là học sinh nữ là $\mathrm{P}(B\mid A)=0{,}18$.
+			\itemch Đúng.\\
+			Do tỉ lệ học sinh nam tham gia câu lạc bộ nghệ thuật là $15\%$ nên xác suất học sinh đó tham gia câu lạc bộ nghệ thuật nếu là học sinh nam là $\mathrm{P}(B\mid \overline{A})=0{,}15$.
+			\itemch Đúng. \\
+			Xác suất để học sinh đó có tham gia câu lạc bộ nghệ thuật là
+			\[\mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=0{,}52\cdot0{,}18+0{,}48\cdot0{,}15=0{,}1656.\]
+			\itemch Sai.\\
+			Do học sinh có tham gia câu lạc bộ nghệ thuật nên xác suất học sinh đó là nam là
+			\[\mathrm{P}(\overline{A}|B)=\dfrac{\mathrm{P}(\overline{A}) \mathrm{P}(B|\overline{A})}{\mathrm{P}(B)}=\dfrac{0{,}48\cdot0{,}15}{0{,}1656}=\dfrac{10}{23}.\]
+		\end{itemchoice}
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}%[2D5V2-3]
+	Một bộ lọc được sử dụng để chặn thư rác trong các tài khoản thư điện tử. Tuy nhiên, vì bộ lọc không tuyệt đối hoàn hảo nên một thư rác bị chặn với xác suất 0{,}95 và một thư đúng (không phải là thư rác) bị chặn với xác suất 0{,}01. Thống kê cho thấy tỉ lệ thư rác là $3 \%$.\\
+	Xét biến cố $A$: \lq\lq Thư đó là thư rác\rq\rq. Xét biến cố $B$: \lq\lq Thư đó bị chặn\rq\rq.
+	\choiceTF
+	{\True Chọn ngẫu nhiên một thư bị chặn. Xác suất để đó là thư rác là $\mathrm{P}(A\mid B)$}
+	{Chọn ngẫu nhiên một thư bị chặn. Xác suất để đó là thư rác là $\dfrac{282}{385}$}
+	{\True Chọn ngẫu nhiên một thư không bị chặn. Xác suất để đó là thư đúng là $\dfrac{3201}{3206}$}
+	{Trong số các thư không bị chặn, có khoảng $2{,}56\%$ là thư rác}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng.\\
+			Xác suất để đó là thư rác khi biết thư bị chặn là $\mathrm{P}(A\mid B)$.
+			\itemch Sai.\\
+			Ta cần tính $\mathrm{P}(A\mid B)$.
+			Áp dụng công thức Bayes
+			\[\mathrm{P}(A\mid B) =  \dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)}{\mathrm{P}(B)} \dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)}{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A) + \mathrm{P}(\overline{A})\cdot \mathrm{P}(B \mid \overline{A})}.\]
+			\begin{itemize}
+				\item Tính $\mathrm{P}(A)$: Đây là xác suất thư đó là thư rác. Vậy $\mathrm{P}(A)=0{,}03$.
+				\item Tính $\mathrm{P}(\overline{A})$: $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=0{,}97$.
+				\item Tính $\mathrm{P}(B \mid A)$: Đây là xác suất thư đó là thư rác bị chặn. Vậy $\mathrm{P}(B \mid A)=0{,}95$.
+				\item Tính $\mathrm{P}(B \mid \overline{A})$: Đây là xác suất thư đó là thư đúng bị chặn. Vậy $\mathrm{P}(B \mid \overline{A})=0{,}01$.
+			\end{itemize}
+			Vậy $\mathrm{P}(A\mid B) = \dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)}{\mathrm{P}(A)\cdot \mathrm{P}(B\mid A) + \mathrm{P}(\overline{A})\cdot \mathrm{P}(B \mid \overline{A})}=\dfrac{0{,}03\cdot 0{,}95}{0{,}03\cdot 0{,}95+0{,}97\cdot 0{,}01}=\dfrac{285}{382}$
+			\itemch Đúng.\\
+			Ta cần tính $\mathrm{P}(\overline{A}\mid \overline{B})$.
+			Áp dụng công thức Bayes
+			\[\mathrm{P}(\overline{A}\mid \overline{B}) = \dfrac{\mathrm{P}(\overline{A})\cdot \mathrm{P}(\overline{B}\mid \overline{A})}{\mathrm{P}(\overline{A})\cdot \mathrm{P}(\overline{B}\mid \overline{A}) + \mathrm{P}(A)\cdot \mathrm{P}(\overline{B} \mid A)}.\]
+			\begin{itemize}
+				\item Tính $\mathrm{P}(\overline{B} \mid A)$: Ta có $\mathrm{P}(\overline{B} \mid A)=1-\mathrm{P}(B \mid A)=0{,}05$.
+				\item Tính $\mathrm{P}(\overline{B} \mid \overline{A})$: Ta có $\mathrm{P}(\overline{B} \mid \overline{A})=1-\mathrm{P}(B \mid \overline{A})=0{,}99$.
+			\end{itemize}
+			Vậy $\mathrm{P}(\overline{A}\mid \overline{B}) = \dfrac{\mathrm{P}(\overline{A})\cdot \mathrm{P}(\overline{B}\mid \overline{A})}{\mathrm{P}(\overline{A})\cdot \mathrm{P}(\overline{B}\mid \overline{A}) + \mathrm{P}(A)\cdot \mathrm{P}(\overline{B} \mid A)}=\dfrac{0{,}97\cdot 0{,}99}{0{,}97\cdot 0{,}99+0{,}03\cdot 0{,}05}=\dfrac{3201}{3206}$.
+			\itemch Sai.\\
+			Ta có $\mathrm{\mathrm{P}}(\overline{A}\mid \overline{B})=\dfrac{3201}{3206}$.\\
+			Suy ra $\mathrm{P}(A|\overline{B}) = 1- \mathrm{P}(\overline{A}\mid \overline{B}) = 1-\dfrac{3201}{3206} = \dfrac{5}{3208} \approx 0{,}156 \%$.\\
+			Trong số các thư không bị chặn, có $0{,}156\%$ là thư rác.
+		\end{itemchoice}
+	}
+\end{ex}
+%%%=============EX_13=============%%%
+\begin{ex}%[2D5C2-3]
+	Hộp thứ nhất có 3 viên bi xanh và 6 viên bi đỏ. Hộp thứ hai có 3 viên bi xanh và 7 viên bi đỏ.
+	Các viên bi có cùng kích thước và khối lượng. Lấy ra ngẫu nhiên 1 viên bi từ hộp thứ nhất
+	chuyển sang hộp thứ hai. Sau đó lại lấy ra ngẫu nhiên đồng thời 2 viên bi từ hộp thứ hai.\\
+	Gọi $A$ là biến cố \lq\lq Viên bi được chuyển từ hộp thứ nhất sang hộp thứ hai là viên bi xanh\rq\rq\, và $B$ là biến cố \lq\lq Hai viên bi được lấy ngẫu nhiên đồng thời từ hộp thứ hai là bi xanh\rq\rq.
+	\choiceTF
+	{\True $\mathrm{P}(B\mid A)= \dfrac{6}{55}$}
+	{\True Xác suất để hai viên bi lấy ra từ hộp thứ hai là bi xanh là $\dfrac{4}{55}$}
+	{Biết rằng $2$ viên bi lấy ra từ hộp thứ hai là bi xanh, xác suất viên bi lấy ra từ hộp thứ nhất cũng là bi xanh là $\dfrac{1}{3}$}
+	{Biết rằng $2$ viên bi lấy ra từ hộp thứ hai luôn có bi đỏ, xác suất viên bi lấy ra từ hộp thứ nhất là bi đỏ là $\dfrac{49}{153}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng.\\
+			Do hộp thứ nhất có $3$ viên bi xanh và $6$ viên bi đỏ nên
+			\begin{center}
+				$\mathrm{P}(A)=\dfrac{3}{3+6}=\dfrac{1}{3}$ và $\mathrm{P}(\overline{A})=1-\dfrac{1}{3}=\dfrac{2}{3}.$
+			\end{center}
+			Nếu viên bi được chuyển từ hộp thứ nhất sang hộp thứ hai là viên bi xanh thì hộp thứ hai có 4 viên bi xanh và 7 viên bi đỏ, nên
+			\[\mathrm{P}(B|A)=\dfrac{\mathrm{C}^2_4}{\mathrm{C}^2_{11}}=\dfrac{6}{55}.\]
+			\itemch Đúng.\\
+			Nếu viên bi được chuyển từ hộp thứ nhất sang hộp thứ hai là viên bi đỏ thì hộp thứ hai sẽ có 3 viên bi xanh và 8 viên bi đỏ, nên
+			\[\mathrm{P}(B|\overline{A})=\dfrac{\mathrm{C}^2_3}{\mathrm{C}^2_{11}}=\dfrac{3}{55}.\]
+			Xác suất để hai viên bi được lấy từ hộp thứ hai là bi đỏ là
+			\[\mathrm{P}(B)=\mathrm{P}(A)\mathrm{P}(B|A)+\mathrm{P}(\overline{A})\mathrm{P}(B|\overline{A})=\dfrac{1}{3}\cdot\dfrac{6}{55}+\dfrac{2}{3}\cdot\dfrac{3}{55}=\dfrac{4}{55}.\]
+			\itemch Sai.\\
+			Nếu 2 viên bi lấy ra từ hộp thứ nhất là bi đỏ, xác suất viên bi lấy ra từ hộp thứ nhất cũng là bi đỏ là
+			\[\mathrm{P}(A|B)=\dfrac{\mathrm{P}(A)\mathrm{P}(B|A)}{\mathrm{P}(B)}=\dfrac{\dfrac{1}{3}\cdot\dfrac{6}{55}}{\dfrac{4}{55}}=\dfrac{1}{2}.\]
+			\itemch Sai.\\
+			Ta có $\mathrm{P}(\overline{B})=1-\mathrm{P}(B)=1-\dfrac{4}{55}=\dfrac{51}{55}$.\\
+			Ta có $\mathrm{P}(\overline{B} \mid \overline{A}) = 1-\mathrm{P}(B \mid \overline{A}) = 1-\dfrac{3}{55}=\dfrac{52}{55}$.\\
+			Ta có $2$ viên bi lấy ra từ hộp thứ hai luôn có bi đỏ, xác suất viên bi lấy ra từ hộp thứ nhất là bi đỏ là $\mathrm{P}(\overline{A}\mid \overline{B})$.\\
+			Áp dụng công thức Bayes ta có
+			$\mathrm{P}(\overline{A}\mid \overline{B}) =\dfrac{\mathrm{P}(\overline{A}) \mathrm{P}(\overline{B} \mid \overline{A})}{\mathrm{P}(\overline{B})} = \dfrac{\dfrac{2}{3} \cdot \dfrac{52}{55}}{ \dfrac{51}{55}} = \dfrac{104}{153}$.
+		\end{itemchoice}
+	}
+\end{ex}
+\Closesolutionfile{ans}
+\newpage
+\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+	\textit{Thí sinh trả lời ngắn.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/15341-SA]
+\setcounter{ex}{0}
+
+%%%=============EX_14=============%%%
+\begin{ex}%[2D5H2-3]
+	Có hai đội thi đấu môn Bắn súng. Đội $I$ có $5$ vận động viên, đội $II$ có $7$ vận động viên. Xác suất đạt huy chương vàng của mỗi vận động viên đội $I$ và đội $II$ tương ứng là $0{,}65$ và $0{,}55$. Chọn ngẫu nhiên một vận động viên. Giả sử vận động viên được chọn đạt huy chương vàng. Tính xác suất để vận động viên này thuộc đội $I$. (làm tròn hai chữ số thập phân)
+	\par\shortans{$0{,}46$}
+	\loigiai{
+		Xét biến cố $A$: \lq\lq Vận động viên này thuộc đội $I$\rq\rq. Xét biến cố $B$:\lq\lq Vận động viên này đạt huy chương vàng\rq\rq.
+		Ta có $\mathrm{P}(B)= \mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})$.
+		\begin{itemize}
+			\item Tính $\mathrm{P}(A)$: Đây là xác suất để vận động viên đó thuộc đội $I$. Vậy $\mathrm{P}(A)=\dfrac{5}{12}$.
+			\item Tính $\mathrm{P}(\overline{A})$: $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=\dfrac{7}{12}$.
+			\item Tính $\mathrm{P}(B\mid A)$: Đây là xác suất để vận động viên thuộc đội
+			$I$ đạt huy chương vàng.\\
+			Do đó $\mathrm{P}(B\mid A)=0{,}65$.
+			\item Tính $\mathrm{P}(B\mid \overline{A})$: Đây là xác suất để vận động viên thuộc đội $I$ đạt huy chương vàng.\\
+			Do đó $\mathrm{P}(B\mid \overline{A})=0{,}55$.
+		\end{itemize}
+		Vậy $\mathrm{P}(B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)+\mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})=\dfrac{5}{12}\cdot 0{,}65+\dfrac{7}{12}\cdot 0{,}55=\dfrac{71}{120}\approx 0{,}59$. \\
+		Vậy xác suất để vận động viên này đạt huy chương vàng là khoảng $0{,}59$.\\
+		Ta cần tính $\mathrm{P}(A\mid B)$. Theo công thức Bayes ta có
+		\[\mathrm{P}(A\mid B) = \dfrac{\mathrm{P}(A) \cdot \mathrm{P}(B\mid A)}{\mathrm{P}(B)}=\dfrac{\dfrac{5}{12}\cdot 0{,}65}{\dfrac{71}{120}}=\dfrac{65}{142}\approx 0{,}46.\]
+	}
+\end{ex}
+%%%=============EX_15=============%%%
+\begin{ex}%[2D5H2-3]
+	\immini{Người ta điều tra thấy ở một địa phương nọ có $2\%$ tài xế
+		sử dụng điện thoại di động khi lái xe. Trong các vụ tai nạn ở
+		địa phương đó, người ta nhận thấy có $10\%$ là do tài xế có sử dụng
+		điện thoại khi lái xe gây ra. Hỏi việc sử dụng điện thoại
+		di động khi lái xe làm tăng xác suất gây tai nạn lên bao nhiêu lần?}{\includegraphics[scale=0.7]{image/tsa/1.5.3.4.04.png}}
+	\par\shortans{$5$}
+	\loigiai{Gọi $ A $ là biến cố \lq\lq Tài xế sử dụng điện thoại di động khi lái xe\rq\rq\, và $ B $ là biến cố \lq\lq Địa phương có tai nạn\rq\rq.\\
+		Do có $ 2\% $ tài xế sử dụng điện thoại di động khi lái xe nên $ \mathrm{P}(A)=0,02 $.\\
+		Do trong các vụ tai nạn ở địa phương, có $ 10\% $ là do tài xế có sử dụng điện thoại khi lái xe nên $ \mathrm{P}(A|B)=0{,}1 $.
+		Xác suất gây tai nạn do tài xế sử dụng điện thoại di động khi lái xe là
+		\[ \mathrm{P}(B|A)= \dfrac{\mathrm{P}(B)\mathrm{P}(A|B)}{\mathrm{P}(A)}\]
+		Do đó $ \dfrac{\mathrm{P}(B|A)}{\mathrm{P}(B)}=\dfrac{\mathrm{P}(A|B)}{\mathrm{P}(A)}=\dfrac{0{,}1}{0{,}02}= 5$. Suy ra $ \mathrm{P}(B|A)=5\mathrm{P}(B) $.\\
+		Vậy việc sử dụng điện thoại di động khi lái xe làm tăng xác suất gây tai nạn lên $ 5 $ lần.}
+\end{ex}
+%%%=============EX_16=============%%%
+\begin{ex}%[2D5H2-3]
+	Tỉ lệ người dân đã tiêm vắc xin phòng bệnh $X$ ở một địa phương là $65\%$. Trong số những
+	người đã tiêm phòng, tỉ lệ mắc bệnh $X$ là $5\%$ còn trong số những người chưa tiêm, tỉ lệ
+	mắc bệnh $X$ là $17\%$. Gặp ngẫu nhiên một người ở địa phương đó. Biết rằng người đó mắc bệnh $X$. Khi đó xác suất người đó không tiêm vắc xin phòng bệnh $X$ có dạng $\dfrac{a}{b}$. Giá trị $b-a$ là?
+	\par\shortans{$65$}
+	\loigiai{Gọi $A$ là biến cố \lq\lq người đó mắc bệnh $X$\rq\rq\, và $B$ là biến cố \lq\lq Gặp được người đã tiêm vắc xin phòng bệnh $X$\rq\rq.\\
+		Theo công thức xác suất từng phần , ta có:
+		\begin{eqnarray*}
+			\mathrm{P}(A)&=&\mathrm{P}(B)\cdot \mathrm{P}(A|B)+\mathrm{P}(\overline{B})\cdot \mathrm{P}(A|\overline{B}) \\
+			&=& 0,65\cdot 0,05+0,35\cdot 0,17=0,092.
+		\end{eqnarray*}
+		Suy ra
+		\begin{eqnarray*}
+			\mathrm{P}(\overline{B}|A)&=&\dfrac{\mathrm{P}(A \overline{B})}{\mathrm{P}(A)}=\dfrac{\mathrm
+				\mathrm{P}(\overline{B})\mathrm{P}(A|\overline{B})}{\mathrm{P}(A)} \\
+			&=& \dfrac{0,35\cdot 0,17}{0,092}=\dfrac{119}{184}.
+		\end{eqnarray*}
+		Khi đó $a=119$ và $b=184$, suy ra $b-a=65$.
+	}
+	\end{ex}
+	%%%=============EX_17=============%%%
+	\begin{ex}%[2D5V2-3]
+	Giả sử có khoảng $40 \%$ thư điện tử (email) gửi đến một địa chỉ là thư rác. Người ta sử dụng một thuật toán để phân loại thư rác, biết rằng thuật toán này có thể phân loại đến $99 \%$ thư rác và tỉ lệ sai sót khi phân loại thư bình thường thành thư rác là $5 \%$. Tính xác suất một thư điện tử là thư bình thường nếu thư này đã được phân loại đúng. (làm tròn $2$ chữ số thập phân)
+	\par\shortans{$0{,}59$}
+	\loigiai{
+		Ta có công thức
+		\[\mathrm{P}(A | B)=\dfrac{\mathrm{P}(B|A) \cdot \mathrm{P}(A)}{\mathrm{P}(B)}\]
+		Trong đó
+		\begin{itemize}
+			\item $A$: Thư điện tử là thư bình thường.
+			\item $B$: Thư đã được phân loại đúng.
+			\item 	$\mathrm{P}(A)$: Xác suất một thư điện tử là thư bình thường ban đầu.\\
+			Vì có $40 \%$ thư rác, nên $\mathrm{P}(A)=$ $1-0{,}4=0{,}6$.
+			\item $\mathrm{P}(B | A)$: Xác suất một thư bình thường được phân loại đúng.\\
+			Do tỉ lệ sai sót là $5 \%$, nên $\mathrm{P}(B | A)=1-0{,}05=0{,}95$.
+			\item $\mathrm{P}(B|\overline{A})$: Xác suất một thư rác được phân loại chính xác là $99\%$ nên $\mathrm{P}(B|\overline{A})=0{,}99$.
+			\item $\mathrm{P}(B)$: Xác suất một thư nào đó được phân loại đúng, tính bằng tổng xác suất một thư rác được phân loại đúng và xác suất một thư bình thường được phân loại đúng
+		\end{itemize}
+		\[
+		\begin{aligned}[t]
+			\mathrm{P}(B)&=\mathrm{P}(B | A) \cdot \mathrm{P}(A)+\mathrm{P}(B |\overline{A}) \cdot \mathrm{P}(\overline{A}) \\&
+			=0{,}95 \cdot 0{,}6+0{,}99 \cdot 0{,}4=0{,}966.
+		\end{aligned}
+		\]
+		Áp dụng định lý Bayes: $\mathrm{P}(A | B)=\dfrac{\mathrm{P}(B | A) \cdot \mathrm{P}(A)}{\mathrm{P}(B)}=\dfrac{0{,}95 \cdot 0{,}6}{0{,}966}=	\dfrac{95}{161}\approx 0{,}59$.
+	}
+\end{ex}
+%%%=============EX_18=============%%%
+\begin{ex}%[2D5V2-3]
+	Ở một khu rừng nọ có $7$ chú lùn, trong đó có $4$ chú luôn nói thật, $3$ chú còn lại nói thật với xác suất $0{,}5$. Bạn Tuyết gặp ngẫu nhiên một chú lùn. Gọi $A$ là biến cố \lq\lq Chú lùn đó luôn nói thật\rq\rq\, và $B$ là biến cố \lq\lq Chú lùn đó tự nhận mình luôn nói thật\rq\rq. Biết rằng chú lùn mà bạn Tuyết gặp tự nhận mình là người luôn nói thật. Tính xác suất để chú lùn đó luôn nói thật.\\
+	(làm tròn hai chữ số thập phân)
+	\par\shortans{$0{,}73$}
+	\loigiai{
+		Ta có
+		$\mathrm{P}(A)=\dfrac{4}{7}$; $\mathrm{P}(\overline{A})=\dfrac{3}{7}$; $\mathrm{P}(B\mid A)=1$; $\mathrm{P}(B\mid \overline{A})=0{,}5$.\\
+		Theo công thức Bayes, ta có
+		\begin{eqnarray*}
+			\mathrm{P}(B)&=&\mathrm{P}(A)\cdot \mathrm{P}(B|A)+\mathrm{P}(\overline{A})\cdot \mathrm{P}(B|\overline{A})\\
+			&=&\dfrac{4}{7}\cdot 1+\dfrac{3}{7}\cdot 0{,}5=\dfrac{11}{14}.
+		\end{eqnarray*}
+		Khi đó \[\mathrm{P}(A|B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B|A)}{\mathrm{P}(B)}=\dfrac{\dfrac{4}{7}\cdot 1}{\dfrac{11}{14}}=\dfrac{8}{11}\approx 0{,}73.\]
+	}
+\end{ex}
+\Closesolutionfile{ans}

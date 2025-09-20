@@ -1,0 +1,57 @@
+\documentclass{article}
+%\usepackage[margin=1in]{geometry}
+\usepackage{fourier}
+\usepackage{tikz}
+\usepackage[active,tightpage]{preview}
+\PreviewEnvironment{tikzpicture}
+\setlength\PreviewBorder{5pt}%
+\usetikzlibrary{calc,angles}
+\begin{document}
+\begin{tikzpicture}[scale=2.5,cap = round,>= stealth,
+lbl/.style ={fill=white,sloped,inner sep=1.25pt},declare function={al = 35;}]
+ \path (al:1) coordinate (A)
+ 		(1,1) coordinate (B)
+ 		(0,0) coordinate (O)
+ 		(1,0) coordinate (C)
+ 		(0,1) coordinate (D)
+ 		(intersection of O--A and C--B) coordinate (At)
+ 		(intersection of O--A and D--B) coordinate (Act)
+ 		($(O)!(A)!(C)$) coordinate (Ac)
+ 		($(O)!(A)!(D)$) coordinate (As)
+		(-al:1) coordinate (Ad)
+  		(intersection of O--Ad and C--B) coordinate (Adt)
+ 		(intersection of O--Ad and D--B) coordinate (Adct)
+ 		($(O)!(Ad)!(D)$) coordinate (Ads) ;
+\fill[red!9!white] (O)--(Ad)--(A)--cycle; 		
+% draw the coordinates
+\path pic[draw,angle radius=11pt,->]{angle= C--O--A} (15:7pt) node{$\alpha$};
+\path pic[draw,angle radius=13pt,<-]{angle= Ad--O--C} (-20:9pt) node{$-\alpha$};
+\draw[->] (-1.25,0) -- (1.35,0) node[shift={(-95:6pt)}] {$x$};
+\draw[->] (0,-1.25) -- (0,1.35) node[shift={(190:6pt)}] {$y$};
+% draw the unit circle
+\draw(0,0) circle[radius=1]
+	 (1,-1.25)--+(0,2.5)
+	 (-1.25,1)--+(2.5,0)
+	 (O)--(At)--(Act)
+	 (Adct)--(Adt);
+\draw[dashed] (As) -| (Ac) |-(Ads);
+\begin{scope}[thick]
+	\draw[blue] (O)--(Ac) node[pos=0.6,above]{$\cos\alpha$};
+	\draw[violet] (O)--(As) node[midway,above,sloped]{$\sin\alpha$};
+	\draw[purple] (C)--(At) node[midway,below,sloped]{$\tan\alpha$};
+	\draw[teal] (D)--(Act) node[midway,above,sloped]{$\cot\alpha$};
+	
+	\draw[violet] (O)--(Ads) node[midway,below,sloped]{$\sin(-\alpha)$};
+	\draw[purple] (Adt)--(C) node[midway,above,sloped]{$\tan(-\alpha)$};
+	\draw[teal] (Adct)--(D) node[midway,above,sloped]{$\cot(-\alpha)$};
+\end{scope}
+\foreach \t in {O,A,Ac,As,At,Act,C,D,Ad,Ads,Adt,Adct}{
+	\fill (\t) circle (0.25pt);
+}
+
+\path (0,-0.75) node[fill=white,text=blue,inner sep=1pt]{$\cos(-\alpha)=\cos\alpha$};
+
+\draw[->,blue] (0,-.7) to[out=90,in=-90] ($(O)!0.55!(Ac)$);
+
+\end{tikzpicture}
+\end{document}

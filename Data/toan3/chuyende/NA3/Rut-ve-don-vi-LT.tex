@@ -1,0 +1,159 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{BÀI TOÁN LIÊN QUAN ĐẾN RÚT VỀ ĐƠN VỊ}
+	{TOÁN 3}
+	{\namhoc}
+\end{name}
+
+\subsection{TÓM TẮT KIẾN THỨC}
+\subsubsection{Phương pháp chung}
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Phân tích và tóm tắt bài toán.
+	\begin{enumerate}[$\bullet$]
+		\item Bằng lời.
+		\item Sơ đồ đường thẳng.
+		\item Sử dụng lưu đồ.
+	\end{enumerate}
+	\item Giải bài toán.
+	\item Đáp số.
+\end{enumerate}
+\subsubsection{Chú ý}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Muốn tìm giá trị một phần ta lấy giá trị nhiều phần chia cho số phần.
+	\item Muốn tìm giá trị nhiều phần ta lấy giá trị một phần nhân với số phần.
+	\item Muốn tìm số phần ta lấy giá trị nhiều phần chia cho giá trị một phần.
+\end{enumerate}
+
+
+
+\newpage
+\subsection{MỘT SỐ DẠNG TOÁN}
+\setcounter{dang}{0}
+\setcounter{vd}{0}
+\begin{dang}
+	{Rút về đơn vị bằng phép chia nhân để xác định giá trị nhiều phần}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}$\bullet$]
+			\item Bước $1$: Phân tích và tóm tắt bài toán (bằng lời, sơ đồ đoạn thẳng, lưu đồ).
+			\item Bước $2$: Tính giá trị một phần (phép chia). 
+			\item Bước $3$: Tính giá trị nhiều phần (phép nhân).
+			\item Bước $4$: Đáp số.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+\begin{vd}
+	Có $448$ kg gạo đựng đều vào $8$ bao. Hỏi $6$ bao như thế có tất cả bao nhiêu ki-lô-gam gạo?
+	\loigiai{
+		\textbf{\textit{Tóm tắt:}} 
+		\begin{enumerate}[\color{mautuongphan}$\bullet$]
+			\item $8$ bao : $448$ kg gạo.
+			\item $6$ bao : $\ldots$ kg gạo?
+		\end{enumerate}
+		Mỗi bao đựng được số ki-lô-gam gạo là:
+		\[448:8=56~(\mathrm{kg}).\]
+		$6$ bao có tất cả số ki-lô-gam gạo là:
+		\[56 \times 6\SP=336~(\mathrm{kg}).\]
+		\UP\dapso{$336$ kg}\\
+	\textbf{\textit{Cách khác:}} Sử dụng sơ đồ
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\def\ten{}
+			\def\tixich{1}
+			\def\a{6*\tixich}
+			\def\b{2*\tixich}
+			\pgfmathsetmacro \n{\a+\b}
+			\def\tenac{$448$ kg}
+			\def\tenab{$?$ kg}
+			\def\tenbc{}
+			\draw[thick] (0,0) coordinate (A) --++(\a,0) coordinate (B) --++(\b,0)coordinate (C);
+			\fill (A) circle (1.5pt)
+			(B) circle (1.5 pt)
+			(C) circle (1.5 pt)
+			;
+			\draw[dashed] (A) to[bend right = -10] node[midway,above] {\tenac} (C);
+			\draw[dashed] (A) to[bend right = 10] node[midway,below] {\tenab} (B);
+			\node[left=2mm] at (A) {\ten};
+			\foreach \x/\g in {B/-90,C/-90,A/-90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{};
+			\foreach \x in {0,\tixich,...,\n} \fill (\x,0) circle (1.5pt);
+		\end{tikzpicture}
+	\end{center}
+	Từ sơ đồ ta thấy $6$ bao có tất cả số ki-lô-gam gạo là
+	\[
+	448:8\times 6\SP=336~\text{(kg)}.
+	\]
+	\UP\dapso{$336$ kg}
+	}
+	
+\end{vd}
+
+\begin{vd}
+	Hùng có $8$ hộp bi như nhau, đựng tổng cộng $104$ viên bi. Hùng cho bạn $2$ hộp. Hỏi Hùng còn lại bao nhiêu viên bi?
+	\loigiai{
+		\textbf{\textit{Tóm tắt:}} 
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,draw=mautuongphan,fill=mautuongphan]
+				\def\ten{}
+				\def\tixich{1}
+				\def\a{8*\tixich}
+				\def\b{2*\tixich}
+				\pgfmathsetmacro \n{\a+\b}
+				\def\tenac{$104$ viên bi}
+				\def\tenab{$?$ viên bi}
+				\def\tenbc{}
+				\draw[thick] (0,0) coordinate (A) --++(\a,0) coordinate (B) --++(\b,0)coordinate (C);
+				\fill (A) circle (1.5pt)
+				(B) circle (1.5 pt)
+				(C) circle (1.5 pt)
+				;
+				\draw[decorate,decoration={ticks,amplitude=0.1cm,segment length=1mm}] (8,0) --++ (2,0);
+				\draw[dashed] (8,0) to[bend right = 30] node[midway,below] {Đã cho} (10,0);
+				\draw[dashed] (A) to[bend right = -10] node[midway,above] {\tenac} (C);
+				\draw[dashed] (A) to[bend right = 10] node[midway,below] {\tenab} (B);
+				\node[left=2mm] at (A) {\ten};
+				\foreach \x/\g in {B/-90,C/-90,A/-90}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{};
+				\foreach \x in {0,\tixich,...,\n} \fill (\x,0) circle (1.5pt);
+			\end{tikzpicture}
+		\end{center}
+		Mỗi hộp đựng số viên bi là:
+		\[104:8=13~\text{(viên bi)}.\]
+		Hùng còn lại số hộp bi là:
+		\[8-2= 6 ~\text{(hộp)}.\]
+		Hùng còn lại số viên bi là:
+		\[13 \times 6\SP=78~\text{(viên bi)}.\]
+		\UP\dapso{$78$ viên bi}
+	}
+	
+\end{vd}
+
+\begin{dang}
+	{Rút về đơn vị bằng hai phép chia để xác định số phần}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}$\bullet$]
+			\item Bước $1$: Phân tích và tóm tắt bài toán (bằng lời, sơ đồ đoạn thẳng, lưu đồ).
+			\item Bước $2$: Tính giá trị một phần (phép chia). 
+			\item Bước $3$: Tính số phần (phép chia).
+			\item Bước $4$: Đáp số.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Có $72$ kg gạo đựng đều trong $8$ bao. Hỏi $36$ kg gạo đựng đều trong bao nhiêu bao như thế?
+	\loigiai{
+		\textbf{\textit{Tóm tắt:}} 
+		\begin{enumerate}[\color{mautuongphan}$\bullet$]
+			\item $72$ kg gạo : $8$ bao.
+			\item $36$ kg gạo : $\ldots$ bao?
+		\end{enumerate}
+		Số gạo đựng trong mỗi bao là: 
+		\[72:8=9~\mathrm{(kg)}.\]
+		Số bao chứa $54$ kg gạo là:
+		\[36: 9\SP=4~\text{(bao)}.\]
+		\UP\dapso{$4$ bao} 
+	}
+	
+\end{vd}

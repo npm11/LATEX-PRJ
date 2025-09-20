@@ -1,0 +1,723 @@
+\section{Ôn tập Chương 4}
+\subsubsection{Bài tập luyện tập}
+\begin{bt}
+	Tính giá trị của $x$ và $y$ trong các hình dưới đây:
+	\begin{listEX}[2]
+		\item[] 
+		\begin{tikzpicture}
+			\def\h{3}
+			\def\goc{48}
+			\path
+			(0,0) coordinate (B)
+			+(\goc:2*\h) coordinate (b)
+			++(0:\h) coordinate (C)
+			+(180-\goc:\h) coordinate (c)
+			($(B)!1/2!(C)$) coordinate (H)
+			(intersection of B--b and C--c) coordinate (A)
+			;
+			\pgfresetboundingbox
+			\draw 
+			(A)--(B)--(C)--cycle
+			;
+			\tkzMarkSegments[pos=0.5,mark=||,size=5](A,B A,C)
+			\tkzMarkAngles[arc=l,size=0.5cm](C,B,A)
+			\path
+			(B) node[shift={(20:9mm)}]{$48^{\circ}$}
+			(C) node[shift={(160:7mm)}]{$3y$}
+			(A) node[shift={(-90:5mm)}]{$2x$}
+			;
+			\foreach \p/\g in{A/90,B/180,C/0} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\path (current bounding box.south) node[below]{\bfseries a)};
+		\end{tikzpicture}
+		\item[] 
+		\begin{tikzpicture}
+			\def\h{3}
+			\def\gocd{23}
+			\path
+			(0,0) coordinate (D)
+			++(0:\h) coordinate (E)
+			+(\gocd:\h) coordinate (F)
+			+(0:\h) coordinate (x)node[below]{$x$}
+			;
+			\pgfresetboundingbox
+			\draw 
+			(x)--(D)--(F)--(E)
+			;
+			\tkzMarkSegments[pos=0.6,mark=||,size=5](E,D E,F)
+			\tkzMarkAngles[arc=l,size=1](E,D,F)
+			\tkzMarkAngles[arc=ll,size=1](x,E,F)
+			\path
+			(D) node[shift={(6:18mm)}]{$23^{\circ}$}
+			(E) node[shift={(10:7mm)}]{$x$}
+			;
+			\foreach \p/\g in{F/90,D/-90,E/-90} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\path (current bounding box.south) node[below]{\bfseries b)};
+		\end{tikzpicture}
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item Vì $\triangle ABC$ cân tại $A$ nên $3y=48^{\circ}$, suy ra $y=16^{\circ}$.\\
+			Vì $2x+2\cdot 48^{\circ}=180^{\circ}$ nên $x=42^{\circ}$.
+			\item Vì $\triangle DEF$ cân tại $E$ nên $x=2\cdot 23^{\circ}=46^{\circ}$.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Tính giá trị của $x$ và $y$ trong các hình dưới đây:
+	\begin{listEX}[2]
+		\item[] 
+		\begin{tikzpicture}
+			\def\h{3}
+			\def\goc{38}
+			\path
+			(0,0) coordinate (K)
+			+(90:\h) coordinate (h)
+			++(0:1.2*\h) coordinate (I)
+			+(180-\goc:\h) coordinate (i)
+			(intersection of K--h and I--i) coordinate (H)
+			($(I)!1/2!(H)$) coordinate (M)
+			;
+			\pgfresetboundingbox
+			\draw 
+			(K)--(H)--(I)--cycle (K)--(M)
+			;
+			\tkzMarkSegments[pos=0.5,mark=||,size=5](M,K M,I)
+			\tkzMarkRightAngles[size=0.3](I,K,H)
+			\path
+			(I) node[shift={(160:9mm)}]{$38^{\circ}$}
+			(M) node[shift={(180:5mm)}]{$y$}
+			(H) node[shift={(-60:5mm)}]{$x$}
+			;
+			\foreach \p/\g in{H/90,K/180,I/0,M/60} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\path (current bounding box.south) node[below]{\bfseries a)};
+		\end{tikzpicture}
+		\item[] 
+		\begin{tikzpicture}
+			\def\h{3}
+			\def\gocb{72}
+			\def\gocc{51}
+			\path
+			(0,0) coordinate (B)
+			+(\gocb:\h) coordinate (b)
+			++(0:\h) coordinate (C)
+			+(180-\gocc:\h) coordinate (c)
+			(intersection of B--b and C--c) coordinate (A)
+			+(0:\h) coordinate (t)node[above]{$t$}
+			;
+			\pgfresetboundingbox
+			\draw 
+			(t)--(A)--(B)--(C)--(A)
+			;
+			\tkzMarkAngles[arc=l,size=1](C,B,A)
+			\tkzMarkAngles[arc=ll,size=1](C,A,t)
+			\path
+			(B) node[shift={(45:5mm)}]{$x$}
+			(A) node[shift={(-35:5mm)}]{$y$}
+			(A) node[shift={(-80:7mm)}]{$57^{\circ}$}
+			(C) node[shift={(160:7mm)}]{$51^{\circ}$}
+			;
+			\foreach \p/\g in{A/90,B/180,C/0} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\path (current bounding box.south) node[below]{\bfseries b)};
+		\end{tikzpicture}
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item Vì $\triangle KHI$ vuông tại $K$ nên $x+38^{\circ}=90^{\circ}$, suy ra $x=52^{\circ}$.\\
+			Vì $\triangle KMI$ cân tại $M$ nên $y=2\cdot 38^{\circ}=76^{\circ}$.
+			\item Vì $At\parallel BC$ nên $y=51^{\circ}$.\\
+			Vì $x+51^{\circ}+57^{\circ}=180^{\circ}$ nên $x=72^{\circ}$.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Tìm các cặp tam giác bằng nhau trong hình vẽ dưới đây:
+	\begin{center}
+		\begin{tikzpicture}
+			\def\h{2}
+			\path
+			(0,0) coordinate (M)
+			+(90:\h) coordinate (B)
+			+(-90:\h) coordinate (D)
+			+(180:1.5*\h) coordinate (A)
+			+(0:2*\h) coordinate (C)
+			;
+			\pgfresetboundingbox
+			\draw 
+			(A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(D)
+			;
+			\tkzMarkSegments[pos=0.5,mark=||,size=5](M,B M,D)
+			\tkzMarkRightAngles[size=0.3](B,M,C)
+			\foreach \p/\g in{B/90,A/180,C/0,D/-90,M/-150} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			%			\path (current bounding box.south) node[below]{\bfseries a)};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Các cặp tam giác bằng nhau gồm $\triangle AMB=\triangle AMD$; $\triangle BMC=\triangle DMC$.
+	}
+\end{bt}
+\begin{bt}
+	Tìm các cặp tam giác bằng nhau trong hình vẽ dưới đây:
+	\begin{center}
+		\begin{tikzpicture}
+			\def\h{2}
+			\path
+			(0,0) coordinate (H)
+			+(90:1.5*\h) coordinate (M)
+			+(90:.6*\h) coordinate (K)
+			+(180:\h) coordinate (N)
+			+(0:\h) coordinate (P)
+			;
+			\pgfresetboundingbox
+			\draw 
+			(N)--(P)--(M)--(H) (M)--(N)--(K)--(P)
+			;
+			\tkzMarkSegments[pos=0.5,mark=||,size=5](H,N H,P)
+			\tkzMarkRightAngles[size=0.3](M,H,P)
+			\foreach \p/\g in{M/90,N/180,P/0,H/-90,K/40} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			%			\path (current bounding box.south) node[below]{\bfseries a)};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Các cặp tam giác bằng nhau gồm $\triangle NHK=\triangle PHK$; $\triangle NHM=\triangle PHM$.	
+	}
+\end{bt}
+\begin{bt}
+	Cho tam giác $A B C$, gọi $I$ là trung điểm cạnh $B C$. Trên tia đối của tia $IA$ lấy điểm $D$ sao cho $I D=I A$.
+	\begin{listEX}[1]
+		\item Chứng minh $A B=C D$ và $A B \parallel  C D$.
+		\item Chứng minh $B D \parallel  A C$.
+		\item Chứng minh $\triangle A B C=\triangle D C B$.
+		\item Trên các đoạn thẳng $A B, C D$ lần lượt lấy các điểm $M, N$ sao cho $A M=D N$. Chứng minh ba điểm $M, I, N$ thẳng hàng.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{3}
+				\def\goc{120}
+				\path
+				(0,0) coordinate (I)
+				+(180:\h) coordinate (B)
+				+(0:\h) coordinate (C)
+				+(\goc:1.5*\h) coordinate (A)
+				+(-180+\goc:1.5*\h) coordinate (D)
+				($(A)!0.6!(B)$) coordinate (M)
+				($(D)!0.6!(C)$) coordinate (N)
+				;
+				\pgfresetboundingbox
+				\draw 
+				(A)--(B)--(D)--(C)--cycle (A)--(D) (B)--(C)
+				(M)--(N)
+				;
+				\tkzMarkSegments[pos=0.5,mark=||,size=5](I,B I,C)
+				\tkzMarkSegments[pos=0.5,mark=|,size=5](I,A I,D)
+				\foreach \p/\g in{A/90,B/180,C/0,D/-90,I/40,M/150,N/-20} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Vì $IA=ID$; $IB=IC$ (gt) và $\widehat{BIA}=\widehat{CID}$ (đối đỉnh) nên $\triangle AIB=\triangle DIC$. Do đó $AB=CD$.\\
+			Lại có $\widehat{BAI}=\widehat{CDI}$ (do $\triangle AIB=\triangle DIC$) nên $AB\parallel CD$.
+			\item Vì $IA=ID$; $IB=IC$ (gt) và $\widehat{BID}=\widehat{CIA}$ (đối đỉnh) nên $\triangle DIB=\triangle AIC$.\\
+			Do đó $\widehat{IBD}=\widehat{ICA}$, suy ra $BD\parallel AC$.
+			\item Vì $\widehat{ABC}=\widehat{DCB}$, $\widehat{ACB}=\widehat{DBC}$ (cmt) và $BC$ chung nên $\triangle ABC=\triangle DCB$.
+			\item Vì $IA=ID$; $AM=DN$ (gt) và $\widehat{MAI}=\widehat{NDI}$ (cmt) nên $\triangle MAI=\triangle NDI$.\\
+			Do đó $\widehat{MIA}=\widehat{NID}$. Mà hai góc này ở vị trí đối đỉnh nên $M,I,N$ thẳng hàng.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Cho tam giác $A B C$ vuông tại $A$ có $\widehat{B}=50^{\circ}$. Trên nửa mặt phẳng bờ $A C$ không chứa $B$, vẽ tia $C x$ vuông góc với $A C$. Trên tia $C x$ lấy điểm $D$ sao cho $C D=A B$.
+	\begin{listEX}[1]
+		\item Tính số đo $\widehat{A C B}$.
+		\item Chứng minh $\triangle A B C=\triangle C D A$ và $A D \parallel  B C$.
+		\item Kẻ $A H \perp B C\ (H \in B C)$ và $C K \perp A D\ (K \in A D)$. Chứng minh $B H=D K$.
+		\item Gọi $I$ là trung điểm của $A C$. Chứng minh ba điểm $H, I, K$ thẳng hàng và 3 đường thẳng $A C, H K, B D$ cùng gặp nhau ở $I$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{4}
+				\def\goc{50}
+				\path
+				(0,0) coordinate (A)
+				+(90:\h) coordinate (a)
+				+(0:\h) coordinate (B)
+				+(180-\goc:1.5*\h) coordinate (b)
+				(intersection of B--b and A--a) coordinate (C)
+				+(180:1.5*\h) coordinate (x)node[above]{$x$}
+				+(180:\h) coordinate (D)
+				($(B)!(A)!(C)$) coordinate (H)
+				($(A)!(C)!(D)$) coordinate (K)
+				($(A)!1/2!(C)$) coordinate (I)
+				;
+				\pgfresetboundingbox
+				\draw 
+				(A)--(B)--(C)--cycle
+				(K)--(C)--(x)
+				(H)--(A)--(D)
+				;
+				\draw[dashed] (B)--(D) (H)--(K);
+				\tkzMarkSegments[pos=0.5,mark=|,size=5](I,A I,C)
+				\tkzMarkSegments[pos=0.5,mark=||,size=5](A,B C,D)
+				\tkzMarkRightAngles[size=0.3](C,A,B A,H,B C,K,A A,C,D)
+				\path (B)node[shift={(170:8mm)}]{$50^{\circ}$};
+				\foreach \p/\g in{A/-90,B/-90,C/90,H/60,K/-150,I/-45,D/90} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Vì $\triangle ABC$ vuông tại $A$ và $\widehat{B}=50^{\circ}$ nên $\widehat{ACB}=90^{\circ}-50^{\circ}=40^{\circ}$.
+			\item Vì $AC$ chung; $AB=CD$ (gt) và $\widehat{CAB}=\widehat{ACD}=90^{\circ}$ nên $\triangle ABC=\triangle CDA$.\\
+			Do đó $\widehat{ADC}=\widehat{ABC}$. Mà hai góc này ở vị trí so le trong nên $AD\parallel BC$.
+			\item Vì $\triangle ABC=\triangle CDA$ nên $\widehat{CAD}=\widehat{ACB}$.\\
+			Xét $\triangle ACK$ và $\triangle ACH$, ta có $AC$ chung; $\widehat{CAK}=\widehat{CAH}=90^{\circ}$ và $\widehat{CAK}=\widehat{CAH}$ (cmt) nên $\triangle AKC=\triangle AHC$. Do đó $AK=CH$.\\
+			Mà $AD=BC$ (cmt) nên $BH=BC-CH=AD-AK=DK$.
+			\item Vì $IC=IA$; $CD=AB$ (gt) và $\widehat{IAB}=\widehat{ICD}=90^{\circ}$ nên $\triangle IAB=\triangle ICD$.\\
+			Do đó $\widehat{DIC}=\widehat{AIB}$. Mà hai góc này ở vị trí đối đỉnh nên $B,I,D$ thẳng hàng.\hfill(1)\\
+			Vì $IC=IA$ (gt); $AK=CH$ (cmt) và $\widehat{ICH}=\widehat{IAK}$ (cmt) nên $\triangle IAK=\triangle ICH$.\\
+			Do đó $\widehat{HIC}=\widehat{AIK}$. Mà hai góc này ở vị trí đối đỉnh nên $K,I,H$ thẳng hàng.\hfill(2)\\
+			Từ (1) và (2) suy ra điều phải chứng minh.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Cho $\triangle A B C$ cân tại $A$. Trên tia đối của tia $B C$ lấy điểm $E$, trên tia đối của tia $C B$ lấy điểm $F$ sao cho $B E=C F$.
+	\begin{listEX}[1]
+		\item Chứng minh $\triangle A E F$ cân.
+		\item Vẽ $B H$ vuông góc với đường $A E$. Vẽ $C K$ vuông góc với đường $A F$. Chứng minh $\triangle E B H=\triangle F C K$.
+		\item Các đường thẳng $H B$ và $K C$ cắt nhau tại $I$. Tam giác $I H K$ là tam giác gì? Tại sao?
+		\item Khi $\widehat{B A C}=60^{\circ}$ và $B E=C F=B C$, tính số đo các góc của tam giác $A E F$ và xác định dạng của tam giác $I B C$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{2}
+				\path
+				(0,0) coordinate (h)
+				+(90:2*\h) coordinate (A)
+				+(180:\h) coordinate (B)
+				+(0:\h) coordinate (C)
+				+(0:1.5*\h) coordinate (F)
+				+(180:1.5*\h) coordinate (E)
+				($(A)!(B)!(E)$) coordinate (H)
+				($(A)!(C)!(F)$) coordinate (K)
+				(intersection of B--H and C--K) coordinate (I)
+				;
+				\pgfresetboundingbox
+				\draw 
+				(A)--(B)--(C)--cycle
+				(B)--(E)--(A)--(F)--(C)
+				(H)--(I)--(K)--cycle
+				;
+				\tkzMarkSegments[pos=0.5,mark=||,size=5](A,B A,C)
+				\tkzMarkSegments[pos=0.5,mark=|,size=5](B,E C,F)
+				\tkzMarkRightAngles[size=0.3](B,H,A C,K,A)
+				\foreach \p/\g in{A/90,B/-90,C/-90,F/-90,E/-90,I/-90,H/150,K/30} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+				%			\path (current bounding box.south) node[below]{\bfseries a)};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Vì $\triangle ABC$ cân tại $A$ nên $\widehat{ABC}=\widehat{ACB}$, suy ra
+			\[
+			\widehat{ABE}=180^{\circ}-\widehat{ABC}=180^{\circ}-\widehat{ACB}=\widehat{ACF}.
+			\]
+			Ta có $AB=AC$ (do $\triangle ABC$ cân tại $A$), $BE=CF$ (gt) và $\widehat{ABE}=\widehat{ACF}$ (cmt) nên $\triangle ABE=\triangle ACF$, do đó $AE=AF$. Suy ra $\triangle AEF$ cân tại $A$.
+			\item Vì $\triangle AEF$ cân tại $A$ nên $\widehat{AEF}=\widehat{AFE}$.\\
+			Ta có $BE=CF$ (gt), $\widehat{BEH}=\widehat{CFK}$ (cmt), $\widehat{BHE}=\widehat{CKF}=90^{\circ}$ (gt) nên $\triangle E B H=\triangle F C K$.
+			\item Vì $\triangle E B H=\triangle F C K$ nên $\widehat{EBH}=\widehat{FCK}$.\hfill(1)\\
+			Lại có $\widehat{FCK}=\widehat{ICB}$, $\widehat{EBH}=\widehat{IBC}$ (đối đỉnh).\hfill(2)\\
+			Từ (1) và (2) suy ra $\widehat{ICB}=\widehat{IBC}$, nên $\triangle IBC$ cân tại $I$. Do đó $IB=IC$.\\
+			Lại có $\widehat{AEF}=\widehat{AFE}$ nên $HB=CK$. Do đó 
+			\[
+			IH=IB+BH=IC+CK=IK.
+			\]
+			Suy ra $\triangle IHK$ cân tại $I$.
+			\item Khi $\widehat{BAC}=60^{\circ}$ và $BE=CF=BC$:
+			\begin{center}
+				\begin{tikzpicture}
+					\def\h{3}
+					\def\goc{60}
+					\path
+					(0,0) coordinate (B)
+					+(\goc:2*\h) coordinate (b)
+					++(0:\h) coordinate (C)
+					+(180-\goc:\h) coordinate (c)
+					($(B)!1/2!(C)$) coordinate (H)
+					(intersection of B--b and C--c) coordinate (A)
+					($(B)+(180:\h)$) coordinate (E)
+					($(C)+(0:\h)$) coordinate (F)
+					($(A)!(B)!(E)$) coordinate (H)
+					($(A)!(C)!(F)$) coordinate (K)
+					(intersection of B--H and C--K) coordinate (I)
+					;
+					\pgfresetboundingbox
+					\draw 
+					(A)--(B)--(C)--cycle
+					(B)--(E)--(A)--(F)--(C)
+					(H)--(I)--(K)--cycle
+					;
+					\tkzMarkSegments[pos=0.75,mark=|,size=5](A,B A,C)
+					\tkzMarkSegments[pos=0.5,mark=|,size=5](B,E C,F B,C)
+					\tkzMarkRightAngles[size=0.3](B,H,A C,K,A)
+					\foreach \p/\g in{A/90,B/-90,C/-90,F/-90,E/-90,I/-90,H/150,K/30} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+					\path
+					(A) node[shift={(-90:5mm)}]{$60^{\circ}$}
+					;
+				\end{tikzpicture}
+			\end{center}
+			Vì $\triangle ABC$ cân và $\widehat{BAC}=60^{\circ}$ nên $\triangle ABC$ đều. Do đó $AB=BC=CA$ và $\widehat{ABC}=\widehat{ACB}=60^{\circ}$. Suy ra
+			\[
+			\widehat{ABE}=180^{\circ}-60^{\circ}=120^{\circ}\text{ và }\widehat{ACF}=180^{\circ}-60^{\circ}=120^{\circ}.
+			\]
+			Vì $BE=BA$ nên $\triangle BEA$ cân tại $B$, do đó $\widehat{BEA}=\widehat{BAE}=(180^{\circ}-120^{\circ}):2=30^{\circ}$.\\
+			Vì $CA=CF$ nên $\triangle CFA$ cân tại $C$, do đó $\widehat{CFA}=\widehat{CAF}=(180^{\circ}-120^{\circ}):2=30^{\circ}$.\\
+			Suy ra $\widehat{EAF}=30^{\circ}+60^{\circ}+30^{\circ}=120^{\circ}$.\\
+			Vì $\triangle CKF$ vuông tại $K$ nên $\widehat{KCF}=90^{\circ}-\widehat{KFC}=90^{\circ}-30^{\circ}=60^{\circ}$.\\
+			Vì $\triangle BHE$ vuông tại $H$ nên $\widehat{HBE}=90^{\circ}-\widehat{HEB}=90^{\circ}-30^{\circ}=60^{\circ}$.\\
+			Ta có $\widehat{ICB}=\widehat{KCF}=60^{\circ}$ và $\widehat{IBC}=\widehat{HBE}=60^{\circ}$ (đối đỉnh) nên $\triangle IBC$ đều.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Cho góc $\widehat{m On}$ bằng $100^{\circ}$, tia $O x$ là tia phân giác góc $\widehat{mOn}$. Lấy điểm $H$ thuộc tia $O x$, đường thẳng vuông góc với $O H$ tại $H$ cắt các tia $O m, O n$ lần lượt tại $A, B$.
+	\begin{listEX}[1]
+		\item Chứng minh $H A=H B, O A=O B$.
+		\item Tính số đo các góc của tam giác $O A B$.
+		\item Trên tia $O x$ lấy điểm $C$ sao cho $\widehat{H B C}=60^{\circ}$. Chứng minh tam giác $A B C$ đều.
+		\item Trên cạnh $B C$ lấy điểm $E$ sao cho $B E=B O$. Chứng minh $A B=O E$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{3}
+				\def\goc{100}
+				\def\goce{((180-\goc)/2)+60}
+				\path
+				(0,0) coordinate (O)
+				+(0:2*\h) coordinate (m)node[below]{$m$}
+				+(\goc:1.8*\h) coordinate (n)node[left]{$n$}
+				;
+				\path
+				let \p1 =($(O)-(m)$), \p2 =($(O)-(n)$),
+				\n1 = {veclen(\x1,\y1)}, \n2 = {veclen(\x2,\y2)}
+				in coordinate (x) at ($ (m)!scalar(\n1/(\n1+\n2))!(n)$);
+				\path
+				($(O)!.7!(x)$) coordinate (H)
+				($(H)!1!90:(O)$) coordinate (a)
+				($(H)!1!-90:(O)$) coordinate (b)
+				(intersection of O--m and H--a) coordinate (A)
+				(intersection of O--n and H--b) coordinate (B)
+				($(B)!1!60:(H)$) coordinate (c)
+				($(B)!1!\goce:(O)$) coordinate (E)
+				(intersection of O--x and B--c) coordinate (C)
+				;
+				\pgfresetboundingbox
+				\draw (O) -- (x)--($(O)!2.5!(x)$)node[right]{$x$} (m)--(O)--(n)
+				(A)--(C)--(B)--cycle
+				(O)--(E)
+				;
+				\tkzMarkSegments[pos=0.5,mark=||,size=5](B,O B,E)
+				\tkzMarkAngles[arc=l,size=0.5cm](A,O,C)
+				\tkzMarkAngles[arc=l,size=0.75cm](C,O,B)
+				\foreach \a/\b/\c in {O/H/A,O/H/B}{\draw pic[draw,angle radius=2mm] {right angle = \a--\b--\c};}
+				\foreach \p/\g in{O/-120,H/0,A/-90,B/180,C/0,E/90} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Vì $Ox$ là phân giác $\widehat{mOn}$ nên $\widehat{mOx}=\widehat{nOx}=\dfrac{100^{\circ}}{2}=50^{\circ}$.\\
+			Xét tam giác $AOH$ và $BOH$, ta có:\\
+			$OH$ chung; $\widehat{AOH}=\widehat{BOH}$ (cmt); $\widehat{BHO}=\widehat{AHO}=90^{\circ}$ (gt) nên $\triangle AHO=\triangle BHO$.\\
+			Do đó $HA=HB$ và $OA=OB$.
+			\item Vì $OA=OB$ nên $\triangle OAB$ cân tại $O$, suy ra $\widehat{OAB}=\widehat{OBA}$.\\
+			Xét $\triangle OAB$, ta có
+			\[
+			\widehat{OAB}+\widehat{OBA}+\widehat{AOB}=180^{\circ}\Rightarrow \widehat{OAB}=\widehat{OBA}=\dfrac{180^{\circ}-100^{\circ}}{2}=40^{\circ}.
+			\]
+			\item Ta có $HB=HA$ (cmt); $HC$ chung và $\widehat{CHB}=\widehat{CHA}=90^{\circ}$ nên $\triangle CHA=\triangle CHB$. Suy ra $CA=CB\Rightarrow \triangle CAB$ cân tại $C$.\\
+			Mà $\widehat{ABC}=60^{\circ}$ (gt) nên $\triangle CAB$ đều.
+			\item Ta có $\widehat{OBC}=\widehat{OBA}+\widehat{ABC}=40^{\circ}+60^{\circ}=100^{\circ}=\widehat{AOB}$.\\
+			Xét $\triangle AOB$ và $\triangle OBE$, ta có\\
+			$OA=OB=BE$ và $\widehat{OBC}=\widehat{AOB}$ (cmt) nên $\triangle AOB=\triangle OBE$, suy ra $AB=OE$.
+		\end{enumerate}
+	}
+\end{bt}
+\subsubsection{Bài tập tự luyện}
+\begin{bt}
+	Cho tam giác nhọn $A B C\ (A B<A C)$. Gọi $D$ là trung điểm của $B C$. Trên tia đối của tia $D A$ lấy điểm $M$ sao cho $D M=D A$.
+	\begin{listEX}[1]
+		\item Chứng minh $A C=B M$ và $A C \parallel  B M$.
+		\item Chứng minh $\triangle A B M=\triangle M C A$.
+		\item Kẻ $A H \perp B C, M K \perp B C\ (H, K \in B C)$. Chứng minh $B K=C H$.
+		\item Chứng minh $H M \parallel  A K$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{4}
+				\def\gocb{60}
+				\def\gocc{70}
+				\path
+				(0,0) coordinate (A)
+				+(\gocb:2*\h) coordinate (a)
+				++(0:\h) coordinate (C)
+				+(180-\gocc:\h) coordinate (c)
+				(intersection of A--a and C--c) coordinate (B)
+				($(B)!1/2!(C)$) coordinate (D)
+				($(D)!-1!(A)$) coordinate (M)
+				($(B)!(A)!(C)$) coordinate (H)
+				($(B)!(M)!(C)$) coordinate (K)
+				;
+				\pgfresetboundingbox
+				\draw 
+				(A)--(B)--(C)--cycle
+				(B)--(M)--(A)
+				(C)--(M)--(K)--(A)--(H)--(M)
+				;
+				\tkzMarkSegments[pos=0.5,mark=|,size=5](D,A D,M)
+				\foreach \a/\b/\c in {A/H/C,M/K/B}{\draw pic[draw,angle radius=3mm] {right angle = \a--\b--\c};}
+				\foreach \p/\g in{A/180,B/90,C/-90,D/-30,M/90,H/0,K/180} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Xét $\triangle DBM$ và $\triangle DCA$, ta có\\
+			$DA=DM$ (gt); $DC=DB$ (vì $D$ là trung điểm $BC$); $\widehat{CDA}=\widehat{BDM}$ (đối đỉnh) nên $\triangle DBM=\triangle DCA$. Suy ra $AC=BM$ và $\widehat{DBM}=\widehat{DCA}$.\\
+			Mà hai góc $\widehat{DBM}$ và $\widehat{DCA}$ ở vị trí so le trong nên $AC\parallel BM$.
+			\item Vì $\triangle DBM=\triangle DCA$ nên $\widehat{DAC}=\widehat{DMB}$.\\
+			Xét $\triangle ABM$ và $\triangle MCA$, ta có\\
+			$AM$ chung; $AC=BM$ (cmt); $\widehat{MAC}=\widehat{AMB}$ (cmt) nên $\triangle ABM=\triangle MCA$.
+			\item Xét $\triangle DKM$ và $\triangle DHA$, ta có\\
+			$DA=DM$ (gt); $\widehat{ADH}=\widehat{MDK}$ (đối đỉnh) và $\widehat{AHD}=\widehat{MKD}=90^{\circ}$ nên $\triangle ADH=\triangle MDK$. Suy ra $DH=DK$.\\
+			Mà $DB=DC$ (gt) nên $BK=DB-DK=DC-DH=CH$.
+			\item Xét $\triangle DKA$ và $\triangle DHM$, ta có\\
+			$DA=DM$ (gt); $\widehat{ADK}=\widehat{MDH}$ (đối đỉnh) và $DH=DK$ (cmt) nên $\triangle ADK=\triangle MDH$. Suy ra $\widehat{DMH}=\widehat{DAK}$.\\
+			Mà hai góc này ở vị trí so le trong nên $AK\parallel MH$.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Cho tam giác $A B C$. Gọi $D$ là trung điểm của $A B, E$ là trung điểm của $B C$. Trên tia đối của tia $D E$ lấy điểm $K$ sao cho $D K=D E$.
+	\begin{listEX}[1]
+		\item Chứng minh $\triangle B D E=\triangle A D K$ và $A K \parallel  B C$.
+		\item Chứng minh $\triangle A K E=\triangle E C A$.
+		\item Cho $\widehat{A}=65^{\circ}, \widehat{C}=55^{\circ}$. Tính số đo các góc của $\triangle D A K$.
+		\item Gọi $I$ là trung điểm của $A E$. Chứng minh $I$ là trung điểm của $C K$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{4}
+				\def\gocb{60}
+				\def\gocc{55}
+				\path
+				(0,0) coordinate (B)
+				+(\gocb:2*\h) coordinate (b)
+				++(0:\h) coordinate (C)
+				+(180-\gocc:\h) coordinate (c)
+				(intersection of B--b and C--c) coordinate (A)
+				($(B)!1/2!(A)$) coordinate (D)
+				($(B)!1/2!(C)$) coordinate (E)
+				($(D)!-1!(E)$) coordinate (K)
+				($(A)!1/2!(E)$) coordinate (I)
+				;
+				\pgfresetboundingbox
+				\draw 
+				(A)--(B)--(C)--cycle
+				(A)--(K)--(E)--cycle
+				(C)--(K)
+				;
+				\tkzMarkSegments[pos=0.5,mark=|,size=5](D,A D,B)
+				\tkzMarkSegments[pos=0.5,mark=||,size=5](E,B E,C)
+				\tkzMarkSegments[pos=0.5,mark=|||,size=5](D,K D,E)
+				\tkzMarkSegments[pos=0.5,mark=x,size=5](I,A I,E)
+				\foreach \p/\g in{A/90,B/180,C/0,D/180,E/-90,K/90,I/0} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Vì $DA=DB$ (gt); $DE=DK$ (gt); $\widehat{BDE}=\widehat{ADK}$ (đối đỉnh) nên $\triangle BDE=\triangle ADK$. Suy ra $\widehat{DKA}=\widehat{DEB}$.\\
+			Mà hai góc này ở vị trí so le trong nên $AK\parallel BE$, hay $AK\parallel BC$.
+			\item Vì $AK\parallel BC$ nên $\widehat{KAE}=\widehat{AEC}$.\\
+			Vì $EB=EC$ (gt) nên $EC=AK$.\\
+			Xét $\triangle AKE$ và $\triangle CEA$, ta có\\
+			$AK=CE$ (cmt); $AE$ chung và $\widehat{KAE}=\widehat{AEC}$ nên $\triangle AKE=\triangle CEA$.
+			\item Vì $\widehat{A}=65^{\circ}$, $\widehat{C}=55^{\circ}$ nên $\widehat{B}=180^{\circ}-65^{\circ}-55^{\circ}=60^{\circ}$.\\
+			Vì $\triangle AKE=\triangle CEA$ (cmt) nên $\widehat{AEK}=\widehat{EAC}$. Mà hai góc này ở vị trí so le trong nên $AC\parallel KE$. Suy ra $\widehat{KEB}=\widehat{ACB}=55^{\circ}$.\\
+			Vì $AK\parallel BE$ nên $\widehat{DAK}=\widehat{B}=60^{\circ}$ và $\widehat{DKA}=\widehat{DEB}=55^{\circ}$.\\
+			Vì $KE\parallel AC$ nên $\widehat{KDA}=\widehat{A}=65^{\circ}$.
+			\item Vì $EC=AK$ (cmt); $IE=IA$ (gt) và $\widehat{IAK}=\widehat{IEC}$ (cmt) nên $\triangle IAK=\triangle IEC$.\\
+			Suy ra $\widehat{EIC}=\widehat{AIK}$ và $IC=IK$.\\
+			Mà $\widehat{EIC}$ và $\widehat{AIK}$ ở vị trí đối đỉnh nên $C,I,K$ thẳng hàng. Do đó $I$ là trung điểm của $CK$.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Cho tam giác $A B C$ cân tại $A$. Tia phân giác góc $B A C$ cắt cạnh $B C$ tai $M$.
+	\begin{listEX}[1]
+		\item Chứng minh $\triangle A M B=\triangle A M C$.
+		\item Kẻ $M E \perp A B\ (E \in A B), M F \perp A C\ (F \in A C)$. Chứng minh tam giác $A E F$ cân.
+		\item Chứng minh $A M \perp E F$.
+		\item Qua $B$ kẻ đường thẳng song song với $A C$ cắt đường thẳng $F M$ tại $I$. Chứng minh $B E=B I$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{4}
+				\def\gocb{70}
+				\def\gocc{\gocb}
+				\path
+				(0,0) coordinate (B)
+				+(\gocb:2*\h) coordinate (b)
+				++(0:\h) coordinate (C)
+				+(180-\gocc:\h) coordinate (c)
+				(intersection of B--b and C--c) coordinate (A)
+				($(B)!1/2!(C)$) coordinate (M)
+				($(A)!(M)!(B)$) coordinate (E)
+				($(A)!(M)!(C)$) coordinate (F)
+				($(B)+(C)-(F)$) coordinate (I)
+				(intersection of A--M and E--F) coordinate (K)
+				;
+				\pgfresetboundingbox
+				\draw 
+				(A)--(B)--(C)--cycle
+				(A)--(M)--(E)--(F)--(I)--(B)
+				;
+				\tkzMarkSegments[pos=0.5,mark=|,size=5](M,B M,C)
+				\foreach \a/\b/\c in {M/E/B,M/F/C}{\draw pic[draw,angle radius=3mm] {right angle = \a--\b--\c};}
+				\tkzMarkAngles[arc=l,size=0.75cm](M,A,C)
+				\tkzMarkAngles[arc=l,size=1cm](B,A,M)
+				\foreach \p/\g in{A/90,B/180,C/0,M/-90,E/160,F/20,I/-90,K/-45} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Vì $\triangle ABC$ cân tại $A$ nên $AB=AC$.\\
+			Ta có $MB=MC$ (gt); $AB=AC$ (cmt); $\widehat{BAM}=\widehat{CAM}$ (do $AM$ là phân giác) nên $\triangle AMB=\triangle AMC$.
+			\item Vì $\triangle ABC$ cân tại $A$ nên $\widehat{ABC}=\widehat{ACB}$.\\
+			Ta có $MB=MC$ (gt); $\widehat{ABC}=\widehat{ACB}$ (cmt); $\widehat{MEB}=\widehat{MFC}=90^{\circ}$ nên $\triangle MBE=\triangle MCF$. Suy ra $BE=CF$.\\
+			Lại có $AE=AB-BE=AC-CF=AF$, do đó $\triangle AEF$ cân tại $A$.
+			\item Gọi $K$ là giao điểm của $AM$ và $EF$. Ta có\\
+			$AE=AF$ (cmt); $AK$ chung và $\widehat{EAK}=\widehat{FAK}$ nên $\triangle EAK=\triangle FAK$.\\
+			Suy ra $\widehat{AKE}=\widehat{AKF}$. Mà $\widehat{AKE}+\widehat{AKF}=180^{\circ}$ nên $\widehat{AKE}=\widehat{AKF}=90^{\circ}$. Do đó $AM\perp EF$.
+			\item Ta có $MB=MC$ (gt); $\widehat{BMI}=\widehat{CMF} $ (đối đỉnh) và $\widehat{IBM}=\widehat{FCM} $ (so le trong) nên $\triangle MBI=\triangle MCF$.\\
+			Suy ra $FC=BI$. Mà $FC=BE$ nên $BI=BE$.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Cho tam giác $A B C$ vuông tại $A, \widehat{A C B}=30^{\circ}$. Tia phân giác của $\widehat{A B C}$ cắt cạnh $A C$ tại $M$. Lấy điểm $K$ trên cạnh $B C$ sao cho $B K=B A$.
+	\begin{listEX}[1]
+		\item Chứng minh $\triangle A B M=\triangle K B M$.
+		\item Gọi $E$ là giao điểm của các đường thẳng $A B$ và $K M$. Chứng minh $\triangle M E C$ cân.
+		\item Chứng minh tam giác $B E C$ đều.
+		\item Kẻ $A H \perp E M\ (H \in E M)$. Các đường thẳng $A H$ và $E C$ cắt nhau tại $N$. Chứng minh $K N \perp A C$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{4}
+				\def\goca{90}
+				\def\gocc{30}
+				\path
+				(0,0) coordinate (A)
+				+(\goca:2*\h) coordinate (a)
+				++(0:\h) coordinate (C)
+				+(180-\gocc:\h) coordinate (c)
+				(intersection of A--a and C--c) coordinate (B)
+				%			($(B)!1/2!(C)$) coordinate (M)
+				
+				%			($(A)!(M)!(C)$) coordinate (F)
+				%			($(B)+(C)-(F)$) coordinate (I)
+				%			
+				;
+				\path
+				let \p1 =($(B)-(A)$), \p2 =($(B)-(C)$),
+				\n1 = {veclen(\x1,\y1)}, \n2 = {veclen(\x2,\y2)}
+				in coordinate (M) at ($ (A)!scalar(\n1/(\n1+\n2))!(C) $)
+				($(B)!(M)!(C)$) coordinate (K)
+				(intersection of A--B and K--M) coordinate (E)
+				($(E)!(A)!(M)$) coordinate (H)
+				(intersection of A--H and E--C) coordinate (N)
+				;
+				\pgfresetboundingbox
+				\draw 
+				(A)--(B)--(C)--cycle
+				(B)--(M)--(K)
+				(C)--(E)--(A)--(N)--(K) (E)--(M)
+				;
+				\tkzMarkSegments[pos=0.75,mark=||,size=5](B,A B,K)
+				\foreach \a/\b/\c in {B/A/C,A/H/M}{\draw pic[draw,angle radius=3mm] {right angle = \a--\b--\c};}
+				\tkzMarkAngles[arc=l,size=0.75cm](A,B,M)
+				\tkzMarkAngles[arc=l,size=1cm](M,B,C)
+				\foreach \p/\g in{A/180,B/90,C/0,M/-60,K/30,H/-90,E/180,N/-90} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Ta có $BA=BK$ (gt); $BM$ chung và $\widehat{MBA}=\widehat{MBK}$ (do $BM$ là phân giác) nên $\triangle ABM=\triangle KBM$.
+			\item Vì $\widehat{ACB}=30^{\circ}$ và $\triangle ABC$ vuông tại $A$ nên $\widehat{ABC}=90^{\circ}-30^{\circ}=60^{\circ}$.\\
+			Do đó $\widehat{MBA}=\widehat{MBK}=30^{\circ}$. Suy ra $\triangle MBC$ cân tại $M\Rightarrow MB=MC$.\hfill(1)\\
+			Vì $\triangle ABM=\triangle KBM$ nên $\widehat{MKB}=\widehat{MAB}=90^{\circ}$.\\
+			Xét $\triangle MKC$ vuông tại $K$, $\widehat{MCK}=30^{\circ}$ nên $\widehat{KMC}=90^{\circ}-30^{\circ}=60^{\circ}$.\\
+			Mà $\widehat{AME}=\widehat{KMC}=60^{\circ}$ (đối đỉnh).\\
+			Vì $\triangle MAE$ vuông tại $A$ nên $\widehat{MEA}=90^{\circ}-60^{\circ}=30^{\circ}$, suy ra $\widehat{MEA}=\widehat{MBA}=30^{\circ}$.\\ Do đó $\triangle MBE$ cân tại $M\Rightarrow MB=ME$.\hfill(2)\\
+			Từ (1) và (2) suy ra $MC=ME$, do đó $\triangle MEC$ cân tại $M$.
+			\item Vì $\widehat{AME}=60^{\circ}$ nên $\widehat{EMC}=180^{\circ}-60^{\circ}=120^{\circ}$.\\
+			Vì $\triangle MBC$ cân tại $M$ và $\widehat{MBC}=\widehat{MCB}=30^{\circ}$ nên $\widehat{BMC}=180^{\circ}-30^{\circ}-30^{\circ}=120^{\circ}$.\\
+			Xét $\triangle MBC$ và $\triangle MEC$, ta có\\
+			$MB=ME$ (cmt); $MC$ chung và $\widehat{EMC}=\widehat{BMC}=120^{\circ}$ nên $\triangle MBC=\triangle MEC$.\\
+			Suy ra $\widehat{MCE}=\widehat{MCB}=30^{\circ}$, do đó $\widehat{ECB}=30^{\circ}+30^{\circ}=60^{\circ}$.\\
+			Vì $\widehat{EBC}=60^{\circ}$ nên $\triangle EBC$ đều.
+			\item Vì $MB=MC$ và $EB=EC$ (cmt) nên $EK$ là đường trung trực của $BC$, suy ra $K$ là trung điểm $BC\Rightarrow KB=KC$.\\
+			Vì $BA=BK$ và $\widehat{ABK}=60^{\circ}$ nên $\triangle ABK$ đều, suy ra $KA=KB$.\\
+			Do đó $KA=KC$.\hfill(3)\\
+			Vì $MB=ME$ và $CB=CE$ (cmt) nên $CA$ là đường trung trực của $BE$, suy ra $A$ là trung điểm $BE\Rightarrow AB=AE$.\\
+			Vì $AH\perp EK$ và $BC\perp EK$ nên $AH\parallel BC$, suy ra $\widehat{EAN}=\widehat{EBC}=60^{\circ}$.\\
+			Do đó $\triangle EAN$ đều, suy ra $AN=NE=AE=\dfrac{BE}{2}=\dfrac{EC}{2}\Rightarrow NA=NC$.\hfill(4)\\
+			Từ (3) và (4) suy ra $KN$ là đường trung trực của $AC\Rightarrow KN\perp AC$.
+		\end{enumerate}
+	}
+\end{bt}
+\begin{bt}
+	Cho tam giác $A B C$ cân tại $A$. Lấy điểm $D$ thuộc cạnh $A B, E$ thuộc cạnh $A C$ sao cho $A D=A E$.
+	\begin{listEX}[1]
+		\item Chứng minh $B E=C D$.
+		\item Gọi $K$ là giao điểm của $B E$ và $C D$. Chứng minh tam giác $KBC$ cân.
+		\item Chứng minh $A K$ là tia phân giác góc $A$.
+	\end{listEX}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}
+				\def\h{4}
+				\def\tile{.7}
+				\def\gocb{70}
+				\def\gocc{\gocb}
+				\path
+				(0,0) coordinate (B)
+				+(\gocb:2*\h) coordinate (b)
+				++(0:\h) coordinate (C)
+				+(180-\gocc:\h) coordinate (c)
+				(intersection of B--b and C--c) coordinate (A)
+				($(A)!\tile!(B)$) coordinate (D)
+				($(A)!\tile!(C)$) coordinate (E)
+				(intersection of B--E and C--D) coordinate (K)
+				;
+				\pgfresetboundingbox
+				\draw 
+				(A)--(B)--(C)--cycle
+				(C)--(D) (B)--(E) (A)--(K)
+				;
+				\tkzMarkSegments[pos=0.5,mark=|,size=5](A,D A,E)
+				\foreach \p/\g in{A/90,B/180,C/0,D/160,E/20,K/-90} \draw[fill=black](\p) circle(1pt) node[shift=(\g:.3)]{\p};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item Vì $\triangle ABC$ cân tại $A$ nên $AB=AC$ và $\widehat{ABC}=\widehat{ACB}$. Lại có $AD=AE$ nên
+			\[
+			BD=BA-AD=AC-AE=CE.
+			\]
+			Ta có $BD=CE$, $\widehat{DBC}=\widehat{ECB}$ (cmt) và $BC$ chung nên $\triangle BDC=\triangle CEB$.\\
+			Suy ra $BE=CD$.
+			\item Vì $\triangle BDC=\triangle CEB$ nên $\widehat{DCB}=\widehat{EBC}$, hay $\widehat{KCB}=\widehat{KBC}$. Do đó $\triangle KBC$ cân tại $K$.
+			\item Vì $\triangle KBC$ cân tại $K$ nên $KB=KC$.\\
+			Lại có $BE=CD$ (cmt) nên $KD=CD-CK=BE-BK=KE$.\\
+			Xét $\triangle KAD$ và $\triangle KAE$, ta có\\
+			$AK$ chung; $AD=AE$ (gt); $KD=KE$ (cmt) nên $\triangle KAD=\triangle KAE$.\\
+			Suy ra $\widehat{KAD}=\widehat{KAE}$, do đó $AK$ là tia phân giác góc $A$.
+		\end{enumerate}
+	}
+\end{bt}

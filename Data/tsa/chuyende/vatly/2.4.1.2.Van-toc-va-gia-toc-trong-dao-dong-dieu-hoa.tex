@@ -1,0 +1,230 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{VẬN TỐC VÀ GIA TỐC TRONG DAO ĐỘNG ĐIỀU HÒA}
+	{2.4.1.2}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\subsubsection{Phương trình vận tốc của vật dao động điều hòa}
+\begin{itemize}
+	\item Khi học phép tính đạo hàm, chúng ta biết:
+	\[
+	v = \dfrac{\Delta x}{\Delta t} 
+	\]
+	(với $\Delta t$ rất nhỏ) chính là đạo hàm của li độ $x$ theo thời gian, kí hiệu là $x'$.
+	\item Khi $\Delta t$ rất nhỏ ta xác định được vận tốc tức thời.
+	\item Cho phương trình dao động:
+	\[
+	x = A\cos(\omega t + \varphi)
+	\]
+	\item Ta có vận tốc:
+	\[
+	v = x' = -\omega A\sin(\omega t + \varphi)
+	\]
+	Công thức trên là phương trình của vận tốc, có thể biến đổi như sau:
+	\[
+	v = \omega A \sqrt{1 - \cos^2(\omega t + \varphi)}
+	\]
+	Thay $x = A\cos(\omega t + \varphi)$ vào, ta được:
+	\[
+	v = \pm \omega \sqrt{A^2 - x^2}
+	\]
+	
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Vận tốc có thể dương hoặc âm (âm khi vật chuyển động ngược chiều dương trục $Ox$).
+		\begin{itemize}
+			\item Giá trị vận tốc đạt cực đại $v_{\mathrm{max}} = \omega A$ khi qua VTCB theo chiều dương.
+			\item Giá trị vận tốc đạt cực tiểu $v_{\mathrm{min}} = -\omega A$ khi qua VTCB theo chiều âm.
+		\end{itemize}
+		\item Tốc độ là độ lớn của vận tốc (tốc độ bằng trị tuyệt đối của vận tốc) nên tốc độ luôn dương hoặc bằng $0$.
+		\begin{itemize}
+			\item Tốc độ đạt cực tiểu $|v|_{\mathrm{min}} = 0$ khi ngang qua vị trí biên.
+			\item Tốc độ đạt cực đại $|v|_{\mathrm{max}} = \omega A$ khi ngang qua VTCB.
+		\end{itemize}
+		\item Tại vị trí biên vận tốc bằng $0$, vật đổi chiều chuyển động.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Đồ thị vận tốc}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		% Định nghĩa các biến
+		\def\A{1}         % Biên độ
+		\def\w{pi/2}    % Tần số góc (rad/s)
+		\def\p{0}         % Pha ban đầu (rad)
+		\pgfmathsetmacro \T{2*pi/\w} % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+		\def\xmax{6.5}
+		\def\xmin{0}
+		\def\ymax{2.5}
+		\def\ymin{-2.5}
+		% Grid
+		\draw[very thin,gray!30] (0,\ymin) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+		
+		% Trục
+		\draw[-stealth,thick] (\xmin,0) -- (\xmax,0) node[below] {$t$\,(s)};
+		\draw[-stealth,thick] (0,\ymin) -- (0,\ymax) node[right] {$x$\,(cm)};
+		
+		% Đồ thị li độ với biến
+		\draw[domain=0:6,samples=100,orange,thick]
+		plot (\x,{\A*1.5*cos(deg(\w*\x+\p))}) node[below] {};
+		
+		%Nhãn trục Ox
+		\foreach \x/\g/\l in {1/-90/\dfrac{T}{4},2/-90/\dfrac{T}{2},3/-90/\dfrac{3T}{4},4/-90/T}
+		\fill (\x,0) circle (1.5pt) + (\g:5mm) node {$\l$};
+		%Nhãn trục Oy
+		\foreach \y/\g/\l in {1.5/180/A,-1.5/180/-A}
+		\fill (0,\y) circle (1.5pt) + (\g:4mm) node {};
+		\path (0,1.5) node[left] {$A$}
+		(0,-1.5) node[left] {$-A$}
+		;
+		\path ($(current bounding box.south)+(0,-.5)$) node {Đồ thị li độ - thời gian};
+		
+	\end{tikzpicture}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		% Định nghĩa các biến
+		\def\A{1}         % Biên độ
+		\def\w{pi/2}    % Tần số góc (rad/s)
+		\def\p{0}         % Pha ban đầu (rad)
+		\pgfmathsetmacro \T{2*pi/\w} % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+		\def\xmax{6.5}
+		\def\xmin{0}
+		\def\ymax{2.5}
+		\def\ymin{-2.5}
+		% Grid
+		\draw[very thin,gray!30] (0,\ymin) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+		
+		% Trục
+		\draw[-stealth,thick] (\xmin,0) -- (\xmax,0) node[below] {$t$\,(s)};
+		\draw[-stealth,thick] (0,\ymin) -- (0,\ymax) node[right] {$v$\,(cm/s)};
+		
+		% Đồ thị li độ với biến
+		\draw[domain=0:6,samples=100,orange,thick]
+		plot (\x,{\A*1.5*cos(deg(\w*\x+\p+pi/2))}) node[below] {};
+		
+		%Nhãn trục Ox
+		\foreach \x/\g/\l in {1/-90/\dfrac{T}{4},2/-90/\dfrac{T}{2},3/-90/\dfrac{3T}{4},4/-90/T}
+		\fill (\x,0) circle (1.5pt) + (\g:5mm) node {$\l$};
+		%Nhãn trục Oy
+		\foreach \y/\g/\l in {1.5/180/\omega A,-1.5/180/-\omega A}
+		\fill (0,\y) circle (1.5pt) + (\g:4mm) node {};
+		\path (0,1.5) node[left] {$\omega A$}
+		(0,-1.5) node[left] {$-\omega A$}
+		;
+		\path ($(current bounding box.south)+(0,-.5)$) node {Đồ thị vận tốc - thời gian};
+		
+	\end{tikzpicture}
+	
+\end{center}
+\begin{itemize}
+	\item Đồ thị vận tốc - thời gian của một dao động điều hòa là hàm sin.
+	\item Vận tốc biến thiên điều hòa cùng tần số với li độ.
+	\item Vận tốc sớm pha $\dfrac{\pi}{2}$ so với li độ.
+	\item Độ dốc của tiếp tuyến với đồ thị li độ - thời gian sẽ cho thông tin về giá trị vận tốc tại thời điểm đó.
+\end{itemize}
+
+\subsubsection{Phương trình gia tốc}
+\begin{itemize}
+	\item Gia tốc tức thời của một vật được xác định bằng công thức:
+	\[
+	a = \dfrac{\Delta v}{\Delta t}
+	\]
+	(với $\Delta t$ rất nhỏ), tức là bằng đạo hàm của vận tốc theo thời gian, ký hiệu là $a = v'$.
+	\item Phương trình gia tốc là
+	\[
+	a = v' = -\omega^2 A\cos(\omega t + \varphi)
+	\]
+\end{itemize}
+\begin{itemize}
+	\item Giá trị gia tốc có thể dương hoặc âm.
+	\begin{itemize}
+		\item Giá trị gia tốc đạt cực tiểu $a_{\min} = -\omega^2 A$ khi $x = A$ (ở biên dương).
+		\item Giá trị gia tốc đạt cực đại $a_{\max} = \omega^2 A$ khi $x = -A$ (ở biên âm).
+	\end{itemize}
+	\item Độ lớn gia tốc bằng trị tuyệt đối của gia tốc nên luôn dương hoặc bằng $0$.
+	\begin{itemize}
+		\item Độ lớn gia tốc đạt cực tiểu $|a|_{\min} = 0$ khi vật qua VTCB.
+		\item Độ lớn gia tốc đạt cực đại $|a|_{\max} = \omega^2 A$ khi vật đến biên.
+	\end{itemize}
+	\item Véctơ gia tốc luôn hướng về vị trí cân bằng.
+	\item Sự nhanh chậm của chuyển động.
+	\begin{itemize}
+		\item Vật chuyển động \textit{chậm dần} ($v$ và $a$ ngược chiều) ứng với quá trình từ VTCB ra biên.
+		\item Vật chuyển động \textit{nhanh dần} ($v$ và $a$ cùng chiều) ứng với quá trình từ biên về VTCB. 
+	\end{itemize}
+\end{itemize}
+\subsubsection{Đồ thị gia tốc}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		% Định nghĩa các biến
+		\def\A{1}         % Biên độ
+		\def\w{pi/2}    % Tần số góc (rad/s)
+		\def\p{0}         % Pha ban đầu (rad)
+		\pgfmathsetmacro \T{2*pi/\w} % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+		\def\xmax{7}
+		\def\xmin{0}
+		\def\ymax{2.5}
+		\def\ymin{-2.5}
+		% Grid
+		\draw[very thin,gray!30] (0,\ymin) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+		
+		% Trục
+		\draw[-stealth,thick] (\xmin,0) -- (\xmax,0) node[below] {$t$\,(s)};
+		\draw[-stealth,thick] (0,\ymin) -- (0,\ymax) node[right] {$a$\,(cm/s$^2$)};
+		
+		% Đồ thị li độ với biến
+		\draw[domain=0:6,samples=100,orange,thick]
+		plot (\x,{\A*1.5*cos(deg(\w*\x+\p+pi))}) node[below] {};
+		
+		%Nhãn trục Ox
+		\foreach \x/\g/\l in {1/-90/\dfrac{T}{4},2/-90/\dfrac{T}{2},3/-90/\dfrac{3T}{4},4/-90/T}
+		\fill (\x,0) circle (1.5pt) + (\g:5mm) node {$\l$};
+		%Nhãn trục Oy
+		\foreach \y/\g/\l in {1.5/180/\omega^2 A,-1.5/180/-\omega^2 A}
+		\fill (0,\y) circle (1.5pt) + (\g:5mm) node {};
+		\path 
+		(0,1.5) node[left] {$\omega^2 A$}
+		(0,-1.5) node[left] {$-\omega^2 A$}
+		;
+		\path ($(current bounding box.south)+(0,-.5)$) node {Đồ thị gia tốc - thời gian};
+		
+	\end{tikzpicture}
+	
+	
+\end{center}
+\begin{itemize}
+	\item Đồ thị gia tốc - thời gian của một dao động điều hòa là hàm sin.
+	\item Gia tốc biến thiên điều hòa cùng tần số với li độ và vận tốc.
+	\item Gia tốc sớm pha $\dfrac{\pi}{2}$ so với vận tốc.
+	\item Gia tốc ngược pha $\pi$ so với li độ.
+	\item Độ dốc của tiếp tuyến với đồ thị vận tốc - thời gian sẽ cho thông tin về giá trị vận tốc tại thời điểm đó.
+\end{itemize}
+
+\subsubsection{Hệ thức độc lập với thời gian}
+\begin{enumerate}
+	\item Li độ và vận tốc
+	\begin{eqnarray*}
+		&&\dfrac{x^2}{A^2}+\dfrac{v^2}{\omega^2A^2}=1\\
+		&&\dfrac{x^2}{A^2}+\dfrac{v^2}{v_{\max}^2}=1\\
+		&&x^2+\dfrac{v^2}{\omega^2}=A^2
+	\end{eqnarray*}
+	\item Vận tốc và gia tốc
+	\begin{eqnarray*}
+		&&\dfrac{v^2}{v_{\max}^2}+\dfrac{a^2}{a_{\max}^2}=1\\
+		&&\dfrac{v^2}{\omega^2 A^2}+\dfrac{a^2}{\omega^4A^2}=1\\
+		&&\dfrac{v^2}{\omega^2}+\dfrac{a^2}{\omega^4}=A^2
+	\end{eqnarray*}
+	\item Li độ và gia tốc
+	\begin{eqnarray*}
+		&&a=-\omega^2x
+	\end{eqnarray*}
+	\begin{luuy}
+		\begin{itemize}
+			\item Tùy theo cách biến đổi ta có thể thu được rất nhiều dạng hệ thức độc lập với thời gian khác.
+			\item Trước khi lựa chọn hệ thức độc lập thời gian ta cần tóm tắt các đại lượng đã biết và đại lượng chưa biết để tìm hệ thức phù hợp nhất. 
+		\end{itemize}
+	\end{luuy}
+\end{enumerate}

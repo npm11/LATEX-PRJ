@@ -1,0 +1,150 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{ĐẠI CƯƠNG VỀ HÀM SỐ VÀ ĐỒ THỊ}
+	{\chuyende}
+	{1.1.3.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Khái niệm hàm số}
+	\begin{itemize}
+		\item Nếu với mỗi giá trị của $x$ thuộc tập hợp số $\mathscr{D}$ có một và chỉ một giá trị tương ứng của $y$ thuộc tập số thực $\mathbb{R}$ thì ta có một hàm số.
+		\begin{itemize}
+			\item Ta gọi $x$ là \emph{biến số} và $y$ là \emph{hàm số} của $x$.
+			\item Tập hợp $\mathscr{D}$ được gọi là \emph{tập xác định} của hàm số.
+			\item Tập tất cả các giá trị $y$ nhận được, gọi là \emph{tập giá trị} của hàm số.
+		\end{itemize}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi $y$ là hàm số của $x$, ta có thể viết $y=f(x), y=g(x),\ldots$
+			\item Khi cho hàm số bằng công thức $y=f(x)$ mà không chỉ rõ tập xác định của nó thì ta quy ước tập xác định của hàm số là tập hợp tất cả các số thực $x$ sao cho biểu thức $f(x)$ có nghĩa.
+			\item Một hàm số có thể được cho bằng bảng, bằng biểu đồ, bằng công thức hoặc bằng mô tả.
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Đồ thị của hàm số}
+	\begin{itemize}
+		\item Đồ thị của hàm số $y=f(x)$ xác định trên tập $\mathscr{D}$ là tập hợp tất cả các điểm $M\left(x;f(x)\right)$ trên mặt phẳng toạ độ với mọi $x$ thuộc $\mathscr{D}$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Điểm $M(x_0;y_0)$ bất kỳ được gọi là thuộc đồ thị hàm số $y=f (x)\Leftrightarrow f(x_0)=y_0$.
+			\item Điểm $M(x_0;y_0)$ bất kỳ không thuộc đồ thị hàm số nếu $y=f (x)\Leftrightarrow f(x_0)\ne y_0$.
+			\item Điểm $M\in Ox$ thì $M(x_0;0)$.
+			\item Điểm $M\in Oy$ thì $M(0;y_0)$.
+			\item Cho điểm $M(x_0;y_0)$
+			\begin{itemize}
+				\item Khoảng cách từ $M$ đến trục $Ox: \mathrm{d}_{(M/Ox)}=|y_0|;$ 
+				\item Khoảng cách từ $M$ đến trục $Oy$
+				$\mathrm{d}_{(M/O y)}=|x_0|$. 
+				\item Khoảng cách từ $M$ đến gốc tọa độ $O(0;0)$ là $\mathrm{d}_{(M;O)}=\sqrt{x_0^2+y_0^2}$.
+			\end{itemize}
+		\end{itemize}
+	\end{luuy}
+	
+	
+	\subsubsection{Sự đồng biến, nghịch biến của hàm số}
+	\begin{itemize}
+		\item Hàm số $y=f(x)$ được gọi là \emph{đồng biến (tăng)} trên khoảng $(a;b)$, nếu
+		\[\forall x_1,x_2 \in (a;b), x_1 < x_2 \Rightarrow f\left(x_1\right) < f\left(x_2\right).\]\vspace*{-18pt}
+		\item Hàm số $y=f(x)$ được gọi là \emph{nghịch biến (giảm)} trên khoảng $(a;b)$, nếu
+		\[\forall x_1,x_2 \in (a;b), x_1 < x_2 \Rightarrow f\left(x_1\right) > f\left(x_2\right).\] 
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\draw[->] (-1.5,0)--(4.5,0) node [below]{$x$};
+			\draw[->] (0,-1.5)--(0,5) node [left]{$y$};
+			\draw (2,-2)node{Đồ thị hàm số đồng biến} (1.8,2.7)node[red]{$y=f(x)$};
+			\draw[mauchuong,thick] (1.5,0.5)parabola (4,4);
+			\fill (0,0)circle (1pt)node[below left]{$O$};
+			\draw[dashed] (1.5,0) node[below] {$a$}--(1.5,0.5625) (4,0)node[below] {$b$}--(4,4);
+			\draw[->] (6.5,0)--(12.5,0) node [below]{$x$};
+			\draw[->] (8,-1.5)--(8,5) node [left]{$y$};
+			\draw (10,-2)node{Đồ thị hàm số nghịch biến} (10.5,1.1)node[red]{$y=f(x)$};		
+			\draw[thick,mauchuong] (9.3,4.0775) parabola (12,0.5);
+			\fill (8,0)circle (1pt)node[below left]{$O$};
+			\draw[dashed] (9.3,0)node[below] {$a$}--(9.3,4.0775) (12,0)node[below] {$b$}--(12,0.5);
+		\end{tikzpicture}
+	\end{center}
+	\begin{luuy}
+		\begin{itemize}
+			\item Đồ thị của một hàm số đồng biến trên khoảng $(a;b)$ là đường \lq\lq đi lên\rq\rq~từ trái sang phải.
+			\item Đồ thị của một hàm số nghịch biến trên khoảng $(a;b)$ là đường \lq\lq đi xuống\rq\rq~từ trái sang phải.
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Tính chẵn lẻ của hàm số}
+	\begin{itemize}
+		\item Cho hàm số $y=f(x)$ xác định trên $\mathscr{D}$. Khi đó:
+		\begin{itemize}
+			\item Hàm số $y=f(x)$ được gọi là hàm số chẵn nếu:
+			$\forall x \in \mathscr{D}$ thì $-x \in \mathscr{D}$ và $f(-x)=f(x)$.
+			\item Hàm số $y=f(x)$ được gọi là hàm số lẻ nếu
+			$\forall x \in \mathscr{D}$ thì $-x \in \mathscr{D}$ và $f(-x)=-f(x)$.
+		\end{itemize}
+	\end{itemize}
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Có những hàm số không chẵn, không lẻ.
+			\item Điều kiện cần để hàm số có tính chẵn, lẻ là tập xác định của nó có tính đối xứng qua điểm $0$.
+			\item Đồ thị của hàm số chẵn đối xứng nhau qua trục tung, đồ thị hàm số lẻ đối xứng nhau qua gốc tọa độ.
+		\end{itemize}
+	\end{luuy}
+	\begin{center}
+		\begin{tikzpicture}[scale=.8, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+			%Gán số liệu.
+			\def\xmin{-3};\def\ymin{-3};\def\xmax{3};\def\ymax{3};
+			%Gán tọa độ.
+			\coordinate (O) at (0,0);
+			%Trục Oxy.
+			\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+			\fill (O) node[below left]{$O$} circle(1pt);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Đồ thị hàm số lẻ};
+			%Giới hạn đồ thị.
+			\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+			\foreach \x in {-2,-1,1,2}{
+				\fill (\x,0) node[below]{} circle(1pt);
+			}
+			\foreach \y in {-2,-1,1,2}{
+				\fill (0,\y) node[left]{} circle(1pt);
+			}
+			%Vẽ đồ thị.
+			\draw[thick,samples=100,mauchuong] plot[domain=-3:3](\x,{(\x)^3-3*\x});
+			
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=.8, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+			%Gán số liệu.
+			\def\xmin{-3};\def\ymin{-1};\def\xmax{3};\def\ymax{5};
+			%Gán tọa độ.
+			\coordinate (O) at (0,0);
+			%Trục Oxy.
+			\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+			\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+			\fill (O) node[below left]{$O$} circle(1pt);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Đồ thị hàm số chẵn};
+			%Giới hạn đồ thị.
+			\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+			\foreach \x in {-2,-1,1,2}{
+				\fill (\x,0) node[below]{} circle(1pt);
+			}
+			\foreach \y in {1,2,3,4}{
+				\fill (0,\y) node[left]{} circle(1pt);
+			}
+			%Vẽ đồ thị.
+			\draw[thick,samples=100,mauchuong] plot[domain=-3:3](\x,{2*(\x)^2});
+			
+			
+		\end{tikzpicture}
+		
+		
+	\end{center}
+	
+\end{tomtat}

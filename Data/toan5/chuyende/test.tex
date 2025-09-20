@@ -1,0 +1,25 @@
+\begin{vd}
+	\immini{
+		Cho tam giác $ABC$ có $AB=25$ cm. Biết chiều cao $AH=16$ cm. Tính diện tích tam giác $ABC$.
+		\loigiai{
+			Diện tích hình tam giác $ABC$ là: 
+			$$\dfrac{25\times16}{2}\SP=200~\mathrm{(cm^2)}.$$
+			\UP Đáp số: $200$ cm$^2$
+			}
+		}
+	{
+		\begin{tikzpicture}[line join = round, line cap = round,scale=1] 
+			\path
+			(0,0) coordinate (B)
+			+(0:6) coordinate (C)
+			+(70:4) coordinate (A)
+			($(B)!(A)!(C)$) coordinate (H)
+			; 
+			\draw (A)--(B)--(C)--cycle
+			(A)--(H)
+			pic[draw, angle radius = 8pt]{right angle = C--H--A}
+			; 
+			\foreach \x/\g in {A/90,B/-90,C/-90,H/-90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	}
+\end{vd}

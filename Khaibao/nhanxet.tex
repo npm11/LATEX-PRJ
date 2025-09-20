@@ -1,0 +1,28 @@
+%%%===============Hộp lưu ý===============%%%
+\renewenvironment{nx}{\par\noindent%
+	%\begin{tikzpicture}[anchor=base,baseline=-7pt]
+	%\begin{scope}[rotate=-45,scale=0.65]
+	%	\draw[line width=1.25pt,magenta] (0,0)--+(0,-0.25) arc (180:360:0.1)--+(0,0.35) arc(0:180:0.115)--+(0,-0.5) arc (180:360:0.13)--+(0,0.4);
+	%\end{scope}
+	%\path (0.25,-0.15) node[font=\bfseries,anchor=west,outer sep=0pt,magenta]{Nhận xét:};%
+	%\end{tikzpicture}%
+	%\hspace*{-6pt}
+	\textbf{\textcolor{black}{\faCommentingO \fmmfamily\, \LARGE Nhận xét:}}%
+	\par
+}{}
+
+\newcommand{\nhanxet}[1]{\begin{nx} #1 \end{nx}}
+
+
+%%%===============Hộp lưu ý===============%%%
+\renewenvironment{luuy}{\par\noindent%
+	%\begin{tikzpicture}[anchor=base,baseline=-7pt]
+	%\begin{scope}[rotate=-45,scale=0.65]
+	%	\draw[line width=1.25pt,magenta] (0,0)--+(0,-0.25) arc (180:360:0.1)--+(0,0.35) arc(0:180:0.115)--+(0,-0.5) arc (180:360:0.13)--+(0,0.4);
+	%\end{scope}
+	%\path (0.25,-0.15) node[font=\bfseries,anchor=west,outer sep=0pt,magenta]{Nhận xét:};%
+	%\end{tikzpicture}%
+	%\hspace*{-6pt}
+	\textbf{\textcolor{black}{\faWarning \fmmfamily\, \LARGE Lưu ý:}}%
+	\par
+}{}

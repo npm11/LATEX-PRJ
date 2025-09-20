@@ -1,0 +1,337 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{MÔ TẢ VÀ BIỂU DIỄN DỮ LIỆU TRÊN CÁC BẢNG, BIỂU ĐỒ}
+	{XÁC SUẤT VÀ THỐNG KÊ}
+	{1.5.2.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Mô tả và biểu diễn dữ liệu bằng bảng}
+%%%
+\begin{itemize}
+	\item Bảng thống kê (gọi tắt là bảng) giúp ta biểu diễn dữ liệu một cách gọn gàng và thuận tiện cho việc phân tích dữ liệu
+	\begin{itemize}
+		\item Nếu chỉ cần phân tích một đặc tính (còn gọi là tiêu chí) của dữ liệu, 
+		ta dùng bảng có $2$ dòng (hoặc $2$ cột), gọi là \emph{bảng đơn}.
+		\item  Nếu cần phân tích 
+		nhiều đặc tính của dữ liệu, ta phải dùng những bảng nhiều hơn $2$ dòng và 
+		nhiều hơn $2$ cột, gọi là \emph{bảng hai chiều}.
+	\end{itemize}
+	\begin{center}
+		Bảng hai chiều\\
+		Số ca mắc bệnh sốt xuất huyết \\ở địa phương $X$ trong $3$ quý 
+		đầu năm $2023$\\[6pt]
+		{\everymath{}\color{black}
+		\begin{tabular}{|c|c|c|c|}
+			\hline
+			\diagbox{Số ca}{Quý}	& \color{magenta}$I$  &\color{magenta}$II$  &\color{magenta}$III$  \\
+			\hline
+			Dưới \textcolor{magenta}{$15$} tuổi	&\color{magenta}$220$  &\color{magenta}$285$  & \color{magenta}$327$ \\
+			\hline
+			Tổng số	&\color{magenta}$415$  &\color{magenta}$530$  & \color{magenta}$580$ \\
+			\hline
+		\end{tabular}
+		}
+	\end{center}
+\end{itemize}
+\subsubsection{Mô tả và biểu diễn dữ liệu bằng biểu đồ}
+\begin{itemize}
+	\item So với bảng thống kê, nhiều khi ta có thể nắm bắt thông tin nhanh chóng hơn qua 
+	quan sát một biểu đồ.
+	\item Cùng một dãy dữ liệu có thể được biểu diễn bằng những biểu đồ khác nhau (như 
+	biểu đồ tranh, biểu đồ cột, cột kép, biểu đồ hình quạt tròn, biểu đồ đoạn 
+	thẳng). Mỗi loại biểu đồ đều có những ưu điểm và hạn chế riêng của nó nên trong 
+	nhiều trường hợp ta phải chuyển từ dạng biểu diễn này sang dạng biểu diễn kia. 
+	Để chuyển như vậy, ta cần lựa chọn dạng biểu diễn phù hợp với dữ liệu và mục 
+	đích phân tích dữ liệu.
+	\begin{listEX}
+		\item \emph{Biểu đồ tranh} chỉ phù hợp với những dãy số liệu đơn giản, không quá lớn, được biểu diễn bằng các bảng đơn.
+		\item Đối với những dãy số liệu phức tạp hơn (chẳng hạn như có số thập phân hay số liệu lớn) thì \emph{biểu đồ cột} thuận tiện cho việc so sánh các số liệu.
+		\item Nếu nhu cầu so sánh từng cặp số liệu (thường được thống kê bằng một bảng hai chiều hoặc bằng hai bảng đơn) thì \emph{biểu đồ cột kép} là phương tiện biểu diễn phù hợp.
+		\item Để biểu thị tỉ lệ số liệu về từng bộ phận so với số liệu về toàn thể thì ta dùng \emph{biểu đồ hình quạt tròn}.
+		\item Nếu muốn biểu thị sự thay đổi số lượng của một đối tượng theo thời gian thì ta dùng \emph{biểu đồ đoạn thẳng}. Với loại biểu đồ này, trong một số trường hợp, ta còn có thể đưa ra dự đoán sự thay đổi của số liệu trong tương lai gần.
+	\end{listEX}
+\end{itemize}
+
+\begin{luuy}
+	\begin{itemize}
+		\item Ngoài việc chọn dạng biểu diễn phù hợp, ta phải chú ý đến tính hợp lí của dữ liệu. 
+		\item Nhiều yếu tố cần được quan tâm, chẳng hạn như:
+		\begin{itemize}
+			\item Dữ liệu có đúng định dạng không? Có phù hợp với thực tế không? Có sai sót gì không? Biểu đó có thể hiện chính xác dữ liệu không?
+			\item Dữ liệu có đại diện được cho tổng thể những đối tượng mà ta quan tâm hay không? Kết luận đưa ra từ bảng hay biểu đồ có hợp lí hay không?
+		\end{itemize}
+	\end{itemize}
+\end{luuy}
+
+\subsubsection{Tần số - Bảng tần số}
+\begin{itemize}
+	\item Tập hợp các dữ liệu thu thập được khi điều tra thống kê về một dấu hiệu nào đó được gọi là \textit{mẫu dữ liệu}, số giá trị (có thể lặp lại) của mẫu dữ liệu được gọi là \textit{kích thước mẫu} (hay cỡ mẫu).
+	\item Số lần xuất hiện một giá trị trong mẫu dữ liệu của dấu hiệu điều tra được gọi
+	là \textit{tần số của giá trị} đó.
+	\item \textit{Bảng tần số} là bảng biểu diễn dữ liệu, trong đó:
+	\begin{itemize}
+		\item Dòng (cột) thứ nhất ghi các giá trị khác nhau của dấu hiệu điều tra;
+		\item Dòng (cột) thứ hai ghi tần số của giá trị tương ứng ở dòng (cột) thứ nhất.
+	\end{itemize}
+\end{itemize}
+
+\begin{luuy}
+	\begin{itemize}
+		\item Trong bảng tần số với dữ liệu là số, người ta thường sắp xếp các giá trị từ nhỏ đến lớn (hoặc từ lớn đến nhỏ) và viết thêm tổng các tần số (tổng đó chính là kích thước mẫu).
+	\end{itemize}
+\end{luuy}
+
+\begin{nx}~\textbf{Ý nghĩa và vai trò của tần số}
+	\begin{itemize}
+		\item Tần số cho ta biết mỗi giá trị xuất hiện nhiều hay ít trong mẫu. 
+		\item Bảng tần số biểu diễn dữ liệu gọn gàng và thuận tiện cho việc so sánh, xác định những giá trị phổ biến hoặc rất ít xuất hiện để từ đó ta có thể đưa ra kết luận hợp lí.
+	\end{itemize}
+\end{nx}
+\subsubsection{Biểu đồ tần số}
+\begin{itemize}
+	\item Bảng tần số có thể được biểu thị bởi biểu đồ cột hoặc biểu đồ đoạn thẳng. Các biểu đồ này được gọi là \textit{biểu đồ tần số dạng cột} và \textit{biểu đồ tần số dạng đoạn thẳng}.
+\end{itemize}
+\begin{nx}
+	\textbf{Ý nghĩa thực tiễn của biểu đồ tần số}
+	\begin{itemize}
+		\item Biểu đồ tần số dạng cột biểu diễn một cách trực quan sự phân bố của dữ liệu. Nó cho ta biết dữ liệu tập trung nhiều nhất ở giá trị nào, ít xuất hiện nhất ở giá trị nào. Nó thuận tiện cho việc so sánh tần số của các giá trị hoặc xác định những giá trị đặc biệt trong mẫu dữ liệu.
+		\item Biểu đồ tần số dạng đoạn thẳng biểu thị rõ xu hướng thay đổi tần số các giá trị theo thời gian, giúp ta so sánh mức độ biến động của tần số.
+	\end{itemize}
+\end{nx}
+\begin{luuy}
+	\begin{itemize}
+		\item Khi biểu diễn bảng tần số bằng một biểu đồ hay khi đọc và phân tích dữ liệu trên các biểu đồ, ta phải chú ý đến đơn vị của trục tung, tránh đưa ra những kết luận không chính xác do chỉ căn cứ vào hình vẽ.
+		\item Khi vẽ biểu đồ, ta nên chọn đơn vị phù hợp cho trục tần số để có thể bắt đầu từ số $0$, không gây nhầm lẫn về thị giác.
+	\end{itemize}
+\end{luuy}
+
+
+\subsubsection{Tần số tương đối của một giá trị. Bảng tần số tương đối}
+\begin{itemize}
+	\item Đối với một giá trị của dấu hiệu điều tra, khi muốn so sánh sự có mặt nhiều hay ít của nó trong các mẫu dữ liệu có kích thước khác nhau thì ta phải dựa vào tỉ số giữa số lần xuất hiện giá trị đó trong mỗi mẫu với kích thước mẫu. 
+	\item Tỉ số này được gọi là tần số tương đối của giá trị đang nói đến. Như vậy
+	$$ \textrm{Tần số tương đối của một giá trị} = \dfrac{\textrm{Tần số của giá trị}}{\textrm{Tổng các tần số}}. $$
+\end{itemize}
+
+\begin{luuy}
+	\begin{itemize}
+		\item Giả sử dấu hiệu điều tra có các giá trị $x_1$, $x_2$, $\dots$, $x_k$ ($k$ là một số nguyên dương) và tần số tương ứng của chúng trong mẫu dữ liệu là $n_1$, $n_2$, $\dots$, $n_k$. \textit{Tần số tương đối} của giá trị $x_i$, ($i = 1$, $2$, $\dots$, $k$), kí hiệu $f_i$, là số được tính theo công thức
+		$$ f_i = \dfrac{n_i}{N} $$
+		trong đó $N = n_1 + n_2 + \cdots + n_k$ là tổng các tần số (tức là kích thước mẫu).
+		\item \emph{Bảng tần số tương đối} là bảng gồm hai dòng (cột), trong đó dòng (cột) thứ nhất ghi các giá trị của dấu hiệu điều tra, dòng (cột) thứ hai ghi tần số tương đối ứng với mỗi giá trị.
+		\item Người ta thường viết các tần số tương đối ở dạng $\%$ để không phải quy đồng mẫu số mỗi khi so sánh chúng và để thuận tiện cho việc đưa ra dự đoán về một vấn đề, một hiện tượng nào đó liên quan đến mẫu dữ liệu. Khi đó công thức tính tần số tương đối được viết là
+		$$ f_i = \dfrac{n_i}{N}\cdot 100\%.$$
+		\item Trong một mẫu dữ liệu, tổng các tần số tương đối luôn bằng $1$ nếu chúng được viết ở dạng thương của $n$, với $N$, và luôn luôn bằng $100\%$ nếu chúng được viết ở dạng phần trăm.
+		\item Bảng có cả dòng (cột) tần số và dòng (cột) tần số tương đối được gọi là bảng tần số - tần số tương đối. Chẳng hạn, bảng tần số - tần số tương đối của bảng dưới đây
+		\begin{center}
+			Tuổi của các thành viên lớp hội hoạ\\[6pt]
+			{\everymath{}\color{black}
+			\begin{tabular}{|l|c|c|c|c|c|c|c|}
+				\hline
+				Tuổi & \color{magenta}$9$ & \color{magenta}$10$ & \color{magenta}$11$ & \color{magenta}$12$ & \color{magenta}$13$ & \color{magenta}$14$ & Tổng\\
+				\hline
+				Tần số & \color{magenta}$10$ & \color{magenta}$4$ & \color{magenta}$6$ & \color{magenta}$2$ & \color{magenta}$12$ & \color{magenta}$6$ & \color{magenta}$N = 40$\\
+				\hline
+				Tần số tương đối (\%) & \color{magenta}$25$ & \color{magenta}$10$ & \color{magenta}$15$ & \color{magenta}$5$ & \color{magenta}$30$ & \color{magenta}$15$ & \color{magenta}$N = 100$\\
+				\hline
+			\end{tabular}
+			}
+		\end{center}
+	\end{itemize}
+\end{luuy}
+\begin{nx}
+	\textbf{Ý nghĩa của tần số tương đối}
+	\begin{itemize}
+		\item Tần số tương đối giúp ta hiểu rõ tỉ lệ xuất hiện nhiều hay ít của mỗi giá trị trong mẫu dữ liệu. Nếu như tần số chỉ cho phép so sánh phân bố của dữ liệu trong cùng một mẫu hay trong hai mẫu, có kích thước bằng nhau thì tần số tương đối là công cụ để so sánh phân bố của dữ liệu trong những mẫu không cùng kích thước.
+		\item Trong thực tiễn, nếu mẫu dữ liệu đại diện được cho tổng thể thì có thể sử dụng tần số tương đối của mẫu để đưa ra một kết luận hay một quyết định cho tổng thể. Điều này không thể làm được nếu chỉ dựa vào tần số.
+	\end{itemize}
+\end{nx}
+\subsubsection{Biểu đồ tần số tương đối}
+\begin{itemize}
+	\item Bảng tần số tương đối có thể được biểu thị bởi biểu đồ cột và biểu đồ hình quạt tròn. Các biểu đồ này được gọi là \textit{biểu đồ tần số tương đối} (dạng cột và dạng hình quạt tròn).
+	\item Cách vẽ biểu đồ tần số tương đối dạng hình quạt tròn 
+	\begin{itemize}
+		\item Trong biểu đồ hình quạt tròn, cả hình tròn biểu diễn cho tổng thể, ứng với $100\%$ dữ liệu. \item Mỗi hình quạt tròn biểu diễn cho một bộ phận của tổng thể ứng với tần số tương đối $f$ xác định.
+		\item Vì đường tròn là cung $360^\circ$ nên hình quạt tròn biểu diễn $1\%$ dữ liệu ứng với cung có số đo $\dfrac{360^\circ}{100} = 3{,}6^\circ$. Suy ra hình quạt tròn biểu diễn $f\%$ ứng với cung có số đo là $f\cdot 3{,}6^\circ$.
+	\end{itemize}
+\end{itemize}
+
+\begin{nx}
+	\begin{itemize}
+		\item Để vẽ biểu đồ tần số tương đối dạng hình quạt tròn, ta vẽ một hình tròn rồi chia nó thành các hình quạt biểu diễn các tần số tương đối. 
+		\item Hình quạt tròn biểu diễn tần số tương đối $f_i = a_i\%$ ứng với cung có số đo $a_i\cdot 3{,}6^\circ$.
+	\end{itemize}
+\end{nx}
+
+\begin{luuy}
+	\immini{
+	\begin{itemize}
+		\item Vì $f_i = \dfrac{n_i}{N}\cdot 100\%$ nên khi có bảng tần số thì ta có thể xác định hình quạt biểu diễn tần số tương đối $f_i$ qua cung có số đo $\dfrac{n_i}{N}\cdot 360^\circ$.
+		\item Để xác định cung khi biết số đo của nó, ta dựa vào tính chất sau: Trong đường tròn, số đo cung nhỏ $\wideparen{AmB}$ bằng số đo của góc ở tâm chắn cung đó, số đo cung lớn $\wideparen{AnB}$ bằng hiệu giữa $360^\circ$ và số đo cung $\wideparen{AmB}$ (Hình vẽ).
+		\item Đối với các bài toán vẽ biểu đồ hình quạt tròn, chỉ cần lập bảng tính các số đo cung rồi vẽ biểu đồ mà không cần giải thích cách lấy các điểm.
+	\end{itemize}
+	}{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\path 
+			(0,0) coordinate (O)
+			($(O)+(-15:2)$) coordinate (B)
+			($(O)+(80:2)$) coordinate (A)
+			;
+			\draw (A)--(O)--(B);
+			\draw (O) circle (2);
+			\fill (O) circle (1pt);
+			\pic[draw,angle radius=4mm,angle eccentricity=1.5] {angle = B--O--A};
+			\fill (2,1) node[above]{$m$};
+			\fill (-2.2,-0.6) node[above]{$n$};
+			\foreach \l/\g in {A/90,B/0}
+			\draw[fill=black] (\l) circle (1pt) +(\g:.3) node{$\l$};
+		\end{tikzpicture}
+	}
+\end{luuy}
+
+
+\subsubsection{Mẫu số liệu ghép nhóm. Tần số ghép nhóm}
+\begin{itemize}
+	\item Mẫu số liệu ghép nhóm là một mẫu mà các số liệu đã được ghép với nhau thành từng nhóm, theo một tiêu chí xác định.
+	\item Các nhóm thường có dạng $[a ; b)$, hoặc $(a ; b]$, hoặc $[a ; b]$. Hai số $a$, $b$ được gọi là các mút của nhóm. Nhóm $[a ; b)$ (tương ứng: $(a ; b]$ hoặc $[a ; b])$ gồm những giá trị $x$ thoả mãn điều kiện $a \leq x<b$ (tương ứng: $a<x \leq b$ hoặc $a \leq x \leq b$).
+	\item Số lần xuất hiện các giá trị thuộc một nhóm được gọi là tần số ghép nhóm của nhóm đó.
+	\item Mẫu số liệu ghép nhóm có thể được biểu diễn bởi một bảng gồm hai dòng (cột). Dòng (cột) thứ nhất dành cho việc viết các nhóm. Dòng (cột) thứ hai ghi tần số của nhóm tương ứng. Bảng này được gọi là bảng tần số ghép nhóm.
+	\item Ví dụ một bảng mẫu số liệu ghép nhóm
+	\begin{center}
+		Chiều cao của $40$ học sinh\\
+		{\everymath{}\color{black}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Chiều cao (cm) & \color{magenta}$\left[146;152\right)$ & \color{magenta}$\left[152;158\right)$ & \color{magenta}$\left[158;164\right)$ & \color{magenta}$\left[164;170\right)$ & Tổng \\
+			\hline
+			Tần số & \color{magenta}$7$ & \color{magenta}$18$ & \color{magenta}$9$ & \color{magenta}$6$ & \color{magenta}$N=40$ \\
+			\hline
+		\end{tabular}
+	}
+	\end{center}
+\end{itemize}
+
+\begin{nx}
+	\begin{itemize}
+		\item Việc ghép nhóm số liệu giúp ta trình bày mẫu số liệu được gọn gàng, nhất là với các dãy số liệu liên tục, có nhiều giá trị mà sự phân biệt các giá trị gán bằng nhau lại không cần thiết. Lúc quan sát mẫu số liệu ghép nhóm, thông tin về tần số của mỗi nhóm là yếu tố quan trọng
+		\item Trong nhiều bảng thống kê trên báo chí hoặc Internet, ta có thể gặp cách ghi các nhóm ghép bằng bất đẳng thức. Chẳng hạn, các nhóm $[146; 152)$, $[164; 170]$ trong Bảng trên có thể được viết là $146 \leq h<152{,}164 \leq h \leq 170$ (với $h$ là chiều cao).
+	\end{itemize}
+	
+\end{nx}
+
+\subsubsection{Tần số tương đối ghép nhóm}
+\begin{itemize}
+	\item Nếu mẫu số liệu gồm $k$ nhóm ($k$ là một số nguyên dương) và $n_1, n_2, \ldots, n_k$ là tần số của các nhóm thì tỉ số
+	\[f_i=\frac{n_i}{N}, i=1,2, \ldots, k\]
+	trong đó $N$ là kích thước mẫu, được gọi là tần số tương đối của nhóm thứ $i$.
+	\item Mẫu số liệu ghép nhóm có thể được biểu diễn bởi một bảng gồm hai dòng (cột), trong đó:
+	\begin{itemize}
+		\item Dòng (cột) thứ nhất viết các nhóm;
+		\item Dòng (cột) thứ hai viết tần số tương đối của nhóm tương ứng. Người ta gọi đó là bảng tần số tương đối ghép nhóm.
+	\end{itemize}
+	\item Một bảng có cả tần số ghép nhóm và tần số tương đối ghép nhóm được gọi là bảng tần số - tần số tương đối ghép nhóm.
+\end{itemize}
+\subsubsection{Biểu đồ tần số tương đối ghép nhóm dạng cột}
+\begin{itemize}
+	\item Để mô tả các bảng tần số tương đối ghép nhóm, ta có thể dùng biểu đồ tần số tương đối ghép nhóm dạng cột (histogram).
+	\item Hình vẽ ở dưới là biểu đồ tần số tương đối ghép nhóm dạng cột biểu diễn Bảng thống kê về thành tích của các vận động viên bơi.
+	\begin{center}
+		Bảng tần số tương đối ghép nhóm \\ thành tích bơi tự do $50$ m nam của $32$ vận động viên bơi\\
+		{\everymath{}\color{black}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (giây) & \color{magenta}$\left[24;26\right)$ & \color{magenta}$\left[26;28\right)$ & \color{magenta}$\left[28;30\right)$ & \color{magenta}$\left[30;32\right)$ & \color{magenta}$\left[32;34\right)$ \\
+			\hline
+			Tần số tương đối (\color{magenta}{$\%$})	& \color{magenta}$6{,}25$ & \color{magenta}$25$ & \color{magenta}$31{,}25$ & \color{magenta}$25$ & \color{magenta}$12{,}5$ \\
+			\hline
+		\end{tabular}
+	}
+	\end{center}
+\end{itemize}
+\begin{center}
+	\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,declare function={ab=3.5;bc=4.5; gocB=70;},yscale=0.1]
+		\draw[->,>=stealth] (0,0)--(8,0) node[below]{Thời gian (giây)};
+		\draw[->,>=stealth] (0,0)--(0,45) node[right]{$y$};
+		\foreach \x in {1,2,3,4,5,6} \draw[yscale=10] (\x,2pt)--(\x,-2pt);
+		\foreach \y in {20,25,40} \draw (2pt,\y)--(-2pt,\y)node [left] {$\y$};
+		\fill[gray!80] (1,0)node[below,black]{$24$}|-(2,6.25)--(2,0)node[below,black]{$26$}
+		(3,0)|-(4,31.25)--(4,0)node[below,black]{$30$}
+		(5,0)|-(6,12.5)--(6,0)node[below,black]{$34$}
+		;
+		\fill[gray!20] (2,0)|-(3,25)--(3,0)node[below,black]{$28$}
+		(4,0)|-(5,25)--(5,0)node[below,black]{$32$}
+		;
+		\draw[dashed] (0,6.25)--(1,6.25)
+		(0,12.5)--(5,12.5) (0,25)--(4,25) (0,31.25)--(3,31.25)
+		;
+		\draw (0,25)--(0,30)node[sloped,above=1,pos=0.1]{Tần số tương đối}
+		(0,31.25)node[left]{$31{,}25$} (0,6.25)node[left]{$6{,}25$}
+		(0,12.25)node[left]{$12{,}25$}
+		;
+	\end{tikzpicture}\\
+	Biểu đồ tần số tương đối ghép nhóm dạng cột \\ về thành tích bơi của $32$ vận động viên
+\end{center}
+
+\begin{itemize}
+	\item Cách vẽ
+	\begin{listEX}[1]
+		\item Vẽ hệ trục toạ độ $Oxy$;
+		\item Trên trục $Ox$, đánh dấu hai đầu mút của từng nhóm, từ đó xác định được các đoạn thẳng ứng với các nhóm, bắt đầu từ nhóm $[24 ; 26)$ cho tới $[32 ; 34]$;
+		\item Tại mỗi đoạn thẳng, dựng một hình chữ nhật có chiều cao biểu diễn tần số tương đối của nhóm tương ứng.
+	\end{listEX}
+\end{itemize}
+
+\subsubsection{Biểu đồ tần số tương đối ghép nhóm dạng đoạn thẳng}
+\begin{itemize}
+	\item Bảng số liệu trên cūng có thể được biểu diễn bởi một biểu đồ dạng khác như hình vẽ dưới đây, gọi là biểu đồ tần số tương đối ghép nhóm dạng đoạn thẳng.
+\end{itemize}
+\begin{center}
+	\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,declare function={ab=3.5;bc=4.5; gocB=70;},yscale=0.1]
+		\draw[->,>=stealth] (0,0)--(8,0) node[below]{Thời gian (giây)};
+		\draw[->,>=stealth] (0,0)--(0,45) node[right]{$y$};
+		\foreach \x in {1,2,3,4,5,6} \draw[yscale=10] (\x,2pt)--(\x,-2pt);
+		\foreach \y in {20,25,40} \draw (2pt,\y)--(-2pt,\y)node [left] {$\y$};
+		\draw[dashed] (0,6.25)--(1.5,6.25)--(1.5,0)
+		(0,12.5)--(5.5,12.5)--(5.5,0) 
+		(0,25)--(2.5,25)--(2.5,0) 
+		(0,25)--(4.5,25)--(4.5,0)
+		(0,31.25)--(3.5,31.25)--(3.5,0)
+		;
+		\draw[mauchuong,thick] (1.5,6.25)--(2.5,25)--(3.5,31.25)--(4.5,25)--(5.5,12.5);
+		\draw (1,0)node[below]{$24$}
+		(2,0)node[below]{$26$} (3,0)node[below]{$28$}
+		(4,0)node[below]{$30$} (5,0)node[below]{$32$}
+		(6,0)node[below]{$34$}
+		;
+		\fill[yscale=10,magenta] (1.5,0.625) circle (1.5pt)
+		(2.5,2.5) circle (1.5pt) (3.5,3.125) circle (1.5pt) 
+		(4.5,2.5) circle (1.5pt) (5.5,1.25) circle (1.5pt)
+		;
+		\draw (0,25)--(0,30)node[sloped,above=1,pos=0.1]{Tần số tương đối}
+		(0,31.25)node[left]{$31{,}25$} (0,6.25)node[left]{$6{,}25$}
+		(0,12.25)node[left]{$12{,}25$}
+		;
+	\end{tikzpicture}\\
+	 Biểu đồ tần số tương đối ghép nhóm dạng đoạn thẳng \\ về thành tích bơi của $32$ vận động viên
+\end{center}
+
+\begin{itemize}
+	\item Cách vẽ
+	\begin{listEX}[1]
+		\item Vẽ hệ trục toạ độ $Oxy$. Trên trục $Ox$, đánh dấu hai đầu mút của từng nhóm, từ đó xác định được các đoạn ứng với các nhóm, từ nhóm $[24;26)$ cho tới nhóm $[32;34]$;
+		\item Lấy các điểm $\left(c_i ; f_i\right)$, $i=1,2,3,4,5$; trong đó $c_i$ là trung bình cộng hai mút của nhóm thứ $i$ và $f_i$ là tần số tương đối của nhóm đó. Người ta gọi $c_i$ là giá trị dại diện của nhóm thứ $i$;
+		\item Vẽ các đoạn thẳng nối hai điểm $\left(c_i ; f_i\right)$ và $\left(c_{i+1} ; f_{i+1}\right)$ với $i=1,2,3,4$; ta thu được biểu đồ tần số tương đối ghép nhóm dạng đoạn thẳng biểu diễn dữ liệu cho trong Bảng số liệu.
+	\end{listEX}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Các bảng tần số ghép nhóm cūng có thể được biểu diển bởi biểu đồ tần số ghép nhóm dạng cột hoặc biểu đồ tần số ghép nhóm dạng đoạn thẳng. \item Cách vẽ hoàn toàn tương tự như đối với hai loại biểu đồ tần số tương đối ghép nhóm, trong đó thay trục tần số tương đối bởi trục tần số.
+	\end{itemize}
+\end{luuy}
+
+\end{tomtat}

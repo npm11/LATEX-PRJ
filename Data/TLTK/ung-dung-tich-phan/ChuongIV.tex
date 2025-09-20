@@ -1,0 +1,1411 @@
+\chapter{Một số ứng dụng của phép tính tích phân}
+Trong chương này, chúng tôi sẽ trình bày một số ứng dụng của phép tính tích phân trong thực tiễn như việc tính diện tích của các hình có hình dạng phức tạp trong mặt phẳng cũng như các mặt cong có hình dạng phức tạp trong không gian, tính thể tích của các khối và độ dài của các đường cong trong không gian; ứng dụng trong Vật lý; ứng dụng trong Sinh học và ứng dụng trong Kinh tế.
+\section{Ứng dụng của phép tính tích phân trong thực tiễn}
+\begin{bt}
+\immini{
+Một khu đất hình chữ nhật có chiều dài $100$ m và chiều rộng $60$ m, người ta làm một con đường rộng $2$ m nằm trọn trong khu đất đó (xem Hình vẽ). Biết rằng viền ngoài và viền trong của con đường là hai đường elip, các elip này có 
+}{
+\begin{tikzpicture}
+\draw[fill=gray!50] (-3.35,-2) rectangle (3.25,2);
+\draw[pattern=crosshatch dots gray] (0,0) ellipse (3.25 and 2);
+\draw[fill=white] (0,0) ellipse (2.75 and 1.5);
+\draw[<->] (-4,-2)--(-4,2) node[pos=.5,fill=white]{$60$m};
+\draw[<->] (-3.25,2.5)--(3.25,2.5) node[pos=.5,fill=white]{$100$m};
+\draw[<->] (0,1.5)--(0,2) node[pos=.5,right]{$2$m};
+\end{tikzpicture}
+}
+trục lớn và trục bé lần lượt song song với các cạnh của hình chữ nhật. Giả sử kinh phí cho mỗi mét vuông làm đường là $600.000$ đồng. Hãy tính tổng số tiền để làm con đường đó (số tiền được làm tròn đến hàng nghìn).
+\loigiai{
+Xét hệ trục $Oxy$ có gốc tọa độ $O$ trùng vào tâm của hình elip, các trục song song với các cạnh của hình chữ nhật. Khi đó, phương trình elip của đường viền bên ngoài  là $(E_{1}):\dfrac{x^{2}}{50^{2}}+\dfrac{y^{2}}{30^{2}}=1$ và phương trình đường viền bên trong là $(E_{2}): \dfrac{x^{2}}{48^{2}}+\dfrac{y^{2}}{28^{2}}=1$. Từ đó ta suy ra phần đồ thị của $(E_{1})$ nằm phía trên trục hoành có phương trình là $y=f_{1}(x)=30\sqrt{1-\dfrac{x^{2}}{50^{2}}}$ và phần đồ thị của $(E_{2})$ nằm phía trên trục hoành có phương trình là $y=f_{2}(x)=28\sqrt{1-\dfrac{x^{2}}{48^{2}}}$. Gọi $S_{1}$ là diện tích của $(E_{1})$ và $S_{2}$ là diện tích của $(E_{2})$ và $S$ là diện tích con đường. 
+
+Khi đó, $S=S_{1}-S_{2}=2\displaystyle\int\limits_{-50}^{50}30\sqrt{1-\dfrac{x^{2}}{50^{2}}}\mathrm{\ d}x-\displaystyle\int\limits_{-48}^{48}28\sqrt{1-\dfrac{x^{2}}{48^{2}}}\mathrm{\ d}x$.
+
+Xét tích phân $I=2\displaystyle\int\limits_{-a}^{a}b\sqrt{1-\dfrac{x^{2}}{a^{2}}}\mathrm{\ d}x$ ($a\geq b\geq 0$). Đặt $x=a\sin t$, $\left(-\dfrac{\pi}{2}\leq t\leq\dfrac{\pi}{2}\right)$ suy ra $\mathrm{\ d}x=a\cos t\mathrm{\ d}t$. Với $x=-a$ thì $t=-\dfrac{\pi}{2}$ và $x=a$ thì $t=\dfrac{\pi}{2}$. Do đó
+
+$I=2\displaystyle\int\limits_{-\dfrac{\pi}{2}}^{\dfrac{\pi}{2}}b\sqrt{1-\sin^{2}t}\cdot a\cos t\mathrm{\ d}t=2ab\displaystyle\int\limits_{-\dfrac{\pi}{2}}^{\dfrac{\pi}{2}}\cos^{2}t\mathrm{\ d}t=ab\displaystyle\int\limits_{-\dfrac{\pi}{2}}^{\dfrac{\pi}{2}}(1+\cos 2t)\mathrm{\ d}t$
+
+$=ab\left(t+\dfrac{\sin 2t}{2}\right)\Bigm\vert^{ \dfrac{\pi}{2}}_{-\dfrac{\pi}{2}}=\pi ab$.
+
+Như vậy $S=50\cdot 30\pi-48\cdot 28\pi=156\pi$. Từ đây, ta có tổng số tiền để làm con đường là $600.000\times 156\pi\simeq 294.053.000$ đồng.
+
+{\bfseries\itshape Chú ý:} Trong chương trình toán 2018, phương pháp đổi biến đã không còn được dạy cho học sinh nhưng bài toán này hoàn toàn có thể hướng dẫn học sinh giải quyết vì học sinh đã được học tính tích phân bằng máy tính cầm tay. Chỉ cần phân tích đến công thức $S=S_{1}-S_{2}$ thì rõ ràng có thể tính được gần đúng diện tích của con đường. Khi đó hoàn toàn có thể tính được chi phí để làm con đường một cách dễ dàng. 
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Ông Nam muốn làm cửa rào sắt có hình dạng và cách thước như hình vẽ. Chiều cao $OC=2$ m, $AM=BN=1,5$ m, chiều rộng mỗi cánh cửa $OM=ON=2,5$ m. Đường cong $ACB$ là một đường parabol. 
+}{
+\begin{tikzpicture}
+\def\f(#1){(-2/25)*(#1)^2+2}
+\path
+(0,0) coordinate (O)
+(0,2) coordinate (C)
+(-2.5,0) coordinate (M)
+(2.5,0) coordinate (N)
+(M)++(0,1.5) coordinate (A)
+(N)++(0,1.5) coordinate (B)
+;
+\draw[pattern=north east lines,smooth] (M)--(A) plot[domain=-2.5:2.5](\x,{\f(\x)})--(N)--(M) (O)--(C);
+\foreach \x/\g in {A/120,C/90,B/60,N/-45,M/-45,O/-90}\path (\x)+(\g:.4) node{$\x$};
+\end{tikzpicture}
+}
+
+Biết giá $1$ m$^{2}$ của cửa là $1.200.000$ đồng. Hỏi ông Nam phải trả bao nhiêu tiền để làm cái cửa sắt như vậy?
+\loigiai{
+\immini{
+Ta chọn hệ tọa độ như hình vẽ. Khi đó $A(-2,5;1.5)$, $B(2,5;1.5)$ và $C(0;2)$.. Giả sử đường cong $ABC$ có phương trình $y=ax^{2}+bx+c$ với $a,b,c\in\mathbb{R}$.
+
+Do parabol đi qua các điểm $A$, $B$ và $C$ nên ta có hệ phương trình:
+}{
+\begin{tikzpicture}
+\def\f(#1){(-2/25)*(#1)^2+2}
+\path
+(0,0) coordinate (O)
+(0,2) coordinate (C)
+(-2.5,0) coordinate (M)
+(2.5,0) coordinate (N)
+(M)++(0,1.5) coordinate (A)
+(N)++(0,1.5) coordinate (B)
+;
+\draw[pattern=north east lines,smooth] (M)--(A) plot[domain=-2.5:2.5](\x,{\f(\x)})--(N)--(M) (O)--(C);
+\draw[smooth] 
+plot[domain=-3:-2.5](\x,{\f(\x)}) plot[domain=2.5:3](\x,{\f(\x)})
+(-2.5,-1)--(-2.5,3) (2.5,-1)--(2.5,3)
+(C) node[above left]{$2$}
+(M) node[below left]{\footnotesize $-\dfrac{5}{2}$}
+(N) node[below left]{\footnotesize $\dfrac{5}{2}$}
+;
+\draw[->] (-3,0)--(3,0) node[below]{$x$};
+\draw[->] (0,-1)--(0,3) node[left]{$y$};
+\foreach \x/\g in {A/120,B/60,O/--135,C/60}\fill (\x) circle (1pt)+(\g:.4) node{$\x$};
+\end{tikzpicture}
+}
+
+$\begin{cases}a\cdot (-2,5)^{2}+b\cdot (-2,5)+c=1,5 \\ a\cdot (2,5)^{2}+b\cdot (2,5)+c=1,5 \\ c=2\end{cases}\Leftrightarrow \begin{cases}a=-\dfrac{2}{25} \\[1pt] b=0 \\ c=2\end{cases}$.
+
+Vậy $y=-\dfrac{2}{25}x^{2}+2$. Diện tích $S$ của cửa sắt là diện tích phần hình phẳng được giới hạn bởi đồ thị hàm số $y=-\dfrac{2}{25}x^{2}+2$, trục hoành và hai đường thẳng\\ $x=-2,5$, $x=2,5$.
+
+Do đó $S=\displaystyle\int\limits_{-2,5}^{2,5}\left(-\dfrac{2}{25}x^{2}+2\right)\mathrm{\ d}x=\left(-\dfrac{2}{75}x^{3}+2x\right)\Bigm\vert^{2,5}_{-2,5}=\dfrac{55}{6}$.
+
+Vậy số tiền mà ông Nam phải trả để làm cánh cửa sắt là
+
+$\dfrac{55}{6}\cdot 1.200.000=11.000.000$ đồng.
+}
+\end{bt}
+
+\begin{bt}
+Tại một khu dân cư, trong khoảng thời gian $10$ năm, người ta mô hình hóa được tỷ lệ sinh là hàm số $b(t)=2200e^{0,024t}$ và tỷ lệ chết là hàm số $d(t)=1460e^{0,018t}$, trong đó $t$ là thời gian tính theo năm. Tìm diện tích của hình phẳng nằm giữa hai đường cong này. Phần diện tích này  biểu thị cho điều gì?
+\loigiai{
+Với $0\leq t\leq 10$, ta có $b(t)>d(t)$ nên diện tích hình phẳng  nằm giữa hai đường cong này là
+
+\begin{align*}
+S&=\displaystyle\int\limits_{0}^{10}[b(t)-d(t)]\mathrm{\ d}t=\displaystyle\int\limits_{0}^{10}(2200e^{0,024t}-1460e^{0,018t})\mathrm{\ d}t \\
+&=\left[\dfrac{2200}{0,024}e^{0,024t}-\dfrac{1460}{0,018}e^{0,018t}\right]\Bigm\vert^{10}_{0} \\
+&=\left(\dfrac{275000}{3}e^{0,24}-\dfrac{730000}{9}e^{0,18}\right)-\left(\dfrac{275000}{3}-\dfrac{730000}{9}\right) \\
+&\simeq 8868 \text{ người}. \\
+\end{align*}
+
+Phần diện tích giữa hai đồ thị này biểu thị số người tăng thêm trong $10$ năm qua.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Giả sử có một chiếc ly nhỏ được tạo thành bằng cách quay đường cong parabol có phương trình $y=x^{2}$ từ điểm $(1;1)$ đến điểm $(2;4)$ quanh trục $Oy$ (như Hình vẽ). Tính diện tích xung quanh của chiếc ly này.
+
+\loigiai{
+Vì $y=x^{2}$ nên ta có $y'=2x$. 
+
+Suy ra $1+[y']^{2}=1+4x^{2}$. 
+}
+}{
+\begin{tikzpicture}
+\fill[left color=gray!70, right color=blue!50, middle color=white] (1,1) --plot[domain=-1:-2] (\x,{(\x)^2}) arc (180:0: 2 and .5)--plot[domain=2:1](\x,{(\x)^2}) arc (0:180:1 and .25);
+\fill[gray!80] (0,1) ellipse (1 and .25);
+\draw[->] (-3,0)--(3,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,5.5) node[left]{$y$};
+\draw[dashed] 
+(1,0) node[below]{$1$}--(1,1) node[right]{$(1;1)$}
+(2,0) node[below]{$2$}--(2,4) node[right]{$(2;4)$}
+(0,0) node[below left]{$O$}
+;
+\draw[left color=blue!60,right color=gray!70,middle color=white,opacity=.5] (-1,1) arc (180:360:1 and .25) --plot[domain=1:2](\x,{(\x)^2}) arc (360:180:2 and .5)--plot[domain=-2:-1](\x,{(\x)^2});
+\end{tikzpicture}
+}
+
+Vậy $S=\displaystyle\int\limits_{1}^{2}2\pi x\sqrt{1+[y']^{2}}\mathrm{\ d}x=2\pi\displaystyle\int\limits_{1}^{2}x\sqrt{1+4x^{2}}\mathrm{\ d}x$.
+
+Đặt $u=1+4x^{2}$ thì $S=\dfrac{\pi}{4}\displaystyle\int\limits_{5}^{17}\sqrt{u}\mathrm{\ d}u=\dfrac{\pi}{4}\cdot\dfrac{2}{3}u^{\dfrac{3}{2}}\Bigm\vert^{17}_{5}$
+
+$S=\dfrac{\pi}{6}\left(17\sqrt{17}-5\sqrt{5}\right)\simeq 30,85$ (đơn vị diện tích).
+\end{bt}
+
+\begin{bt}
+\immini{
+Một chiếc ruột xe máy được bơm căng tạo thành một khối xuyến mà các đường tròn có bán kính $r$ và $R$.
+\begin{enumerate}[a)]
+	\item Tính diện tích xung quanh của chiếc ruột xe máy này theo $r$ và $R$.
+	\item Tính thể tích của chiếc ruột xe máy này theo $r$ và $R$.
+\end{enumerate}
+}{
+\begin{tikzpicture}[scale=1]
+	%\clip (-4.5,-2.5) rectangle (4.5,2.5);
+	%	\draw[gray!50,xstep = 1, ystep = 1] (-5,0) grid (5,5);
+	\pic[scale=3,opacity=.2,rotate=0,anchor=south] (A) at (-10,-13.2) {hinhxuyen};
+	%\path (0,0) node{\includegraphics{Image/Baitoan4.5}};
+	\draw[dashed,magenta,thick] 
+	(0,0)--(3.5,0) node[pos=.5,above]{$R$}
+	--++(20:1) node[pos=.5,above left]{$r$}
+	;
+	\draw[thick,magenta] (3.5,0) circle (1);
+	\fill (3.5,0) circle (1.5pt)
+	(0,0) circle (1.5pt)
+	;
+\end{tikzpicture}
+}
+\loigiai{
+\begin{enumerate}[a)]
+\item Trong mặt phẳng $Oxy$, xét đường tròn có tâm là
+\immini{
+ điểm $(R;0)$, bán kính $r$ (xem Hình vẽ). Khi đó, khối xuyến đã cho trong đề bài chính là khối tròn xoay nhận được bằng cách quay đường tròn  này quanh trục $Oy$.
+
+Do đường tròn tâm $(R;0)$, bán kính $r$ nên nó có phương trình là 
+}{
+\begin{tikzpicture}
+\draw[->] (-.5,0)--(4,0) node[below]{$x$};
+\draw[->] (0,-1.75)--(0,2) node[left]{$y$};
+\fill (2,0) circle (1pt) node[below]{$(R;0)$};
+\draw (2,0) circle (1)
+(0,0) node[below left]{$O$}
+(1,0) node[above left]{\footnotesize $R-r$}
+(3,0) node[above right]{\footnotesize $R+r$}
+(2,1.5) node{$y=f(x)$}
+(2,-1.5) node{$y=g(x)$}
+(.05,1)--(-.05,1) node[left]{$r$}
+(.05,-1)--(-.05,-1) node[left]{$-r$}
+;
+\end{tikzpicture}
+}
+$(x-R)^{2}+y^{2}=r^{2}$. Từ đó suy ra $y=\pm\sqrt{r^{2}-(x-R)^{2}}$. Đặt $f(x)=\sqrt{r^{2}-(x-R)^{2}}$ và $g(x)=-\sqrt{r^{2}-(x-R)^{2}}$. Khi đó, một nửa diện tích xung quanh của khối xuyến sẽ được tạo ra bằng cách quay đường cong $f(x)=\sqrt{r^{2}-(x-R)^{2}}$ quanh trục $Oy$.
+
+Ta có$f'(x)=\dfrac{-(x-R)}{\sqrt{r^{2}-(x-R)^{2}}}\Rightarrow 1+[f'(x)]^{2}=1+\dfrac{(1-R)^{2}}{r^{2}-(x-R)^{2}}=\dfrac{r^{2}}{r^{2}-(x-R)^{2}}$.
+
+Vậy $S=2\displaystyle\int\limits_{R-r}^{R+r}2\pi x\sqrt{1+[f'(x)]^{2}}\mathrm{\ d}x=4\pi\displaystyle\int\limits_{R-r}^{R+r}\dfrac{rx\mathrm{\ d}x}{\sqrt{r^{2}-(x-R)^{2}}}$.
+
+Đặt $u=x-R$ thì $S=4\pi r\displaystyle\int\limits_{-r}^{r}\dfrac{u+R}{\sqrt{r^{2}-u^{2}}}\mathrm{\ d}u=4\pi r\displaystyle\int\limits_{-r}^{r}\dfrac{u\mathrm{\ d}u}{\sqrt{r^{2}-u^{2}}}+4\pi rR\displaystyle\int\limits_{-r}^{r}\dfrac{\mathrm{\ d}u}{\sqrt{r^{2}-u^{2}}}$.
+
+Do hàm số $\dfrac{u}{\sqrt{r^{2}-u^{2}}}$ lẻ và hàm số $\dfrac{1}{\sqrt{r^{2}-u^{2}}}$ chẵn nên
+
+$S=4\pi r\cdot 0+8\pi rR\displaystyle\int\limits_{0}^{r}\dfrac{\mathrm{\ d}u}{\sqrt{r^{2}-u^{2}}}=8\pi rR\left[\arcsin \dfrac{u}{r}\right]\Bigm\vert^{r}_{-r}=4\pi r^{2}R$.
+\item Trong mặt phẳng $Oxy$, xét đường tròn có tâm là $(R;0)$, bán kính $r$ (xem Hình vẽ).
+
+\immini{
+Thế thì, khối xuyến đã cho trong đề bài chính là khối tròn xoay nhận được bằng cách quay đường tròn này quanh trục $Oy$.
+
+Do đường tròn tâm $(R;0)$, bán kính $r$ nên nó có phương trình là
+
+$(x-R)^{2}+y^{2}=r^{2}$. Suy ra $x=R\pm\sqrt{r^{2}-y^{2}}$.
+}{
+\begin{tikzpicture}
+\draw[->] (-.5,0)--(4,0) node[below]{$x$};
+\draw[->] (0,-1.75)--(0,2) node[left]{$y$};
+\fill (2,0) circle (1pt) node[below]{$(R;0)$};
+\draw (2,0) circle (1)
+(0,0) node[below left]{$O$}
+(2,1.5) node[left]{$x=g(y)$}
+(2,1.5) node[right]{$x=f(y)$}
+(.05,1)--(-.05,1) node[left]{$r$}
+(.05,-1)--(-.05,-1) node[left]{$-r$}
+;
+\draw[thick] (2,1) arc (90:-90:1);
+\end{tikzpicture}
+}
+
+Đặt $f(y)=R+\sqrt{r^{2}-y^{2}}$ và $g(y)=R-\sqrt{r^{2}-y^{2}}$. Khi đó thể tích của khối xuyến sẽ là 
+
+$V=\pi\displaystyle\int\limits_{-r}^{r}\{[f(y)]^{2}-[g(y)]^{2}\}\mathrm{\ d}y=2\pi\displaystyle\int\limits_{-r}^{r}\left[\left( R+\sqrt{r^{2}-y^{2}}\right)^{2}-\left( R-\sqrt{r^{2}-y^{2}}\right)^{2}\right]\mathrm{\ d}y$
+
+$=2\pi\displaystyle\int\limits_{-r}^{r}4R\sqrt{r^{2}-y^{2}}\mathrm{\ d}y=8\pi R\displaystyle\int\limits_{-r}^{r}\sqrt{r^{2}-y^{2}}\mathrm{\ d}y=2\pi^{2}r^{2}R$.
+\end{enumerate}
+\nhanxet{Nếu chúng ta dùng Định lí Papuss để giải quyết bài toán này thì do thể tích của khối tạo thành là tích của diện tích miền phẳng với quãng đường di chuyển được của trọng tâm nê $V=(\pi r^{2})\cdot (2R\pi)=2\pi^{2}r^{2}R$.}
+}
+\end{bt}
+
+\begin{bt}
+Từ một hình trụ có bán kính đáy là $4$, người ta cắt một cái nêm bằng hai mặt phẳng. Một mặt vuông góc với trục của hình trụ còn mặt phẳng kia thì được cắt sao cho nó tạo với mặt phẳng ban đầu một góc bằng $30^{\circ}$ theo giao tuyến là đường kính của hình trụ. Tìm thể tích của cái nêm.
+\loigiai{
+\immini{
+Chúng ta chọn hệ trục tọa độ $Oxy$ như Hình vẽ. Khi đó đáy của hình nêm là một hình bán nguyệt có phương trình $y=\sqrt{16-x^{2}}$ với $-4\leq x\leq 4$. Một mặt phẳng cắt vuông góc với trục $Ox$ tại điểm có hoành độ $x$ sẽ tạo ra một thiết diện với hình nêm là tam giác $ABC$.
+
+Tam giác này có $AB=\sqrt{16-x^{2}}$ và $BC=AB\cdot \tan 30^{\circ}=\dfrac{\sqrt{16-x^{2}}}{\sqrt{3}}$ nên diện tích tam giác $ABC$ là:
+}{
+\begin{tikzpicture}
+\def\a{2}
+\def\b{.75}
+\def\h{4}
+\path
+(0,0) coordinate (O)
+(0:\a) coordinate (x)
+arc (0:110:{\a} and {\b}) coordinate (m)
+(x) arc (360:320:{\a} and {\b}) coordinate (B)
+(B)--++(0:1mm) coordinate (Bt)
+($(m)!2!(O)$) coordinate (n)
+(intersection of B--Bt and m--n) coordinate (A)
+;
+\fill[gray] (O) ellipse ({\a} and {\b}) (O)++(90:\h) ellipse ({\a} and {\b});
+\draw[->] (m)--(n)--([turn]0:1.5) node[left]{$x$};
+\draw[->] (O) node[left]{$O$}--(x)--([turn]0:1.5) node[below]{$y$};
+\fill[left color=green!70, right color=gray!70, middle color=blue!50,opacity=.5] (x) arc (360:180:{\a} and {\b})--++(90:\h) arc (180:360:{\a} and {\b})--(x); 
+\draw[opacity=.5,fill=white] (B) node[below]{$B$}--(A) node[left]{$A$}--($(B)+(90:.2*\h)$) node[right]{$C$}--cycle;
+\draw[opacity=.5] (n) ..controls +(45:2) and +(30:4.5) .. (m);
+\end{tikzpicture}
+}
+
+$S_{ABC}=A(x)=\dfrac{1}{2}\cdot\sqrt{16-x^{2}}\cdot\dfrac{\sqrt{16-x^{2}}}{\sqrt{3}}=\dfrac{16-x^{2}}{2\sqrt{3}}$.
+
+Vậy thể tích của hình nêm là $V=\displaystyle\int\limits_{-4}^{4}A(x)\mathrm{\ d}x=\displaystyle\int\limits_{-4}^{4}\dfrac{16-x^{2}}{2\sqrt{3}}\mathrm{\ d}x=\dfrac{128}{3\sqrt{3}}$.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Tìm thể tích phần chung của hai khối trụ tròn xoay, mỗi khối đều có bán kính $r$, biết các trục của chúng giao nhau và vuông góc với nhau (xem Hình vẽ). 
+\loigiai{
+Ta xét $\dfrac{1}{8}$ của phần chung cần tìm và chọn hệ trục tọa độ như Hình vẽ.\\
+Cắt $\dfrac{1}{8}$ của phần chung này bởi một mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ $x$ thì thiết diện mặt cắt là hình vuông $PQRS$ có cạnh $PQ=\sqrt{r^{2}-x^{2}}$
+}
+}{
+\begin{tikzpicture}
+	\begin{axis}[%
+		axis equal,
+		enlargelimits = true,
+		samples = 20, samples y = 20,
+		axis lines = none, ticks = none,
+		cyl/.style = {%
+			surf,
+			black!30!,
+			variable = \u,
+			variable y = \v,
+			z buffer = sort,
+			faceted color=black!70!,
+		},
+		view/h = 125, view/v = 25
+		]
+		\addplot3[%         (-) X-SEMIAXIS
+		cyl,
+		domain = -3:3,
+		y domain = 0:360,
+		] ({min(u,-abs(cos(v)))}, {cos(v)}, {sin(v)});
+		
+		\addplot3[%         (+) Y-SEMIAXIS
+		cyl,
+		domain = 0:360,
+		y domain = -3:3,
+		] ({cos(u)}, {max(v,abs(cos(u)))}, {sin(u)});
+		
+		\addplot3[%         (-) Y-SEMIAXIS
+		cyl,
+		domain = 0:360,
+		y domain = -3:3,
+		] ({cos(u)}, {min(-abs(cos(u)),v)}, {sin(u)});
+		
+		\addplot3[%         (+) X-SEMIAXIS
+		cyl,
+		domain = -3:3,
+		y domain = 0:360,
+		] ({max(u,abs(cos(v)))}, {cos(v)}, {sin(v)});
+		
+	\end{axis}
+\end{tikzpicture}
+
+}
+
+\immini{
+Gọi $A(x)$ là diện tích của hình vuông này thì $A(x)=PQ^{2}=r^{2}-x^{2}$. Khi đó, thể tích của phần này là:
+
+$V_{0}=\displaystyle\int\limits_{0}^{r}A(x)\mathrm{\ d}x=\displaystyle\int\limits_{0}^{r}(r^{2}-x^{2})\mathrm{\ d}x$
+
+$=r^{2}\displaystyle\int\limits_{0}^{r}\mathrm{\ d}x-\displaystyle\int\limits_{0}^{r}x^{2}\mathrm{\ d}x=r^{3}-\dfrac{r^{3}}{3}=\dfrac{2r^{3}}{3}$.
+}{
+\begin{tikzpicture}[x=2cm,y=2cm,scale=.6]
+\path
+(0,0) coordinate (O)
+(0,1) coordinate (x)
+--++(2.5,0) coordinate (xy)
+(235:.75) coordinate (z)
+++(2.5,0) coordinate (zy)
+(1,0) coordinate (y)
+++(235:2) coordinate (yz)
+(x)++(235:2) coordinate (xz)
+(intersection of y--yz and z--zy) coordinate (t)
+
+;
+\draw[->] (0,0)--(0,1.25) node[left]{$x$};
+\draw[->] (0,0)--(3,0);
+\draw[->] (0,0)--++(235:2.5);
+\draw 
+(0,1) arc (90:0:1)coordinate[pos=.5](Q) (235:2)--++(90:1) arc (90:0:1) --cycle
+(x)--(xz) (y)--(yz) (z)--(zy)--(2.5,0)--(xy)--(x)
+(x) to[out=-45,in=90] coordinate[pos=.5](R) (t) 
+(x) to[out=235,in=90] coordinate[pos=.5] (S) (z)
+(xy) to[out=235,in=90] (zy)
+($(O)!(Q)!(x)$) coordinate (P)
+;
+\draw[dashed](P)--(S)--(R)--(Q)--cycle;
+\foreach \x/\g in {O/-45,P/135,S/210,R/-30,Q/20}\fill (\x) circle (1pt)+(\g:.15) node{$\x$};
+\end{tikzpicture}
+}
+
+Vậy thể tích phần chung của hai khối trụ tròn xoay cần tìm là $V=8V_{0}=\dfrac{16r^{3}}{3}$.
+\end{bt}
+
+\begin{bt}
+Một số nhà toán học đi tiên phong trong lĩnh vực giải tích, chẳng hạn như Kepler và Newton luôn thích thú với bài toán đi tìm thể tích của thùng rượu vang (Thực tế thì Kepler đã xuất bản một cuốn sách nhan đề {\itshape Stereometria doliorum} vào năm 1615 chỉ để tập trung trình bày những phương pháp tìm thể tích của thùng rượu). Họ thường cho hình dáng các cạnh của thùng rượu xấp xỉ là những đường parabol. Một thùng rượu  có chiều dài $h$ và bán kính lớn nhất $R$ được tạo ra bằng cách quay quanh trục $Ox$ đường parabol là đồ thị của hàm số $y=R-cx^{2}$, trong đó $-\dfrac{h}{2}\leq x\leq \dfrac{h}{2}$ và $c$ là một hằng số dương. Tìm thể tích của mỗi thùng rượu.
+\loigiai{
+\immini{
+Do tính đối xứng của thùng rượu nên ta giả sử một nửa thùng rượu được minh họa như Hinh vẽ. Khi đó, bán kính đáy $r$ của thùng rượu là giá trị của hàm số $y=R-cx^{2}$ tại $x=\dfrac{h}{2}$ hay
+
+$r=R-c\left(\dfrac{h}{2}\right)^{2}=R-\dfrac{ch^{2}}{4}$.
+
+Vậy nên thể tích của thùng rượu là $V=2\displaystyle\int\limits_{0}^{\dfrac{h}{2}}\pi y^{2}\mathrm{\ d}x$
+}{
+\begin{tikzpicture}
+\def\r{1.5}
+\def\h{4}\def\c{.1}
+\def\f(#1){\r-\c*(#1)^2}
+\draw[->] (-.5,0)--(.75*\h,0) node[below]{$x$};
+\draw[->] (0,-1.5*\r)--(0,1.5*\r)node[left]{$y$};
+\draw[smooth] 
+plot[domain=0:.5*\h] (\x,{\f(\x)}) 
+plot[domain=0:.5*\h] (\x,{-(\f(\x))})
+(.5*\h,0) ellipse ({.3*(\f(.5*\h))} and {\f(.5*\h)})
+(0,0) node[below left]{$O$}
+(0,\r) node[left]{$R$}
+(.3*\h,{\f(.3*\h)}) node[above]{\footnotesize $y=R-cx^{2}$}
+;
+\draw[dashed] (.5*\h,0) node[below]{\footnotesize $\dfrac{h}{2}$}--(.5*\h,{\f(.5*\h)});
+\end{tikzpicture}
+}
+
+$V=2\displaystyle\int\limits_{0}^{\dfrac{h}{2}}\pi (R-cx^{2})^{2}\mathrm{\ d}x=2\pi\left(\dfrac{1}{2}R^{2}h-\dfrac{1}{12}Rch^{3}+\dfrac{1}{160}c^{2}h^{5}\right)$. Nếu ta đặt $d=\dfrac{ch^{2}}{4}$ thì khi đó
+
+$V=2\pi\left(\dfrac{1}{2}R^{2}h-\dfrac{1}{12}Rch^{2}+\dfrac{1}{160}c^{2}h^{2}\right)=\dfrac{\pi h}{3}\left[2R^{2}+\left(R^{2}-\dfrac{1}{2}Rch^{2}+\dfrac{3}{80}c^{2}h^{4}\right)\right]$
+
+Do $R^{2}-\dfrac{1}{2}Rch^{2}+\dfrac{3}{80}c^{2}h^{4}=\left(R-\dfrac{1}{4}ch^{2}\right)^{2}-\dfrac{1}{40}c^{2}h^{4}=(R-d)^{2}-\dfrac{2}{5}d^{2}$ nên
+
+$V=\dfrac{\pi h}{3}\left(2R^{2}+r^{2}-\dfrac{2}{5}d^{2}\right)$.
+}
+\end{bt}
+
+Trong các bài toán sau, chiếc ly được xem xét là chiếc ly thủy tinh hình trụ có bán kính đáy $r$, chiều dài $L$ và tâm đáy là $C$. Giả sử chiếc ly được đổ đầy nước. Khi đó, thể tích nước trong ly là $V_{0}=\pi r^{2}L$.
+
+\begin{bt}
+\immini{
+Nếu chúng ta nghiêng chiếc ly sao cho phần nước còn lại trong ly có giao tuyến tạo bởi mặt nước và thành ly (không phải đáy ly) cách chu vi đáy  ở chỗ ngắn nhất một khoảng $h$. Khi đó thể tích nước trong ly còn lại là bao nhiêu so với $V_{0}$?
+\loigiai{
+Trước hết chúng ta chọn trục tọa độ $Cx$ (xem Hình vẽ). 
+}
+}{
+\begin{tikzpicture}[font=\footnotesize,scale=.75 ]% Bài 4.9
+\def\goc{60}\def\hy{3.5}
+\draw[rotate =-\goc,rotate around={\goc:(0,\hy)},fill=blue!10] (0,\hy) ellipse (2.9 and .4);
+\draw[rotate=-\goc]
+(0,0) ellipse (1.5 and .4) (0,6) ellipse (1.5 and .4)
+(-1.5,0)--(-1.5,6) (1.5,0)--(1.5,6)
+;
+\draw[->] (150:.75)--(-30:3) node[below]{$x$};
+\draw
+(0,0) node[below left]{$C$}--++(100:.95) node[below left]{$P$}
+--++(90-\goc:1.12) node[above]{$Q$} coordinate (Q)
+(0,0)--++(-80:.95) node[left]{$A$}--++(90-\goc:5.86) node[above left]{$B$}--(Q)
+(-70:1.25) node[below]{$V$}--++(100:1.75) node[above]{$S$}--++(90-\goc:1.7) node[above]{$T$} coordinate (T)
+(-70:1.25)--++(90-\goc:6.125) node[above]{$U$}--(T)
+;
+\end{tikzpicture}
+}
+
+Mặt phẳng $PQBA$ là mặt phẳng vuông góc với trục $Cx$ đi qua tâm $C$ Bây giờ ta cắt khối nước theo một thiết diện vuông góc với trục $Cx$ và đi qua điểm có hoành độ $x$, khi đó thiết diện là hình thang vuông $STUV$ có chiều cao $SV$.
+\immini{
+Nếu $S(x)$ là diện tích của hình thang $STUV$ thì thể tích của khối nước sẽ là
+
+$V=\displaystyle\int\limits_{-r}^{r}S(x)\mathrm{\ d}x$.
+
+Để tính diện tích $STUV$, ta chiếu vuông góc hình thang này  lên mặt phẳng chứa hình thang $PQBA$. Gọi hình chiếu của $STUV$ là $S'T'U'V'$ (xem Hình vẽ). 
+}{
+\begin{tikzpicture}
+\path
+(0:0) coordinate (A)
+(90:3) coordinate (P)
+++(0:1) coordinate (Q)
+(A)++(0:4) coordinate (B)
+($(A)!.2!(P)$) coordinate (V')
+($(A)!.8!(P)$) coordinate (S')
+($(B)!.2!(Q)$) coordinate (U')
+($(B)!.8!(Q)$) coordinate (T')
+;
+\draw (A)--(B)--(Q)--(P)--cycle (S')--(T') (V')--(U');
+\foreach \x/\g in {A/-135,B/-45,Q/30,P/135,S'/180,V'/180,T'/60,U'/60}\path (\x)+(\g:.3) node{$\x$};
+\end{tikzpicture}
+}
+
+Khi đó, ta có $PQ=h$, $AB=l$, $PA=2r$, $S'V'=SV=2\sqrt{r^{2}-x^{2}}$, do đó 
+
+$PS'=V'A=\dfrac{1}{2}(PA-S'V')=\dfrac{1}{2}\left(2r-2\sqrt{r^{2}-x^{2}}\right)=r-\sqrt{r^{2}-x^{2}}$ và
+
+$PV'=PA-V'A=2r-\left(r-\sqrt{r^{2}-x^{2}}\right)=r+\sqrt{r^{2}-x^{2}}$. Lúc này ta có
+
+$\dfrac{PS'}{PA}=\dfrac{r-\sqrt{r^{2}-x^{2}}}{2r}$ và $\dfrac{PV'}{PA}=\dfrac{r+\sqrt{r^{2}-x^{2}}}{2r}$.
+
+Xét hình thang $PQBA$ thì chúng ta dễ dàng chứng minh được 
+
+$ST=S'T'=h+(L-h)\dfrac{PS'}{PA}=h+(L-h)\dfrac{r-\sqrt{r^{2}-x^{2}}}{2r}$ và
+
+$VU=V'U'=h+(L-h)\dfrac{PV'}{PA}=h+(L-h)\dfrac{r+\sqrt{r^{2}-x^{2}}}{2r}$. Do đó
+
+\begin{align*}
+S(x)& =\dfrac{1}{2}SV(ST+VU) \\
+& =\dfrac{1}{2}\cdot 2\cdot \sqrt{r^{2}-x^{2}}\left(h+(L-h)\dfrac{r+\sqrt{r^{2}-x^{2}}}{2r}+h+(L-h)\dfrac{r-\sqrt{r^{2}-x^{2}}}{2r}\right) \\
+& =(L+h)\sqrt{r^{2}-x^{2}} 
+\end{align*}
+
+Vậy 
+
+\begin{align*}
+V&=\displaystyle\int\limits_{-r}^{r} (L+h)\sqrt{r^{2}-x^{2}}\mathrm{\ d}x \\
+& =(L+h)\left[\dfrac{x\sqrt{r^{2}-x^{2}}}{2}+\dfrac{r^{2}}{2}\cdot\arcsin \dfrac{x}{r}\right]\Bigm\vert^{r}_{-r}\\
+&=\dfrac{\pi r^{2}(L+h)}{2}=\dfrac{1}{2}V_{0}+\dfrac{\pi r^{2}h}{2}. 
+\end{align*}
+
+\nhanxet{
+\begin{itemize}
+\item Khi $h=0$ thì $V=\dfrac{1}{2}V_{0}+\dfrac{\pi r^{2}\cdot 0}{2}=\dfrac{1}{2}V_{0}$.
+\item khi $h=\dfrac{L}{3}$ thì $V=\dfrac{1}{2}V_{0}+\dfrac{\pi r^{2}L}{6}=\dfrac{1}{2}V_{0}+\dfrac{1}{6}V_{0}=\dfrac{2}{3}V_{0}$. Đây là một kết quả bất ngờ và rất thú vị khi ta nghiêng ly sao cho $h=\dfrac{1}{3}$ chiều dài của ly, lúc đó lượng nước đổ ra ngoài bằng đúng $\dfrac{1}{3}$ thể tích của ly.
+\item Khi $h=L$ thì $V=\dfrac{1}{2}V_{0}+\dfrac{\pi r^{2}L}{2}=\dfrac{1}{2}V_{0}+\dfrac{1}{2}V_{0}=V_{0}$. Đây chính là lúc nước đang đầy trong ly.
+\item Trong lời giải trên, ta đã dùng một công cụ mạnh để giải quyết bài toán, đó là phép tính tích phân. Thực ra trong trường hợp này, chúng ta có thể tính toán đơn giản hơn như sau:
+
+Chúng ta sẽ chia hình trụ thành hai phần. Phần 1 là hình trụ có chiều cao bằng $h$ tính từ đáy lên. Phần 2 là phần hình trụ còn lại. Đối với phần 1 thì thể tích của nước sẽ là $V_{1}=\pi r^{2}h$ (do phần này chứa đầy nước). Đối với phần 2 thì do nó có chiều cao $L-h$ và nước chiếm một nửa nên thể tích nước sẽ là $V_{2}=\dfrac{1}{2}\pi r^{2}(L-h)$. Như vậy, thể tích nước còn lại trong trường hợp 1 sẽ là:
+
+$V=V_{1}+V_{2}=\pi r^{2}h+\dfrac{1}{2}\pi r^{2}(L-h)=\dfrac{\pi r^{2}(L+h)}{2}$. 
+\end{itemize}
+}
+\end{bt}
+
+\begin{bt}
+Nếu chúng ta nghiêng ly sao cho phần nước còn lại trong ly có giao tuyến tạo bởi mặt nước và đáy ly cách tâm $C$ một khoảng $h$ về phía trên. Khi đó thể tích nước trong ly còn lại là bao nhiêu so với $V_{0}$?
+\loigiai{
+Vẽ trục $Cx$ song song với mặt nước khi nghiêng. Bây giờ ta cần cắt khối nước theo một thiết diện vuông góc với trục $Cx$ và đi qua điểm cỏa hoành độ $x$ thì trong trường hợp này, vấn đề trở nên phức tạp hơn. Cụ thể là, trong đoạn $\left[-\sqrt{r^{2}-h^{2}};\sqrt{r^{2}-h^{2}}\right]$ trên trục $Cx$ thì thiết diện là hình tam giác nhưng tại các đoạn $\left[-r;-\sqrt{r^{2}-h^{2}}\right]$ và $\left[\sqrt{r^{2}-h^{2}};r\right]$ trên trục $Cx$ thì thiết diện lại là hình thang.
+
+Trước hết, ta cần tính toán trong trường hợp thiết diện là hình tam giác, tức $x\in\left[-\sqrt{r^{2}-h^{2}};\sqrt{r^{2}-h^{2}}\right]$.
+
+Cũng lý luận tương tự như trong trường hợp 1, chúng ta chọn trục tọa độ $Cx$  
+
+\immini{
+và một số thông tin khác như trong Hình vẽ bên. Bây giờ ta cắt khối  nước theo một thiết diện vuông góc với trục $Cx$ và đi qua điểm có hoành độ $x$, khi đó thiết diện là tam giác vuông $DEF$ (vuông tại $E$). Chiếu vuông góc tam giác này lên mặt phẳng vuông góc với trục $Cx$ và đi qua tâm $C$.
+}{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (A)
+(0,3) coordinate (D)
+(4,0) coordinate (C)
+($(A)!.25!(D)$) coordinate (E)
+($(C)!.25!(D)$) coordinate (F)
+;
+\draw (A)--(D)--(C) --cycle (E)--(F);
+\draw[|<->|] (0,-.5)--(4,-.5) node[pos=.5,fill=white]{$L$};
+\draw[|<->|] (4.5,0)--(4.5,3) node[pos=.5,fill=white]{$r+h$};
+\foreach \x/\g in {E/180,D/120,F/30}\path (\x)+(\g:.3) node{$\x$};
+\end{tikzpicture}
+}
+
+Khi đó, các cạnh của tam giác $DEF$ có quan hệ với $L$, $r$ và $h$ được thể hiện như trong Hình vẽ. Vì $\dfrac{DE}{r+h}=\dfrac{EF}{L}$ nên $EF=\dfrac{L}{r+h}DE$. Do $DE=\sqrt{r^{2}-x^{2}}+h$ nên ta có diện tích của tam giác $DEF$ là
+
+$S(x)=\dfrac{1}{2}\cdot DE\cdot EF=\dfrac{1}{2(r+h)}\cdot DE^{2}=\dfrac{1}{2(r+h)}\left[(r^{2}-x^{2})+h^{2}+2h\sqrt{r^{2}-x^{2}}\right]$. Vậy
+
+$V_{1}=\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}S(x)\mathrm{\ d}x$
+
+$=\dfrac{L}{2(r+h)}\left[\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}(r^{2}-x^{2})\mathrm{\ d}x+h^{2}\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}\mathrm{\ d}x+2h\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}\sqrt{r^{2}-x^{2}}\mathrm{\ d}x\right]$.
+
+Ta có:
+
+\begin{itemize}
+\item $\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}(r^{2}-x^{2})\mathrm{\ d}x=2\displaystyle\int\limits_{0}^{\sqrt{r^{2}-h^{2}}}(r^{2}-x^{2})\mathrm{\ d}x=2\left[r^{2}x-\dfrac{x^{3}}{3}\right]\Bigm\vert^{\sqrt{r^{2}-h^{2}}}_{0}$
+
+$=2\left[r^{2}\sqrt{r^{2}-h^{2}}-\dfrac{(r^{2}-h^{2})\sqrt{r^{2}-h^{2}}}{3}\right]=2\left[\dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+h^{2}\sqrt{r^{2}-h^{2}}}{3}\right]$.
+\item $h^{2}\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}\mathrm{\ d}x=h^{2}x\Bigm\vert^{\sqrt{r^{2}-h^{2}}}_{-\sqrt{r^{2}-h^{2}}}=2h^{2}\sqrt{r^{2}-h^{2}}$.
+\item $2h\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}\sqrt{r^{2}-x^{2}}\mathrm{\ d}x=2h\left[\dfrac{x\sqrt{r^{2}-x^{2}}}{2}+\dfrac{r^{2}}{2}\cdot \arcsin\dfrac{x}{r}\right]\Bigm\vert^{\sqrt{r^{2}-h^{2}}}_{-\sqrt{r^{2}-h^{2}}}$
+
+$=2h\left[\left(\dfrac{h\sqrt{r^{2}-h^{2}}}{2}+\dfrac{r^{2}}{2}\cdot\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)-\left(\dfrac{-h\sqrt{r^{2}-h^{2}}}{2}+\dfrac{r^{2}}{2}\cdot\arcsin\dfrac{-\sqrt{r^{2}-h^{2}}}{r}\right)\right]$
+
+$=2h\left(h\sqrt{r^{2}-h^{2}}+r^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)$.
+\end{itemize}
+
+Do đó
+
+$V_{1}=\dfrac{L}{2(r+h)}\left\{2\left[\dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+h^{2}\sqrt{r^{2}-h^{2}}}{3}\right]\right.$
+
+$\left. +2h^{2}\sqrt{r^{2}-h^{2}}+2h\left(h\sqrt{r^{2}-h^{2}}+r^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)\right\}$
+
+$=\dfrac{L}{r+h}\left[\dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+h^{2}\sqrt{r^{2}-h^{2}}}{3}+2h^{2}\sqrt{r^{2}-h^{2}}+hr^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right]$
+
+$=\dfrac{L}{r+h}\left[\dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+7h^{2}\sqrt{r^{2}-h^{2}}}{3}+hr^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right]$.
+
+Tiếp theo, chúng ta cần tính toán trong trường hợp thiết diện là hình thang, tức là $x$ thuộc các đoạn $\left[-r;-\sqrt{r^{2}-h^{2}}\right]$ và $\left[\sqrt{r^{2}-h^{2}};r\right]$.
+
+Cũng lý luận như trên, chúng ta chọn trục tọa độ $Cx$ và một số thông tin khác như Hình vẽ. Mặt phẳng $PBA$ vuông góc với trục $Ox$ và đi qua tâm $C$. Khi chúng cắt khối nước  theo một thiết diện vuông góc với trục $Cx$ và đi qua điểm có hoành độ $x$ mà $x$ thuộc các đoạn $\left[-r;-\sqrt{r^{2}-h^{2}}\right]$ và $\left[\sqrt{r^{2}-h^{2}};r\right]$ thì thiết diện là hình thang vuông $STUV$ có chiều cao là $SV$.
+
+\immini{
+Giả sử hình chiếu vuông góc của hình thang $STUV$ lên mặt phẳng $(PAB)$ là $S'T'U'V'$ (xem Hình vẽ).
+
+Khi đó, xét hai tam giác đồng dạng $PS'T'$ và $PAB$ ta có $\dfrac{PS'}{PA}=\dfrac{S'T'}{AB}$ suy ra 
+}{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (A)
+(0,3) coordinate (P)
+(4,0) coordinate (B)
+($(A)!.25!(P)$) coordinate (V')
+($(A)!.75!(P)$) coordinate (S')
+($(B)!.25!(P)$) coordinate (U')
+($(B)!.75!(P)$) coordinate (T')
+;
+\draw (A)--(P)--(B)--cycle node[pos=.5,below]{$L$} (S')--(T') (V')--(U');
+\foreach \x/\g in {A/210,B/-30,P/120,S'/180,V'/180,U'/45,T'/45}\path (\x)+(\g:.3) node{$\x$};
+\end{tikzpicture}
+}
+
+$ST=S'T'=\dfrac{AB\cdot PS'}{PA}=\dfrac{L\left(h-\sqrt{r^{2}-x^{2}}\right)}{r+h}$. Tương tự ta có $\dfrac{PV'}{PA}=\dfrac{V'U'}{AB}$
+
+$\Rightarrow VU=V'U'=\dfrac{AB(PA-V'A)}{PA}=\dfrac{L\left[(r+h)-r+\sqrt{r^{2}-x^{2}}\right]}{r+h}=\dfrac{L\left(h+\sqrt{r^{2}-x^{2}}\right)}{r+h}$.
+
+Do đó 
+
+$S(x)=\dfrac{1}{2}SV(ST+VU)=\dfrac{1}{2}\cdot 2\sqrt{r^{2}-x^{2}}\left(\dfrac{L(h-\sqrt{r^{2}-x^{2}})}{r+h}+\dfrac{L(h+\sqrt{r^{2}-x^{2}})}{r+h}\right)$
+
+$=\dfrac{2hL\sqrt{r^{2}-x^{2}}}{r+h}$. Vậy
+\begin{align*}
+V_{2}&=2\displaystyle\int\limits_{\sqrt{r^{2}-h^{2}}}^{r}\dfrac{2hL\sqrt{r^{2}-x^{2}}}{r+h}\mathrm{\ d}x=\dfrac{4hL}{r+h}\displaystyle\int\limits_{\sqrt{r^{2}-h^{2}}}^{r}\sqrt{r^{2}-x^{2}}\mathrm{\ d}x \\
+&=\dfrac{4hL}{r+h}\left[\dfrac{x\sqrt{r^{2}-x^{2}}}{2}+\dfrac{r^{2}}{2}\arcsin\dfrac{x}{r}\right]\Bigm\vert^{r}_{\sqrt{r^{2}-h^{2}}}\\
+&=\dfrac{4hL}{r+h}\left[\dfrac{\pi r^{2}}{4}-\dfrac{h\sqrt{r^{2}-h^{2}}}{2}-\dfrac{r^{2}}{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right] \\
+&=\dfrac{L}{r+h}\left[ h\pi r^{2}-2h^{2}\sqrt{r^{2}-h^{2}}-2hr^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right] .
+\end{align*}
+
+Tóm lại, thể tích của khối nước trong trường hợp này là
+
+\begin{align*}
+V&=V_{1}+V_{2} \\ 
+& =\dfrac{L}{r+h}\left[\left( \dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+7h^{2}\sqrt{r^{2}0h^{2}}}{3}+hr^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)\right. \\
+&+\left.\left(h\pi r^{2}-2h^{2}\sqrt{r^{2}-h^{2}}-2hr^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)\right] \\
+&=\dfrac{L}{r+h}\left[\dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+h^{2}\sqrt{r^{2}-h^{2}}}{3}+h\pi r^{2}-hr^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right] \\
+&=\dfrac{L}{r+h}\left[\sqrt{r^{2}-h^{2}}\cdot\dfrac{2r^{2}+h^{2}}{3}+hr^{2}\left(\pi-\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)\right].
+\end{align*}
+}
+
+\nhanxet{
+\begin{itemize}
+\item Khi $h=0$ thì $V=\dfrac{2r^{2}L}{3}=\dfrac{2}{3\pi}V_{0}$. Đây chính là trường hợp mặt phẳng của nước đi qua tâm $C$ của đáy ly.
+\item Khi $h=r$ thì $V=\dfrac{\pi r^{2}L}{2}=\dfrac{1}{2}V_{0}$. Đây chính là trường hợp nước trong ly đã được bình luận trong phần nhận xét của Bài toán 4.9 khi $h=0$. 
+\end{itemize}
+}
+\end{bt}
+
+\begin{bt}
+Nếu chúng ta nghiêng ly sao cho phần nước còn lại trong ly có giao tuyến tạo bởi mặt nước và dáy ly cách tâm $C$ một khoảng $h$ về phía dưới (với điều kiện là $h\neq r$). Khi đó thể tích nước còn lại trong ly là bao nhiêu so với $V_{0}$?
+\loigiai{
+Chúng ta chọn trục tọa độ $Cx$ và một số thông tin khác như Hình vẽ. Bây giờ,
+\immini{
+ta cắt khối nước theo một thiết diện vuông góc với trục $Cx$ và đi qua điểm có hoành độ $x$, khi đó thiết diện là tam giác vuông $DEF$ (vuông tại $E$). Chiếu vuông góc tam giác này lên mặt phẳng vuông góc với trục $Cx$ và đi qua tâm $C$. Khi đó, các cạnh của tam giác $DEF$ có quan hệ với $L$, $r$ và $h$ được thể hiện như Hình vẽ.
+}{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (A)
+(0,3) coordinate (D)
+(4,0) coordinate (B)
+($(A)!.25!(D)$) coordinate (E)
+($(B)!.25!(D)$) coordinate (F)
+;
+\draw (A)--(B)--(D)--(A) (E)--(F);
+\draw[|<->|] (0,-.5)--(4,-.5) node[pos=.5,fill=white]{$L$};
+\draw[|<->|] (4.5,0)--(4.5,3) node[pos=.5,fill=white]{$r-h$};
+\foreach \x/\g in {E/180,F/30,D/120}\path (\x)+(\g:.3) node{$\x$};
+\end{tikzpicture}
+}
+
+Vì $\dfrac{DE}{r-h}=\dfrac{EF}{L}$ nên $EF=\dfrac{L}{r-h}DE$. Do $DE=\sqrt{r^{2}-x^{2}}-h$ nên ta có diện tích của tam giác $DEF$ là
+
+$S(x)=\dfrac{1}{2}\cdot DE\cdot EF=\dfrac{1}{2(r-h)}DE^{2}=\dfrac{L}{2(r-h)}\left[(r^{2}-x^{2})+h^{2}-2h\sqrt{r^{2}-x^{2}}\right]$.
+
+Vậy 
+
+$V=\dfrac{1}{2(r-h)}\left[\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}(r^{2}-x^{2})\mathrm{\ d}x+h^{2}\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}\mathrm{\ d}x-2h\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}\sqrt{r^{2}-x^{2}}\mathrm{\ d}x\right]$.
+
+Ta có:
+\begin{itemize}
+\item $\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}(r^{2}-x^{2})\mathrm{\ d}x=2\displaystyle\int\limits_{0}^{\sqrt{r^{2}-h^{2}}}(r^{2}-x^{2})\mathrm{\ d}x=2\left[r^{2}x-\dfrac{x^{3}}{3}\right]\Bigm\vert^{\sqrt{r^{2}-h^{2}}}_{0}$
+
+$=2\left[r^{2}\sqrt{r^{2}-h^{2}}-\dfrac{(r^{2}-h^{2})\sqrt{r^{2}-h^{2}}}{3}\right]=2\left[\dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+h^{2}\sqrt{r^{2}-h^{2}}}{3}\right]$
+\item $h^{2}\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}\mathrm{\ d}x=\left( h^{2}x\right)\Bigm\vert^{\sqrt{r^{2}-h^{2}}}_{-\sqrt{r^{2}-h^{2}}}=2h^{2}\sqrt{r^{2}-h^{2}}$.
+\item $-2h\displaystyle\int\limits_{-\sqrt{r^{2}-h^{2}}}^{\sqrt{r^{2}-h^{2}}}\sqrt{r^{2}-x^{2}}\mathrm{\ d}x=-2h\left[ \dfrac{x\sqrt{r^{2}-x^{2}}}{2}+\dfrac{r^{2}}{2}\cdot\arcsin\dfrac{x}{r}\right]\Bigm\vert^{\sqrt{r^{2}-x^{2}}}_{-\sqrt{r^{2}-h^{2}}}$
+
+$=-2h\left[\left(\dfrac{h\sqrt{r^{2}-h^{2}}}{2}+\dfrac{r^{2}}{2}\cdot\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)\right.$
+
+$-\left.\left(\dfrac{-h\sqrt{r^{2}-h^{2}}}{2}+\dfrac{r^{2}}{2}\cdot\arcsin\dfrac{-\sqrt{r^{2}-h^{2}}}{r}\right)\right]$
+
+$=-2h\left(h\sqrt{r^{2}-h^{2}}+r^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)$.
+\end{itemize}
+
+Do đó
+
+$V=\dfrac{L}{2(r-h)}\left[2\cdot\dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+h^{2}\sqrt{r^{2}-h^{2}}}{3}+2h^{2}\sqrt{r^{2}-h^{2}}\right.$
+
+$-2h\left.\left(h\sqrt{r^{2}-h^{2}}+r^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right)\right]$
+
+$=\dfrac{L}{r-h}\left[\dfrac{2r^{2}\sqrt{r^{2}-h^{2}}+h^{2}\sqrt{r^{2}-h^{2}}}{3}-hr^{2}\arcsin\dfrac{\sqrt{r^{2}-h^{2}}}{r}\right]$.
+
+\nhanxet{ Khi $h=0$ thì $V=\dfrac{L}{r}\cdot \dfrac{2r^{3}}{3}=\dfrac{2r^{2}L}{3}=\dfrac{2}{3\pi}V_{0}$. Đây cũng chính là trường hợp $h=0$ đã được nêu trong nhận xét của bài toán phía trên.}
+
+}
+\end{bt}
+
+\begin{bt}
+Một con diều hâu đang bay ở độ cao $180$ m với vận tốc $15$ m/s thì bất ngờ đánh rơi con mồi. Con mồi rơi xuống theo một quỹ đạo parabol có phương trình $y=180-\dfrac{1}{45}x^{2}$ cho đến khi nó chạm đất, trong đó $y$ là độ cao của nó tính từ mặt đất và $x$ là khoảng cách di chuyển của con mồi theo phương nằm ngang (được tính bằng m).
+
+Tính quãng đường di chuyển được của con mồi tính từ lúc rơi cho đến khi nó chạm đất.
+\loigiai{
+Con mồi bắt đầu rơi ở độ cao $180$ m tức là tương ứng với $x=0$ trong quỹ đạo rơi của nó. Khi con mồi chạm đất, lúc đó ta có $y=0$ hay $180-\dfrac{1}{45}x=0$ suy ra $x=90$.
+
+Do $y=180-\dfrac{1}{45}x^{2}$ nên $y'=\dfrac{2}{45}x\Rightarrow 1+(y')^{2}=1+\dfrac{4}{45^{2}}x^{2}$. Vì vậy quãng đường mà con mồi đã di chuyển được tính từ lúc rơi cho đến khi nó chạm đất là:
+
+$L=\displaystyle\int\limits_{0}^{90}\sqrt{1+\dfrac{4}{45^{2}}x^{2}}\mathrm{\ d}x$.
+
+Đặt $u=\dfrac{2}{45}x\Rightarrow \mathrm{\ d}u=\dfrac{2}{45}\mathrm{\ d}x$. Vậy
+
+$L=\dfrac{45}{2}\displaystyle\int\limits_{0}^{4}\sqrt{1+u^{2}}\mathrm{\ d}u=\dfrac{45}{2}\left[\dfrac{1}{2}u\sqrt{1+u^{2}}+\dfrac{1}{2}\ln\left(u+\sqrt{1+u^{2}}\right)\right]\Bigm\vert^{4}_{0}$
+
+$=\dfrac{45}{2}\left[2\sqrt{17}+\dfrac{1}{2}\ln \left(4+\sqrt{17}\right)\right]=45\sqrt{17}+\dfrac{45}{2}\ln (4+\sqrt{17})\simeq 209$ m.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Từ một tấm kim loại phẳng hình chữ nhật, các nhà sản xuất muốn sản xuất các tấm lợp 
+}{
+\begin{tikzpicture}
+\fill[gray!50] (0,0)--(4,0)--++(75:1.75)--++(180:4);
+\path (2,-.5) node{$w$};
+\begin{scope}[shift={(0:5)}]
+\fill[left color=gray!30,right color=gray!70,smooth,samples=100]
+plot[domain=0:4.5](\x,{.15*sin(pi *\x r)}) 
+--plot[domain=4.5:0,shift={(0:.5)}](\x,{.15*sin(pi *\x r)+1.5})
+;
+\draw[|<->|] (0,-.5)--(4.5,-.5) node[pos=.5,fill=white]{$70$ cm};
+\draw[|<->|] (4.75,-.15)--(4.75,.15) node[pos=.5,right]{$5$ cm};
+\end{scope}
+\end{tikzpicture}
+}
+
+\immini{
+\hspace*{-1.5em}kim loại lượn sóng có chiều rộng là $70$ cm, độ dày $5$ cm và thiết diện  của tấm lợp với mặt cắt ngang có dạng hình sin như Hình vẽ. Hãy tìm chiều rộng $w$ của tấm kim loại để làm tấm lợp như yêu cầu  đặt ra.
+}{
+\begin{tikzpicture}[x=.75cm,y=1.25cm]
+\draw[smooth,samples=100] plot[domain=0:4.5](\x,{sin(pi*\x r)});
+\draw[->] (-1,0)--(6,0) node[below]{$x$};
+\draw[->] (0,-1.25)--(0,1.25) node[above left]{$y$};
+\draw[dashed] (0,1) node[left]{$2,5$}--(.5,1) (4.5,0) node[below]{$70$}--(4.5,1) (0,0) node[above left]{$O$};
+\end{tikzpicture}
+}
+\loigiai{
+Trước hết, ta hãy tìm phương trình của đường cong hình sin theo yêu cầu bài toán. Vì đường hình sin này có biên độ là $2,5$ và độ rộng là $35$ nên phương trình của nó có dạng $y=2,5\sin\left(\dfrac{2\pi}{35}x\right)$.
+
+Đồ thị của hàm số $y$ được ta thể hiện như trong Hình vẽ. Khi đó chiều rộng $w$ của tấm kim loại (lúc phẳng) sẽ là $w=\displaystyle\int\limits_{0}^{70}\sqrt{1+(y')^{2}}\mathrm{\ d}x$.
+
+Vì $y'=2,5\times \dfrac{2\pi}{35}\cos\left(\dfrac{2\pi}{35}x\right)=\dfrac{\pi}{7}\cos\left(\dfrac{2\pi}{35}x\right)$ nên
+
+$w=\displaystyle\int\limits_{0}^{70}\sqrt{1+\left[\dfrac{\pi}{7}\cos\left(\dfrac{2\pi}{35}x\right)\right]^{2}}\mathrm{\ d}x=2\displaystyle\int\limits_{0}^{70}\sqrt{1+\dfrac{\pi^{2}}{49}\cos\left(\dfrac{2\pi}{35}x\right)}\mathrm{\ d}x$.
+
+Tích phân này rất khó để đưa ra cách tính giá trị một cách chính xác bằng việc đưa ra nguyên hàm chính xác nên có thể dùng phần mềm và máy tính cầm tay tính gần đúng theo tổng  ta được kết quả $w\simeq 76,63$ cm.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Một dây điện thoại được treo giữa hai cột tại $x=-b$ và $x=b$ trong tọa độ $Oxy$ như Hình vẽ. Giả sử đường võng xuống của dây được mô hình hóa bởi phương trình $y=c+a\cosh\left(\dfrac{x}{a}\right)$ (trong đó $a$, $c$ là
+}{
+\begin{tikzpicture}
+\draw[->] (-3.5,0)--(3.5,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,3) node[right]{$y$};
+\draw[thick] (-3,0) node[below]{$-b$}--++(0,3) (3,0)node[below]{$b$}--++(0,3) (0,0) node[below left]{$O$};
+\draw (3,3) parabola bend (0,2.75) (-3,3);
+\end{tikzpicture}
+}
+các hệ số phụ thuộc vào cấu tạo của dây điện thoại, hàm $\cosh x=\dfrac{e^{x}+e^{-x}}{2}$).
+\begin{enumerate}[a)]
+\item Tính độ dài của dây điện thoại.
+\item Giả sử $2$ cột điện cách nhau $14$ m và độ dài của dây điện giữa hai cột là $15$ m. Nếu điểm thấp nhất của dây cách mặt đất $6$ m thì dây được cột vào cột ở độ cao bao nhiêu trên mỗi cột?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Do $y=c+a\cosh\left(\dfrac{x}{a}\right)$ nên $y'=\sinh\left(\dfrac{x}{a}\right)$ suy ra 
+
+$1+(y')^{2}=1+\sinh^{2}\left(\dfrac{x}{a}\right)=\cosh^{2}\left(\dfrac{x}{a}\right)$.
+
+Vậy $L=\displaystyle\int\limits_{-b}^{b}\sqrt{\cosh^{2}\left(\dfrac{x}{a}\right)}\mathrm{\ d}x=2\displaystyle\int\limits_{0}^{b}\cosh\left(\dfrac{x}{a}\right)\mathrm{\ d}x=2a\sinh\left(\dfrac{x}{a}\right)\Bigm\vert^{b}_{0}=2a\sinh\left(\dfrac{b}{a}\right)$.
+\item Do điểm thấp nhất của dây tương ứng với điểm $x=0$ nên $y(0)=6$ hay $c+a=6$. Do hai cột cách nhau $14$ m nên $b=7$ và $L=15$ nên suy ra $2a\sinh\left(\dfrac{b}{a}\right)=15$. Dùng phần mềm vẽ đồ thị, ta có hoành độ giao điểm của đường thẳng $y=15$ và đường cong $y=2x\sinh\left(\dfrac{7}{x}\right)$ với $x>0$ là $x\simeq 10,805$. Vì vậy, $a\simeq 10,805$ nên dây được gắn vào cột tại độ cao là $y=c+a\cosh\left(\dfrac{7}{a}\right)=6-a+a\cosh\left(\dfrac{7}{a}\right)\simeq 8,35$ m so với mặt đất.
+\end{enumerate}
+}
+\end{bt}
+\section{Ứng dụng vủa phép tính tích phân trong vật lý}
+Ngoài các ứng dụng của phép tính tích phân trong việc giải quyết một số bài toán thông thường trong thực tiễn như trong Mục 1 thì phép tính tích phân còn được áp dụng rất hiệu quả trong việc giải quyết một số bài toán liên quan đến việc tìm quãng đường đi được của một chuyển động khi biết vận tốc hoặc gia tốc của nó, việc tính công khi lực tác động vào vật là đại lượng biến thiên, việc tính lực và áp suất thủy tĩnh tác động lên bình chứa hoặc các con đập, việc tìm trọng tâm của một vật,\ldots
+
+\begin{bt}
+Giả sử một ô tô đang chạy với vận tốc $36$ km/h thì tăng tốc chuyển động nhanh dần đều với gia tốc $a(t)=1+\dfrac{t}{3}$ (m/s$^{2}$). Tính quãng đường mà ô tô đi được sau $6$ s kể từ khi ô tô bắt đầu tăng tốc.
+\loigiai{
+Ta có $36$ km/h$=10$ m/s. Vì ô tô chuyển động nhanh dần đều với gia tốc $a(t)=1+\dfrac{t}{3}$ (m/s$^{2}$) nên vận tốc của ô tô theo thời gian $t$ là $v(t)=\displaystyle\int a(t)\mathrm{\ d}t=t+\dfrac{t^{2}}{6}+C$ (m/s). Khi ô tô bắt đầu tăng tốc thì nó đang chạy với vận tốc là $10$ (m/s) nên ta có $v(0)=10$ hay $0+\dfrac{0^{2}}{6}+C=10$ suy ra $C=10$. Do đó vận tốc $v(t)=t+\dfrac{t^{2}}{6}+10$.
+
+Vậy quãng đường mà ô tô đi được sau $6$ s kể từ khi bắt đầu tăng tốc là 
+
+$S=\displaystyle\int\limits_{0}^{6}v(t)\mathrm{\ d}t=\displaystyle\int\limits_{0}^{6}\left(t+\dfrac{t^{2}}{6}+10\right)\mathrm{\ d}t$
+
+$S=\left[\dfrac{t^{2}}{2}+\dfrac{t^{3}}{18}+10t\right]\Bigm\vert^{6}_{0}=90$ m.
+}
+\end{bt}
+
+\begin{bt}
+Giả sử một ô tô đang chạy với vận tốc $20$ m/s thì người lái xe đạp phanh, ô tô chuyển động chậm dần đều với vận tốc $v(t)=-40t+20$ (m/s), trong đó $t$ là khoảng thời gian tính bằng giây kể từ lúc bắt đầu đạp phanh. Tính quãng đường ô tô đi được kể từ lúc đạp phanh đến khi xe dừng hẳn.
+\loigiai{
+Chúng ta lấy mốc thời gian $t=0$ lúc bắt đầu đạp phanh. Gọi $T$ là thời điểm ô tô dừng hẳn, như vậy vận tốc lúc dừng là $v(T)=-40T+20=0$ suy ra $T=\dfrac{1}{2}$. Gọi $s$ là quãng đường ô tô đã đi được kể từ lúc đạp phanh đến khi dừng hẳn, khi đó ta có 
+
+$s=\displaystyle\int\limits_{0}^{\dfrac{1}{2}}v(t)\mathrm{\ d}t=\displaystyle\int\limits_{0}^{\dfrac{1}{2}}(-40t+20)\mathrm{\ d}t=\left(-20t^{2}+20t\right)\Bigm\vert^{\dfrac{1}{2}}_{0}=5$ m.
+}
+\end{bt}
+
+{\itshape Tiếp theo là các kết quả liên quan đến việc tính công khi lực tác động vào vật là một đại lượng biến thiên.}
+
+\begin{bt}
+Một chiếc lò xo có độ dài cân bằng ban đầu là $10$ cm. Để kéo giãn nó ra đến độ dài  $15$ cm thì cần một lực là $40$ N. Hỏi cần bao nhiêu công để kéo giãn lò xo từ $15$ cm đến $18$ cm?
+\loigiai{
+\immini{
+Để giải bài toán này, trước hết chúng ta sử dụng một định luật có tên là {\itshape Định luật Hooke}. Nội dung của Định luật nói rằng, lực $F$ cần tác động để kéo giãn lò xo ra được $x$ đơn vị so với 
+}{
+\begin{tikzpicture}[join=round]
+\draw[->] (0,2)|-(6,0) node[below]{$x$};
+\draw[ultra thick](0,.75)--++(.25,0)--++(.1,-.25)\foreach \i in {1,...,10}{--++(.2,.5)--++(.2,-.5)}--++(.2,.5)--++(.1,-.25)--++(.1,0);
+\fill[gray] (4.75,0) rectangle ++(.5,1.5);
+\draw[|->] (5,1.75)--++(.75,0);
+\path (5,2) node{$f(x)=kx$};
+\end{tikzpicture}
+}
+độ dài cân bằng ban đầu của nó thì tỉ lệ với $x$, tức là $F=f(x)=kx$, trong đó $k$ là hằng số dương, được gọi là Hằng số lò xo (xem Hình vẽ). Tuy nhiên, Định luật Hooke chỉ đúng khi $x$ không quá lớn.
+
+Bây giờ, trở lại với bài toán trên, khi lò xo được kéo giãn ra từ độ dài $10$ cm đến $15$ cm, tức là nó đã được kéo giãn $5$ cm$=0,05$ m.
+
+Vì lực $F$ cần tác động để kéo giãn lò xo ra $x$ đơn vị là $F=f(x)=kx$ nên từ giả thiết đã cho của bài toán, ta có $f(0,05)=40$ hay $0,05k=40$ suy ra $k=800$. Vậy $f(x)=800x$. Khi đó công cần thiết để kéo giãn lò xo từ $15$ cm đến $18$ cm là
+
+$W=\displaystyle\int\limits_{0,05}^{0,08}800x\mathrm{\ d}x=800\cdot\dfrac{x^{2}}{2}\Bigm\vert^{0,08}_{0,05}=1,56$ J.
+}
+\end{bt}
+
+\begin{bt}
+Một dây cáp nặng $90$ kg, có chiều dài $30$ m và được treo thẳng đứng từ đỉnh một tòa nhà cao tầng. Hỏi cần bao nhiêu công để nâng dây cáp lên đỉnh tòa nhà?
+\loigiai{
+Ở đây ta không có công thức cho hàm số lực nên chúng ta phải đi xây dựng bằng lập luận tương tự như trong định nghĩa tích phân.
+
+\immini{
+Trước hết, ta chọn trục tọa độ $x$ có điểm gốc tại đỉnh của tòa nhà và chiều dương hướng xuống dưới như trong Hình vẽ. ta chia dây cáp thành $n$ đoạn nhỏ bằng nhau có độ dài $\Delta x$. Nếu $x_{i}^{*}$ là một điểm thuộc đoạn thứ $i$, thì mọi điểm trong đoạn này đều được nâng lên bằng một lượng xấp xỉ như nhau. 
+}{
+\begin{tikzpicture}
+\draw[->] (0,4.25)--(0,0) node[left]{$x$};
+\draw[step=.25]  (1,0) grid (3.5,4);
+\fill[left color=gray!30,right color=gray!70,middle color=white,opacity=.5](1,0) rectangle (3.5,4);
+\draw[ultra thick] (2,4)--(2,1) node[pos=.5,right]{$\Delta x$};
+\draw
+(.1,4)--(-.1,4) node[left]{$0$}
+(.1,2.25)--(-.1,2.25)node[left]{$x_{i}^{*}$}
+(.1,1)--(-.1,1)node[left]{$30$}
+;
+\end{tikzpicture}
+} 
+
+Do đây là dây cáp nặng $90$ kg với chiều dài $30$ m nên một m dây cáp nặng $3$ kg. Từ dó ta có trọng lượng dây cáp nằm trong đoạn thứ $i$ là $3\times 9,8\times \Delta x$ (lấy $g=9,8$ m/s$^{2}$). Vậy công cần thiết để nâng đoạn dây cáp thứ $i$ là $3\times 9,8\times \Delta x\times x_{i}^{*}$ (J) và ta được tổng công cần thiết để nâng cả đoạn dây lên xấp xỉ bằng $\sum\limits_{i=1}^{n}29,4x_{i}^{*}\Delta x$. Khi cho $n\to\infty$ hay $\Delta x\to 0$ thì ta được công để nâng dây cáp lên đỉnh tòa nhà là $W=\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}29,4x_{i}^{*}\Delta x=\displaystyle\int\limits_{0}^{30}29,4x\mathrm{\ d}x=13230$ (J).
+}
+\end{bt}
+\begin{bt}
+Một tháp chứa nước có hình khối nón lật ngược, chiều dài $10$ m và bán kính đáy $4$ m. Nước trong tháp có chiều dài $8$ m. Tìm công cần thiết để bơm hết lượng nước này ra khỏi tháp (biết khối lượng riêng của nước là $1000$ kg/m$^{3}$).
+\loigiai{
+\immini{
+Để giải quyết bài toán này, trước hết ta cần chọn trục tọa độ $Ox$ với tâm $O$ là tâm của đường tròn trên bề mặt tháp và chiều dương là chiều hướng xuống dưới (như Hình vẽ). Khi đó, trong quá trình bơm nước ra ngoài, mực nước  sẽ đi từ độ sâu $2$ m đến độ sâu $10$ m. Ta chia đoạn $[2;10]$ ra thành $n$ đoạn con bằng nhau với các đầu mút mỗi đoạn là $x_{0}$, $x_{1}$,\ldots, $x_{n}$ và chọn $x_{i}^{*}$ là một điểm của đoạn 
+}{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (O)
+(-2,0) coordinate (B)
+(0,-3) coordinate (C)
+;
+\draw[->] (O)--(0,-4) node[left]{$x$};
+\draw 
+(C)--(B)--(O) node[pos=.5,above]{$4$}
+($(C)!.5!(B)$)--($(C)!.5!(O)$) node[pos=.5,above]{$r_{i}$}
+;
+\draw[|<->|] (1,-3)--($(1,-3)!.5!(1,0)$) node[pos=.5,fill=white]{$10-x_{i}^{*}$};
+\draw[|<->|] (2,-3)--(2,0) node[pos=.5,fill=white]{$10$};
+\end{tikzpicture}
+}
+con thứ $i$. Vì chúng ta chi khối nước ra thành $n$ lớp bằng nhau nên mỗi lớp  có độ dày là $\Delta x=\dfrac{8}{n}$. Lớp thứ $i$ đợc xấp xỉ bằng khối trụ tròn xoay với bán kính $r_{i}$ và chiều cao $\Delta x$. Việc tính $r_{i}$ thông qua $x_{i}^{*}$ dựa vào hai tam giác đồng dạng như trong Hình vẽ, tức là $\dfrac{r_{i}}{4}=\dfrac{10-x_{i}^{*}}{10}$ nên $r_{i}=\dfrac{2(10-x_{i}^{*})}{5}$. Như vậy thể tích $V_{i}$ của lớp thứ $i$ được tính xấp xỉ là $V_{i}\simeq \pi r_{i}^{2}\Delta x=\dfrac{4\pi}{25}(10-x_{i}^{*})^{2}\Delta x$. Khi đó khối lượng $m_{i}$ của lớp thứ $i$ là $m_{i}=1000\times V_{i}\simeq 1000\times \dfrac{4\pi}{25}(10-x_{i}^{*})^{2}\Delta x$.
+
+Lực cần thiết để đưa lớp nước này ra ngoài tháp là $F_{i}=m_{i}g\simeq 9,8\times 160\pi (10-x_{i}^{*})^{2}\Delta x\simeq 1568\pi (10-x_{i}^{*})^{2}\Delta x$.
+
+Vì lớp nước này cần di chuyển một quãng đường là $x_{i}^{*}$ để ra ngoài nên công cần thiết phải sử dụng là $W_{i}=F_{i}x_{i}^{*}=1568\pi x_{i}^{*}(10-x_{i}^{*})^{2}\Delta x$.
+
+Do vậy, công toàn bộ để bơm hết nước ra khỏi tháp sẽ là
+
+\begin{align*}
+W&=\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}1568\pi x_{i}^{*}(10-x_{i}^{*})^{2}\Delta x \\
+&=\displaystyle\int\limits_{2}^{10}1568\pi x(10-x)^{2}\mathrm{\ d}x \\
+&=1568\pi\displaystyle\int\limits_{2}^{10}(100x-20x^{2}+x^{3})\mathrm{\ d}x \\
+&=1568\pi\left[50x^{2}-\dfrac{20x^{3}}{3}+\dfrac{x^{4}}{4}\right]\Bigm\vert^{10}_{2} \\
+&=1568\pi\dfrac{2048}{3}\simeq 3.362.828\  \text{J}
+\end{align*}
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Đại Kim tự tháp Giza là lăng mộ của vua Khufu, đây là kim tự tháp lớn nhất được xây dựng bằng đá vôi ở Ai cập trong hơn $20$ năm từ khoảng năm 2580 đến 2560 trước Công nguyên (xem Hình vẽ).
+}{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+	\pic[scale=2,opacity=1,rotate=0,anchor=south] (A) at (0,0) {kimtuthap};
+\end{tikzpicture}
+}
+
+Đáy của kim tự tháp là một hình vuông có cạnh dài khoảng $230$ m. Chiều dài của nó khi xây dựng là khoảng $147$ m.
+\begin{enumerate}[a)]
+\item Hãy ước tính công cần thiết để xây dựng kim tự tháp này biết khối lượng riêng của đá vôi là khoảng $2548$ kg/m$^{3}$.
+\item Giả sử công suất làm việc của mỗi công nhân trong một giờ là $272$ J. Họ làm $10$ giờ trong một ngày, $340$ ngày trong một năm và làm trong vòng $20$ năm liên tục để xếp các phiến đá vôi này lại với nhau. Vậy chúng ta cần bao nhiêu công nhân để xây xong kim tự tháp này?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+\item Ta giả thiết kim tự tháp có các cạnh là thẳng và các mặt đều là phẳng. Chọn hệ trục tọa độ $Oxy$ có gốc $O$ là tâm của đáy, trục $Oy$ vuông góc với mặt phẳng đáy, trục $Ox$ song song với một cạnh của đáy. Gọi thiết diện khi cắt kim tự tháp bởi mặt phẳng $Oxy$ là tam giác $ABC$ và $MN$ là giao tuyến của mặt phẳng $ABC$ với mặt phẳng $(\alpha)$, trong đó $(\alpha)$ là mặt phẳng vuông góc với trục $Oy$ và cắt tia $Oy$ tại điểm có tung độ bằng $y$ (xem Hình vẽ).
+\immini{
+Khi đó, đường thẳng $AC$ sẽ có phương trình là
+
+$y=\dfrac{-147}{115}x+147$ hay $x=\dfrac{-115}{147}(y-147)$. Như vậy, nếu ta cắt kim tự tháp bởi mặt phẳng vuông góc với trục $Oy$ tại điểm có tung độ $y$ thì thiết diện là hình vuông có cạnh bằng 
+
+$2x=2\times \dfrac{-115}{147}(y-147)$.
+}{
+\begin{tikzpicture}
+\path
+(0,0) coordinate (O)
+(0,3.5) coordinate (A)
+(-2,0) coordinate (B)
+(2,0) coordinate (C)
+($(B)!.5!(A)$) coordinate (M)
+($(C)!.5!(A)$) coordinate (N)
+;
+\draw[->] (-3,0)--(3,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,4) node[left]{$y$};
+\draw 
+(A) node[left]{$A$} node[right]{$(0;147)$}
+--(B) node[above left]{$B$} node[below]{$(-115;0)$}
+(A)--(C) node[above right]{$C$} node[below]{$(115,0)$}
+(M) node[left]{$M$}--(N) node[pos=.75,above]{$x$} node[right]{$N$}
+; 
+\path (A)--(O) node[pos=.75, left]{$y$} node[below left]{$O$};
+\end{tikzpicture}
+}
+suy ra diện tích của hình vuông này là $A=(2x)^{2}=4\times\dfrac{115^{2}}{147^{2}}(y-147)^{2}$. Do đó, nếu lát cắt có độ dày $\Delta y$ thì thể tích của nó là 
+
+$\Delta V=A\Delta y=4\times\dfrac{115^{2}}{147^{2}}(y-147)^{2}\Delta y$. Khi đó, khối lượng của lát cắt này là $2548\times\Delta V=2548\times 4\times\dfrac{115^{2}}{147^{2}}(y-147)^{2}\Delta y$ kg.
+
+Vậy tổng công cần thiết để xây dựng kim tự tháp là
+
+$W=\displaystyle\int\limits_{0}^{147}2548\times 4\times\dfrac{115^{2}}{147^{2}}(y-147)^{2}\times 9,8\times y\mathrm{\ d}y$
+
+$=99881,6\times\dfrac{115^{2}}{147^{2}}\times\displaystyle\int\limits_{0}^{147}y(y-147)^{2}\mathrm{\ d}y$.
+
+$=99881,6\times \dfrac{115^{2}}{147^{2}}\times\displaystyle\int\limits_{0}^{147}(y^{3}-294y^{2}+147^{2}y)\mathrm{\ d}y\simeq 2,3787\times 10^{12}$ J.
+\item Trong $20$ năm thì mỗi người sẽ làm được $272\times 10\times 340\time 20=18496\times 10^{2}$ J. Như vậy, để thực hiện hết $2,3787\times 10^{12}$ J thì chúng ta cần đến 
+
+$\dfrac{2,3787\times 10^{12}}{18496\times 10^{2}}\simeq 128.606$ người.
+\end{enumerate}
+}
+\end{bt}
+\begin{bt}
+\immini{
+Một con đập có dạng hình thang được mô tả trong Hình vẽ. Chiều dài của nó là $20$ m, chiều rộng là $50$ m tại đỉnh đập và $30$ m tại đáy. Tìm lực thủy tĩnh  tác động lên con đập nếu mực nước dưới đỉnh đập là $4$ m.
+}{
+\begin{tikzpicture}
+\fill[bottom color=gray!60,top color=gray!30] (0,0)--($(0,0)!.75!(-1,2)$)--($(3,0)!.75!(4,2)$)--(3,0)--cycle;
+\draw (0,0)--(-1,2)--(4,2) node[pos=.5,above]{$50$ m}--(3,0)--cycle node[pos=.5,below]{$30$ m};
+\draw[|<->|] (4.5,0)--(4.5,2) node[pos=.5,fill=white]{$20m$};
+\end{tikzpicture}
+}
+\loigiai{
+\immini{
+Ta chọn một trục $Oy$ thẳng đứng có gốc tọa độ là bề mặt nước và hướng xuống dưới như trong Hình vẽ. Độ sâu của nước là $16$ m, vì vậy ta chia đoạn $[0;16]$ thành $n$ đoạn con đều nhau với các điểm đầu mút $x_{i}$ và ta chọn $x_{i}^{*}\in [x_{i-1};x_{i}]$.
+}{
+\begin{tikzpicture}
+\fill[bottom color=gray!60,top color=gray!30] (0,0)--($(0,0)!.75!(-1,2)$)--($(3,0)!.75!(4,2)$)--(3,0)--cycle;
+\draw (1.5,-.5)--(1.5,2.5) (0,0)--(-1,2)--(4,2) --(3,0)--cycle;
+\draw[->] (1.5,2.5)--(1.5,-.5) node[left]{$x$};
+\draw[dashed] (3,0)--(3,2);
+\path
+(3.5,2) node[above]{$10$}
+(2.25,2) node[above]{$15$}
+(2.25,0) node[below]{$15$}
+($(1.5,0)!.75!(1.5,2)$) node[below left]{$0$}
+(1.5,2) node[above left]{$-4$}
+(1.5,0) node[above left]{$16$}
+;
+\end{tikzpicture}
+}
+
+\immini{
+Dải nằm ngang thứ $i$ của đạp được tính xấp xỉ bằng hình chữ nhật có chiều dài $\Delta x$ và chiều rộng $w_{i}$ được tính như sau: Từ các tam giác đồng dạng trong hình ta có
+}{
+\begin{tikzpicture}
+\draw[|<->|] (-2,0)--(-2,2) node[pos=.5,fill=white]{$20$};
+\draw (0,0)--(0,1) node[pos=.5,left]{$16-x_{i}^{*}$} --(0,2)--(1,2) node[pos=.5,above]{$10$}--(0,0) (0,1)--($(0,0)!.5!(1,2)$) node[pos=.5,above]{$a$};
+\end{tikzpicture}
+}
+
+$\dfrac{a}{16-x_{i}^{*}}=\dfrac{10}{20}\Rightarrow a=\dfrac{16-x_{i}^{*}}{2}=8-\dfrac{x_{i}^{*}}{2}$.
+
+Như vậy, $w_{i}=2(15+a)=2\left(15+8-\dfrac{x_{i}^{*}}{2}\right)=46-x_{i}^{*}$.
+
+Nếu $A_{i}$ là diện tích dải thứ $i$ thì $A_{i}=w_{i}\Delta x=(46-x_{i}^{*})\Delta x$. Nếu $\Delta x$ nhỏ thì áp suất $P_{i}$ tác dụng lên dải thứ $i$ gần như cố định và ta có $P_{i}\simeq 1000gx_{i}^{*}$. Lực thủy tĩnh $F_{i}$ tác động lên dải thứ $i$ là tích của áp suất với diện tích, tức là 
+
+$F_{i}=P_{i}A_{i}=1000gx_{i}^{*}(46-x_{i}^{*})\Delta x$.
+
+Cộng các lực này và lại lấy giới hạn khi $n\to \infty$, ta được tổng lực thủy tĩnh tác động lên con đập là $F=\lim\limits_{n\to\infty}\sum\limits_{i=1}^{n}1000gx_{i}^{*}(46-x_{i}^{*})\Delta x=\displaystyle\int\limits_{0}^{16}1000gx(46-x)\mathrm{\ d}x$. \\
+$F=1000\times 9,8\times\displaystyle\int\limits_{0}^{16}x(46-x)\mathrm{\ d}x=19800\times \left(23x^{2}-\dfrac{x^{3}}{3}\right)\Bigm\vert^{16}_{0}\simeq 4,43\times 10^{7}$ N.
+}
+\end{bt}
+\begin{bt}
+\immini{
+Một tấm phẳng thẳng đứng được nhúng vào trong nước như Hình vẽ. Hãy tính lực thủy tĩnh tác động lên tấm phẳng đó.
+}{
+\begin{tikzpicture}
+\fill[gray!20] (-2,0) rectangle (2,2);
+\fill[gray!80] (-.75,0)--(0,2)--(.75,0);
+\draw[|<->|] (1,0)--(1,2) node[pos=.5, right]{$5$ m};
+\end{tikzpicture}
+}
+\loigiai{
+\immini{
+Trước hết chúng ta chọn trục $Ox$ và một số thông tin khác như Hình vẽ. Khi đó ta cso $\dfrac{w_{i}}{4}=\dfrac{x_{i}^{*}}{5}\Rightarrow w_{i}=\dfrac{4x_{i}^{*}}{5}$. Do vậy, diện tích của lát cắt thứ $i$ sẽ là $A_{i}=\dfrac{4x_{i}^{*}}{5}\Delta x$.
+
+Vì áp suất tác động lên lát cắt này là $\eta gx_{i}^{*}$ nên lực thủy tĩnh tác động lên nó là $\rho gx_{i}^{*}\cdot\dfrac{4x_{i}^{*}}{5}\Delta x$.
+}{
+\begin{tikzpicture}
+\draw (-.75,0)--(0,2)--(.75,0)--cycle node[pos=.5,below]{$4$ m};
+\draw[|<->|] (-1,0)--(-1,2) node[pos=.5,fill=white]{$5$ m};
+\draw[->] (2.5,2.5)--(2.5,-.5) node[left]{$x$};
+\draw 
+($(-.75,0)!.5!(0,2)$) --($(.75,0)!.5!(0,2)$) node[pos=.5,above]{$w_{i}$}
+(2.45,0)--++(.1,0) node[right]{$5$}
+(2.45,1)--++(.1,0) node[right]{$x_{i}^{*}$}
+(2.45,2)--++(.1,0) node[right]{$0$}
+;
+\end{tikzpicture}
+}
+
+Từ đó ta có tổng lực tác động lên đĩa xấp xỉ là $\sum\limits_{i=1}^{n}\rho gx_{i}^{*}\cdot\dfrac{4x_{i}^{*}}{5}\Delta x$. Dùng định nghĩa tích phân ta có tổng lực chính xác cần tìm là
+
+$F=\displaystyle\int\limits_{0}^{5}\rho gx\dfrac{4x}{5}\mathrm{\ d}x=\dfrac{4\rho g}{5}\displaystyle\int\limits_{0}^{5}x^{2}\mathrm{\ d}x=\dfrac{4\rho g}{5}\cdot \dfrac{x^{3}}{3}\Bigm\vert^{5}_{0}=\dfrac{4\rho g}{5}\cdot\dfrac{125}{3}$
+
+$=\dfrac{100}{3}\rho g\simeq \dfrac{100}{3}\times 1000\times 9,8\simeq 3,3\times 10^{5}$ N.
+}
+\end{bt}
+
+\begin{bt}
+Tìm tọa độ trọng tâm của một chiếc đĩa có dạng là một nửa hình tròn bán kính $r$.
+\loigiai{
+Đối với các vật hình tròn đồng chất thì trọng tâm chính là tâm của hình tròn. Tuy nhiên, khi chúng ta chỉ xét đến nửa đường tròn thì việc tìm trọng tâm lại không đơn giản như vậy.
+\immini{
+Trước hết, chúng ta chọn hệ trục tọa độ $Oxy$ và một số thông tin khác như Hình vẽ.
+
+Khi đó, phương trình của nửa đường tròn bên trên trục $Ox$ là $y=f(x)=\sqrt{r^{2}-x^{2}}$ và diện tích của nửa hình trong này là $A=\dfrac{1}{2}\pi r^{2}$.
+}{
+\begin{tikzpicture}
+\draw[fill=gray] (1.5,0) arc (0:180:1.5);
+\path (-1.5,0) node[below]{$-r$} (1.5,0) node[below]{$r$} (0,0) node[below left]{$O$} (1.15,1.35) node[above]{\footnotesize $y=\sqrt{r^{2}-x^{2}}$};
+\draw[->] (-2,0)--(2,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,2.5) node[left]{$y$};
+\end{tikzpicture}
+}
+
+Do nửa đường tròn nhận trục $Oy$ làm trục đối xứng nên $\overline{x}=0$. Mặt khác ta có:
+
+$\overline{y}=\dfrac{1}{A}\displaystyle\int\limits_{-r}^{r}\dfrac{1}{2}[f(x)]^{2}\mathrm{\ d}x=\dfrac{1}{\dfrac{1}{2}\pi r^{2}}\cdot\dfrac{1}{2}\cdot\displaystyle\int\limits_{-r}^{r}(r^{2}-x^{2})\mathrm{\ d}x$
+
+$=\dfrac{2}{\pi r^{2}}\displaystyle\int\limits_{0}^{r}(r^{2}-x^{2})\mathrm{\ d}x=\dfrac{2}{\pi r^{2}}\left(r^{2}x-\dfrac{x^{3}}{3}\right)\Bigm\vert^{r}_{0}=\dfrac{2}{\pi r^{2}}\left(r^{3}-\dfrac{r^{3}}{3}\right)=\dfrac{4r}{3\pi}$.
+
+Vậy tọa độ trọng tâm của nửa đường tròn này là $\left(0;\dfrac{4r}{3\pi}\right)$.
+}
+\end{bt}
+
+\begin{bt}
+\immini{
+Một hình tam giác có diện tích là $30$ cm$^{2}$ được cắt ra từ một góc của hình vuông có cạnh là $10$ cm như trong Hình vẽ. Nếu trọng tâm của phần còn lại cách cạnh bên phải của hình vuông $4$ cm thì nó sẽ cách cạnh đáy của hình vuông là bao nhiêu?
+}{
+\begin{tikzpicture}[scale=.75]
+\draw[fill=gray] (0,0)--(0,1)--(3,4)--(4,4)--(4,0)--cycle node[pos=.5,below]{$10$ cm};
+\draw[dashed] (0,1)|-(3,4);
+\end{tikzpicture}
+}
+\loigiai{
+\immini{
+Trước hết chúng ta chọn hệ trục tọa độ $Oxy$ và một số thông tin khác như Hình vẽ. Khi đó, do $A_{1}=30$ nên $\dfrac{1}{2}bh=30\Rightarrow bh=60$.
+
+Gọi tọa độ trọng tâm của phần còn lại là $(\overline{x};\overline{y})$. Vì trọng tâm cách cạnh bên phải bằng $4$ cm nên $\overline{x}=6$ hay 
+}{
+\begin{tikzpicture}[scale=.75]
+\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,5) node[left]{$y$};
+\draw (4,0) node[below]{$10$}|-(0,4) node[left]{$10$} (0,1)--(3,4);
+\draw[|<->|] (-.5,1)--(-.5,4) node[pos=.5,left]{$h$};
+\draw[|<->|] (0,4.25)--(3,4.25) node[pos=.5,above]{$b$};
+\path
+(0,1) node[below left]{$10-h$}
+(1,3) node{$A_{1}=30$}
+(1,1) node{$A_{2}=70$}
+(0,0) node[below left]{$O$}
+;
+\end{tikzpicture}
+}
+
+$\dfrac{1}{A_{2}}\displaystyle\int\limits_{0}^{10}xf(x)\mathrm{\ d}x=6$, trong đó $f(x)$ là hàm số có đồ thị là đường cắt chéo và đoạn thẳng ngang phía trên.
+
+Dựa vào các thông tin ta có hàm số $y=f(x)=\begin{cases}\dfrac{h}{b}x+(10-h) & \text{khi } 0\leq x\leq b \\ 10&\text{khi } b<x\leq 10\end{cases}$ nên:
+
+$\displaystyle\int\limits_{0}^{b}x\left(\dfrac{h}{b}x+10-h\right)\mathrm{\ d}x+\displaystyle\int\limits_{b}^{10}10x\mathrm{\ d}x=6\cdot 70=420$
+
+$\Leftrightarrow\left(\dfrac{h}{3b}x^{3}+\dfrac{(10-h)x}{2}\right)\Bigm\vert^{b}_{0} +5x^{2}\Bigm\vert^{10}_{b}=420$.
+
+$\Leftrightarrow \dfrac{hb^{3}}{3}+5b^{2}+500-5b^{2}=420$.
+
+$\Leftrightarrow hb^{2}=480\Rightarrow (hb)b=480\Rightarrow b=8$ suy ra $h=\dfrac{60}{8}=\dfrac{15}{2}$.
+
+Vậy phương trình cạnh huyền của tam giác trong hình vẽ là
+
+$y=\dfrac{\dfrac{15}{2}}{8}x+\left(10-\dfrac{15}{2}\right)=\dfrac{15}{16}x+\dfrac{5}{2}$.
+
+Như vậy
+
+$\overline{y}=\dfrac{1}{A_{2}}\displaystyle\int\limits_{0}^{10}\dfrac{1}{2}[f(x)]^{2}\mathrm{\ d}x=\dfrac{1}{2\cdot 70}\left[\displaystyle\int\limits_{0}^{8}\left(\dfrac{15}{16}x+\dfrac{5}{2}\right)^{2}\mathrm{\ d}x+\displaystyle\int\limits_{8}^{10}10^{2}\mathrm{\ d}x\right]$
+
+$=\dfrac{1}{140}\left[\displaystyle\int\limits_{0}^{8}\left(\dfrac{225}{256}x^{2}+\dfrac{75}{16}x+\dfrac{25}{4}\right)\mathrm{\ d}x+100(10-8)\right]$
+
+$=\dfrac{1}{140}\left[\left(\dfrac{225}{768}x^{3}+\dfrac{75}{32}x^{2}+\dfrac{25}{4}x\right)\Bigm\vert^{8}_{0}+200\right]=\dfrac{55}{14}$.
+}
+\end{bt}
+\section{Ứng dụng của phép tính tích phân trong Sinh học}
+Ngoài các ứng dụng trong thực tiễn hay trong vậ lí, phép tính tích phân còn có nhiều ứng dụng khác để nghiên cứu các hiện tượng trong sinh học, chẳng hạn như nghiên cứu về trao đổi chất, về tốc độ và áp suất của máu, về hiệu suất của tim,\ldots
+\begin{bt}
+Một mô hình tính tốc độ trao đổi chất cơ bản (tính bằng lcal/giờ) của một nam thanh niên là $R(t)=85-0,18\cos\dfrac{\pi t}{12}$ trong đó $t$ là thời gian tính bằng giờ và được tính từ $5$ giờ sáng. Trong khoảng thời gian $24$ giờ thì tổng trao đổi chất cơ bản của nam thanh niên này là bao nhiêu?
+\loigiai{
+Đặt $u=\dfrac{\pi t}{12}$ thì $\mathrm{\ d}u=\dfrac{\pi}{12}\mathrm{\ d}t$.
+
+Khi đó, tổng trao đổi chất cơ bản của nam thanh niên đó là
+
+$\displaystyle\int\limits_{0}^{24}R(t)\mathrm{\ d}t=\displaystyle\int\limits_{0}^{24}\left(85-0,18\cos\dfrac{\pi t}{12}\right)\mathrm{\ d}t=\dfrac{\pi}{12}\displaystyle\int\limits_{0}^{24}(85-0,18\cos u)\mathrm{\ d}u$
+
+$=\dfrac{\pi}{12}\left(85u-0,18\sin u\right)\Bigm\vert^{24}_{0}=\dfrac{\pi}{12}\cdot 85\cdot 2\pi=2040$ kcal.
+} 
+\end{bt}
+\begin{bt}
+Sự hô hấp là một chu trình. Dựa trên các thông tin thu thập được như chu trình hô hấp bắt đầu từ khi hít vào cho đến khi thở ra mất khoảng $5$ giây và tốc độ tối đa dung lượng không khí chảy vào phổi là khoảng $0,5$ L/s, người ta đã mô hình hóa được tốc độ không khí chảy vào phổi theo thời gian $t$ là $f(t)=\dfrac{1}{2}\sin\dfrac{2\pi t}{5}$. Hãy sử dụng mô hình hóa này để tính thể tích không khí hít vào phổi tại thời điểm $t$.
+\loigiai{
+Do tốc độ không khí chảy vào phổi theo thời gian $t$ là $f(t)=\dfrac{1}{2}\sin\dfrac{2\pi t}{5}$ nên thể tích không khí hít vào phổi tại thời điểm $t$ là
+
+$V(t)=\displaystyle\int\limits_{0}^{t}f(u)\mathrm{\ d}u=\displaystyle\int\limits_{0}^{t}\dfrac{1}{2}\sin\dfrac{2\pi u}{5}\mathrm{\ d}u$.
+
+Đặt $v=\dfrac{2\pi u}{5}$ thì $\mathrm{\ d}v=\dfrac{2\pi}{5}\mathrm{\ d}u$. Khi đó
+
+$V(t)=\dfrac{5}{2\pi}\cdot\dfrac{1}{2}\displaystyle\int\limits_{0}^{\dfrac{2\pi t}{5}}\sin v\mathrm{\ d}v=\left[\dfrac{5}{4\pi}(-\cos v)\right]\Bigm\vert^{\dfrac{2\pi t}{5}}_{0}=\dfrac{5}{4\pi}\left[t-\cos\left(\dfrac{2\pi t}{5}\right)\right]$ (lít).
+}
+\end{bt}
+
+\begin{bt}
+Mùa hè nóng và ẩm ướt là nguyên nhân khiến bùng phát quần thể muỗi ở những khu vực nhiều cây cối. Nếu số lượng muỗi tăng lên với tốc độ ước tính là $2200+10e^{0,8t}$ trong một tuần (trong đó $t$ được tính bằng tuần) thì quần thể muỗi tăng lên bao nhiêu giữa tuần thứ năm và tuần thứ chín của mùa hè?
+\loigiai{
+Ta có số lượng muỗi tăng lên theo thời gian $t$ chính là nguyên hàm của hàm số $f(t)=2200+10e^{0,8t}$. 
+
+Do vậy, số muỗi tăng lên  từ tuần thứ $5$ cho đến tuần thứ $9$ là
+
+$A=\displaystyle\int\limits_{5}^{9}(2200+10e^{0,8t})\mathrm{\ d}t=\left[2200t+\dfrac{10}{0,8}e^{0,8t}\right]\Bigm\vert^{9}_{0}$
+
+$=2200(9-5)+12,5(e^{7,2}-e^{4})\simeq 24860$.
+}
+\end{bt}
+\begin{bt}
+Sử dụng Định luật Poiseuille để tính tốc độ chảy của máu trong một động mạch nhỏ ở người, nơi mà ta có thể lấy $\eta=0,027$, $R=0,008$ cm, $l=2$ cm và $p=4000$ dyne/cm$^{2}$
+\loigiai{
+Ta có $F=\dfrac{\pi PR^{4}}{8\eta l}=\dfrac{\pi\times 4000\times (0,008)^{2}}{8\times 0,027\times 2}\simeq 1,19\times 10^{-4}$ cm$^{2}$/s.
+}
+\end{bt}
+\begin{bt}
+Áp suất máu cao là do sự co hẹp của các động mạch. Để giữ tốc độ cho máu chảy bình thường, tim phải đập mạnh hơn, đo đó tăng áp suất của máu. Nếu bán kính của động mạch bị co hẹp còn $\dfrac{3}{4}$ giá trị thì áp suất của máu tăng lên gấp mấy lần?
+\loigiai{
+Gọi giá trị của bán kính và áp suất trong động mạch khi máu chảy bình thường là $R_{0}$ và $P_{0}$, giá trị khi động mạch co hẹp là $R_{1}$ và $P_{1}$. Thế thì, theo {\itshape Định luật Poiseuille}, vì $F=\dfrac{\pi PR^{4}}{8\eta l}$ nên để giữ tốc độ cho máu chảy bình thường ta có
+
+$\dfrac{\pi}P_{0}R_{0}^{4}{8\eta l}=\dfrac{\pi P_{1}R_{1}^{4}}{8\eta l}\Rightarrow\dfrac{P_{1}}{P_{0}}=\left(\dfrac{R_{0}}{R_{1}}\right)^{4}$. 
+
+Khi $R_{1}=\dfrac{3}{4}R_{0}$ thì $\dfrac{P_{1}}{P_{0}}=\left(\dfrac{R_{0}}{\dfrac{3}{4}R_{0}}\right)^{4}=\left(\dfrac{4}{3}\right)^{4}$. Vậy $P_{1}\simeq 3,1605\cdot P_{0}$.
+
+Điều này chứng tỏ áp suất của máu tăng lên hơn gấp $3$ lần so với ban đầu.
+}
+\end{bt}
+
+\begin{bt}
+Phương pháp pha loãng chất chỉ thị màu được sử dụng để đo hiệu suất tim với $6$ mg chất chỉ thị màu. Giả sử nồng độ chất chỉ thị màu tính bằng mg/L được mô hình hóa bởi công thức $c(t)=20te^{-0,6t}$, $0\leq t\leq 10$, trong đó $t$ được tính bằng giây. Tìm hiệu suất của tim.
+\loigiai{
+Ta có hiệu suất tim được cho bởi công thức $F=\dfrac{A}{\displaystyle\int\limits_{0}^{t}c(t)\mathrm{\ d}t}$, trong đó đã biết lượng chất chỉ thị màu $A$. Do vậy, hiệu suất tim trong trường hợp này là $F=\dfrac{6}{\displaystyle\int\limits_{0}^{10}te^{-0,6t}\mathrm{\ d}t}$.
+
+Đặt $I=\displaystyle\int\limits_{0}^{10}te^{-0,6t}\mathrm{\ d}t$, khi đó 
+
+$I=\left[\dfrac{1}{0,6^{2}}(-,06t-1)e^{-0,6t}\right]\Bigm\vert^{10}_{0}=\dfrac{1}{0,36}(-7e^{-6}+1)$.
+
+Vậy $F=\dfrac{6\times 0,36}{20\times (-7e^{-6}+1)}=\dfrac{0,108}{-7e^{-6}+1}\simeq 0,1099$ L/s hay $6,594$ L/phút.
+}
+\end{bt}
+\section{Ứng dụng của phép tính tích phân trong kinh tế}
+Trong phần này, chúng tôi sẽ trình bày một số bài toán kinh tế liên quan đến chi phí sản xuất, tổng doanh thu, thặng dư tiêu dùng và thặng dư sản xuất.
+\begin{bt}
+Một công ty sản xuất sản phẩm $A$, giả sử chi phí cận biên khi $x$ sản phẩm được sản xuất là $q(x)=23000x^{3}-138000x^{2}+920000$ đồng/sản phẩm. Hỏi tổng chi phí sản xuất sẽ tăng bao nhiêu nếu sản phẩm sản xuất ra  tăng từ $3$ đến $7$ sản phẩm?
+\loigiai{
+Vì chi phí cận biên khi $x$ sản phẩm được sản xuất là $q(x)=23000x^{3}-138000x^{2}+920000$ đồng/sản phẩm nên nguyên hàm của $q(x)$ là hàm $S(x)$ mô tả tổng chi phí khi sản xuất $x$ sản phẩm, tức là $S(x)=\displaystyle\int q(x)\mathrm{\ d}x$. Do vậy chi phí tăng thêm  khi tăng sản lượng sản xuất từ $3$ đến $7$ sản phẩm là
+
+$\displaystyle\int\limits_{3}^{7}q(x)\mathrm{\ d}x=\displaystyle\int\limits_{3}^{7}(23000x^{3}-138000x^{2}+920000)\mathrm{\ d}x$
+
+$=23000\displaystyle\int\limits_{3}^{7}(x^{3}-6x^{2}+40)\mathrm{\ d}x=23000\left(\dfrac{x^{4}}{4}-2x^{3}+40x\right)\Bigm\vert^{7}_{3}=2484000$ đồng.
+}
+\end{bt}
+\begin{bt}
+Giả sử hàm cầu của một sản phẩm (tính theo \$) là $p=1200-0,2x-0,0001x^{2}$. Tìm thặng dư tiêu dùng khi doanh số bán là $500$ \$.
+\loigiai{
+Vì số lượng sản phẩm bán ra là $X-500$ nên giá tương ứng là $p=1200-0,2\cdot 500-0,001\cdot 500^{2}=1075$. Vì vậy, thặng dư tiêu dùng sẽ là
+
+$\displaystyle\int\limits_{0}^{500}[p(x)-p]\mathrm{\ d}x=\displaystyle\int\limits_{0}^{500}\left[1200-0,2x-0,0001x^{2}\right]\mathrm{\ d}x$
+
+$=\left[1200x-\dfrac{0,2}{2}x^{2}-\dfrac{0,0001}{3}x^{3}\right]\Bigm\vert^{500}_{0}\simeq 33333,33$ \$.
+}
+\end{bt}
+\begin{bt}
+Hàm chi phí cận biên $C(x)$ được xác định là đạo hàm của hàm chi phí. Giả sử chi phí cận biên sản xuất $x$ ga-lông nước cam ép là $C'(x)=0,82-0,00003x+0,000000003x^{2}$ (USD/ga-lông). Chi phí thành lập cố định là $C(0)=18000$ \$. Tìm chi phí để sản xuất $4000$ ga-lông nước ép.
+\loigiai{
+Vì chi phí cần biên để sản xuất $x$ ga-lông nước cam ép là $C'(x)=0,82-0,00003x+0,000000003x^{2}$ nên chi phí để sản xuất $x$ ga-lông nước cam ép là nguyên hàm của hàm số $C'(x)$.
+
+Do đó $C(4000)-C(0)=\displaystyle\int\limits_{0}^{4000}C'(x)\mathrm{\ d}x=\displaystyle\int\limits_{0}^{4000}(0,82-0,00003x-0,000000003x^{2})\mathrm{\ d}x$
+
+$\Rightarrow C(4000)=\displaystyle\int\limits_{0}^{4000}(0,82-0,00003x-0,000000003x^{2})\mathrm{\ d}x+18000$
+
+$=\left(0,82x-\dfrac{0,00003}{2}x^{2}-\dfrac{0,000000003}{3}x^{3}\right)\Bigm\vert^{4000}_{0}+18000=3104+18000=21104$ \$. 
+}
+\end{bt}
+
+\begin{bt}
+Một công ty ước tính doanh rằng doanh thu cận biên (USD/đơn vị sản phẩm) thu được bằng cách bán $x$ đơn vị sản phẩm là $48-0,0012x$. Giả sử con số ước tính chính xác, tìm mức tăng doanh thu nếu số bán ra từ $5000$ đơn vị lên $10000$ đơn vị.
+\loigiai{
+Vì doanh thu cận biên thu được bằng cách bán $x$ đơn vị sản phẩm là $R'(x)=48-0,0012x$ nên mức tăng doanh thu khi doanh số bán ra từ $5000$ đơn vị lên $10000$ đơn vị là
+
+$R(10000)-R(5000)=\displaystyle\int\limits_{5000}^{10000}R'(x)\mathrm{\ d}x=\displaystyle\int\limits_{5000}^{10000}(48-0,0012x)\mathrm{\ d}x$
+
+$=(48x-\dfrac{0,0012}{2}x^{2})\Bigm\vert^{10000}_{5000}=420000-225000=195000$ \$.
+}
+\end{bt}
+
+\begin{bt}
+Một công ty khai thác mỏ ước tính rằng chi phí cận biên để chiết suất $x$ tấn quặng đồng từ mỏ là $0,6+0,008x$, đơn vị được tính là nghìn USD/tấn. Chi phí thành lập là $110.000$ \$. Chi phí chiết suất $50$ tấn đồng đầu tiên là bao nhiêu? $50$ tấn kế tiếp là bao nhiêu?
+\loigiai{
+Vì chi phí cận biên để chiết suất $x$ tấn quặng đồng từ mỏ là $C'(x)=0,6+0,008x$  nên chiết suất $50$ tấn đầu tiên là $C(50)$. Ta có
+
+$C(50)-C(0)=\displaystyle\int\limits_{0}^{50}C'(x)\mathrm{\ d}x=\displaystyle\int\limits_{0}^{50}(0,6+0,008x)\mathrm{\ d}x$
+
+$\Rightarrow C(50)=\left(0,6x+\dfrac{0,008}{2}x^{2}\right)\Bigm\vert^{50}_{0}+100=40-0+100=140$.
+
+Vậy chi phí để chiết suất $50$ tấn đồng đầu tiên là $140.000$ \$.
+
+Tương tự, ta cũng có chi phí để chiết suất $50$ tấn đồng kế tiếp là 
+
+$C(100)-C(50)=\displaystyle\int\limits_{50}^{100}(0,6+0,008x)\mathrm{\ d}x$
+
+$=\left(0,6x+\dfrac{0,008}{2}x^{2}\right)\Bigm\vert^{100}_{50}=100-40=60$ (nghìn \$).
+}
+\end{bt}
+\begin{bt}
+Giả sử hàm cầu của một hàng hóa cụ thể nào đó là $p=20-0,05x$. Tìm thặng dư tiêu dùng khi doanh số bán là $300$ \$. Minh họa bằng các vẽ đường cầu và xem thặng dư tiêu dùng là diện tích.
+\loigiai{
+\centerline{
+\begin{tikzpicture}
+\fill[gray] (0,.5) node[left]{$5$}--($(4,0)!.25!(0,2)$)--(0,2);
+\draw (0,2)node[left]{$20$}--(4,0) node[below]{$400$} (3,.05)--(3,-.05) node[below]{$300$} (0,0) node[below left]{$O$} (0,.5) node[left]{$5$};
+\draw[->] (0,-0.5)--(0,3) node[left]{$y$};
+\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+\draw[->] (4,1.25) node(a){\footnotesize thặng dư tiêu dùng} (a)--(1,.75);
+\draw[->] (2.5,2.5) node(b){$p=20-0,05x$} (b)--(1,1.5);
+\end{tikzpicture}
+}
+Ta có doanh số bán là $300$ \$ thì thặng dư tiêu dùng là
+
+$\displaystyle\int\limits_{0}^{300}[p(x)-p(300)]\mathrm{\ d}x=\displaystyle\int\limits_{0}^{300}[20-0,05x-5]\mathrm{\ d}x$
+
+$=(15x-0,025x^{2})\Bigm\vert^{300}_{0}=4500-2250=2250$ \$.
+}
+\end{bt}
+
+\begin{bt}
+Giả sử một đường cầu được cho bởi phương trình $p(x)=\dfrac{450}{x+8}$. Tìm thặng dư tiêu dùng khi giá bán là $10$ \$.
+\loigiai{
+Vì $p(x)=10$ nên $\dfrac{450}{x+8}=10\Rightarrow x+8=45\Rightarrow x=37$.
+
+Do đó thặng dư tiêu dùng khi giá bán là $10$ \$ là:
+
+$\displaystyle\int\limits_{0}^{37}[p(x)-10]\mathrm{\ d}x=\displaystyle\int\limits_{0}^{37}\left[\dfrac{450}{x+8}-10\right]\mathrm{\ d}x$
+
+$=[450\ln (x+8)-10x]\Bigm\vert^{37}_{0}=(450\ln 45-370)-450\ln 8=450\ln\dfrac{45}{8}-370\simeq 407,25$ \$.
+
+\centerline{
+\begin{tikzpicture}
+\fill[gray] (0,1)--(0,4.5/8) plot[domain=0:3.7](\x,{4.5/(\x+.8)})--(0,1);
+\draw[->] (-.5,0)--(5,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,7) node[right]{$y$};
+\draw[smooth]
+(-.5,1)--(5,1)
+plot[domain=-.1:5](\x,{4.5/(\x+.8)})
+(0,0) node[below left]{$O$}
+(3,3) node(a){thặng dư tiêu dùng}
+(0,1) node[below left]{$10$}
+;
+\draw[->] (a)--(1,1.5);
+\foreach \y in {2,3,4,5,6}\draw (.05,\y)--(-.05,\y) node[left]{$\y 0$};
+\foreach \x in {1,2,3,4}\draw(\x,.05)--(\x,-.05) node[below]{$\x 0$};
+\end{tikzpicture}
+}
+}
+\end{bt}
+\begin{bt}
+Giả sử một đường cung được mô hình hóa bởi phương trình $p=200+0,2x^{\dfrac{3}{2}}$. Tìm thặng dư sản xuất khi giá bán là $400$ \$.
+\loigiai{
+Vì $P=p(x)$ suy ra $400=200+0,2x^{\dfrac{3}{2}}\Rightarrow x^{\dfrac{3}{2}}=1000\Rightarrow x=100$. Do đó thặng dư sản xuất khi giá bán là $400$ \$ là:
+
+$\displaystyle\int\limits_{0}^{100}[P-p(x)]\mathrm{\ d}x=\displaystyle\int\limits_{0}^{100}\left[400-\left(200+0,2x^{\dfrac{3}{2}}\right)\right]\mathrm{\ d}x$
+
+$=\displaystyle\int\limits_{0}^{400}\left[200-2x^{\dfrac{3}{2}}\right]\mathrm{\ d}x=\left(200x-\dfrac{2}{25}x^{\dfrac{5}{2}}\right)\Bigm\vert^{100}_{0}=20000-800=12000$ \$.
+}
+\end{bt}
+
+\begin{bt}
+Để cạnh tranh bình đẳng một loại hàng hóa cụ thể, số lượng đơn vị sản phẩm được sản xuất và giá cả trên một đơn vị được xác định là tọa độ giao điểm của đường cung và đường cầu. Giả sử đường cầu $p=50-\dfrac{1}{20}x$ và đường cung $p=20+\dfrac{1}{10}x$, tìm thặng dư tiêu dùng và thặng dư sản xuất.
+
+Minh họa bằng cách phác họa đường cung và đường cầu và xem thặng dư là diện tích.
+\loigiai{
+\centerline{
+\begin{tikzpicture}
+\fill[gray] (0,2)--(4,4)--(0,4);
+\fill[gray!30] (0,4)--(4,4)--(0,5);
+\draw[->] (-.5,0)--(6,0) node[below]{$x$};
+\draw[->] (0,-.5)--(0,6) node[left]{$y$};
+\draw (0,2)--(4,4)--([turn]0:1) node[right]{đường cung} (5,1.5) node(a)[align=center]{thặng dư \\ sản xuất};
+\draw (0,5)--(4,4)--([turn]0:1) node[right]{đường cầu} (4,5) node(b)[align=center]{thặng dư tiêu dùng};
+\draw[->] (a)--(2,3.2);
+\draw[->] (b)--(1,4.5);
+\foreach \x in {1,...,5}\draw (\x,.1)--(\x,-.1) (.1,\x)--(-.1,\x) node[left]{\x 0};
+\path (1,0) node[below]{$50$} (3,0) node[below]{$150$} (5,0) node[below]{$250$} (0,0) node[below left]{$O$};
+\end{tikzpicture}
+}
+
+Ta có giao điểm của đường cầu $p=50-\dfrac{1}{20}x$ và đường cung $p=20+\dfrac{1}{10}x$ là nghiệm của hệ 
+
+$\begin{cases}p=20+\dfrac{1}{10}x \\[1pt] p=50-\dfrac{1}{20}x\end{cases}\Rightarrow\begin{cases}p=40 \\ x=200\end{cases}$. 
+
+Do đó, thặng dư tiêu dùng là
+
+$\displaystyle\int\limits_{0}^{200}\left(50-\dfrac{1}{20}x-40\right)\mathrm{\ d}x=\left(10x-\dfrac{1}{40}x^{2}\right)\Bigm\vert^{200}_{0}=1000$ \$. 
+
+Thặng dư sản xuất là
+
+$\displaystyle\int\limits_{0}^{200}\left[40-20-\dfrac{1}{20}x\right]\mathrm{\ d}x=\displaystyle\int\limits_{0}^{200}\left[20-\dfrac{1}{10}x\right]\mathrm{\ d}x=\left(20x-\dfrac{1}{20}x^{2}\right)\Bigm\vert^{200}_{0}=2000$ \$.
+}
+\end{bt}
+\begin{bt}
+Giả sử một công ty đã mô hình hóa đường cầu sản phẩm của họ (tính theo USD) bởi phương trình $p(x)=\dfrac{800000e^{\dfrac{-x}{5000}}}{x+2000}$. Sử dụng đồ thị để ước tính doanh số bán  khi giá bán là $16$ \$. Sau đó tìm (xấp xỉ) thặng dư tiêu dùng của doanh số này.
+\loigiai{
+\centerline{
+\begin{tikzpicture}
+\path[name path=a] (0,1.5)--(6,1.5);
+\path[name path=b] (0,4) to[out=-45, in=170] (6,1.425);
+\path[name intersections={of=a and b,by={A}}];
+\begin{scope}
+\clip (0,1.5) rectangle (6,4);
+\fill[gray] (0,4) to[out=-45, in=170] (6,1.4)--(6,0)--(0,0)--cycle;
+\end{scope}
+\draw (0,0) rectangle (6,4);
+\draw (0,1.5)--(6,1.5) (0,4) to[out=-45, in=170] (6,1.425);
+\foreach \x in {1.5,3,4.5}\draw (\x,0)--(\x,.1);
+\foreach \y in {1,2,3}\draw (0,\y)--(.1,\y);
+\fill (A) circle (2pt) node[below left]{$(\simeq 3727;16)$}
+(0,0) node[below left]{$0$} (6,0) node[below right]{$4000$} (0,4) node[above left]{$40$};
+\path (3.75,3) node(n){thặng dư tiêu dùng};
+\draw[->] (n)--++(210:2);
+\end{tikzpicture}
+}
+
+Ta có $p(x)=\dfrac{800000e^{\dfrac{-x}{5000}}}{x+20000}=16\Rightarrow x=x_{1}\simeq 3727,04$.
+
+Do đó thặng dư tiêu dùng là $\displaystyle\int\limits_{0}^{x_{1}}[p(x)-16]\mathrm{\ d}x\simeq 37753$ \$.
+}
+\end{bt}
+
+\begin{bt}
+Giả sử một rạp chiếu phim tính $10$ \$ trên một người và bán ra $500$ vé vào một đêm của ngày thường. Sau khi điều tra khách hàng, ban quản lý rạp ước tính rằng cứ giảm giá $50$ xu, số lượng  người đi xem phim sẽ tăng lên $50$ người trong một đêm. Tìm hàm cầu và tính thặng dư tiêu dùng khi vé được bán với giá $8$ \$.
+\loigiai{
+Vì hàm cầu là hàm tuyến tính với hệ số góc là $\dfrac{-0,5}{50}=\dfrac{-1}{100}$ và $p(500)=10$ nên phương trình của nó là 
+
+$p(x)-10=\dfrac{-1}{100}(x-500)$ hay $p(x)=\dfrac{-1}{100}x+15$.
+
+Do vé được bán với giá $8$ \$ nên $8=\dfrac{-1}{100}x+15\Rightarrow \dfrac{x}{100}=7\Rightarrow x=700$.
+
+Thặng dư tiêu dùng là 
+
+$\displaystyle\int\limits_{0}^{700}\left(\dfrac{-1}{100}x+15-8\right)\mathrm{\ d}x=\left(-\dfrac{1}{200}x^{2}+7x\right)\Bigm\vert^{700}_{0}=3450$ \$.
+}
+\end{bt}
+\begin{bt}
+Nếu lượng vốn mà công ty có tại thời điểm $t$ là $f(t)$ thì đạo hàm $f'(t)$ được gọi là {\itshape dòng đầu tư ròng}. Giả sử dòng đầu tư ròng là $\sqrt{t}$ triệu USD/năm (trong đó $t$ tính bằng năm). Tìm mức vốn ({\itshape tạo vốn}) từ năm thứ tư đến năm thứ tám.
+\loigiai{
+Ta có $f(8)-f(4)=\displaystyle\int\limits_{4}^{8}f'(t)\mathrm{\ d}t=\displaystyle\int\limits_{4}^{8}\sqrt{t}\mathrm{\ d}t=\left[\dfrac{2}{3}t^{\dfrac{3}{2}}\right]\Bigm\vert^{8}_{4}\simeq 9,75$ triệu USD.
+}
+\end{bt}
+
+\begin{bt}
+Giả sử doanh thu chảy vào của một công ty với tốc độ là $f(t)=900\sqrt{1+2t}$, trong đó $t$ được tính bằng năm và $f(t)$ được tính bằng USD/năm. Hãy tìm tổng doanh thu trong bốn năm đầu tiên.
+\loigiai{
+Ta có tổng doanh thu trong bốn năm đầu là $R=\displaystyle\int\limits_{0}^{4}f(t)\mathrm{\ d}t$.
+
+$R=\displaystyle\int\limits_{0}^{4}900\sqrt{1+2t}\mathrm{\ d}t$. Đặt $u=1+2t\Rightarrow \mathrm{\ d}u=2\mathrm{\ d}t$. Khi đó
+
+$R=\displaystyle\int\limits_{1}^{9}450u^{\dfrac{1}{2}}\mathrm{\ d}u=450\left[\dfrac{2}{3}u^{\dfrac{3}{2}}\right]\Bigm\vert^{9}_{1}=78000$ \$.
+}
+\end{bt}
+
+\begin{bt}
+{\itshape Định luật thu thập của Pareto} phát biểu rằng số lượng người có thu nhập giữa $x=a$ và $x=b$ là $N=\displaystyle\int\limits_{a}^{b}Ax^{-k}\mathrm{\ d}x$, trong đó $A$ và $k$ là hằng số.
+
+Thu nhập trung bình của những người này là $\overline{x}=\dfrac{1}{N}\displaystyle\int\limits_{a}^{b}Ax^{1-k}\mathrm{\ d}x$.
+
+Tính $\overline{x}$.
+
+\loigiai{
+Ta có: $N=\displaystyle\int\limits_{a}^{b}Ax^{-k}\mathrm{\ d}x=A\left[\dfrac{x^{-k+1}}{-k+1}\right]\Bigm\vert^{b}_{a}=\dfrac{A}{1-k}\left(b^{1-k}-a^{1-k}\right)$.
+
+Tương tự ta cũng có: 
+
+$\displaystyle\int\limits_{a}^{b}Ax^{1-k}\mathrm{\ d}x=A\left[\dfrac{x^{2-k}}{2-k}\right]\Bigm\vert^{b}_{a}=\dfrac{A}{2-k}\left(b^{2-k}-a^{2-k}\right)$.
+
+Do đó
+
+$\overline{x}=\dfrac{1}{N}\displaystyle\int\limits_{a}^{b}Ax^{1-k}\mathrm{\ d}x=\dfrac{\dfrac{A}{2-k}\left(b^{2-k}-a^{2-k}\right)}{\dfrac{A}{1-k}\left(b^{1-k}-a^{1-k}\right)}=\dfrac{(1-k)(b^{2-k}-a^{2-k})}{(2-k)(b^{1-k}-a^{1-k})}$.
+}
+\end{bt}
+

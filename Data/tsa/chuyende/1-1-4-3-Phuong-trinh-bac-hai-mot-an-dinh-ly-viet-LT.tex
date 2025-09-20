@@ -1,0 +1,98 @@
+\section{}
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHƯƠNG TRÌNH BẬC HAI MỘT ẨN. ĐỊNH LÝ VIÈTE}
+	{\chuyende}
+	{1.1.4.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Phương trình bậc hai một ẩn}
+	\begin{kttt}[Định nghĩa]
+		\begin{itemize}
+			\item Phương trình bậc hai một ẩn là phương trình có dạng: $a x^2+b x+c=0$ trong đó $x$ là ẩn, $a$, $b$, $c$ là các hệ số cho trước và $a\ne 0$.
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Phương trình bậc hai khuyết}
+	\begin{itemize}
+		\item Với $c=0$ phương trình có dạng
+		\[a x^2+b x=0 \Leftrightarrow x(a x+c)=0 \Leftrightarrow\hoac{&x=0\\
+			&x=-\dfrac{c}{a}.}\]
+		\item Với $b=0$ phương trình có dạng:
+		\[a x^2+c=0 \Leftrightarrow x^2=-\dfrac{c}{a}~(*)\]
+		\begin{itemize}
+			\item Điều kiện để phương trình $(*)$ có nghiệm là 
+			$-\dfrac{c}{a} \ge 0 \Leftrightarrow\hoac{&c=0\\&a c<0} \text{($a$ và $c$ trái dấu)}.$
+			\item Với điều kiện trên ta có: $(*)\Leftrightarrow x=\pm\sqrt{-\dfrac{c}{a}}$.
+		\end{itemize}
+	\end{itemize}
+	\subsubsection{Giải phương trình bậc hai một ẩn đầy đủ bằng công thức nghiệm}
+	\begin{itemize}
+		\item 
+		Phương trình bậc hai một ẩn: $a x^2+b x+c=0\,(a\ne 0)\,(1)$.
+		\begin{itemize}
+			\item Xét biệt số $\Delta=b^2-4a c$ hoặc $\Delta'=b'^2-ac$ với $b=2b'$.
+			\begin{itemize}
+				\item Nếu $\Delta<0$ phương trình $(1)$ vô nghiệm.
+				\item Nếu $\Delta=0$ phương trình $(1)$ có nghiệm kép: $x_1=x_2=-\dfrac{b}{2a}$.
+				\item Nếu $\Delta>0$ phương trình $(1)$ có hai nghiệm phân biệt \[x_1=\dfrac{-b+\sqrt{\Delta}}{2a};x_2=\dfrac{-b-\sqrt{\Delta}}{2a}.\]
+			\end{itemize}
+			\begin{itemize}
+				\item Nếu $\Delta'<0$ phương trình $(1)$ vô nghiệm.
+				\item Nếu $\Delta'=0$ phương trình $(1)$ có nghiệm kép: $x_1=x_2=-\dfrac{b'}{a}$.
+				\item Nếu $\Delta>0$ phương trình $(1)$ có hai nghiệm phân biệt \[x_1=\dfrac{-b'+\sqrt{\Delta'}}{a};x_2=\dfrac{-b'-\sqrt{\Delta'}}{a}.\]
+			\end{itemize}
+		\end{itemize}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu $a+b+c=0$ thì phương trình có nghiệm $x_1=1$; $x_2=\dfrac{c}{a}$.
+			\item Nếu $a-b+c=0$ thì phương trình có nghiệm $x_1=-1$; $x_2=-\dfrac{c}{a}$.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Định lý Viète}
+	\begin{listEX}[1]
+		
+		\item Định lý thuận
+		\begin{itemize}
+			\item Nếu phương trình $a x^2+b x+c=0\,(a\ne 0)$ có hai $x_1$, $x_2$ thì $\heva{&S=x_1+x_2=\dfrac{-b}{a}\\&P=x_1\cdot x_2=\dfrac{c}{a}.}$
+		\end{itemize}
+		\item Định lý đảo
+		\begin{itemize}
+			\item Nếu có hai số $x_1$, $x_2$ thỏa mãn $\heva{&x_1+x_2=S\\&x_1+x_2=P}$ thì chúng là nghiệm của phương trình \[X^2-SX+P=0.\]
+			\item Điều kiện để tồn tại hai số $x_1$, $x_2$ là $S^2-4P\ge 0$.
+		\end{itemize}
+	\end{listEX}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trước khi áp dụng hệ thức Viète cần tìm điều kiện để phương trình có hai nghiệm $\Leftrightarrow\heva{&a\ne 0\\&\Delta\ge 0\,\left(\Delta'\ge 0\right).}$
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Một số biến đổi quen thuộc}
+	\begin{listEX}[1]
+		\item $x_1^2+x_2^2=(x_1+x_2)^2-2 x_1 x_2=S^2-2 P$;
+		\item $(x_1-x_2)^2=(x_1+x_2)^2-4 x_1 x_2=S^2-4 P$;
+		\item $x_1^3+x_2^3=(x_1+x_2)^3-3 x_1 x_2(x_1+x_2)=S^3-3 S P$;
+		\item $x_1^4+x_2^4=\left(x_1^2+x_2^2\right)^2-2 x_1^2 x_2^2=\left(S^2-2 P\right)^2-2 P^2$;
+		\item $\dfrac{1}{x_1}+\dfrac{1}{x_2}=\dfrac{x_1+x_2}{x_1 x_2}=\dfrac{S}{P}$;
+		\item $\dfrac{x_1}{x_2}+\dfrac{x_2}{x_1}=\dfrac{x_1^2+x_2^2}{x_1 x_2}=\dfrac{S^2-2 P}{P}$;
+		\item $\dfrac{1}{x_1^2}+\dfrac{1}{x_2^2}=\dfrac{x_1^2+x_2^2}{x_1^2 x_2^2}=\dfrac{S^2-2 P}{P^2}$;
+		\item $\left(x_1-\alpha\right)\left(x_2-\alpha\right)=x_1 x_2-\alpha(x_1+x_2)+\alpha^2$;
+		\item $\dfrac{1}{x_1-\alpha}+\dfrac{1}{x_2-\alpha}=\dfrac{x_1+x_2-2 \alpha}{\left(x_1-\alpha\right)\left(x_2-\alpha\right)}=\dfrac{S-2 \alpha}{P-\alpha S+\alpha^2}$.
+	\end{listEX}
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi tính giá trị của một biểu thức giữa các nghiệm thông thường ta biến đổi sao cho trong biểu thức đó xuất hiện tổng và tích các nghiệm rồi áp dụng định lý Viète để giải.
+			\item Phương trình bậc hai $a x^2+b x+c=0(a\ne 0)$ có hai nghiệm $x_1$, $x_2$ với $S_n=x_1^n+x_2^n$ thì $S_n,S_{n+1},S_{n+2}$ liên hệ với nhau bởi hệ thức $a\cdot S_{n+2}+b\cdot S_{n+1}+c\cdot S_n=0$.
+			\item Nếu phương trình bậc hai $a x^2+b x+c=0$ có hai nghiệm $x_1$, $x_2$ thì ta có
+			\[a x^2+b x+c=a(x-x_1)(x-x_2).\]
+		\end{itemize}
+	\end{luuy}
+	
+\end{tomtat}

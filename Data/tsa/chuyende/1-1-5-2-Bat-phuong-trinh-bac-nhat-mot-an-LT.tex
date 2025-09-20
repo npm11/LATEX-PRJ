@@ -1,0 +1,125 @@
+
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{BẤT PHƯƠNG TRÌNH BẬC NHẤT MỘT ẨN}
+	{\chuyende}
+	{1.1.5.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+
+\subsubsection{Bất phương trình bậc nhất một ẩn}
+\begin{kttt}
+	\begin{itemize}
+		\item Bất phương trình dạng $ax + b > 0$ (hoặc $ax + b < 0$, $ax + b \leq 0$, $ax + b \geq 0$) trong đó $a$, $b$ là hai số đã cho, $a \ne 0$ được gọi là bất phương trình bậc nhất một ẩn $x$.
+	\end{itemize}
+\end{kttt}
+\subsubsection{Nghiệm của bất phương trình}
+\begin{itemize}
+	\item Số $x_0$ là một nghiệm của bất phương trình $A(x) < B(x)$ nếu $A(x_0) < B(x_0)$ là khẳng định đúng.
+	\item Giải một bất phương trình là tìm tất cả các nghiệm của bất phương trình đó.
+\end{itemize}
+
+\subsubsection{Cách giải bất phương trình bậc nhất một ẩn}
+\begin{itemize}
+	\item Bất phương trình bậc nhất một ẩn $ax + b < 0$ được giải như sau
+	\[ax + b < 0 \text{ \textcolor{black}{hay} } ax < -b.\]
+	\begin{itemize}
+		\item Nếu $a > 0$ thì $x < \dfrac{-b}{a}$;
+		\item Nếu $a < 0$ thì $x > \dfrac{-b}{a}$.
+	\end{itemize}
+\end{itemize}
+
+\begin{luuy}
+	\begin{itemize}
+		\item Các bất phương trình $ax + b > 0$, $ax + b \leq 0$, $ax + b \geq 0$ được giải tương tự.
+		\item Ta cũng có thể giải được các bất phương trình một ẩn đưa được về dạng $ax + b < 0$, $ax + b > 0$, $ax + b \leq 0$, $ax + b \geq 0$.
+		\item Khi hệ số $a$ có liên quan đến tham số $m$, chúng ta phải xét các trường hợp
+		\begin{listEX}[3]
+			\item $a=0$;
+			\item $a>0$;
+			\item $a<0$.
+		\end{listEX}
+	\end{itemize}
+\end{luuy}
+
+
+\subsubsection{Hai quy tắc biến đổi bất phương trình}
+\begin{listEX}[1]
+	\item \emph{Quy tắc chuyển vế:} Khi chuyển một hạng tử của bất phương trình từ vế này sang vế kia, ta phải đổi dấu hạng tử đó.
+	\item \emph{Quy tắc nhân với một số:} Khi nhân (hoặc chia) cả hai vế của bất phương trình với cùng một số khác $0$, ta phải:
+	\begin{itemize}
+		\item Giữ nguyên chiều của bất phương trình nếu số đó dương.
+		\item Đổi chiều của bất phương trình nếu số đó âm.
+	\end{itemize}
+\end{listEX}
+\subsubsection{Bất phương trình bậc nhất một ẩn chứa dấu trị tuyệt đối}
+\begin{listEX}[1]
+	\item Dạng $|ax+b|<c$.
+	\begin{itemize}
+		\item $c\leq 0:$ bất phương trình vô nghiệm.
+		\item $c>0:$ bất phương trình tương đương với $-c<ax+b<c$
+	\end{itemize}
+	\item Dạng $|ax+b|>c$.
+	\begin{itemize}
+		\item $c\leq 0:$ bất phương trình đúng với mọi $x\in \mathbb{R}$.
+		\item $c>0:$ bất phương trình tương đương với $\hoac{&ax+b>c\\&ax+b<-c.}$
+	\end{itemize}
+\end{listEX}
+\subsubsection{Biểu diễn tập nghiệm của bất phương trình bậc nhất một ẩn}
+\begin{listEX}[1]
+	\item Vẽ trục số và điền các giá trị $0$, giá trị nghiệm của bất phương trình trên trục số.
+	\item Gạch bỏ phần không thuộc tập nghiệm, chú ý sử dụng dấu \lq\lq$($\rq\rq; \lq\lq$)$\rq\rq; \lq\lq$[$\rq\rq; \lq\lq$]$\rq\rq.
+\end{listEX}
+
+\begin{center}
+	\begin{longtable}{|>{\centering\arraybackslash}m{6cm}|>{\centering\arraybackslash}m{6cm}|}
+	\hline
+	Tập nghiệm & Biểu diễn tập nghiệm  \\
+	\hline
+	$S=(-\infty;b)$ hay ($x<b$)& \begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+		\def\xmin{-2};\def\xmax{3};
+		%(-oo;b)
+		\draw[->] (\xmin,0)--(\xmax,0);
+		\node (b0) at (1,{0}){)};
+		\draw (b0.-90)node[below]{$b$};
+		\draw[draw=none, pattern=north west lines] ($(b0)+(90:0.1)$)--(\xmax,0.1)--(\xmax,-0.1)--($(b0)+(-90:0.1)$);
+	\end{tikzpicture} \\
+	\hline
+	$S=(-\infty;b]$ hay ($x\leq b$)&\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+		\def\xmin{-2};\def\xmax{3};
+		%(-oo;b]
+		\draw[->] (\xmin,0)--(\xmax,0);
+		\node (b0) at (1,{0}){]};
+		\draw (b0.-90)node[below]{$b$};
+		\draw[draw=none, pattern=north west lines] ($(b0)+(90:0.1)$)--(\xmax,0.1)--(\xmax,-0.1)--($(b0)+(-90:0.1)$);
+	\end{tikzpicture} \\
+	\hline
+	$S=(a;+\infty)$ hay ($x> a$)& \begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+		\def\xmin{-3};\def\xmax{2};
+		%(a;+oo)
+		\draw[->] (\xmin,0)--(\xmax,0);
+		\node (a0) at (-1,{0}){(};
+		\draw (a0.-90)node[below]{$a$};
+		\draw[draw=none, pattern=north west lines] ($(a0)+(90:0.1)$)--(\xmin,0.1)--(\xmin,-0.1)--($(a0)+(-90:0.1)$);
+	\end{tikzpicture} \\
+	\hline
+	$S=[a;+\infty)$ hay ($x\geq a$)&\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+		\def\xmin{-3};\def\xmax{2};
+		%[a;+oo)
+		\draw[->] (\xmin,0)--(\xmax,0);
+		\node (a0) at (-1,{0}){[};
+		\draw (a0.-90)node[below]{$a$};
+		\draw[draw=none, pattern=north west lines] ($(a0)+(90:0.1)$)--(\xmin,0.1)--(\xmin,-0.1)--($(a0)+(-90:0.1)$);
+	\end{tikzpicture}\\
+	\hline 
+\end{longtable}
+\end{center}
+
+
+	
+\end{tomtat}

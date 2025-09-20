@@ -1,0 +1,121 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{GIỚI HẠN CỦA DÃY SỐ - PHÉP TOÁN GIỚI HẠN DÃY SỐ - TỔNG CỦA MỘT CẤP SỐ NHÂN LÙI VÔ HẠN}
+	{\chuyende}
+	{1.3.1.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Giới hạn hữu hạn của dãy số}
+	\begin{kttt}
+		\begin{itemize}
+			\item Ta nói dãy số $\left(u_{n}\right)$ có giới hạn là $0$ khi $n$ dần tới dương vô cực, nếu $\left|u_{n}\right|$ có thể nhỏ hơn một số dương bé tuỳ ý, kể từ một số hạng nào đó trở đi. 
+			\item Kí hiệu $\lim \limits_{n \rightarrow+\infty} u_{n}=0$ hay $u_{n} \rightarrow 0$ khi $n \rightarrow+\infty$.
+		\end{itemize}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item $\lim \limits_{n \rightarrow+\infty} \dfrac{1}{n^{k}}=0$ với $k$ là một số nguyên dương;
+			\item $\lim \limits_{n \rightarrow+\infty} \dfrac{c}{n^{k}}=0$ với $k$ là một số nguyên dương, $c$ là hằng số;
+			\item $\lim \limits_{n \rightarrow+\infty} q^{n}=0$ nếu $|q|<1$;	
+			\item Nếu $\left|u_{n}\right| \leq v_{n}$ với mọi $n \geq 1$ và $\lim \limits_{n \rightarrow+\infty} v_{n}=0$ thì $\lim \limits_{n \rightarrow+\infty} u_{n}=0$.
+			\item Nếu $v_n\leq u_n\leq w_n$ và $\lim \limits_{n \rightarrow+\infty} v_{n}=\lim \limits_{n \rightarrow+\infty} w_{n}=0$ thì $\lim \limits_{n \rightarrow+\infty} u_{n}=0$.
+		\end{itemize}
+	\end{nx}
+	\begin{kttt}
+		\begin{itemize}
+			\item Ta nói dãy số $\left(u_{n}\right)$ có giới hạn là số thực $a$ khi $n$ dần tới dương vô cực nếu $\lim \limits_{n \rightarrow+\infty}\left(u_{n}-a\right)=0,$ kí hiệu $\lim \limits_{n \rightarrow+\infty} u_{n}=a$ hay $u_{n} \rightarrow a$ khi $n \rightarrow+\infty$. 
+		\end{itemize}
+	\end{kttt}
+	\begin{nx}
+		\begin{itemize}
+			\item Nếu $u_{n}=c$ ($c$ là hằng số) thì $\lim \limits_{n \rightarrow+\infty} u_{n}=c$. 
+			\item $\lim \limits_{n \rightarrow+\infty} u_{n}=a$ khi và chỉ khi $\lim \limits_{n \rightarrow+\infty}\left(u_{n}-a\right)=0$.
+			\item Nếu $v_n\leq u_n\leq w_n$ và $\lim \limits_{n \rightarrow+\infty} v_{n}=\lim \limits_{n \rightarrow+\infty} w_{n}=a$ thì $\lim \limits_{n \rightarrow+\infty} u_{n}=a$.
+			\item Nếu $\lim \limits_{n \rightarrow+\infty} u_{n}=a$ thì $\lim \limits_{n \rightarrow+\infty} \left|u_{n}\right|=|a|$.
+		\end{itemize}
+	\end{nx}
+	\subsubsection{Định lí về giới hạn hữu hạn của dãy số}
+	\begin{kttt}[Các quy tắc tính giới hạn]
+		\begin{itemize}
+			\item Nếu $\lim \limits_{n \rightarrow+\infty} u_{n}=a$ và $\lim \limits_{n \rightarrow+\infty} v_{n}=b$ thì 
+			\begin{listEX}[2]
+				\item $\lim \limits_{n \rightarrow+\infty}\left(u_{n}+v_{n}\right)=a+b$.
+				\item $\lim \limits_{n \rightarrow+\infty}\left(u_{n}-v_{n}\right)=a-b$. 
+				\item $\lim \limits_{n \rightarrow+\infty}\left(u_{n} \cdot v_{n}\right)=a \cdot b$.
+				\item $\lim \limits_{n \rightarrow+\infty} \dfrac{u_{n}}{v_{n}}=\dfrac{a}{b}$ (nếu $b \neq 0$).
+			\end{listEX}
+			\item Nếu $u_{n} \geq 0$ với mọi $n$ và $\lim \limits_{n \rightarrow+\infty} u_{n}=a$ thì $
+			a \geq 0 \text { và } \lim \limits_{n \rightarrow+\infty} \sqrt{u_{n}}=\sqrt{a}$.
+		\end{itemize}
+	\end{kttt}
+	
+	\subsubsection{Tổng của cấp số nhân lùi vô hạn}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cấp số nhân vô hạn $\left(u_{n}\right)$ có công bội $q$ với $|q|<1$ được gọi là cấp số nhân lùi vô hạn. 
+			\item Cho cấp số nhân lùi vô hạn $\left(u_{n}\right)$ với công bội $q$. Khi đó
+			\[S_{n}=u_{1}+u_{2}+\cdots+u_{n}=\dfrac{u_{1}\left(1-q^{n}\right)}{1-q}.
+			\]
+			\item Vì $|q|<1$ nên $q^{n} \rightarrow 0$ khi $n \rightarrow+\infty$. Do đó, ta có
+			\[
+			\lim \limits_{n \rightarrow+\infty} S_{n}=\lim \limits_{n \rightarrow+\infty}\left[\dfrac{u_{1}}{1-q}-\left(\dfrac{u_{1}}{1-q}\right) q^{n}\right]=\dfrac{u_{1}}{1-q}.
+			\]
+			\item Giới hạn này được gọi là tổng của cấp số nhân lùi vô hạn $\left(u_{n}\right)$, và kí hiệu là
+			$
+			S=u_{1}+u_{2}+\cdots+u_{n}+\cdots
+			$
+			\item Như vậy 
+			\[
+			S=\dfrac{u_{1}}{1-q} \quad(|q|<1).
+			\]
+		\end{itemize}
+	\end{kttt}
+	
+	\subsubsection{Giới hạn vô cực của dãy số}
+	\begin{kttt}
+		\begin{itemize}
+			\item Dãy số $\left(u_{n}\right)$ được gọi là có giới hạn $+\infty$ khi $n \rightarrow+\infty$ nếu $u_{n}$ có thể lớn hơn một số dương bất kì, kể từ một số hạng nào đó trở đi, kí hiệu $\lim \limits_{n \rightarrow+\infty} u_{n}=+\infty$ hay $u_{n} \rightarrow+\infty$ khi $n \rightarrow+\infty$.	
+			\item Dãy số $\left(u_{n}\right)$ được gọi là có giới hạn $-\infty$ khi $n \rightarrow+\infty$ nếu $\lim \limits_{n \rightarrow+\infty}\left(-u_{n}\right)=+\infty$, kí hiệu $\lim \limits_{n \rightarrow+\infty} u_{n}=-\infty$ hay $u_{n} \rightarrow-\infty$ khi $n \rightarrow+\infty$.	
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item $\lim \limits_{n \rightarrow+\infty} n^{k}=+\infty$, với $k$ là số nguyên dương;	
+			\item $\lim \limits_{n \rightarrow+\infty} q^{n}=+\infty$, với $q>1$. 
+		\end{itemize}	
+	\end{kttt}
+	\begin{kttt}[Quy tắc liên quan tới giới hạn vô cực của dãy số]
+		\begin{itemize}
+			\item Nếu $\lim \limits_{n \rightarrow+\infty} u_{n}=a$ và $\lim \limits_{n \rightarrow+\infty} v_{n}=+\infty$ (hoặc $\lim \limits_{n \rightarrow+\infty} v_{n}=-\infty$ ) thì $\lim \limits_{n \rightarrow+\infty} \dfrac{u_{n}}{v_{n}}=0$.	
+			\item Nếu $\lim \limits_{n \rightarrow+\infty} u_{n}=a>0$, $\lim \limits_{n \rightarrow+\infty} v_{n}=0$ và $v_{n}>0$ với mọi $n$ thì $\lim \limits_{n \rightarrow+\infty} \dfrac{u_{n}}{v_{n}}=+\infty$.	
+			\item Nếu $\lim \limits_{n \rightarrow+\infty} u_{n}=+\infty$ và $\lim \limits_{n \rightarrow+\infty} v_{n}=a>0$ thì $\lim \limits_{n \rightarrow+\infty} u_{n} v_{n}=+\infty$.	
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Một số kĩ năng tính giới hạn của dãy số}
+	\begin{listEX}[1]
+		\item Để tính giới hạn của dãy số dạng phân thức, ta chia cả tử thức và mẫu thức cho luỹ thửa cao nhất của $n$, rồi áp dụng các quy tắc tính giới hạn.
+		\item Để tính giới hạn của dãy số dạng đa thức ta nhóm luỹ thừa cao nhất của $n$  ra ngoài, rồi áp dụng các quy tắc tính giới hạn vô cực.
+		\item Để tính giới hạn của dãy số chứa mũ ta chia cho $a^n$ với $a$ là cơ số lớn nhất, rồi áp dụng các quy tắc tính giới hạn trong đó có sử dụng giới hạn
+		\[\lim\limits_{n\to+\infty} q^n=\heva{&0\text{ nếu } |q|<1\\&1\text{ nếu } q=1\\&+\infty \text{ nếu } q>1\\&\varnothing \text{ nếu } q\leq -1}\]
+		%	
+		%	
+		%	 $\lim\limits_{n\to+\infty} q^n=0,(|q|<1);\lim\limits_{n\to+\infty} q^n=+\infty\,(q>1)$.  
+		\item Để tính giới hạn của dãy số chứa căn thức ta thực hiện liên hợp cho căn thức theo các trường hợp sau
+		\begin{itemize}
+			\item $\sqrt{a}-\sqrt{b}=\dfrac{a-b}{\sqrt{a}+\sqrt{b}}; \sqrt{a}-b=\dfrac{a-b^2}{\sqrt{a}+b}; \sqrt{a}+b=\dfrac{a-b^2}{\sqrt{a}-b}$
+			\item $\sqrt[3]{a}-\sqrt[3]{b}=\dfrac{a-b}{\sqrt[3]{a}^2+\sqrt[3]{a} \cdot\sqrt[3]{3}_b+\sqrt[3]{b}^2}; \sqrt[3]{a}+\sqrt[3]{b}=\dfrac{a+b}{\sqrt[3]{a}^2-\sqrt[3]{a} \cdot\sqrt[3]{b}+\sqrt[3]{b}^2};$
+			\item $\sqrt[3]{a}-b=\dfrac{a-b^3}{\sqrt[3]{a}^2+\sqrt[3]{a}\cdot b+b^2};\sqrt[3]{a}+b=\dfrac{a+b^3}{\sqrt[3]{a}^2-\sqrt[3]{a} \cdot b+b^2}$
+			\item Nếu là $\sqrt[p]{a}-\sqrt[q]{b}$ với $p,q\in\mathbb{N}^\ast;p\ne q$ thực hiện thêm bớt một giá trị thích hợp.
+		\end{itemize}
+		\item Dãy số cho bởi dạng truy hồi (nâng cao)
+		\begin{itemize}
+			\item Tìm công thức số hạng tổng quát của dãy số, rồi áp dụng các quy tắc tính giới hạn.
+			\item Sử dụng các định lý giới hạn hữu hạn của dãy số như: nguyên lý kẹp, dãy số tăng và bị chặn trên thì có giới hạn hữu hạn, dãy số giảm và bị chặn dưới thì có giới hạn hữu hạn, lấy giới hạn hai vế, $\ldots$
+		\end{itemize}
+	\end{listEX}
+\end{tomtat}

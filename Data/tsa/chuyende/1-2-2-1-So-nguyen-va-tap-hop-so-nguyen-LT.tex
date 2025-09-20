@@ -1,0 +1,224 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{SỐ NGUYÊN VÀ TẬP HỢP SỐ NGUYÊN}
+	{SỐ HỌC}
+	{1.2.2.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\begin{tomtat}
+	\subsubsection{Tập hợp số nguyên}
+	
+	\begin{itemize}
+		\item Các số tự nhiên (khác $0$) $1$, $2$, $3$, $4$, $\ldots$ còn được gọi là các số nguyên dương.
+		\item Các số $-1$, $-2$, $-3$, $\ldots$ gọi là các số nguyên âm.
+		\item Tập hợp $\mathbb{Z}$ gồm các số nguyên âm, số $0$, số nguyên dương gọi là tập hợp số nguyên:
+		\[
+		\mathbb{Z} = \left\{ \ldots; -3; -2; -1; 0; 1; 2; 3; \ldots \right\}
+		\]
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{-4}     \def\xmax{4}
+				\def\tenx{$x$}
+				%Vẽ các điểm trên trục Ox
+				\foreach \x in {-3,-2,...,3}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {$\x$};
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[above]{$O$}--(\xmax,0) node[below]{\tenx};
+			\end{tikzpicture}
+		\end{center}
+		\item Tập hợp các số nguyên được biểu diễn trên trục số.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{-3}     \def\xmax{3}
+				\def\tenx{$x$}
+				%Vẽ các điểm trên trục Ox
+				\foreach \x in {-2,-1,...,2}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+				\path
+				(-2,0) node[below] {$a$}
+				%(2,0) node[below] {$b$}
+				;
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[above]{$O$}--(\xmax,0) node[below]{\tenx};
+				\draw[dashed,thin,-stealth] (0,0) to[bend left = 30] node[midway,below] {$-a$ đơn vị} (-2,0);
+				\path ($(current bounding box.south)+(0,-.5)$) node {$a\in \mathrm{Z^-}$};
+				
+			\end{tikzpicture}\hspace*{1cm}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{-3}     \def\xmax{3}
+				\def\tenx{$x$}
+				%Vẽ các điểm trên trục Ox
+				\foreach \x in {-2,-1,...,2}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+				\path
+				(2,0) node[below] {$a$}
+				%(2,0) node[below] {$b$}
+				;
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[above]{$O$}--(\xmax,0) node[below]{\tenx};
+				\draw[dashed,thin,-stealth] (0,0) to[bend left = -30] node[midway,below] {$a$ đơn vị} (2,0);
+				\path ($(current bounding box.south)+(0,-.5)$) node {$a\in \mathrm{Z^+}$};
+				
+			\end{tikzpicture}
+		\end{center}
+		\item Biểu diễn một số nguyên $a$ trên trục số
+		\begin{listEX}[1]
+			\item \textbf{Bước 1:} Vẽ đường thẳng, chọn gốc $O$, chiều dương của trục số.
+			\item \textbf{Bước 2:} Chia các đoạn thẳng đơn vị trên trục số.
+			\item \textbf{Bước 3:} Nếu $a$ là số nguyên dương, điểm biểu diễn cho số nguyên $a$ sẽ nằm bên phải gốc $O$ và cách $O$ một khoảng bằng $a$ đơn vị. Nếu $a$ là số nguyên âm, điểm biểu diễn cho số nguyên $a$ sẽ nằm bên trái gốc $O$ và cách $O$ một khoảng bằng $-a$ đơn vị.
+		\end{listEX}
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{-4}     \def\xmax{4}
+				\def\tenx{$x$}
+				%Vẽ các điểm trên trục Ox
+				\foreach \x in {-3,-2,...,3}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+				\path
+				(-2,0) node[below] {$a$}
+				(2,0) node[below] {$b$}
+				;
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[above]{$O$}--(\xmax,0) node[below]{\tenx};
+			\end{tikzpicture}
+		\end{center}
+		\item Cho $a$, $b \in \mathbb{Z}$. Trên trục số, các điểm $a$, $b$ cách đều điểm $0$ thì $a$ được gọi là số đối của $b$ và ngược lại $b$ cũng là số đối của $a$, số đối của $0$ là $0$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Số nguyên có thể biểu diễn trên trục số thẳng đứng.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Thứ tự trong $\mathbb{Z}$}
+	
+	\begin{itemize}
+		\item Trên trục số nằm ngang, chiều dương của trục số hướng từ trái qua phải, chiều ngược lại là chiều âm.
+		\item Điểm biểu diễn số nguyên $a$ gọi là điểm $a$.
+		\item Cho hai số nguyên $a$ và $b$. Trên trục số nằm ngang, nếu điểm $a$ nằm bên trái điểm $b$ thì số $a$ nhỏ hơn số $b$, kí hiệu $a<b$.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{-4}     \def\xmax{4}
+				\def\tenx{$x$}
+				%Vẽ các điểm trên trục Ox
+				\foreach \x in {-3,-2,...,3}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+				\path
+				(-2,0) node[below] {$a$}
+				(3,0) node[below] {$b$}
+				;
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[above]{$O$}--(\xmax,0) node[below]{\tenx};
+			\end{tikzpicture}
+		\end{center}
+		\item Mọi số nguyên âm đều nhỏ hơn $0$, do đó nhỏ hơn mọi số nguyên dương.
+		\item Nếu $a$, $b \in \mathbb{Z}$ là hai số nguyên dương và $a > b$ thì $-a < -b$.
+		\item \emph{Tính chất bắc cầu:} Với $a$, $b$, $c \in \mathbb{Z}$ nếu $a < b$; $b < c$ thì $a<c$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Cho hai số nguyên $a$ và $b$. Trên trục số thẳng đứng, nếu điểm $a$ nằm phía dưới điểm $b$ thì số $a$ nhỏ hơn số $b$, kí hiệu $a < b$. 
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Phép cộng và phép trừ số nguyên}
+	\begin{listEX}[1]
+		\item Phép cộng số nguyên
+		\begin{itemize}
+			\item Muốn cộng hai số nguyên âm, ta cộng phần số tự nhiên của chúng với nhau rồi đặt dấu ``$-$'' trước kết quả.
+			\item Hai số nguyên đối nhau thì có tổng bằng $0$.
+			\item Muốn cộng hai số nguyên khác dấu (không đối nhau), ta tìm hiệu hai phần số tự nhiên của chúng (số lớn trừ số nhỏ) rồi đặt trước hiệu tìm được dấu của số có phần số tự nhiên lớn hơn.
+		\end{itemize}
+		\item Phép cộng số nguyên có các tính chất
+		\begin{itemize}
+			\item Giao hoán: $a + b = b + a$.
+			\item Kết hợp: $(a + b) + c = a + (b + c)$.
+			\item Cộng với $0$: $a + 0 = 0 + a = a$.
+		\end{itemize}
+		\item Phép trừ số nguyên
+		\begin{itemize}
+			\item Muốn trừ số nguyên $a$ cho số nguyên $b$, ta cộng $a$ với số đối của $b$
+			\[
+			a - b = a + (-b)
+			\]
+		\end{itemize}
+		\begin{luuy}
+			\begin{itemize}
+				\item \emph{Quy tắc dấu ngoặc:}
+				\begin{itemize}
+					\item Khi bỏ dấu ngoặc có dấu ``$+$'' đằng trước, ta \textit{giữ nguyên dấu của các số hạng} trong ngoặc.
+					\item Khi bỏ dấu ngoặc có dấu ``$-$'' đằng trước, ta \textit{phải đổi dấu tất cả các số hạng} trong dấu ngoặc: dấu ``$+$'' đổi thành dấu ``$-$'' và dấu ``$-$'' đổi thành dấu ``$+$''.
+				\end{itemize}
+			\end{itemize}
+		\end{luuy}
+	\end{listEX}
+	\subsubsection{Phép nhân số nguyên}
+	\begin{listEX}[1]
+		\item Nhân hai số nguyên khác dấu: Nếu $m$, $n \in \mathbb{N}^*$ thì $m \cdot (-n) = (-n) \cdot m = -(m \cdot n)$.
+		\item Nhân hai số nguyên cùng dấu:
+		\begin{itemize}
+			\item Nhân hai số nguyên dương chính là nhân hai số tự nhiên khác $0$.
+			\item Nhân hai số nguyên âm: Nếu $m, n \in \mathbb{N}^*$ thì $(-m) \cdot (-n) = (-n) \cdot (-m) = m \cdot n$.
+		\end{itemize}
+		\item Phép nhân số nguyên có các tính chất
+		\begin{itemize}
+			\item Giao hoán: $a \cdot b = b \cdot a$.
+			\item Kết hợp: $a \cdot (b \cdot c) = (a \cdot b) \cdot c$.
+			\item Nhân với $1$: $a \cdot 1 = 1 \cdot a = a$.
+			\item Phân phối của phép nhân đối với phép cộng: $a \cdot (b + c) = a \cdot b + a \cdot c$.
+		\end{itemize}
+	\end{listEX}
+	
+	
+	\subsubsection{Phép chia hai số nguyên}
+	\begin{itemize}
+		\item Cho $a$, $b \in \mathbb{Z}$ và $b \ne 0$. Nếu có số nguyên $q$ sao cho $a = b \cdot q$ thì:
+		\begin{itemize}
+			\item Ta nói $a$ chia hết cho $b$, kí hiệu là $a \ \vdots\ b$.
+			\item Trong phép chia hết, dấu của thương hai số nguyên cũng giống như dấu của tích.
+		\end{itemize}
+		\item Do đó, ta gọi $q$ là thương của phép chia $a$ cho $b$, kí hiệu là $a : b = q$.
+		\item \emph{Quy tắc về dấu:}
+		\begin{center}
+			\renewcommand{\circled}[1]{%
+				\tikz[baseline=(char.base)]\node[draw, shape=circle, inner sep=1pt,minimum size=.5cm](char){#1};%
+			}
+			\begin{tabular}{c c c c}
+				$\circled{+}$ & $:$ & $\circled{+}$ & $\rightarrow\ \circled{+}$ \\
+				$\circled{$-$}$ & $:$ & $\circled{$-$}$ & $\rightarrow\ \circled{+}$ \\
+				$\circled{+}$ & $:$ & $\circled{$-$}$ & $\rightarrow\ \circled{$-$}$ \\
+				$\circled{$-$}$ & $:$ & $\circled{+}$ & $\rightarrow\ \circled{$-$}$
+			\end{tabular}
+		\end{center}
+		\item Cho $a$, $b \in \mathbb{Z}$. Nếu $a \ \vdots\ b$ thì ta nói $a$ là bội của $b$ và $b$ là ước của $a$.
+	\end{itemize}
+	
+	\subsubsection{Số chính phương}
+	\begin{listEX}[1]
+		\item Số chính phương là số bằng bình phương của một số nguyên. (Tức là nếu $n$ là số chính phương thì: $n = k^2$ với $k \in \mathbb{Z}$.)
+		\item Tính chất
+		\begin{itemize}
+			\item Khi phân tích ra thừa số nguyên tố, số chính phương chỉ chứa các thừa số nguyên tố với số mũ chẵn.
+			\item Số các ước của một số chính phương là số lẻ. Ngược lại, một số có số các ước là số lẻ thì số đó là số chính phương.
+			\item Số chính phương chỉ có thể có chữ số tận cùng bằng $0$, $1$, $4$, $5$, $6$, $9$; không thể có chữ tận cùng bằng $2$, $3$, $7$, $8$.
+			\item Số chính phương chỉ có thể có một trong hai dạng $3n$ hoặc $3n + 1$. Không có số chính phương nào có dạng $3n + 2$ với $n \in \mathbb{N}$.
+			\item Số chính phương chỉ có thể có một trong hai dạng $4n$ hoặc $4n + 1$. Không có số chính phương nào có dạng $4n + 2$ hoặc $4n + 3$ với $n \in \mathbb{N}$.
+			\item Mọi số chính phương khi chia cho $5$, $8$ hoặc $9$ chỉ dư $0$, $1$, $4$.
+			\item Số chính phương tận cùng bằng $1$, $4$ hoặc $9$ thì chữ số hàng chục là chữ số chẵn.
+			\item Số chính phương tận cùng bằng $5$ thì chữ số hàng chục là $2$.
+			\item Số chính phương tận cùng bằng $6$ thì chữ số hàng chục là chữ số lẻ.
+			\item Nếu $a$ là một số chính phương, $a$ chia hết cho số nguyên tố $p$ thì $a$ chia hết cho $p^2$.
+			\item Nếu tích hai số $a$ và $b$ là một số chính phương thì các số $a$ và $b$ có dạng $a = mp^2$, $b = mq^2$.
+			\item Nếu hai số tự nhiên $a$ và $b$ nguyên tố cùng nhau có tích là một số chính phương thì mỗi số $a$, $b$ cũng là các số chính phương.
+		\end{itemize}
+	\end{listEX}
+
+\end{tomtat}

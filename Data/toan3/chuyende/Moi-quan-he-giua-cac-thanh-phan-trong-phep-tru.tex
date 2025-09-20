@@ -1,0 +1,357 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{MỐI QUAN HỆ GIỮA CÁC THÀNH PHẦN TRONG PHÉP TRỪ}
+	{LỚP 3}
+	%	{}
+	{Năm học: \namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\subsection{KIẾN THỨC, KĨ NĂNG CẦN CÓ}
+\begin{enumerate}[$\bullet$]
+	\item Thành thạo phép trừ.
+	\item Các thành phần trong phép trừ.
+\end{enumerate}
+
+\subsection{TÓM TẮT LÝ THUYẾT}
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1]
+		%		\draw[very thin,gray] (0,0) grid (10,10);
+		\foreach \x/\y/\i in {a/0/1,-/2/3,b/4/3,=/6/4,c/8/5}
+		\node[rectangle, minimum width = 1cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (\i) at (\y,0) {\Large $\x$}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S1) at (-1,-2) {Số bị trừ}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S2) at (3,-2) {Số trừ}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S3) at (7,-2) {Hiệu số}; 
+		\draw[->] (S1.90) --(1.-90);
+		\draw[->] (S2.90) --(3.-90);
+		\draw[->] (S3.90) --(5.-90);
+	\end{tikzpicture}
+\end{center}
+\begin{enumerate}[$\bullet$]
+	\item $a-b$ gọi là hiệu số.
+	\item Mối quan hệ trong phép trừ:
+	\begin{enumerate}[$+$]
+		\item Số bị trừ $=$ Số trừ $-$ Hiệu số.
+		\item Số trừ $=$ Số bị  trừ $-$ Hiệu số.
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) số bị trừ bao nhiêu đơn vị thì hiệu cŭng \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) bấy nhiêu đơn vị.
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) số trừ bao nhiêu đơn vị thì hiệu \textbf{\textit{giảm}} (hoặc \textbf{\textit{tăng}}) bấy nhiêu đơn vị.
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) số bị trừ bao nhiêu đơn vị và \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) số bị trừ bấy nhiêu đơn vị thì hiệu không đổi.
+	\end{enumerate}
+\end{enumerate}
+
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Tìm thành phần chưa biết của phép trừ}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Xác định tên của thành phần chưa biết.
+			\item Dựa vào mối quan hệ trong phép trừ để xác định thành phần chưa biết.
+		\end{enumerate}
+	\end{pp}
+	
+	
+\end{dang}
+
+\begin{vd}
+	Tìm $y$, biết:
+	\begin{listEX}[2]
+		\item $y-123=275$;
+		\item $817-y=700-15$.
+	\end{listEX}
+	
+	\loigiai{
+		\begin{listEX}[2]
+			\item $\begin{aligned}[t]
+				y-123&=275\\
+				y&=275+123\\
+				y&=398.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				817-y&=700-15\\
+				817-y&=685\\
+				y&=817-685\\
+				y&=132.
+			\end{aligned}$
+		\end{listEX}
+	}
+	\end{vd}
+
+
+\begin{dang}
+	{Bài toán hiệu thay đổi khi số bị trừ, số trừ thay đổi}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Tóm tắt bài toán.
+			\item Xác định sự thay đổi của số bị trừ, số trừ.
+			\item Xác định thay đổi của hiệu.
+			\item Giải bài toán.
+			\item Đáp số.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Hiệu của hai số là $258$. Hỏi nếu giảm số bị trừ đi $12$ đơn vị và tăng số trừ lên $6$ đơn vị thì hiệu mới bằng bao nhiêu?
+	\loigiai{
+		Khi giảm số bị trừ đi $12$ đơn vị thì hiệu giảm đi $12$ đơn vị.\\
+		Khi tăng số trừ lên $6$ đơn vị thì hiệu giảm đi $6$ đơn vị.\\
+		Hiệu mới là:
+		\[258-12-6\SP=240.\]
+		\UP\dapso{$240$} 
+}
+	
+\end{vd}
+
+
+
+\begin{dang}
+	{Bài toán có lời văn}
+	\begin{pp}
+		\begin{enumerate}[1)]
+			\item Tóm tắt bài toán.
+			\item Vẽ sơ đồ (nếu cần thiết).
+			\item Dựa vào mối quan hệ trong phép trừ để xác định thành phần chưa biết.
+			\item Đáp số.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Mai có hai lọ đựng ngôi sao. Nếu chuyển $5$ ngôi sao từ lọ thứ nhất sang lọ thứ hai thì mỗi lọ có $27$ ngôi sao. Hỏi lúc đầu mỗi lọ có bao nhiêu ngôi sao?
+\loigiai{
+	Ta có sơ đồ:
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			\def\tixicha{5}
+			\def\tixichb{3}
+			\pgfmathsetmacro\a{\tixicha*1} %3 là số đoạn,2 là độ dài đoạn.
+			\pgfmathsetmacro\b{\tixichb*1}%4 là số đoạn,2 là độ dài đoạn.
+			\def\tenA{Lọ 1:}
+			\def\tenB{Lọ 2:}
+			\foreach \x in {0,\tixicha,...,\a}
+			{
+				\fill  (\x,1) circle (2pt);
+				\draw[thick] (0,1)--++(\a,0);
+				\node[left=2mm] (A) at (0,1) {\large\tenA};
+			}
+			\path
+			(\a,1)+(0:2) coordinate (1) 
+			(\b,0)+(0:2) coordinate (2)
+			;
+			\foreach \x in {0,\tixichb,...,\b}
+			{
+				\fill  (\x,0) circle (2pt);
+				\draw[thick] (0,0)--++(\b,0);
+				\node[left=2mm] (B) at (0,0) {\large\tenB};
+			}
+			\draw[dashed](\b,0)--(2);
+			\fill[pattern=north east lines, opacity=.7] (\a,.9) rectangle ($(1)+(90:0.1)$);
+			\draw (\a,1)--(1);
+			\fill (1) circle (2pt)
+			(2) circle (2pt)
+			;
+			\draw[dashed] (\b,0) to[bend right = 25] node[midway,below] {\large $5$ ngôi sao} (2);
+			\draw[dashed] (1) to[bend right = 25] node[midway,above] {\large $5$ ngôi sao} (\a,1);
+			
+			\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {\large $?$} (\b,0);
+			\draw[dashed] (0,1) to[bend right = -20] node[midway,above] {\large $27$ ngôi sao} (\a,1);
+		\end{tikzpicture}
+		
+	\end{center}
+	Lúc đầu, lọ thứ nhất có số ngôi sao là: \[27+5=33~\text{(ngôi sao).}\] 
+	Lúc đầu, lọ thứ hai có số ngôi sao là: 
+	\[27-5\SP=22~\text{(ngôi sao).}\]
+	\UP \dapso{\SP Lọ $1$: $33$ ngôi sao;\\ \UP Lọ $2$: $22$ ngôi sao}  
+	
+}
+
+\end{vd}
+
+
+
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+
+%%==========Bài 1
+\begin{bt}
+	Tìm $y$, biết:
+	\begin{listEX}[2]
+		\item $y-157=438$;
+		\item $4\,189-y=238$.
+	\end{listEX}
+	
+\oli{3}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Tìm $x$, biết:
+	\begin{listEX}[2]
+		\item $3\,840-x=2\,055-121$;
+		\item $x-213=1\,025+254$.
+	\end{listEX}
+	
+\oli{4}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Điền số thích hợp vào chỗ trống:
+	\begin{listEX}[1]
+		\item \begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/134,4/,8/,12/}
+			{
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (c\i) at (\i,0) {\large $\l$};
+			}
+			\draw[-stealth] (c0.0)--(c4.180) node[midway,above] {\large $+205$};
+			\draw[-stealth] (c4.0)--(c8.180) node[midway,above] {\large $-159$};
+			\draw[-stealth] (c8.0)--(c12.180) node[midway,above] {\large $+120$};
+		\end{tikzpicture}
+		\item \begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/,4/,8/,12/5{\,}097}
+			{
+				\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (c\i) at (\i,0) {\large $\l$};
+			}
+			\draw[-stealth] (c0.0)--(c4.180) node[midway,above] {\large $+55$};
+			\draw[-stealth] (c4.0)--(c8.180) node[midway,above] {\large $+145$};
+			\draw[-stealth] (c8.0)--(c12.180) node[midway,above] {\large $-303$};
+		\end{tikzpicture}
+	\end{listEX}
+\oli{12}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Tìm hiệu của số bé nhất có bốn chữ số và số lớn nhất có ba chữ số có hàng chục là $8$.
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	Hiệu hai số bằng $102$. Hỏi nếu giữ nguyên số trừ và tăng số bị trừ thêm $27$ đơn vị thì hiệu mới bằng bao nhiêu?
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Hiệu của hai số là $564$. Hỏi nếu tăng số bị trừ thêm $96$ đơn vị và tăng $54$ đơn vị ở số trừ thì hiệu mới bằng bao nhiêu?
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Lấy số bị trừ của phép trừ đó cộng với số trừ và hiệu thì được kết quả là $100$. Tìm số bị trừ.
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Một phép trừ có số bị trừ lớn hơn hiệu $388$ đơn vị và số trừ nhỏ hơn hiệu $154$ đơn vị. Tìm số bị trừ của phép trừ đó.
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Trong một phép trừ có số bị trừ lớn hơn số trừ $103$ đơn vị và lớn hơn hiệu $89$ đơn vị. Tìm các thành phần của phép trừ đó.
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	Trên bàn có hai chồng sách. Nếu chuyển $4$ quyển từ chồng thứ nhất sang chồng thứ hai thì mỗi chồng có $15$ quyển sách. Hỏi lúc đầu mỗi chồng có bao nhiêu quyển sách?
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+	Bình có hai hộp bi. Hộp thứ nhất có $50$ viên bi, hộp thứ hai có $44$ viên bi. Hỏi:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Hộp thứ nhất nhiều hơn hộp thứ hai bao nhiêu viên bi?
+		\item Phải chuyển bao nhiêu viên bi từ hộp thứ nhất sang hộp thứ hai để hai hộp có số bi bằng nhau? 
+	\end{enumerate}
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Bách có $47$ thẻ poker, Minh có $35$ thẻ poker. Hỏi Bách cần cho Minh bao nhiêu thẻ để hai bạn có số thẻ bằng nhau?
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	[\faStar] Trong kho có sách Toán và Tiếng Việt. Nếu chuyển đi $45$ quyển sách Toán thì số sách Toán vẫn nhiều hơn sách Tiếng Việt $15$ quyển. Hỏi sách Toán nhiều hơn sách Tiếng Việt bao nhiêu quyển?
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+	[\faStar] Hai bạn Uyên và Hà gấp được $200$ ngôi sao. Uyên cho Hà $40$ ngôi sao thì số sao hai bạn có bằng nhau. Tìm số ngôi sao mỗi bạn gấp được.
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+	[\faStar\faStar] Bình viết tất cả các số có ba chữ số khác nhau từ các chữ số $2$; $4$; $7$ sau đó tính tổng các số vừa viết được. Tuy nhiên do nhầm lẫn, Bình đã cộng thiếu mất một số và được tổng là $2\,162$. Hỏi số Bình cộng thiếu là số nào?
+\oli{6}
+\loigiai{
+
+}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

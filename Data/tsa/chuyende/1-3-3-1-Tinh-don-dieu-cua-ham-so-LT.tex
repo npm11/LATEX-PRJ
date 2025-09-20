@@ -1,0 +1,156 @@
+
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{Tính đơn điệu của hàm số}
+	{\chuyende}
+	{1.3.3.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Tính đồng biến, nghịch biến của hàm số}
+\begin{itemize}
+	\item Kí hiệu $K$ là khoảng hoặc đoạn hoặc nửa khoảng. Giả sử hàm số $y=f(x)$ xác định trên $K$.
+	\begin{itemize}
+		\item Hàm số $y=f(x)$ gọi là \textit{đồng biến (tăng)} trên $K$ nếu với mọi $x_1$, $x_2$ thuộc $K$ mà $x_1<x_2$ thì $f\left(x_1\right)<f\left(x_2\right)$.
+		\item Hàm số $y=f(x)$ gọi là \textit{nghịch biến (giảm)} trên $K$ nếu với mọi $x_1$, $x_2$ thuộc $K$ mà $x_1<x_2$ thì $f\left(x_1\right)>f\left(x_2\right)$.
+		\item Nếu hàm số $y=f(x)$ đồng biến trên $K$ thì đồ thị của nó đi lên từ trái sang phải (Hình $a$).
+		\item Nếu hàm số $y=f(x)$ nghịch biến trên $K$ thì đồ thị của nó đi xuống từ trái sang phải (Hình $b$).
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\draw[->] (-1.5,0)--(4.5,0) node [below]{$x$};
+			\draw[->] (0,-1.5)--(0,5) node [left]{$y$};
+			\draw (3,0)node[below]{$K$} (2,-2)node{$a)$} (1.8,2.7)node[red]{$y=f(x)$};
+			% \draw[smooth,red,samples=300,domain=1.5:4] plot(\x,{0.25*(\x)^2});
+			\draw[mauchuong,thick] (1.5,0.5)parabola (4,4);
+			\fill (0,0)circle (1pt)node[below left]{$O$};
+			\draw[dashed] (1.5,0)--(1.5,0.5625) (4,0)--(4,4);
+			%===
+			\draw[->] (6.5,0)--(12.5,0) node [below]{$x$};
+			\draw[->] (8,-1.5)--(8,5) node [left]{$y$};
+			\draw (11,0)node[below]{$K$} (10,-2)node{$b)$} (10.4,1.5)node[red]{$y=f(x)$};
+			%\draw[smooth,red,samples=300,domain=9.3:12] plot(\x,{-0.25*(\x)^2+4*(\x)-11.5});
+			\draw[mauchuong,thick] (9.3,4.0775) parabola (12,0.5);
+			\fill (8,0)circle (1pt)node[below left]{$O$};
+			\draw[dashed] (9.3,0)--(9.3,4.0775) (12,0)--(12,0.5);
+		\end{tikzpicture}
+	\end{center}
+	\item Hàm số đồng biến hoặc nghịch biến trên $K$ được gọi chung là \textit{đơn điệu} trên $K$.
+\end{itemize}
+	\subsubsection{Tính đơn điệu của hàm số}
+	\begin{itemize}
+		\item Cho hàm số $y=f(x)$ có đạo hàm trên $K$.
+		\begin{itemize}
+			\item Nếu $f'(x)>0$ với mọi $x$ thuộc $K$ thì hàm số $y=f(x)$ đồng biến trên $K$.
+			\item Nếu $f'(x)<0$ với mọi $x$ thuộc $K$ thì hàm số $y=f(x)$ nghịch biến trên $K$.
+		\end{itemize}
+	\end{itemize}
+	\begin{nx}
+		\begin{itemize}
+			\item Khi xét tính đơn điệu của hàm số mà chưa cho khoảng $K$, ta hiểu xét tính đơn điệu của hàm số đó trên tập xác định của nó.
+			\item Từ kết quả trên, để xét tính đơn điệu của hàm số $y=f(x)$, ta thực hiện các bước sau:
+			\begin{listEX}[1]
+				\item \textit{Bước 1.} Tìm tập xác định $\mathscr{D}$ của hàm số.\
+				\item \textit{Bước 2.} Tính đạo hàm $f'(x)$ của hàm số. Tìm các điểm $x_1$; $x_2$;\ldots; $x_n$ thuộc $\mathscr{D}$ mà tại đó đạo hàm $f'(x)$ bằng $0$ hoặc không tồn tại.
+				\item \textit{Bước 3.} Sắp xếp các điểm $x_1$; $x_2$;\ldots; $x_n$ theo thứ tự tăng dần, xét dấu $f'(x)$ và lập bảng biến thiên.
+				\item \textit{Bước 4.} Nêu kết luận về các khoảng đồng biến, nghịch biến của hàm số.
+			\end{listEX}
+		\end{itemize}
+	\end{nx}
+
+\begin{itemize}
+	\item Nếu hàm số $y=f(x)$ có đạo hàm trên $K$, $f'(x) \geq 0$ với mọi $x \in K$ và $f'(x)=0$ chỉ tại một số hữu hạn điểm thì hàm số đồng biến trên $K$.
+	\item Nếu hàm số $y=f(x)$ có đạo hàm trên $K$, $f'(x) \leq 0$ với mọi $x \in K$ và $f'(x)=0$ chỉ tại một số hữu hạn điểm thì hàm số nghịch biến trên $K$.
+\end{itemize}
+	
+\subsubsection{Khái niệm cực trị của hàm số}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{-2} \def\xmax{6}
+		\def\ymin{-1} \def\ymax{5} 
+		\draw[->] (\xmin,0)--(\xmax,0) node [below]{$x$};
+		\draw[->] (0,\ymin)--(0,\ymax) node [left]{$y$};
+		\draw[mauchuong,thick] (0.5,0.5) parabola bend  (1,2) (1.5,1.5)  parabola bend (2,1) (3,2.5) parabola bend (4,4) (4.5,3.5) parabola bend (5,3) (5.5,3.5)
+		(4,4)node[above]{$y=f(x)$}
+		;
+		\draw[dashed] (1,0)--(1,2)--(0,2)
+		(2,0)--(2,1)--(0,1)
+		(4,0)--(4,4)--(0,4) (5,0)--(5,3)--(0,3); 
+		\fill (1,0)circle(1pt)node[below]{$x_1$} (2,0)circle(1pt)node[below]{$x_2$}
+		(4,0)circle(1pt)node[below]{$x_3$}
+		(5,0)circle(1pt)node[below]{$x_4$}
+		(1,2)circle(1pt)
+		(2,1)circle(1pt)
+		(4,4)circle(1pt)
+		(5,3)circle(1pt)
+		(0,0)circle(1pt)node[below left]{$O$}
+		;
+		\draw[orange,->] (2,-0.8)--(1.1,-0.4);
+		\draw[orange,->] (2,-0.8)--(3.9,-0.4);
+		\draw[blue,->] (4.5,-0.8)--(4.9,-0.4);
+		\draw[blue,->] (4.5,-0.8)--(2.1,-0.4);
+		\draw[orange,->] (-1,3)--(0,4);
+		\draw[orange,->] (-1,3)--(0,2);
+		\draw[blue,->] (-1,2)--(0,3);
+		\draw[blue,->] (-1,2)--(0,1);
+		\draw (2,-1) node{Điểm cực đại}
+		(4.5,-1) node{Điểm cực tiểu} 
+		(-1.7,3.3) node{Giá trị}
+		(-1.7,2.8) node{cực đại}
+		(-1.7,2.3) node{Giá trị}
+		(-1.7,1.8) node{cực tiểu}
+		;
+	\end{tikzpicture}
+\end{center}
+\begin{itemize}
+	\item Cho hàm số $y=f(x)$ xác định trên tập hợp $\mathscr{D}$ và $x_0 \in \mathscr{D}$.
+	\begin{itemize}
+		\item Nếu tồn tại một khoảng $(a;b)$ chứa điểm $x_0$ và $(a;b) \subset \mathscr{D}$ sao cho $f(x)<f\left(x_0\right)$ với mọi $x \in(a;b) \backslash\left\{x_0\right\}$ thì $x_0$ được gọi là một \textbf{điểm cực đại}, $f\left(x_0\right)$ được gọi là \textbf{giá trị cực đại} của hàm số $y=f(x)$, kí hiệu $y_{\text{CĐ}}$.
+		\item Nếu tồn tại một khoảng $(a;b)$ chứa điểm $x_0$ và $(a;b) \subset \mathscr{D}$ sao cho $f(x)>f\left(x_0\right)$ với mọi $x \in(a;b) \backslash\left\{x_0\right\}$, thì $x_0$ được gọi là một \textbf{điểm cực tiểu}, $f\left(x_0\right)$ được gọi là \textbf{giá trị cực tiểu} của hàm số $y=f(x)$, kí hiệu $y_{\text{CT}}$.
+	\end{itemize}
+\end{itemize}
+\begin{luuy}
+\begin{itemize}
+	\item Điểm cực đại và điểm cực tiểu được gọi chung là \textbf{điểm cực trị} của hàm số. Giá trị cực đại và giá trị cực tiểu được gọi chung là \textbf{giá trị cực trị (còn gọi là cực trị)} của hàm số.
+	\item Nếu $x_0$ là một điểm cực trị (điểm cực đại, điểm cực tiểu) của hàm số $y=f(x)$ thì ta cũng nói hàm số $y=f(x)$ đạt cực trị (cực đại, cực tiểu) tại $x_0$.
+	\item Hàm số có thể đạt cực đại và cực tiểu tại nhiều điểm trên $\mathscr{D}$.
+	\item Nếu $x_0$ là điểm cực trị của hàm số $y=f(x)$ thì điểm $M\left(x_0;f\left(x_0\right)\right)$ là một điểm cực trị của đồ thị hàm số $y=f(x)$.
+\end{itemize}
+\end{luuy}
+\subsubsection{Tìm cực trị của hàm số}
+\begin{itemize}
+	\item Cho hàm số $y=f(x)$ liên tục trên khoảng $(a; b)$ chứa điểm $x_0$ và có đạo hàm trên các khoảng $(a; x_0)$ và $(x_0; b)$. Khi đó
+	\begin{itemize}
+		\item Nếu $f'(x)<0$ với mọi $x\in (a; x_0)$ và $f'(x)>0$ với mọi $x\in (x_0; b)$ thì hàm số $y=f(x)$ đạt cực tiểu tại điểm $x_0$;
+		\item Nếu $f'(x)>0$ với mọi $x\in (a; x_0)$ và $f'(x)<0$ với mọi $x\in (x_0; b)$ thì hàm số $y=f(x)$ đạt cực đại tại điểm $x_0$.
+	\end{itemize}
+\end{itemize}
+	\begin{nx}
+		Từ kết quả trên, để tìm cực trị của hàm số $y=f(x)$, ta thực hiện như sau
+		\begin{itemize}
+			\item \textit{Bước 1.} Tìm tập xác định $\mathscr{D}$ của hàm số.
+			\item \textit{Bước 2.} Tính đạo hàm $f'(x)$ của hàm số. Tìm các điểm $x_1$; $x_2$;\ldots; $x_n$ thuộc $\mathscr{D}$ mà tại đó đạo hàm $f'(x)$ bằng $0$ hoặc không tồn tại.
+			\item \textit{Bước 3.} Lập bảng biến thiên của hàm số
+			\item \textit{Bước 4.} Từ bảng biến thiên ta xét dấu $f'(x)$. 
+			\begin{itemize}
+				\item Nếu $f'(x)$ đổi dấu từ âm sang dương khi $x$ qua điểm $x_i$ $(i=1, 2, \ldots)$ thì hàm số đạt cực tiểu tại $x_i$. 
+				\item Nếu $f'(x)$ đổi dấu từ dương sang âm khi $x$ qua điểm $x_i$ $(i=1, 2, \ldots)$ thì hàm số đạt cực đại tại $x_i$.
+			\end{itemize}
+			
+		\end{itemize}
+	\end{nx}
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu $f'(x)=0$ nhưng không đổi dấu khi $x$ qua điểm $x_i$ $(i=1, 2, \ldots)$ thì hàm số không có cực trị tại $x_i$.
+			\item Nếu $f'(x)$ không đổi dấu trên khoảng $K$ thì $f(x)$ không có cực trị trên khoảng đó.
+		\end{itemize}
+	\end{luuy}
+	
+	
+	
+\end{tomtat}

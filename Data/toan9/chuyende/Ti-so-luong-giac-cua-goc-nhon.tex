@@ -1,0 +1,327 @@
+%\setcounter{chapter}{8}
+%\chapter{HÌNH TRỤ. HÌNH NÓN. HÌNH CẦU}
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{TỈ SỐ LƯỢNG GIÁC CỦA GÓC NHỌN}
+	{TOÁN 9}
+	{\namhoc}
+\end{name}
+
+\subsubsection{Huyền - Đối - Kề}
+\begin{center}
+	\begin{tikzpicture}[scale=.8, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%		\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+		
+		
+		\path 
+		(6,0) coordinate (A)
+		+(0:4) coordinate (B)
+		+(90:3) coordinate (C)
+		;
+		\draw[thick,orange] (A)--(B)--(C)--cycle
+		;
+		\draw pic[draw=cyan,angle radius = 8pt]{right angle = B--A--C}
+		pic[draw=cyan,fill=cyan!30, thin, angle radius = 20pt, "$\alpha$", angle eccentricity = 1.5]{ angle = C--B--A}
+		;
+		
+		
+		
+		\foreach \x/\g in {A/180,B/0,C/90}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+		
+		\path 
+		(16,0) coordinate (A)
+		+(180:4) coordinate (B)
+		+(90:3) coordinate (C)
+		;
+		\draw[thick,orange] (A)--(B)--(C)--cycle
+		;
+		\draw pic[draw=cyan,angle radius = 8pt]{right angle = B--A--C}
+		pic[draw=cyan,fill=cyan!30, thin, angle radius = 20pt, "$\alpha$", angle eccentricity = 1.5]{ angle = A--B--C}
+		;
+		
+		
+		
+		\foreach \x/\g in {A/0,B/180,C/90}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+		
+		
+		\def\a{3.47}
+		\path 
+		(120:\a) coordinate (A)
+		(180:\a) coordinate (B)
+		(0:\a) coordinate (C)
+		;
+		\draw[thick,orange] (A)--(B)--(C)--cycle
+		;
+		\draw pic[draw=cyan,angle radius = 8pt]{right angle = B--A--C}
+		pic[draw=cyan,fill=cyan!30, thin, angle radius = 20pt, "$\alpha$", angle eccentricity = 1.5]{ angle = C--B--A}
+		;
+		
+		
+		\foreach \x/\g in {A/90,B/180,C/0}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node {$\x$};
+		
+		\path ($(current bounding box.south)+(0,-.5)$) node {Tam giác vuông thường};
+		
+		
+		
+	\end{tikzpicture}
+\end{center}
+\begin{itemize}
+	\item Trong tam giác vuông 
+	\begin{itemize}
+		\item Cạnh huyền là cạnh dài nhất, luôn đối diện với góc vuông.
+		\item Cạnh đối là cạnh nằm đối diện với góc nhọn $\alpha$ đang xét.
+		\item Cạnh kề là cạnh góc vuông còn lại, nằm kề bên góc nhọn $\alpha$ đang xét.
+	\end{itemize}
+	\item Ví dụ: cho tam giác $ABC$ vuông tại $A$ và góc nhọn $B$ bằng $\alpha$.
+	\begin{itemize}
+		\item Cạnh huyền là cạnh $BC$.
+		\item Cạnh kề với góc $\alpha$ là cạnh $AB$.
+		\item Cạnh đối với góc $\alpha$ là cạnh $AC$.
+	\end{itemize} 
+\end{itemize}
+
+\subsubsection{Bài tập bổ trợ}
+
+
+\begin{dang}{Vẽ tam giác vuông và kí hiệu tên các cạnh}
+	\begin{pp}
+		\begin{enumerate}
+			\item Xác định trung điểm của cạnh huyền
+			\item Sử dụng compa vẽ nửa đường tròn đường kính là cạnh huyền.
+			\item Chọn một điểm trên nửa đường tròn.
+			\item Nối điểm đó với hai đầu của cạnh huyền ta thu được tam giác vuông.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Hãy vẽ hình theo mô tả vào cột tương ứng
+	\begin{center}
+		\begin{longtable}{|>{\centering\arraybackslash}m{6cm}|@{}c@{}|>{\centering\arraybackslash}m{1.5cm}|}
+			\hline
+			Mô tả & Hình vẽ & Đúng \\
+			\hline
+			\begin{itemize}
+				\item Sử dụng ê-ke vẽ tam giác $ABC$ vuông tại $A$. 
+				\item Kí hiệu cạnh huyền, cạnh kề và cạnh đối của góc $B$
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,5);
+			\end{tikzpicture} & $\square$ \\
+			\hline
+			\begin{itemize}
+				\item Sử dụng ê-ke vẽ tam giác $ABC$ vuông tại $A$, biết $AB=3$\,cm, $AC=4$\,cm.
+				\item Kí hiệu cạnh huyền, cạnh kề và cạnh đối của góc $C$
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,5);
+			\end{tikzpicture} & $\square$ \\
+			\hline 
+			\begin{itemize}
+				\item Sử dụng compa vẽ tam giác $MNP$ vuông tại $M$.
+				\item Kí hiệu cạnh huyền, cạnh kề và cạnh đối của góc $P$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,5);
+			\end{tikzpicture} & $\square$ \\
+			\hline 
+			\begin{itemize}
+				\item Sử dụng compa vẽ tam giác $MNP$ vuông tại $M$, biết $MN=3$\,cm, $MP=5$\,cm.
+				\item Kí hiệu cạnh huyền, cạnh kề và cạnh đối của góc $N$.
+			\end{itemize}& \begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=(current bounding box.center)]
+				\draw[cyan!50,xstep = .5, ystep = .5] (0,0) grid +(8,6);
+			\end{tikzpicture} & $\square$ \\
+			\hline 
+		\end{longtable} 
+	\end{center}
+	
+\end{vd}
+
+
+
+\begin{dang}{Xác định các cạnh huyền, cạnh đối và cạnh kề của góc nhọn}
+\begin{pp}
+	\begin{enumerate}
+		\item Xác định góc vuông.
+		\item Xác định cạnh huyền.
+		\item Xác định góc nhọn.
+		\item Xác định cạnh kề và cạnh đối của góc nhọn.
+	\end{enumerate}
+\end{pp}
+\end{dang}
+\begin{vd}
+	Cho tam giác $ABC$ vuông tại $A$. Hoàn thành bảng sau:
+	\begin{longtable}{|c|c|c|c|}
+		\hline
+		\textbf{Tên góc nhọn} & \textbf{Cạnh kề} & \textbf{Cạnh đối} & \textbf{Cạnh huyền} \\
+		\hline
+		\endfirsthead
+		\hline
+		 & & & \\
+		\hline
+		& & & \\
+		\hline
+	\end{longtable}
+	\loigiai{
+		\oli{5}
+%		\begin{longtable}{|c|c|c|c|}
+%			\hline
+%			\textbf{Tên góc nhọn} & \textbf{Cạnh kề} & \textbf{Cạnh đối} & \textbf{Cạnh huyền} \\
+%			\hline
+%			\endfirsthead
+%			\caption[]{(tiếp)} \\
+%			\hline
+%			\textbf{Tên góc nhọn} & \textbf{Cạnh kề} & \textbf{Cạnh đối} & \textbf{Cạnh huyền} \\
+%			\hline
+%			\endhead
+%			\hline
+%			\endfoot
+%			\hline
+%			\endlastfoot
+%			Góc $B$ & $AB$ & $AC$ & $BC$ \\
+%			\hline
+%			Góc $C$ & $AC$ & $AB$ & $BC$ \\
+%			\hline
+%		\end{longtable}
+	}
+\end{vd}\newpage
+\begin{ex}
+	Cho tam giác $ABC$ vuông tại $A$, có $\widehat{B} = 60^{\circ}$ và cạnh huyền $BC = 20$.
+	\par Hãy hoàn thành bảng sau để tìm độ dài các cạnh $AB$ và $AC$.
+	
+	\begin{longtable}{|l|p{8cm}|p{5cm}|}
+		\hline
+		\textbf{Bước} & \textbf{Nội dung} & \textbf{Trả lời} \\
+		\hline
+		\endfirsthead
+		\caption[]{(tiếp)} \\
+		\hline
+		\textbf{Bước} & \textbf{Nội dung} & \textbf{Trả lời} \\
+		\hline
+		\endhead
+		
+		Bước 1 & Xác định và viết tên, độ dài cạnh huyền. & \\
+		\hline
+		Bước 2 & Xác định và viết tên, số đo góc nhọn đã cho. & \\
+		\hline
+		Bước 3 & Xác định tên các cạnh góc vuông cần tính. & \\
+		\hline
+		Bước 4 & Xác định mối quan hệ (kề, đối) giữa góc nhọn đã cho và từng cạnh góc vuông cần tính. & \\
+		\hline
+		Bước 5 & Viết hệ thức lượng thích hợp và tính toán. & \\
+		\hline
+	\end{longtable}
+	
+	\loigiai{
+		\begin{longtable}{|l|p{6.5cm}|p{5cm}|}
+			\hline
+			\textbf{Bước} & \textbf{Nội dung} & \textbf{Trả lời} \\
+			\hline
+			\endfirsthead
+			\caption[]{(tiếp)} \\
+			\hline
+			\textbf{Bước} & \textbf{Nội dung} & \textbf{Trả lời} \\
+			\hline
+			\endhead
+			
+			Bước 1 & Xác định và viết tên, độ dài cạnh huyền. & Cạnh huyền $BC=20$. \\
+			\hline
+			Bước 2 & Xác định và viết tên, số đo góc nhọn đã cho. & Góc nhọn $\widehat{B} = 60^{\circ}$. \\
+			\hline
+			Bước 3 & Xác định tên các cạnh góc vuông cần tính. & $AB$ và $AC$. \\
+			\hline
+			Bước 4 & Xác định mối quan hệ (kề, đối) giữa góc nhọn đã cho và từng cạnh góc vuông cần tính. & 
+			\begin{itemize}
+				\item $AB$ là cạnh \textbf{kề} với $\widehat{B}$.
+				\item $AC$ là cạnh \textbf{đối} với $\widehat{B}$.
+			\end{itemize} \\
+			\hline
+			Bước 5 & Viết hệ thức lượng thích hợp và tính toán. & 
+			\begin{itemize}
+				\item $\cos B = \dfrac{AB}{BC} \Rightarrow AB = 20 \cdot \cos 60^{\circ} = 10$.
+				\item $\sin B = \dfrac{AC}{BC} \Rightarrow AC = 20 \cdot \sin 60^{\circ} = 10\sqrt{3}$.
+			\end{itemize} \\
+			\hline
+		\end{longtable}
+	}
+\end{ex}
+
+
+\begin{ex}
+ 	Điền vào chỗ trống
+\begin{enumerate}
+	\item Cho tam giác $ABC$ vuông tại $B$.
+	\begin{itemize}
+		\item Cạnh huyền của tam giác vuông trên là cạnh $\rule{2cm}{.5pt}$.
+		\item Cạnh kề với góc $A$ là cạnh $\rule{2cm}{.5pt}$.
+		\item Cạnh đối của góc $A$ là cạnh $\rule{2cm}{.5pt}$.
+		\item Cạnh kề với góc $C$ là cạnh $\rule{2cm}{.5pt}$.
+		\item Cạnh đối của góc $C$ là cạnh $\rule{2cm}{.5pt}$.
+		\item Độ lớn của góc $B$ bằng $\rule{2cm}{.5pt}$.
+	\end{itemize}
+	\item Cho tam giác vuông $MNP$, có cạnh huyền là cạnh $MN$. 
+	\begin{itemize}
+		\item Tam giác $MNP$ vuông tại $\rule{2cm}{.5pt}$.
+		\item Cạnh $MP$ là cạnh $\rule{2cm}{.5pt}$ của góc nhọn $M$.
+		\item Cạnh $NP$ là cạnh đối của góc $\rule{2cm}{.5pt}$. 
+	\end{itemize}
+	Suy ra, 
+\end{enumerate} 	
+ 		
+\end{ex}
+
+\begin{ex}
+	Cho tam giác $MNP$ vuông tại $M$.
+	\begin{enumerate}
+		\item[a)] Xét góc $N$, cạnh nào là cạnh đối, cạnh kề, cạnh huyền?
+		\item[b)] Xét góc $P$, cạnh nào là cạnh đối, cạnh kề, cạnh huyền?
+	\end{enumerate}
+	\loigiai{
+		Trong tam giác $MNP$ vuông tại $M$:
+		\begin{itemize}
+			\item Cạnh huyền là cạnh đối diện với góc vuông $M$, đó là cạnh $NP$.
+		\end{itemize}
+		\begin{enumerate}
+			\item[a)] Xét góc $N$:
+			\begin{itemize}
+				\item Cạnh đối: $MP$.
+				\item Cạnh kề: $MN$.
+				\item Cạnh huyền: $NP$.
+			\end{itemize}
+			\item[b)] Xét góc $P$:
+			\begin{itemize}
+				\item Cạnh đối: $MN$.
+				\item Cạnh kề: $MP$.
+				\item Cạnh huyền: $NP$.
+			\end{itemize}
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}
+	Vẽ một tam giác $DEF$ vuông tại $D$.
+	\begin{enumerate}
+		\item[a)] Đối với góc $E$, cạnh $DF$ là cạnh gì? $DE$ là cạnh gì? $EF$ là cạnh gì?
+		\item[b)] Đối với góc $F$, cạnh $DE$ là cạnh gì? $DF$ là cạnh gì? $EF$ là cạnh gì?
+	\end{enumerate}
+	\loigiai{
+		Trong tam giác $DEF$ vuông tại $D$, cạnh huyền là $EF$.
+		\begin{enumerate}
+			\item[a)] Đối với góc $E$:
+			\begin{itemize}
+				\item Cạnh $DF$ là cạnh đối.
+				\item Cạnh $DE$ là cạnh kề.
+				\item Cạnh $EF$ là cạnh huyền.
+			\end{itemize}
+			\item[b)] Đối với góc $F$:
+			\begin{itemize}
+				\item Cạnh $DE$ là cạnh đối.
+				\item Cạnh $DF$ là cạnh kề.
+				\item Cạnh $EF$ là cạnh huyền.
+			\end{itemize}
+		\end{enumerate}
+	}
+\end{ex}

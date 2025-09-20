@@ -1,0 +1,125 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÀM SỐ MŨ - HÀM SỐ LÔGARIT}
+	{\chuyende}
+	{1.3.5.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Hàm số mũ}
+\begin{kttt}
+	\begin{itemize}
+		\item Cho số thực $a>0$ và khác $1$. Hàm số $y=a^x$ được gọi là hàm số mũ cơ số $a$.
+	\end{itemize}
+\end{kttt}
+\begin{kttt} 
+	\begin{itemize}
+		\item Hàm số mũ $y=a^x$, trong đó $0<a \ne 1$:
+		\begin{itemize}
+			\item Có tập xác định là $\mathbb{R}$ và tập giá trị $(0;+\infty)$.
+			\item Sự biến thiên
+			\begin{itemize}
+				\item Đồng biến trên $\mathbb{R}$ khi $a>1$ 
+				\item Nghịch biến trên $\mathbb{R}$ khi $0<a<1$.
+			\end{itemize}
+			\item Liên tục trên $\mathbb R$.
+			\item Có đồ thị đi qua các điểm $(0;1)$, $(1;a)$ và luôn nằm phía trên trục hoành.
+			\item Đồ thị hàm số có đường tiệm cận ngang $y=0$ (trục hoành).
+		\end{itemize}
+	\end{itemize}
+	
+\end{kttt}
+\begin{center}
+	\begin{tikzpicture}[smooth,samples=300,scale=1,>=stealth]
+		\draw[->] (-2,0)--(2,0) node[below]{$x$};
+		\draw[->] (0,-0.5)--(0,4) node[right]{$y$};
+		\draw (0,0) node[below left]{$O$};
+		\draw[line width=1.2pt,color=mauchuong,domain=-2:1.8] plot(\x,{2^(\x)});
+		\draw[fill=black] (0,1) circle(1.5pt) (1,2) circle(1.5pt);
+		\draw[dashed] (1,0)node[below]{\small $1$}--(1,2)--(0,2)node[left]{\small $a$};
+		\node[below] at (0,-0.7) {\fbox{$a>1$}};
+		\node[left] at (0,1.15) {$1$};
+	\end{tikzpicture}
+	\hspace{2cm}
+	\begin{tikzpicture}[smooth,samples=300,scale=1,>=stealth]
+		\draw[->] (-2,0)--(2.2,0) node[below]{$x$};
+		\draw[->] (0,-0.5)--(0,4) node[right]{$y$};
+		\draw (0,0) node[below left]{$O$};
+		\draw[line width=1.2pt,color=orange,domain=-1.9:2] plot(\x,{0.5^(\x)});
+		\draw[fill=black] (0,1) circle(1.5pt) (1,0.5) circle(1.5pt);
+		\draw[dashed] (1,0)node[below]{\small $1$}--(1,0.5)--(0,0.5)node[left]{\small $a$};
+		\node[below] at (0,-0.7) {\fbox{$0<a<1$}};
+		\node[right] at (0,1.15) {$1$};
+	\end{tikzpicture}
+\end{center}
+\subsubsection{Hàm số logarit}
+\begin{kttt}
+	\begin{itemize}
+		\item Cho số thực $a>0$ và khác $1$. 
+		\item Hàm số $y=\log_a x$ được gọi là hàm số logarit cơ số $a$.
+	\end{itemize}
+\end{kttt}
+\begin{kttt}
+	\begin{itemize}
+		\item Hàm số logarit $y=\log_ax$, trong đó $0<a \ne 1$:
+		\begin{itemize}
+			\item Có tập xác định là $(0;+\infty)$ và tập giá trị là $\mathbb{R}$;
+			\item Sự biến thiên
+			\begin{itemize}
+				\item Đồng biến trên $(0 ;+\infty)$ khi $a>1$.
+				\item Nghịch biến trên $(0 ;+\infty)$ khi $0<a<1$.
+			\end{itemize}
+			\item Liên tục trên $(0 ;+\infty)$;
+			\item Có đồ thị đi qua các điểm $(1 ; 0)$, $(a ; 1)$ và luôn nằm bên phải trục tung.
+			\item Đồ thị hàm số có đường tiệm cận đứng $x=0$ (trục tung).
+		\end{itemize}
+	\end{itemize}
+	
+\end{kttt}
+\begin{center}
+	\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth]
+		\draw[->] (-1,0)--(4,0) node[below]{$x$};
+		\draw[->] (0,-2.5)--(0,2) node[right]{$y$};
+		\draw (0,0) node[below left]{$O$};
+		\draw[line width=0.8pt,color=mauchuong,domain=0.2:3.2]plot(\x,{ln((\x))/ln(2)});
+		\draw[fill=black] (1,0) circle(1.5pt) (2,1) circle(1.5pt);
+		\draw[dashed] (2,0)node[below]{\small $a$}--(2,1)--(0,1)node[left]{\small $1$};
+		\node[below] at (1,-2.6) {\fbox{$a>1$}};
+		\node[below] at (1.1,0) {\small $1$};\end{tikzpicture}
+	\hspace{2cm}
+	\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth]
+		\draw[->] (-1,0)--(4,0) node[below]{$x$};
+		\draw[->] (0,-2)--(0,2.5) node[left]{$y$};
+		\draw (0,0) node[below left]{$O$};
+		\draw[line width=0.8pt,color=mauchuong,domain=0.2:3.2]plot(\x,{ln((\x))/ln(0.5)});
+		\draw[fill=black] (1,0) circle(1.5pt) (0.5,1) circle(1.5pt);
+		\draw[dashed] (0.5,0)node[below]{\small $a$}--(0.5,1)--(0,1)node[left]{\small $1$};
+		\node[below] at (1,-2.2) {\fbox{$0<a<1$}};
+		\node[above] at (1.1,0) {\small $1$};
+	\end{tikzpicture}
+\end{center}
+\subsubsection{Liên hệ đồ thị của hai hàm số}
+\immini{
+	\begin{itemize}
+		\item Đồ thị hàm số $y=a^x$ và $y=\log_ax$ đối xứng nhau qua đường phân giác của góc phần tư (đường thẳng $y=x$) thứ nhất.
+	\end{itemize}
+}{
+	\hspace{1cm}\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth]
+		\draw [color=gray!30,, xstep=1.0cm,ystep=1.0cm] (-2,-2.5) grid (4,3);
+		\draw[->] (-2,0)--(4,0) node[below]{$x$};
+		\draw[->] (0,-2.3)--(0,3) node[left]{$y$};
+		\draw (0,0) node[below right]{$O$};
+		\draw[line width=1.2pt,color=mauchuong,domain=-2:1.5] plot(\x,{2^(\x)});
+		\draw[line width=1.2pt,color=mauchuong,domain=0.2:3.2]plot(\x,{ln((\x))/ln(2)});
+		\draw[dashed,line width=0.7pt,color=orange] (-2,-2)--(3,3);
+		%\node[below] at (2,-1.2) {\small\fbox{Hình I.3}};
+		\node[right] at (2.8,1) {\small\fbox{$y=\log_ax$}};
+		\node[right] at (1.5,3) {\small\fbox{$y=a^x$}};
+	\end{tikzpicture}
+}
+	
+\end{tomtat}

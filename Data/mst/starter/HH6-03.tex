@@ -1,0 +1,186 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{DÙNG THƯỚC ĐO VÀ VẼ ĐOẠN THẲNG THEO ĐỘ DÀI CHO TRƯỚC}
+	{HÌNH HỌC 6}
+	{Tiết 3}
+\end{name}
+\vspace*{.5cm}
+\subsection{TÓM TẮT KIẾN THỨC}
+\begin{itemize}
+	\item Dùng thước thẳng có chia vạch để đo và vẽ đoạn thẳng.
+	\begin{center}
+		\begin{tikzpicture}[line cap=round,line join=round,x=1mm,y=1mm]
+			% a ruler
+			\def\l{150} %Chiều dài thước kẻ mm
+			\pgfmathsetmacro \a{\l/10}
+			\pgfmathsetmacro \b{\l/5}
+			
+			\fill[gray!20] (0,-2) rectangle (\l,0);
+			\foreach \i in {0,...,\l} 
+			\draw (\i,0)--+(0,-2);
+			\foreach \i in {0,...,\b} 
+			\draw (5*\i,0)--+(0,-4);
+			\foreach \i in {0,...,\a}
+			\draw (10*\i,0)--++(0,-6) node[below]{\i};
+			\draw (0,-12) node[align=left,below]{cm};
+			\draw[thick,rounded corners] (-5,-20) rectangle (\l+5,0);
+			% a pink pencil
+		\end{tikzpicture}
+	\end{center}
+	\item Khi vẽ đoạn thẳng dài $a$ cm, đặt điểm đầu tại số $0$, đánh dấu điểm cuối tại $a$ cm, rồi nối hai điểm đầu và điểm cuối.
+	\begin{center}
+		\begin{tikzpicture}[line cap=round,line join=round,x=1mm,y=1mm]
+			% a ruler
+			\def\l{150} %Chiều dài thước kẻ mm
+			\pgfmathsetmacro \a{\l/10}
+			\pgfmathsetmacro \b{\l/5}
+			
+			\fill[gray!20] (0,-2) rectangle (\l,0);
+			\foreach \i in {0,...,\l} 
+			\draw (\i,0)--+(0,-2);
+			\foreach \i in {0,...,\b} 
+			\draw (5*\i,0)--+(0,-4);
+			\foreach \i in {0,...,\a}
+			\draw (10*\i,0)--++(0,-6) node[below]{\i};
+			\draw (0,-12) node[align=left,below]{cm};
+			\draw[thick,rounded corners] (-5,-20) rectangle (\l+5,0);
+			% a pink pencil
+			\path (0,3) coordinate (A)
+			(40,3) coordinate (B)
+			;
+			\draw (A)--(B);
+			\foreach \x/\g in {A/90,B/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\item Khi đo độ dài đoạn thẳng
+	\begin{enumerate}
+		\item Đặt điểm đầu của đoạn thẳng tại số $0$ của thước.
+		\item Điều chỉnh thước sao cho đoạn thẳng nằm sát mép của thước
+		\item Xác định vị trí của điểm cuối ứng với vạch giá trị nào trên thước.
+		\item Đọc giá trị độ lớn của đoạn thẳng
+		\begin{center}
+			\begin{tikzpicture}[line cap=round,line join=round,x=1mm,y=1mm]
+			% a ruler
+			\def\l{120} %Chiều dài thước kẻ mm
+			\pgfmathsetmacro \a{\l/10}
+			\pgfmathsetmacro \b{\l/5}
+			
+			\fill[gray!20] (0,-2) rectangle (\l,0);
+			\foreach \i in {0,...,\l} 
+			\draw (\i,0)--+(0,-2);
+			\foreach \i in {0,...,\b} 
+			\draw (5*\i,0)--+(0,-4);
+			\foreach \i in {0,...,\a}
+			\draw (10*\i,0)--++(0,-6) node[below]{\i};
+			\draw (0,-12) node[align=left,below]{cm};
+			\draw[thick,rounded corners] (-5,-20) rectangle (\l+5,0);
+			% a pink pencil
+			\path (0,1) coordinate (C)
+			(50,1) coordinate (D)
+			;
+			\draw[ultra thick,orange] (C)--(D);
+			\foreach \x/\g in {C/90,D/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			
+		\end{tikzpicture}
+		\end{center}
+	\end{enumerate}
+\end{itemize}
+\subsection{VÍ DỤ MINH HỌA}
+\begin{vd}
+	\immini{
+	Đo độ dài các đoạn thẳng $AB$ và $MN$ trong hình vẽ.
+	}
+	{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\path 
+		(0,0) coordinate (A)
+		++(0:3) coordinate (B)
+		(0,1) coordinate (M)
+		+(30:2) coordinate (N)
+		;
+		\draw (A)--(B) (M)--(N);
+		\foreach \x/\g in {A/90,B/0,M/90,N/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+	\end{tikzpicture}
+	}
+	\loigiai{
+		Đặt thước, đánh dấu điểm $P$ tại $0$\,cm, đánh dấu điểm $Q$ tại $7$\,cm, nối $P$ với $Q$.
+	}
+\end{vd}
+
+\begin{vd}
+	Vẽ đoạn thẳng $PQ$ dài $7$\,cm.
+	\loigiai{
+		Đặt thước, đánh dấu điểm $P$ tại $0$\,cm, đánh dấu điểm $Q$ tại $7$\,cm, nối $P$ với $Q$.
+	}
+\end{vd}
+
+\begin{vd}
+	Cho đoạn thẳng $ST$ dài $5{,}2$\,cm. Em sẽ vẽ như thế nào?
+	\loigiai{
+		Đặt thước, đánh dấu điểm $S$ tại $0$\,cm, đánh dấu điểm $T$ tại $5{,}2$\,cm, nối $S$ với $T$.
+	}
+\end{vd}
+
+\subsection{BÀI LUYỆN TẬP TRÊN LỚP}
+\begin{bt}
+	Đo độ dài các cạnh của hình chữ nhật $ABCD$ trong hình vẽ.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0:0) coordinate (D)
+			+(0:5) coordinate (C)
+			+(90:3) coordinate (A)
+			($(A)+(C)-(D)$) coordinate (B)
+			;
+			\draw 
+			(A)--(B)--(C)--(D)--cycle
+			;
+			\foreach \x/\g in {D/-90,C/-90,A/90,B/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		$AB=CD=5$\,cm, $AD=BC=3$\,cm.
+	}
+\end{bt}
+
+
+\begin{bt}
+	Vẽ đoạn thẳng $AB$ dài $3$\,cm.
+	\loigiai{
+		Đặt thước, đánh dấu $A$ tại $0$\,cm, $B$ tại $3$\,cm, nối lại.
+	}
+\end{bt}
+
+\begin{bt}
+	Vẽ đoạn thẳng $CD$ dài $6{,}5$\,cm.
+	\loigiai{
+		Đặt thước, đánh dấu $C$ tại $0$\,cm, $D$ tại $6{,}5$\,cm, nối lại.
+	}
+\end{bt}
+
+
+
+\subsection{BÀI TẬP VỀ NHÀ}
+\setcounter{bt}{0}
+\begin{bt}
+	Vẽ đoạn thẳng $GH = 8$\,cm, đoạn thẳng $IJ = 2{,}5$\,cm.
+	\loigiai{
+		Dùng thước thực hành vẽ hai đoạn thẳng theo đúng số đo đã cho.
+	}
+\end{bt}
+
+\begin{bt}
+	So sánh độ dài hai đoạn thẳng $GH$ và $IJ$ vừa vẽ.
+	\loigiai{
+		Đoạn thẳng $GH$ dài hơn đoạn thẳng $IJ$.
+	}
+\end{bt}
+
+\begin{bt}
+	Vẽ đường gấp khúc $ABCDE$, với $AB=3$\,cm, $BC=4$\,cm, $CD=5{,}5$\,cm, $DE=6{,}2$\,cm.
+	\loigiai{
+%		Đoạn thẳng $GH$ dài hơn đoạn thẳng $IJ$.
+	}
+\end{bt}

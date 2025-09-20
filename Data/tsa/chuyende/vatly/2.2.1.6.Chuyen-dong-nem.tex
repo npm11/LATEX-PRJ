@@ -1,0 +1,331 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{CHUYỂN ĐỘNG NÉM}
+	{2.2.1.6}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\subsubsection{Chuyển động ném ngang}
+\begin{enumerate}
+	\item Phân tích chuyển động ném ngang
+	\begin{itemize}
+		\item Chuyển động ném ngang có thể phân tích thành $2$ chuyển động thành phần $x_M$, $y_M$ theo $2$ trục tọa độ $Ox$ và $Oy$ như hình vẽ.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, transform shape,font=\footnotesize]  %horizontal projection
+%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				%Vẽ trục Oxy bên ngoài
+				\draw[-stealth] (0,4) coordinate (O) node[above,left] {$O$}--++(5,0) coordinate (x) node[above] {$x$};
+				\draw[-stealth] (0,4)--++(0,-5) coordinate (y) node[left] {$y$};
+				
+				%variable definitions
+				\def\g{-9.8} %gravity
+				\def\v{10} %velocity
+				\def\ang{51} %angle
+				\def\s{0.1}
+				\pgfmathsetmacro{\c}{{(-1*(2/\g)*\v*sin(\ang))/2}}
+				
+				\begin{axis}[
+					width=.45\linewidth, %set bigger width
+					height=2.2in,
+					xmin={{\v*cos(\ang)*\c}},xmax=11.5,
+					ymin=0,ymax={\v*\c*sin(\ang)+0.5*\g*(\c^2)},,
+					%xlabel=$x$,
+					%ylabel=$y$,
+					axis x line = none,
+					axis y line = none,
+					%%y axis line style={-},
+					ticks = none,clip=false,
+					]
+					
+					
+					\tikzset{every mark/.append style={fill=white,mark size=1pt}}
+					
+					%flight path
+					\addplot[
+					dashed,
+					domain={\v*cos(\ang)*\c}:10,
+					samples=100,]
+					{{\g*(x^2)/(2*\v^2*cos(\ang)^2)+x*tan(\ang)}};
+					
+					%vector at end
+					\pgfmathsetmacro{\a}{{-1*(2/\g)*\v*sin(\ang)}}
+					\coordinate (E) at (axis cs:{\v*cos(\ang)*\a},{\v*\a*sin(\ang)+0.5*\g*(\a^2)}){};
+					\coordinate (F) at (axis cs:{\v*cos(\ang)*\a+\s*\v*cos(\ang))}, {\v*\a*sin(\ang)+0.5*\g*\a^2+\s*(\v*sin(\ang)+\g*\a)});
+					\draw[orange,-stealth](E)--(F)
+					node[right, at end,font=\tiny]{$\vec{v}$};
+					\draw[dashed,orange,-stealth](E)--(F |- E)
+					node[midway,above,font=\tiny]{$\vec{v}_x$};
+					\draw[dashed,orange,-stealth](E)--(F-| E)
+					node[midway,left,font=\tiny]{$\vec{v}_y$};
+					
+					\path plot[mark=*] coordinates {(E)};
+					
+					%vector at start
+					\pgfmathsetmacro{\c}{{(-1*(2/\g)*\v*sin(\ang))/2}}
+					\coordinate (L) at (axis cs:{\v*cos(\ang)*\c},{\v*\c*sin(\ang)+0.5*\g*(\c^2)});
+					\coordinate (M) at (axis cs:{\v*cos(\ang)*\c+\s*\v*cos(\ang))},{\v*\c*sin(\ang)+0.5*\g*\c^2+\s*(\v*sin(\ang)+\g*\c)});
+					\draw[orange,-stealth](L)--(M)
+					node[midway,sloped,above,font=\tiny]{$\vec{v}$};
+					
+					\path plot[mark=*] coordinates {(L)};
+					
+					%vector 1/2 down
+					\pgfmathsetmacro{\d}{{(-1*(2/\g)*\v*sin(\ang))*0.75}}
+					\coordinate (P) at (axis cs:{\v*cos(\ang)*\d},{\v*\d*sin(\ang)+0.5*\g*(\d^2)});
+					\coordinate (Q) at (axis cs:{(\v*cos(\ang)*\d+\s*\v*cos(\ang))},{\v*\d*sin(\ang)+0.5*\g*\d^2+\s*(\v*sin(\ang)+\g*\d)});
+					\draw[orange,-stealth](P)--(Q)
+					node[right, at end,font=\tiny]{$\vec{v}$};
+					\draw[dashed,orange,-stealth](P)--(Q|-P)
+					node[midway,above,font=\tiny]{$\vec{v}_x$};
+					\draw[dashed,orange,-stealth](P)--(Q-|P)
+					node[midway,left,font=\tiny]{$\vec{v}_y$};
+					
+					\path plot[mark=*] coordinates {(P)};
+					
+					%vector 3/4 down
+					\pgfmathsetmacro{\f}{{(-1*(2/\g)*\v*sin(\ang))*0.6}}
+					\coordinate (R) at (axis cs:{\v*cos(\ang)*\f},{\v*\f*sin(\ang)+0.5*\g*(\f^2)});
+					\coordinate (S) at (axis cs:{(\v*cos(\ang)*\f+\s*\v*cos(\ang))},{\v*\f*sin(\ang)+0.5*\g*\f^2+\s*(\v*sin(\ang)+\g*\f)});
+					\draw[orange,-stealth](R)--(S)
+					node[right, at end,font=\tiny]{$\vec{v}$};
+					\draw[dashed,orange,-stealth](R)--(S|-R)
+					node[midway,above,font=\tiny]{$\vec{v}_x$};
+					\draw[dashed,orange,-stealth](R)--(S-|R)
+					node[at end,below,font=\tiny]{$\vec{v}_y$};
+					
+					\path plot[mark=*] coordinates {(R)};
+					
+					%vector 1/4 down
+					\pgfmathsetmacro{\e}{{(-1*(2/\g)*\v*sin(\ang))*0.875}}
+					\coordinate (T) at (axis cs:{\v*cos(\ang)*\e},{\v*\e*sin(\ang)+0.5*\g*(\e^2)});
+					\coordinate (U) at (axis cs:{(\v*cos(\ang)*\e+\s*\v*cos(\ang))},{\v*\e*sin(\ang)+0.5*\g*\e^2+\s*(\v*sin(\ang)+\g*\e)});
+					\draw[orange,-stealth](T)--(U)
+					node[right, at end,font=\tiny]{$\vec{v}$};
+					\draw[dashed,orange,-stealth](T)--(U|-T)
+					node[midway,above,font=\tiny]{$\vec{v}_x$};
+					\draw[dashed,orange,-stealth](T)--(U-|T)
+					node[midway,left,font=\tiny]{$\vec{v}_y$};
+					
+					\path plot[mark=*] coordinates {(T)};
+					
+				\end{axis}
+				\path ($(O)!(T)!(x)$) coordinate (xM)
+				($(O)!(T)!(y)$) coordinate (yM)
+				;
+				\draw[dashed,thin] (xM) node[above] {$x_M$}--(T)--(yM) node[left] {$y_M$};
+				
+				
+				\foreach \x/\g in {T/135}\fill (\x) circle (1.5pt)+(\g:3mm) node{$M$};
+				
+			\end{tikzpicture}
+		\end{center}
+		\item Chuyển động theo phương ngang là \textbf{\textit{chuyển động thẳng đều}}
+		\begin{eqnarray*}
+			a_x &=& 0\\
+			v_x &=& v_0\\
+			x &=& v_0t.
+		\end{eqnarray*}
+		\item Chuyển động theo phương thẳng đứng là chuyển động thẳng nhanh dần đều (\textbf{\textit{chuyển động rơi tự do}})
+		\begin{eqnarray*}
+			a_y &=& g\\
+			v_y &=& gt\\
+			y &=& \dfrac{1}{2}gt^2.
+		\end{eqnarray*}
+	\end{itemize}
+	\item Dạng quỹ đạo: Quỹ đạo của vật có dạng đường parabol (một nhánh parabol).
+	\[y=\dfrac{g}{2v_0^2}x^2.\]
+	\item Thời gian chuyển động
+	\[t=\sqrt{\dfrac{2h}{g}}.\]
+	\item Tầm ném xa
+	\[L=x_{\max}=v_0t=v_0\sqrt{\frac{2h}{g}}.\]
+	\item Vận tốc của vật
+	\begin{itemize}
+		\item Vận tốc tại thời điểm $t$
+		\[v=\sqrt{v_x^2+v_y^2}=\sqrt{v_0^2+(gt)^2}.\]
+		\item Vận tốc lúc chạm đất
+		\[v=\sqrt{v_0^2+2gh}.\]
+		\item Hướng của vận tốc
+		\[\tan \alpha =\dfrac{v_y}{v_x}.\]
+	\end{itemize}
+\end{enumerate}
+
+\subsubsection{Chuyển động ném xiên}
+\begin{enumerate}
+	\item Phân tích chuyển động ném xiên
+	\begin{center}
+		\begin{tikzpicture}[scale=1, transform shape]  %projectile motion
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			%Vẽ trục Oxy bên ngoài
+			\draw[-stealth] (0,0) coordinate (O) node[above,left] {$O$}--++(10,0) coordinate (x) node[above] {$x$};
+			\draw[-stealth] (0,0)--++(0,4) coordinate (y) node[left] {$y$};
+			\begin{axis}[
+				width=10cm, %set bigger width
+				height=5cm,
+				xmin=0,xmax=11.5,
+				ymin=0,ymax=4,
+				xlabel=$x$,
+				ylabel=$y$,
+				axis x line = none,
+				axis y line = none,
+				axis line style={-stealth},
+				%axis on top,
+				ticks = none,clip=false,
+				]
+				
+				\tikzset{every mark/.append style={fill=white,mark size=1pt}}
+				
+				%variable definitions
+				\def\g{-9.8} %gravity
+				\def\v{10} %velocity
+				\def\ang{51} %angle
+				\def\s{0.2}
+				\pgfmathsetmacro{\t}{0}
+				%flight path
+				\addplot[
+				dashed,
+				domain=0:10,
+				samples=100,]
+				{{\g*(x^2)/(2*\v^2*cos(\ang)^2)+x*tan(\ang)}}
+				node[midway,above]{$\overrightarrow{v}_y=0$};
+				
+				%vector at start
+				\coordinate (A) at (axis cs: {\v*cos(\ang)*\t}, {\v*\t*sin(\ang)+0.5*\g*(\t^2)});
+				\coordinate (B) at (axis cs: {\v*cos(\ang)*\t+\s*\v*cos(\ang)}, {\v*\t*sin(\ang)+0.5*\g*\t^2+\s*(\v*sin(\ang)+\g*\t)});
+				\draw[orange,-stealth](A)--(B)
+				node[midway,sloped,above]{$\overrightarrow{v}$};
+				\draw[densely dashed,orange,-stealth](A)--(B|-A)
+				node[midway,below]{$\overrightarrow{v}_x$};
+				\draw[densely dashed,orange,-stealth](A)--(B-|A)
+				node[midway,left]{$\overrightarrow{v}_y$};
+				
+				\path plot[mark=*] coordinates {(A)};
+				
+				%dashed box around start vector
+				\draw[dashed](B-|A)--(B);
+				\draw[dashed](B|-A)--(B);
+				
+				%vector at end
+				\pgfmathsetmacro{\a}{{-1*(2/\g)*\v*sin(\ang)}}
+				\coordinate (E) at (axis cs:{\v*cos(\ang)*\a},{\v*\a*sin(\ang)+0.5*\g*(\a^2)}){};
+				\coordinate (F) at (axis cs:{\v*cos(\ang)*\a+\s*\v*cos(\ang))}, {\v*\a*sin(\ang)+0.5*\g*\a^2+\s*(\v*sin(\ang)+\g*\a)});
+				\draw[orange,-stealth](E)--(F)
+				node[midway,sloped,above]{$\overrightarrow{v}$};
+				\draw[densely dashed,orange,-stealth](E)--(F |- E)
+				node[midway,above]{$\overrightarrow{v}_x$};
+				\draw[densely dashed,orange,-stealth](E)--(F-| E)
+				node[midway,left]{$\overrightarrow{v}_y$};
+				
+				\path plot[mark=*] coordinates {(E)};
+				
+				%vector 1/2 up
+				\pgfmathsetmacro{\b}{{(-1*(2/\g)*\v*sin(\ang))/4}}
+				\coordinate (H) at (axis cs:{\v*cos(\ang)*\b},{\v*\b*sin(\ang)+0.5*\g*(\b^2)});
+				\coordinate (I) at (axis cs: {\v*cos(\ang)*\b+\s*\v*cos(\ang)},{\v*\b*sin(\ang)+0.5*\g*\b^2+\s*(\v*sin(\ang)+\g*\b)});
+				\draw[orange,-stealth](H)--(I)
+				node[midway,sloped,above]{$\overrightarrow{v}$};
+				\draw[densely dashed,orange,-stealth](H)--(I-|H)
+				node[midway,left]{$\overrightarrow{v}_x$};
+				\draw[densely dashed,orange,-stealth](H)--(I|-H)
+				node[midway,below]{$\overrightarrow{v}_y$};
+				
+				\path plot[mark=*] coordinates {(H)};
+				
+				%vector halfway
+				\pgfmathsetmacro{\c}{{(-1*(2/\g)*\v*sin(\ang))/2}}
+				\coordinate (L) at (axis cs:{\v*cos(\ang)*\c},{\v*\c*sin(\ang)+0.5*\g*(\c^2)});
+				\coordinate (M) at (axis cs:{\v*cos(\ang)*\c+\s*\v*cos(\ang))},{\v*\c*sin(\ang)+0.5*\g*\c^2+\s*(\v*sin(\ang)+\g*\c)});
+				\draw[orange,-stealth](L)--(M)
+				node[midway,sloped,below]{$\overrightarrow{v}$};
+				
+				
+				%T2 line; halfway up flight path
+				\draw[loosely dashed] (L) -- (axis cs:{\v*cos(\ang)*\c},0)
+				node[midway,right] {$H$};
+				
+				
+				\path plot[mark=*] coordinates {(L)};
+				
+				%vector 1/2 down
+				\pgfmathsetmacro{\d}{{(-1*(2/\g)*\v*sin(\ang))*0.75}}
+				\coordinate (P) at (axis cs:{\v*cos(\ang)*\d},{\v*\d*sin(\ang)+0.5*\g*(\d^2)});
+				\coordinate (Q) at (axis cs:{(\v*cos(\ang)*\d+\s*\v*cos(\ang))},{\v*\d*sin(\ang)+0.5*\g*\d^2+\s*(\v*sin(\ang)+\g*\d)});
+				\draw[orange,-stealth](P)--(Q)
+				node[midway,sloped,below]{$\overrightarrow{v}$};
+				\draw[densely dashed,orange,-stealth](P)--(Q|-P)
+				node[midway,above]{$\overrightarrow{v}_x$};
+				\draw[densely dashed,orange,-stealth](P)--(Q-|P)
+				node[midway,left]{$\overrightarrow{v}_y$};
+				
+				\path plot[mark=*] coordinates {(P)};
+				
+				%start vector angle label
+				\node[circle,minimum size=25pt] at (A) (circ) {};
+				\node[right] at (circ.30) {$\alpha$};
+				\path[clip] (A) -- (B) -- (B|-A) -- cycle;
+				\node[circle,draw,minimum size=25pt] at (A) (circ) {};
+			\end{axis}
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Chuyển động theo phương ngang là chuyển động thẳng đều
+		\begin{eqnarray*}
+			x_0 &=& 0\\
+			a_{x} &=& 0\\
+			v_{x} &=& v_0\cos\alpha\\
+			x &=& \left(v_0\cos\alpha\right)t.
+		\end{eqnarray*}
+		\item Chuyển động theo phương thẳng đứng.
+		\begin{itemize}
+			\item Giai đoạn vật đi lên: chuyển động thẳng chậm dần đều
+			\begin{eqnarray*}
+				y_0 &=& 0\\
+				a_{y} &=& -g\\
+				v_{0y} &=& v_0\sin\alpha\\
+				v_{y} &=& v_0\sin\alpha-gt\\
+				y &=& \left(v_0\sin\alpha\right)t-\dfrac{1}{2}gt^2.
+			\end{eqnarray*}
+			\item Giai đoạn vật đi xuống, lúc này chuyển động của vật tương đương với chuyển động ném ngang.
+		\end{itemize}
+	\end{itemize}
+	\item Phương trình chuyển động
+	\[y=\dfrac{-gx^2}{2v_0^2\cos^2\alpha}+(\tan\alpha)x.\]
+	\item Tầm bay cao
+	\[H=\dfrac{v_0^2\sin^2\alpha}{2g}.\]
+	\item Tầm bay xa
+	\[L=\dfrac{v_0^2\sin2\alpha}{g}.\]
+	\item Hướng của vận tốc
+	\[\tan\beta=\dfrac{v_y}{v_x}.\]
+\end{enumerate}
+
+\subsubsection{Ném thẳng đứng}
+\immini{
+\begin{itemize}
+	\item Chọn trục $Oy$, gốc $O$ tại mặt đất.
+	\item Ta có
+	\begin{eqnarray*}
+		v&=&v_0-gt\\
+		y&=&y_0+v_0t-\dfrac{1}{2}gt^2=h+v_0t-\dfrac{1}{2}gt^2
+	\end{eqnarray*}
+	\item Lên đến độ cao cực đại: $v=0\Rightarrow t$ thế $t$ vào $y=H$ (độ cao cực đại mà vật lên được).
+	\item Nếu vật được ném lên từ mặt đất thì $y_0=0$.
+\end{itemize}
+}
+{
+\begin{tikzpicture}[scale=1, transform shape]  %projectile motion
+%	\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+	%Vẽ trục Oxy bên ngoài
+	\path
+	(0,0) coordinate (O)
+	+(90:2) coordinate (M)
+	(M)--(O) node[midway,left] {$h$}
+	;
+	\draw[-stealth] (0,0)--++(0,4) coordinate (y) node[left] {$y$};
+	\foreach \x/\g in {O/-90,M/180}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+	\draw[-stealth,orange] (M)--++(0,1) node[left] {$\overrightarrow{v}_0$};
+\end{tikzpicture}
+}
+
+

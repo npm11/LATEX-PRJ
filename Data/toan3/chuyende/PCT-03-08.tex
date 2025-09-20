@@ -1,0 +1,219 @@
+%=================================
+\begin{name}
+	{PHIẾU CUỐI TUẦN}
+	{CLB TOÁN TUỔI THƠ}
+	{TOÁN 3 (2023$-$2024)}
+	{Tuần \thedeso}
+\end{name}
+
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+
+\subsection{PHẦN I: TRẮC NGHIỆM ĐIỀN ĐÁP SỐ}
+\begin{center}
+	\huge\fmmfamily{Học sinh chỉ ghi đáp số, không cần giải thích}
+\end{center}
+\setcounter{bt}{0}
+%%==========Bài 1
+\begin{bt}
+	Tính giá trị biểu thức: $3467-20:5$.
+\vooli{1}
+\loigiai{
+\dapso{3463}
+}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Điền dấu $(>;=;<)$ thích hợp vào ô trống:
+	$$3256 ~\fbox{$\phantom{5}$}~ 2937+10 \times 5$$
+\vooli{1}
+\loigiai{
+\dapso{>}
+}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Tìm $y$, biết: $y:5=1354-1334$.
+\vooli{1}
+\loigiai{
+\dapso{$y=100$}
+}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Một phép chia có số bị chia gấp 7 lần thương và số bị chia gấp 9 lần số chia. Tìm số bị chia của phép chia đó.
+\vooli{1}
+\loigiai{
+\dapso{63}
+}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	Hình vẽ dưới đây có bao nhiêu góc vuông?
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def\a{2.5}
+			\path 
+			(80:\a) coordinate (A)
+			+(180:1mm) coordinate (1)
+			(180:\a) coordinate (B)
+			+(90:1mm) coordinate (2)
+			(0:\a) coordinate (C)
+			(intersection of 2--B and A--1) coordinate (D)
+			
+			;
+			\draw (A)--(B)--(C)--cycle
+			(A)--(D)--(B)
+			
+			;
+			\foreach \x/\g in {A/90,B/180,C/0,D/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {};
+		\end{tikzpicture}
+	\end{center}
+\vooli{1}
+\loigiai{
+\dapso{3}
+}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Hình vẽ dưới đáy có bao nhiêu hình vuông? Bao nhiêu hình tam giác?
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def\canh{3}
+			\path 
+			(0:0) coordinate (A)
+			++(0:\canh) coordinate (B)
+			++(-90:\canh) coordinate (C)
+			($(A)+(C)-(B)$) coordinate (D)
+			($(A)!.5!(B)$) coordinate (1)
+			($(C)!.5!(B)$) coordinate (2)
+			($(C)!.5!(D)$) coordinate (3)
+			($(A)!.5!(D)$) coordinate (4)
+			
+			($(1)!.5!(2)$) coordinate (5)
+			($(2)!.5!(3)$) coordinate (6)
+			($(3)!.5!(4)$) coordinate (7)
+			($(4)!.5!(1)$) coordinate (8)
+			
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			(1)--(2)--(3)--(4)--cycle
+			(5)--(6)--(7)--(8)--cycle
+			
+			;
+			\foreach \x/\g in {A/90,B/90,C/-90,D/-90}
+			\fill (\x) circle (0pt)
+			+(\g:3mm) node {};
+		\end{tikzpicture}
+	\end{center}
+\vooli{1}
+\loigiai{
+\dapso{3 hình vuông và 8 hình tam giác}
+}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Mẹ chia cho hai anh em một số kẹo bằng nhau. Sau đó, anh cho em 5 viên kẹo. Hỏi khi đó, em có nhiều hơn anh bao nhiêu viên kẹo?
+\vooli{1}
+\loigiai{
+\dapso{10 viên kẹo}
+}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Lyli có 42 viên kẹo vị dâu và 60 viên kẹo vị cam. Lyli muốn tặng số kẹo đó cho 6 bạn. Hỏi mỗi bạn có bao nhiêu viên kẹo vị dâu và bao nhiêu viên kẹo vị cam?
+\vooli{1}
+\loigiai{
+\dapso{7 viên kẹo vị dâu và 10 viên kẹo vị cam}
+}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Lan muốn tặng kẹo cho 5 bạn. Nếu tặng mỗi bạn 5 cái thì Lan còn thiếu 1 cái. Hỏi nếu Lan tặng cho mỗi bạn 4 cái thì Lan còn thừa bao nhiêu cái kẹo?
+\vooli{1}
+\loigiai{
+\dapso{4 cái kẹo}
+}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	An cắt một sợi dây dài $72\mathrm{~cm}$ thành các đoạn bằng nhau và bằng $9\mathrm{~cm}$. Hỏi An cắt xong sợi dây đó trong bao lâu? Biết mỗi một lần cắt mất 2 phút và An không gập sợi dây để cắt.
+\vooli{1}
+\loigiai{
+\dapso{14 phút}
+}
+\end{bt}
+
+
+
+
+\newpage\subsection{PHẦN II: TỰ LUẬN}
+\begin{center}
+	\huge\fmmfamily{Học sinh trình bày lời giải}
+\end{center}
+\setcounter{bt}{0}
+
+%%==========Bài 11
+\begin{bt}
+	Tính:
+	\begin{enumEXV}[\color{mautuongphan}a)]{3} %Số cột
+		\item $63:7\times 3$;
+		\item $42:6+2433$;
+		\item $4338-72:9$. 
+	\end{enumEXV}
+	
+\vooli{3}
+\loigiai{
+	\begin{enumEX}[a)]{1} %Số cột
+		\item $63:7\times 3=9\times 3=27$;
+		\item $42:6+2433=7+2433=2440$;
+		\item $4338-72:9=4338-8=4330$. 
+	\end{enumEX}
+\dapso{a) 27; b) 2440; c) 4330}
+}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Một đoàn khách gồm 30 người cần đi thuyền sang sông. Mỗi chuyến thuyền chỉ chở được nhiều nhất 6 người (kể cả người lái thuyền). Hỏi đoàn khách cần thuê bao nhiêu chuyến thuyển để chở hết người sang sông?
+\vooli{6}
+\loigiai{
+	Mỗi thuyền chỉ chở được nhiêều nhất số khách trong đoàn là
+	$$6-1=5~\text{(người)}$$
+	Vì $30:5=6$ nên khách đoàn cần thuê 6 chiếc thuyền để chở hết người sang sông.
+\dapso{6 chiếc thuyền}
+}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	Mẹ mua một số cây hoa hồng để trồng vào ba khu vực khác nhau. Mỗi khu vực mẹ trồng 9 cây thì vẫn thừa ra 5 cây hoa hồng nữa. Hỏi mẹ đã mua bao nhiêu cây hoa hồng?
+\vooli{5}
+\loigiai{
+	Số cây mẹ trồng trong ba khu vực khác nhau là
+	$$
+	9\times 3= 27~\text{(cây)}
+	$$
+	Số cây mà mẹ đã mua là
+	$$
+	27+5=32~\text{(cây)}
+	$$
+\dapso{32 cây hoa hồng}
+}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

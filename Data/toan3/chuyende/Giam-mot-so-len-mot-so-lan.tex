@@ -1,0 +1,296 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{GIẢM MỘT SỐ ĐI MỘT SỐ LẦN}
+	{TOÁN 3 (2023$-$2024)}
+	{Tuần \thedeso}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+
+\subsection{TÓM TẮT KIẾN THỨC}
+\begin{enumEX}[\checkmark]{1} %Số cột 
+	\item Muốn giảm một số đi một số lần, ta chia số đó cho số lần.
+	\begin{vidu}
+		\begin{enumEX}[\color{mautuongphan}$+$]{1} %Số cột
+			\item Giảm 15 đi 3 lần ta được:
+			$$
+			15 : 3 = 5
+			$$
+			\item Giảm 35 đi 7 lần ta được:
+			$$
+			35 : 7= 5
+			$$
+		\end{enumEX}
+	\end{vidu}
+	\item Sử dụng sơ đồ biểu diễn:
+	\begin{enumEX}[\color{mautuongphan}1)]{1} %Số cột
+		\item Xác định số lần cần giảm lên (giả sử cần giảm đi 3 lần).
+		\item Biểu diễn số cần giảm bằng một đoạn thẳng được chia thành 3 đoạn nhỏ.
+		\item Biểu diễn số sau khi giảm bằng một đoạn nhỏ.
+		\item Từ sơ đồ xác định số cần tìm.
+	\end{enumEX}
+\begin{vidu}
+	Giảm 6 đi 3 lần\\
+	Ta có sơ đồ:
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			\def\tixich{2}
+			\pgfmathsetmacro\a{\tixich*3} %3 là số đoạn,2 là độ dài đoạn.
+			\pgfmathsetmacro\b{\tixich*1}%4 là số đoạn,2 là độ dài đoạn.
+			\def\tenA{Số trước khi giảm:}
+			\def\tenB{Số sau khi giảm:}
+			\foreach \x in {0,\tixich,...,\a}
+			{
+				\fill  (\x,1) circle (2pt);
+				\draw[thick] (0,1)--++(\a,0);
+				\node[left=2mm] (A) at (0,1) {\tenA};
+			}
+			\foreach \x in {0,\tixich,...,\b}
+			{
+				\fill  (\x,0) circle (2pt);
+				\draw[thick] (0,0)--++(\b,0);
+				\node[left=2mm] (B) at (0,0) {\tenB};
+			}
+			\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+			\draw[dashed] (0,1) to[bend right = -20] node[midway,above] {6} (\a,1);
+		\end{tikzpicture}
+	\end{center}
+	Từ sơ đồ ta có số 6 sau khi giảm 3 lần là:
+	$$
+	6: 3=2.
+	$$
+\end{vidu}
+	
+\end{enumEX}
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\setcounter{vd}{0}
+\begin{dang}
+{Bài toán chia về số phần bằng nhau}
+\textbf{\textit{Phương pháp chung:}}
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Tóm tắt bài toán
+	\item Vẽ sơ đồ
+	\item Phân tích sơ đồ để xác định số phần bằng nhau.
+	\item Dựa vào giá trị của số phần bằng nhau để tìm giá trị của một phần.
+\end{enumerate}
+\end{dang}
+\begin{vd}
+	Đoạn thẳng $AB$ dài $12\mathrm{~cm}$. Độ dài đoạn thẳng $AB$ giảm 4 lần thì được độ dài đoạn thẳng $CD$. Hỏi đoạn thẳng $CD$ dài mấy xăng-ti-mét?
+\loigiai{
+Tóm tắt: $AB=12 \mathrm{~cm}$; $CD$ giảm 4 lần so với $AB$ $\Rightarrow CD=?$
+\begin{phantich}
+\begin{enumerate}[\checkmark]
+	\item Đoạn $AB$ giảm đi 4 lần nên ta sẽ biểu diễn trên sơ đồ đoạn $AB$ được chia thành 4 đoạn bằng nhau. 
+	\item Đoạn $CD$ sẽ có chiều dài bằng một đoạn trong 4 đoạn bằng nhau của đoạn $AB$
+\end{enumerate}
+\end{phantich}
+Ta có sơ đồ:
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+	\def\tixich{2}
+	\pgfmathsetmacro\a{\tixich*4} %3 là số đoạn,2 là độ dài đoạn.
+	\pgfmathsetmacro\b{\tixich*1}%4 là số đoạn,2 là độ dài đoạn.
+	\def\tenA{AB:}
+	\def\tenB{CD:}
+	\foreach \x in {0,\tixich,...,\a}
+	{
+		\fill  (\x,2) circle (2pt);
+		\draw[thick] (0,2)--++(\a,0);
+		\node[left=2mm] (A) at (0,2) {$\tenA$};
+	}
+	\foreach \x in {0,\tixich,...,\b}
+	{
+		\fill  (\x,0) circle (2pt);
+		\draw[thick] (0,0)--++(\b,0);
+		\node[left=2mm] (B) at (0,0) {$\tenB$};
+	}
+	\draw[dashed] (0,0) to[bend right = -20] node[midway,above] {? cm} (\b,0);
+	\draw[dashed] (0,2) to[bend right = -15] node[midway,above] {12 cm} (\a,2);
+	%			\draw[dashed] (2,0) to[bend right = -15] node[midway,above] {30 viên} (\b,0);
+\end{tikzpicture}
+\end{center}
+Từ sơ đồ ta có:\\
+Độ dài đoạn thẳng CD là: $$12:4=3~\mathrm{(cm)}$$
+Đáp số: $3\mathrm{~cm}$
+}
+\end{vd}
+
+\begin{dang}
+{Bài toán tính ngược từ cuối lên}
+\textbf{\textit{Phương pháp chung:}}
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Tóm tắt bài toán
+	\item Xác định các yêu cầu của bài toán theo thứ tự từ đầu đến cuối.
+	\item Tính ngược từ cuối lên
+\end{enumerate}
+\end{dang}
+\begin{vd}
+Tìm một số biết rằng giảm số đó xuống 7 lần rồi trừ đi 6 thì được 8.
+\loigiai{
+\begin{phantich}
+Yêu cầu của bài toán theo thứ tự:
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Giảm xuống 7 lần.
+	\item Trừ đi 6 được 8.
+\end{enumerate}
+Chúng ta sẽ tính từ yêu cầu thứ 2 lên thứ 1.
+\end{phantich}
+	Trước khi trừ đi 6, số đó là: $$8+6=14$$
+	Số cần tìm: $$14\times 7=98$$
+	Đáp số: 98.
+}
+\end{vd}
+\subsection{BÀI TẬP VẬN DỤNG}
+\setcounter{bt}{0}
+%%==========Bài 1
+\begin{bt}
+Viết số thích hợp vào ô trống theo mẫu:
+\begin{center}
+	\begin{tabular}{|l|>{\centering\arraybackslash}m{1 cm}|>{\centering\arraybackslash}m{1 cm}|>{\centering\arraybackslash}m{1 cm}|>{\centering\arraybackslash}m{1 cm}|>{\centering\arraybackslash}m{1 cm}|>{\centering\arraybackslash}m{1 cm}|}
+	\hline Số đã cho & $16 \mathrm{~m}$ & $24 \mathrm{~cm}$ & $28 \mathrm{~km}$ & $8 \mathrm{~mm}$ & $42 \text{~lít}$ & $52 \mathrm{~kg}$ \\
+	\hline Giảm đi 5 đơn vị & & & & & &\\
+	\hline Giảm đi 4 lần & & & & & &\\
+	\hline
+\end{tabular}
+\end{center}
+%\oli{6}
+\end{bt}
+%%==========Bài 2
+\begin{bt}
+Thu có 21 quyển sách. Số sách của Thu giảm 3 lần thì bằng số sách của Hồng. Hỏi bạn Hồng có bao nhiêu quyển sách?
+\oli{4}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+Một cửa hàng gạo có $100~\mathrm{kg}$ gạo trong kho, sau khi bán thì số gạo trong kho đã giảm đi 4 lần. Tính số gạo mà cửa hàng đã bán.
+\oli{3}
+\oli{2}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+Tìm một số biết rằng giảm số đó xuống 5 lần rồi cộng với 5 thì được 8.
+\oli{4}
+\end{bt}
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+
+%%==========Bài 5
+\begin{bt}
+Điền số vào ô trống:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+		\hline Số đã cho & 24 & 15 & 21 & 33 & 36 \\
+		\hline Giảm số đã cho đi 3 lần & 8 & & & & \\
+		\hline
+	\end{tabular}
+	\end{center}
+%\oli{6}
+\end{bt}
+%%==========Bài 6
+\begin{bt}
+Cho đoạn thẳng $AB$ có độ dài $12\mathrm{~cm}$. Hãy vẽ đoạn thẳng $CD$ có độ dài bằng độ dài đoạn thẳng $AB$ giảm đi 6 lần.
+\oli{6}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+Khuê mua một túi kẹo, nếu số kẹo trong túi giảm 6 lần và cộng thêm 3 cái kẹo nữa thì được 5 cái kẹo. Hỏi lúc đầu, túi kẹo của An bao nhiêu cái?
+\oli{6}
+\end{bt}
+%%==========Bài 8
+\begin{bt}
+Trong hội chợ sách, buổi sáng một quầy hàng bán được 50 giỏ quà sách, buổi chiều số giỏ quà sách bán được giảm 5 lần so với buổi sáng. Hỏi buổi chiều quầy hàng đó bán được bao nhiêu giỏ quà sách?
+\oli{4}
+\oli{2}
+\end{bt}
+%%==========Bài 9
+\begin{bt}
+Có hai bao gạo tám thơm, nếu giảm bao thứ nhất đi 7 lần thì được $5~\mathrm{kg}$, nếu giảm bao thứ hai đi 6 lần thì được $7~\mathrm{kg}$. Hỏi cả hai bao nặng tất cả bao nhiêu ki-lô-gam?
+\oli{6}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+An sắp xếp lại hai ngăn sách trong tủ. Ngăn thứ nhất có 32 quyển sách. Ngăn thứ hai có số sách gấp 3 lần số sách ở ngăn thứ nhất. Hỏi An phải chuyển từ ngăn thứ hai sang ngăn thứ nhất bao nhiêu quyển sách để số sách ở hai ngăn bằng nhau?
+\oli{6}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+Minh đi bộ từ nhà đến trường thì hết 45 phút. Do đi bộ tốn nhiều thời gian nên Minh được mẹ đưa đi học bằng xe đạp. Thời gian mẹ đưa Minh đi đến trường bằng xe đạp giảm đi 3 lần. Hỏi thời gian mẹ đưa Minh đi đến trường bằng xe đạp hết bao nhiêu phút?
+\oli{3}
+\oli{3}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+Số học sinh nam khối Ba là số nhỏ nhất có ba chữ số. Số học sinh nam giảm 5 lần thì được số học sinh nữ lớp $3C$. Hỏi lớp $3C$ có bao nhiêu học sinh nữ?
+\oli{6}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+Có hai phi nước, phi thứ nhất chứa 99 lít nước, phi thứ hai nếu hút ra 10 lít nước thì số nước còn lại bằng số nước trong phi thứ nhất giảm đi 9 lần. Hỏi phi thứ hai có ít hơn phi thứ nhất bao nhiêu lít nước?
+\oli{6}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+Ngày hôm trước, một cửa hàng bán được 24 bộ bàn học thông minh. Ngày hôm sau, số bộ bàn học bán được giảm đi 3 lần so với ngày hôm trước. Hỏi ngày hôm sau cửa hàng đó bán được bao nhiêu bộ bàn học thông minh?
+\oli{6}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+Trong vườn, Nam trồng hai loại cây cam và cây vải. Số cây nhãn trong vườn là số liền sau của số lớn nhất có hai chữ số. Số cây vải bằng số cây nhãn giảm đi 5 lần. Hỏi trong vườn nhà Nam có tất cả bao nhiêu cây?
+\oli{6}
+\end{bt}
+
+%%==========Bài 16
+\begin{bt}
+Cắt một sợi dây dài $5~\mathrm{m}~4~\mathrm{dm}$ ra thành 9 phần bằng nhau. Lấy mối đoạn cắt đôi ra hai đoạn nhỏ bằng nhau nữa. Hỏi mỗi đoạn nhỏ dài bao nhiêu đề-xi-mét?
+\oli{6}
+\end{bt}
+
+%%==========Bài 17
+\begin{bt}
+Nếu ta gấp số 8 lên 9 lần rồi giảm kết quả tìm được đi 3 lần thì kết quả cuối cùng là bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 18
+\begin{bt}
+Gấp một số lên 2 lần rồi thêm 4 đơn vị ta được số tròn chục lớn nhất có hai chữ số. Hỏi trước khi gấp lên số đó là bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 19
+\begin{bt}
+Giảm số liền sau của số có hai chữ số giống nhau 9 lần ta được số 5. Tìm số có hai chữ số giống nhau đó.
+\oli{6}
+\end{bt}
+
+%%==========Bài 20
+\begin{bt}
+Giảm số liền trước của số có hai chữ số giống nhau 7 lần rồi lấy số đó cộng với 6 ta được số liền trước của số tròn chục nhỏ nhất có hai chữ số. Tìm số có hai chữ số giống nhau đó.
+\oli{6}
+\end{bt}
+
+
+
+%%==========Bài 21
+\begin{bt}
+Số gà trong vườn nhà Định là số có hai chữ số giống nhau có hàng đơn vị là 3. Giảm 3 lần số vịt thì bằng số gà trong vườn. Hỏi nhà Định có tất cả bao nhiêu con gà và vịt?
+\oli{6}
+\end{bt}
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

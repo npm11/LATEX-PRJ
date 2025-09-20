@@ -1,0 +1,66 @@
+\begin{name}
+	{ĐỀ KIỂM TRA}
+	{HỌC KỲ I}
+	{TOÁN 9}
+	{\namhoc}
+\end{name}
+
+\begin{ex}\emph{(3{,}0 điểm)}
+	Giải các phương trình, bất phương trình sau:
+	\begin{multicols}{2}
+		\begin{enumerate}[a)]
+			\item $(x+1)^2-3(x-2)=7$.
+			\item $4x^2=(x-12)^2$.
+			\item $\dfrac{1}{x(x-2)}+\dfrac{2}{4-x^2}=\dfrac{x-4}{x(x+2)}$.
+			\item $\dfrac{3x+5}{2}-1\le\dfrac{x+2}{3}+x$.
+		\end{enumerate}
+	\end{multicols}
+\end{ex}
+
+\begin{ex}\emph{(3{,}0 điểm)}
+	\begin{listEX}[1]
+		\item \emph{Giải bài toán bằng cách lập hệ phuơng trình:}\\
+		Hai công nhân cùng làm chung một công việc trong $4$ ngày thì xong. Nếu người thứ nhất làm một mình trong $9$ ngày và người thứ hai đến cùng làm tiếp trong $1$ ngày nữa thì xong công việc. Tính thời gian mỗi công nhân khi làm một mình thì bao lâu xong công việc.
+		\item Bạn Lâm muốn mua một khối rubik lập phương $3\times 3\times 3$ trị giá $1200000$ đồng. Tính đến nay, Lâm đã tiết kiệm được $300000$ đồng. Sau đó, mỗi tháng Lâm tiết kiệm tiền tiêu vặt được $130000$ đồng. Hỏi sau ít nhất bao nhiêu tháng bạn Lâm có thể mua được khối rubik đó?
+	\end{listEX}
+
+\end{ex}
+
+\begin{ex}\emph{(1{,}0 điểm)}
+	\immini{
+	Lotte Center là tòa cao ốc cao thứ hai tại Hà Nội. Tòa nhà có $65$ tầng, được lấy cảm hứng từ tà áo dài truyền thống của người Việt Nam. Tại một thời điểm trong ngày, tia nắng mặt trời tạo với mặt đất một góc xấp xỉ $80^\circ$ và bóng của toà nhà đó trên mặt đất dài $48$ m. Hỏi tòa nhà cao bao nhiêu mét?\\
+	\emph{(Kết quả làm tròn đến mét).}
+	}
+	{
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1]
+%		\draw[very thin,gray,step=1] (0,0) grid (6,7);
+		\path 
+		(1.2,0) coordinate (A)
+		+(90:6.5) coordinate (C)
+		+(180:2) coordinate (B)
+		(A)--(B) node[below,midway] {$48$ m}
+		;
+		\node[opacity=1] (myfirstpic) at (2.5,3.4) {\includegraphics[width=3cm]{image/lotte}};
+		\draw[ultra thick,mauchuong]
+		(A)--(B)--(C)--cycle
+		;
+		\draw[thin,mauchuong] pic[draw, angle radius = 10pt]{right angle = C--A--B};	\draw[thin] pic[draw, angle radius = 12pt, "$80^\circ$", angle eccentricity = 2.5]{ angle =A--B--C};
+		\foreach \x/\g in {A/-90,C/90,B/-90}
+		\fill (\x) circle (1.5pt) +(\g:3mm) node {$\x$};
+	\end{tikzpicture}
+	}
+\end{ex}
+
+\begin{ex}\emph{(2{,}5 điểm)}
+	Cho tam giác $ABC$ vuông tại $A\,(AB>AC)$.
+	\begin{listEX}[1]
+		\item Giả sử $AB=10\sqrt{3} ~\mathrm{cm};BC=20$ cm. Tính số đo góc $ABC$ và độ dài cạnh $AC$?
+		\item Lấy điểm $D$ bất kỳ trên cạnh $AC$. Qua điểm $C$ kẻ đường thẳng $CE$ vuông góc với đường thẳng $BD$ tại điểm $E$. Các đường thẳng $CE$ và $AB$ cắt nhau tại điểm $M$. Các đường thẳng $AE$ và $BC$ cắt nhau tại điểm $N$.\\
+		Chứng minh rằng: $\triangle MEB\backsim\triangle MAC$ và $NC\cdot NB=NE\cdot NA$.
+		\item Qua điểm $B$, kẻ đường thẳng song song với $AC$, qua điểm $C$ kẻ đường thẳng song song với $BD$, hai đường thẳng này cắt nhau tại điểm $I$. Gọi $H,K$ lần lượt là trung điểm của các đoạn thẳng $MI$ và $BC$. Chứng minh rằng: $HK\perp BC$.
+	\end{listEX}
+\end{ex}
+
+\begin{ex}\emph{(0{,}5 điểm)}
+	Ngày xưa có một vị tể tướng nổi tiếng thông thái. Đến khi tể tướng muốn cáo quan về quê, nhà vua liền ban thưởng bằng cách đưa cho tể tướng một đoạn dây dài $400$ mét và nói: \lq\lq Ngươi hãy căng sợi dây này thành một hình chữ nhật, sao cho hai đầu dây chạm vào nhau. Mảnh đất bên trong hình chữ nhật đó sẽ thuộc về ngươi\rq\rq. Hỏi tể tướng sẽ căng sợi dây như thế nào để mảnh đất có diện tích lớn nhất?
+\end{ex}

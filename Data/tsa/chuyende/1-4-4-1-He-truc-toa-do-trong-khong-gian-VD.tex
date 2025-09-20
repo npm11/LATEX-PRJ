@@ -1,0 +1,902 @@
+\begin{name}{BÀI TẬP VÍ DỤ}
+	{HỆ TRỤC TỌA ĐỘ TRONG KHÔNG GIAN}
+	{1.4.4.1}
+	{\namhoc}
+\end{name}
+
+
+
+\newpage
+\setcounter{ex}{0}
+\setcounter{bt}{0}
+\setcounter{vd}{0}
+\setcounter{subsubsection}{0}
+\begin{dang}{Tìm tọa độ véc-tơ trong không gian Oxyz}
+	Trong không gian với hệ tọa độ $Oxyz$, cho $A\left(x_A; y_A;z_A\right)$, $B\left(x_B;y_B;z_B\right)$ và $\overrightarrow{a}=\left(a_1 ; a_2 ; a_3\right)$, $\overrightarrow{b}=\left(b_1 ; b_2 ; b_3\right)$. Khi đó, ta có
+	\begin{itemize}
+		\item $\overrightarrow{OA}=x_A \cdot  \overrightarrow{i}+x_B \cdot  \overrightarrow{j}+x_C \cdot  \overrightarrow{k} \Leftrightarrow A\left(x_A; y_A;z_A\right)$. Trong đó
+		\begin{itemize}
+			\item Vectơ đơn vị $\overrightarrow{i}$ trên trục $Ox$ có toạ độ là $\overrightarrow{i}=(1;0;0)$;
+			\item Vectơ đơn vị $\overrightarrow{j}$ trên trục $Oy$ có toạ độ là $\overrightarrow{j}=(0;1;0)$;
+			\item Vectơ đơn vị $\overrightarrow{k}$ trên trục $Oz$ có tọa độ là $\overrightarrow{k}=(0;0;1)$.
+		\end{itemize}
+		\item $\overrightarrow{a}=\left(a_1 ; a_2 ; a_3\right) \Leftrightarrow \overrightarrow{a}=a_1 \cdot \overrightarrow{i}+a_2 \cdot \overrightarrow{j}+a_3 \cdot \overrightarrow{k}$.
+		\item $\overrightarrow{AB}=\overrightarrow{OB}-\overrightarrow{OA}=\left(x_B-x_A;y_B-y_A;z_B-z_A\right)$.
+		\item $\overrightarrow{a}=\overrightarrow{b} \Leftrightarrow \heva{&a_1=b_1\\&a_2=b_2\\&a_3=b_3.}$
+		
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[line join=round, line cap = round, >=stealth, scale=.8,font=\footnotesize,transform shape]
+			\foreach \x/\y/\z/\g in
+			{
+				0/0/O/135, 0/3/c/180, 3.5/0/b/90, 2/1/M/45,-1.5/-2/a/135
+			}
+			\draw[fill=black] (\x,\y) circle(1pt) coordinate (\z) ($(\z)+(\g:3.5mm)$) node{$\z$};
+			\draw 
+			(c)--(M)--(2,-2)--(0,0) 
+			(b)--(2,-2)--(a)
+			;
+			\draw[->,color= red] (O)--(M);
+			\draw[->] (O)--($(O)!1.2!(a)$) node[above left]{$x$};
+			\draw[->] (O)--($(O)!1.2!(b)$) node[above right]{$y$};
+			\draw[->] (O)--($(O)!1.2!(c)$) node[above left]{$z$};
+			\draw[dashed]
+			(O)--($(b)!1.4!(O)$)
+			(O)--($(a)!1.7!(O)$)
+			(O)--($(c)!1.4!(O)$)
+			;
+		\end{tikzpicture}
+		\begin{tikzpicture}[line join=round, line cap = round, >=stealth, scale=1,font=\footnotesize,transform shape]
+			\foreach \x/\y/\z/\g in
+			{
+				0/0/O/135
+			}
+			\draw[fill=black] (\x,\y) circle(1pt) coordinate (\z) ($(\z)+(\g:3.5mm)$) node{$\z$};
+			\draw[->] (O)--(-2,-2) node[above left]{$x$};
+			\draw[->] (O)--(2.5,0) node[above right]{$y$};
+			\draw[->] (O)--(0,2.5) node[above left]{$z$};
+			\draw[->,color= red] (O)--(1,0) node[above]{$1$} node[below]{$\overrightarrow{j}$};
+			\draw[->,color= red] (O)--(0,1) node[left]{$1$} node[right]{$\overrightarrow{k}$};
+			\draw[->,color= red] (O)--(-.8,-.8) node[above left]{$1$} node[below right]{$\overrightarrow{i}$};
+			
+		\end{tikzpicture}
+	\end{center}
+\end{dang}
+
+\subsubsection{Ví dụ mẫu}
+\begin{vd}[Sách Cánh Diều, Mức độ 1]%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian với hệ toạ độ $Oxyz$, cho hai điểm $M(-4;3;-1)$ và $N(2;-1;-3)$. Tìm toạ độ của các véc-tơ $\overrightarrow{OM}$, $\overrightarrow{ON}$.
+	\loigiai{
+		Ta có $\overrightarrow{OM}=(-4;3;-1)$, $\overrightarrow{ON}=(2;-1;-3)$.
+	}
+\end{vd}
+\begin{vd}[Sách Cùng Khám Phá, Mức độ 1]%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian $Oxyz$, cho véc-tơ $\overrightarrow{u}=-2 \overrightarrow{i}+3 \overrightarrow{j}+\dfrac{3}{4} \overrightarrow{k}$ và véc-tơ $\overrightarrow{v}=\left(3;-\dfrac{5}{4}; 2\right)$.
+	\begin{listEX}[1]
+		\item Tìm tọa độ của $\overrightarrow{u}$.
+		\item Biểu diễn $\overrightarrow{v}$ theo các véc-tơ đơn vị $\overrightarrow{i}, \overrightarrow{j}, \overrightarrow{k}$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[1]
+			\item Vì $\overrightarrow{u}=-2 \overrightarrow{i}+3 \overrightarrow{j}+\dfrac{3}{4} \overrightarrow{k}$ nên $\overrightarrow{u}=\left(-2; 3; \dfrac{3}{4}\right)$.
+			\item Vì $\overrightarrow{v}=\left(3;-\dfrac{5}{4}; 2\right)$ nên $\overrightarrow{v}=3 \overrightarrow{i}-\dfrac{5}{4} \overrightarrow{j}+2 \overrightarrow{k}$.
+		\end{listEX}
+	}
+\end{vd}
+\begin{vd}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho điểm $A(1;2;3)$. Toạ độ của véc-tơ $\overrightarrow{OA}$ là
+	\choice
+	{\True $(1;2;3)$}
+	{$(1;0;3)$}
+	{$(0;2;3)$}
+	{$(1;2;0)$}
+	\loigiai{
+		Tọa độ của véc-tơ $\overrightarrow{OA}$ là $(1;2;3)$.
+	}
+\end{vd}
+\begin{vd}%[Mức độ 1]%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian với hệ toạ độ $Oxyz$, cho véc-tơ $\overrightarrow{u}=(4;2;-1)$ và điểm $A$. Biết $\overrightarrow{OA}=\overrightarrow{u}$. Toạ độ của điểm $A$ là
+	\choice
+	{$(4;1;2)$}
+	{$(4;2;1)$}
+	{\True $(4;2;-1)$}
+	{$(-4;2;1)$}
+	\loigiai{
+		$\overrightarrow{OA}=\overrightarrow{u}=(4;2;-1)$ suy ra toạ độ của điểm $A$ là $(4;2;-1)$.
+	}
+\end{vd}
+\begin{vd}%[Mức độ 1]%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho điểm $A(4; 2; 1)$ và $B(2; 0; 5)$ và $\overrightarrow{u}=3\overrightarrow{i}+4\overrightarrow{k}-\overrightarrow{j}$. Mỗi kết quả dưới đây đúng hay sai?
+	\choiceTF[t]
+	{\True $\overrightarrow{OA}=4\overrightarrow{i}+2\overrightarrow{j}+\overrightarrow{k}$}
+	{$\overrightarrow{OB} = 2\overrightarrow{j} +\overrightarrow{j}+5\overrightarrow{k}$}
+	{\True $ \overrightarrow{AB}=(-2; -2; 4)$}
+	{$\overrightarrow{u}=(4;3;-1)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch $\overrightarrow{OA}=4\overrightarrow{i}+2\overrightarrow{j}+\overrightarrow{k}$.
+			\itemch 
+			$\overrightarrow{OB} = \overrightarrow{j} +5 \overrightarrow{k}$.
+			\itemch $\overrightarrow{AB}=(-2; -2; 4)$
+			\itemch $\overrightarrow{u}=(3;-1;4)$
+		\end{itemchoice}
+	}
+\end{vd}
+\begin{vd}%[Mức độ 1]%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	\immini{Trong không gian $Oxyz$, cho hình hộp chữ nhật $OABC.O'A'B'C'$ có ba đỉnh $A$, $C$, $O'$ lần lượt nằm trên ba tia $Ox$, $Oy$, $Oz$ và có ba cạnh $OA=6$, $OC=8$, $OO'=5$ (tham khảo hình vẽ minh họa). Điểm $B'$ có tọa độ là
+		\choice
+		{$(8; 6; 5)$}
+		{$(5; 6; 8)$}
+		{$(6; 5; 8)$}
+		{\True $(6; 8; 5)$}}
+	{\begin{tikzpicture}[declare function={a=2.5; b=0.45*a; h=0.65*a;}]
+			\path (0:0) coordinate (O)
+			(220:b) coordinate (A)
+			($(A)+(a,0)$) coordinate (B)
+			(a,0) coordinate (C)
+			\foreach \x in {O,A,B,C}{(\x)++(90:h) coordinate (\x1)};
+			\foreach \x/\t in {A/x,O1/z,C/y}{\draw[->](\x)--($(O)!1.4!(\x)$)node[above]{$\t$};}
+			\draw[dashed] (O1)--(O)--(A) (O)--(C);
+			\draw[->,dashed] (O)--(B1);
+			\draw (A1)--(O1)--(C1)--(B1) (C1)--(C)--(B) (A)--(B)--(B1)--(A1)--cycle;
+			\foreach \x/\goc/\t in {O/135/O,A/-90/A,B/-90/B,C/-90/C,O1/135/O',A1/90/A',B1/90/B',C1/90/C'}
+			\draw[fill=black] (\x) circle (1pt) node[shift={(\goc:7pt)},font=\scriptsize]{$\t$};
+	\end{tikzpicture}}
+	\loigiai{
+		
+		Sử dụng tính chất của hình hộp chữ nhật ta có $\overrightarrow{OB'}=\overrightarrow{OA}+\overrightarrow{OC}+\overrightarrow{OO'}=(6;8;5)$.\\
+		Vậy $B(6; 8; 5)$.
+	} 
+\end{vd}
+\begin{vd}%[Mức độ 2]%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian $Oxyz$, cho hình hộp chữ nhật $OBCD.O'B'C'D'$ có $B(2; 0; 0)$, $D(0; 1; 0)$, $O'(0; 0; 1)$. Mỗi kết quả dưới đây đúng hay sai?
+	\choiceTF[t]
+	{\True $C(2; 1; 0)$}
+	{\True $B'(2; 0; 1)$}
+	{$\overrightarrow{OC'}=2 \overrightarrow{i}+3\overrightarrow{j}+\overrightarrow{k}$}
+	{$\overrightarrow{OD'}=(1;1;1)$}
+	\loigiai{
+		\immini {
+			\begin{itemize}
+				\item Tọa độ đỉnh $O$ là $(0; 0; 0)$.
+				\item Theo giả thiết, ta có $\overrightarrow{OB}=2\overrightarrow{i}, \overrightarrow{OD}=\overrightarrow{j}, \overrightarrow{OO'}=\overrightarrow{k}$.
+			\end{itemize}
+			Suy ra:
+			$$
+			\heva{
+				& \overrightarrow{OC}=\overrightarrow{O B}+\overrightarrow{OD}=2 \overrightarrow{i}+\overrightarrow{j}; \\
+				& \overrightarrow{OB'}=\overrightarrow{OB}+\overrightarrow{OO'}=2\overrightarrow{i}+\overrightarrow{k}; \\
+				& \overrightarrow{OC'}=\overrightarrow{OB}+\overrightarrow{OD}+\overrightarrow{OO'}=2 \overrightarrow{i}+\overrightarrow{j}+\overrightarrow{k}; \\
+				& \overrightarrow{OD'}=\overrightarrow{OD}+\overrightarrow{OO'}=\overrightarrow{j}+\overrightarrow{k}=(0;1;1).
+			}
+			$$
+			Vậy $C(2; 1; 0)$; $B'(2; 0; 1)$.}
+		{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.7]%x=2cm,y=2cm
+				%========================
+				\def\BC{4} % cạnh BC
+				\def\BA{2} % cạnh BA
+				\def\h{4} % đường cao
+				\def\gocB{35} % góc B của đáy
+				\coordinate[label=below :$B $] (B) at (0,0);
+				\coordinate[label=above left:$O $] (O) at (\gocB:\BA);
+				\coordinate[label=below:$C$] (C) at (\BC,0);
+				\coordinate[label=below:$D$] (D) at ($(C)-(B)+(O)$);
+				\coordinate[label=above left:$O'$] (O') at ($(O)+(90:\h)$);
+				\coordinate[label=above:$B'$] (B') at ($(B)-(O)+(O')$);
+				\coordinate[label=above:$C'$] (C') at ($(C)-(O)+(O')$);
+				\coordinate[label=above:$D'$] (D') at ($(D)-(O)+(O')$);
+				\coordinate [label=left:$x$](x) at ($(O)!1.4!(B)$);
+				\coordinate [label=above:$y$](y) at ($(O)!1.2!(D)$);
+				\coordinate [label=left:$z$](z) at ($(O)!1.2!(O')$);
+				\draw [->] (B)--(x);\draw [->] (D)--(y);\draw [->] (O')--(z);
+				\draw (B')--(B)--(C)--(D)--(D')--(O')--(B')--(C')--(D') (C)--(C');
+				\draw[dashed] (O')--(O)--(D) (O)--(B);
+				\foreach \diem in {O,B,C,D,O',B',C',D'} \fill (\diem)circle(1.5pt);
+				%========================
+		\end{tikzpicture}}
+	}
+\end{vd}
+%========================
+\begin{vd}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho véc-tơ $ \overrightarrow{u}=(1;-2;3)$ và điểm $M(2;3;-1)$. Toạ độ điểm $C(a;b;c)$ thoả mãn $\overrightarrow{MC}= \overrightarrow{u}$. Giá trị $a+b+c$ bằng
+	\shortans{$6$}
+	\loigiai{
+		Ta có $\overrightarrow{MC}= \overrightarrow{u}$ nên $\heva{&x_C-x_M=1\\&y_C-y_M=-2\\&z_C-z_M=3}\Leftrightarrow \heva{&a=1+2\\&b=-2+3\\&c=3-1}\Leftrightarrow \heva{&a=3\\&b=1\\&c=2.}$ \\
+		Vậy $a+b+c=3+1+2=6$.
+	}
+\end{vd}
+\begin{vd}%[Chân Trời Sáng Tạo]%[Mức độ 3]%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2V2-6]
+	\immini{Ở một sân bay, vị trí của máy bay được xác định bởi điểm $M$ trong không gian $Oxyz$ như hình bên. Gọi $H$ là hình chiếu vuông góc của $M$ xuống mặt phẳng $(Oxy)$. Cho biết $OM = 50$, $\left(\overrightarrow{i},\overrightarrow{OH}\right) = 64^\circ$, $\left(\overrightarrow{OH},\overrightarrow{OM}\right) = 48^\circ$. Gọi toạ độ của điểm là $M(a;b;c)$, tính $a+b+c$. (làm tròn kết quả đến hàng phần mười)
+	}{
+		\begin{tikzpicture}[scale=0.9, font=\footnotesize, line join=round, line cap=round, >=Stealth]
+			\path 
+			(0,0) coordinate (O)++(0:4) coordinate (B)
+			(O)++(90:2) coordinate (C)
+			(O)++(-140:2) coordinate (A)		
+			($(A)+(B)-(O)$) coordinate (H)
+			($(H)+(C)-(O)$) coordinate (M)
+			($(O)!1.3!(A)$) coordinate (x) node[below]{$x$}
+			($(O)!1.2!(B)$) coordinate (y) node[below]{$y$}
+			($(O)!1.3!(C)$) coordinate (z) node[right]{$z$}
+			($(O)!0.3!(A)$) coordinate (i) node[below,scale =0.7]{$\overrightarrow{i}$}
+			($(O)!0.3!(B)$) coordinate (j) node[below,scale =0.7]{$\overrightarrow{j}$}
+			($(O)!0.3!(C)$) coordinate (k) node[right,scale =0.7]{$\overrightarrow{k}$}
+			;
+			\draw (O)--(A) (O)--(B) (O)--(C) (O)--(M);
+			\draw[dashed] (C)--(M)--(H)--(O) (A)--(H)--(B)
+			;
+			\pic[draw,thin,angle radius=2mm] {right angle = M--C--O}
+			pic[draw,thin,angle radius=2mm] {right angle = H--B--O}
+			pic[draw,thin,angle radius=2mm] {right angle = H--A--O}
+			;
+			\draw[->] (A)--(x); 
+			\draw[->] (B)--(y);
+			\draw[->] (C)--(z);
+			\draw[->,red] (O)--(i); 
+			\draw[->,red] (O)--(j);
+			\draw[->,red] (O)--(k);
+			\foreach \x/\g in {A/130,H/-90,B/80,C/170,O/-90,M/45}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node[scale = 0.8]{$\x$};
+		\end{tikzpicture}
+	}
+	\shortans{$81{,}9$}
+	\loigiai{
+		Tam giác $OMH$ vuông tại $H$, $OM = 50$; $\widehat{MOH} = 48^\circ$ nên ta có 
+		$$OH = OM\cdot \cos 48; OC = MH = OM \cdot \sin 48.$$
+		Tam giác $OAH$ vuông tại $A$, $\widehat{AOH} = 64^\circ$ nên ta có 
+		$$OA = OH\cdot \cos 64; OB = AH = OH\cdot \sin 64.$$
+		Ta có
+		\begin{eqnarray*}
+			\overrightarrow{OM} & = & \overrightarrow{OC} + \overrightarrow{OH} \\
+			& = & \overrightarrow{OC} + \overrightarrow{OA}+\overrightarrow{OB} \\
+			& = & \left| OA\right|\overrightarrow{i}+\left| OB\right|\overrightarrow{j}+\left| OC\right|\overrightarrow{k}.
+		\end{eqnarray*}
+		Suy ra $a+b+c=\left| OC\right|+\left| OA\right|+\left| OB\right|\approx81{,}9$.
+	}
+\end{vd}
+
+
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\textit{Thí sinh trình bày lời giải chi tiết.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{bt}{0}
+%===>Bài tập 1
+\begin{bt}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian $Oxyz$, biết $\overrightarrow{a}=5\overrightarrow{i}+7\overrightarrow{j}-3\overrightarrow{k}$, $\overrightarrow{b}=2\overrightarrow{i}+4\overrightarrow{k}$. Tìm toạ độ các véc-tơ $\overrightarrow{a}$, $\overrightarrow{b}$.
+	\loigiai{
+		Toạ độ véc-tơ $\overrightarrow{a}=(5; 7; -3)$.\\
+		Toạ độ véc-tơ $\overrightarrow{b}=(2; 0; 4)$.
+	}
+\end{bt}
+%===>Bài tập 2
+\begin{bt}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho điểm $A(1; 2;-3)$ và véc-tơ $\vec{u}=(3;-4; 2)$.\\
+	Hãy biểu diễn theo các véc-tơ $\overrightarrow{i}$, $\overrightarrow{j}$ và $\overrightarrow{k}$ mỗi vectơ sau
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $\overrightarrow{OA}$;
+			\item $\overrightarrow{u}$.
+		\end{enumerate}
+	\end{multicols}	
+	\loigiai{
+		\begin{enumerate}
+			\item Vì điểm $A$ có tọa độ là $(1; 2;-3)$ nên $\overrightarrow{OA}=(1; 2;-3)$.\\
+			Do đó, $\overrightarrow{OA}=1\overrightarrow{i}+2\overrightarrow{j}+(-3) \overrightarrow{k}=\overrightarrow{i}+2\overrightarrow{j}-3\overrightarrow{k}$.
+			\item Vì $\overrightarrow{u}=(3;-4; 2)$ nên $\overrightarrow{u}=3\overrightarrow{i}+(-4) \overrightarrow{j}+2\overrightarrow{k}=3\overrightarrow{i}-4\overrightarrow{j}+2\overrightarrow{k}$.
+		\end{enumerate}
+	}
+\end{bt}
+%===>Bài tập 3
+\begin{bt}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian $Oxyz$, cho hình hộp chữ nhật $OABC.O'A'B'C'$. Các đỉnh $A$, $C$, $O'$ tương ứng thuộc các tia $Ox$, $Oy$, $Oz$ và $OA=3$, $OC=4$, $OO'=2$. Tìm tọa độ của véc-tơ $\overrightarrow{O'B}$.
+	\loigiai{
+		\immini {Các đỉnh $A$; $C$; $O'$ lần lượt thuộc các tia $Ox$; $Oy$; $Oz$ nên $O(0;0;0)$; $A(3;0;0)$; $ C(0;4;0)$; $ O'(0;0;2)$.\\
+			Ta có $\overrightarrow{OB}=\overrightarrow{OA}+\overrightarrow{OC}=3\overrightarrow{i}+4\overrightarrow{j}\Rightarrow B(3;4;0)$.\\
+			Vậy $\overrightarrow{O'B}=(3;4;-2)$. }
+		{\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=.6]%x=2cm,y=2cm
+				%========================
+				\def\BC{4} % cạnh BC
+				\def\BA{2} % cạnh BA
+				\def\h{4} % đường cao
+				\def\gocB{35} % góc B của đáy
+				\coordinate[label=below :$A $] (A) at (0,0);
+				\coordinate[label=above left:$O $] (O) at (\gocB:\BA);
+				\coordinate[label=below:$B$] (B) at (\BC,0);
+				\coordinate[label=below:$C$] (C) at ($(B)-(A)+(O)$);
+				\coordinate[label=left:$O'$] (O') at ($(O)+(90:\h)$);
+				\coordinate[label=above:$A'$] (A') at ($(A)-(O)+(O')$);
+				\coordinate[label=above:$B'$] (B') at ($(B)-(O)+(O')$);
+				\coordinate[label=above:$C'$] (C') at ($(C)-(O)+(O')$);
+				\coordinate [label=left:$x$](x) at ($(O)!1.2!(A)$);
+				\coordinate [label=above:$y$](y) at ($(O)!1.2!(C)$);
+				\coordinate [label=left:$z$](z) at ($(O)!1.2!(O')$);
+				\draw (A')--(A)--(B)--(C)--(C')--(O')--(A')--(B')--(C') (B)--(B');
+				\draw[dashed] (O')--(O)--(C) (O)--(A);
+				\draw[->] (A)--(x); \draw[->] (C)--(y); \draw[->] (O')--(z);
+				\foreach \diem in {O,A,B,C,O',A',B',C'} \fill (\diem)circle(1.5pt);
+				%========================
+		\end{tikzpicture}}
+	}
+\end{bt}
+%===>Bài tập 4
+\begin{bt}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Cho tứ diện $SABC$ được đặt vào một hệ toạ độ như hình vẽ bên dưới. Biết rằng $ABC$ là tam giác vuông tại $B$, $BA=2$, $BC=4$, $SA$ vuông góc với mặt phẳng $(ABC)$ và có độ dài bằng $2$. Tìm toạ độ của véc-tơ $\overrightarrow{CS}$.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=Stealth]
+			\path 
+			(0:0) coordinate (B)
+			(20:4) coordinate (x)
+			(90:3.5) coordinate (z)
+			(130:2.5) coordinate (y)
+			($(B)!.9!(x)$) coordinate (C)
+			($(B)!5/6!(y)$) coordinate (A)
+			($(B)!3/5!(z)$) coordinate (H)
+			($(A)+(H)-(B)$) coordinate (S)
+			;
+			\draw[->] (B)--(x)node[above]{$x$};
+			\draw[->] (B)--(y)node[above]{$y$};
+			\draw[->] (B)--(z)node[above]{$z$};
+			\draw[dashed] 	(A)--(C)
+			;
+			\draw (A)--(S)--(H) (B)--(S)--(C)
+			pic[draw,angle radius=2mm]{right angle=B--A--S}
+			pic[draw,angle radius=2mm]{right angle=C--A--S}
+			pic[draw,angle radius=2mm]{right angle=C--B--A}
+			pic[draw,angle radius=2mm]{right angle=C--B--H}
+			pic[draw,angle radius=2mm]{right angle=H--B--A}
+			pic[draw,angle radius=2mm]{right angle=S--H--B}
+			;
+			\foreach \x/\g in {B/-90,C/-90,A/210,H/0,S/90}
+			\draw[fill=black] 	(\x) circle (1pt) +
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		$B$ là gốc tọa độ $\Rightarrow B(0;0;0)$, $BC=4\Rightarrow C(4;0;0)$\\
+		Ta có $\overrightarrow{BS}=\overrightarrow{BA}+\overrightarrow{BH}=2\overrightarrow{j}+2\overrightarrow{k}\Rightarrow S(0;2;2)$.\\
+		Vậy $\overrightarrow{CS}=(-4;2;2)$.
+	}
+\end{bt}
+%===>Bài tập 5
+\begin{bt}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2V2-3]
+	Sân cầu lông với kích thước theo tiêu chuẩn quốc tế có chiều dài $13{,}4$ mét, chiều rộng $6{,}10$ mét, chiều cao lưới $1{,}55$ mét. Ta chọn hệ trục $Oxyz$ cho sân đó như hình bên dưới (đơn vị trên mỗi trục là mét). Giả sử $NT$ là một trụ cầu lông để căng lưới. Hãy xác định tọa độ của vectơ $\overrightarrow{NT}$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round, line cap=round,>=stealth,font=\footnotesize,scale=1]
+			
+			\path (0,0)coordinate (A) -- 
+			(2,1)coordinate (B)--(5,-1)coordinate (C)
+			($(A)+(C)-(B)$) coordinate (D)
+			;
+			\draw[fill=blue!40] ($(A)!-0.1!(C)$)--($(B)!-0.1!(D)$)--($(A)!1.1!(C)$)--($(B)!1.1!(D)$)--cycle;
+			\fill[green!60] 
+			(A)--(D)node[midway,sloped,below,red, shift=(-90:2mm)]{$13{,}4$ m}--(C)node[midway,sloped,below,red, shift=(-90:2mm)]{$6{,}10$ m}--(B)--cycle
+			;
+			\draw[white] (A)--(B)--(C)--(D)--cycle
+			($(A)!0.1!(B)$) -- ($(D)!0.1!(C)$) 
+			($(A)!0.9!(B)$) -- ($(D)!0.9!(C)$) 
+			($(A)!0.05!(D)$) -- ($(B)!0.05!(C)$) 
+			($(A)!0.95!(D)$) -- ($(B)!0.95!(C)$) 
+			($(A)!0.35!(D)$)coordinate (E) -- ($(B)!0.35!(C)$) coordinate (F)
+			($(A)!0.65!(D)$)coordinate (G) -- ($(B)!0.65!(C)$) coordinate (H)
+			($(A)!0.5!(B)$) -- ($(E)!0.5!(F)$) 
+			($(D)!0.5!(C)$) -- ($(G)!0.5!(H)$)
+			;
+			\draw ($(E)!0.5!(G)$)coordinate(O1)--($(E)!0.5!(G)+(0,1)$)coordinate (A1) --($(F)!0.5!(H)+(0,1)$) coordinate (A2)
+			--($(F)!0.5!(H)$)coordinate(O2) node[midway,right]{$1{,}55$ m}
+			($(O1)!0.3!(A1)$)--($(O2)!0.3!(A2)$)
+			;
+			\fill[pattern=grid] (A1)--($(O1)!0.3!(A1)$)--($(O2)!0.3!(A2)$)--(A2)--cycle;
+			\draw[opacity=0.5,line width=2pt] ($(O1)!-0.03!(O2)$)--($(O1)!0.95!(O2)$);
+			\foreach \p/\r in {A/170,B/70,C/0,D/-135}
+			\fill (\p) circle (1.2pt) node[shift={(\r:2mm)}]{$\p$};
+			\foreach \x/\t/\r in {A2/T/45,O2/N/-45}
+			\fill (\x) circle (1.2pt) node[shift={(\r:2mm)}]{$\t$};
+			%%%%%%%%%%%%%%%
+			\draw[->,line width=1pt,red] (A)--($(A)!0.5!(B)$)node[above]{$x$};
+			\draw[->,line width=1pt,red]
+			(A)--($(A)!0.3!(D)$)node[above]{$y$};
+			\draw[->,line width=1pt,red]
+			(A)--($(A)+(0,1)$)node[above]{$z$};
+		\end{tikzpicture}
+		%		\includegraphics[width=0.7\linewidth]{hinhve/12-SGK-CD-2-2-33}
+	\end{center}
+	
+	\loigiai{
+		Gọi toạ độ điểm $N$ là $\left(x_N;y_N;z_N\right)$.\\
+		Vì chiều rộng của sân là $6{,}1$ m nên $x_N=6,1$.\\
+		Do một nửa chiều dài của sân là $6{,}7$ m nên $y_N=6{,}7$.\\
+		Điểm $A$ thuộc mặt phẳng $(Oxy)$ nên $z_N=0$. \\
+		Vì vậy, điểm $N$ có tọa độ là $(6{,}1;6{,}7;0)$.\\
+		Độ dài đoạn thẳng $NT$ là $1,55$ m nên điểm $T$ có toạ độ là $(6{,}1;6{,}7;1{,}55)$.\\
+		Vậy ta có $\overrightarrow{NT}=(6{,}1-6{,}1;6{,}7-6{,}7;1{,}55-0)$, tức là $\overrightarrow{NT}=(0;0;1{,}55)$.
+	}
+\end{bt}
+
+
+
+
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{ex}{0}
+\Opensolutionfile{ans}[ans/ans-1441-TN]
+%%%=============EX_1=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho điểm $A(-2;\sqrt{3};6)$. Toạ độ của véc-tơ $\overrightarrow{OA}$ là
+	\choice
+	{\True $(-2;\sqrt{3};6)$}
+	{$(-2;0;6)$}
+	{$(0;\sqrt{3};6)$}
+	{$(-2;\sqrt{3};0)$}
+	\loigiai{
+		Ta có $\overrightarrow{OA}=(-2;\sqrt{3};6)$.
+	}
+\end{ex}
+
+%%%=============EX_2=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian $Oxyz$, cho hai điểm $A(1; 1;-1)$ và $B(2; 3; 2)$. Véc-tơ $\overrightarrow{AB}$ có tọa độ là
+	\choice
+	{$(3; 5; 1)$}
+	{$(-1;-2; 3)$}
+	{$(3; 4; 1)$}
+	{\True $(1; 2; 3)$}
+	\loigiai{
+		Ta có $\overrightarrow{AB}=(2-1; 3-1; 2+1) \Rightarrow \overrightarrow{AB}=(1; 2; 3)$.
+	}
+\end{ex}
+
+%%%=============EX_3=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	$\quad$ Trong không gian $Oxyz$, cho hai điểm $A(1; 1;-2)$ và $B(2; 2; 1)$. Tọa độ $\overrightarrow{u}=\overrightarrow{AB}$ là
+	\choice
+	{$(3; 3;-1)$}
+	{$(-1;-1;-3)$}
+	{$(3; 1; 1)$}
+	{\True $(1; 1; 3)$}
+	\loigiai{
+		Ta có $\overrightarrow{AB}=(2-1; 2-1; 1-(-2)) \Rightarrow \overrightarrow{u}=(1; 1; 3)$.
+	}
+\end{ex}
+
+%%%=============EX_4=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian $Oxyz$, cho $A(-1; 0; 1)$ và $\overrightarrow{AB}=(2;-1; 1)$. Tọa độ điểm $B$ là
+	\choice
+	{\True $(1;-1; 2)$}
+	{$(2;-1; 1)$}
+	{$(-2; 1;-1)$}
+	{$(1;1; 2)$}
+	\loigiai{
+		$\overrightarrow{AB}=(2;-1; 1)\Leftrightarrow \heva{&x_B-x_A=2\\&y_B-y_A=-1\\&z_B-Z_A=1} \Leftrightarrow \heva{&x_B=1\\&y_B=-1\\&Z_B=2.}$
+	}
+\end{ex}
+
+%%%=============EX_5=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian với hệ toạ độ $Oxyz$, cho véc-tơ $ \overrightarrow{u}=(-1;4;2)$ và điểm $A$. Biết $\overrightarrow{OA}= \overrightarrow{u}$. Toạ độ của điểm $A$ là
+	\choice
+	{$(1;4;2)$}
+	{\True $(-1;4;2)$}
+	{$(1;-4;-2)$}
+	{$(-1;-4;-2)$}
+	\loigiai{
+		Toạ độ của điểm $A$ là $(-1;4;2)$.
+	}
+\end{ex}
+
+%%%=============EX_6=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho véc-tơ $ \overrightarrow{u}=(4;2;3)$ và điểm $A(1;1;1)$. Toạ độ điểm $C$ thoả mãn $\overrightarrow{AC}= \overrightarrow{u}$ là
+	\choice
+	{$(4 ; 2 ; 3)$}
+	{$(1 ; 1 ; 1)$}
+	{\True $(5 ; 3 ; 4)$}
+	{$(3 ; 1 ; 2)$}
+	\loigiai{
+		Ta có $\overrightarrow{AC}= \overrightarrow{u}$ nên $\heva{&x_C-x_A=4\\&y_C-y_A=2\\&z_C-z_A=3}\Leftrightarrow \heva{&x_C=1+4\\&y_C=1+2\\&z_C=1+3}\Leftrightarrow \heva{&x_C=5\\&y_C=3\\&z_C=4.}$ \\
+		Vậy toạ độ điểm $C$ là $(5 ; 3 ; 4)$.
+	}
+\end{ex}
+
+%%%=============EX_7=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho véc-tơ $ \overrightarrow{u}=-2  \overrightarrow{i}- \overrightarrow{j}+3  \overrightarrow{k}$. Toạ độ của véc-tơ $ \overrightarrow{u}$ là
+	\choice
+	{\True $(-2 ;-1 ; 3)$}
+	{$(2 ; 1 ; 3)$}
+	{$(-2 ; 0 ; 3)$}
+	{$(-2 ;-1 ;-3)$}
+	\loigiai{
+		Toạ độ của véc-tơ $ \overrightarrow{u}$ là $\overrightarrow{u}=(-2 ;-1 ; 3)$.
+	}
+\end{ex}
+
+%%%=============EX_8=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian với hệ trục tọa độ $Oxyz$, cho véc-tơ $\overrightarrow{AO}=3( \overrightarrow{i}+4 \overrightarrow{j})-2 \overrightarrow{k}+5 \overrightarrow{j}$. Tọa độ của điểm $A$ là
+	\choice
+	{$(3; 17;-2)$}
+	{\True $(-3;-17; 2)$}
+	{$(3;-2; 5)$}
+	{$(3; 5;-2)$}
+	\loigiai{
+		Ta có: $\overrightarrow{AO}=3( \overrightarrow{i}+4 \overrightarrow{j})-2 \overrightarrow{k}+5 \overrightarrow{j}=3 \overrightarrow{i}+12 \overrightarrow{j}-2 \overrightarrow{k}+5 \overrightarrow{j}=3 \overrightarrow{i}+17 \overrightarrow{j}-2 \overrightarrow{k}$.\\
+		Suy ra $\overrightarrow{OA}=-3 \overrightarrow{i}-17 \overrightarrow{j}+2 \overrightarrow{k}$ nên $A(-3;-17; 2)$.
+	}
+\end{ex}
+
+%%%=============EX_9=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian cho $Oxyz$ véc-tơ $\overrightarrow{OM}= \overrightarrow{i}-3 \overrightarrow{j}+4 \overrightarrow{k}$. Gọi $M'$ là hình chiếu vuông góc của $M$ trên mặt phẳng $(Oxy)$. Khi đó tọa độ của điểm $M'$ trong hệ tọa độ $Oxyz$ là
+	\choice
+	{$(1;-3; 4)$}
+	{$(1; 4;-3)$}
+	{$(0; 0; 4)$}
+	{\True $(1;-3; 0)$}
+	\loigiai{
+		Ta có $\overrightarrow{OM}= \overrightarrow{i}-3 \overrightarrow{j}+4 \overrightarrow{k} \Rightarrow M(1;-3; 4)$.\\
+		$M'$ là hình chiếu vuông góc của $M$ trên mặt phẳng $(Oxy) \Rightarrow M'(1;-3; 0)$
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian $Oxyz$, cho hình bình hành $ABCD$ có $A\left(1;0;3\right), B\left(2;3;-4\right), C\left(-3;1;2\right)$. Toạ độ của điểm $D$ là 	
+	\choice
+	{\True$\left(-4;-2;9\right)$}
+	{$\left(2;-4;5\right)$}
+	{$\left(-2;4;-5\right)$}
+	{$\left(4;2;-9\right)$}
+	\loigiai{ 
+		Gọi $D\left(x;y;z\right)$.\\
+		Ta có $\overrightarrow{AB}=\left(1;3;-7\right), \overrightarrow{DC}=\left(-3-x;1-y;2-z\right)$.\\
+		$ABCD$ là hình bình hành $\Leftrightarrow \overrightarrow{AB}=\overrightarrow{DC}\Leftrightarrow \heva{&-3-x=1\\&1-y=3\\&2-z=-7}\Leftrightarrow \heva{&x=-4\\&y=-2\\&z=9.}$\\
+		Vậy $D\left(-4;-2;9\right)	$.
+		
+	}
+\end{ex}
+
+
+\Closesolutionfile{ans}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+	\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{ex}{0}
+\Opensolutionfile{ansbook}[Ansbook/ans-1441-DS]
+%%%=============EX_1=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho $A(1 ; 2 ;-1)$, $B(2 ; 1 ;-3)$, $C(-3 ; 5 ; 1)$. Mỗi kết quả dưới đây đúng hay sai?
+	\choiceTF[t]
+	{\True $\overrightarrow{AB}=(1;-1-2)$}
+	{$\overrightarrow{OB}=2\overrightarrow{i}+\overrightarrow{j}+3\overrightarrow{k}$}
+	{\True $\overrightarrow{OC}=-3\overrightarrow{i}+5\overrightarrow{j}+\overrightarrow{k}$}
+	{\True Điểm $D$ sao cho $ABCD$ là hình bình hành có toạ độ là $D(-4 ; 6 ; 3)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch $\overrightarrow{AB}=(1;-1-2)$.
+			\itemch $\overrightarrow{OB}=4\overrightarrow{i}+2\overrightarrow{j}-3\overrightarrow{k}$.
+			\itemch $\overrightarrow{OC}=-3\overrightarrow{i}+5\overrightarrow{j}+\overrightarrow{k}$.
+			\itemch Nếu $ABCD$ là hình bình hành thì 
+			\begin{eqnarray*}
+				& \overrightarrow{AB}=\overrightarrow{DC} & 
+				\Leftrightarrow \heva{& x_B - x_A = x_C - x_D \\ & y_B - y_A = y_C - y_D \\ & z_B - z_A = z_C - z_D}\\
+				& & \Leftrightarrow \heva{& x_D = x_A+x_C-x_B = - 4\\ & y_D = y_A+y_C-y_B = 6 \\ & z_D = z_A +z_C-z_B =  3}\\
+				& & \Rightarrow D(-4;6;3).
+			\end{eqnarray*}.
+		\end{itemchoice}
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho véc-tơ $ \overrightarrow{OA}=-2  \overrightarrow{i}+3  \overrightarrow{k}$ và $B(0;-1;6)$. Mỗi kết quả dưới đây đúng hay sai?
+	\choiceTF[t]
+	{\True $A(-2;0;3)$}
+	{Điểm $A$ thuộc trục hoành}
+	{\True $ \overrightarrow{OB}=-\overrightarrow{j}+6  \overrightarrow{k}$}
+	{$ \overrightarrow{AB}=(-2;3;0)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch $A(-2;0;3)$.
+			\itemch Điểm $A$ thuộc trục hoành sẽ có dạng $A(x_A;0;0)$.
+			\itemch $B(0;-1;6)\Rightarrow \overrightarrow{OB}=-\overrightarrow{j}+6  \overrightarrow{k}$.
+			\itemch $ \overrightarrow{AB}=(2;-1;3)$.
+		\end{itemchoice}
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}%[Mức độ 2]%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho hình hộp $ABCD.A'B'C'D'$ có $A(4;6;-5)$, $B(5;7;-4)$, $C(5;6;-4)$, $D'(2;0;2)$. Mỗi kết quả dưới đây đúng hay sai?
+	\choiceTF[t]
+	{\True $D(4;5;-5)$}
+	{$A'=(2;1;2)$}
+	{\True $\overrightarrow{DD'}=(-2;-5;7)$}
+	{$C'(3;1;3)$}
+	\loigiai{
+		\immini{Ta có  $\overrightarrow{AD}=\overrightarrow{BC}\Leftrightarrow \heva{x_D&=x_A-x_B+x_C\\y_D&=y_A-y_B+y_C\\z_D&=z_A-z_B+z_C}\Leftrightarrow \heva{x_D&=4\\y_D&=5\\z_D&=-5.}$ \\
+			Suy ra $D(4;5;-5)$.\\
+			Do đó $\overrightarrow{DD'}=(2-4;0-5;2-(-5)) =(-2;-5;7)$.\\
+			Theo tính chất của hình hộp ta có $\linebreak \overrightarrow{AA'}=\overrightarrow{BB'}=\overrightarrow{CC'}=\overrightarrow{DD'}=(-2;-5;7)$. \\
+			Suy ra tọa độ đỉnh còn lại của hình hộp là $A'=(2;1;2)$, $B'(3;2;3)$, $C'(3;1;3)$.}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\def\bc{2.5} % cạnh BC
+				\def\ba{1.8} % cạnh BA
+				\def\gocB{35} % góc B của đáy
+				\coordinate[label=below:$B(5;7;-4)$] (B) at (0,0);
+				\coordinate[label=above left:$A(4;6;-5)$] (A) at (\gocB:\ba);
+				\coordinate[label=below right:$C(5;6;-4)$] (C) at (\bc,0);
+				\coordinate[label=right:$D$] (D) at ($(C)-(B)+(A)$);
+				\coordinate[label=above left:$A'$] (A') at ($(A)+(90:\bc)$);
+				\coordinate[label=left:$B'$] (B') at ($(B)-(A)+(A')$);
+				\coordinate[label=below right:$C'$] (C') at ($(C)-(A)+(A')$);
+				\coordinate[label=right:$D'(2;0;2)$] (D') at ($(D)-(A)+(A')$);
+				\draw (B')--(B)--(C)--(D)--(D')--(A')--(B')--(C')--(D') (C)--(C');
+				\draw[dashed] (A')--(A)--(D) (A)--(B);
+				\foreach \diem in {A,B,C,D,A',B',C',D'}	\fill (\diem)circle(1pt);
+			\end{tikzpicture}
+		}
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian $Oxyz$, cho hình lăng trụ tam giác $ABC.A'B'C'$ có $A(1;0;2)$, $B(3;2;5)$, $C(7 ;-3;9)$ và $A'(5;0;1)$. Mỗi kết quả dưới đây đúng hay sai?
+	\choiceTF[t]
+	{\True $\overrightarrow{AA'}=(4; 0 ;-1)$}
+	{$\overrightarrow{AB}=(2;2;2)$}
+	{\True $\overrightarrow{A'C'}=(6;-3;7)$}
+	{\True $B'(7; 2; 4)$}
+	\loigiai{
+		\immini{
+			\begin{itemchoice}
+				\itemch Ta có $\overrightarrow{AA'}=\left(x_{A'}-x_{A}; y_{A'}-y_A ; z_{A'}-z_A\right)=(4; 0;-1)$.
+				\itemch Ta có $\overrightarrow{AB}=\left(x_B-x_A; y_B-y_A ; z_B-z_A\right)=(2;2;3)$.
+				\itemch Ta có $\overrightarrow{A'C'}=\overrightarrow{AC}=\left(x_C-x_A; y_C-y_A ; z_C-z_A\right)=(6;-3;7)$.
+				\itemch Gọi tọa độ của điểm $B'$ là $(x; y, z) \Rightarrow \overrightarrow{BB'}=(x-3; y-2;z-5)$.\\
+				Vì  $ABC.A'B'C'$ là hình lăng trụ nên $ABB'A'$ là hình bình hành, suy ra $\overrightarrow{AA'}=\overrightarrow{BB'} \Leftrightarrow \heva{&x-3=4 \\ &y-2=0 \\ &z-5=-1} \Leftrightarrow \heva{&x=7 \\ &y=2 \\ &z=4.}$\\ 
+				Vậy $B'(7 ; 2 ; 4)$.
+		\end{itemchoice}}{\begin{tikzpicture}[scale=0.5, font=\footnotesize, line join=round, line cap=round, >=stealth]
+				\def\ac{4} % cạnh AC
+				\def\ab{2} % cạnh AB
+				\def\ben{4} % cạnh bên
+				\def\gocnghieng{75} % góc nghiêng cạnh bên
+				\def\gocA{50} % góc A của đáy
+				\coordinate[label=left:$A$] (A) at (0,0);
+				\coordinate[label=right:$C$] (C) at (\ac,0);
+				\coordinate[label=below left:$B$] (B) at (-\gocA:\ab);
+				\coordinate[label=left:$A'$] (A') at ($(A)+(\gocnghieng:\ben)$);
+				\coordinate[label=below left:$B'$] (B') at ($(B)-(A)+(A')$);
+				\coordinate[label=right:$C'$] (C') at ($(C)-(A)+(A')$);
+				\draw (A')--(A)--(B)--(C)--(C')--(A')--(B')--(C') (B)--(B');
+				\draw[dashed] (A)--(C);
+				\foreach \diem in {A,B,C,A',B',C'} \fill (\diem)circle(1.5pt);
+			\end{tikzpicture}
+	}}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác đều cạnh bằng $2$, $SA$ vuông góc với đáy và $SA =1$. Thiết lập hệ toạ độ như hình vẽ bên dưới. Mỗi kết quả dưới đây đúng hay sai?
+	\choiceTF[t]
+	{$C(2;0;0)$}
+	{\True $\overrightarrow{OB} =(-1; 0; 0)$}
+	{$\overrightarrow{HS}=(1;\sqrt{3};0)$}
+	{\True $S(0;\sqrt{3};1)$}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=Stealth]
+			\path 
+			(0:0) coordinate (A)
+			++(0:4) coordinate (C)
+			++(-160:3)coordinate(B)
+			(A)++(90:2) coordinate (S)
+			($(B)!1/2!(C)$) coordinate (O)
+			($(S)+(O)-(A)$) coordinate (H)
+			($(O)!1.4!(A)$) coordinate (y) node[above]{$y$}
+			($(O)!1.4!(C)$) coordinate (x) node[above]{$x$}
+			($(O)!1.4!(H)$) coordinate (z) node[right]{$z$}
+			(intersection of S--C and O--H) coordinate (t)
+			;
+			\draw (S)--(A)--(B)--(C) (S)--(B) (O)--(z) (S)--(H) (C)--(t)
+			;
+			\draw[dashed] (C)--(A)--(O) (S)--(t)
+			;
+			\draw[->] (C)--(x); 
+			\draw[->] (A)--(y);
+			\draw[->] (H)--(z);
+			\pic[draw,thin,angle radius=2mm] {right angle = S--A--O}
+			pic[draw,thin,angle radius=2mm] {right angle = A--O--H}
+			pic[draw,thin,angle radius=2mm] {right angle = O--H--S}
+			pic[draw,thin,angle radius=2mm] {right angle = H--O--C}
+			;
+			\foreach \x/\g in {A/-100,C/-30,B/-90,O/-70,H/0,S/90}
+			\fill (\x) circle (1.2pt)
+			+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\immini{
+			\begin{itemchoice}
+				\itemch Vì $BC = 2$, $O$ là trung điểm $BC$ nên $OC =1$. Suy ra $C(1;0;0)$.
+				\itemch Điểm $B$ nằm trên tia đối của tia $Ox$, $\linebreak OB = 1 \Rightarrow B(-1; 0; 0) \Rightarrow \overrightarrow{OB} =(-1; 0; 0)$.
+				\itemch $ABC$ là tam giác đều cạnh bằng $2$ suy ra $\linebreak OA = \sqrt{3} \Rightarrow A(0;\sqrt{3};0) \Rightarrow \overrightarrow{OA}=(0;\sqrt{3};0)$.\\
+				Ta có $\overrightarrow{HS}=\overrightarrow{OA}=(0;\sqrt{3};0)$.
+				\itemch Ta có $OH=SA=1$, $OA=\sqrt{3} \Rightarrow S(0;\sqrt{3};1)$.
+			\end{itemchoice}
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=Stealth]
+				\path 
+				(0:0) coordinate (A)
+				++(0:4) coordinate (C) node[below]{$\overrightarrow{i}$}
+				++(-160:3)coordinate(B)
+				(A)++(90:2) coordinate (S)
+				($(B)!1/2!(C)$) coordinate (O)
+				($(S)+(O)-(A)$) coordinate (H) node[right]{$\overrightarrow{k}$}
+				($(O)!1.4!(A)$) coordinate (y) node[above]{$y$}
+				($(O)!1.4!(C)$) coordinate (x) node[above]{$x$}
+				($(O)!1.4!(H)$) coordinate (z) node[right]{$z$}
+				($(O)!0.5!(A)$) coordinate (j) node[below]{$\overrightarrow{j}$}
+				(intersection of S--C and O--H) coordinate (t)
+				;
+				\draw (S)--(A)--(B)--(C) (S)--(B) (O)--(z) (S)--(H) (C)--(t)
+				;
+				\draw[dashed] (C)--(A)--(O) (S)--(t)
+				;
+				\draw[->] (C)--(x); 
+				\draw[->] (A)--(y);
+				\draw[->] (H)--(z);
+				\draw[->,red] (O)--(C); 
+				\draw[->,red] (O)--(j);
+				\draw[->,red] (O)--(H);
+				\pic[draw,thin,angle radius=2mm] {right angle = S--A--O}
+				pic[draw,thin,angle radius=2mm] {right angle = A--O--H}
+				pic[draw,thin,angle radius=2mm] {right angle = O--H--S}
+				pic[draw,thin,angle radius=2mm] {right angle = H--O--C}
+				;
+				\foreach \x/\g in {A/-100,C/90,B/-90,O/-70,H/140,S/90}
+				\fill (\x) circle (1pt)
+				+(\g:3mm) node{$\x$};
+			\end{tikzpicture}
+		}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+	\textit{Thí sinh trả lời ngắn.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-1441-SA]
+\setcounter{ex}{0}
+%%%=============EX_1=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Trong không gian $Oxyz$, biết $\overrightarrow{a}=5\overrightarrow{i}+7\overrightarrow{j}-3\overrightarrow{k}$. Hoành độ của $\overrightarrow{a}$ là
+	\shortans{$5$}
+	\loigiai{
+		Toạ độ véc-tơ $\overrightarrow{a}=(5; 7; -3)$. Suy ra véc-tơ $\overrightarrow{a}$ có hoành độ là $5$.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2N2-3]
+	Cho hai điểm $M(1;-2;3)$ và $N(3;4;-5)$. Tọa độ của véc-tơ $\overrightarrow{u}=(a;b;c)$ thỏa mãn $\overrightarrow{u}=\overrightarrow{NM}$. Giá trị $a+b+c$ bằng
+	\shortans{$0$}
+	\loigiai{
+		Tọa độ của $\vec{NM}=(1-3;-2-4;3-(-5))=(-2;-6;8)$. Suy ra $a+b+c=-2-6+8=0$.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Trong không gian với hệ tọa độ $Oxyz$, cho $A(2;0;-3)$, $B(0;-4;5)$ và $C(-1;2;0)$. Biết rằng $D$ là đỉnh thứ tư của hình bình hành $ABCD$. Hỏi cao độ của điểm $D$ bằng bao nhiêu?
+	\shortans{$2$}
+	\loigiai{
+		Tứ giác $ABCD$ là hình bình hành khi và chỉ khi 
+		$$\vec{AB}=\vec{DC}\Leftrightarrow \heva{&-2=-1-x_D\\&-4=2-y_D\\&8=0-z_D}\Leftrightarrow \heva{&x_D=-1\\&y_D=6\\&z_D=2.}$$
+		Vậy cao độ của điểm $D$ bằng $2$.
+	}
+\end{ex}
+
+%%%=============EX_4=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2H2-3]
+	Cho hình bình hành $BMDA$ có $A(1; 1; 1)$, $\overrightarrow{BM}=(4; 0;-2)$, $D(x,y,z)$. Khi đó tổng $S=\dfrac{9}{x}+\dfrac{3}{y}-\dfrac{27}{z}$ bằng
+	\shortans{$31{,}8$}
+	\loigiai{
+		Gọi $D (x; y; z)$ suy ra $\overrightarrow{AD}=(x-1; y-1; z-1)$.\\
+		$BMDA$ là hình bình hành khi và chỉ khi $\overrightarrow{AD}=\overrightarrow{BM}$ suy ra $D(5; 1;-1)$.\\
+		Vậy $S=\dfrac{9}{5}+\dfrac{3}{1}-\dfrac{27}{-1}=31{,}8$.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}%[Dự án Bài giảng 12 new-4in1, Nguyễn Trần Anh Tuấn]%[2H2V2-3]
+	\immini{Một chiếc xe đang kéo căng sợi dây cáp $AB$ trong công trường xây dựng, trên đó đã thiết lập hệ toạ độ $Oxyz$ như hình bên với độ dài đơn vị trên các trục toạ độ bằng $1$ (m). Biết $\overrightarrow{AB}= a\overrightarrow{i} + b \overrightarrow{j} +c \overrightarrow{k}$. Hỏi giá trị của $b$ bằng bao nhiêu? (làm tròn kết quả đến hàng phần trăm)
+	}{
+		\begin{tikzpicture}[line join = round, line cap=round,>=stealth,font=\footnotesize,scale=0.5]
+			\path (0,0) coordinate (O)
+			(5,0)	coordinate (H)
+			(-2,-2)	coordinate (K)
+			($(K)+(H)-(O)$) coordinate (B)
+			($(O)+(0,3.6)$) coordinate (A)
+			;
+			\foreach \x/\y in{K/x,H/y,A/z}
+			\draw[->,line width=1pt,scale=1.5] (O)--(\x)--($(O)!1.4!(\x)$)node[right]{$\y$};
+			\draw[pattern=crosshatch]   (-0.2,0) rectangle (0.3,4)
+			(-2.5,3.6) rectangle (0.3,4);
+			\draw[pattern=crosshatch,rotate=-50,xshift=-3cm,yshift=2.4cm]  
+			(-0.2,0) rectangle (0.3,1.5);
+			\draw[cyan,line width=4pt] (O)--(A);
+			\foreach \p/\r in {A/0,K/180,H/90,B/70,O/-90}
+			\fill (\p) circle (1.2pt) node[shift={(\r:3mm)}]{$\p$};
+			\draw[dashed] (O)--($(O)-(1,0)$);
+			\draw[<->,line width=2pt] ($(O)-(1,0)$)--($(A)-(1,0)$)node[pos=0.5,left]{$10$ m};
+			\draw[line width=1pt] (O)--(B) node[pos=0.5,below,rotate=-35]{$15$ m};
+			\draw (K)--(B)--(H) (B)--(O);
+			\draw pic[draw,angle radius=6mm] {angle = B--O--H};
+			\draw ($(O)+(1,-0.25)$)  node{$30^\circ$};
+			\draw[->,line width=2pt] (A)--(B);
+			\draw (B) node[xshift=0.5cm,yshift=-0.5cm]{
+				\begin{tikzpicture}[line join = round, line cap=round,>=stealth,font=\footnotesize,scale=0.4]
+					\draw[rotate=-65,scale=1,line width=5pt,xshift=1.8cm,yshift=2.4cm] (0.7,-1.5)  ellipse (0.4cm and 0.3cm);
+					\fill[green!80] (0,0)--(0,-1)--(1,-2)--(2,-2)--(2,-1)--(1,0)--cycle;
+					\draw[rotate=-65,scale=1,line width=5pt] (1,-0.4)  ellipse (0.4cm and 0.3cm);
+					\draw[rotate=-65,scale=1,,line width=5pt,xshift=1.4cm,yshift=1.5cm] (0.7,-1.5)  ellipse (0.4cm and 0.3cm);
+				\end{tikzpicture}	
+			};
+		\end{tikzpicture}
+		%		\includegraphics[scale=0.5]{images/CTST-C2-B2-H16}
+	}
+	\shortans{$12{,}99$}
+	\loigiai{
+		\immini{
+			$\triangle OBH$ vuông tại $H$, có $\widehat{HOB}= 30^\circ$,\\
+			$OB = 15\Rightarrow OH = OB\cdot \cos 30 = \dfrac{15\sqrt{3}}{2}$,\\
+			$ BH = OB\cdot \sin 30 = \dfrac{15}{2} \Rightarrow OK = \dfrac{15}{2}$.\\
+			Ta có $\overrightarrow{OA} = 10\overrightarrow{k} $, $\overrightarrow{OH} = \dfrac{15\sqrt{3}}{2} \overrightarrow{j}$, $\overrightarrow{OK} = \dfrac{15}{2}\overrightarrow{i}$.\\
+			Khi đó 
+			\begin{eqnarray*}
+				\overrightarrow{AB} & = &\overrightarrow{OB} - \overrightarrow{OA} = \overrightarrow{OH}+\overrightarrow{OK}-\overrightarrow{OA}\\
+				& = & \dfrac{15}{2}\overrightarrow{i} + \dfrac{15\sqrt{3}}{2} \overrightarrow{j} - 10 \overrightarrow{k}\\
+				\Rightarrow b&=& \dfrac{15\sqrt{3}}{2} \approx 12{,}99.
+			\end{eqnarray*}
+		}{
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=Stealth]
+				\path 
+				(0,0) coordinate (O)++(0:4) coordinate (H)
+				(O)++(90:2) coordinate (A)
+				(O)++(-140:2) coordinate (K)		
+				($(H)+(K)-(O)$) coordinate (B)
+				($(O)!1.3!(K)$) coordinate (x) node[below]{$x$}
+				($(O)!1.2!(H)$) coordinate (y) node[below]{$y$}
+				($(O)!1.3!(A)$) coordinate (z) node[right]{$z$}
+				;
+				\draw (A)--(O)--(K)--(B)--(H)--(O)--(B)--(A)
+				;
+				\draw[->] (K)--(x); 
+				\draw[->] (H)--(y);
+				\draw[->] (A)--(z);
+				\pic[draw,thin,angle radius=2mm] {angle = B--O--H}
+				pic[draw,thin,angle radius=2mm] {right angle = A--O--H}
+				pic[draw,thin,angle radius=2mm] {right angle = K--O--A}
+				pic[draw,thin,angle radius=2mm] {right angle = O--K--B}
+				pic[draw,thin,angle radius=2mm] {right angle = B--H--O}
+				;
+				\foreach \x/\g in {A/0,H/90,B/-40,K/130,O/-90}
+				\fill (\x) circle (1pt)
+				+(\g:3mm) node[scale = 0.8]{$\x$};
+			\end{tikzpicture}
+		}	
+	}
+\end{ex}
+
+
+\Closesolutionfile{ans}
+

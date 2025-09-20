@@ -1,0 +1,262 @@
+\begin{name}
+	{ĐỀ}
+	{ĐÁNH GIÁ NĂNG LỰC TOÁN 3}
+	{$2022-2023$}
+	{Thời gian làm bài: 45 phút}
+\end{name}
+
+
+
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+%\section{HÌNH HỌC}
+
+\begin{center}
+	$--$ {\bf TRẮC NGHIỆM} $--$\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+\begin{ex}
+	Quan sát hình vẽ sau và cho biết điểm nào là trung điểm của $AC$?
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1,draw=mautuongphan,fill=mautuongphan]
+			\draw[gray!50,xstep = .5, ystep = .5] (-1,-1) grid (7,5);
+			\path (0,2) coordinate (A)
+			+(2,2) coordinate (B)
+			+(2,-2) coordinate (D)
+			+(6,0) coordinate (C)
+			+(3,0) coordinate (H)
+			(intersection of D--B and C--A) coordinate (G)
+			;
+			\draw (A)--(B)--(C)--(D)--cycle
+			(B)--(D) (A)--(C)
+			;
+			\foreach \x/\g in {A/180,B/90,C/0,D/-90,G/-45,H/-90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+	\choice 
+	{Điểm $G$}
+	{Điểm $B$}
+	{Điểm $D$}
+	{\True Điểm $H$}
+	\loigiai 
+	{
+		Điểm $H$ là trung điểm của $AC$.
+	}
+\end{ex}
+
+\begin{ex}
+	Số $10$ được viết dưới dạng số La Mã là 
+	\choice 
+	{$I$}
+	{$II$}
+	{$V$}
+	{\True $X$}
+	\loigiai 
+	{
+		Số 10 được viết dưới dạng số La Mã là $X$.
+	}
+\end{ex}
+
+\begin{ex}
+	Số $13048$ làm tròn đến chữ số hàng chục nghìn ta được số:
+	\choice 
+	{\True $10000$}
+	{$13000$}
+	{$13050$}
+	{$20000$}
+	\loigiai 
+	{
+		Số $13048$ làm tròn đến chữ số hàng chục nghìn ta được số $10000$.
+	}
+\end{ex}
+
+\begin{ex}
+	Nhận định nào sau đây \textbf{không đúng} về khối lập phương?
+	\choice 
+	{Khối lập phương có tất cả $8$ đỉnh}
+	{\True Khối lập phương có tất cả $8$ mặt}
+	{Khối lập phương có tất cả các cạnh bằng nhau}
+	{Khối lập phương có tất cả $12$ cạnh}
+	\loigiai 
+	{
+		Khối lập phương có tất cả $6$ mặt.
+	}
+\end{ex}
+
+
+\begin{ex}
+	2 ngày $=\dots$ giờ?
+	\choice 
+	{$12$}
+	{$24$}
+	{\True $48$}
+	{$56$}
+	\loigiai 
+	{
+		$2$ ngày $=48$ giờ
+	}
+\end{ex}
+
+\begin{ex}
+	Hôm nay là thứ Năm, ngày $28$ tháng $7$. Còn $1$ tuần nữa là đến sinh nhật Hiền. Sinh nhật Hiền là thứ mấy ngày mấy tháng mấy?
+	\choice 
+	{Thứ Năm, ngày 5 tháng 8}
+	{Thứ Năm, ngày 21 tháng 7}
+	{Thứ Tư, ngày 3 tháng 8}
+	{\True Thứ Năm, ngày 4 tháng 8}
+	\loigiai 
+	{
+		Sinh nhật Hiền là Thứ Năm, ngày 4 tháng 8.
+	}
+\end{ex}
+
+\begin{ex}
+	Hà mua $5$ quyển vở, mỗi quyển giá $12000$ đồng. Hà đưa cô bán hàng 3 tờ tiền giống nhau thì vừa đủ. Vậy $3$ tờ tiền Hà đưa cô bán hàng có mệnh giá là 
+	\choice 
+	{$2000$ đồng}
+	{$5000$ đồng}
+	{$10000$ đồng}
+	{\True $20000$ đồng}
+	\loigiai 
+	{
+		Tổng số tiền Hà đã mua vở là
+		$$
+		12000\times 5=60000~\text{(đồng)}
+		$$
+		Ba tờ tiền Hà đưa cô bán hàng có mệnh giá là 
+		$$
+		60000:3=20000~\text{(đồng)}
+		$$
+		Đáp số: $20000$ đồng.
+	}
+\end{ex}
+
+\begin{center}
+	$--$ {\bf TỰ LUẬN} $--$\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+
+\begin{bt}
+	Cho bảng số liệu thống kê sau:
+	\begin{center}
+		\begin{tabular}{|l|l|l|l|l|}
+		\hline Tên&Hoa&Hồng&Huệ&Cúc\\
+		\hline Chiều cao&$140\mathrm{~cm}$&$135\mathrm{~cm}$&$143\mathrm{~cm}$&$130\mathrm{~cm}$\\
+		\hline 
+	\end{tabular}
+	\end{center}
+	Dựa vào bảng số liệu thống kê trên trả lời các câu hỏi:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item Bạn Hoa cao bao nhiêu xăng-ti-mét?
+		\item Bạn Huệ cao bao nhiêu xăng-ti-mét?
+		\item Bạn nào cao nhất? Bạn nào thấp nhất?
+		\item Bạn Hồng cao hơn bạn Cúc bao nhiêu xăng-ti-mét? 
+	\end{enumerate}
+\end{bt}
+
+\begin{bt}
+	Đặt tính rồi tính 
+	$$17853+15097 \quad 40645-28170 \quad 24485 \times 3 \quad 96788:6$$
+	\loigiai{
+{\renewcommand\arraystretch{1.5}
+	$\begin{array}{cr@{\,}r@{\,}r@{\,}r@{\,}r@{\,}}
+		\multirow{2}{*}{$+$}&1&7&8&5&3\\
+		&1&5&0&9&7\\
+		\cline{2-6}
+		&3&2&9&5&0
+	\end{array}$}	
+{\renewcommand\arraystretch{1.5}
+	$\begin{array}{cr@{\,}r@{\,}r@{\,}r@{\,}r@{\,}}
+		\multirow{2}{*}{$-$}&4&0&6&4&5\\
+		&2&8&1&7&0\\
+		\cline{2-6}
+		&1&2&4&7&0
+	\end{array}$}
+{\renewcommand\arraystretch{1.5}
+	$\begin{array}{cr@{\,}r@{\,}r@{\,}r@{\,}r@{\,}}
+		\multirow{2}{*}{$\times$}&2&4&4&8&5\\
+		& & & & &3\\
+		\cline{2-6}
+		&7&3&4&5&5
+	\end{array}$}\\
+\dotfill\\
+\dotfill\\
+\dotfill\\
+\dotfill\\
+\dotfill\\
+\dotfill\\
+}
+\end{bt}
+
+
+\begin{bt}
+	Tính giá trị biểu thức:
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item $(20354-2338)\times 4$.
+		\item $56037-(35154-1725)$. 
+	\end{enumerate}
+\loigiai{
+\begin{enumerate}[\color{mautuongphan}a)]
+	\item $\begin{aligned}[t]
+		&(20354-2338) \times 4\\
+		&=18016 \times 4\\
+		&=72064
+	\end{aligned}$.
+	\item $\begin{aligned}[t]
+		&56037-(35154-1725)\\
+		&=56037-33429\\
+		&=22608.
+	\end{aligned}$.
+\end{enumerate}
+
+}
+\end{bt}
+
+\begin{bt}
+	Đúng ghi Đ, sai ghi S vào $~\fbox{$\phantom{5}$}~$
+	\begin{enumerate}[\color{mautuongphan}a)]
+		\item $~\fbox{$\phantom{5}$}~$ Số $27048$ làm tròn đến chữ số hàng chục nghìn được số $30000$.
+		\item $~\fbox{$\phantom{5}$}~$ Khối hộp chữ nhật có $6$ mặt, $8$ đỉnh, $12$ cạnh, các mặt đều là hình vuông.
+		\item $~\fbox{$\phantom{5}$}~$ Muốn tính diện tích hình vuông ta lấy độ dài một cạnh nhân với $4$.
+		\item $~\fbox{$\phantom{5}$}~$ $23565<23555$. 
+	\end{enumerate}
+	\loigiai{
+\begin{enumerate}[\color{mautuongphan}a)]
+	\item Số $27048$ làm tròn đến chữ số hàng chục nghìn được số 30000 \textbf{(Đ)}\\
+	\textit{Giải thích:} Số $27048$ gần với số $30000$ hơn số $20000$. Nên khi làm tròn số $27048$ đến chữ số hàng chục nghìn được số $30000$
+	\item Khối hộp chữ nhật có 6 mặt, 8 đỉnh, 12 cạnh, các mặt đều là hình vuông \textbf{(S)}\\
+	\textit{Giải thích: }Khối hộp chữ nhật có $6$ mặt, $8$ đỉnh, $12$ cạnh, các mặt đều là hình chữ nhật.
+	\item Muốn tính diện tích hình vuông ta lấy độ dài một cạnh nhân với 4 \textbf{(S)}\\
+	\textit{Giải thích:} Muốn tính diện tích hình vuông ta lấy độ dài một cạnh nhân với chính nó.
+	\item $23565<23555$ \textbf{(S)}\\
+	\textit{Giải thích:} $23565>23555$.
+\end{enumerate}	
+
+}
+\end{bt}
+
+\begin{bt}
+	Một nông trường có $2520$ cây chanh, số cây cam gấp $3$ lần số cây chanh. Hỏi nông trường đó có tất cả bao nhiêu cây chanh và cây cam?
+	\loigiai{
+	Nông trường đó có số cây cam là 
+	$$2520 \times 3=7560 \text{(cây)}$$
+	Nông trường đó có tất cả số cây chanh và cây cam là 
+	$$2520+7560=10080~\text{(cây)}$$
+	Đáp số: $10080$ cây.
+	}
+\end{bt}
+
+\begin{bt}
+	Trong ví có $3$ tờ tiền $10000$ đồng, $20000$ đồng, $50000$ đồng. Không nhìn vào ví lấy ra $2$ tờ tiền. Viết các khả năng có thể xảy ra.
+	\loigiai{
+	Các khả năng có thể xảy ra là
+	\begin{enumerate}[\color{mautuongphan}$+$]
+		\item Có thể lấy ra 1 tờ 10000 đồng và 1 tờ 20000 đồng.
+		\item Có thể lấy ra 1 tờ 10000 đồng và 1 tờ 50000 đồng.
+		\item Có thể lấy ra 1 tờ 20000 đồng và 1 tờ 50000 đồng.
+	\end{enumerate}
+	}
+\end{bt}
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}

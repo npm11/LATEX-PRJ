@@ -1,0 +1,64 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{CẤP SỐ CỘNG}
+	{\chuyende}
+	{1.1.9.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Định nghĩa}
+\begin{kttt}
+	\begin{itemize}
+		\item Cấp số cộng là dãy số (vô hạn hoặc hữu hạn) mà trong đó, kể từ số hạng thứ hai, mỗi số hạng đều bằng tổng của số hạng đứng ngay trước nó với một số $d$ không đổi. Số $d$ được gọi là \textbf{công sai} của cấp số cộng.
+		\item Cấp số cộng $\left(u_n\right)$ với công sai $d$ được cho bởi hệ thức truy hồi \[u_n=u_{n-1}+d, \text{ với } n\ge 2.\]
+	\end{itemize}
+\end{kttt}
+\begin{nx}
+	\begin{itemize}
+		\item Để chứng minh $\left(u_n\right)$ là cấp số cộng, hãy chứng minh hiệu hai số hạng liên tiếp $u_n-u_{n-1}$ không đổi.
+	\end{itemize}
+\end{nx}
+\subsubsection{Số hạng tổng quát}
+\begin{kttt}
+	\begin{itemize}
+		\item Nếu cấp số cộng $\left(u_n\right)$ có số hạng đầu $u_1$ và công sai $d$ thì số hạng tổng quát $u_n$ của nó được xác định theo công thức\[u_n=u_1+(n-1)d.\]
+	\end{itemize}
+	
+\end{kttt}
+\subsubsection{Tính chất các số hạng của cấp số cộng}
+\begin{kttt}
+	\begin{itemize}
+		\item 
+		Trong một cấp số cộng, mỗi số hạng (trừ số hạng đầu và cuối) đều là trung bình cộng của hai số hạng đứng kề với nó, nghĩa là \begin{center}
+			$u_k=\dfrac{u_{k-1}+u_{k+1}}{2}$ với $k\ge 2$.
+		\end{center}
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item  $a$, $b$, $c$ theo thứ tự lập thành cấp số cộng thì $a+c=2b$.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Tổng $n$ số hạng đầu của một cấp số cộng}
+\begin{kttt}
+	\begin{itemize}
+		\item Cho cấp số cộng $\left(u_n\right)$ với công sai $d$. Đặt $S_n=u_1+u_2+\cdots+u_n$. Khi đó
+		\[S_n=\dfrac{n}{2}\left(2u_1+(n-1)d\right).\]
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Sử dụng công thức $u_n=u_1+(n-1)d$, ta có thể viết tổng $S_n$ dưới dạng
+		\begin{center}
+			\fbox{$S_n=\dfrac{n\left(u_1+u_n\right)}{2}$}
+		\end{center}
+	\end{itemize}
+\end{luuy}
+
+
+	
+\end{tomtat}

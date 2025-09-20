@@ -1,0 +1,137 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{NHIỆT ĐỘ - THANG NHIỆT ĐỘ - NHIỆT KẾ}
+	{2.6.1.3}
+	{\namhoc}
+\end{name}
+
+\subsubsection{Sự truyền năng lượng nhiệt}
+\begin{center}
+	\includegraphics[width=14cm]{image/tsa/2.6.1.3.01.png}
+\end{center}
+\begin{itemize}
+	\item Nhiệt độ cho biết trạng thái cân bằng nhiệt của các vật tiếp xúc nhau và chiều truyền nhiệt năng.
+	\begin{itemize}
+		\item Khi hai vật có nhiệt độ chênh lệch tiếp xúc nhau thì nhiệt năng truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+		\item Khi hai vật tiếp xúc nhau có nhiệt độ bằng nhau thì không có sự truyền nhiệt năng giữa chúng. Hai vật ở \textbf{\textit{trạng thái cân bằng nhiệt}}.
+	\end{itemize}
+	\item Phần năng lượng nhiệt truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn được gọi là \textbf{\textit{nhiệt lượng}}.
+\end{itemize}
+
+\subsubsection{Thang nhiệt độ}
+\begin{enumerate}
+	\item Thang nhiệt độ Celcius
+	\begin{itemize}
+		\item Gồm hai mốc: 
+		\begin{itemize}
+			\item Mốc 1: Nhiệt độ nóng chảy của đá tinh khiết $0^\circ$C.
+			\item Mốc 2: Nhiệt độ sôi của nước tinh khiết $100^\circ$C.
+		\end{itemize}
+		\item Khoảng cách giữa hai mốc nhiệt độ này được chia thành $100$ khoảng bằng nhau (ban đầu được gọi là \textbf{\textit{thang nhiệt độ bách phân}}).
+		\item Các mốc được quy ước ở điều kiện tiêu chuẩn ($1$ atm).
+	\end{itemize}
+	\item Thang nhiệt độ Kelvin (Thang đo nhiệt độ tuyệt đối)
+	\begin{itemize}
+		\item Gồm hai mốc: 
+		\begin{itemize}
+			\item Mốc 1: Nhiệt độ không tuyệt đối $0$ K (nhiệt độ thấp nhất mà các vật có thể có).
+			\item Mốc 2: Nhiệt độ mà nước đá, nước và hơi nước cùng tồn tại ($273{,}16$ K tương đương với $0{,}01^\circ$C - \textbf{\textit{nhiệt độ điểm ba của nước}}).
+		\end{itemize}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				\path
+				(0,0) coordinate (1)
+				(2.3,1.6) coordinate (2)
+				(1.6,6) coordinate (3)
+				(6.85,6) coordinate (4)
+				(2.3,0) coordinate (5) node[below=2mm] {$0{,}01$}
+				(0,1.6) coordinate (6) node[left=2mm] {$611{,}73$}
+				(0,6) coordinate (7)
+				(7.4,6) coordinate (8)
+				(7.4,0) coordinate (9)
+				;
+				\fill[cyan!70] (1) .. controls ++(0:.5) and ++(-90:.5) .. (2)--(3)--(7)--cycle;
+				\fill[cyan!40] (2) .. controls ++(0:2) and ++(-90:.6) .. (4)--(3)--cycle;
+				\fill[cyan!10] (1) .. controls ++(0:.5) and ++(-90:.5) .. (2) .. controls ++(0:2) and ++(-90:.6) .. (4)--(8)--(9)--cycle;
+				
+				\draw[smooth,orange,thick] (1) .. controls ++(0:.5) and ++(-90:.5) .. (2);
+				\draw[smooth,orange,thick] (2) .. controls ++(0:2) and ++(-90:.6) .. (4);
+				\draw[smooth,orange,thick] (2) -- (3);
+				\draw[dashed] (5) |-(6);
+				\draw[thick] (1) rectangle +(7.4,6);
+				\path 
+				(1,3) node[text width=1.5cm] {Nước đá}
+				(4,4) node {Nước}
+				(5,1) node {Hơi nước}
+				(6,0) node[below=2mm] {Nhiệt độ ($0^\circ$C)}
+				(0,5) node[rotate=90,yshift=6mm] {Áp suất (Pa)}
+				;
+				\foreach \x/\g in {1/-90,2/-90,3/90,4/90}\fill[orange] (\x) circle (3pt)+(\g:5mm) node{};
+				\path ($(current bounding box.south)+(0,-.5)$) node[text width=10 cm,align=center]  {Điểm ba của nước - điều kiện tồn tại cả ba thể (rắn, lỏng, khí) của nước};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		\item $0$ K được gọi là nhiệt độ không tuyệt đối, tức là không thể có nhiệt độ thấp hơn $0$ K. 
+		\item $0$ K là nhiệt độ mà các phân tử có động năng chuyển động nhiệt bằng không và thế năng tương tác giữa chúng là tối thiểu. Nghĩa là hệ ở $0$ K sẽ có có nội năng tối thiểu.
+	\end{itemize}
+	\item Thang nhiệt độ Fahrenheit
+	\begin{itemize}
+		\item Gồm hai mốc:
+		\begin{itemize}
+			\item Mốc 1: Nhiệt độ của nước đá đang tan $32^\circ$F.
+			\item Mốc 2: Nhiệt độ của nước đang sôi $212^\circ$F.
+		\end{itemize}
+	\end{itemize}
+	
+\end{enumerate}
+\begin{luuy}
+	\begin{itemize}
+		\item Trong nhiệt động lực học người ta coi nhiệt độ là đại lượng đặc trưng cho \textbf{\textit{động năng trung bình}} của chuyển động nhiệt của phân tử.
+		\item Động năng trung bình của các phân tử cấu tạo nên vật càng lớn thì nhiệt độ của vật càng cao. 
+	\end{itemize}
+\end{luuy}
+\subsubsection{Chuyển đổi giữa các thang nhiệt độ}
+\begin{itemize}
+	\item Công thức chuyển đổi
+	\begin{eqnarray*}
+		T(\mathrm{K})&=&t(^{\circ}\mathrm{C})+273{,}15 \\
+		t(^{\circ}\mathrm{C})&=&T(\mathrm{K})-273{,}15 \\
+		t(^{\circ}\mathrm{F})&=&t(^{\circ}\mathrm{C})\times\dfrac{9}{5}+32 \\
+		t(^{\circ}\mathrm{C})&=&\dfrac{5}{9}\left[t(^{\circ}\mathrm{F})-32\right].
+	\end{eqnarray*}
+	\item Ở các phép tính thực tế, thường làm tròn số hạng chuyển đổi thành $273$.
+\end{itemize}
+
+\subsubsection{Nhiệt kế}
+\begin{itemize}
+	\item Nhiệt kế là thiết bị dùng để đo nhiệt độ. Nhiệt kế được chế tạo dựa trên một số tính chất vật lí phụ thuộc vào nhiệt độ của các chất, các vật liệu, các linh kiện điện và điện tử,\dots
+	\item \textbf{Nguyên lí hoạt động của một số loại nhiệt kế}
+	\begin{enumerate}
+		\item \textbf{Các nhiệt kế thường dùng:} dựa trên sự nở dài của cột chất lỏng trong ống thuỷ tinh (nhiệt kế rượu, nhiệt kế thuỷ ngân, nhiệt kế dầu).
+		\begin{center}
+			\includegraphics[width=7cm]{image/tsa/2.6.1.3.02.png}
+		\end{center}
+		\item \textbf{Các loại nhiệt kế kim loại:} dựa trên sự nở dài của một thanh kim loại mỏng thẳng hoặc xoắn ốc.
+		\begin{center}
+			\includegraphics[width=7cm]{image/tsa/2.6.1.3.03.png}
+		\end{center}
+		\item \textbf{Nhiệt kế hồng ngoại điện tử:} Bất kể vật nào có nhiệt độ trên $-273^{\circ}$C đều phát ra bức xạ điện từ. Nhờ vào đó mà cảm biến hồng ngoại sẽ đo được mức năng lượng và từ đó sẽ tính toán ra nhiệt độ.
+		\begin{center}
+			\includegraphics[width=7cm]{image/tsa/2.6.1.3.04.png}
+		\end{center}
+		\item \textbf{Các loại nhiệt kế khí:} dựa trên sự nở vì nhiệt của thể tích một lượng khí xác định ở áp suất không đổi.
+		\begin{center}
+			\includegraphics[width=7cm]{image/tsa/2.6.1.3.05.png}
+		\end{center}
+	\end{enumerate}
+\end{itemize}
+
+\subsubsection{Các loại nhiệt kế khác}
+\begin{itemize}
+	\item Dựa trên sự thay đổi tính chất vật lí theo nhiệt độ chúng ta có thể chế tạo các nhiệt kế dùng trong khoa học, kĩ thuật.
+	\begin{enumerate}
+		\item Sự phụ thuộc của điện trở vào nhiệt độ. Ví dụ, với dây platin trong khoảng từ $0^{\circ}\mathrm{C}$ đến $600^{\circ}\mathrm{C}$, hệ thức có dạng $R_t=R_0\left(1+At+Bt^2\right)$.
+		\item Sự phụ thuộc của hiệu điện thế cặp nhiệt điện vào nhiệt độ theo hệ thức $U=kt$, trong đó hệ số tỉ lệ $k$ thay đổi tùy theo loại cặp nhiệt điện.
+		\item Sự phụ thuộc của bước sóng có năng lượng bức xạ lớn nhất vào nhiệt độ theo hệ thức Wien $\lambda_{\text{max}}T=2\,900\,\mu\mathrm{m}\cdot\mathrm{K}$. Nguyên lí này được ứng dụng trong nhiệt kế hồng ngoại và đo nhiệt độ bề mặt các thiên thể.
+	\end{enumerate}
+\end{itemize}

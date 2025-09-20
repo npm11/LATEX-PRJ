@@ -1,0 +1,250 @@
+%\section{GIỚI HẠN CỦA HÀM SỐ - PHÉP TOÁN GIỚI HẠN HÀM SỐ}
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{GIỚI HẠN CỦA HÀM SỐ - PHÉP TOÁN GIỚI HẠN HÀM SỐ}
+	{\chuyende}
+	{1.3.1.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Giới hạn hữu hạn của hàm số tại một điểm}
+	\begin{kttt}[Nhận biết khái niệm giới hạn tại một điểm]
+		\begin{itemize}
+			\item Giả sử $(a ; b)$ là một khoảng chứa điểm $x_{0}$ và hàm số $y=f(x)$ xác định trên khoảng $(a ; b)$, có thể trừ điểm $x_{0}$. Ta nói hàm số $f(x)$ có giới hạn là số $L$ khi $x$ dần tới $x_{0}$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n} \in(a ; b)$, $x_{n} \neq x_{0}$ và $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow L$
+			\item Kí hiệu $\lim \limits_{x \rightarrow x_{0}} f(x)=L$ hay $f(x) \rightarrow L$ khi $x \rightarrow x_{0}$.
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item Tương tự đối với dãy số, ta có các quy tắc tính giới hạn của hàm số tại một điểm như sau
+			\begin{itemize}
+				\item Nếu $\lim \limits_{x \rightarrow x_{0}} f(x)=L$ và $\lim \limits_{x \rightarrow x_{0}} g(x)=M $ thì
+				\begin{listEX}[2]
+					\item $\lim \limits_{x \rightarrow x_{0}}[f(x)+g(x)]=L+M$;
+					\item $\lim \limits_{x \rightarrow x_{0}}[f(x)-g(x)]=L-M$;
+					\item $\lim \limits_{x \rightarrow x_{0}}[f(x) \cdot g(x)]=L \cdot M$;
+					\item $\lim \limits_{x \rightarrow x_{0}} \dfrac{f(x)}{g(x)}=\dfrac{L}{M} \text {, nếu } M \neq 0$.
+				\end{listEX}
+				\item Nếu $f(x) \geq 0$ với mọi $x \in(a ; b) \backslash\left\{x_{0}\right\}$ và $\lim \limits_{x \rightarrow x_{0}} f(x)=L$ thì $L \geq 0$ và $\lim \limits_{x \rightarrow x_{0}} \sqrt{f(x)}=\sqrt{L}$.
+			\end{itemize}
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item Giả sử $\lim\limits_{x\to x_0} f(x)=L$. Khi đó 
+			\begin{listEX}[1]
+				\item $\lim\limits_{x\to x_0}|f(x)|=|L|$;
+				\item $\lim\limits_{x\to x_0}\sqrt[3]{f(x)}=\sqrt[3]{L}$;
+				\item Nếu $f(x)\ge 0$ với mọi $J\setminus\{x_0\}$, trong đó $J$ là khoảng nào đó chứa $x_0$, thì $L\ge 0$ và $\lim\limits_{x\to x_0}\sqrt{f(x)}=\sqrt{L}$.
+			\end{listEX}
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}[Nhận biết giới hạn một bên]
+		\begin{itemize}
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $\left(x_{0} ; b\right)$. Ta nói số $L$ là giới hạn bên phải của $f(x)$ khi $x \rightarrow x_{0}$ nếu với dãy số $\left(x_{n}\right)$ bất kì thoả mãn $x_{0}<x_{n}<b$ và $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow L$, kí hiệu $\lim \limits_{x \rightarrow x_{0}^{+}} f(x)=L$.
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $\left(a ; x_{0}\right)$. Ta nói số $L$ là giới hạn bên trái của $f(x)$ khi $x \rightarrow x_{0}$ nếu với dãy số $\left(x_{n}\right)$ bất kì thoả mãn $\mathrm{a}<x_{n}<x_{0}$ và $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow L$, kí hiệu $\lim \limits_{x \rightarrow x_{0}^{-}} f(x)=L$.
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item $\lim \limits_{x \rightarrow x_0} f(x)=L$ khi và chỉ khi $\lim \limits_{x \rightarrow x_0^+} f(x)=L$ và $\lim \limits_{x \rightarrow x_0^-} f(x)=L$.
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Giới hạn hữu hạn của hàm số tại vô cực}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $(a ;+\infty)$. Ta nói hàm số $f(x)$ có giới hạn là số $L$ khi $x \rightarrow+\infty$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n}>a$ và $x_{n} \rightarrow+\infty$, ta có $f\left(x_{n}\right) \rightarrow L$. 
+			\item Kí hiệu $\lim \limits_{x \rightarrow+\infty} f(x)=L$ hay $f(x) \rightarrow L$ khi $x \rightarrow+\infty$.
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $(-\infty ; b)$. Ta nói hàm số $f(x)$ có giới hạn là số $L$ khi $x \rightarrow-\infty$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n}<b$ và $x_{n} \rightarrow-\infty$, ta có $f\left(x_{n}\right) \rightarrow L$.
+			\item Kí hiệu $\lim \limits_{x \rightarrow-\infty} f(x)=L$ hay $f(x) \rightarrow L$ khi $x \rightarrow-\infty$.	
+		\end{itemize}
+	\end{kttt}
+	%%==========Ví dụ 5
+	\begin{kttt}
+		\begin{itemize}
+			\item Các quy tắc tính giới hạn hữu hạn tại một điểm cũng đúng cho giới hạn hữu hạn tại vô cực.	
+			\item Với $c$ là hằng số, ta có $\lim \limits_{x \rightarrow+\infty} c=c, \lim \limits_{x \rightarrow-\infty} c=c$.
+			\item Với $k$ là một số nguyên dương, ta có $\lim \limits_{x \rightarrow+\infty} \dfrac{1}{x^{k}}=0, \lim \limits_{x \rightarrow-\infty} \dfrac{1}{x^{k}}=0$.
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item $a \sqrt{b}=\heva{&\sqrt{a^2 b}&a \ge 0\\&-\sqrt{a^2 b}&a<0.}$
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Giới hạn vô cực của hàm số tại một điểm}
+	\begin{kttt}[Giới hạn vô cực]
+		\begin{itemize}
+			\item Giả sử khoảng $(a ; b)$ chứa $x_{0}$ và hàm số $y=f(x)$ xác định trên $(a ; b) \backslash\left\{x_{0}\right\}$. Ta nói hàm số $f(x)$ có giới hạn $+\infty$ khi $x \rightarrow x_{0}$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n} \in(a ; b) \backslash\left\{x_{0}\right\}$, $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow+\infty$.
+			\item Kí hiệu $\lim \limits_{x \rightarrow x_{0}} f(x)=+\infty$.
+			\item Ta nói hàm số $f(x)$ có giới hạn $-\infty$ khi $x \rightarrow x_{0}$.
+			\item Kí hiệu $\lim \limits_{x \rightarrow x_{0}} f(x)=-\infty$, nếu $\lim \limits_{x \rightarrow x_{0}}[-f(x)]=+\infty$.
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $\left(x_{0} ; b\right)$. Ta nói hàm số $f(x)$ có giới hạn $+\infty$ khi $x \rightarrow x_{0}$ về bên phải nếu với dãy số $\left(x_{n}\right)$ bất kì thoả mãn $x_{0}<x_{n}<b$, $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow+\infty$.
+			\item Kí hiệu $\lim \limits_{x \rightarrow x_{0}^{+}} f(x)=+\infty$.
+			\item Cho hàm số $y=f(x)$ xác định trên khoảng $\left(a ; x_{0}\right)$. Ta nói hàm số $f(x)$ có giới hạn $+\infty$ khi $x \rightarrow x_{0}$ về bên trái nếu với dãy số $\left(x_{n}\right)$ bất kì thoả mãn $a<x_{n}<x_{0}$, $x_{n} \rightarrow x_{0}$, ta có $f\left(x_{n}\right) \rightarrow+\infty$.
+			\item Kí hiệu $\lim \limits_{x \rightarrow x_{0}^{-}} f(x)=+\infty$.
+			\item Các giới hạn một bên $\lim \limits_{x \rightarrow x_{0}^{+}} f(x)=-\infty$ và $\lim \limits_{x \rightarrow x_{0}^{-}} f(x)=-\infty$ được định nghĩa tương tự.	
+		\end{itemize}
+	\end{kttt}
+	%%==========Ví dụ 8
+	\begin{luuy}
+		\begin{itemize}
+			\item Các giới hạn $\lim \limits_{x \rightarrow+\infty} f(x)=+\infty, \lim \limits_{x \rightarrow-\infty} f(x)=+\infty, \lim \limits_{x \rightarrow+\infty} f(x)=-\infty$ và $\lim \limits_{x \rightarrow-\infty} f(x)=-\infty$ được định nghĩa tương tự như giới hạn của hàm số $f(x)$ tại vô cực.
+			\item Chẳng hạn: Ta nói hàm số $y=f(x)$, xác định trên khoảng $(a ;+\infty)$, có giới hạn là $-\infty$ khi $x \rightarrow+\infty$ nếu với dãy số $\left(x_{n}\right)$ bất kì, $x_{n}>a$ và $x_{n} \rightarrow+\infty$, ta có $f\left(x_{n}\right) \rightarrow-\infty$, kí hiệu $\lim \limits_{x \rightarrow+\infty} f(x)=-\infty$ hay $f(x) \rightarrow-\infty$ khi $x \rightarrow+\infty$.
+			\item Một số giới hạn đặc biệt
+			\begin{itemize}
+				\item $\lim \limits_{x \rightarrow+\infty} x^{k}=+\infty$ với $k$ nguyên dương;
+				\item $\lim \limits_{x \rightarrow-\infty} x^{k}=+\infty$ với $k$ là số chẵn;
+				\item $\lim \limits_{x \rightarrow-\infty} x^{k}=-\infty$ với $k$ là số lẻ.
+			\end{itemize}
+		\end{itemize}
+		
+	\end{luuy}
+	
+	\begin{kttt}[Một số quy tắc tính giới hạn vô cực]
+		\begin{itemize}
+			\item Chú ý các quy tắc tính giới hạn hữu hạn không còn đúng cho giới hạn vô cực.
+			\item Ta có một số quy tắc tính giới hạn của tích và thương hai hàm số khi một trong hai hàm số đó có giới hạn vô cực.
+			\begin{listEX}[1]
+				\item Quy tắc tìm giới hạn của tích $f(x) \cdot g(x)$.
+				\begin{itemize}
+					\item Giả sử $\lim \limits_{x \rightarrow x_{0}} f(x)=L \neq 0$ và $\lim \limits_{x \rightarrow x_{0}} g(x)=+\infty$ (hoặc $\left.-\infty\right)$. Khi đó $\lim \limits_{x \rightarrow x_{0}} f(x) g(x)$ được tính theo quy tắc cho trong bảng sau:
+				\end{itemize}
+				\begin{center}
+					{\everymath{}\color{black}
+						\begin{tabular}{|c|c|c|}
+							\hline
+							\color{magenta}$\lim \limits_{x \rightarrow x_{0}} f(x)$ & \color{magenta}$\lim \limits_{x \rightarrow x_{0}} g(x)$ & \color{magenta}$\lim \limits_{x \rightarrow x_{0}} f(x) g(x)$ \\
+							\hline
+							\multirow{2}{*}{\color{magenta}$L>0$} & \color{magenta}$+\infty$ & \color{magenta}$+\infty$ \\
+							\cline { 2 - 3 } & \color{magenta}$-\infty$ & \color{magenta}$-\infty$ \\
+							\hline
+							\multirow{2}{*}{\color{magenta}$L<0$} & \color{magenta}$+\infty$ & \color{magenta}$-\infty$ \\
+							\cline { 2 - 3 }
+							& \color{magenta}$-\infty$ & \color{magenta}$+\infty$ \\
+							\hline
+						\end{tabular}
+					}
+				\end{center}
+				\item Quy tắc tìm giới hạn của thương $\dfrac{f(x)}{g(x)}$.
+				\begin{center}
+					{\everymath{}\color{black}
+						\begin{tabular}{|c|c|c|c|}
+							\hline
+							\color{magenta}$\lim \limits_{x \rightarrow x_{0}} f(x)$ & \color{magenta}$\lim \limits_{x \rightarrow x_{0}} g(x)$ & Dấu của \color{magenta}$g(x)$ & \color{magenta}$\lim \limits_{x \rightarrow x_{0}} \dfrac{f(x)}{g(x)}$ \\
+							\hline
+							\color{magenta}$L$ & \color{magenta}$\pm \infty$ & Tuỳ ý & 0 \\
+							\hline
+							\multirow{2}{*}{\color{magenta}$L>0$} & \color{magenta}$0$ & \color{magenta}$+$ & \color{magenta}$+\infty$ \\
+							\cline { 2 - 4 }
+							& \color{magenta}$0$ & \color{magenta}$-$ & \color{magenta}$-\infty$ \\
+							\hline
+							\multirow{2}{*}{\color{magenta}$L<0$} & \color{magenta}$0$ & \color{magenta}$+$ & \color{magenta}$-\infty$ \\
+							\cline { 2 - 4 }
+							& \color{magenta}$0$ & \color{magenta}$-$ & \color{magenta}$+\infty$ \\
+							\hline
+						\end{tabular}
+					}
+				\end{center}
+			\end{listEX}
+			\item Các quy tắc trên vẫn đúng cho các trường hợp $x \rightarrow x_{0}^{+}$, $x \rightarrow x_{0}^{-}$.
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Một số giới hạn đặc biệt}
+	\begin{listEX}[3]
+		\item $\lim\limits_{x\to 0} \dfrac{\sin x}{x}=1$
+		\item $\lim \limits_{x \rightarrow 0} \dfrac{a x}{\sin b x}=\dfrac{a}{b}$.
+		\item $\lim\limits_{x\to 0}(1+x)^{\frac{1}{x}}=\mathrm{e}$.
+	\end{listEX}
+	
+	\subsubsection{Các vô cùng bé tương đương}
+	\begin{itemize}
+		\item Cho $f(x)$, $g(x)$ xác định trên lần cận $x_0$. Ta nói $f(x)$ tương đương với $g(x)$ khi $x$ tiến về $x_0$ nếu 
+		\[\lim\limits_{x\to x_0} \dfrac{f(x)}{g(x)}=1.\]
+		\item Khi đó ta kí hiệu
+		$f(x) \sim g(x), x\to x_0$
+	\end{itemize}
+	\begin{listEX}[2]
+		\item $\sin x \sim x, x\to 0$;
+		\item $1-\cos x \sim \dfrac{x^2}{2}, x\to 0$;
+		\item $\ln (1+x) \sim x, x\to 0$;
+		\item $\mathrm{e}^x-1 \sim x,  x\to 0$;
+		\item $\sqrt[n]{1+x}-1 \sim\dfrac{x}{n}, x\to 0$;
+		\item $\tan x \sim x, x\to 0$;
+		\item $a^x-1 \sim x \ln a, x \rightarrow 0$.
+	\end{listEX}
+	\subsubsection{Các dạng vô định và quy tắc khử}
+	\begin{listEX}[1]
+		\item Dạng $\dfrac{0}{0}$
+		\begin{itemize}
+			\item Dạng giới hạn $\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}$, trong đó 
+			$\lim\limits_{x\to x_0} f(x)=0$, $\lim\limits_{x\to x_0} g(x)=0$.
+		\end{itemize}
+		\begin{pp}\fontsize{12pt}{12pt}\selectfont
+			\begin{itemize}
+				\item Phân tích $f(x)$, $g(x)$ thành tích (hoặc nhân lượng liên hợp) có thừa số chung, rút gọn rồi tính giới hạn.
+				\item Dùng các vô cùng bé tương đương của $f(x)$, $g(x)$.
+				\item Dùng qui tắc L’Hospital.
+				\[\lim\limits_{x\to a}\dfrac{f(x)}{g(x)}=\lim\limits_{x\to a}\dfrac{f'(x)}{g'(x)}.\]
+			\end{itemize}
+		\end{pp}
+		\item Dạng $\dfrac{\infty}{\infty}$
+		\begin{itemize}
+			\item Dạng giới hạn $\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}$, trong đó 
+			$\lim\limits_{x\to x_0} f(x)=\infty$, $\lim\limits_{x\to x_0} g(x)=\infty$.
+		\end{itemize}
+		\begin{pp}\fontsize{12pt}{12pt}\selectfont
+			\begin{itemize}
+				\item Dùng các vô cùng bé tương đương của $f(x)$, $g(x)$.
+				\item Dùng qui tắc L’Hospital.
+			\end{itemize}
+		\end{pp}
+		\item Dạng $0\cdot \infty$
+		\begin{itemize}
+			\item Dạng giới hạn $\lim\limits_{x\to x_0}f(x)g(x)$, trong đó 
+			$\lim\limits_{x\to x_0} f(x)=0$, $\lim\limits_{x\to x_0} g(x)=\infty$.
+		\end{itemize}
+		\begin{pp}\fontsize{12pt}{12pt}\selectfont
+			\begin{itemize}
+				\item Biến đổi đưa về dạng $\dfrac{0}{0}$ hoặc dạng $\dfrac{\infty}{\infty}$.
+				\item Dùng các vô cùng bé tương đương của $f(x)$, $g(x)$.
+				\item Dùng qui tắc L’Hospital.
+			\end{itemize}
+		\end{pp}
+		\item Dạng $\infty -\infty$
+		\begin{itemize}
+			\item Dạng giới hạn $\lim\limits_{x\to x_0}\left[f(x)-g(x)\right]$, trong đó 
+			$\lim\limits_{x\to x_0} f(x)=\infty$, $\lim\limits_{x\to x_0} g(x)=\infty$.
+		\end{itemize}
+		\begin{pp}\fontsize{12pt}{12pt}\selectfont
+			\begin{itemize}
+				\item Nhân liên hợp hoặc biến đổi về dạng  $\dfrac{\infty}{\infty}$.
+				\item Dùng các vô cùng bé tương đương của $f(x)$, $g(x)$.
+				\item Dùng qui tắc L’Hospital.
+			\end{itemize}
+		\end{pp}
+		\item Dạng $1^{\infty}$
+		\begin{itemize}
+			\item Dạng giới hạn $\lim\limits_{x\to x_0}f(x)^{g(x)}$, trong đó 
+			$\lim\limits_{x\to x_0} f(x)=1$, $\lim\limits_{x\to x_0} g(x)=\infty$.
+		\end{itemize}
+		\begin{pp}\fontsize{12pt}{12pt}\selectfont
+			\begin{itemize}
+				\item Sử dụng công thức 
+				\[\lim\limits_{x\to x_0}[f(x)]^{g(x)}=\mathrm{e}^{\lim\limits_{x\to x_0}[f(x)-1] g(x)}\]
+				\item Công thức trên vẫn áp dụng được cho trường hợp $\lim\limits_{x\to x_0} f(x)=1$ và $\lim\limits_{x\to x_0} g(x)$ tồn tại hữu hạn.
+			\end{itemize}
+		\end{pp}
+	\end{listEX}
+	
+	
+	
+\end{tomtat}

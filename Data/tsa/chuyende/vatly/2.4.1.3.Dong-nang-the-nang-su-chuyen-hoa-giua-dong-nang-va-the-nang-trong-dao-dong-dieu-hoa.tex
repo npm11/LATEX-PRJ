@@ -1,0 +1,379 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{ĐỘNG NĂNG VÀ THẾ NĂNG. SỰ CHUYỂN HÓA GIỮA ĐỘNG NĂNG VÀ THẾ NĂNG TRONG DAO ĐỘNG ĐIỀU HÒA}
+	{2.4.1.3}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\subsubsection{Động năng}
+\immini{
+	\begin{itemize}
+		\item Động năng tại thời điểm $t$:
+		\[
+		\begin{aligned}
+			W_\text{đ} &= \dfrac{1}{2}mv^2 \\
+			&= \dfrac{1}{2} m \omega^2 A^2 \sin^2(\omega t + \varphi) \\
+			&= \dfrac{1}{2} m \omega^2 A^2 \left[1 - \cos^2(\omega t + \varphi)\right] \\
+			&= \dfrac{1}{2}m\omega^2(A^2 - x^2)
+		\end{aligned}
+		\]
+		trong đó, $A$ là biên độ, $x$ là li độ, $v$ là vận tốc tại $t$.
+	\end{itemize}
+}
+{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\def\xmin{-4}
+		\def\xmax{4}
+		\def\ymin{0}
+		\def\ymax{5}
+		\def\tenx{$x$}
+		\def\teny{$W_\text{đ}$}
+		\def\R{3}
+		\path
+		(0,0) coordinate (O)
+		+(0:\R) coordinate (A)
+		+(180:\R) coordinate (-A)
+		;
+		%\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+		\draw[ultra thick,orange] (-A) parabola bend (0,4) (A);
+		%Vẽ hệ trục
+		\draw[->] (\xmin,0)--(0,0)--(\xmax,0) node[below]{\tenx};
+		\draw[->] (0,0)--(0,\ymax) node[right]{\teny};
+		
+		\fill
+		(A) circle (1.5pt) node[below right] {$A$}
+		(-A) circle (1.5pt) node[below left] {$-A$}
+		(O) circle (1.5pt) node[below] {$O$}
+		(0,4) circle (1.5 pt) node[above left] {$W_\text{đmax}$}
+		;
+	\end{tikzpicture}
+}
+\begin{itemize}
+	\item Động năng cực đại tại vị trí cân bằng ($x=0$): 
+	\[
+	W_{d\,\max} = \dfrac{1}{2}m\omega^2A^2
+	\]
+	\item Đồ thị $W_d$ theo $x$ là một parabol đỉnh tại $x=0$, đáy tại $x=\pm A$.
+	\item Khi vật đi từ vị trí cân bằng tới vị trí biên, động năng của vật giảm từ giá trị cực đại về $0$ 
+	\item Khi vật đi từ vị trí biên về vị trí cân bằng, động năng của vật tăng dần từ $0$ đến giá trị cực đại.
+\end{itemize}
+\subsubsection{Thế năng}
+\immini{
+	\begin{itemize}
+		\item Theo định luật bảo toàn năng lượng, nếu bỏ qua ma sát thì động năng của vật không bị mất đi mà chuyển dần thành thế năng của vật và ngược lại.
+		\item Thế năng trong dao động điều hòa được xác định bởi:
+		\[
+		\begin{aligned}
+			W_\text{t} &=W_{\text{đmax}} - W_{\text{đ}}(x) \\
+			&= \dfrac{1}{2}m\omega^2 A^2 - \left[ \dfrac{1}{2} m\omega^2 A^2 - \dfrac{1}{2} m\omega^2 x^2 \right] \\
+			&= \dfrac{1}{2} m\omega^2 x^2.
+		\end{aligned}
+		\]
+	\end{itemize}
+}
+{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\def\xmin{-4}
+		\def\xmax{4}
+		\def\ymin{0}
+		\def\ymax{5}
+		\def\tenx{$x$}
+		\def\teny{$W_\text{t}$}
+		\def\R{3}
+		\path
+		(0,0) coordinate (O)
+		+(0:\R) coordinate (A)
+		+(180:\R) coordinate (-A)
+		;
+		%\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+		\draw[ultra thick,blue] (-\R,4) parabola bend (0,0) (\R,4);
+		%Vẽ hệ trục
+		\draw[->] (\xmin,0)--(0,0)--(\xmax,0) node[below]{\tenx};
+		\draw[->] (0,0)--(0,\ymax) node[right]{\teny};
+		
+		\draw[dashed,thin] (-A)--++(0,4)--++(2*\R,0)--(A);
+		\fill
+		(A) circle (1.5pt) node[below right] {$A$}
+		(-A) circle (1.5pt) node[below left] {$-A$}
+		(O) circle (1.5pt) node[below] {$O$}
+		(0,4) circle (1.5 pt) node[above left] {$W_\text{tmax}$}
+		;
+	\end{tikzpicture}
+	
+}
+\begin{itemize}
+	\item Công thức cho biết sự biến thiên của thế năng theo li độ $x$.
+	\item Đồ thị $W_\text{t}$ theo $x$ là parabol bề lõm hướng lên, đạt giá trị cực đại tại $x = \pm A$:
+	\[
+	W_{\text{tmax}} =W_{\text{đmax}}= \dfrac{1}{2} m \omega^2 A^2
+	\]
+	\item Khi vật đi từ vị trí cân bằng đến vị trí biên, thế năng từ $0$ tăng đến giá trị cực đại.
+	\item Khi vật đi từ vị trí biên đến vị trí cân bằng, thế năng từ cực đại giảm đến $0$.
+\end{itemize}
+\subsubsection{Cơ năng}
+\begin{center}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\def\xmin{-4}
+		\def\xmax{4}
+		\def\ymin{0}
+		\def\ymax{5}
+		\def\tenx{$x$}
+		\def\teny{$W$}
+		\def\R{3}
+		\path
+		(0,0) coordinate (O)
+		+(0:\R) coordinate (A)
+		+(180:\R) coordinate (-A)
+		;
+		%		\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+		\draw[ultra thick,orange] (-A) parabola bend (0,4) (A);
+		\draw[ultra thick,blue] (-\R,4) parabola bend (0,0) (\R,4);
+		\draw[ultra thick,red] (-\R,4) -- (\R,4);
+		%Vẽ hệ trục
+		\draw[->] (\xmin,0)--(0,0)--(\xmax,0) node[below]{\tenx};
+		\draw[->] (0,0)--(0,\ymax) node[right]{\teny};
+		
+		\draw[dashed,thin] (-A)--++(0,4) (A)--++(0,4);
+		\fill
+		(A) circle (1.5pt) node[below right] {$A$}
+		(-A) circle (1.5pt) node[below left] {$-A$}
+		(O) circle (1.5pt) node[below] {$O$}
+		(0,4) circle (1.5 pt)
+		
+		;
+		\draw[thin]
+		(2.6,1)--++(30:.7) node[right] {$W_\text{đ}$}
+		(2.6,3)--++(30:.7) node[right] {$W_\text{t}$}
+		(2,4)--++(30:.7) node[right] {$W$}
+		;
+	\end{tikzpicture}
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		% Định nghĩa các biến
+		\def\A{2}         % Biên độ
+		\def\w{pi/1.5}    % Tần số góc (rad/s)
+		\def\p{0}         % Pha ban đầu (rad)
+		\pgfmathsetmacro \T{2*pi/\w} % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+		\pgfmathsetmacro \xk{1/\w*(pi/2-\p+1*pi)} %cho k bằng số nguyên 0,1,2,3 
+		\pgfmathsetmacro \yk{1/\w*(pi/2-\p+2*pi)} %cho k bằng số nguyên 0,1,2,3 
+		
+		\def\xmax{7}
+		\def\xmin{0}
+		\def\ymax{5}
+		\def\ymin{0}
+		% Grid
+		%		\draw[very thin,gray!30] (0,\ymin) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+		
+		% Trục
+		\draw[-stealth,thick] (\xmin,0) -- (\xmax,0) node[below] {$t$};
+		\draw[-stealth,thick] (0,\ymin) -- (0,\ymax) node[right] {};
+		
+		% Đồ thị li độ với biến
+		\draw[domain=0:6.75,samples=100,blue,ultra thick]
+		plot (\x,{\A+\A*cos(deg(\w*\x+\p))}) node[above] {};
+		\draw[domain=0:6.75,samples=100,orange,ultra thick]
+		plot (\x,{\A+\A*cos(deg(\w*\x+\p+pi))}) node[above] {};
+		\draw[domain=0:6.75,samples=100,red,ultra thick] (0,4)--++(6.75,0);
+		
+		
+		
+		
+		%Nhãn trục Ox
+		\foreach \x/\g/\l in {1/-90/5,2/-90/10,3/-90/15,4/-90/20,5/-90/25}
+		\fill (\x,0) circle (0pt) + (\g:3mm) node {};
+		%Nhãn trục Oy
+		\foreach \y/\g/\l in {2/180/\dfrac{W}{2}}
+		\fill (0,\y) circle (1.5pt) + (\g:3mm) node {$\l$};
+		
+		
+		
+		
+		%Đường gióng biên độ
+		\draw[dashed,thin] 
+		(0,2)--++(\xmax,0)
+		;
+		
+		\draw[thin]
+		(1.75,3.8)--++(45:1) node[above right] {$W_\text{đ}$}
+		(3.25,3.8)--++(45:1) node[above right] {$W_\text{t}$}
+		(1,4)--++(45:.7) node[above right] {$W$}
+		;
+		\fill (0,0) circle (1.5pt) node[left] {$O$};
+		\foreach \x/\l in {0/,1.5/\dfrac{T}{4},3/\dfrac{T}{2},4.5/\dfrac{3T}{4},6/T} \fill (\x,0) circle (1.5pt) node[below] {$\l$};
+	\end{tikzpicture}
+	
+\end{center}
+\begin{itemize}
+	\item Trong dao động điều hòa, động năng và thế năng của vật liên tục chuyển hóa qua lại lẫn nhau.
+	\item Tổng cơ năng (động năng + thế năng) luôn được bảo toàn:
+	\[
+	W = W_{\text{đ}} + W_{\text{t}} = \dfrac{1}{2} m \omega^2 A^2
+	\]
+	\item Đồ thị cơ năng - thời gian là đường thẳng song song với trục $Ot$.
+	\item Trong một chu kì, có bốn lần $W_\text{đ}=W_\text{t}$.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Chu kì biến đổi của động năng và thế năng bằng nửa chu kì dao động của vật: 
+		\[
+		T_{\text{NL}} = \dfrac{T}{2}; \quad f_{\text{NL}} = 2f; \quad \omega_{\text{NL}} = 2\omega
+		\]
+		\item Khi $W_\text{đ} = n\,W_\text{t}$ thì:
+		\begin{enumerate}
+			\item Li độ của vật
+			\[
+			\begin{aligned}
+				& W = W_\text{đ} + W_\text{t} = n W_\text{t} + W_\text{t} = (n+1) W_\text{t} \\
+				& \dfrac{1}{2}m\omega^2A^2 = (n+1)\cdot\dfrac{1}{2}m\omega^2 x^2 \\
+				& \Rightarrow x = \pm \dfrac{A}{\sqrt{n+1}} = \pm \dfrac{v_{\max}}{\omega\sqrt{n+1}}
+			\end{aligned}
+			\]
+			\item Vận tốc của vật
+			\[
+			\begin{aligned}
+				& W = W_\text{đ} + W_\text{t} =  W_\text{đ} + \dfrac{1}{n}\cdot W_\text{t} = \dfrac{n+1}{n}\cdot W_\text{đ} \\
+				& \dfrac{1}{2}m\omega^2A^2 = \dfrac{n+1}{n}\cdot\dfrac{1}{2}mv^2 \\
+				& \Rightarrow v = \pm \omega A \sqrt{\dfrac{n}{n+1}}= \pm v_{\max}\sqrt{\dfrac{n}{n+1}}
+			\end{aligned}
+			\]
+		\end{enumerate}
+		\item Khoảng thời gian giữa hai lần $W_\text{đ}=W_\text{t}$ là $\Delta t =\dfrac{T}{4}$.
+	\end{itemize}
+\end{luuy}
+
+\subsubsection{Cơ năng của con lắc lò xo}
+\begin{enumerate}
+	\item Cấu tạo
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\h{1}
+			\def\l{6}
+			\path
+			(0,0) coordinate (O)
+			+(0,\h) coordinate (A)
+			+(\l,0) coordinate (B)
+			(B)+(0,\h) coordinate (C)
+			;
+			%[pattern = north east lines]
+			\fill[pattern = north east lines] (A)--++(-.25,0)--++(0,-\h-.25)--++(\l+.25,0)--++(0,.25)--++(-\l,0)--cycle;
+			\draw[thick] (A)--(O)--(B);
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (r) at (3,0) {$m$};
+			\draw[decorate, decoration={coil, aspect=0.3, segment length=1.2mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (0,.5) -- (r.180) node[above=2mm,midway] {$k$};
+		\end{tikzpicture}
+	\end{center}
+	\item Động năng của con lắc lò xo
+	\[W_\text{đ}=\dfrac{1}{2} m v^2=\dfrac{1}{2} m \omega^2\left(A^2-x^2\right)=\dfrac{1}{2} k\left(A^2-x^2\right).
+	\]
+	\item Thế năng của con lắc lò xo
+	\[W_\text{t}=\dfrac{1}{2}kx^2\]
+	\item Tần số góc và chu kì
+	\[
+	\omega=\sqrt{\dfrac{k}{m}} \Rightarrow T=2\pi\sqrt{\dfrac{k}{m}}
+	\]
+	\item Cơ năng
+	\[
+	\begin{aligned}
+		W &= W_{\text{đ}} + W_{\text{t}} \\
+		&= \dfrac{1}{2}mv^2 + \dfrac{1}{2}kx^2 \\
+		&= \dfrac{1}{2}m\omega^2 A^2 = \dfrac{1}{2}kA^2 \\
+		&= \text{hằng số}.
+	\end{aligned}
+	\]
+\end{enumerate}
+
+%
+%\subsubsection{Cơ năng của con lắc đơn}
+%\begin{enumerate}
+%	\item Cấu tạo
+%	\begin{center}
+%		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\def\h{1}
+%			\def\l{6}
+%			\path
+%			(0,0) coordinate (O)
+%			+(0,\h) coordinate (A)
+%			+(\l,0) coordinate (B)
+%			(B)+(0,\h) coordinate (C)
+%			;
+%			%[pattern = north east lines]
+%			\fill[pattern = north east lines] (A)--++(-.25,0)--++(0,-\h-.25)--++(\l+.25,0)--++(0,.25)--++(-\l,0)--cycle;
+%			\draw[thick] (A)--(O)--(B);
+%			
+%			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (r) at (3,0) {$m$};
+%			\draw[decorate, decoration={coil, aspect=0.3, segment length=1.2mm, amplitude=2mm, pre length=3mm, post length=3mm},black] (0,.5) -- (r.180) node[above=2mm,midway] {$k$};
+%		\end{tikzpicture}
+%	\end{center}
+%	\item Động năng của con lắc lò xo
+%	\[W_\text{đ}=\dfrac{1}{2} m v^2=\dfrac{1}{2} m \omega^2\left(A^2-x^2\right)=\dfrac{1}{2} k\left(A^2-x^2\right).
+%	\]
+%	\item Thế năng của con lắc lò xo
+%	\[W_\text{x}=\dfrac{1}{2}kx^2\]
+%	\item Tần số góc và chu kì
+%	\[
+%	\omega=\sqrt{\dfrac{k}{m}} \Rightarrow T=2\pi\sqrt{\dfrac{k}{m}}
+%	\]
+%	\item Cơ năng
+%	\[
+%	\begin{aligned}
+%		W &= W_{\text{đ}} + W_{\text{t}} \\
+%		&= \dfrac{1}{2}mv^2 + \dfrac{1}{2}kx^2 \\
+%		&= \dfrac{1}{2}m\omega^2 A^2 = \dfrac{1}{2}kA^2 \\
+%		&= \text{hằng số}.
+%	\end{aligned}
+%	\]
+%\end{enumerate}
+
+
+\subsubsection{Cơ năng của con lắc đơn}
+\begin{enumerate}
+	\item Cấu tạo
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\h{.25}
+			\def\l{4}
+			%Giá treo
+			\path (1,0) coordinate (A);
+			\fill[pattern = north east lines] (0,0) rectangle ++(2,.25);
+			\draw[thick] (0,0)--(2,0);
+			%
+			\draw[dashed] (1,0)--++(-90:\l) coordinate (O) node[below] {$O$} node[below=0.5cm] {$W_\text{t}=0$};
+			\draw[dashed] 
+			(1,-\l) arc (-90:-50:\l)
+			(1,-\l) arc (-90:-130:\l)
+			;
+			\draw (1,0)--++(-60:\l) coordinate (M) node[midway,right] {$l$};
+			\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = O--A--M};
+			\path (O)--(M) node[midway,below,sloped] {li độ dài $s$};
+			\draw[thin] (1.1,-.3)--++(0:1) node[right] {li độ góc $\alpha$}
+			;
+			
+			\node[circle,draw, fill = gray!10, anchor = center, minimum size = .5cm] (c) at (M) {};
+		\end{tikzpicture}
+	\end{center}
+	\item Động năng của con lắc đơn
+	\[
+		W_{\text{đ}} = \dfrac{1}{2}mv^2
+	\]
+	\item Thế năng của con lắc đơn
+	\begin{itemize}
+		\item $W_\text{t} = mgl(1 - \cos\alpha)$.
+		\item Ta có $1 - \cos\alpha = 2\sin^2\dfrac{\alpha}{2}$, với $\alpha$ nhỏ, thì $\sin\dfrac{\alpha}{2} \approx \dfrac{\alpha}{2}$.
+		\item Suy ra $W_\text{t} = mgl \dfrac{\alpha^2}{2}$, với $\alpha = \dfrac{s}{l}$, thì $W_\text{t} =mgl \dfrac{s^2}{2l^2} = \dfrac{1}{2}m \dfrac{g}{l} s^2$
+	\end{itemize}
+	\item Tần số góc và chu kì
+	\[
+	\omega=\sqrt{\dfrac{g}{l}} \Rightarrow T=2\pi\sqrt{\dfrac{l}{g}}
+	\]
+	\item Cơ năng
+	\[
+	\begin{aligned}
+		&\text{W}_\text{t} = \dfrac{1}{2}m\omega^2 A^2 \cos^2(\omega t + \varphi)\\
+		&\text{W}_\text{đ} = \dfrac{1}{2}mv^2 = \dfrac{1}{2}m\omega^2 A^2 \sin^2(\omega t + \varphi)\\
+		&W = \dfrac{1}{2}m\omega^2 A^2 = \text{hằng số}
+	\end{aligned}
+	\]
+\end{enumerate}

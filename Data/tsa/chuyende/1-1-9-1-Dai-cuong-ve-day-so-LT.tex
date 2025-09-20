@@ -1,0 +1,90 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{ĐẠI CƯƠNG VỀ DÃY SỐ}
+	{\chuyende}
+	{1.1.9.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Định nghĩa dãy số}
+\begin{kttt}
+	\begin{itemize}
+		\item Mỗi hàm số $u$ xác định trên tập các số nguyên dương $\mathbb{N}^{\star}$ được gọi là một \emph{dãy số vô hạn} (gọi tắt là dãy số), kí hiệu là $u=u(n)$.
+		\item Ta thường viết $u_n$ thay cho $u(n)$ và kí hiệu dãy số $u=u(n)$ bởi $\left(u_n\right)$, do đó dãy số $\left(u_n\right)$ được viết dưới dạng khai triển $u_1, u_2, u_3, \ldots, u_n, \ldots$
+		\item Số $u_1$ gọi là \emph{số hạng đầu}, $u_n$ là số hạng thứ $n$ và gọi là \emph{số hạng tổng quát} của dãy số số.
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Nếu $\forall n \in \mathbb{N}^*, u_n=c$ thì $\left(u_n\right)$ được gọi là dãy số không đổi.
+	\end{itemize}
+\end{luuy}
+
+\begin{kttt} 
+	\begin{itemize}
+		\item Mỗi hàm số $u$ xác định trên tập $M=\left\lbrace 1 ; 2 ; 3 ; \ldots, m\right\rbrace$ với $m \in \mathbb{N}^{\star}$ được gọi là một \emph{dãy số hữu hạn}.
+		\item Dạng khai triển của dãy số số hữu hạn là $u_1, u_2, \ldots, u_m$. Số $u_1$ gọi là \emph{số hạng đầu}, số $u_m$ gọi là \emph{số hạng cuối}.
+	\end{itemize}
+\end{kttt}
+
+\subsubsection{Các cách cho một dãy số}
+\begin{luuy}
+	Một dãy số có thể cho bằng:
+	\begin{itemize}
+		\item Liệt kê các số hạng (chỉ dùng cho các dãy hữu hạn và có ít số hạng);
+		\item Công thức của số hạng tổng quát;
+		\item Phương pháp mô tả;
+		\item Phương pháp truy hồi.
+	\end{itemize}
+\end{luuy}
+
+\begin{luuy}
+	\begin{itemize}
+		\item Dãy số gồm tất cả các số nguyên tố ở Ví dụ 4 được cho bởi phương pháp mô tả (số hạng thứ $n$ là số nguyên tố thứ $n$). Cho đến nay người ta vẫn chưa biết có hay không một công thức tính số nguyên tố thứ $n$ theo $n$ (với $n$ bất kì), hoặc là một hệ thức tính số nguyên tố thứ $n$ theo một vài số nguyên tố đứng trước nó.
+	\end{itemize}
+\end{luuy}
+
+\begin{note}
+	\begin{itemize}
+		\item Để có hình ảnh trực quan về dãy số, ta thường biểu diễn các số hạng của nó trên trục số. Chẳng hạn, xét dãy số $\left(u_n\right)$ với $u_n=\dfrac{(-1)^n}{2^n}$. Năm số hạng đầu của dãy số số này là $u_1=-\dfrac{1}{2},$ $ u_2=\dfrac{1}{4},$ $ u_3=-\dfrac{1}{8},$ $ u_4=\dfrac{1}{16},$ $ u_5=-\dfrac{1}{32}$ và được biểu diễn trên trục số như sau:
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=6, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{-1.1}\def\xmax{1.1}
+			\draw[->] (\xmin,0)--(\xmax,0) node[below] {\footnotesize $x$};
+			\foreach \x in {-1,0,1}\draw (\x,0.025)--(\x,-0.025)node [below] {\footnotesize $\x$};
+			\foreach \x in {-0.9,-0.8,...,-.1}\draw (\x,0.025)--(\x,-0.025);
+			\foreach \x in {0.1,0.2,...,1}\draw (\x,0.025)--(\x,-0.025);
+			\foreach \x in {-0.5}\draw[line width=2] (\x,-0.05)--(\x,0.05) node [above] {\footnotesize $-\dfrac{1}{2}$};
+			\foreach \x in {-0.125}\draw[line width=2] (\x,-0.05)--(\x,0.05) node [above] {\footnotesize $-\dfrac{1}{8}$};
+			\foreach \x in {-0.03125}\draw[line width=2] (\x,-0.05)--(\x,0.05) node [above] {\footnotesize $-\dfrac{1}{32}$};
+			\foreach \x in {0.0625}\draw[line width=2] (\x,-0.05)--(\x,0.05) node [above] {\footnotesize $\dfrac{1}{16}$};
+			\foreach \x in {0.25}\draw[line width=2] (\x,-0.05)--(\x,0.05) node [above] {\footnotesize $\dfrac{1}{4}$};
+			\foreach \x in {-0.5}\draw[line width=2] (\x,0.05)--(\x,-0.05) node [below] {\footnotesize $u_1$};
+			\foreach \x in {-0.125}\draw[line width=2] (\x,0.05)--(\x,-0.05) node [below] {\footnotesize $u_3$};
+			\foreach \x in {-0.03125}\draw[line width=2] (\x,0.05)--(\x,-0.05) node [below] {\footnotesize $u_5$};
+			\foreach \x in {0.0625}\draw[line width=2] (\x,0.05)--(\x,-0.05) node [below] {\footnotesize $u_4$};
+			\foreach \x in {0.25}\draw[line width=2] (\x,0.05)--(\x,-0.05) node [below] {\footnotesize $u_2$};
+		\end{tikzpicture}
+	\end{center}
+\end{note}
+\subsubsection{Dãy số tăng, dãy số giảm và dãy số bị chặn}
+\begin{itemize}
+	\item Dãy số $\left(u_{n}\right)$ được gọi là dãy số tăng nếu ta có $u_{n+1}>u_{n}$ với mọi $n \in \mathbb{N}^{*}$.
+	\item Dãy số $\left(u_{n}\right)$ được gọi là dãy số giảm nếu ta có $u_{n+1}<u_{n}$ với mọi $n \in \mathbb{N}^{*}$.
+\end{itemize}
+\begin{note}
+	\begin{itemize}
+		\item Dãy số $\left(u_{n}\right)$ được gọi là bị chặn trên nếu tồn tại một số $M$ sao cho
+		$u_{n} \leq M$ với mọi $n \in \mathbb{N}^{*}$.
+		\item Dãy số $\left(u_{n}\right)$ được gọi là bị chặn dưới nếu tồn tại một số $m$ sao cho
+		$u_{n} \geq m$ với mọi $n \in \mathbb{N}^{*}$.
+		\item Dãy số $\left(u_{n}\right)$ được gọi là bị chặn nếu nó vừa bị chặn trên vừa bị chặn dưới, tức là tồn tại các số $m$, $ M$ sao cho $m \leq u_{n} \leq M$ với mọi $n \in \mathbb{N}^{*}$.
+	\end{itemize}
+\end{note}
+
+\end{tomtat}

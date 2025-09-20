@@ -1,0 +1,851 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{TỔNG BA GÓC TRONG MỘT TAM GIÁC}
+	{TOÁN 7}
+	{\namhoc}
+\end{name}
+%\section{TỔNG BA GÓC TRONG TAM GIÁC}
+\subsection{TÓM TẮT LÍ THUYẾT}
+\subsubsection{Định lí}
+\begin{dl}%[Tổng ba góc của tam giác]
+	Trong một tam giác, tổng ba góc trong bằng $180^\circ$.
+\end{dl}
+\textbf{\textit{Lưu ý:}}
+\begin{itemize}
+	\item Tam giác có ba góc nhọn gọi là tam giác nhọn.
+	\item Tam giác có một góc tù gọi là tam giác tù.
+	\item Tam giác có một góc vuông gọi là tam giác vuông. \\
+	Trong tam giác vuông, hai góc nhọn phụ nhau (tổng hai góc nhọn bằng $90^\circ$).
+\end{itemize}
+\begin{center}
+	\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+		\path (0,0) coordinate (A)
+		(0:3) coordinate (B)
+		(65:2) coordinate (C)
+		($(A)!.5!(B)$) coordinate (n)
+		;
+		\draw (A)--(B)--(C)--cycle
+		(n)node[shift={(-90:.2)},scale=.8]{Tam giác nhọn}
+		;
+	\end{tikzpicture} \qquad
+	\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+		\path (0,0) coordinate (A)
+		(0:3) coordinate (B)
+		(35:1.5) coordinate (C)
+		($(A)!.5!(B)$) coordinate (n)
+		;
+		\draw (A)--(B)--(C)--cycle
+		(n)node[shift={(-90:.2)},scale=.8]{Tam giác tù}
+		;
+	\end{tikzpicture} \qquad
+	\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+		\path (0,0) coordinate (A)
+		(0:3) coordinate (B)
+		(90:2) coordinate (C)
+		($(A)!.5!(B)$) coordinate (n)
+		;
+		\draw (A)--(B)--(C)--cycle
+		(n)node[shift={(-90:.2)},scale=.8]{Tam giác vuông}
+		;
+		\draw pic[draw,angle radius=2mm]{right angle=B--A--C};
+	\end{tikzpicture}
+\end{center}
+\subsubsection{Góc ngoài tam giác}
+\begin{dn}
+	Trong tam giác $ABC$, gọi $Bx$ là tia đối của tia $BC$ thì góc $\widehat{ABx}$ là góc ngoài tam giác tại đỉnh $B$ của $\triangle ABC$.
+\end{dn}
+\immini{
+	Góc ngoài tam giác có số đo bằng tổng số đo hai góc không kề với nó. \\
+	Công thức \fbox{$\widehat{xBA}=\widehat{A}+\widehat{C}$}.
+}
+{
+	\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+		\path (0,0) coordinate (A)
+		(0:3) coordinate (B)
+		(70:2) coordinate (C)
+		($(A)!.5!(B)$) coordinate (n)
+		($(B)!-.2!(C)$) coordinate (x)
+		;
+		\draw (A)--(B)--(C)--cycle
+		(B)node[shift={(-150:.8)},scale=.7]{góc ngoài}--(x)
+		;
+		\draw pic[draw,angle radius=2mm]{angle=A--B--x};
+		\foreach \a/\b in {A/180,B/30,C/30,x/0}{
+			\fill ($(\a)+(\b:2mm)$)node[scale=.8]{$\a$};
+		}
+	\end{tikzpicture}
+}	
+
+\subsection{CÁC DẠNG BÀI TẬP}
+\begin{dang}{Tính số đo các góc}
+	Áp dụng định lí tổng ba góc trong của tam giác.
+\end{dang}
+\begin{bt}
+	Tính số đo $x, y, z$ trong các hình vẽ sau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (A)
+			(0:3) coordinate (B)++(135:.1) coordinate (c)
+			(80:.1) coordinate (c')
+			(intersection of A--c' and B--c) coordinate (C)
+			;
+			\draw (A)--(B)--(C)--cycle;
+			\foreach \a/\b/\c in {A/30/$80^\circ$,B/162/$45^\circ$,C/-80/$x$}{
+				\fill (\a)node[shift={(\b:.4)},scale=.7]{\c};
+			}
+		\end{tikzpicture} \qquad
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (A)
+			(90:2.5) coordinate (C)++(-60:.1) coordinate (c)
+			(0:.1) coordinate (c')
+			(intersection of A--c' and C--c) coordinate (B)
+			;
+			\draw pic[draw,angle radius=2mm]{right angle=B--A--C};
+			\draw (A)--(B)--(C)--cycle;
+			\foreach \a/\b/\c/\j in {B/155/$y$/.3,C/-75/$30^\circ$/.8}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+		\end{tikzpicture} \qquad
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (A)
+			(0:3) coordinate (B)++(155:.1) coordinate (c)
+			(125:.1) coordinate (c')
+			(intersection of A--c' and B--c) coordinate (C)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=B--A--C};
+			\draw (A)--(B)--(C)--cycle;
+			\foreach \a/\b/\c/\j in {A/60/$z$/.2,B/170/$25^\circ$/.7,C/-40/$30^\circ$/.8}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Áp dụng định lí tổng ba góc trong tam giác, ta có
+		\begin{itemize}
+			\item $x+40^\circ+85^\circ=180^\circ \Rightarrow x=180^\circ-40^\circ-85^\circ=55^\circ$.
+			\item $y+30^\circ+90^\circ=180^\circ \Rightarrow y=180^\circ-90^\circ-30^\circ=60^\circ$.
+			\item $z+30^\circ+25^\circ=180^\circ \Rightarrow z=180^\circ-30^\circ-25^\circ=125^\circ$.
+		\end{itemize}
+	}
+\end{bt}
+
+\begin{bt}
+	Tính số đo các góc còn lại trong tam giác sau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (A)
+			(0:3) coordinate (B)++(150:.1) coordinate (c)
+			(120:.1) coordinate (c')
+			(intersection of A--c' and B--c) coordinate (C)
+			;
+			\draw (A)--(B)--(C)--cycle;
+			\foreach \a/\b/\c in {A/40/$120^\circ$,B/165/$x$,C/-45/$x$}{
+				\fill (\a)node[shift={(\b:.45)},scale=.7]{\c};
+			}
+		\end{tikzpicture} \hspace{2cm}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (A)
+			(0:5) coordinate (B)++(155:.1) coordinate (c)
+			(90:.1) coordinate (c')
+			(intersection of A--c' and B--c) coordinate (C)
+			;
+			\draw pic[draw,angle radius=2mm]{right angle=B--A--C};
+			\draw (A)--(B)--(C)--cycle;
+			\foreach \a/\b/\c/\j in {B/170/$y$/.7,C/-60/$2y$/.4}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Áp dụng định lí tổng ba góc trong tam giác, ta có
+		\begin{itemize}
+			\item $x+x+120^\circ=180^\circ \Rightarrow 2x=60^\circ \Rightarrow x=60^\circ:2=30^\circ$.
+			\item $2y+y+90^\circ=180^\circ \Rightarrow 3y=90^\circ \Rightarrow y=90^\circ:3=30^\circ$.
+		\end{itemize}
+	}
+\end{bt}
+
+\begin{dang}{Dựa vào tính chất góc ngoài để tính các góc trong tam giác}
+	
+\end{dang}
+\begin{bt}
+	Tính số đo $x, y,z$ trong tam giác.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:3) coordinate (C)++(150:.1) coordinate (a)
+			(60:.1) coordinate (c')
+			(intersection of B--c' and C--a) coordinate (A)
+			($(C)+(-30:1)$) coordinate (m)
+			;
+			\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			(C)--(m)
+			($(B)!.5!(C)$)node[shift={(-90:.5)}]{a)}
+			;
+			\foreach \a/\b/\c/\j in {B/30/$x$/.25,C/165/$y$/.45,C/240/$150^\circ$/.3,m/-90/$m$/.2}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {A/90,B/180,C/30}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture} \hspace{2cm}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (N)
+			(0:5) coordinate (P)++(155:.1) coordinate (p)
+			(20:.1) coordinate (n)
+			(intersection of N--n and P--p) coordinate (M)
+			($(P)!1.35!(M)$) coordinate (t)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=B--A--C};
+			\draw (N)--(P)--(M)--cycle
+			(M)--(t)node[above]{$t$}
+			($(N)!.5!(P)$)node[shift={(-90:.5)}]{b)}
+			;
+			\foreach \a/\b/\c/\j in {N/10/$z$/.7,M/180/$100^\circ$/.6,P/165/$4z$/.6}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {N/180,P/0,M/20}{
+				\fill[black] (\a)circle(.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Áp dụng tính chất góc ngoài của tam giác, ta có
+			$$x+90^\circ=150^\circ \Rightarrow x=60^\circ.$$
+			Do $\triangle ABC$ vuông tại $A$ nên ta có
+			$$x+y=90^\circ \Rightarrow y=90^\circ-x=30^\circ.$$
+			\item Áp dụng tính chất góc ngoài của tam giác, ta có
+			$$z+4z=100^\circ \Rightarrow 5z=100^\circ \Rightarrow z=100^\circ:5=20^\circ.$$
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	Tính số đo $x, y,z$ trong các hình vẽ sau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (M)
+			(0:4) coordinate (m)++(180:1) coordinate (N)++(100:.1) coordinate (Nn)
+			(50:.1) coordinate (Mm)
+			(intersection of M--Mm and N--Nn) coordinate (P)
+			(20:.1) coordinate (Mmm)
+			(intersection of M--Mmm and N--P) coordinate (I)
+			;
+			%			\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			%			\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (M)--(N)--(P)--cycle
+			(N)--(m)node[below]{$m$} (M)--(I)
+			($(M)!.5!(m)$)node[shift={(-90:.5)}]{a)}
+			;
+			\foreach \a/\b/\c/\j in {M/10/$y$/.7,M/35/$x$/.5,N/40/$100^\circ$/.3,P/-102/$50^\circ$/.45,I/-120/$80^\circ$/.3}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {M/180,N/-120,P/30,I/30}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture} \hspace{2cm}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (F)
+			(0:3) coordinate (E)++(90:.1) coordinate (Ee)
+			(35:.1) coordinate (Ff)
+			(intersection of F--Ff and E--Ee) coordinate (D)
+			($(F)!1.2!(D)$) coordinate (m)
+			;
+			\draw pic[draw,angle radius=2mm]{right angle=D--E--F};
+			\draw (F)--(E)--(D)--cycle
+			(D)--(m)node[above]{$m$}
+			($(F)!.5!(E)$)node[shift={(-90:.5)}]{b)}
+			;
+			\foreach \a/\b/\c/\j in {F/17/$z$/.5,D/-120/$y$/.4,D/-20/$125^\circ$/.5}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {F/180,E/-30,D/120}{
+				\fill[black] (\a)circle(.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Áp dụng tính chất góc ngoài của tam giác $NMI$, ta có
+			$$y+80^\circ=100^\circ \Rightarrow y=20^\circ.$$
+			Áp dụng tính chất góc ngoài của tam giác $MIP$, ta có
+			$$x+50^\circ=80^\circ \Rightarrow x=30^\circ.$$
+			\item Áp dụng tính chất góc ngoài của tam giác, ta có
+			$$z+90^\circ=125^\circ \Rightarrow z=35^\circ.$$
+			Do $\triangle FED$ vuông tại $E$ nên ta có
+			$$z+y=90^\circ \Rightarrow y=90^\circ-z=55^\circ.$$
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	Tính số đo các góc trong tam giác $ABC$ trong mỗi trường hợp sau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:4) coordinate (C)++(120:.1) coordinate (Cc)
+			(80:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			($(B)!1/3!(A)$) coordinate (M)
+			($(C)!1/3!(A)$) coordinate (N)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			(N)--(M)
+			($(B)!.5!(C)$)node[shift={(-90:.4)}]{$MN\parallel BC$}
+			($(B)!.5!(C)$)node[shift={(-90:1)}]{a)}
+			;
+			\foreach \a/\b/\c/\j in {M/30/$80^\circ$/.3,A/-80/$40^\circ$/.6}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {M/180,N/30,A/40,B/210,C/-30}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture} \hspace{2cm}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:6) coordinate (C)++(110:.1) coordinate (Cc)
+			(35:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			($(B)!2/3!(A)$) coordinate (M)
+			($(C)!2/3!(A)$) coordinate (N)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			(M) to[add=0 and .5](N)
+			($(B)!.5!(C)$)node[shift={(-90:.4)}]{$MN\parallel BC$}
+			($(B)!.5!(C)$)node[shift={(-90:1)}]{b)}
+			;
+			\foreach \a/\b/\c/\j in {M/15/$35^\circ$/.5,N/30/$110^\circ$/.3}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {M/-60,N/-130,A/40,B/210,C/-30}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Ta có	$MN\parallel BC \Rightarrow \widehat{B}=\widehat{M}=80^\circ$ (đồng vị). \\
+			Áp dụng định lí tổng ba góc trong $\triangle ABC$, ta có
+			$$
+			\widehat{A}+\widehat{B}+\widehat{C}=180^\circ
+			\Rightarrow \widehat{C}=180^\circ-\widehat{A}-\widehat{B}
+			=60^\circ.
+			$$
+			\item Áp dụng tính chất góc ngoài của $\triangle AMN$, ta có
+			$$\widehat{A}+\widehat{M}=100^\circ \Rightarrow \widehat{A}=100^\circ-35^\circ=65^\circ.$$
+			Mặt khác ta có $\widehat{N}+100^\circ=180^\circ$ (hai góc kề bù).\\
+			Suy ra $\widehat{N}=180^\circ-100^\circ=80^\circ$. \\
+			Do $MN\parallel BC$ nên $\widehat{B}=\widehat{M}=35^\circ$ và $\widehat{C}=\widehat{N}=80^\circ$ (cặp góc đồng vị).
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	Tính số đo các góc trong tam giác $MNP$ trong mỗi trường hợp sau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (N)
+			(0:4) coordinate (P)++(150:.1) coordinate (Pp)
+			(60:.1) coordinate (Nn)
+			(intersection of Nn--N and Pp--P) coordinate (M)
+			($(N)!1/3!(P)$) coordinate (K)
+			($(M)!1/3!(P)$) coordinate (H)
+			;
+			\draw pic[draw,angle radius=2mm]{right angle=K--H--P};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (N)--(M)--(P)--cycle
+			(H)--(K)
+			($(K)!.5!(P)$)node[shift={(-90:.3)}]{$MN\parallel HK$}
+			%($(N)!.5!(P)$)node[shift={(-90:1)}]{a)}
+			;
+			\foreach \a/\b/\c/\j in {K/130/$120^\circ$/.3}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {M/40,N/200,P/-40,K/-90,H/20}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture} \hspace{2cm}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (N)
+			(0:4) coordinate (P)++(140:.1) coordinate (Pp)
+			(55:.1) coordinate (Nn)
+			(intersection of Nn--N and Pp--P) coordinate (M)
+			(180:1) coordinate (E)
+			($(M)!1.4!(P)$) coordinate (y)
+			($(N)!1.4!(P)$) coordinate (x)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=K--H--P};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (N)--(M)--(P)--cycle
+			(E)--(N)
+			(P)--(x)node[above, scale=.8]{$x$}
+			(P)--(y)node[right, scale=.8]{$y$}
+			%($(E)!.5!(x)$)node[shift={(-90:.3)}]{$MN\parallel HK$}
+			%($(E)!.5!(x)$)node[shift={(-90:1)}]{b)}
+			;
+			\foreach \a/\b/\c/\j in {N/130/$125^\circ$/.3,P/-18/$40^\circ$/.6}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {M/40,N/-90,P/-120,E/-90}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Áp dụng tính chất góc ngoài của $\triangle KHP$, ta có
+			$$
+			\widehat{P}+90^\circ=120^\circ
+			\Rightarrow \widehat{P}=120^\circ-90^\circ
+			=30^\circ.
+			$$
+			Do $\triangle KHP$ vuông tại $H$ nên ta có
+			$$\widehat{HKP}+\widehat{P}=90^\circ \Rightarrow \widehat{HKP}=90^\circ-30^\circ=60^\circ.$$
+			Mà $KH\parallel NM$ nên $\widehat{N}=\widehat{HKP}=60^\circ$ và $\widehat{M}=\widehat{KHP}=90^\circ$ (cặp góc đồng vị).
+			\item Tại đỉnh $P$, ta có $\widehat{NPM}=\widehat{xPy}=40^\circ$ (góc đối đỉnh). \\
+			Áp dụng tính chất góc ngoài của $\triangle MNP$, ta có
+			$$\widehat{P}+\widehat{M}=125^\circ \Rightarrow \widehat{M}=125^\circ-40^\circ=85^\circ.$$
+			Mặt khác ta có $\widehat{N}+125^\circ=180^\circ$ (hai góc kề bù).\\
+			Suy ra $\widehat{N}=180^\circ-125^\circ=55^\circ$.
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	Cho hình vẽ sau.
+	\immini{
+		\begin{enumEX}{1}
+			\item Vẽ các góc ngoài tại đỉnh $A, B, C$ của $\triangle ABC$.
+			\item Tính số đo các góc ngoài tại đỉnh $A, B, C$ của $\triangle ABC$. Tính tổng số đo các góc ngoài của $\triangle ABC$.
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:4) coordinate (C)++(150:.1) coordinate (Cc)
+			(80:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=K--H--P};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			;
+			\foreach \a/\b/\c/\j in {B/35/$80^\circ$/.3,C/168/$30^\circ$/.7}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {A/40,B/200,C/-40}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Góc ngoài tại đỉnh $A, B, C$ của $\triangle ABC$ là $\widehat{cAB}; \widehat{aBC}; \widehat{bCA}$.
+			\item Áp dụng định lí tổng ba góc trong của $\triangle ABC$, ta có
+			\immini{
+				$$\widehat{A}+\widehat{B}+\widehat{C}=180^\circ 
+				\Rightarrow \widehat{A}=180^\circ-\widehat{B}-\widehat{C}
+				=70^\circ.$$
+				Áp dụng tính chất góc kề bù, ta có
+				\begin{itemize}
+					\item $\widehat{cAB}=180^\circ-\widehat{A}=110^\circ$.
+					\item $\widehat{aBC}=180^\circ-\widehat{B}=100^\circ$.
+					\item $\widehat{bCA}=180^\circ-\widehat{C}=150^\circ$.
+				\end{itemize}
+			}
+			{
+				\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+					\path (0,0) coordinate (B)
+					(0:4) coordinate (C)++(150:.1) coordinate (Cc)
+					(80:.1) coordinate (Bb)
+					(intersection of Bb--B and Cc--C) coordinate (A)
+					($(A)!1.3!(B)$) coordinate (a)
+					($(B)!1.2!(C)$) coordinate (b)
+					($(C)!1.2!(A)$) coordinate (c)
+					;
+					%\draw pic[draw,angle radius=2mm]{right angle=K--H--P};
+					%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+					\draw (A)--(B)--(C)--cycle
+					(A)--(a)node[right]{$a$} (B)--(b)node[above]{$b$} (C)--(c)node[below]{$c$}
+					;
+					\foreach \a/\b/\c/\j in {B/35/$80^\circ$/.3,C/168/$30^\circ$/.7}{
+						\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+					}
+					\foreach \a/\b in {A/40,B/200,C/-40}{
+						\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+					}
+				\end{tikzpicture}
+			}
+			Tổng các góc ngoài của $\triangle ABC$ là $110^\circ+100^\circ+150^\circ=360^\circ$.
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	Chứng minh rằng tổng số đo các góc ngoài của $\triangle ABC$ bằng $360^\circ$.
+	\loigiai{
+		\immini{
+			Kí hiệu góc trong của $\triangle ABC$ là $\widehat{A_1}, \widehat{B_1}, \widehat{C_1}$. \\
+			Kí hiệu góc ngoài của $\triangle ABC$ là $\widehat{A_2}, \widehat{B_2}, \widehat{C_2}$. \\
+			Áp dụng tính chất hai góc kề bù, ta có
+			\begin{itemize}
+				\item $\widehat{A_2}=180^\circ-\widehat{A_1}$;
+				\item $\widehat{B_2}=180^\circ-\widehat{B_1}$;
+				\item $\widehat{C_2}=180^\circ-\widehat{C_1}$.
+			\end{itemize}
+		}
+		{
+			\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+				\path (0,0) coordinate (B)
+				(0:4) coordinate (C)++(150:.1) coordinate (Cc)
+				(80:.1) coordinate (Bb)
+				(intersection of Bb--B and Cc--C) coordinate (A)
+				($(A)!1.3!(B)$) coordinate (a)
+				($(B)!1.2!(C)$) coordinate (b)
+				($(C)!1.2!(A)$) coordinate (c)
+				;
+				%\draw pic[draw,angle radius=2mm]{right angle=K--H--P};
+				%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+				\draw (A)--(B)--(C)--cycle
+				(A)--(a)node[right]{$a$} (B)--(b)node[above]{$b$} (C)--(c)node[below]{$c$}
+				;
+				\foreach \a/\b/\c/\j in {B/35/$1$/.3,C/168/$1$/.7,A/-70/$1$/.3,B/-40/$2$/.3,C/40/$2$/.2,A/190/$2$/.3}{
+					\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+				}
+				\foreach \a/\b in {A/40,B/200,C/-90}{
+					\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+				}
+			\end{tikzpicture}
+		}
+		\noindent 
+		Suy ra $\widehat{A_2}+\widehat{A_2}+\widehat{A_2}
+		=3\cdot 180^\circ-\left(\widehat{A_1}+\widehat{B_1}+\widehat{C_1}\right)
+		=3\cdot 180^\circ-180^\circ=360^\circ$.
+	}
+\end{bt}
+
+\begin{bt}
+	Cho hình vẽ bên, biết rằng $\widehat{ACx}=120^\circ$.
+	\immini{
+		\begin{enumEX}{1}
+			\item Tính tổng $\widehat{A}+\widehat{B}$.
+			\item Cho $\widehat{A}=2\widehat{B}$. Tính số đo $\widehat{A}, \widehat{B}$.
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:4) coordinate (C)++(120:.1) coordinate (Cc)
+			(40:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			($(B)!1.3!(C)$) coordinate (x)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=K--H--P};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			(C)--(x)node[above,scale=.8]{$x$}
+			;
+			\foreach \a/\b/\c/\j in {C/50/$120^\circ$/.3}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {A/40,B/200,C/-90}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Áp dụng tính chất góc ngoài của $\triangle ABC$, ta có
+			$\widehat{A}+\widehat{B}=120^\circ$.
+			\item Ta có $\widehat{A}=2\cdot \widehat{B}$ (gt), mà $\widehat{A}+\widehat{B}=120^\circ$ (kết quả a)). \\
+			Suy ra $2\widehat{B}+\widehat{B}=120^\circ \Rightarrow 3\widehat{B}=120^\circ \Rightarrow \widehat{B}=120^\circ:3=40^\circ$. \\
+			Do đó $\widehat{A}=2\cdot 40^\circ=80^\circ$.
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	\immini{
+		Cho hình vẽ bên, biết tia $EC$ là tia phân giác $\widehat{FEA}$ và $BC\parallel EF$. Tính số đo các góc $\triangle FEC$.
+	}
+	{
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (E)
+			(0:4) coordinate (F)++(140:.1) coordinate (Ff)
+			(40:.1) coordinate (Ee)
+			(intersection of Ee--E and Ff--F) coordinate (A)
+			(20:.1) coordinate (Eee)
+			(intersection of Eee--E and A--F) coordinate (C)
+			++(180:.1) coordinate (Cc)
+			(intersection of Cc--C and A--E) coordinate (B)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=K--H--P};
+			\draw pic[draw,angle radius=5mm,fill=gray!20]{angle=F--E--C};
+			\draw pic[draw,angle radius=6mm,fill=red!20]{angle=C--E--B};
+			\draw (A)--(E)--(F)--cycle
+			(E)--(C)--(B)
+			;
+			\foreach \a/\b/\c/\j in {A/-90/$80^\circ$/.2,B/15/$60^\circ$/.4}{
+				\fill (\a)node[shift={(\b:\j)},scale=.6]{\c};
+			}
+			\foreach \a/\b in {A/40,B/160,C/30,E/200,F/-30}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Ta có $BC\parallel EF \Rightarrow \widehat{FEA}=\widehat{CBA}=60^\circ$ (đồng vị). \\
+		Mà $CE$ là phân giác của $\widehat{FEA} \Rightarrow \widehat{FEC}=\widehat{FEA}:2=30^\circ$. \\
+		Áp dụng định lí tổng ba góc trong của $\triangle AEF$, ta có
+		$$\widehat{A}+\widehat{E}+\widehat{F}=180^\circ
+		\Rightarrow \widehat{F}=180^\circ-\left(\widehat{A}+\widehat{E}\right)
+		=40^\circ.$$
+		Áp dụng định lí tổng ba góc trong của $\triangle CEF$, ta có
+		$$\widehat{C}+\widehat{E}+\widehat{F}=180^\circ
+		\Rightarrow \widehat{C}=180^\circ-\left(\widehat{F}+\widehat{E}\right)
+		=110^\circ.$$
+	}
+\end{bt}
+\subsection{BÀI TẬP TỰ LUYỆN}
+\begin{bt}
+	Tính số đo các góc còn lại trong các tam giác sau.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:5) coordinate (C)++(125:.1) coordinate (Cc)
+			(55:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			%($(B)!2/3!(A)$) coordinate (M)
+			%($(C)!2/3!(A)$) coordinate (N)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			%(M) to[add=0 and .5](N)
+			%($(B)!.5!(C)$)node[shift={(-90:.4)}]{$MN\parallel BC$}
+			($(B)!.5!(C)$)node[shift={(-90:.4)}]{a)}
+			;
+			\foreach \a/\b/\c/\j in {B/25/$55^\circ$/.5,A/-90/$70^\circ$/.4}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			%			\foreach \a/\b in {M/-60,N/-130,A/40,B/210,C/-30}{
+				%				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+				%			}
+		\end{tikzpicture} \hspace{2cm}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:6) coordinate (C)++(120:.1) coordinate (Cc)
+			(28:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			%($(B)!2/3!(A)$) coordinate (M)
+			%($(C)!2/3!(A)$) coordinate (N)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			%(M) to[add=0 and .5](N)
+			%($(B)!.5!(C)$)node[shift={(-90:.4)}]{$MN\parallel BC$}
+			($(B)!.5!(C)$)node[shift={(-90:.4)}]{b)}
+			;
+			\foreach \a/\b/\c/\j in {B/12/$28^\circ$/.7,C/150/$60^\circ$/.4}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			%			\foreach \a/\b in {M/-60,N/-130,A/40,B/210,C/-30}{
+				%				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+				%			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Gọi góc còn lại là $x$. Áp dụng định lí tổng ba góc trong của tam giác, ta có
+			$$x+70^\circ+55^\circ=180^\circ
+			\Rightarrow x=180^\circ-\left(70^\circ+55^\circ\right)
+			=55^\circ.$$
+			\item Gọi góc còn lại là $y$. Áp dụng định lí tổng ba góc trong của tam giác, ta có
+			$$y+70^\circ+28^\circ=180^\circ
+			\Rightarrow y=180^\circ-\left(70^\circ+28^\circ\right)
+			=82^\circ.$$
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	Tính số đo các góc trong tam giác $ABC$.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:5) coordinate (C)++(140:.1) coordinate (Cc)
+			(55:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			($(B)!1.3!(C)$) coordinate (m)
+			%($(C)!2/3!(A)$) coordinate (N)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			(C)--(m)node[below,scale=.8]{$m$}
+			%($(B)!.5!(C)$)node[shift={(-90:.4)}]{$MN\parallel BC$}
+			($(B)!.5!(m)$)node[shift={(-90:.4)}]{a)}
+			;
+			\foreach \a/\b/\c/\j in {B/25/$55^\circ$/.5,C/50/$140^\circ$/.3}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {A/50,B/200,C/-90}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture} \hspace{2cm}
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:6) coordinate (C)++(110:.1) coordinate (Cc)
+			(40:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			($(B)!.5!(A)$) coordinate (M)
+			($(C)!1.3!(M)$) coordinate (x)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			(C)--(x)node[above,scale=.8]{$x$}
+			%($(B)!.5!(C)$)node[shift={(-90:.4)}]{$MN\parallel BC$}
+			($(B)!.5!(C)$)node[shift={(-90:.4)}]{b)}
+			;
+			\foreach \a/\b/\c/\j in {C/168/$30^\circ$/.6,M/100/$110^\circ$/.3,A/-110/$70^\circ$/.5}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {M/-90,A/40,B/210,C/-30}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Áp dụng tính chất góc ngoài của $\triangle ABC$, ta có
+			$$\widehat{B}+\widehat{A}=140^\circ \Rightarrow \widehat{A}=140^\circ-\widehat{B}=85^\circ.$$
+			Áp dụng định lí tổng ba góc trong của $\triangle ABC$, ta có
+			$$\widehat{C}+\widehat{B}+\widehat{A}=180^\circ 
+			\Rightarrow \widehat{C}=180^\circ-\left(\widehat{A}+\widehat{B}\right)=40^\circ.$$
+			\item Áp dụng tính chất góc ngoài của $\triangle ACM$, ta có
+			$$\widehat{A}+\widehat{MCA}=110^\circ \Rightarrow \widehat{MCA}=110^\circ-\widehat{A}=40^\circ.$$
+			Suy ra $\widehat{ACB}=30^\circ+40^\circ=70^\circ$. \\
+			Áp dụng định lí tổng ba góc trong của $\triangle ABC$, ta có
+			$$\widehat{C}+\widehat{B}+\widehat{A}=180^\circ 
+			\Rightarrow \widehat{B}=180^\circ-\left(\widehat{A}+\widehat{C}\right)
+			=40^\circ.$$	
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	Cho hình vẽ bên.
+	\immini{
+		\begin{enumEX}{1}
+			\item Chứng minh $MN\parallel BC$.
+			\item Tính số đo mỗi góc trong $\triangle ABC$.
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:6) coordinate (C)++(135:.1) coordinate (Cc)
+			(40:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			($(B)!.5!(A)$) coordinate (N)
+			($(C)!.5!(A)$) coordinate (M)
+			;
+			%\draw pic[draw,angle radius=2mm]{right angle=C--A--B};
+			%\draw pic[draw,angle radius=1.2mm,fill=gray!20]{angle=B--C--m};
+			\draw (A)--(B)--(C)--cycle
+			(M)--(N)
+			%($(B)!.5!(C)$)node[shift={(-90:.4)}]{$MN\parallel BC$}
+			%($(B)!.5!(C)$)node[shift={(-90:.4)}]{b)}
+			;
+			\foreach \a/\b/\c/\j in {B/15/$40^\circ$/.5,N/-60/$140^\circ$/.3,M/160/$45^\circ$/.5}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {M/30,A/40,B/210,C/-30,N/160}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Áp dụng tính chất góc kề, ta có
+			$$\widehat{ANM}+140^\circ=180^\circ \Rightarrow \widehat{ANM}=180^\circ-140^\circ=40^\circ.$$
+			Suy ra $\widehat{ABC}=\widehat{ANM}$, hai góc này ở vị trí đồng vị nên $BC\parallel MN$.
+			\item Áp dụng định lí tổng ba góc trong của $\triangle AMN$, ta có
+			$$\widehat{A}+\widehat{AMN}+\widehat{ANM}=180^\circ 
+			\Rightarrow \widehat{A}=180^\circ-\left(\widehat{ANM}+\widehat{AMN}\right)
+			=75^\circ.$$
+			Áp dụng định lí tổng ba góc trong của $\triangle ABC$, ta có
+			$$\widehat{C}+\widehat{B}+\widehat{A}=180^\circ 
+			\Rightarrow \widehat{C}=180^\circ-\left(\widehat{A}+\widehat{B}\right)
+			=65^\circ.$$	
+		\end{enumEX}
+	}
+\end{bt}
+
+\begin{bt}
+	Cho hình vẽ bên, biết rằng $MN\parallel AB$.
+	\immini{
+		\begin{enumEX}{1}
+			\item Tính số đo các góc trong $\triangle NMC$.
+			\item Tính số đo các góc trong $\triangle ABN$ và $\triangle MNB$.
+		\end{enumEX}
+	}
+	{
+		\begin{tikzpicture}[scale=1,line cap=round,line join=round,font=\footnotesize,>=stealth]
+			\path (0,0) coordinate (B)
+			(0:5) coordinate (C)++(120:.1) coordinate (Cc)
+			(50:.1) coordinate (Bb)
+			(intersection of Bb--B and Cc--C) coordinate (A)
+			(25:.1) coordinate (Bn)
+			(intersection of Bn--B and A--C) coordinate (N)
+			++(-130:.1) coordinate (Nn)
+			(intersection of N--Nn and B--C) coordinate (M)
+			;
+			\draw pic[draw,angle radius=3mm,fill=blue!20]{angle=N--B--A};
+			\draw pic[draw,angle radius=4mm,fill=gray!20]{angle=C--B--N};
+			\draw (A)--(B)--(C)--cycle
+			(M)node[shift={(-120:.8)},scale=.8]{$x$} to[add=.3 and .3](N) (N)node[shift={(60:.9)},scale=.8]{$x'$}--(B)
+			%($(B)!.5!(C)$)node[shift={(-90:.4)}]{$MN\parallel BC$}
+			%($(B)!.5!(C)$)node[shift={(-90:.4)}]{b)}
+			;
+			\foreach \a/\b/\c/\j in {M/205/$50^\circ$/.4,N/0/$110^\circ$/.3}{
+				\fill (\a)node[shift={(\b:\j)},scale=.7]{\c};
+			}
+			\foreach \a/\b in {M/-50,A/40,B/210,C/-30,N/170}{
+				\fill (\a) circle (.7pt) ($(\a)+(\b:2mm)$)node[scale=.7]{$\a$};
+			}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{enumEX}{1}
+			\item Ta có $\widehat{CMN}=\widehat{xMB}=50^\circ$ (góc đối đỉnh). \\
+			Ta lại có $\widehat{CNM}=180^\circ-\widehat{x'NC}=70^\circ$ (góc kề bù). \\
+			Áp dụng định lí tổng ba góc trong của $\triangle MNC$, ta có
+			$$\widehat{C}+\widehat{M}+\widehat{N}=180^\circ
+			\Rightarrow \widehat{C}=180^\circ-\left(\widehat{M}+\widehat{N}\right)
+			=60^\circ.$$
+			\item Ta có $MN\parallel AB \Rightarrow \widehat{ABM}=\widehat{xMB}=50^\circ$ (so le trong). \\
+			Mà $BN$ là tia phân giác của $\widehat{ABM} \Rightarrow \widehat{ABN}=\widehat{NBM}=\widehat{ABM}:2=25^\circ$. \\
+			Ta lại có $\widehat{ANx'}=180^\circ-110^\circ=70^\circ$ (góc kề bù). \\
+			Mà $MN\parallel AB \Rightarrow \widehat{BAN}=\widehat{ANx'}=70^\circ$ (so le trong). \\
+			Áp dụng định lí tổng ba góc trong của $\triangle ABN$, ta có
+			$$\widehat{A}+\widehat{ABN}+\widehat{ANB}=180^\circ 
+			\Rightarrow \widehat{ANB}=180^\circ-\left(\widehat{A}+\widehat{ABN}\right)
+			=85^\circ.$$
+			Áp dụng tính chất góc ngoài của $\triangle BMN$, ta có
+			$$\widehat{NBM}+\widehat{BNM}=50^\circ 
+			\Rightarrow \widehat{BNM}=50^\circ-\widehat{NBM}=25^\circ.$$
+			Ta lại có $\widehat{BMN}=180^\circ-50^\circ=130^\circ$ (góc kề bù).	
+		\end{enumEX}
+	}
+\end{bt}
+

@@ -1,0 +1,241 @@
+\begin{name}
+	{BÀI TẬP VÍ DỤ}
+	{DÃY SỐ CÓ QUY LUẬT - HÌNH VẼ CÓ QUY LUẬT}
+	{TOÁN 4}
+	{\namhoc}
+\end{name}
+
+
+\begin{dang}
+	{Tìm số hạng trong dãy số có quy luật}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Quan sát dãy số (chú ý khoảng cách, số thứ tự của các số).
+			\item Xác định quy luật của dãy số.
+			\item Xác định số hạng cần tìm trong dãy số.
+		\end{listEX}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Các quy luật có thể liên quan tới
+			\begin{listEX}[1]
+				\item Tổng các chữ số của một số.
+				\item Tích các chữ số của một số.
+				\item Tổng hoặc tích kết hợp với cộng hoặc trừ một số nào đó.
+			\end{listEX}
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+
+\begin{vd}
+	Xác định ba số tiếp theo trong dãy số sau
+	\begin{listEX}[1]
+		\item $2,6,10,14,\ldots\ldots\ldots$
+		\item $1,3,4,7,11,18,29,47,\ldots\ldots\ldots$
+		\item $1,2,3,6,11,20,\ldots\ldots\ldots$
+	\end{listEX}
+	\loigiai{
+	\begin{listEX}[1]
+		\item $18,22,26$.
+		\item $76,123,199$.
+		\item $37,68,125$.
+	\end{listEX}
+	
+	
+	}
+\end{vd}
+
+%\begin{dang}
+%	{Tìm số dựa trên }
+%\end{dang}
+
+\begin{vd}
+	Điền vào chỗ trống
+	\begin{multicols}{2}
+		\begin{listEX}[1]
+			\item \begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,baseline=0cm]
+				\foreach \i/\l in {0/37,4/10 }
+				{
+					\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = .8cm, rotate = 0] (a\i) at (\i,0) {$\l$};
+					
+				}
+				
+				\foreach \i/\l in {0/57,4/12 }
+				{
+					\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = .8cm, rotate = 0] (b\i) at (\i,-1) {$\l$};
+					
+					
+				}
+				
+				\foreach \i/\l in {0/234,4/9 }
+				{
+					\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = .8cm, rotate = 0] (c\i) at (\i,-2) {$\l$};
+				}
+				
+				\foreach \i/\l in {0/1507,4/? }
+				{
+					\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = .8cm, rotate = 0] (d\i) at (\i,-3) {$\l$};
+				}
+				
+				\foreach \i in {a,b,c,d}
+				\draw[-stealth] (\i0.0)--(\i4.180);
+			\end{tikzpicture}
+			\item \begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1,baseline=0cm]
+				\foreach \i/\l in {0/58,4/42 }
+				{
+					\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = .8cm, rotate = 0] (a\i) at (\i,0) {$\l$};
+					
+				}
+				
+				\foreach \i/\l in {0/86,4/50 }
+				{
+					\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = .8cm, rotate = 0] (b\i) at (\i,-1) {$\l$};
+					
+					
+				}
+				
+				\foreach \i/\l in {0/26,4/14 }
+				{
+					\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = .8cm, rotate = 0] (c\i) at (\i,-2) {$\l$};
+				}
+				
+				\foreach \i/\l in {0/73,4/? }
+				{
+					\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = .8cm, rotate = 0] (d\i) at (\i,-3) {$\l$};
+				}
+				
+				\foreach \i in {a,b,c,d}
+				\draw[-stealth] (\i0.0)--(\i4.180);
+			\end{tikzpicture}
+		\end{listEX}
+	\end{multicols}
+	\loigiai{
+	\begin{listEX}[1]
+		\item Số cột phải là tổng các chữ số nên $?$ là số $13$.
+		\item Số cột phải là tổng các chữ số cộng thêm $2$ nên $?$ là số $12$.
+	\end{listEX}
+	
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Xác định số trong dãy hình vẽ có quy luật}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định số liên quan tới các hình đã biết.
+			\item Xác định quy luật của các số này theo số thứ tự của từng hình.
+			\item Suy ra quy luật tổng quát đối với hình thứ $n$.
+			\item Xác định số cần tìm dựa trên quy luật tổng quát.
+		\end{listEX}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Mỗi hình dưới đây gồm một hàng ô vuông màu xám được bao quanh bởi các ô vuông màu trắng. Hỏi trong hình thứ bao nhiêu thì có $2024$ ô vuông màu trắng.\\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			\fill[gray]
+			(1,1) rectangle ++(1,1)
+			(5,1) rectangle ++(2,1)
+			(10,1) rectangle ++(3,1)
+			;
+			\draw (0,0) grid ++(3,3)
+			(4,0) grid ++(4,3)
+			(9,0) grid ++(5,3)
+			;
+			\path
+			(1.5,-.5) node {Hình $1$}
+			(6,-.5) node {Hình $2$}
+			(11.5,-.5) node {Hình $3$}
+			
+			;
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+	Số ô trắng trong các hình là
+	\begin{itemize}
+		\item Hình $1$: $8$.
+		\item Hình $2$: $10$.
+		\item Hình $3$: $12$.
+	\end{itemize}
+	Quy luật của số ô này với thứ tự của các hình
+	\begin{itemize}
+		\item Hình $1$: $9-1=3\times 3-1$.
+		\item Hình $2$: $12-2=4\times 3-2$.
+		\item Hình $3$: $15-3=5\times 3-3$.
+		\item $\ldots$
+		\item Hình $n$: $(n+2)\times 3-n$
+	\end{itemize}
+	Để có $2024$ ô vuông màu trắng thì\\ 
+	$$\begin{aligned}
+		(n+2)\times 3-n&=2024\\
+		2n&=2018\\
+		n&=1009.
+	\end{aligned}$$
+	}
+\end{vd}
+
+\begin{dang}
+	{Xác định số liên quan tới đỉnh (phần) của một hình cơ bản}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định các số tại các đỉnh (phần).
+			\item Xác định mối quan hệ giữa các đỉnh (phần) trong các hình đã cho.
+			\item Dựa vào quy luật đã tìm được ta xác định số cần tìm dựa trên các đỉnh (phần) đã biết trong hình cần tìm.
+		\end{listEX}
+	\end{pp}
+\end{dang}
+
+
+\begin{vd}
+	Điền số vào dấu \lq\lq$?$\rq\rq \\
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			\def\R{2}
+			\pgfmathsetmacro \a{sqrt(2)*\R}
+			\path
+			(0,0) coordinate (1)
+			+(45:\R) coordinate (2)
+			+(-45:\R) coordinate (4)
+			+(0:\a) coordinate (3)
+			;
+			\draw (1)--(2)--(3)--(4)--cycle;
+			\foreach \i/\l in {1/4,2/2,3/20,4/3}
+			\node[circle, draw = black, fill = gray!10, anchor = center, minimum size = 1cm] (o\i) at (\i) {$\l$};
+		\end{tikzpicture}\hspace*{1cm}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			\def\R{2}
+			\pgfmathsetmacro \a{sqrt(2)*\R}
+			\path
+			(0,0) coordinate (1)
+			+(45:\R) coordinate (2)
+			+(-45:\R) coordinate (4)
+			+(0:\a) coordinate (3)
+			;
+			\draw (1)--(2)--(3)--(4)--cycle;
+			\foreach \i/\l in {1/3,2/6,3/27,4/3}
+			\node[circle, draw = black, fill = gray!10, anchor = center, minimum size = 1cm] (o\i) at (\i) {$\l$};
+		\end{tikzpicture}\hspace*{1cm}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\large,scale=1]
+			\def\R{2}
+			\pgfmathsetmacro \a{sqrt(2)*\R}
+			\path
+			(0,0) coordinate (1)
+			+(45:\R) coordinate (2)
+			+(-45:\R) coordinate (4)
+			+(0:\a) coordinate (3)
+			;
+			\draw (1)--(2)--(3)--(4)--cycle;
+			\foreach \i/\l in {1/7,2/6,3/49,4/?}
+			\node[circle, draw = black, fill = gray!10, anchor = center, minimum size = 1cm] (o\i) at (\i) {$\l$};
+		\end{tikzpicture}
+		
+	\end{center}
+	\loigiai{
+	Tổng số trên và số dưới nhân với số bên trái sẽ bằng số bên phải.\\
+	Vậy \lq\lq $?$\rq\rq\, là $49:7-6=1$
+	}
+\end{vd}
+

@@ -1,0 +1,1737 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{ĐỊNH LUẬT BOYLE}
+	{2.6.2.2}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\bf TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\[12pt]
+	(\textit{Mỗi câu hỏi thí sinh chỉ chọn một đáp án})\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2622-TN]
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	Quá trình đẳng nhiệt là
+	\choice
+	{\True quá trình biến đổi trạng thái trong đó nhiệt độ được giữ không đổi}
+	{quá trình biến đổi trạng thái trong đó áp suất được giữ không đổi}
+	{quá trình biến đổi trạng thái trong đó nhiệt độ và thể tích được giữ không đổi}
+	{quá trình biến đổi trạng thái trong đó thể tích được giữ không đổi}
+	\loigiai{
+		Theo định nghĩa, quá trình đẳng nhiệt là quá trình biến đổi trạng thái của một khối lượng khí xác định trong đó nhiệt độ được giữ không đổi.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}
+	Đồ thị biểu diễn hai đường đẳng nhiệt của cùng một lượng khí lí tưởng biểu diễn như hình vẽ. Mối quan hệ về nhiệt độ của hai đường đẳng nhiệt này là
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1,dashed] (0,0) grid (9,5);
+			\def\teny{$p$}
+			\def\tenx{$V$}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			\draw[samples=100,orange,thick] plot[domain=.4:2.5](\x,{(1/\x)}) node[right] {$T_1$};
+			\draw[samples=100,orange,thick] plot[domain=.8:2.5](\x,{(2/\x+0.1)}) node[right] {$T_2$};
+			\path
+			(2,2) coordinate ($T_1<T_2$)
+			;
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$T_2 = T_1$}
+	{$T_2 < T_1$}
+	{$T_2 \le T_1$}
+	{\True $T_2 > T_1$}
+	\loigiai{
+		Từ đồ thị, kẻ một đường thẳng song song với trục $Op$ (quá trình đẳng tích). Ta thấy tại cùng một thể tích $V$, áp suất $p_2 > p_1$. Theo phương trình trạng thái khí lí tưởng, áp suất tỉ lệ thuận với nhiệt độ tuyệt đối khi thể tích không đổi, do đó $T_2 > T_1$. Đường đẳng nhiệt ở trên ứng với nhiệt độ cao hơn.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}
+	Đẩy pit-tông của một xilanh đủ chậm để nén lượng khí chứa trong xilanh sao cho thể tích của lượng khí này giảm đi $2$ lần ở nhiệt độ không đổi. Khi đó áp suất của khí trong xi lanh
+	\choice
+	{giảm đi $2$ lần}
+	{tăng thêm $4$ lần}
+	{\True tăng lên $2$ lần}
+	{không thay đổi}
+	\loigiai{
+		Theo định luật Boyle-Mariotte ($p_1V_1=p_2V_2$), trong quá trình đẳng nhiệt, áp suất tỉ lệ nghịch với thể tích. Khi thể tích giảm $2$ lần ($V_2 = V_1/2$), áp suất sẽ tăng lên $2$ lần ($p_2=2p_1$).
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}
+	Khi giãn nở khí đẳng nhiệt thì
+	\choice
+	{Áp suất khí tăng lên}
+	{Số phân tử khí trong một đơn vị thể tích tăng}
+	{Khối lượng riêng của khí tăng lên}
+	{\True Số phân tử khí trong một đơn vị thể tích giảm}
+	\loigiai{
+		Khi giãn nở, thể tích ($V$) của khí tăng lên. Vì khối lượng và số phân tử khí không đổi, nên mật độ phân tử ($n=N/V$) và khối lượng riêng ($\rho=m/V$) của khí giảm. Theo định luật Boyle, áp suất ($p$) cũng giảm.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}
+	Tập hợp ba thông số nào sau đây xác định trạng thái của một lượng khí xác định?
+	\choice
+	{Áp suất, thể tích, khối lượng}
+	{\True Áp suất, nhiệt độ, thể tích}
+	{Thể tích, trọng lượng, áp suất}
+	{Áp suất, nhiệt độ, khối lượng}
+	\loigiai{
+		Trạng thái của một lượng khí xác định được đặc trưng bởi ba thông số trạng thái: áp suất ($p$), thể tích ($V$), và nhiệt độ tuyệt đối ($T$).
+	}
+\end{ex}
+%%%=============EX_6=============%%%
+\begin{ex}
+	Quá trình nào sau đây là \lq\lq đẳng quá trình\rq\rq?
+	\choice
+	{\True Đun nóng khí trong một bình đậy kín}
+	{Không khí trong quả bóng bay bị phơi nắng, nóng lên, nở ra làm căng bóng}
+	{Cả $3$ quá trình trên đều không phải là \lq\lq đẳng quá trình\rq\rq}
+	{Đun nóng khí trong một xilanh, khí nở ra đẩy pittong chuyển động}
+	\loigiai{
+		\lq\lq Đẳng quá trình\rq\rq\, là quá trình trong đó có ít nhất một thông số trạng thái không đổi.
+		\begin{itemize}
+			\item \textbf{A:} Đun nóng khí trong bình kín là quá trình đẳng tích (thể tích không đổi). Đây là một \lq\lq đẳng quá trình\rq\rq.
+			\item \textbf{B:} Phơi nắng quả bóng bay thì cả nhiệt độ, thể tích và áp suất đều thay đổi.
+			\item \textbf{D:} Đun nóng khí trong xilanh có pittong chuyển động thường là quá trình đẳng áp (áp suất không đổi). Đây cũng là một \lq\lq đẳng quá trình\rq\rq.
+		\end{itemize}
+		Tuy nhiên, phương án A mô tả một cách rõ ràng và chắc chắn nhất một \lq\lq đẳng quá trình\rq\rq (đẳng tích).
+	}
+\end{ex}
+%%%=============EX_7=============%%%
+\begin{ex}
+	Một khối khí lí tưởng chuyển từ trạng thái $1$ ($6$\,atm, $4$\,L, $270$\,K) sang trạng thái $2$ (p, $3$\,L, $270$\,K). Giá trị của p là
+	\choice
+	{$2,5$\,atm}
+	{$4,5$\,atm}
+	{\True $8$\,atm}
+	{$6$\,atm}
+	\loigiai{
+		Vì nhiệt độ không đổi ($T_1=T_2=270$\,K), đây là quá trình đẳng nhiệt.\\
+		Áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2$.\\
+		$6 \cdot 4 = p_2 \cdot 3 \Rightarrow p_2 = \dfrac{24}{3} = 8$\,atm.
+	}
+\end{ex}
+%%%=============EX_8=============%%%
+\begin{ex}
+	Đối với một lượng khí lý tưởng xác định, khi nhiệt độ không đổi thì áp suất
+	\choice
+	{tỉ lệ thuận với thể tích}
+	{\True tỉ lệ nghịch với thể tích}
+	{tỉ lệ nghịch với bình phương thể tích}
+	{tỉ lệ thuận với bình phương thể tích}
+	\loigiai{
+		Theo định luật Boyle-Mariotte, đối với một lượng khí xác định, trong quá trình đẳng nhiệt, áp suất tỉ lệ nghịch với thể tích.
+	}
+\end{ex}
+%%%=============EX_9=============%%%
+\begin{ex}
+	Trong hệ tọa độ $(p,V)$, đường biểu diễn nào sau đây là đường đẳng nhiệt?
+	\choice
+	{Đường thẳng không đi qua gốc tọa độ}
+	{Đường thẳng kéo dài qua gốc tọa độ}
+	{\True Đường hyperbol}
+	{Đường thẳng cắt trục p tại điểm $p=p_0$}
+	\loigiai{
+		Trong hệ tọa độ $(p,V)$, quá trình đẳng nhiệt ($pV = \text{hằng số}$) được biểu diễn bằng một đường hyperbol.
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}
+	Một bình có dung tích $5$ lít chứa một chất khí dưới áp suất $30$\,atm. Coi nhiệt độ của khí không đổi và áp suất của khí quyển là $1$\,atm. Nếu mở nút bình thì thể tích của chất khí là bao nhiêu?
+	\choice
+	{$200$ lít}
+	{$180$ lít}
+	{\True $150$ lít}
+	{$250$ lít}
+	\loigiai{
+		Đây là quá trình đẳng nhiệt.\\
+		\textbf{Trạng thái 1 (trong bình):} $V_1 = 5$\,lít, $p_1 = 30$\,atm.\\
+		\textbf{Trạng thái 2 (ngoài khí quyển):} $V_2 = ?$, $p_2 = 1$\,atm.\\
+		Áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2 \Rightarrow V_2 = \dfrac{p_1V_1}{p_2} = \dfrac{30 \cdot 5}{1} = 150$\,lít.
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}
+	Nén một lượng khí lý tưởng trong bình kín thì quá trình đẳng nhiệt xảy ra như sau:
+	\choice
+	{\True Áp suất tăng, nhiệt độ không đổi}
+	{Áp suất tăng, nhiệt độ tỉ lệ thuận với áp suất}
+	{Áp suất giảm, nhiệt độ tỉ lệ nghịch với áp suất}
+	{Áp suất giảm, nhiệt độ không đổi}
+	\loigiai{
+		Trong quá trình nén đẳng nhiệt, thể tích khí giảm, do đó áp suất tăng và nhiệt độ được giữ không đổi.
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}
+	Nén khí đẳng nhiệt từ thể tích $10$ lít đến thể tích $6$ lít thì áp suất tăng một lượng $\Delta p = 50$\,kPa. Áp suất ban đầu của khí đó là:
+	\choice
+	{$25$\,kPa}
+	{\True $75$\,kPa}
+	{$10$\,kPa}
+	{$55$\,kPa}
+	\loigiai{
+		\textbf{Trạng thái 1:} $V_1 = 10$\,lít, $p_1$.\\
+		\textbf{Trạng thái 2:} $V_2 = 6$\,lít, $p_2 = p_1 + 50$\,kPa.\\
+		Áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2 \Leftrightarrow 10p_1 = 6(p_1+50) \Rightarrow 4p_1=300 \Rightarrow p_1=75$\,kPa.
+	}
+\end{ex}
+%%%=============EX_13=============%%%
+\begin{ex}
+	Biểu thức sau $p_1V_1 = p_2V_2$ biểu diễn quá trình
+	\choice
+	{\True đẳng nhiệt}
+	{đẳng áp}
+	{đẳng tích}
+	{đẳng áp và đẳng nhiệt}
+	\loigiai{
+		Biểu thức $p_1V_1 = p_2V_2$ là phương trình trạng thái của quá trình đẳng nhiệt (định luật Boyle-Mariotte).
+	}
+\end{ex}
+%%%=============EX_14=============%%%
+\begin{ex}
+	Một lượng khí có thể tích $15$\,m$^3$ và áp suất $1$\,atm, người ta nén đẳng nhiệt khí tới áp suất $2{,}5$\,atm. Thể tích của khí nén là
+	\choice
+	{$5$\,m$^3$}
+	{$4{,}68$\,m$^3$}
+	{\True $6$\,m$^3$}
+	{$3{,}35$\,m$^3$}
+	\loigiai{
+		\textbf{Trạng thái 1:} $V_1 = 15$\,m$^3$, $p_1 = 1$\,atm.\\
+		\textbf{Trạng thái 2:} $V_2 = ?$, $p_2 = 2{,}5$\,atm.\\
+		Áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2 \Rightarrow V_2 = \dfrac{p_1V_1}{p_2} = \dfrac{1 \cdot 15}{2{,}5} = 6$\,m$^3$.
+	}
+\end{ex}
+%%%=============EX_15=============%%%
+\begin{ex}
+	Đường nào sau đây không biểu diễn quá trình đẳng nhiệt?
+	\choice
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1,dashed] (0,0) grid (9,5);
+			\def\teny{$T$}
+			\def\tenx{$V$}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			%\draw[samples=100,orange,thick] plot[domain=.4:2.5](\x,{(1/\x)}) node[right] {$T_1$};
+			\draw[orange,thick] (0,1.5)--++(3,0);
+		\end{tikzpicture}
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1,dashed] (0,0) grid (9,5);
+			\def\teny{$T$}
+			\def\tenx{$p$}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			%\draw[samples=100,orange,thick] plot[domain=.4:2.5](\x,{(1/\x)}) node[right] {$T_1$};
+			\draw[orange,thick] (0,1.5)--++(3,0);
+		\end{tikzpicture}
+	}
+	{\True
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1,dashed] (0,0) grid (9,5);
+			\def\teny{$p$}
+			\def\tenx{$V$}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			\draw[samples=100,orange,thick] plot[domain=.4:2.5](\x,{(1/\x)}) node[right] {$T_1$};
+		\end{tikzpicture}
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%\draw[gray!50,xstep = 1, ystep = 1,dashed] (0,0) grid (9,5);
+			\def\teny{$p$}
+			\def\tenx{$V$}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			%\draw[samples=100,orange,thick] plot[domain=.4:2.5](\x,{(1/\x)}) node[right] {$T_1$};
+			\draw[orange,thick] (0,1.5)--++(3,0);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Quá trình đẳng nhiệt có nhiệt độ không đổi ($T=\text{hằng số}$).
+		\begin{itemize}
+			\item Đồ thị A và B biểu diễn $T$ không đổi theo $V$ và $p$.
+			\item Đồ thị C là đường hyperbol trong hệ tọa độ $(p,V)$, là đường đẳng nhiệt.
+			\item Đồ thị D biểu diễn áp suất không đổi (quá trình đẳng áp).
+		\end{itemize}
+	}
+\end{ex}
+%%%=============EX_16=============%%%
+\begin{ex}
+	Cho một lượng khí được giãn đẳng nhiệt từ thể tích $3$ lít đến $4$ lít, ban đầu áp suất khí là $8 \cdot 10^5$\,Pa thì áp suất của khí tăng hay giảm bao nhiêu?
+	\choice
+	{\True Giảm $2 \cdot 10^5$\,Pa}
+	{Tăng $2 \cdot 10^5$\,Pa}
+	{Tăng $10^5$\,Pa}
+	{Giảm $10^5$\,Pa}
+	\loigiai{
+		\textbf{Trạng thái 1:} $V_1 = 3$\,lít, $p_1 = 8 \cdot 10^5$\,Pa.\\
+		\textbf{Trạng thái 2:} $V_2 = 4$\,lít, $p_2 = ?$.\\
+		Áp dụng định luật Boyle-Mariotte: $p_2 = \dfrac{p_1V_1}{p_2} = \dfrac{8 \cdot 10^5 \cdot 3}{4} = 6 \cdot 10^5$\,Pa.\\
+		Độ thay đổi áp suất: $\Delta p = p_2 - p_1 = 6 \cdot 10^5 - 8 \cdot 10^5 = -2 \cdot 10^5$\,Pa. \\
+		Vậy áp suất giảm $2 \cdot 10^5$\,Pa.
+	}
+\end{ex}
+%%%=============EX_17=============%%%
+\begin{ex}
+	Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích $V$, áp suất $p$ và nhiệt độ tuyệt đối $T$. Hệ thức nào sau đây diễn tả sai định luật Boyle?
+	\choice
+	{$pV=\text{hằng số}$}
+	{$p_1V_1 = p_2V_2$}
+	{\True $\dfrac{p_1}{V_1} = \dfrac{p_2}{V_2}$}
+	{$p \sim \dfrac{1}{V}$}
+	\loigiai{
+		Định luật Boyle phát biểu rằng trong quá trình đẳng nhiệt, áp suất tỉ lệ nghịch với thể tích, tức là $p \sim \dfrac{1}{V}$ hay $pV=\text{hằng số}$. Do đó, hệ thức $\dfrac{p_1}{V_1} = \dfrac{p_2}{V_2}$ (biểu diễn tỉ lệ thuận) là sai.
+	}
+\end{ex}
+%%%=============EX_18=============%%%
+\begin{ex}
+	Một xilanh chứa $150$\,cm$^3$ khí ở áp suất $2 \cdot 10^5$\,Pa. Pittông nén khí trong xilanh xuống còn $50$\,cm$^3$. Tính áp suất khí trong xilanh lúc này. Coi nhiệt độ không đổi.
+	\choice
+	{$5 \cdot 10^5$\,Pa}
+	{$4 \cdot 10^5$\,Pa}
+	{\True $6 \cdot 10^5$\,Pa}
+	{$9 \cdot 10^5$\,Pa}
+	\loigiai{
+		\textbf{Trạng thái 1:} $V_1 = 150$\,cm$^3$, $p_1 = 2 \cdot 10^5$\,Pa.\\
+		\textbf{Trạng thái 2:} $V_2 = 50$\,cm$^3$, $p_2 = ?$.\\
+		Áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{2 \cdot 10^5 \cdot 150}{50} = 6 \cdot 10^5$\,Pa.
+	}
+\end{ex}
+%%%=============EX_19=============%%%
+\begin{ex}
+	Cho đồ thị biểu diễn sự biến đổi trạng thái của cùng một lượng khí lí tưởng xác định trong hệ trục $(p,V)$ như hình vẽ.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			%(0,2) coordinate (1)
+			%(4,4) coordinate (2)
+			(.5,{(1/2/.5)}) coordinate (1)
+			;
+			\def\teny{$V$\,($\ell$)}
+			\def\tenx{$p$\,(atm)}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			\draw[samples=100,cyan,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {1/2} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {1/6} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\draw[thin,dashed] (0,1)-|(.5,0);
+		\end{tikzpicture}
+	\end{center}
+	Tính áp suất của khối khí khi khối khí có thể tích là $8\,\ell$. (Đơn vị áp suất là atm)
+	\choice
+	{\True $0{,}75$\,atm}
+	{$0{,}5$\,atm}
+	{$1{,}5$\,atm}
+	{$1{,}0$\,atm}
+	\loigiai{
+		Đây là quá trình đẳng nhiệt. \\
+		Từ đồ thị, ta có một trạng thái đã biết: $p_1=1$\,atm khi $V_1=6$\,$\ell$.\\
+		Áp dụng định luật Boyle-Mariotte cho hai trạng thái:\\
+		$p_1V_1=p_2V_2 \Rightarrow 1 \cdot 6 = p_2 \cdot 8 \Rightarrow p_2 = \dfrac{6}{8} = 0{,}75$\,atm.
+	}
+\end{ex}
+%%%=============EX_20=============%%%
+\begin{ex}
+	Trong hệ tọa độ $(V,T)$, đường đẳng nhiệt là
+	\choice
+	{Đường thẳng có phương qua $O$}
+	{Đường hypebol}
+	{Đường thẳng vuông góc trục $V$}
+	{\True Đường thẳng vuông góc trục $T$}
+	\loigiai{
+		Đường đẳng nhiệt là đường biểu diễn quá trình có nhiệt độ $T$ không đổi. Trong hệ tọa độ $(V,T)$, đường $T = \text{hằng số}$ là một đường thẳng vuông góc với trục $T$.
+	}
+\end{ex}
+%%%=============EX_21=============%%%
+\begin{ex}
+	Hệ thức nào sau đây là của định luật Boyle?
+	\choice
+	{\True $pV = \text{hằng số}$}
+	{$p_1V_2 = p_2V_1$}
+	{$\dfrac{p}{V} = \text{hằng số}$}
+	{$\dfrac{V}{p} = \text{hằng số}$}
+	\loigiai{
+		Định luật Boyle phát biểu rằng trong quá trình đẳng nhiệt, tích của áp suất và thể tích là một hằng số, tức là $pV = \text{hằng số}$.
+	}
+\end{ex}
+%%%=============EX_22=============%%%
+\begin{ex}
+	Đồ thị ở hình nào sau đây biểu diễn đúng định luật Boyle?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(1,1) coordinate (1)
+			(2.5,2.5) coordinate (2)
+			;
+			\def\teny{$V$}
+			\def\tenx{$1/p$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%\draw[samples=100,cyan,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\draw[thin,dashed] (0)--(1);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(1,1) coordinate (1)
+			(2.5,2.5) coordinate (2)
+			;
+			\def\teny{$V$}
+			\def\tenx{$p$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Vẽ đồ thị.
+			\foreach \x/\y in {}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			%\draw[thin,dashed] (0)--(1);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(1,1) coordinate (1)
+			(2.5,2.5) coordinate (2)
+			;
+			\def\teny{$p$}
+			\def\tenx{$1/V$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\draw[thin,dashed] (0)--(1);
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hình $1$}
+	{Hình $2$}
+	{Hình $3$}
+	{\True Cả $3$ hình trên}
+	\loigiai{
+		Định luật Boyle ($pV = \text{hằng số}$) có các dạng đồ thị:
+		\begin{itemize}
+			\item $V$ tỉ lệ với $1/p$ (Hình $1$).
+			\item $p$ tỉ lệ nghịch với $V$ (đường hypebol, Hình $2$).
+			\item $p$ tỉ lệ với $1/V$ (Hình $3$).
+		\end{itemize}
+		Do đó, cả ba hình đều biểu diễn đúng định luật Boyle.
+	}
+\end{ex}
+%%%=============EX_23=============%%%
+\begin{ex}
+	\hinhphai{
+		Để đưa thuốc từ lọ vào trong xilanh của ống tiêm, ban đầu nhân viên y tế đẩy pit-tông sát đầu trên của xilanh, sau đó đưa đầu kim tiêm vào trong lọ thuốc. Khi kéo pít-tông, thuốc sẽ vào trong xilanh. Nhận xét nào sau đây là đúng?
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\node[scale=.4] at (0,0) {\definecolor{c94d4ff}{RGB}{148,212,255}
+				\definecolor{ccdd4df}{RGB}{205,212,223}
+				\definecolor{cbce4ff}{RGB}{188,228,255}
+				\definecolor{cffa300}{RGB}{255,163,0}
+				\definecolor{cffc200}{RGB}{255,194,0}
+				\definecolor{ceff2ff}{RGB}{239,242,255}
+				\definecolor{c163969}{RGB}{22,57,105}
+				\definecolor{c33527d}{RGB}{51,82,125}
+				\definecolor{cffff9d}{RGB}{255,255,157}
+				\definecolor{cd6deff}{RGB}{214,222,255}
+				\definecolor{c5e7599}{RGB}{94,117,153}
+				\begin{tikzpicture}[line cap=round,line join=round]
+					\path[fill=c94d4ff,nonzero rule] (3.45,3.07) -- (2.76,3.77) .. controls (2.65,3.87) and (2.48,3.87) ..
+					(2.37,3.77) -- (2.18,3.58) -- (0.83,2.22) -- (0.83,1.68) -- (0.29,1.14) -- (0.83,0.6) -- (1.37,1.14) -- (1.91,1.14) -- (3.26,2.49) -- (3.45,2.68) .. controls (3.56,2.79) and (3.56,2.96) ..
+					(3.45,3.07) -- cycle
+					(3.45,3.07);
+					\path[fill=c94d4ff,nonzero rule] (3.45,3.07) -- (2.76,3.77) .. controls (2.65,3.87) and (2.48,3.87) ..
+					(2.37,3.77) -- (2.18,3.58) -- (0.83,2.22) -- (0.83,1.68) -- (0.29,1.14) -- (0.83,0.6) -- (1.37,1.14) -- (1.91,1.14) -- (3.26,2.49) -- (3.45,2.68) .. controls (3.56,2.79) and (3.56,2.96) ..
+					(3.45,3.07) -- cycle
+					(3.45,3.07);
+					\path[fill=ccdd4df,nonzero rule] (3.67,3.85) .. controls (3.61,3.85) and (3.57,3.88) ..
+					(3.54,3.93) .. controls (3.52,3.98) and (3.53,4.04) ..
+					(3.57,4.08) -- (5.74,6.24) .. controls (5.79,6.29) and (5.87,6.29) ..
+					(5.93,6.24) .. controls (5.98,6.19) and (5.98,6.1) ..
+					(5.93,6.05) -- (3.76,3.89) .. controls (3.74,3.86) and (3.7,3.85) ..
+					(3.67,3.85) -- cycle
+					(3.67,3.85);
+					\path[fill=c94d4ff,nonzero rule] (4.11,4.58) -- (4.27,4.42) .. controls (4.37,4.31) and (4.37,4.14) ..
+					(4.27,4.04) -- (3.8,3.58) -- (3.26,4.12) -- (3.72,4.58) .. controls (3.83,4.68) and (4,4.68) ..
+					(4.11,4.58) -- cycle
+					(4.11,4.58);
+					\path[fill=cbce4ff,nonzero rule] (4.04,4.62) .. controls (3.94,4.68) and (3.81,4.66) ..
+					(3.72,4.58) -- (3.26,4.12) -- (3.53,3.85) -- (4,4.31) .. controls (4.08,4.39) and (4.1,4.52) ..
+					(4.04,4.62) -- cycle
+					(4.04,4.62);
+					\path[fill=c94d4ff,nonzero rule] (3.57,4.58) -- (4.27,3.88) .. controls (4.37,3.77) and (4.37,3.6) ..
+					(4.27,3.5) -- (2.18,1.41) -- (1.1,2.49) -- (3.18,4.58) .. controls (3.29,4.68) and (3.46,4.68) ..
+					(3.57,4.58) -- cycle
+					(3.57,4.58);
+					\path[fill=cbce4ff,nonzero rule] (1.51,1.55) -- (2.86,2.9) -- (3.05,3.09) .. controls (3.15,3.2) and (3.15,3.37) ..
+					(3.05,3.47) -- (2.76,3.77) .. controls (2.65,3.87) and (2.48,3.87) ..
+					(2.37,3.77) -- (2.18,3.58) -- (0.83,2.22) -- (0.83,1.68) -- (0.29,1.14) -- (0.42,1.01) -- (0.97,1.55) -- cycle
+					(1.51,1.55);
+					\path[fill=cbce4ff,nonzero rule] (1.51,1.55) -- (2.86,2.9) -- (3.05,3.09) .. controls (3.15,3.2) and (3.15,3.37) ..
+					(3.05,3.47) -- (2.76,3.77) .. controls (2.65,3.87) and (2.48,3.87) ..
+					(2.37,3.77) -- (2.18,3.58) -- (0.83,2.22) -- (0.83,1.68) -- (0.29,1.14) -- (0.42,1.01) -- (0.97,1.55) -- cycle
+					(1.51,1.55);
+					\path[fill=cffa300,nonzero rule] (2.32,3.71) -- (3.4,2.63) -- (4.27,3.5) .. controls (4.37,3.6) and (4.37,3.77) ..
+					(4.27,3.88) -- (3.57,4.58) .. controls (3.46,4.68) and (3.29,4.68) ..
+					(3.18,4.58) -- cycle
+					(2.32,3.71);
+					\path[fill=cbce4ff,nonzero rule] (3.86,4.28) -- (3.57,4.58) .. controls (3.46,4.68) and (3.29,4.68) ..
+					(3.18,4.58) -- (1.1,2.49) -- (1.78,1.82) -- (3.86,3.9) .. controls (3.97,4.01) and (3.97,4.18) ..
+					(3.86,4.28) -- cycle
+					(3.86,4.28);
+					\path[fill=cffc200,nonzero rule] (3.86,4.28) -- (3.57,4.58) .. controls (3.46,4.68) and (3.29,4.68) ..
+					(3.18,4.58) -- (2.32,3.71) -- (2.99,3.03) -- (3.86,3.9) .. controls (3.97,4.01) and (3.97,4.18) ..
+					(3.86,4.28) -- cycle
+					(3.86,4.28);
+					\path[fill=cbce4ff,nonzero rule] (0.89,2.98) .. controls (0.96,3.05) and (1.08,3.05) ..
+					(1.16,2.98) -- (2.67,1.47) .. controls (2.74,1.39) and (2.74,1.27) ..
+					(2.67,1.2) .. controls (2.59,1.12) and (2.47,1.12) ..
+					(2.4,1.2) -- (0.89,2.71) .. controls (0.81,2.78) and (0.81,2.9) ..
+					(0.89,2.98) -- cycle
+					(0.89,2.98);
+					\path[fill=cbce4ff,nonzero rule] (0.08,1.36) .. controls (0.15,1.43) and (0.27,1.43) ..
+					(0.35,1.36) -- (1.04,0.66) .. controls (1.12,0.58) and (1.12,0.46) ..
+					(1.04,0.39) .. controls (0.97,0.31) and (0.85,0.31) ..
+					(0.77,0.39) -- (0.08,1.09) .. controls (0,1.16) and (0,1.28) ..
+					(0.08,1.36) -- cycle
+					(0.08,1.36);
+					\path[fill=ceff2ff,nonzero rule] (0.08,1.36) .. controls (0.15,1.43) and (0.27,1.43) ..
+					(0.35,1.36) -- (0.77,0.93) .. controls (0.85,0.85) and (0.85,0.73) ..
+					(0.77,0.66) .. controls (0.7,0.58) and (0.58,0.58) ..
+					(0.5,0.66) -- (0.08,1.09) .. controls (0,1.16) and (0,1.28) ..
+					(0.08,1.36) -- cycle
+					(0.08,1.36);
+					\path[fill=c163969,nonzero rule] (2.37,3.77) -- (2.18,3.58) -- (3.26,2.49) -- (3.45,2.68) .. controls (3.56,2.79) and (3.56,2.96) ..
+					(3.45,3.07) -- (2.76,3.77) .. controls (2.65,3.87) and (2.48,3.87) ..
+					(2.37,3.77) -- cycle
+					(2.37,3.77);
+					\path[fill=ceff2ff,nonzero rule] (2.26,1.6) .. controls (2.34,1.68) and (2.34,1.8) ..
+					(2.26,1.87) -- (1.16,2.98) .. controls (1.08,3.05) and (0.96,3.05) ..
+					(0.89,2.98) .. controls (0.81,2.9) and (0.81,2.78) ..
+					(0.89,2.71) -- (1.99,1.6) .. controls (2.07,1.53) and (2.19,1.53) ..
+					(2.26,1.6) -- cycle
+					(2.26,1.6);
+					\path[fill=c33527d,nonzero rule] (3.05,3.47) -- (2.76,3.77) .. controls (2.65,3.87) and (2.48,3.87) ..
+					(2.37,3.77) -- (2.18,3.58) -- (2.86,2.9) -- (3.05,3.09) .. controls (3.15,3.2) and (3.15,3.37) ..
+					(3.05,3.47) -- cycle
+					(3.05,3.47);
+					\path[fill=ceff2ff,nonzero rule] (1.91,2.49) .. controls (1.8,2.49) and (1.7,2.56) ..
+					(1.66,2.66) .. controls (1.62,2.76) and (1.64,2.88) ..
+					(1.72,2.96) -- (1.99,3.23) .. controls (2.1,3.33) and (2.27,3.33) ..
+					(2.37,3.23) .. controls (2.48,3.12) and (2.48,2.95) ..
+					(2.37,2.84) -- (2.1,2.57) .. controls (2.05,2.52) and (1.98,2.49) ..
+					(1.91,2.49) -- cycle
+					(1.91,2.49);
+					\path[fill=cffff9d,nonzero rule] (2.99,3.58) .. controls (2.88,3.58) and (2.79,3.64) ..
+					(2.74,3.74) .. controls (2.7,3.84) and (2.72,3.96) ..
+					(2.8,4.04) -- (3.07,4.31) .. controls (3.18,4.41) and (3.35,4.41) ..
+					(3.45,4.31) .. controls (3.56,4.2) and (3.56,4.03) ..
+					(3.45,3.92) -- (3.18,3.65) .. controls (3.13,3.6) and (3.06,3.58) ..
+					(2.99,3.58) -- cycle
+					(2.99,3.58);
+					\path[fill=c94d4ff,nonzero rule] (5.43,3.03) -- (5.43,3.58) -- (4.34,3.58) -- (4.34,3.03) .. controls (4.34,3.03) and (3.8,2.76) ..
+					(3.8,2.22) -- (3.8,0.87) .. controls (3.8,0.57) and (4.05,0.33) ..
+					(4.34,0.33) -- (5.43,0.33) .. controls (5.72,0.33) and (5.97,0.57) ..
+					(5.97,0.87) -- (5.97,2.22) .. controls (5.97,2.76) and (5.43,3.03) ..
+					(5.43,3.03) -- cycle
+					(5.43,3.03);
+					\path[fill=cbce4ff,nonzero rule] (5.43,0.87) -- (5.43,2.22) .. controls (5.43,2.76) and (4.89,3.03) ..
+					(4.89,3.03) -- (4.89,3.58) -- (4.34,3.58) -- (4.34,3.03) .. controls (4.34,3.03) and (3.8,2.76) ..
+					(3.8,2.22) -- (3.8,0.87) .. controls (3.8,0.57) and (4.05,0.33) ..
+					(4.34,0.33) -- (4.89,0.33) .. controls (5.18,0.33) and (5.43,0.57) ..
+					(5.43,0.87) -- cycle
+					(5.43,0.87);
+					\path[fill=cffa300,nonzero rule] (3.8,1.68) -- (3.8,0.87) .. controls (3.8,0.57) and (4.05,0.33) ..
+					(4.34,0.33) -- (5.43,0.33) .. controls (5.72,0.33) and (5.97,0.57) ..
+					(5.97,0.87) -- (5.97,1.68) -- cycle
+					(3.8,1.68);
+					\path[fill=cffc200,nonzero rule] (5.43,0.87) -- (5.43,1.68) -- (3.8,1.68) -- (3.8,0.87) .. controls (3.8,0.57) and (4.05,0.33) ..
+					(4.34,0.33) -- (4.89,0.33) .. controls (5.18,0.33) and (5.43,0.57) ..
+					(5.43,0.87) -- cycle
+					(5.43,0.87);
+					\path[fill=c163969,nonzero rule] (4.34,4.12) -- (5.43,4.12) .. controls (5.58,4.12) and (5.7,3.99) ..
+					(5.7,3.85) -- (5.7,3.58) .. controls (5.7,3.43) and (5.58,3.3) ..
+					(5.43,3.3) -- (4.34,3.3) .. controls (4.2,3.3) and (4.07,3.43) ..
+					(4.07,3.58) -- (4.07,3.85) .. controls (4.07,3.99) and (4.2,4.12) ..
+					(4.34,4.12) -- cycle
+					(4.34,4.12);
+					\path[fill=c33527d,nonzero rule] (4.34,4.12) -- (4.89,4.12) .. controls (5.03,4.12) and (5.16,3.99) ..
+					(5.16,3.85) -- (5.16,3.58) .. controls (5.16,3.43) and (5.03,3.3) ..
+					(4.89,3.3) -- (4.34,3.3) .. controls (4.2,3.3) and (4.07,3.43) ..
+					(4.07,3.58) -- (4.07,3.85) .. controls (4.07,3.99) and (4.2,4.12) ..
+					(4.34,4.12) -- cycle
+					(4.34,4.12);
+					\path[fill=cd6deff,nonzero rule] (4.07,0.87) -- (5.7,0.87) -- (5.7,2.49) -- (4.07,2.49) -- cycle
+					(4.07,0.87);
+					\path[fill=ceff2ff,nonzero rule] (4.07,0.87) -- (5.43,0.87) -- (5.43,2.49) -- (4.07,2.49) -- cycle
+					(4.07,0.87);
+					\path[fill=c5e7599,nonzero rule] (4.62,4.12) .. controls (4.76,4.12) and (4.89,3.99) ..
+					(4.89,3.85) -- (4.89,3.58) .. controls (4.89,3.43) and (4.76,3.3) ..
+					(4.62,3.3) .. controls (4.47,3.3) and (4.34,3.43) ..
+					(4.34,3.58) -- (4.34,3.85) .. controls (4.34,3.99) and (4.47,4.12) ..
+					(4.62,4.12) -- cycle
+					(4.62,4.12);
+				\end{tikzpicture}
+			};
+		\end{tikzpicture}
+	}
+	\choice
+	{Thể tích khí trong xilanh tăng đồng thời áp suất khí tăng}
+	{Thể tích khí trong xilanh giảm đồng thời áp suất khí giảm}
+	{Thể tích khí trong xilanh và áp suất khí đồng thời không thay đổi}
+	{\True Thể tích khí trong xilanh tăng đồng thời áp suất khí giảm}
+	\loigiai{
+		Khi kéo pít-tông, thể tích không gian trong xilanh tăng lên. Theo định luật Boyle, áp suất không khí bên trong xilanh sẽ giảm xuống, thấp hơn áp suất bên ngoài, nhờ đó thuốc được đẩy vào trong.
+	}
+\end{ex}
+%%%=============EX_24=============%%%
+\begin{ex}
+	Phương trình nào sau đây không phải là phương trình của định luật Boyle?
+	\choice
+	{$p_1V_1 = p_2V_2$}
+	{$pV = \text{const}$}
+	{\True $\dfrac{p_1}{V_1} = \dfrac{p_2}{V_2}$}
+	{$\dfrac{p_1}{p_2} = \dfrac{V_2}{V_1}$}
+	\loigiai{
+		Định luật Boyle mô tả mối quan hệ tỉ lệ nghịch giữa áp suất và thể tích ($p \sim 1/V$), có thể biểu diễn qua các phương trình A, B, D. Phương trình C ($p/V = \text{const}$) mô tả mối quan hệ tỉ lệ thuận, do đó không phải là phương trình của định luật Boyle.
+	}
+\end{ex}
+%%%=============EX_25=============%%%
+\begin{ex}
+	Đồ thị nào sau đây biểu diễn đúng định luật Boyle?
+	
+	\choice
+	{\True
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(1.5,0) coordinate (1)
+			(1.5,2.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1)
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%\draw[samples=100,cyan,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(1.5,0) coordinate (1)
+			(1.5,2.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1)
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(0,1.5) coordinate (1)
+			(2.5,1.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1)
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);%
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			(1,1) coordinate (1)
+			(2.5,2.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1)
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);%
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\draw[dashed,thin] (0)--(1);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Định luật Boyle mô tả quá trình đẳng nhiệt, tức là quá trình có nhiệt độ $T$ không đổi.\\
+		Trong hệ tọa độ $(V,T)$, đường biểu diễn cho một quá trình có nhiệt độ không đổi là một đường thẳng vuông góc với trục nhiệt độ $OT$.\\
+		Quan sát các đồ thị, ta thấy đồ thị A thỏa mãn điều kiện này.
+	}
+\end{ex}
+%%%=============EX_26=============%%%
+\begin{ex}
+	Trong quá trình đẳng nhiệt của một lượng khí nhất định, mật độ phân tử khí trong một đơn vị thể tích
+	\choice
+	{giảm tỉ lệ nghịch với áp suất}
+	{luôn không đổi}
+	{\True tăng tỉ lệ thuận với áp suất}
+	{chưa đủ dữ kiện để kết luận}
+	\loigiai{
+		Mật độ phân tử là $n=N/V$. Trong quá trình đẳng nhiệt, áp suất $p$ tỉ lệ nghịch với thể tích $V$ ($p \sim 1/V$). Do đó, mật độ phân tử $n$ (tỉ lệ nghịch với $V$) sẽ tỉ lệ thuận với áp suất $p$.
+	}
+\end{ex}
+%%%=============EX_27=============%%%
+\begin{ex}
+	Khí được nén đẳng nhiệt từ thể tích $25$ lít đến thể tích $15$ lít, áp suất khí tăng thêm $0{,}8$\,atm. Tìm áp suất ban đầu của khí.
+	\choice
+	{$2$\,atm}
+	{$3{,}8$\,atm}
+	{\True $1{,}2$\,atm}
+	{$1{,}5$\,atm}
+	\loigiai{
+		\textbf{Trạng thái 1:} $V_1 = 25$\,lít, $p_1$.\\
+		\textbf{Trạng thái 2:} $V_2 = 15$\,lít, $p_2 = p_1 + 0{,}8$\,atm.\\
+		Áp dụng định luật Boyle: $p_1V_1 = p_2V_2 \Leftrightarrow 25p_1 = 15(p_1+0{,}8) \Rightarrow 10p_1=12 \Rightarrow p_1=1{,}2$\,atm.
+	}
+\end{ex}
+%%%=============EX_28=============%%%
+\begin{ex}
+	Để bơm đầy một khí cầu đến thể tích $100$\,m$^3$ có áp suất $0{,}1$\,atm ở nhiệt độ không đổi người ta dùng các ống khí heli có thể tích $50$ lít ở áp suất $100$\,atm. Số ống khí heli cần để bơm khí cầu bằng
+	\choice
+	{\True $2$}
+	{$5$}
+	{$6$}
+	{$1$}
+	\loigiai{
+		Gọi $n$ là số ống khí heli cần dùng.\\
+		\textbf{Trạng thái 1 (khí trong các ống):} $V_1 = n \cdot 50$\,lít, $p_1 = 100$\,atm.\\
+		\textbf{Trạng thái 2 (khí trong khí cầu):} $V_2 = 100$\,m$^3 = 100000$\,lít, $p_2 = 0{,}1$\,atm.\\
+		Áp dụng định luật Boyle: $p_1V_1 = p_2V_2 \Leftrightarrow 100 \cdot (50n) = 0{,}1 \cdot 100000 \Rightarrow 5000n=10000 \Rightarrow n=2$.
+	}
+\end{ex}
+%%%=============EX_29=============%%%
+\begin{ex}
+	Một xilanh chứa $150$\,cm$^3$ khí ở áp suất $2 \cdot 10^5$\,Pa. Pittông nén khí trong xilanh xuống còn $50$\,cm$^3$. Tính áp suất khí trong xilanh lúc này. Coi nhiệt độ không đổi.
+	\choice
+	{$5 \cdot 10^5$\,Pa}
+	{$4 \cdot 10^5$\,Pa}
+	{\True $6 \cdot 10^5$\,Pa}
+	{$9 \cdot 10^5$\,Pa}
+	\loigiai{
+		Quá trình là đẳng nhiệt.
+		\begin{itemize}
+			\item \textbf{Trạng thái 1:} $V_1 = 150$\,cm$^3$, $p_1 = 2 \cdot 10^5$\,Pa.
+			\item \textbf{Trạng thái 2:} $V_2 = 50$\,cm$^3$, $p_2 = ?$.
+		\end{itemize}
+		Áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{(2 \cdot 10^5) \cdot 150}{50} = 6 \cdot 10^5$\,Pa.
+	}
+\end{ex}
+%%%=============EX_30=============%%%
+\begin{ex}
+	Một khối khí có thể tích $30$ lít, ở áp suất $10^5$\,Pa. Nén khối khí với nhiệt độ không đổi sao cho áp suất tăng lên $3 \cdot 10^5$\,Pa thì thể tích của khối khí đó là
+	\choice
+	{$15$ lít}
+	{$12$ lít}
+	{\True $10$ lít}
+	{$14$ lít}
+	\loigiai{
+		Quá trình là đẳng nhiệt.
+		\begin{itemize}
+			\item \textbf{Trạng thái 1:} $V_1 = 30$\,lít, $p_1 = 10^5$\,Pa.
+			\item \textbf{Trạng thái 2:} $V_2 = ?$, $p_2 = 3 \cdot 10^5$\,Pa.
+		\end{itemize}
+		Áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2 \Rightarrow V_2 = \dfrac{p_1V_1}{p_2} = \dfrac{10^5 \cdot 30}{3 \cdot 10^5} = 10$\,lít.
+	}
+\end{ex}
+%%%=============EX_31=============%%%
+\begin{ex}
+	Dưới áp suất $10^5$\,Pa một lượng khí có thể tích $10$ lít. Nếu nhiệt độ được giữ không đổi và áp suất tăng lên $25\%$ so với ban đầu thì thể tích của lượng khí này là
+	\choice
+	{$12,5$ lít}
+	{\True $8$ lít}
+	{$2,5$ lít}
+	{$40$ lít}
+	\loigiai{
+		Quá trình là đẳng nhiệt.
+		\begin{itemize}
+			\item \textbf{Trạng thái 1:} $V_1 = 10$\,lít, $p_1 = 10^5$\,Pa.
+			\item \textbf{Trạng thái 2:} Áp suất tăng $25\%$, vậy $p_2 = p_1 + 0,25p_1 = 1,25p_1 = 1,25 \cdot 10^5$\,Pa.
+		\end{itemize}
+		Áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2 \Rightarrow V_2 = \dfrac{p_1V_1}{p_2} = \dfrac{10^5 \cdot 10}{1,25 \cdot 10^5} = 8$\,lít.
+	}
+\end{ex}
+%%%=============EX_32=============%%%
+\begin{ex}
+	Nén đẳng nhiệt một khối khí xác định từ $10$ lít đến $5$ lít thì áp suất tăng lên bao nhiêu lần?
+	\choice
+	{$5$}
+	{$3$}
+	{\True $2$}
+	{áp suất không đổi}
+	\loigiai{
+		Theo định luật Boyle, trong quá trình đẳng nhiệt, áp suất tỉ lệ nghịch với thể tích. Khi thể tích giảm $2$ lần (từ $10$ lít xuống $5$ lít), áp suất sẽ tăng lên $2$ lần.
+	}
+\end{ex}
+%%%=============EX_33=============%%%
+\begin{ex}
+	Người ta điều chế khí hidro và chứa một bình lớn dưới áp suất $1$\,atm ở nhiệt độ $20^\circ$C. Tính thể tích khí, lấy từ bình lớn ra để nạp vào bình nhỏ thể tích là $20$ lít dưới áp suất $15$\,atm. Coi nhiệt độ không đổi.
+	\choice
+	{$100$ lít}
+	{$150$ lít}
+	{$170$ lít}
+	{\True $300$ lít}
+	\loigiai{
+		Đây là quá trình đẳng nhiệt.\\
+		\textbf{Trạng thái 1 (trong bình lớn):} $p_1 = 1$\,atm, $V_1 = ?$\\
+		\textbf{Trạng thái 2 (trong bình nhỏ):} $p_2 = 15$\,atm, $V_2 = 20$\,lít.\\
+		Áp dụng định luật Boyle: $p_1V_1 = p_2V_2 \Rightarrow V_1 = \dfrac{p_2V_2}{p_1} = \dfrac{15 \cdot 20}{1} = 300$\,lít.
+	}
+\end{ex}
+%%%=============EX_34=============%%%
+\begin{ex}
+	Định luật Boyle chỉ đúng
+	\choice
+	{\True với khí lý tưởng}
+	{khi khí ở áp suất cao}
+	{với khí thực}
+	{khi khí ở nhiệt độ thấp}
+	\loigiai{
+		Các định luật về chất khí (Boyle, Charles, Gay-Lussac) mô tả hành vi của khí lí tưởng. Chúng chỉ gần đúng đối với khí thực ở điều kiện áp suất thấp và nhiệt độ cao.
+	}
+\end{ex}
+%%%=============EX_35=============%%%
+\begin{ex}
+	Một khối khí lí tưởng xác định có áp suất $2$\,atm được làm tăng áp suất đến $6$\,atm ở nhiệt độ không đổi thì thể tích biến đổi một lượng $4$ lít. Thể tích ban đầu của khối khí đó là:
+	\choice
+	{$3$ lít}
+	{$7$ lít}
+	{$1$ lít}
+	{$2,5$ lít}
+	\loigiai{
+		\textbf{Lưu ý:} Dữ kiện và các phương án của bài toán này không khớp nhau. Dưới đây là lời giải đúng theo dữ kiện.\\
+		\textbf{Trạng thái 1:} $p_1 = 2$\,atm, $V_1 = ?$\\
+		\textbf{Trạng thái 2:} $p_2 = 6$\,atm. Do áp suất tăng nên thể tích giảm: $V_2 = V_1 - 4$\,lít.\\
+		Áp dụng định luật Boyle: $p_1V_1 = p_2V_2 \Leftrightarrow 2V_1 = 6(V_1-4) \Rightarrow 2V_1 = 6V_1-24 \Rightarrow 4V_1=24 \Rightarrow V_1=6$\,lít.
+	}
+\end{ex}
+%%%=============EX_36=============%%%
+\begin{ex}
+	Trong hệ tọa độ $(p,V)$ đường đẳng nhiệt là đường
+	\choice
+	{Elip}
+	{Parabol}
+	{Thẳng}
+	{\True Hypebol}
+	\loigiai{
+		Trong hệ tọa độ $(p,V)$, phương trình của quá trình đẳng nhiệt là $pV = \text{hằng số}$, đây là phương trình của một đường hyperbol.
+	}
+\end{ex}
+%%%=============EX_37=============%%%
+\begin{ex}
+	Người ta bơm không khí áp suất $1$\,atm vào bình có dung tích $10$ lít. Mỗi lần bơm, bơm được $250$\,cm$^3$ không khí. Trước khi bơm đã có không khí $1$\,atm trong bình và trong khi bơm nhiệt độ không khí không đổi. Tính áp suất khí trong bình sau $50$ lần bơm.
+	\choice
+	{$1,45$\,atm}
+	{$4,25$\,atm}
+	{$2,85$\,atm}
+	{\True $2,25$\,atm}
+	\loigiai{
+		Coi toàn bộ lượng không khí (có sẵn và được bơm vào) là một khối khí xác định, trải qua quá trình đẳng nhiệt.\\
+		\textbf{Trạng thái 1 (ở áp suất khí quyển):}
+		\begin{itemize}
+			\item Lượng khí có sẵn trong bình có thể tích $V_{\text{sẵn}} = 10$\,lít.
+			\item Lượng khí bơm vào sau 50 lần: $V_{\text{bơm}} = 50 \cdot 250 = 12500$\,cm$^3 = 12,5$\,lít.
+			\item Tổng thể tích ở áp suất $p_1=1$\,atm là $V_1 = V_{\text{sẵn}} + V_{\text{bơm}} = 10 + 12,5 = 22,5$\,lít.
+		\end{itemize}
+		\textbf{Trạng thái 2 (trong bình sau khi bơm):}
+		\begin{itemize}
+			\item Thể tích: $V_2 = 10$\,lít.
+			\item Áp suất: $p_2 = ?$
+		\end{itemize}
+		Áp dụng định luật Boyle: $p_1V_1=p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{1 \cdot 22,5}{10} = 2,25$\,atm.
+	}
+\end{ex}
+%%%=============EX_38=============%%%
+\begin{ex}
+	Ba thông số nào sau đây xác định trạng thái của một lượng khí xác định?
+	\choice
+	{\True Áp suất, nhiệt độ, thể tích}
+	{Nhiệt độ, khối lượng, áp suất}
+	{Áp suất, thể tích, khối lượng}
+	{Thể tích, nhiệt độ, khối lượng}
+	\loigiai{
+		Trạng thái của một lượng khí xác định được đặc trưng bởi ba thông số trạng thái: áp suất ($p$), thể tích ($V$), và nhiệt độ tuyệt đối ($T$).
+	}
+\end{ex}
+%%%=============EX_39=============%%%
+\begin{ex}
+	Trong các đại lượng sau đây, đại lượng nào không phải là thông số trạng thái của một lượng khí?
+	\choice
+	{Áp suất}
+	{Thể tích}
+	{\True Khối lượng}
+	{Nhiệt độ tuyệt đối}
+	\loigiai{
+		Khối lượng của một lượng khí xác định là không đổi trong quá trình biến đổi trạng thái, do đó nó không phải là một thông số trạng thái. Ba thông số trạng thái là áp suất, thể tích và nhiệt độ.
+	}
+\end{ex}
+%%%=============EX_40=============%%%
+\begin{ex}
+	Khi nén khí đẳng nhiệt thì số phân tử trong một đơn vị thể tích
+	\choice
+	{không đổi}
+	{tăng tỉ lệ với bình phương áp suất}
+	{\True tăng tỉ lệ thuận với áp suất}
+	{giảm tỉ lệ nghịch với áp suất}
+	\loigiai{
+		Khi nén khí đẳng nhiệt, thể tích $V$ giảm và áp suất $p$ tăng ($p \sim 1/V$). Mật độ phân tử ($n=N/V$) tỉ lệ nghịch với thể tích, do đó nó tỉ lệ thuận với áp suất.
+	}
+\end{ex}
+%%%=============EX_41=============%%%
+\begin{ex}
+	Phát biểu nào sau đây là đúng với nội dung định luật Boyle?
+	\choice
+	{\True Trong quá trình đẳng nhiệt của một lượng khí nhất định áp suất tỉ lệ nghịch với thể tích}
+	{Trong quá trình đẳng áp, nhiệt độ không đổi, tích của áp suất và thể tích của một khối lượng khí xác định là một hằng số}
+	{Trong quá trình đẳng nhiệt của một lượng khí nhất định áp suất tỉ lệ thuận với thể tích}
+	{Trong quá trình đẳng tích, ở nhiệt độ không đổi, tích của áp suất và thể tích của một lượng khí xác định là một hằng số}
+	\loigiai{
+		Định luật Boyle phát biểu rằng: Trong quá trình đẳng nhiệt của một lượng khí nhất định, áp suất tỉ lệ nghịch với thể tích.
+	}
+\end{ex}
+%%%=============EX_42=============%%%
+\begin{ex}
+	Đẩy pit-tông của một xilanh đủ chậm để nén lượng khí chứa trong xilanh sao cho thể tích của lượng khí này giảm đi $4$ lần ở nhiệt độ không đổi. Khi đó áp suất của khí trong xi lanh
+	\choice
+	{không thay đổi}
+	{\True tăng lên $4$ lần}
+	{tăng lên $8$ lần}
+	{giảm đi $8$ lần}
+	\loigiai{
+		Theo định luật Boyle, trong quá trình đẳng nhiệt, áp suất tỉ lệ nghịch với thể tích. Khi thể tích giảm $4$ lần, áp suất sẽ tăng lên $4$ lần.
+	}
+\end{ex}
+%%%=============EX_43=============%%%
+\begin{ex}
+	Quá trình nào sau đây là \lq\lq đẳng quá trình\rq\rq?
+	\choice
+	{Đun nóng không khí trong một xi lanh, khí nở ra đẩy pit tông chuyển động}
+	{Không khí trong quả bóng bay bị phơi nắng nở ra làm căng bóng}
+	{\True Đun nóng không khí trong một bình kín}
+	{Cả ba quá trình trên đều không phải đẳng quá trình}
+	\loigiai{
+		\lq\lq Đẳng quá trình\rq\rq\, là quá trình trong đó có ít nhất một thông số trạng thái không đổi.\\
+		Đun nóng không khí trong một bình kín là quá trình biến đổi trạng thái trong đó thể tích không đổi (quá trình đẳng tích). Đây là một \lq\lq đẳng quá trình\rq\rq.
+	}
+\end{ex}
+%%%=============EX_44=============%%%
+\begin{ex}
+	Định luật Boyle cho biết mối liên hệ giữa các thông số trạng thái của một lượng khí xác định trong điều kiện nào?
+	\choice
+	{Áp suất không đổi}
+	{Thể tích không đổi}
+	{\True Nhiệt độ không đổi}
+	{Cả thể tích và nhiệt độ thay đổi}
+	\loigiai{
+		Định luật Boyle mô tả quá trình biến đổi trạng thái của khí khi nhiệt độ được giữ không đổi (quá trình đẳng nhiệt).
+	}
+\end{ex}
+%%%=============EX_45=============%%%
+\begin{ex}
+	Một bơm không khí có thể tích $0,125$ l và áp suất của bơm không khí trong bơm là $1$ atm. Dùng bơm để bơm không khí vào một quả bóng có dung tích không đổi là $2,5$ l. Giả sử ban đầu áp suất của khí trong bình là $1$ atm và nhiệt độ của quả bóng là không thay đổi trong suốt quá trình bơm. Hãy xác định áp suất của khối khí trong bóng sau $12$ lần bơm.
+	\choice
+	{$5$\,atm}
+	{\True $1,6$\,atm}
+	{$0,5$\,atm}
+	{$3,5$\,atm}
+	\loigiai{
+		Coi toàn bộ lượng khí (có sẵn và được bơm vào) là một khối khí xác định, trải qua quá trình đẳng nhiệt.\\
+		\textbf{Trạng thái 1 (ở áp suất khí quyển):}
+		\begin{itemize}
+			\item Lượng khí có sẵn trong bóng: $V_{\text{sẵn}} = 2,5$\,lít.
+			\item Lượng khí bơm vào sau 12 lần: $V_{\text{bơm}} = 12 \cdot 0,125 = 1,5$\,lít.
+			\item Tổng thể tích ở áp suất $p_1=1$\,atm là $V_1 = V_{\text{sẵn}} + V_{\text{bơm}} = 2,5 + 1,5 = 4$\,lít.
+		\end{itemize}
+		\textbf{Trạng thái 2 (trong bóng sau khi bơm):}
+		\begin{itemize}
+			\item Thể tích: $V_2 = 2,5$\,lít.
+			\item Áp suất: $p_2 = ?$
+		\end{itemize}
+		Áp dụng định luật Boyle: $p_1V_1=p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{1 \cdot 4}{2,5} = 1,6$\,atm.
+	}
+\end{ex}
+%%%=============EX_46=============%%%
+\begin{ex}
+	Một bơm xe đạp hình trụ có đường kính trong là $3$\,cm. Người ta dùng ngón tay bịt kín đầu vòi bơm và ấn pit-tông từ từ để nén không khí trong bơm sao cho nhiệt độ không thay đổi. Lấy áp suất khí quyển là $p_0 = 10^5$\,Pa. Khi thể tích của không khí trong bơm giảm đi $4$ lần thì lực tác dụng lên pít-tông bằng bao nhiêu N?
+	\choice
+	{$232$\,N}
+	{$252$\,N}
+	{\True $212$\,N}
+	{$220$\,N}
+	\loigiai{
+		Quá trình là đẳng nhiệt, áp dụng định luật Boyle: $p_0V_0 = pV'$.\\
+		Khi thể tích giảm $4$ lần, $V' = \dfrac{V_0}{4}$, suy ra áp suất tăng $4$ lần: $p = 4p_0 = 4 \cdot 10^5$\,Pa.\\
+		Lực tác dụng lên pít-tông phải cân bằng với lực do chênh lệch áp suất gây ra:\\
+		$F = (p - p_0) \cdot S = (4p_0 - p_0) \cdot S = 3p_0S$.\\
+		Với tiết diện pít-tông $S = \dfrac{\pi d^2}{4}$ và $d=3$\,cm $=0,03$\,m:\\
+		$F = 3 \cdot (10^5) \cdot \dfrac{\pi(0,03)^2}{4} \approx 212$\,N.
+	}
+\end{ex}
+%%%=============EX_47=============%%%
+\begin{ex}
+	Một quả bóng da có dung tích $1,25$ lít. Người ta bơm không khí ở áp suất $10^5$\,Pa vào bóng. Mỗi lần bơm được $125$\,cm$^3$ không khí. Biết trước khi bơm, trong bóng có không khí ở áp suất $10^5$\,Pa và nhiệt độ không đổi trong thời gian bơm. Áp suất khí trong quả bóng sau $20$ lần bơm bằng
+	\choice
+	{\True $2 \cdot 10^5$\,Pa}
+	{$4,5 \cdot 10^5$\,Pa}
+	{$7 \cdot 10^5$\,Pa}
+	{$1,5 \cdot 10^5$\,Pa}
+	\loigiai{
+		Coi toàn bộ lượng khí (có sẵn và bơm vào) là một khối khí không đổi, trải qua quá trình đẳng nhiệt.\\
+		\textbf{Trạng thái 1 (ở áp suất khí quyển):}\\
+		$p_1 = 10^5$\,Pa.\\
+		Thể tích khí có sẵn trong bóng: $V_{\text{sẵn}} = 1,25$\,lít.\\
+		Thể tích khí bơm vào sau 20 lần: $V_{\text{bơm}} = 20 \cdot 125 = 2500$\,cm$^3 = 2,5$\,lít.\\
+		Tổng thể tích ở áp suất $p_1$ là $V_1 = V_{\text{sẵn}} + V_{\text{bơm}} = 1,25 + 2,5 = 3,75$\,lít.\\
+		\textbf{Trạng thái 2 (trong bóng sau khi bơm):}\\
+		$V_2=1,25$\,lít, $p_2=?$\\
+		Áp dụng định luật Boyle: $p_1V_1 = p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{10^5 \cdot 3,75}{1,25} = 3 \cdot 10^5$\,Pa.
+	}
+\end{ex}
+%%%=============EX_48=============%%%
+\begin{ex}
+	Để bơm đầy một khí cầu đến thể tích $100$\,m$^3$ có áp suất $1$\,atm ở nhiệt độ không đổi người ta dùng các ống khí heli có thể tích $50$ lít ở áp suất $100$\,atm. Số ống khí heli cần để bơm khí cầu bằng
+	\choice
+	{$9$}
+	{$12$}
+	{$1$}
+	{\True $20$}
+	\loigiai{
+		Gọi $n$ là số ống khí heli cần dùng.\\
+		\textbf{Trạng thái 1 (khí trong các ống):} $V_1 = n \cdot 50$\,lít, $p_1 = 100$\,atm.\\
+		\textbf{Trạng thái 2 (khí trong khí cầu):} $V_2 = 100$\,m$^3 = 100000$\,lít, $p_2 = 1$\,atm.\\
+		Áp dụng định luật Boyle: $p_1V_1 = p_2V_2 \Leftrightarrow 100 \cdot (50n) = 1 \cdot 100000 \Rightarrow 5000n=100000 \Rightarrow n=20$.
+	}
+\end{ex}
+%%%=============EX_49=============%%%
+\begin{ex}
+	Người ta dùng một bơm tay có ống bơm dài $40$\,cm và đường kính trong $4$\,cm để bơm không khí vào một túi cao su sao cho túi phồng lên. Sau khi bơm, không khí trong túi có thể tích là $6,28$ lít và áp suất không khí trong túi là $4$\,atm. Biết áp suất khí quyển là $1$\,atm và coi nhiệt độ được bơm vào túi không đổi. Số lần đẩy bơm là
+	\choice
+	{$100$ lần}
+	{$80$ lần}
+	{$25$ lần}
+	{\True $50$ lần}
+	\loigiai{
+		Gọi $n$ là số lần đẩy bơm.\\
+		Thể tích mỗi lần bơm: $V_{\text{bơm}} = S \cdot h = \dfrac{\pi d^2}{4} \cdot h = \dfrac{\pi \cdot 4^2}{4} \cdot 40 = 502,4$\,cm$^3$.\\
+		\textbf{Trạng thái 1 (khí ở ngoài):} $p_1=1$\,atm, $V_1=n \cdot V_{\text{bơm}} = n \cdot 502,4$\,cm$^3$.\\
+		\textbf{Trạng thái 2 (khí trong túi):} $p_2=4$\,atm, $V_2=6,28$\,lít $=6280$\,cm$^3$.\\
+		Áp dụng định luật Boyle: $p_1V_1=p_2V_2 \Leftrightarrow 1 \cdot (n \cdot 502,4) = 4 \cdot 6280 \Rightarrow n = \dfrac{25120}{502,4} = 50$ lần.
+	}
+\end{ex}
+%%%=============EX_50=============%%%
+\begin{ex}
+	Dùng ống bơm bơm một quả bóng đang bị xẹp, mỗi lần bơm đẩy được $50$\,cm$^3$ không khí ở áp suất $1$\,atm vào quả bóng. Sau $60$ lần bơm quả bóng có dung tích $2$ lít, coi quá trình bơm nhiệt độ không đổi, áp suất khí trong quả bóng sau khi bơm là
+	\choice
+	{$1,25$\,atm}
+	{\True $1,5$\,atm}
+	{$2$\,atm}
+	{$2,5$\,atm}
+	\loigiai{
+		Quá trình là đẳng nhiệt, xét toàn bộ lượng khí được bơm vào.\\
+		\textbf{Trạng thái 1 (ở ngoài):} $p_1=1$\,atm. Tổng thể tích bơm vào: $V_1 = 60 \cdot 50 = 3000$\,cm$^3 = 3$\,lít.\\
+		\textbf{Trạng thái 2 (trong bóng):} $p_2=?$, $V_2=2$\,lít.\\
+		Áp dụng định luật Boyle: $p_1V_1=p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{1 \cdot 3}{2} = 1,5$\,atm.
+	}
+\end{ex}
+%%%=============EX_51=============%%%
+\begin{ex}
+	Bơm không khí có áp suất $0,8$\,atm và nhiệt độ không đổi vào quả bóng có dung tích $V=2,5$ lít. Mỗi lần bơm, ta đưa được $125$\,cm$^3$ không khí vào trong quả bóng đó. Sau khi bơm $40$ lần, áp suất bên trong quả bóng có giá trị là
+	\choice
+	{$1,25$\,atm}
+	{$3,5$\,atm}
+	{$2,5$\,atm}
+	{\True $1,6$\,atm}
+	\loigiai{
+		Bài toán này có sự khác biệt: không khí được lấy từ nơi có áp suất $p_1=0,8$\,atm (thấp hơn khí quyển) và bóng ban đầu đã có khí bên trong (giả sử ở áp suất $p_0=1$\,atm). Tuy nhiên, nếu giả sử bóng ban đầu xẹp ($V_0=0$) và không khí được lấy từ nguồn $0,8$\,atm thì:\\
+		\textbf{Trạng thái 1:} $p_1 = 0,8$\,atm. Tổng thể tích bơm vào: $V_1 = 40 \cdot 125 = 5000$\,cm$^3 = 5$\,lít.\\
+		\textbf{Trạng thái 2:} $p_2=?$, $V_2=2,5$\,lít.\\
+		Áp dụng định luật Boyle: $p_1V_1=p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{0,8 \cdot 5}{2,5} = 1,6$\,atm.
+	}
+\end{ex}
+%%%=============EX_52=============%%%
+\begin{ex}
+	Quả bóng có dung tích $4$ lít bị xẹp. Dùng ống bơm mỗi lần đẩy được $40$\,cm$^3$ không khí ở áp suất $1$\,atm vào quả bóng. Sau $20$ lần bơm, áp suất khí trong quả bóng là bao nhiêu? Coi nhiệt độ không đổi trong quá trình bơm.
+	\choice
+	{\True $0,2$\,atm}
+	{$4,5$\,atm}
+	{$0,15$\,atm}
+	{$5$\,atm}
+	\loigiai{
+		Quá trình là đẳng nhiệt.\\
+		\textbf{Trạng thái 1 (khí ở ngoài):} $p_1=1$\,atm. Tổng thể tích bơm vào: $V_1 = 20 \cdot 40 = 800$\,cm$^3 = 0,8$\,lít.\\
+		\textbf{Trạng thái 2 (khí trong bóng):} $p_2=?$, $V_2=4$\,lít.\\
+		Áp dụng định luật Boyle: $p_1V_1=p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{1 \cdot 0,8}{4} = 0,2$\,atm.
+	}
+\end{ex}
+%%%=============EX_53=============%%%
+\begin{ex}
+	Người ta dùng bơm có pit-tông diện tích $8$\,cm$^2$ và khoảng chạy $25$\,cm bơm một bánh xe đạp sao cho áp lực của bánh xe đạp lên mặt đường là $350$\,N thì diện tích tiếp xúc là $50$\,cm$^2$. Ban đầu bánh xe đạp chứa không khí ở áp suất khí quyển $p_0=10^5$\,Pa và có thể tích là $V_0=1500$\,cm$^3$. Giả thiết khi áp suất không khí trong bánh xe đạp vượt quá $1,5p_0$ thì thể tích của bánh xe đạp là $2000$\,cm$^3$. Tính số lần đẩy bơm.
+	\choice
+	{$12$}
+	{$25$}
+	{$18$}
+	{\True $10$}
+	\loigiai{
+		\textbf{Bước 1: Tính áp suất cuối cùng trong bánh xe.}\\
+		Áp suất do không khí trong lốp gây ra phải cân bằng với áp suất khí quyển cộng với áp suất do trọng lực gây ra trên diện tích tiếp xúc.\\
+		$p_2 = p_0 + \dfrac{F}{S} = 10^5 + \dfrac{350}{50 \cdot 10^{-4}} = 10^5 + 0,7 \cdot 10^5 = 1,7 \cdot 10^5$\,Pa.\\
+		Vì $p_2 = 1,7 \cdot 10^5$\,Pa $> 1,5 p_0 = 1,5 \cdot 10^5$\,Pa, nên thể tích cuối của lốp là $V_2 = 2000$\,cm$^3$.\\
+		\textbf{Bước 2: Áp dụng định luật Boyle.}\\
+		Gọi $n$ là số lần bơm. Thể tích mỗi lần bơm là $V_{\text{bơm}} = 8 \cdot 25 = 200$\,cm$^3$.\\
+		\textbf{Trạng thái 1 (ở áp suất $p_0$):} $V_1 = V_0 + n \cdot V_{\text{bơm}} = 1500 + n \cdot 200$.\\
+		\textbf{Trạng thái 2 (trong lốp):} $p_2 = 1,7 \cdot 10^5$\,Pa $=1,7p_0$, $V_2=2000$\,cm$^3$.\\
+		$p_0 \cdot V_1 = p_2 \cdot V_2 \Rightarrow p_0(1500+200n) = (1,7p_0)(2000)$.\\
+		$1500+200n = 3400 \Rightarrow 200n = 1900 \Rightarrow n=9,5$.\\
+		Vậy cần bơm khoảng $10$ lần.
+	}
+\end{ex}
+%%%=============EX_54=============%%%
+\begin{ex}
+	Đẩy pit-tông của một xilanh đủ chậm để nén lượng khí chứa trong xilanh sao cho thể tích của lượng khí này giảm đi $2$ lần ở nhiệt độ không đổi. Khi đó áp suất của khí trong xi lanh
+	\choice
+	{giảm đi $2$ lần}
+	{\True tăng lên $2$ lần}
+	{tăng thêm $4$ lần}
+	{không thay đổi}
+	\loigiai{
+		Theo định luật Boyle, trong quá trình đẳng nhiệt, áp suất tỉ lệ nghịch với thể tích. Khi thể tích giảm $2$ lần ($V_2 = V_1/2$), áp suất sẽ tăng lên $2$ lần ($p_2=2p_1$).
+	}
+\end{ex}
+%%%=============EX_55=============%%%
+\begin{ex}
+	Một lượng không khí có thể tích $240$\,cm$^3$ chứa trong một xilanh có pit-tông đóng kín. Diện tích của pit-tông là $24$\,cm$^2$. Áp suất của không khí trong xilanh bằng áp suất ngoài là $100$\,kPa. Cần một lực bằng bao nhiêu để dịch chuyển pit-tông $2$\,cm theo chiều làm thể tích khí giảm? Bỏ qua ma sát giữa pit-tông và thành xilanh. Coi quá trình chuyển động nhiệt độ không đổi.
+	\choice
+	{$20$\,N}
+	{$80$\,N}
+	{\True $60$\,N}
+	{$40$\,N}
+	\loigiai{
+		\textbf{Trạng thái 1:} $p_1=100$\,kPa $=10^5$\,Pa; $V_1=240$\,cm$^3$.\\
+		\textbf{Trạng thái 2:}
+		\begin{itemize}
+			\item Lượng thể tích khí giảm: $\Delta V = S \cdot h = 24 \cdot 2 = 48$\,cm$^3$.
+			\item Thể tích cuối: $V_2 = V_1 - \Delta V = 240 - 48 = 192$\,cm$^3$.
+		\end{itemize}
+		Áp dụng định luật Boyle: $p_1V_1=p_2V_2 \Rightarrow p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{10^5 \cdot 240}{192} = 1,25 \cdot 10^5$\,Pa.\\
+		Lực tác dụng lên pít-tông: $F=(p_2-p_1)S = (1,25 \cdot 10^5 - 10^5) \cdot (24 \cdot 10^{-4}) = 60$\,N.
+	}
+\end{ex}
+%%%=============EX_56=============%%%
+\begin{ex}
+	\hinhphai{
+		Phía trên cột thủy ngân của áp kế có lọt một khối lượng nhỏ không khí, nên áp kế đó chỉ áp suất nhỏ hơn áp suất khí quyển. Khi áp suất khí quyển là $768$\,mmHg thì áp kế chỉ $748$\,mmHg, chiều dài khoảng chân không khi đó là $80$\,mm. Coi nhiệt độ trong hai lần đo là như nhau. Nếu áp kế chỉ $734$\,mmHg thì áp suất khí quyển thực bằng bao nhiêu mmHg?
+	}
+	{
+		\colorlet{mydarkblue}{blue!50!black}
+		\colorlet{myred}{red!65!black}
+		\colorlet{watercol}{blue!80!cyan!10!white}
+		\colorlet{darkwatercol}{blue!80!cyan!20!white}
+		\tikzstyle{piston}=[blue!50!black,top color=blue!30,bottom color=blue!50,middle color=blue!20,shading angle=0]
+		\tikzstyle{water}=[draw=black,top color=gray!90,bottom color=gray!90!black,shading angle=5]
+		\tikzstyle{vertical water}=[water,
+		top color=gray!90!black!90,bottom color=gray!90!black!90,middle color=gray!50,shading angle=90]
+		\def\tick#1#2{\draw[thick] (#1)++(#2:0.1) --++ (#2-180:0.2)}
+		
+		% PRESSURE TORRICELLI
+		\begin{tikzpicture}
+			\def\Rx{1.0}
+			\def\Ry{0.05*\Rx}
+			\def\rx{0.18*\Rx}
+			\def\ry{0.06*\rx}
+			\def\H{1.0}
+			\def\h{0.72*\H}   % water level height
+			\def\th{2.7*\H}   % tube height
+			\def\ty{0.65*\th} % độ cao của nước trong ống
+			\def\td{0.6*\h}   % tube depth
+			\def\N{14}
+			
+			% WATER + CONTAINER
+			\draw[vertical water] %rounded corners=2
+			(-\Rx,\h) --++ (0,-\h) arc(180:360:{\Rx} and {\Ry}) --++ (0,\h);
+			\draw[water]
+			(0,\h) ellipse ({\Rx} and {\Ry});
+			\draw[thick] (0,\H) ellipse ({\Rx} and {\Ry});
+			
+			% TUBE
+			\draw[vertical water]
+			(-\rx,\h) |-++ (2*\rx,\ty) --++ (0,-\ty);
+			\draw[water]
+			(0,\h+\ty) ellipse ({\rx} and {\ry});
+			\draw[thick,line cap=round]
+			(-\rx,\h) --++ (0,\th) coordinate (T) arc(180:0:\rx) --++ (0,-\th);
+			\draw[black,line cap=round]
+			(-1.09*\rx,\h-0.005) arc(180:360:{1.09*\rx} and 1.12*\ry);
+			\foreach \i [evaluate={\y=1.12*\H+0.84*\th*\i/\N}] in {0,...,\N}{
+				\draw[line cap=round] (\rx,\y) arc(0:-50:{\rx} and \ry);
+			}
+			\begin{scope}
+				\clip (-\Rx,\h) |-++ (2*\Rx,-\h) --++ (0,\h) arc(360:180:{\Rx} and {\Ry}) -- cycle;
+				\draw[thick,line cap=round]
+				(-\rx,\h) --++ (0,-\td) (\rx,\h) --++ (0,-\td);
+				%(-\rx,\h) --++ (0,-\td) arc(180:360:{\rx} and {\ry}) --++ (0,\td);
+				\draw[vertical water,opacity=0.5]
+				(-\Rx,\h) --++ (0,-\h) arc(180:360:{\Rx} and {\Ry}) --++ (0,\h);
+			\end{scope}
+			\draw[black]
+			(-\Rx,\h) arc(180:360:{\Rx} and {\Ry});
+			\draw[stealth-stealth] (0.6*\Rx,\h) --++ (0,\ty) coordinate (1) node[midway,fill=white,inner sep=1] {$h$};
+			\draw[stealth-stealth] (1) --++ (0,\th-\ty+\rx) coordinate (1) node[midway,fill=white,inner sep=1] {$x$};
+			
+			\draw[stealth-stealth] (0.6*\Rx+.3,\h) --++ (0,\th+\rx)  node[midway,fill=white,inner sep=1] {$l$};
+			
+			\draw[very thin,line cap=round]
+			(T)++(130:\rx) node[anchor=-19,inner sep=1,yshift=1mm] {chân không} to[out=-50,in=170]++ (-30:1.5*\rx);
+			\node[above] at (-0.6*\Rx,\H) {};
+			
+			% CONTAINER
+			\draw[thick]
+			(-\Rx,\H) --++ (0,-\H) arc(180:360:{\Rx} and {\Ry})
+			--++ (0,\H) arc(360:180:{\Rx} and {\Ry}) -- cycle;
+		\end{tikzpicture}
+	}
+	\choice
+	{$760$\,mmHg}
+	{$755$\,mmHg}
+	{$745$\,mmHg}
+	{\True $751$\,mmHg}
+	\loigiai{
+		Gọi $S$ là tiết diện ống, $l$ là chiều dài ống, $x$ là chiều dài cột không khí. Áp suất khí quyển thực là $p_0$, áp suất áp kế chỉ là $p_a$.\\
+		Áp suất cột không khí bị kẹt là $p_k = p_0 - p_a$.\\
+		Thể tích cột không khí là $V_k = xS$.\\
+		\textbf{Trạng thái 1:} $p_{01}=768$\,mmHg, $p_{a1}=748$\,mmHg $\Rightarrow p_{k1} = 768-748=20$\,mmHg.
+		$x_1=80$\,mm. Vậy $V_{k1}=80S$.\\
+		\textbf{Trạng thái 2:} $p_{02}=?$, $p_{a2}=734$\,mmHg.
+		Khi đó chiều cao cột thủy ngân là $h_2=734$\,mm.
+		Chiều dài ống không đổi: $l=p_{a1}+x_1 = 748+80=828$\,mm.
+		Vậy chiều dài cột không khí trong trạng thái 2 là $x_2=l-p_{a2} = 828-734=94$\,mm.
+		Vậy $V_{k2}=94S$.\\
+		Áp dụng định luật Boyle cho cột khí: $p_{k1}V_{k1} = p_{k2}V_{k2} \Rightarrow 20 \cdot (80S) = p_{k2} \cdot (94S) \Rightarrow p_{k2} \approx 17$\,mmHg.\\
+		Áp suất khí quyển thực: $p_{02} = p_{a2}+p_{k2} = 734+17=751$\,mmHg.
+	}
+\end{ex}
+%%%=============EX_57=============%%%
+\begin{ex}
+	Một ống nghiệm hình trụ có chứa chất lỏng có độ cao $h$ và khối lượng riêng là $\rho$, phần miệng ống ở trên, bên dưới chất lỏng có chứa một lượng khí. Biết áp suất khí quyển là $p_0$. Xác lập biểu thức tính áp suất của lượng khí bên trong ống?
+	\choice
+	{$p=p_0-\rho gh$}
+	{\True $p=p_0+\rho gh$}
+	{$p=p_0-2\rho gh$}
+	{$p=p_0+2\rho gh$}
+	\loigiai{
+		Áp suất của lượng khí $p$ phải cân bằng với áp suất do cột chất lỏng và áp suất khí quyển gây ra.\\
+		Áp suất do cột chất lỏng cao $h$ gây ra là $p_{\text{lỏng}}=\rho gh$.\\
+		Vậy áp suất khí trong ống là $p = p_0 + p_{\text{lỏng}} = p_0+\rho gh$.
+	}
+\end{ex}
+%%%=============EX_58=============%%%
+\begin{ex}
+	Một xilanh đang chứa một khối khí, khi đó pít-tông cách đáy xilanh một khoảng $15$\,cm. Hỏi phải đẩy pít-tông theo chiều nào, một đoạn bằng bao nhiêu để áp suất khí trong xilanh tăng gấp $3$ lần? Coi nhiệt độ của khí không đổi.
+	\choice
+	{Pit tông dịch sang trái một đoạn là $5$\,cm.}
+	{\True Pit tông dịch sang trái một đoạn là $10$\,cm.}
+	{Pit tông dịch sang phải một đoạn là $10$\,cm.}
+	{Pit tông dịch sang phải một đoạn là $6$\,cm.}
+	\loigiai{
+		Vì áp suất tăng nên thể tích phải giảm, do đó pít-tông phải dịch chuyển sang trái (vào trong).\\
+		Quá trình là đẳng nhiệt, áp dụng định luật Boyle-Mariotte: $p_1V_1 = p_2V_2$.\\
+		\textbf{Trạng thái 1:} $p_1$, $V_1 = S \cdot l_1 = 15S$.\\
+		\textbf{Trạng thái 2:} $p_2 = 3p_1$, $V_2 = S \cdot l_2$.\\
+		$p_1 \cdot (15S) = (3p_1) \cdot (l_2S) \Rightarrow 15 = 3l_2 \Rightarrow l_2 = 5$\,cm.\\
+		Đoạn pít-tông đã dịch chuyển: $\Delta l = l_1 - l_2 = 15 - 5 = 10$\,cm.
+	}
+\end{ex}
+%%%=============EX_59=============%%%
+\begin{ex}
+	Ống thủy tinh đặt thẳng đứng đầu hở ở trên, đầu kín ở dưới. Một cột không khí cao $20$\,cm bị giam trong ống bởi một cột thủy ngân cao $40$\,cm. Biết áp suất khí quyển là $80$\,cmHg, lật ngược ống lại để đầu kín ở trên, đầu hở ở dưới, coi nhiệt độ không đổi, nếu muốn lượng thủy ngân ban đầu không chảy ra ngoài thì chiều dài tối thiểu của ống phải là bao nhiêu?
+	\choice
+	{$75$\,cm}
+	{\True $100$\,cm}
+	{$50$\,cm}
+	{$42$\,cm}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\h{1}%Chiều dài cột thủy ngân
+				\def\ch{1.8} %Tung độ của tâm cột thủy ngân
+				\path
+				(0,0) coordinate (0)
+				(0,5) coordinate (1)
+				(.4,5) coordinate (2)
+				(.4,0) coordinate (3)
+				;
+				
+				\draw (1)--(0) arc (-180:0:.2) -- (2);
+				
+				\node[rectangle, line width = .1 mm, rounded corners = 6pt, draw = black, text = black, fill = cyan,opacity=.4, anchor = center, outer sep = 0pt, minimum width = \h cm, minimum height = .4cm, rotate = 90] (r) at (.2,\ch) {};
+				\path
+				(.2,4) node {$p_0$}
+				(.2,.6) node {$p_1$}
+				;
+				\draw[stealth-stealth] ($(r.0)+(.5,0)$)--
+				($(r.180)+(.5,0)$) node[midway,right] {$h$}
+				;
+				\draw[stealth-stealth]
+				($(r.180)+(.5,0)$)--++(0,-\ch+\h/2-.2) node[midway,right] {$l_1$}
+				;
+			\end{tikzpicture}
+			\hspace*{2cm}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\h{1}
+				\def\ch{.5}% tâm cột thủy ngân
+				\path
+				(0,0) coordinate (0)
+				(0,5) coordinate (1)
+				(.4,5) coordinate (2)
+				(.4,0) coordinate (3)
+				;
+				\draw (0)--(1) arc (180:0:.2) -- (3);
+				
+				\node[rectangle, line width = .1 mm, rounded corners = 6pt, draw = black, text = black, fill = cyan,opacity=.4, anchor = center, outer sep = 0pt, minimum width = \h cm, minimum height = .4cm, rotate = 90] (r) at (.2,\ch) {};
+				
+				\path
+				(.2,2.5) node {$p_2$}
+				(.2,.6) node {}
+				;
+				\draw[stealth-stealth] ($(r.0)+(.5,0)$)--
+				($(r.180)+(.5,0)$) node[midway,right] {$h$}
+				;
+				\draw[stealth-stealth] ($(r.0)+(.5,0)$)--++
+				(0,5.2-\ch-\h/2) node[midway,right] {$l_2$}
+				;
+				%				\draw[stealth-stealth] ($(r.180)+(.5,0)$)--++
+				%				(0,-\ch+\h/2) node[midway,right] {$l$}
+				%				;
+			\end{tikzpicture}
+		\end{center}
+		Quá trình là đẳng nhiệt, áp dụng định luật Boyle-Mariotte cho cột không khí.\\
+		\textbf{Trạng thái 1 (miệng ống ở trên):}
+		\begin{itemize}
+			\item Áp suất: $p_1 = p_0 + h = 80 + 40 = 120$\,cmHg.
+			\item Thể tích: $V_1 = l_1S = 20S$.
+		\end{itemize}
+		\textbf{Trạng thái 2 (miệng ống ở dưới):}
+		\begin{itemize}
+			\item Áp suất: $p_2 = p_0 - h = 80 - 40 = 40$\,cmHg.
+			\item Thể tích: $V_2 = l_2S$.
+		\end{itemize}
+		Áp dụng định luật Boyle: $p_1V_1 = p_2V_2 \Rightarrow 120 \cdot (20S) = 40 \cdot (l_2S) \Rightarrow l_2=60$\,cm.\\
+		Để thủy ngân không bị chảy ra ngoài, chiều dài tối thiểu của ống phải bằng tổng chiều dài cột không khí và cột thủy ngân lúc này: $L_{\min} = l_2 + h = 60 + 40 = 100$\,cm.
+	}
+\end{ex}
+%%%=============EX_60=============%%%
+\begin{ex}
+	Ở chính giữa một ống thủy tinh nằm ngang, tiết diện nhỏ, chiều dài $L = 100$\,cm, hai đầu bịt kín có một cột thủy ngân dài $h = 20$\,cm. Trong ống có không khí. Khi đặt ống thẳng đứng cột thủy ngân dịch chuyển xuống dưới một đoạn $l = 10$\,cm. Tìm áp suất của không khí trong ống khi ống nằm ngang ra cmHg và Pa. Coi nhiệt độ không khí trong ống không đổi và khối lượng riêng thủy ngân là $\rho = 1{,}36 \cdot 10^4$\,kg/m$^3$.
+	\choice
+	{\True $5{,}1 \cdot 10^4$\,Pa}
+	{$9 \cdot 10^4$\,Pa}
+	{$2{,}5 \cdot 10^4$\,Pa}
+	{$2 \cdot 10^4$\,Pa}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\h{1}%Chiều dài cột thủy ngân
+				\def\ch{2.5} %Vị trí của tâm cột thủy ngân
+				
+				\path
+				(0,0) coordinate (0)
+				(5,0) coordinate (1)
+				(5,.4) coordinate (2)
+				(0,.4) coordinate (3)
+				;
+				
+				\draw (1)--(0) arc (-90:-270:.2) -- (2) arc (90:-90:.2);
+				\node[rectangle, line width = .1 mm, rounded corners = 6pt, draw = black, text = black, fill = cyan,opacity=.4, anchor = center, outer sep = 0pt, minimum width = 1cm, minimum height = .4cm, rotate =0] (r) at (\ch,.2) {};
+				
+				\draw[stealth-stealth] ($(r.0)+(0,-.5)$)--
+				($(r.180)+(0,-.5)$) node[midway,below] {$h$}
+				;
+				\draw[stealth-stealth]
+				($(r.180)+(0,-.5)$)--++(-\ch+\h/2-.2,0) node[midway,below] {$l_1$}
+				;
+				\draw[stealth-stealth]
+				($(r.0)+(0,-.5)$)--++(5-\ch-\h/2+.2,0) node[midway,below] {$l_1$}
+				;
+				
+				\path
+				(.5,.2) node {$p_1$}
+				(4,.2) node {$p_1$}
+				;
+			\end{tikzpicture}
+			\hspace*{2cm}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\h{1}%Chiều dài cột thủy ngân
+				\def\ch{2} %Tung độ của tâm cột thủy ngân
+				\path
+				(0,0) coordinate (0)
+				(0,5) coordinate (1)
+				(.4,5) coordinate (2)
+				(.4,0) coordinate (3)
+				;
+				\draw (1)--(0) arc (-180:0:.2) -- (2) arc (0:180:.2);
+				\node[rectangle, line width = .1 mm, rounded corners = 6pt, draw = black, text = black, fill = cyan,opacity=.4, anchor = center, outer sep = 0pt, minimum width = \h cm, minimum height = .4cm, rotate = 90] (r) at (.2,\ch) {};
+				\path
+				(.2,4) node {$p_2$}
+				(.2,.6) node {$p_2^\prime$}
+				;
+				\draw[stealth-stealth] ($(r.0)+(.5,0)$)--
+				($(r.180)+(.5,0)$) node[midway,right] {$h$}
+				;
+				\draw[stealth-stealth]
+				($(r.180)+(.5,0)$)--++(0,-\ch+\h/2-.2) node[midway,right] {$l_2^\prime=l_1-l$}
+				;
+				\draw[stealth-stealth]
+				($(r.0)+(.5,0)$)--++(0,5-\ch-\h/2+.2) node[midway,right] {$l_2=l_1+l$}
+				;
+			\end{tikzpicture}
+		\end{center}
+		Gọi $S$ là tiết diện ống. $L=100$\,cm, $h=20$\,cm, $l=10$\,cm.\\
+		\textbf{Trạng thái 1 (ống nằm ngang):}
+		\begin{itemize}
+			\item Cột thủy ngân ở giữa, hai phần không khí hai bên có cùng áp suất $p_1$ và cùng chiều dài $l_1 = \dfrac{L-h}{2} = \dfrac{100-20}{2} = 40$\,cm.
+			\item Thể tích mỗi bên: $V_1 = l_1S = 40S$.
+		\end{itemize}
+		\textbf{Trạng thái 2 (ống thẳng đứng):}
+		\begin{itemize}
+			\item Cột thủy ngân dịch xuống $10$\,cm.
+			\item Phần không khí ở trên: $l_2 = l_1+l = 40+10=50$\,cm; $V_2=50S$; áp suất $p_2$.
+			\item Phần không khí ở dưới: $l'_2 = l_1-l = 40-10=30$\,cm; $V'_2=30S$; áp suất $p'_2$.
+			\item Áp suất ở dưới bằng áp suất ở trên cộng với áp suất cột thủy ngân: $p'_2 = p_2 + h$.
+		\end{itemize}
+		Áp dụng định luật Boyle cho từng phần khí:\\
+		Phần trên: $p_1V_1=p_2V_2 \Rightarrow p_1 \cdot 40S = p_2 \cdot 50S \Rightarrow 40p_1 = 50p_2$ (1).\\
+		Phần dưới: $p_1V_1=p'_2V'_2 \Rightarrow p_1 \cdot 40S = (p_2+h) \cdot 30S \Rightarrow 40p_1 = 30(p_2+20)$ (2).\\
+		Từ (1) và (2) ta có: $50p_2 = 30(p_2+20) \Rightarrow 20p_2=600 \Rightarrow p_2=30$\,cmHg.\\
+		Thay vào (1): $40p_1 = 50 \cdot 30 \Rightarrow p_1 = 37{,}5$\,cmHg.\\
+		Đổi ra Pa: $p_1 = 0{,}375\,\text{mHg} \Rightarrow p_1=\rho g h = (1{,}36 \cdot 10^4) \cdot 9{,}8 \cdot 0{,}375 \approx 5 \cdot 10^4$\,Pa.
+	}
+\end{ex}
+%%%=============EX_61=============%%%
+\begin{ex}
+	Một ống thủy tinh tiết diện đều có chiều dài $60$\,cm gồm một đầu kín, một đầu hở hướng lên, trong ống có cột không khí ngăn cách với bên ngoài bằng cột thủy ngân dài $40$\,cm, cột thủy ngân bằng miệng ống. Khi ống thẳng đứng miệng ở dưới thì một phần thủy ngân chảy ra ngoài. Tìm cột thủy ngân còn lại trong ống. Biết áp suất khí quyển là $80$\,cmHg.
+	\choice
+	{$25$\,cm}
+	{$30$\,cm}
+	{\True $20$\,cm}
+	{$15{,}25$\,cm}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\h{1}%Chiều dài cột thủy ngân
+				\def\ch{1.8} %Tung độ của tâm cột thủy ngân
+				\path
+				(0,0) coordinate (0)
+				(0,5) coordinate (1)
+				(.4,5) coordinate (2)
+				(.4,0) coordinate (3)
+				;
+				
+				\draw (1)--(0) arc (-180:0:.2) -- (2);
+				
+				\node[rectangle, line width = .1 mm, rounded corners = 6pt, draw = black, text = black, fill = cyan,opacity=.4, anchor = center, outer sep = 0pt, minimum width = \h cm, minimum height = .4cm, rotate = 90] (r) at (.2,\ch) {};
+				\path
+				(.2,4) node {$p_0$}
+				(.2,.6) node {$p_2$}
+				;
+				\draw[stealth-stealth] ($(r.0)+(.5,0)$)--
+				($(r.180)+(.5,0)$) node[midway,right] {$h$}
+				;
+				\draw[stealth-stealth] 
+				($(r.180)+(.5,0)$)--++(0,-\ch+\h/2-.2) node[midway,right] {$l_2$}
+				;
+				
+			\end{tikzpicture}\hspace*{2cm}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%				\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\def\h{.6}
+				\def\ch{.3}% tâm cột thủy ngân
+				\path
+				(0,0) coordinate (0)
+				(0,5) coordinate (1)
+				(.4,5) coordinate (2)
+				(.4,0) coordinate (3)
+				;
+				\draw (0)--(1) arc (180:0:.2) -- (3);
+				
+				\node[rectangle, line width = .1 mm, rounded corners = 6pt, draw = black, text = black, fill = cyan,opacity=.4, anchor = center, outer sep = 0pt, minimum width = \h cm, minimum height = .4cm, rotate = 90] (r) at (.2,\ch) {};
+				
+				\path
+				(.2,2.5) node {$p_2$}
+				(.2,.6) node {}
+				;
+				\draw[stealth-stealth] ($(r.0)+(.5,0)$)--
+				($(r.180)+(.5,0)$) node[midway,right] {$x$}
+				;
+				\draw[stealth-stealth] ($(r.0)+(.5,0)$)--++
+				(0,5.2-\ch-\h/2) node[midway,right] {$l_2$}
+				;
+			\end{tikzpicture}
+			
+		\end{center}
+		Gọi $S$ là diện tích tiết diện ống thủy tinh.\\
+		Trạng thái đầu: Chiều dài cột không khí trong ống là $l_1=60-40=20$\,(cm).\\
+		Áp suất không khí trong ống là $p_1=p_0+40=120$\,(cmHg).\\
+		Khi lật ngược miệng ống phía dưới, gọi $x$ là chiều dài cột thủy ngân còn lại trong ống.\\
+		Trạng thái sau: Chiều dài cột không khí là $l_2=60-x$.\\
+		Áp suất không khí trong ống là $p_2=p_0-x=80-x$\,(cmHg).\\
+		Áp dụng định luật Bôi-lơ-Ma-ri-ốt cho quá trình đẳng nhiệt, ta có $p_1l_1=p_2l_2$.
+		\begin{eqnarray*}
+			&&120\cdot 20 = \left(80-x\right)\left(60-x\right)\\
+			&&\Leftrightarrow 2400 = 4800 - 80x - 60x + x^2\\
+			&&\Leftrightarrow x^2-140x+2400 = 0\\
+			&&\Leftrightarrow \hoac{&x=20\\&x=120.}
+		\end{eqnarray*}
+		Do chiều dài cột thủy ngân còn lại phải nhỏ hơn chiều dài ban đầu, $x<40$\,cm, nên ta chọn $x=20$\,cm.\\
+		Vậy độ cao cột thủy ngân còn lại trong ống là $20$\,cm.
+	}
+\end{ex}
+
+
+
+\begin{ex}
+	Như hình vẽ, một ống hình chữ U được đặt thẳng đứng, nhánh bên trái khép kín và nhánh bên phải để hở. Cột thủy ngân ở nhánh trái cao hơn bên phải một đoạn $h$. Cho áp suất khí quyển là $p_0$, khối lượng riêng của thủy ngân là $\rho$, và gia tốc trọng trường là $g$. Áp suất của khí trong cột $A$ là
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+			%			\draw[gray,dashed] (-2,0) grid (10,10);
+			\def\L{5}
+			\def\l{2} %chiều dài đáy ống
+			\def\d{.5} %Bề rộng miệng ống
+			\def\day{.5}
+			\def\ha{3}%Chiều cao khối chất lỏng bên trái
+			\def\hb{2}%Chiều cao khối chất lỏng bên phải
+			\path
+			(0,0) coordinate (1)
+			(\l,0) coordinate (2)
+			(\l,\L) coordinate (3)
+			(\l-\d,\L) coordinate (4)
+			(\l-\d,\day) coordinate (5)
+			(\d,\day) coordinate (6)
+			(\d,\L) coordinate (7)
+			(0,\L) coordinate (8)
+			(0,4) coordinate (9)
+			(\d,4) coordinate (10)
+			(0,\ha) coordinate (11)
+			(\d,\ha) coordinate (12)
+			(\l-\d,\hb) coordinate (13)
+			(\l,\hb) coordinate (14)
+			(-1,0) coordinate (15)
+			(-1,\ha) coordinate (16)
+			(-1,\L) coordinate (17)
+			(\l+1,0) coordinate (18)
+			(\l+1,\hb) coordinate (19)
+			(\l+1,\L) coordinate (20)
+			;
+			%\shade[top color = yellow] (9)--(10)--(12)--(11);
+			\fill[gray,opacity=.5,draw=black] (1)--(2)--(14)--(13)--(5)--(6)--(12)--(11);
+			\fill[gray,opacity=.5,draw=black] (1.5,3)--++(0.5,0)--++(0,1)--++(-.5,0)--cycle;
+			
+			\draw[thick] (1)--(2)--(3)
+			(4)--(5)--(6)--(7)--(8)--(1);
+			%Ki vie do cao cot chat long
+			%\draw[stealth-stealth,thick] (-1,2)--++(0,2) node[midway,left] {$h_1$};
+			%\draw[stealth-stealth,thick] (4,2)--++(0,1) node[midway,right] {$h_2$};
+			\coordinate[label=below:$A$] (A) at ($($(11)!0.5!(12)$)+(0,1)$);
+			\coordinate[label=below:$B$] (B) at ($($(13)!0.5!(14)$)+(0,.7)$);
+			%	\fill[red] (A) circle (2pt) (B)circle (2pt);
+			%			\draw[dashed] (A)--(B);
+			%			\draw[stealth-stealth] (15)--(16) node[midway,left] {$h_1$};
+			%			\draw[stealth-stealth] (16)--(17) node[midway,left] {$h_1^\prime$};
+			%			\draw[stealth-stealth] (18)--(19) node[midway,right] {$h_2$};
+			\draw[stealth-stealth] (19)--++(0,1) node[midway,right] {$h$};
+			\draw[stealth-stealth] ($(19)+(0,1)$)--++(0,1) node[midway,right] {$h$};
+			%			\foreach \x in {1,2,...,20} \fill (\x) circle (1pt) node[red] {$\x$};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{\True $p_0$}
+	{$p_0 + \rho gh$}
+	{$p_0 - \rho gh$}
+	{$p_0 + 2\rho gh$}
+	\loigiai{
+		\begin{center}
+			\begin{center}
+				\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+					%			\draw[gray,dashed] (-2,0) grid (10,10);
+					\def\L{5}
+					\def\l{2} %chiều dài đáy ống
+					\def\d{.5} %Bề rộng miệng ống
+					\def\day{.5}
+					\def\ha{3}%Chiều cao khối chất lỏng bên trái
+					\def\hb{2}%Chiều cao khối chất lỏng bên phải
+					\path
+					(0,0) coordinate (1)
+					(\l,0) coordinate (2)
+					(\l,\L) coordinate (3)
+					(\l-\d,\L) coordinate (4)
+					(\l-\d,\day) coordinate (5)
+					(\d,\day) coordinate (6)
+					(\d,\L) coordinate (7)
+					(0,\L) coordinate (8)
+					(0,4) coordinate (9)
+					(\d,4) coordinate (10)
+					(0,\ha) coordinate (11)
+					(\d,\ha) coordinate (12)
+					(\l-\d,\hb) coordinate (13)
+					(\l,\hb) coordinate (14)
+					(-1,0) coordinate (15)
+					(-1,\ha) coordinate (16)
+					(-1,\L) coordinate (17)
+					(\l+1,0) coordinate (18)
+					(\l+1,\hb) coordinate (19)
+					(\l+1,\L) coordinate (20)
+					;
+					%\shade[top color = yellow] (9)--(10)--(12)--(11);
+					\fill[gray,opacity=.5,draw=black] (1)--(2)--(14)--(13)--(5)--(6)--(12)--(11);
+					\fill[gray,opacity=.5,draw=black] (1.5,3)--++(0.5,0)--++(0,1)--++(-.5,0)--cycle;
+					
+					\draw[thick] (1)--(2)--(3)
+					(4)--(5)--(6)--(7)--(8)--(1);
+					%Ki vie do cao cot chat long
+					%\draw[stealth-stealth,thick] (-1,2)--++(0,2) node[midway,left] {$h_1$};
+					%\draw[stealth-stealth,thick] (4,2)--++(0,1) node[midway,right] {$h_2$};
+					\coordinate[label=below:$A$] (A) at ($($(11)!0.5!(12)$)+(0,1)$);
+					\coordinate[label=below:$B$] (B) at ($($(13)!0.5!(14)$)+(0,.7)$);
+					\coordinate[label=below:$M$] (M) at ($($(11)!0.5!(12)$)+(0,-1)$);
+					\coordinate[label=below:$N$] (N) at ($($(13)!0.5!(14)$)+(0,0)$);
+					
+					\fill[red] (M) circle (1.5pt) (N)circle (1.5pt);
+					%			\draw[dashed] (A)--(B);
+					%			\draw[stealth-stealth] (15)--(16) node[midway,left] {$h_1$};
+					%			\draw[stealth-stealth] (16)--(17) node[midway,left] {$h_1^\prime$};
+					%			\draw[stealth-stealth] (18)--(19) node[midway,right] {$h_2$};
+					\draw[stealth-stealth] (19)--++(0,1) node[midway,right] {$h$};
+					\draw[stealth-stealth] ($(19)+(0,1)$)--++(0,1) node[midway,right] {$h$};
+					%			\foreach \x in {1,2,...,20} \fill (\x) circle (1pt) node[red] {$\x$};
+					
+				\end{tikzpicture}
+				
+			\end{center}
+		\end{center}
+		Gọi $p_A$ là áp suất của khối khí trong nhánh kín (nhánh $A$).\\
+		Chọn hai điểm $M$ (trong nhánh kín) và $N$ (trong nhánh hở) cùng nằm trên một mặt phẳng ngang đi qua mặt thoáng của thủy ngân ở nhánh hở.\\
+		Áp suất tại điểm $N$ bằng: $p_N=p_B = p_0+\rho gh$.\\
+		Áp suất tại điểm $M$ bằng tổng áp suất của khối khí $p_A$ và áp suất của cột thủy ngân cao $h$: $p_M = p_A + \rho gh$.\\
+		Vì $M$ và $N$ ở cùng một độ sâu trong cùng một chất lỏng nên áp suất tại hai điểm đó bằng nhau:
+		\begin{eqnarray*}
+			p_M &=& p_N.\\
+			\Leftrightarrow p_A + \rho gh &=& p_0+\rho gh.
+		\end{eqnarray*}
+		Suy ra, áp suất của khối khí là: $p_A = p_0$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

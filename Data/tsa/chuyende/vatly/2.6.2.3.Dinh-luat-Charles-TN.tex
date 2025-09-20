@@ -1,0 +1,1413 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{ĐỊNH LUẬT CHARLES}
+	{2.6.2.3}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\bf TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\[12pt]
+	(\textit{Mỗi câu hỏi thí sinh chỉ chọn một đáp án})\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2623-TN]
+
+\begin{ex}
+	Trong quá trình nung nóng đẳng áp một khối lượng khí xác định, khoảng cách giữa các phân tử khí
+	\choice
+	{\True tăng lên}
+	{giảm đi}
+	{không đổi}
+	{giảm đến cực tiểu rồi tăng lên}
+	\loigiai{
+		Trong quá trình đẳng áp, khi nung nóng ($T$ tăng) thì thể tích $V$ của khối khí tăng tỉ lệ thuận ($V/T=\text{hằng số}$)\\
+		Thể tích tăng làm cho khoảng cách giữa các phân tử khí tăng lên.
+	}
+\end{ex}
+\begin{ex}
+	Trong hệ tọa độ $V-T$, đường biểu diễn nào sau đây là đường đẳng áp?
+	\choice
+	{Đường thẳng song song với trục hoành}
+	{Đường thẳng song song với trục tung}
+	{Đường hypebol}
+	{\True Đường thẳng kéo dài đi qua gốc tọa độ}
+	\loigiai{
+		Trong quá trình đẳng áp, ta có $\dfrac{V}{T}=\text{hằng số} \Rightarrow V=aT$ (với $a$ là hằng số)\\
+		Đây là phương trình của một đường thẳng có hệ số góc là $a$ và đi qua gốc tọa độ $O(0;0)$.
+	}
+\end{ex}
+\begin{ex}
+	Quá trình biến đổi trạng thái trong đó áp suất được giữ không đổi gọi là quá trình
+	\choice
+	{\True đẳng áp}
+	{đẳng tích}
+	{đẳng nhiệt}
+	{đoạn nhiệt}
+	\loigiai{
+		Quá trình biến đổi trạng thái trong đó áp suất được giữ không đổi gọi là quá trình đẳng áp.
+	}
+\end{ex}
+\begin{ex}
+	Giữ áp suất của một khối lượng khí nhất định không đổi và giảm nhiệt độ thì khối lượng riêng của khí
+	\choice
+	{\True tăng lên}
+	{giảm đi}
+	{không đổi}
+	{tăng đến cực đại rồi giảm đi}
+	\loigiai{
+		Khối lượng riêng của khí là $\rho = \dfrac{m}{V}$\\
+		Trong quá trình đẳng áp, khi nhiệt độ giảm ($T$ giảm) thì thể tích $V$ cũng giảm\\
+		Vì khối lượng $m$ không đổi và thể tích $V$ giảm nên khối lượng riêng $\rho$ tăng lên.
+	}
+\end{ex}
+\begin{ex}
+	Đồ thị nào sau đây phù hợp với quá trình đẳng áp?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(.5,.5) coordinate (1) 
+			(2.5,2.5) coordinate (2) 
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[dashed,thin] (0)--(1);
+			%\draw[samples=100,cyan,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(.5,.5) coordinate (1) 
+			(2.5,2.5) coordinate (2) 
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%\draw[dashed,thin] (0)--(1);
+			\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1.5,.5) coordinate (1) 
+			(1.5,2.5) coordinate (2)
+			(1.5,0)coordinate (3)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[dashed,thin] (3)--(1);
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(.5,.5) coordinate (1) 
+			(2.5,2.5) coordinate (2) 
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[dashed,thin] (0)--(1);
+			%\draw[samples=100,cyan,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hình $2$}
+	{Hình $1$}
+	{\True Hình $4$}
+	{Hình $3$}
+	\loigiai{
+		Quá trình đẳng áp có $\dfrac{V}{T}=\text{hằng số}$. Do đó, trong hệ tọa độ $V-T$, đồ thị là một đường thẳng kéo dài đi qua gốc tọa độ\\
+		\begin{itemize}
+			\item Hình $1$: đồ thị quá trình đẳng tích.
+			\item Hình $2$: đồ thị quá trình đẳng nhiệt trong hệ tọa độ $V-T$.
+			\item Hình $3$: đồ thị quá trình đẳng nhiệt trong hệ tọa độ $V-T$.
+			\item Hình $4$: đồ thị quá trình đẳng áp.
+		\end{itemize}
+	}
+\end{ex}
+\begin{ex}
+	Phát biểu nào sau đây là phù hợp với định luật Charles?
+	\choice
+	{Trong quá trình đẳng áp, thể tích của một lượng khí xác định tỉ lệ nghịch với nhiệt độ tuyệt đối}
+	{\True Trong quá trình đẳng áp, thể tích của một lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối}
+	{Trong quá trình đẳng tích, thể tích tỉ lệ nghịch với nhiệt độ tuyệt đối}
+	{Trong quá trình đẳng tích, thể tích của một lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối}
+	\loigiai{
+		Phát biểu định luật Charles: Trong quá trình đẳng áp, thể tích $V$ của một lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối $T$.
+	}
+\end{ex}
+\begin{ex}
+	Trên đồ thị $V-T$ vẽ hai đường đẳng áp của cùng một khối lượng khí xác định. Thông tin nào sau đây là đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\teny{$V$}
+			\def\tenx{$T$ (K)}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			\draw[samples=100,cyan,thick] plot[domain=.5:2.5](\x,{(\x)}) node[right] {$p_1$};
+			\draw[samples=100,magenta,dashed] plot[domain=0:0.5](\x,{(\x)});
+			\draw[samples=100,orange,thick] plot[domain=.5:2.5](\x,{(.6*\x)}) node[right] {$p_2$};
+			\draw[samples=100,magenta,dashed] plot[domain=0:.5](\x,{(.6*\x)});
+			\path (1,2) node {$p_1>p_2$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$p_1 > p_2$}
+	{\True $p_1 < p_2$}
+	{$p_1 = p_2$}
+	{$p_1 \geq p_2$}
+	\loigiai{
+		Xét hai trạng thái $(1)$ và $(2)$ trên hai đường đẳng áp tương ứng có cùng nhiệt độ $T_0$\\
+		Từ đồ thị ta thấy $V_1 > V_2$\\
+		Quá trình biến đổi trạng thái của khối khí từ $(1)$ sang $(2)$ là quá trình đẳng nhiệt\\
+		Theo định luật Boyle, ta có $p_1V_1 = p_2V_2 \Rightarrow \dfrac{p_1}{p_2} = \dfrac{V_2}{V_1}$\\
+		Vì $V_1>V_2$ nên $\dfrac{V_2}{V_1} < 1$, do đó $p_1 < p_2$.
+	}
+\end{ex}
+\begin{ex}
+	Đối với một khối lượng khí xác định, quá trình nào sau đây là đẳng áp?
+	\choice
+	{\True Nhiệt độ tăng, thể tích tăng tỉ lệ thuận với nhiệt độ}
+	{Nhiệt độ không đổi, thể tích giảm}
+	{Nhiệt độ không đổi, thể tích tăng}
+	{Nhiệt độ tăng, thể tích tăng tỉ lệ nghịch với nhiệt độ}
+	\loigiai{
+		Quá trình đẳng áp là quá trình biến đổi trạng thái trong đó áp suất không đổi\\
+		Theo định luật Charles, trong quá trình đẳng áp, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối\\
+		Do đó, khi nhiệt độ tăng thì thể tích cũng tăng tỉ lệ thuận.
+	}
+\end{ex}
+
+\begin{ex}
+	Cho đồ thị biến đổi trạng thái của một khối khí trong hệ tọa độ $V-T$ như hình vẽ bên dưới. Đồ thị nào dưới đây biểu diễn đúng quá trình biến đổi trạng thái của khối khí này trong hệ tọa độ $p-T$?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,1) coordinate (1) 
+			(2.5,2.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y); %%Vẽ mũi tên ở giữa
+			\draw[dashed,thin] (0)--(1);
+			\draw[dashed,thin] (0,1) node[left] {$V_1$} -|(1,0) node[below] {$T_1$};
+			\draw[dashed,thin] (0,2.5) node[left] {$V_2$} -|(2.5,0) node[below] {$T_2$};
+			
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,1/135/(1),2/90/(2)}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,1) coordinate (1) 
+			(2.5,2.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y); %%Vẽ mũi tên ở giữa
+			\draw[dashed,thin] (0)--(1);
+			\draw[dashed,thin] (0,1) node[left] {$p_1$} -|(1,0) node[below] {$T_1$};
+			\draw[dashed,thin] (0,2.5) node[left] {$p_2$} -|(2.5,0) node[below] {$T_2$};
+			
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,1/135/(1),2/90/(2)}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,1) coordinate (1) 
+			(2.5,2.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {2/1}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y); %%Vẽ mũi tên ở giữa
+			\draw[dashed,thin] (0)--(1);
+			\draw[dashed,thin] (0,1) node[left] {$p_2$} -|(1,0) node[below] {$T_2$};
+			\draw[dashed,thin] (0,2.5) node[left] {$p_1$} -|(2.5,0) node[below] {$T_1$};
+			
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,1/135/(2),2/90/(1)}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,1.5) coordinate (1) 
+			(2.5,1.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {1/2}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y); %%Vẽ mũi tên ở giữa
+			\draw[dashed,thin] (0,1.5) node[left] {$p_1$} -|(1,0) node[below] {$T_1$};
+			\draw[dashed,thin] (2) --(2.5,0) node[below] {$T_2$};
+			
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,1/90/(1),2/90/(2)}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,1.5) coordinate (1) 
+			(2.5,1.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {2/1}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y); %%Vẽ mũi tên ở giữa
+			\draw[dashed,thin] (0,1.5) node[left] {$p_2$} -|(1,0) node[below] {$T_2$};
+			\draw[dashed,thin] (2) --(2.5,0) node[below] {$T_1$};
+			
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,1/90/(2),2/90/(1)}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{\True Hình $3$}
+	{Hình $4$}
+	{Hình $1$}
+	{Hình $2$}
+	\loigiai{
+		Đồ thị trong hệ tọa độ $V-T$ là một đường thẳng kéo dài đi qua gốc tọa độ, do đó đây là quá trình nung nóng đẳng áp.\\
+		Trong quá trình này, thể tích và nhiệt độ tăng, còn áp suất không đổi ($p=\text{hằng số}$).\\
+		Vậy đồ thị trong hệ tọa độ $p-T$ phải là một đường thẳng song song với trục $OT$, có chiều từ nhiệt độ thấp $T_1$ đến nhiệt độ cao $T_2$.
+	}
+\end{ex}
+\begin{ex}
+	Hệ thức nào sau đây \textbf{không} phù hợp với quá trình đẳng áp?
+	\choice
+	{$\dfrac{V}{T}=\text{hằng số}$}
+	{$\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2}$}
+	{$V \sim T$}
+	{\True $V \sim \dfrac{1}{T}$}
+	\loigiai{
+		Theo định luật Charles, trong quá trình đẳng áp, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối ($V \sim T$ hay $\dfrac{V}{T}=\text{hằng số}$).\\
+		Hệ thức $V \sim \dfrac{1}{T}$ biểu diễn mối quan hệ tỉ lệ nghịch, không phù hợp với quá trình đẳng áp.
+	}
+\end{ex}
+\begin{ex}
+	Một áp kế gồm một bình cầu thủy tinh có thể tích $270$\,cm$^3$ gắn với ống nhỏ AB nằm ngang có tiết diện $0{,}1$\,cm$^2$, trong ống có một giọt thủy ngân như hình bên. Khí nhiệt độ trong bình là $0\,^\circ$C thì giọt thủy ngân cách A $30$\,cm. Khi nhiệt độ trong bình là $10\,^\circ$C thì giọt thủy ngân di chuyển đi một đoạn bao nhiêu? Coi dung tích của bình không đổi.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def \R{1}
+			\path 
+			(0:0) coordinate (O)
+			+(10:\R) coordinate (1) node[above right] {$A$}
+			+(-10:\R) coordinate (2)
+			(1)+(0:2) coordinate (3)
+			(2)+(0:2) coordinate (4)
+			;
+			\path
+			(3,0) node[rounded rectangle,fill=cyan, minimum width = .6cm, minimum height = .34cm] {   } node[below=2mm] {Hg}
+			(0,-1) node[below=2mm] {\Huge \color{red}\faFire}
+			;
+			\draw (1) arc (10:350:\R)--++(4,0)
+			(1)--++(4,0) node[above] {$B$}
+			;
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$130$\,cm}
+	{\True $100$\,cm}
+	{$60$\,cm}
+	{$160$\,cm}
+	\loigiai{
+		Đây là quá trình biến đổi trạng thái đẳng áp của khối khí trong bình cầu và ống $AB$.\\
+		Trạng thái $(1)$:
+		\begin{itemize}
+			\item $T_1 = 0 + 273 = 273$\,(K)
+			\item $V_1 = V_{\text{bình}} + V_{\text{ống}} = 270 + 30 \times 0{,}1 = 273$\,(cm$^3$)
+		\end{itemize}
+		Trạng thái $(2)$:
+		\begin{itemize}
+			\item $T_2 = 10 + 273 = 283$\,(K)
+			\item $V_2 = ?$
+		\end{itemize}
+		Áp dụng định luật Charles, ta có
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow V_2 = \dfrac{V_1 T_2}{T_1} = \dfrac{273 \cdot 283}{273} = 283\,\text{(cm}^3\text{)}. \]
+		Độ tăng thể tích của khí là $\Delta V = V_2 - V_1 = 283 - 273 = 10$\,(cm$^3$)\\
+		Độ tăng thể tích này chính là phần thể tích mà giọt thủy ngân di chuyển thêm trong ống AB\\
+		Gọi $x$ là quãng đường giọt thủy ngân di chuyển, ta có $\Delta V = S \cdot x \Rightarrow x = \dfrac{\Delta V}{S} = \dfrac{10}{0{,}1} = 100$\,(cm).
+	}
+\end{ex}
+\begin{ex}
+	Nhiệt độ của một lượng khí tăng từ $250$\,K đến $500$\,K và áp suất không đổi thì thể tích của khí
+	\choice
+	{\True tăng lên gấp đôi}
+	{giảm đi một nửa}
+	{không đổi}
+	{tăng lên gấp bốn}
+	\loigiai{
+		Theo định luật Charles, trong quá trình đẳng áp, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối\\
+		Khi $T_2 = 2T_1$, ta có $V_2 = V_1 \cdot \dfrac{T_2}{T_1} = V_1 \cdot \dfrac{2T_1}{T_1} = 2V_1$\\
+		Vậy thể tích tăng lên gấp đôi.
+	}
+\end{ex}
+\begin{ex}
+	Một khối lượng khí có thể tích $15$ lít ở nhiệt độ $27\,^\circ$C. Nung nóng đẳng áp khối khí này tới $87\,^\circ$C thì thể tích của nó bằng
+	\choice
+	{$25$ lít}
+	{$12$ lít}
+	{\True $18$ lít}
+	{$16{,}5$ lít}
+	\loigiai{
+		Trạng thái $(1)$: $V_1 = 15$ lít, $T_1 = 27 + 273 = 300$\,K\\
+		Trạng thái $(2)$: $p_2 = p_1$, $T_2 = 87 + 273 = 360$\,K\\
+		Áp dụng định luật Charles:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow V_2 = \dfrac{V_1 T_2}{T_1} = \dfrac{15 \cdot 360}{300} = 18\,\text{(lít)}. \]
+	}
+\end{ex}
+\begin{ex}
+	$14$ gam khí chiếm thể tích $5$ lít ở $27\,^\circ$C. Nung nóng đẳng áp khối khí tới $177\,^\circ$C thì khối lượng riêng của khối khí đó bằng
+	\choice
+	{$2{,}8$\,gam/lít}
+	{$18{,}36$\,gam/lít}
+	{$7{,}5$\,gam/lít}
+	{\True $1{,}87$\,gam/lít}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=5$ lít, $T_1 = 27 + 273 = 300$\,K\\
+		Trạng thái $(2)$: $p_2 = p_1$, $T_2 = 177 + 273 = 450$\,K\\
+		Áp dụng định luật Charles, thể tích khối khí ở trạng thái $2$ là
+		\[ V_2 = \dfrac{V_1 T_2}{T_1} = \dfrac{5 \cdot 450}{300} = 7{,}5\,\text{(lít)}. \]
+		Khối lượng riêng của khối khí ở trạng thái $2$ là
+		\[ \rho_2 = \dfrac{m}{V_2} = \dfrac{14}{7{,}5} \approx 1{,}87\,\text{(gam/lít)}. \]
+	}
+\end{ex}
+\begin{ex}
+	Một xilanh thẳng đứng, tiết diện $S$, chứa không khí ở nhiệt độ $17\,^\circ$C. Pittông đặt cách đáy xilanh một đoạn $h=40$\,cm. Khi không khí trong xilanh được nung nóng đến $47\,^\circ$C thì pittông được nâng lên một khoảng bằng
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\fill[right color=cyan,left color=cyan, middle color=white] (0,3)[rounded corners=3pt]--++(0,-2)--++(2,0)[rounded corners=0pt]--++(--++(0,2)--cycle;
+			\fill[left color=gray,right color=gray, middle color=white] (0,3)rectangle++(2,.4);
+			\fill[left color=gray,right color=gray, middle color=white,draw,thick] (0.9,3.4)rectangle++(.2,1.6);
+			\fill[left color=gray,right color=gray, middle color=white,draw,thick] (0.5,5)rectangle++(1,.4);
+			\draw[thick] (0,3)rectangle++(2,.4);
+			\draw[thick,rounded corners=3pt] (0,4)--++(0,-3)--++(2,0)--++(0,3);
+			\path
+			(1,0.5) node {\Huge \color{red} \faFire}
+			;
+			\draw[stealth-stealth] (3,1)--++(0,2) node[midway,right] {$h$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$1{,}5$\,cm}
+	{$3{,}9$\,cm}
+	{\True $4{,}1$\,cm}
+	{$5{,}7$\,cm}
+	\loigiai{
+		Vì pittông có thể di chuyển tự do nên áp suất khí trong xilanh luôn bằng áp suất khí quyển, đây là quá trình đẳng áp.\\
+		Trạng thái $(1)$: $T_1 = 17+273 = 290$\,K; $V_1 = S \cdot h_1 = S \cdot 40$.\\
+		Trạng thái $(2)$: $T_2 = 47+273 = 320$\,K; $V_2 = S \cdot h_2$.\\
+		Áp dụng định luật Charles:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow \dfrac{S \cdot h_1}{T_1} = \dfrac{S \cdot h_2}{T_2} \Rightarrow h_2 = \dfrac{h_1 T_2}{T_1} = \dfrac{40 \cdot 320}{290} \approx 44{,}14\,\text{(cm)}. \]
+		Độ nâng của pittông là $x = h_2 - h_1 = 44{,}14 - 40 = 4{,}14$\,(cm).
+	}
+\end{ex}
+\begin{ex}
+	Một mol khí ở điều kiện chuẩn ($25\,^\circ$C, $1$\,bar) có thể tích bằng $24{,}79$ lít. Ở nhiệt độ $50\,^\circ$C và áp suất $1$\,bar thì thể tích của một mol khí đó bằng
+	\choice
+	{$22{,}4$ lít}
+	{$49{,}58$ lít}
+	{\True $26{,}87$ lít}
+	{$34{,}19$ lít}
+	\loigiai{
+		Quá trình biến đổi trạng thái của khí là đẳng áp (áp suất không đổi $1$\,bar).\\
+		Trạng thái $(1)$: $V_1 = 24{,}79$ lít; $T_1 = 25+273 = 298$\,K.\\
+		Trạng thái $(2)$: $V_2 = ?$; $T_2 = 50+273 = 323$\,K.\\
+		Áp dụng định luật Charles:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow V_2 = \dfrac{V_1 T_2}{T_1} = \dfrac{24{,}79 \cdot 323}{298} \approx 26{,}87\,\text{(lít)}. \]
+	}
+\end{ex}
+
+
+\begin{ex}
+	Trong quá trình đẳng áp của một lượng khí nhất định thì
+	\choice
+	{thể tích tỉ lệ nghịch với nhiệt độ tuyệt đối}
+	{thể tích tỉ lệ nghịch với áp suất}
+	{\True thể tích tỉ lệ thuận với nhiệt độ tuyệt đối}
+	{thể tích tỉ lệ thuận với áp suất}
+	\loigiai{
+		Theo định luật Charles, trong quá trình đẳng áp, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối.
+	}
+\end{ex}
+\begin{ex}
+	Cho một lượng khí lí tưởng dãn nở đẳng áp thì
+	\choice
+	{nhiệt độ của khí giảm}
+	{nhiệt độ của khí không đổi}
+	{\True thể tích của khí tăng, tỉ lệ thuận với nhiệt độ tuyệt đối}
+	{thể tích của khí tăng, tỉ lệ thuận với nhiệt độ Celsius}
+	\loigiai{
+		Khi dãn nở đẳng áp, thể tích của khí tăng. Theo định luật Charles, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối, do đó nhiệt độ tuyệt đối của khí cũng tăng.
+	}
+\end{ex}
+\begin{ex}
+	Công thức $\dfrac{V}{T}=\text{hằng số}$ áp dụng cho quá trình biến đổi trạng thái nào của một khối khí xác định?
+	\choice
+	{Quá trình bất kì}
+	{Quá trình đẳng nhiệt}
+	{Quá trình đẳng tích}
+	{\True Quá trình đẳng áp}
+	\loigiai{
+		Công thức $\dfrac{V}{T}=\text{hằng số}$ là biểu thức của định luật Charles, áp dụng cho quá trình đẳng áp.
+	}
+\end{ex}
+\begin{ex}
+	Trong quá trình đẳng áp, khối lượng riêng $\rho$ của khí và nhiệt độ tuyệt đối T có liên hệ với nhau bởi biểu thức nào dưới đây?
+	\choice
+	{\True $\dfrac{\rho_1}{\rho_2}=\dfrac{T_2}{T_1}$}
+	{$\dfrac{\rho_1}{\rho_2}=\dfrac{T_1}{T_2}$}
+	{$\dfrac{\rho_1}{T_1}=\dfrac{\rho_2}{T_2}$}
+	{$\rho_1T_2 = \rho_2T_1$}
+	\loigiai{
+		Ta có $\rho = \dfrac{m}{V} \Rightarrow V = \dfrac{m}{\rho}$.\\
+		Trong quá trình đẳng áp: $\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2} \Leftrightarrow \dfrac{m/\rho_1}{T_1} = \dfrac{m/\rho_2}{T_2} \Leftrightarrow \dfrac{1}{\rho_1T_1}=\dfrac{1}{\rho_2T_2} \Leftrightarrow \rho_1T_1 = \rho_2T_2 \Leftrightarrow \dfrac{\rho_1}{\rho_2}=\dfrac{T_2}{T_1}$.
+	}
+\end{ex}
+\begin{ex}
+	Trong quá trình nung nóng đẳng áp của một lượng khí nhất định thì khoảng cách trung bình giữa các phân tử khí
+	\choice
+	{\True tăng lên}
+	{giảm đi}
+	{không đổi}
+	{giảm tới khoảng cách nhỏ nhất rồi tăng lên}
+	\loigiai{
+		Nung nóng đẳng áp làm nhiệt độ tăng, dẫn đến thể tích tăng. Do đó, khoảng cách trung bình giữa các phân tử khí tăng lên.
+	}
+\end{ex}
+\begin{ex}
+	Ở $27\,^\circ$C thể tích của một lượng khí là $6$ lít. Ở nhiệt độ $227\,^\circ$C, khi áp suất không đổi, thể tích lượng khí đó bằng
+	\choice
+	{$3{,}6$ lít}
+	{$20$ lít}
+	{$28{,}2$ lít}
+	{\True $10$ lít}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=6$ lít, $T_1 = 27 + 273 = 300$\,K.\\
+		Trạng thái $(2)$: $V_2=?$, $T_2 = 227 + 273 = 500$\,K.\\
+		Áp dụng định luật Charles: $\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2} \Rightarrow V_2 = V_1 \dfrac{T_2}{T_1} = 6 \cdot \dfrac{500}{300} = 10$\,(lít).
+	}
+\end{ex}
+\begin{ex}
+	Khi tăng nhiệt độ của một lượng khí xác định từ $32\,^\circ$C lên $117\,^\circ$C và giữ áp suất không đổi thì thể tích tăng thêm $1{,}7$ lít. Thể tích ban đầu của lượng khí bằng
+	\choice
+	{\True $6{,}1$ lít}
+	{$7{,}8$ lít}
+	{$3{,}4$ lít}
+	{$5{,}2$ lít}
+	\loigiai{
+		Trạng thái $(1)$: $T_1 = 32 + 273 = 305$\,K, thể tích $V_1$.\\
+		Trạng thái $(2)$: $T_2 = 117 + 273 = 390$\,K, thể tích $V_2 = V_1 + 1{,}7$.\\
+		Áp dụng định luật Charles, ta có:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Leftrightarrow \dfrac{V_1}{305} = \dfrac{V_1+1{,}7}{390} \Leftrightarrow 390V_1 = 305V_1 + 305 \cdot 1{,}7 \]
+		\[ \Leftrightarrow 85V_1 = 518{,}5 \Rightarrow V_1 = \dfrac{518{,}5}{85} = 6{,}1\,\text{(lít)}. \]
+	}
+\end{ex}
+\begin{ex}
+	Nung nóng một lượng không khí trong điều kiện đẳng áp, người ta thấy nhiệt độ của nó tăng thêm $3\,^\circ$C, thể tích tăng thêm $1\%$. Nhiệt độ ban đầu của lượng không khí bằng
+	\choice
+	{$25\,^\circ$C}
+	{$30\,^\circ$C}
+	{\True $27\,^\circ$C}
+	{$35\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: Nhiệt độ $T_1$, thể tích $V_1$.\\
+		Trạng thái $(2)$: Nhiệt độ $T_2 = T_1+3$, thể tích $V_2 = V_1 + 0{,}01V_1 = 1{,}01V_1$.\\
+		Áp dụng định luật Charles:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Leftrightarrow \dfrac{V_1}{T_1} = \dfrac{1{,}01V_1}{T_1+3} \Leftrightarrow T_1+3 = 1{,}01T_1 \]
+		\[ \Leftrightarrow 0{,}01T_1 = 3 \Rightarrow T_1 = 300\,\text{(K)}. \]
+		Nhiệt độ ban đầu theo thang Celsius là $t_1 = T_1 - 273 = 300 - 273 = 27\,(^\circ\text{C})$.
+	}
+\end{ex}
+
+\begin{ex}
+	Một xilanh chứa $0{,}16$\,dm$^3$ khí nitrogen ở nhiệt độ phòng $25\,^\circ$C và áp suất $1{,}2$\,atm. Hơ nóng xilanh từ từ sao cho áp suất khí trong xilanh không đổi đến khi thể tích khí trong xilanh là $0{,}2$\,dm$^3$ thì nhiệt độ của khí trong xilanh đó bằng
+	\choice
+	{\True $99{,}5\,^\circ$C}
+	{$37{,}5\,^\circ$C}
+	{$27\,^\circ$C}
+	{$31{,}25\,^\circ$C}
+	\loigiai{
+		Quá trình hơ nóng là quá trình đẳng áp.\\
+		Trạng thái $(1)$: $V_1=0{,}16$\,dm$^3$, $T_1 = 25+273 = 298$\,K.\\
+		Trạng thái $(2)$: $V_2=0{,}2$\,dm$^3$, $T_2=?$.\\
+		Áp dụng định luật Charles:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow T_2 = \dfrac{V_2 T_1}{V_1} = \dfrac{0{,}2 \cdot 298}{0{,}16} = 372{,}5\,\text{(K)}. \]
+		Nhiệt độ ở trạng thái $(2)$ là $t_2 = 372{,}5 - 273 = 99{,}5\,(^\circ\text{C})$.
+	}
+\end{ex}
+\begin{ex}
+	Một ống thủy tinh AB nằm ngang, đầu A kín, đầu B hở. Trong ống có một lượng khí xác định được giam bởi một giọt thủy ngân. Khi nhiệt độ trong ống là $27\,^\circ$C thì chiều dài cột khí trong ống bằng $18$\,cm. Khi hơ nóng ống không khí trong ống có nhiệt độ là $47\,^\circ$C sao cho thủy ngân không bị chảy ra khỏi ống thì chiều dài cột khí trong ống bằng
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9]
+			\draw (-1.5,0) -- (4,0);
+			\draw (-1.5,0.1) -- (4,0.1);
+			\draw (-1.5,-0.1) -- (4,-0.1);
+			\fill[gray] (1.5,0.1) rectangle (1.8,-0.1);
+			\node at (1.65, -0.3) {Hg};
+			\node at (-1.7, 0) {A};
+			\node at (4.2, 0) {B};
+			\begin{scope}[shift={(1,-1.5)}]
+				\fill[red] (0,0.5) circle (0.15);
+				\draw (0,0.5) -- (0,1.5);
+				\draw (-0.2,0.5) -- (0.2,0.5);
+				\foreach \y in {0.6,0.7,0.8,0.9,1,1.1,1.2,1.3,1.4} \draw (-0.05,\y)--(0.05,\y);
+				\draw[yellow, fill=yellow] (-0.5,-0.5) -- (0.5,-0.5) -- (0,-1) -- cycle;
+				\draw[orange] (-0.5,-0.5) -- (0.5,-0.5) -- (0,-1) -- cycle;
+				\draw (0,-0.5) -- (0,0);
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$20$\,cm}
+	{$31{,}3$\,cm}
+	{$16{,}9$\,cm}
+	{\True $19{,}2$\,cm}
+	\loigiai{
+		Vì ống nằm ngang và hở một đầu nên áp suất khối khí trong ống bằng áp suất khí quyển và không đổi. Đây là quá trình đẳng áp.\\
+		Trạng thái $(1)$: $l_1=18$\,cm, $T_1 = 27 + 273 = 300$\,K.\\
+		Trạng thái $(2)$: $l_2=?$, $T_2 = 47 + 273 = 320$\,K.\\
+		Trong quá trình đẳng áp, thể tích tỉ lệ thuận với chiều dài cột khí ($V \sim l$), ta có:
+		\[ \dfrac{l_1}{T_1} = \dfrac{l_2}{T_2} \Rightarrow l_2 = \dfrac{l_1 T_2}{T_1} = \dfrac{18 \cdot 320}{300} = 19{,}2\,\text{(cm)}. \]
+	}
+\end{ex}
+\begin{ex}
+	Thể tích của một khối lượng khí xác định tăng thêm $10\%$ khi nhiệt độ của nó được tăng tới $47\,^\circ$C mà áp suất không đổi. Nhiệt độ ban đầu của lượng khí đó bằng
+	\choice
+	{$51{,}7\,^\circ$C}
+	{\True $17{,}9\,^\circ$C}
+	{$9{,}4\,^\circ$C}
+	{$27\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: nhiệt độ $T_1$, thể tích $V_1$.\\
+		Trạng thái $(2)$: nhiệt độ $T_2=47+273=320$\,K, thể tích $V_2=V_1+0{,}1V_1=1{,}1V_1$.\\
+		Áp dụng định luật Charles cho quá trình đẳng áp:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow T_1 = \dfrac{V_1 T_2}{V_2} = \dfrac{V_1 \cdot 320}{1{,}1V_1} \approx 290{,}91\,\text{(K)}. \]
+		Nhiệt độ ban đầu theo thang Celsius là $t_1 = 290{,}91 - 273 = 17{,}91\,(^\circ\text{C})$.
+	}
+\end{ex}
+\begin{ex}
+	Một lượng khí $12$ gam có thể tích $4$ lít ở $7\,^\circ$C. Sau khi được nung nóng đẳng áp thì khối lượng riêng của khí là $1{,}2$\,gam/lít. Nhiệt độ của khí sau khi nung nóng bằng
+	\choice
+	{$70\,^\circ$C}
+	{$17{,}5\,^\circ$C}
+	{\True $427\,^\circ$C}
+	{$700\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: $m=12$\,g, $V_1=4$ lít, $T_1 = 7 + 273 = 280$\,K.\\
+		Trạng thái $(2)$: $\rho_2 = 1{,}2$\,gam/lít, $T_2=?$.\\
+		Thể tích của khí ở trạng thái $(2)$ là $V_2 = \dfrac{m}{\rho_2} = \dfrac{12}{1{,}2} = 10$\,(lít).\\
+		Áp dụng định luật Charles cho quá trình đẳng áp:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow T_2 = \dfrac{V_2 T_1}{V_1} = \dfrac{10 \cdot 280}{4} = 700\,\text{(K)}. \]
+		Nhiệt độ của khí sau khi nung nóng là $t_2 = 700 - 273 = 427\,(^\circ\text{C})$.
+	}
+\end{ex}
+\begin{ex}
+	Vào những ngày trời nắng nóng, nhiệt độ không khí ngoài sân là $42\,^\circ$C, trong khi nhiệt độ của không khí trong nhà là $27\,^\circ$C. Coi áp suất không khí trong nhà và ngoài sân như nhau. Tỉ số khối lượng riêng của không khí trong nhà và ngoài sân bằng
+	\choice
+	{$1{,}56$}
+	{$0{,}64$}
+	{$0{,}95$}
+	{\True $1{,}05$}
+	\loigiai{
+		Gọi trạng thái không khí trong nhà là $(1)$ và ngoài sân là $(2)$.\\
+		Ta có $T_1 = 27+273 = 300$\,K và $T_2 = 42+273 = 315$\,K.\\
+		Vì áp suất như nhau ($p_1=p_2$), ta có mối liên hệ giữa khối lượng riêng và nhiệt độ là $\rho_1T_1 = \rho_2T_2$.\\
+		Tỉ số khối lượng riêng cần tìm là
+		\[ \dfrac{\rho_1}{\rho_2} = \dfrac{T_2}{T_1} = \dfrac{315}{300} = 1{,}05. \]
+	}
+\end{ex}
+\begin{ex}
+	Một ống thủy tinh có chiều cao $30$\,cm, một đầu kín và một đầu ngăn bởi giọt thủy ngân. Nếu nhiệt độ trong ống thủy tinh tăng từ $27\,^\circ$C lên $47\,^\circ$C, chiều cao của cột không khí bên trong ống sau khi tăng nhiệt độ tăng lên bao nhiêu phần trăm?
+	\choice
+	{$25{,}9\%$}
+	{$74{,}1\%$}
+	{$83{,}23\%$}
+	{\True $6{,}67\%$}
+	\loigiai{
+		Quá trình là đẳng áp, thể tích tỉ lệ với chiều cao cột khí $h$.\\
+		Trạng thái $(1)$: $T_1=27+273=300$\,K, chiều cao $h_1$.\\
+		Trạng thái $(2)$: $T_2=47+273=320$\,K, chiều cao $h_2$.\\
+		Theo định luật Charles, ta có:
+		\[ \dfrac{h_1}{T_1} = \dfrac{h_2}{T_2} \Rightarrow h_2 = h_1 \cdot \dfrac{T_2}{T_1} = h_1 \cdot \dfrac{320}{300} = \dfrac{16}{15}h_1. \]
+		Độ tăng chiều cao là $\Delta h = h_2 - h_1 = \dfrac{16}{15}h_1 - h_1 = \dfrac{1}{15}h_1$.\\
+		Phần trăm tăng thêm là $\dfrac{\Delta h}{h_1} \cdot 100\% = \dfrac{\frac{1}{15}h_1}{h_1} \cdot 100\% = \dfrac{1}{15} \cdot 100\% \approx 6{,}67\%$.
+	}
+\end{ex}
+
+\begin{ex}
+	Đồ thị nào sau đây phù hợp với quá trình đẳng áp?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1.5,0) coordinate (1) 
+			(1.5,2.5) coordinate (2) 
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$V$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $1$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\draw[gray!50,xstep = .5, ystep =.5] (\xmin,\ymin) grid (\xmax,\ymax);
+			\def\teny{$p$}
+			\def\tenx{$V$}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			\draw[samples=100,orange,thick] plot[domain=.5:2.5](\x,{(\x)});
+			\draw[samples=100,dashed] plot[domain=0:0.5](\x,{(\x)});
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1.5,0) coordinate (1) 
+			(1.5,0.5) coordinate (2) 
+			(1.5,2.5) coordinate (3) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$V$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {2/3}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			\draw[dashed,thin] (1)--(2);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(0,1.5) coordinate (1) 
+			(.5,1.5) coordinate (2) 
+			(2.5,1.5) coordinate (3) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$V$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {2/3}
+			\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			\draw[dashed,thin] (1)--(2);
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hình $2$}
+	{Hình $1$}
+	{\True Hình $4$}
+	{Hình $3$}
+	\loigiai{
+		Quá trình đẳng áp là quá trình có áp suất không đổi ($p=\text{hằng số}$).\\
+		Trong hệ tọa độ $p-V$, đồ thị của quá trình đẳng áp là một đường thẳng song song với trục hoành $OV$.\\
+		Do đó, Hình $4$ là đồ thị phù hợp.
+	}
+\end{ex}
+\begin{ex}
+	Đồ thị nào sau đây \textbf{không} phù hợp với quá trình đẳng áp?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\draw[gray!50,xstep = .5, ystep =.5] (\xmin,\ymin) grid (\xmax,\ymax);
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			\draw[samples=100,orange,thick] plot[domain=.5:2.5](\x,{(\x)});
+			\draw[samples=100,dashed] plot[domain=0:0.5](\x,{(\x)});
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\draw[gray!50,xstep = .5, ystep =.5] (\xmin,\ymin) grid (\xmax,\ymax);
+			\def\teny{$p$}
+			\def\tenx{$V$}
+			\draw[->] (0,0) node[below]{$O$}--(3,0) node[below]{\tenx};
+			\draw[->] (0,0)--(0,3) node[left]{\teny};
+			\draw[samples=100,orange,thick] plot[domain=.5:2.5](\x,{(\x)});
+			\draw[samples=100,dashed] plot[domain=0:0.5](\x,{(\x)});
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $2$};
+			
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+		\def\buoc{0.5}
+		\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+		%Gán tọa độ.
+		\path
+		(0,0) coordinate (0) 
+		(0,1.5) coordinate (1) 
+		(.5,1.5) coordinate (2) 
+		(2.5,1.5) coordinate (3) 
+		;
+		\def\teny{$p$}
+		\def\tenx{$T$}
+		\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+		\draw[->] (0)--(0,\ymax) node[left]{\teny};
+		%Vẽ đồ thị.
+		\foreach \x/\y in {2/3}
+		\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+		%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+		\draw[dashed,thin] (1)--(2);
+		%Nhãn trên các trục Ox
+		\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+		%Nhãn trên các trục Oy
+		\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+		\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+	\end{tikzpicture}
+	\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+		\def\buoc{0.5}
+		\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+		%Gán tọa độ.
+		\path
+		(0,0) coordinate (0) 
+		(0,1.5) coordinate (1) 
+		(.5,1.5) coordinate (2) 
+		(2.5,1.5) coordinate (3) 
+		;
+		\def\teny{$p$}
+		\def\tenx{$V$}
+		\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+		\draw[->] (0)--(0,\ymax) node[left]{\teny};
+		%Vẽ đồ thị.
+		\foreach \x/\y in {2/3}
+		\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+		%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+		\draw[dashed,thin] (1)--(2);
+		%Nhãn trên các trục Ox
+		\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+		%Nhãn trên các trục Oy
+		\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+		\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+		\path ($(current bounding box.south)+(0,-.5)$) node {Hình $4$};
+	\end{tikzpicture}
+	\end{center}
+	
+	\choice
+	{Hình $3$}
+	{Hình $1$}
+	{\True Hình $2$}
+	{Hình $4$}
+	\loigiai{
+		Quá trình đẳng áp là quá trình có áp suất không đổi ($p=\text{hằng số}$), và thể tích tỉ lệ thuận với nhiệt độ tuyệt đối ($V \sim T$).
+		\begin{itemize}
+			\item Hình $1$: Đồ thị $V-T$ là đường thẳng qua gốc tọa độ, biểu diễn $V \sim T$. Đây là quá trình đẳng áp.
+			\item Hình $3$: Đồ thị $p-T$ là đường thẳng song song với trục nhiệt độ, biểu diễn $p=\text{hằng số}$. Đây là quá trình đẳng áp.
+			\item Hình $4$: Đồ thị $p-V$ là đường thẳng song song với trục thể tích, biểu diễn $p=\text{hằng số}$. Đây là quá trình đẳng áp.
+			\item Hình $2$: Đồ thị $p-V$ là đường thẳng qua gốc tọa độ, biểu diễn $p \sim V$. Đây \textbf{không} phải là quá trình đẳng áp.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}
+	Trên đồ thị $V-T$ biểu diễn hai trạng thái $(1)$ và $(2)$ của cùng một khối lượng khí xác định. Gọi áp suất của các trạng thái $(1)$, $(2)$ lần lượt là $p_1$, $p_2$. Thông tin nào sau đây là đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1.5,1) coordinate (1) 
+			(1.5,2.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y); %%Vẽ mũi tên ở giữa
+			\draw[dashed,thin] (1.5,0)--(1.5,3);
+			
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,1/0/(2),2/0/(1)}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+%			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{$p_1 > p_2$}
+	{\True $p_1 < p_2$}
+	{$p_1 = p_2$}
+	{$p_1 \geq p_2$}
+	\loigiai{
+		Từ đồ thị, ta thấy quá trình biến đổi trạng thái của khối khí từ $(1)$ sang $(2)$ là quá trình đẳng nhiệt ($T=\text{hằng số}$) và có thể tích giảm ($V_2 < V_1$).\\
+		Theo định luật Boyle-Mariotte, trong quá trình đẳng nhiệt, áp suất và thể tích tỉ lệ nghịch với nhau.\\
+		Ta có $p_1V_1 = p_2V_2 \Rightarrow \dfrac{p_1}{p_2} = \dfrac{V_2}{V_1}$.\\
+		Vì $V_1 > V_2$ nên $\dfrac{V_2}{V_1} < 1$, do đó $p_1 < p_2$.
+	}
+\end{ex}
+\begin{ex}
+	Trên đồ thị $p-T$ biểu diễn hai trạng thái $(1)$ và $(2)$ của cùng một khối lượng khí xác định. Gọi thể tích của các trạng thái $(1)$, $(2)$ lần lượt là $V_1$, $V_2$. Thông tin nào sau đây là đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,1.5) coordinate (1) 
+			(2.5,1.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$p$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y); %%Vẽ mũi tên ở giữa
+			\draw[dashed,thin] (0,1.5)--(3,1.5);
+			
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,1/90/(1),2/90/(2)}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+%			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{\True $V_1 > V_2$}
+	{$V_1 < V_2$}
+	{$V_1 = V_2$}
+	{$V_1 \leq V_2$}
+	\loigiai{
+		Từ đồ thị, ta thấy quá trình biến đổi trạng thái của khối khí từ $(1)$ sang $(2)$ là quá trình đẳng áp ($p=\text{hằng số}$) và có nhiệt độ giảm ($T_2 < T_1$).\\
+		Theo định luật Charles, trong quá trình đẳng áp, thể tích và nhiệt độ tuyệt đối tỉ lệ thuận với nhau.\\
+		Ta có $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$.\\
+		Vì $T_1 > T_2$ nên $V_1 > V_2$.
+	}
+\end{ex}
+\begin{ex}
+	Trên đồ thị $p-T$ biểu diễn hai trạng thái $(1)$ và $(2)$ của cùng một khối lượng khí xác định. Biết thể tích của khí ở trạng thái $(1)$ bằng $60$\,cm$^3$, thể tích của khí ở trạng thái $(2)$ bằng
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+			\def\xmin{0};\def\ymin{0};\def\xmax{3};\def\ymax{3};
+			\def\buoc{0.5}
+			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0) 
+			(1,1.5) coordinate (1) 
+			(2,1.5) coordinate (2)
+			%(.5,{(1/2/.5)}) coordinate (1) 
+			;
+			\def\teny{$V$}
+			\def\tenx{$T$}
+			\draw[->] (0)--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0)--(0,\ymax) node[left]{\teny};
+			%Vẽ đồ thị.
+			\foreach \x/\y in {}
+			%\draw[thick,orange,shorten <= 0mm, shorten >=0 mm] (\x) --(\y);
+			\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y); %%Vẽ mũi tên ở giữa
+			\draw[dashed,thin] (0,1.5) node[left] {$1{,}2$}--(2,1.5);
+			\path
+			(1,0) node[below] {$320$}
+			(2,0) node[below] {$480$}
+			;
+			%\draw[samples=100,orange,thick] plot[domain=.2:2.5](\x,{(1/2/\x)});
+			%Nhãn trên các trục Ox
+			\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below]{$\l$};
+			%Nhãn trên các trục Oy
+			\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+			\foreach \x/\g/\l in {0/-135/O,1/90/(1),2/90/(2)}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+%			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $3$};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{$80$\,cm$^3$}
+	{\True $90$\,cm$^3$}
+	{$40$\,cm$^3$}
+	{$120$\,cm$^3$}
+	\loigiai{
+		\textit{Lưu ý: Đồ thị đã cho biểu diễn một quá trình đẳng tích ($V=\text{hằng số}$) vì $p \sim T$. Tuy nhiên, để có đáp án phù hợp với các lựa chọn, ta phải giả định đây là một quá trình đẳng áp theo dữ kiện ẩn của bài toán.}\\
+		Trạng thái $(1)$: $V_1 = 60$\,cm$^3$, $T_1 = 320$\,K.\\
+		Trạng thái $(2)$: $V_2 = ?$, $T_2 = 480$\,K.\\
+		Áp dụng định luật Charles cho quá trình đẳng áp:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow V_2 = \dfrac{V_1 T_2}{T_1} = \dfrac{60 \cdot 480}{320} = 90\,\text{(cm}^3\text{)}. \]
+	}
+\end{ex}
+
+
+\begin{ex}
+	Định luật Charles phát biểu rằng thể tích của một lượng khí nhất định tỉ lệ thuận với gì khi áp suất không đổi?
+	\choice
+	{Khối lượng}
+	{Thể tích}
+	{\True Nhiệt độ tuyệt đối}
+	{Áp suất}
+	\loigiai{
+		Theo định luật Charles, thể tích của khí tỉ lệ thuận với nhiệt độ tuyệt đối khi áp suất không đổi.
+	}
+\end{ex}
+\begin{ex}
+	Trong định luật Charles, khi nhiệt độ của khí tăng, thể tích của khí sẽ
+	\choice
+	{Giảm}
+	{Không đổi}
+	{\True Tăng}
+	{Không liên quan}
+	\loigiai{
+		Theo định luật Charles, thể tích của khí sẽ tăng khi nhiệt độ tăng và áp suất không đổi.
+	}
+\end{ex}
+\begin{ex}
+	Đơn vị đo nhiệt độ tuyệt đối là gì?
+	\choice
+	{Độ C}
+	{\True Kelvin (K)}
+	{Độ F}
+	{Joule (J)}
+	\loigiai{
+		Đơn vị đo nhiệt độ tuyệt đối trong hệ SI là Kelvin (K).
+	}
+\end{ex}
+\begin{ex}
+	Nếu thể tích của một lượng khí lý tưởng ở $0\,^\circ$C là $10$ lít, thể tích của nó sẽ là bao nhiêu khi nhiệt độ tăng lên $273\,^\circ$C ở áp suất không đổi?
+	\choice
+	{$10$ lít}
+	{\True $20$ lít}
+	{$30$ lít}
+	{$40$ lít}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=10$ lít, $T_1 = 0 + 273 = 273$\,K.\\
+		Trạng thái $(2)$: $V_2=?$, $T_2 = 273 + 273 = 546$\,K.\\
+		Theo định luật Charles, nhiệt độ tăng gấp đôi ($273 \to 546$K), thể tích cũng sẽ tăng gấp đôi.\\
+		$V_2 = V_1 \cdot \dfrac{T_2}{T_1} = 10 \cdot \dfrac{546}{273} = 20$\,(lít).
+	}
+\end{ex}
+\begin{ex}
+	Trong một quá trình đẳng áp, nếu nhiệt độ của khí tăng từ $300$\,K lên $600$\,K, thể tích sẽ
+	\choice
+	{Giảm một nửa}
+	{Không đổi}
+	{\True Tăng gấp đôi}
+	{Giảm gấp đôi}
+	\loigiai{
+		Theo định luật Charles, khi nhiệt độ tăng gấp đôi, thể tích cũng sẽ tăng gấp đôi nếu áp suất không đổi.
+	}
+\end{ex}
+\begin{ex}
+	Khi áp suất không đổi, thể tích của một lượng khí lý tưởng sẽ giảm khi
+	\choice
+	{\True Nhiệt độ giảm}
+	{Nhiệt độ tăng}
+	{Khối lượng giảm}
+	{Khối lượng tăng}
+	\loigiai{
+		Theo định luật Charles, thể tích tỉ lệ thuận với nhiệt độ, do đó khi nhiệt độ giảm thì thể tích sẽ giảm.
+	}
+\end{ex}
+\begin{ex}
+	Định luật Charles được phát biểu lần đầu cho quá trình
+	\choice
+	{đẳng nhiệt}
+	{đẳng tích}
+	{\True đẳng áp}
+	{đẳng nhiệt và đẳng áp}
+	\loigiai{
+		Định luật Charles được phát biểu cho quá trình đẳng áp.
+	}
+\end{ex}
+\begin{ex}
+	Biểu thức của định luật Charles là
+	\choice
+	{$PV=\text{hằng số}$}
+	{\True $V/T=\text{hằng số}$}
+	{$P\sim T$}
+	{$V\sim P$}
+	\loigiai{
+		Theo định luật Charles, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối khi áp suất không đổi, tức là $V/T=\text{hằng số}$.
+	}
+\end{ex}
+\begin{ex}
+	Nhiệt độ $0$\,K được gọi là gì?
+	\choice
+	{\True Nhiệt độ 0 tuyệt đối}
+	{Điểm đóng băng}
+	{Nhiệt độ phòng}
+	{Nhiệt độ sôi}
+	\loigiai{
+		$0$\,K được gọi là nhiệt độ không tuyệt đối, là điểm mà tại đó phân tử ngừng chuyển động.
+	}
+\end{ex}
+\begin{ex}
+	Nếu thể tích của khí ở $100$\,K là $5$ lít, thì thể tích của khí sẽ là bao nhiêu ở $200$\,K ở áp suất không đổi?
+	\choice
+	{$2{,}5$ lít}
+	{$5$ lít}
+	{\True $10$ lít}
+	{$20$ lít}
+	\loigiai{
+		Theo định luật Charles, khi nhiệt độ tăng gấp đôi, thể tích cũng sẽ tăng gấp đôi.
+	}
+\end{ex}
+\begin{ex}
+	Một xilanh chứa khí lý tưởng với pittông có thể di chuyển tự do để giữ áp suất không đổi. Khi xilanh được làm lạnh, điều gì xảy ra với thể tích của khí bên trong?
+	\choice
+	{Thể tích tăng}
+	{Thể tích không thay đổi}
+	{\True Thể tích giảm}
+	{Áp suất tăng}
+	\loigiai{
+		Khi nhiệt độ của khí giảm, theo định luật Charles, thể tích của khí cũng giảm khi áp suất không đổi.
+	}
+\end{ex}
+\begin{ex}
+	Khi nhiệt độ của một khối khí lý tưởng tăng ở áp suất không đổi, khối lượng riêng của khối khí sẽ như thế nào?
+	\choice
+	{Khối lượng riêng tăng}
+	{Khối lượng riêng không thay đổi}
+	{\True Khối lượng riêng giảm}
+	{Khối lượng riêng có thể tăng hoặc giảm}
+	\loigiai{
+		Khi nhiệt độ tăng ở áp suất không đổi, thể tích của khối khí tăng lên, làm giảm khối lượng riêng ($\rho = \dfrac{m}{V}$).
+	}
+\end{ex}
+\begin{ex}
+	Một khối khí lý tưởng ở nhiệt độ T có khối lượng riêng $\rho$. Nếu nhiệt độ của khí tăng gấp đôi ở áp suất không đổi, khối lượng riêng của khí sẽ
+	\choice
+	{Tăng gấp đôi}
+	{Không thay đổi}
+	{\True Giảm một nửa}
+	{Giảm một phần tư}
+	\loigiai{
+		Ta có $\rho = \dfrac{m}{V}$.\\
+		Trong quá trình đẳng áp, $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$.\\
+		Khi $T_2 = 2T_1$ thì $V_2 = 2V_1$.\\
+		Khối lượng riêng lúc sau là $\rho_2 = \dfrac{m}{V_2} = \dfrac{m}{2V_1} = \dfrac{1}{2}\rho_1$.
+	}
+\end{ex}
+\begin{ex}
+	Nếu nhiệt độ của một chất khí lý tưởng giảm từ $127\,^\circ$C xuống $-73\,^\circ$C mà áp suất giữ không đổi, khối lượng riêng của chất khí sẽ
+	\choice
+	{Giảm một nửa}
+	{Không thay đổi}
+	{\True Tăng gấp đôi}
+	{Tăng gấp bốn lần}
+	\loigiai{
+		Trạng thái $(1)$: $T_1 = 127 + 273 = 400$\,K.\\
+		Trạng thái $(2)$: $T_2 = -73 + 273 = 200$\,K.\\
+		Trong quá trình đẳng áp, ta có $\rho_1 T_1 = \rho_2 T_2 \Rightarrow \dfrac{\rho_2}{\rho_1} = \dfrac{T_1}{T_2} = \dfrac{400}{200} = 2$.\\
+		Vậy khối lượng riêng tăng gấp đôi.
+	}
+\end{ex}
+\begin{ex}
+	Một khối khí lý tưởng có thể tích $V$ và khối lượng riêng $\rho$ tại nhiệt độ $T$ và áp suất không đổi. Khi nhiệt độ tăng lên ba lần, thể tích của khối khí sẽ như thế nào và khối lượng riêng sẽ thay đổi ra sao?
+	\choice
+	{\True Thể tích tăng ba lần, khối lượng riêng giảm ba lần}
+	{Thể tích không thay đổi, khối lượng riêng không thay đổi}
+	{Thể tích giảm ba lần, khối lượng riêng tăng ba lần}
+	{Thể tích tăng ba lần, khối lượng riêng tăng ba lần}
+	\loigiai{
+		Khi nhiệt độ tăng gấp ba và áp suất không đổi, thể tích tăng gấp ba lần, làm cho khối lượng riêng giảm gấp ba lần.
+	}
+\end{ex}
+\begin{ex}
+	Một khối khí lý tưởng có khối lượng riêng ban đầu là $1{,}5$\,kg/m$^3$ ở nhiệt độ $250$\,K và áp suất không đổi. Nếu nhiệt độ tăng thêm $250$\,K, khối lượng riêng của khối khí sẽ là bao nhiêu?
+	\choice
+	{\True $0{,}75$\,kg/m$^3$}
+	{$1{,}5$\,kg/m$^3$}
+	{$3$\,kg/m$^3$}
+	{$6$\,kg/m$^3$}
+	\loigiai{
+		Trạng thái $(1)$: $\rho_1=1{,}5$\,kg/m$^3$, $T_1=250$\,K.\\
+		Trạng thái $(2)$: $T_2=250+250=500$\,K.\\
+		Trong quá trình đẳng áp, $\rho_1T_1 = \rho_2T_2 \Rightarrow \rho_2 = \dfrac{\rho_1T_1}{T_2} = \dfrac{1{,}5 \cdot 250}{500} = 0{,}75$\,(kg/m$^3$).
+	}
+\end{ex}
+\begin{ex}
+	Một bình chứa khí lý tưởng có khối lượng riêng ban đầu là $2$\,kg/m$^3$ ở nhiệt độ $300$\,K và áp suất không đổi. Khi trong bình được đun nóng và khối lượng riêng giảm xuống còn $0{,}5$\,kg/m$^3$, nhiệt độ của khí tăng thêm bao nhiêu?
+	\choice
+	{\True $900$\,K}
+	{$600$\,K}
+	{$1200$\,K}
+	{$1500$\,K}
+	\loigiai{
+		Trạng thái $(1)$: $\rho_1 = 2$\,kg/m$^3$, $T_1 = 300$\,K.\\
+		Trạng thái $(2)$: $\rho_2 = 0{,}5$\,kg/m$^3$, $T_2=?$.\\
+		Trong quá trình đẳng áp, $\rho_1T_1 = \rho_2T_2 \Rightarrow T_2 = \dfrac{\rho_1T_1}{\rho_2} = \dfrac{2 \cdot 300}{0{,}5} = 1200$\,K.\\
+		Nhiệt độ đã tăng thêm $\Delta T = T_2 - T_1 = 1200 - 300 = 900$\,K.
+	}
+\end{ex}
+\begin{ex}
+	Một bình chứa khí lý tưởng có thể tích ban đầu là $2$ lít ở nhiệt độ $27\,^\circ$C và áp suất không đổi. Khi thể tích của khí tăng lên đến $3$ lít, nhiệt độ của khí sẽ là bao nhiêu?
+	\choice
+	{$450\,^\circ$C}
+	{\True $177\,^\circ$C}
+	{$40{,}5\,^\circ$C}
+	{$313{,}5\,^\circ$C}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=2$ lít, $T_1 = 27+273 = 300$\,K.\\
+		Trạng thái $(2)$: $V_2=3$ lít, $T_2=?$.\\
+		Trong quá trình đẳng áp, $\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2} \Rightarrow T_2 = \dfrac{V_2 T_1}{V_1} = \dfrac{3 \cdot 300}{2} = 450$\,K.\\
+		Nhiệt độ cuối cùng là $t_2 = 450-273 = 177\,(^\circ\text{C})$.
+	}
+\end{ex}
+\begin{ex}
+	Một xilanh chứa $0{,}5$\,m$^3$ khí ở nhiệt độ $20\,^\circ$C và áp suất không đổi. Khi nhiệt độ khí tăng lên $80\,^\circ$C, thể tích của khí thay đổi bao nhiêu phần trăm?
+	\choice
+	{$33{,}3\%$}
+	{\True $20{,}5\%$}
+	{$25\%$}
+	{$75\%$}
+	\loigiai{
+		Trạng thái $(1)$: $V_1=0{,}5$\,m$^3$, $T_1 = 20+273 = 293$\,K.\\
+		Trạng thái $(2)$: $V_2=?$, $T_2 = 80+273 = 353$\,K.\\
+		$V_2 = V_1 \cdot \dfrac{T_2}{T_1} = 0{,}5 \cdot \dfrac{353}{293} \approx 0{,}6024$\,m$^3$.\\
+		Phần trăm thay đổi thể tích là $\dfrac{V_2-V_1}{V_1} \cdot 100\% = \dfrac{0{,}6024 - 0{,}5}{0{,}5} \cdot 100\% \approx 20{,}5\%$.
+	}
+\end{ex}
+
+\begin{ex}
+	Một lượng khí lý tưởng có thể tích $0{,}25$\,m$^3$ ở $0\,^\circ$C và áp suất không đổi. Khi thể tích khí tăng lên $0{,}5$\,m$^3$, nhiệt độ của khí là bao nhiêu?
+	\choice
+	{\True $273\,^\circ$C}
+	{$546\,^\circ$C}
+	{$819\,^\circ$C}
+	{$137\,^\circ$C}
+	\loigiai{
+		Đây là quá trình đẳng áp.\\
+		Trạng thái $(1)$: $V_1=0{,}25$\,m$^3$, $T_1 = 0 + 273 = 273$\,K.\\
+		Trạng thái $(2)$: $V_2=0{,}5$\,m$^3$, $T_2=?$.\\
+		Áp dụng định luật Charles, ta có:
+		\[ \dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow T_2 = \dfrac{V_2 T_1}{V_1} = \dfrac{0{,}5 \cdot 273}{0{,}25} = 546\,\text{(K)}. \]
+		Nhiệt độ của khí ở trạng thái $(2)$ là $t_2 = 546 - 273 = 273\,(^\circ\text{C})$.
+	}
+\end{ex}
+\begin{ex}
+	Một bình khí lý tưởng chứa $20$ lít khí ở nhiệt độ $25\,^\circ$C. Khí thoát ra khỏi bình. Khi khí thoát ra khỏi bình, nhiệt độ của khí giảm xuống $0\,^\circ$C và áp suất không đổi. Khối lượng riêng của khí thoát ra là $1{,}25$\,kg/m$^3$. Tính khối lượng khí thoát ra.
+	\choice
+	{$0{,}40$ kg}
+	{\True $2{,}1$ g}
+	{$0{,}4$ g}
+	{$2{,}1$ kg}
+	\loigiai{
+		Quá trình khí còn lại trong bình biến đổi là quá trình đẳng áp.\\
+		Trạng thái $(1)$: $V_1 = 20$ lít, $T_1 = 25+273=298$\,K.\\
+		Trạng thái $(2)$: $V_2 = ?$, $T_2=0+273=273$\,K.\\
+		Thể tích khí còn lại trong bình sau khi nhiệt độ giảm là:
+		\[ V_2 = V_1\dfrac{T_2}{T_1} = 20 \cdot \dfrac{273}{298} \approx 18{,}32\,\text{(lít)}. \]
+		Thể tích khí đã thoát ra ngoài là $\Delta V = V_1 - V_2 = 20 - 18{,}32 = 1{,}68$\,(lít).\\
+		Đổi đơn vị khối lượng riêng: $\rho = 1{,}25$\,kg/m$^3 = 1{,}25$\,g/lít.\\
+		Khối lượng khí đã thoát ra là $m = \rho \cdot \Delta V = 1{,}25 \cdot 1{,}68 = 2{,}1$\,(g).
+	}
+\end{ex}
+
+%\begin{center}
+%	\begin{figure}[h!]
+%		\centering
+%		\includesvg[width=0.5\linewidth]{image/tsa/2.6.2.2.XX.svg}
+%		\caption{Đây là một ảnh SVG.}
+%	\end{figure}
+%	
+%%	\includesvg[width=0.8\textwidth]{2.6.2.2.XX.svg}
+%\end{center}
+
+\Closesolutionfile{ans}

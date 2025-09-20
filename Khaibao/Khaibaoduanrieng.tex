@@ -1,0 +1,5 @@
+\newcounter{sohinh}
+\newcommand{\dhinh}{\refstepcounter{sohinh}\par Hình \thesohinh\label{H\thesohinh}}
+\newcommand{\overarc}[1]{\tikz{\path (0:0) node(arc){$#1$};\draw ([xshift=2mm]arc.north west) to [out=30,in=150]([xshift=-1mm]arc.north east);}}
+\newcommand{\overarcrow}[1]{\tikz{\path (0:0) node(arc){$#1$};\draw[-stealth] ([xshift=2mm]arc.north west) to [out=30,in=150]([xshift=-1mm]arc.north east);}}
+\newcommand{\xhinh}[1]{\hyperref[H#1]{Hình #1}}

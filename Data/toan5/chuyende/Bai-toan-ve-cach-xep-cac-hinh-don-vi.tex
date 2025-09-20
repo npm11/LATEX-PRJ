@@ -1,0 +1,242 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{BÀI TOÁN VỀ CÁCH XẾP CÁC HÌNH ĐƠN VỊ}
+	{TOÁN 5}
+	{\namhoc}
+\end{name}
+
+\setcounter{subsection}{0}
+%\section{BÀI TOÁN VỀ CÁCH XẾP CÁC HÌNH ĐƠN VỊ}
+\subsection{TÓM TẮT KIẾN THỨC}
+\begin{itemize}
+	\item Số hình đơn vị điền đầy thể tích nào đó sẽ bằng thể tích đó chia cho thể tích của một hình đơn vị.
+	\item 
+\end{itemize}
+
+
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{vd}
+	Một viên gạch dạng hình hộp chữ nhật có chiều dài $22$\,cm, chiều rộng $10$\,cm, chiều cao $5{,}5$\,cm. Tính $S_\text{xq}$ và $S_{\text{tp}}$ của khối gạch dạng hình hộp chữ nhật do $6$ viên gạch xếp thành (như hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\def\l{4}
+			\def\w{2}
+			\def\h{3}
+			\def\angle{45}
+			\def\a{2} %Chia chiều cao thành
+			\def\b{2} %Chia chiều sâu
+			\def\c{3} %Chia chiều cao
+			\path 
+			(0,0) coordinate (1)
+			++(\l,0) coordinate (2)
+			++(\angle:\w) coordinate (3)
+			++(-\l,0) coordinate (4)
+			(1)+(0,\h) coordinate (1')
+			(2)+(0,\h) coordinate (2')
+			(3)+(0,\h) coordinate (3')
+			(4)+(0,\h) coordinate (4')
+			($(1')!0.5!(4')$) coordinate (M)
+			
+			
+			;
+			\foreach \x in {0,...,\c}
+			\draw (0,\x)--++(\l,0);
+			\foreach \x in {4',1',M}
+			\draw 
+			(\x)--++(\l,0)--++(0,-\h)
+			;
+			\draw (1')--(4') (2')--(3') (2)--(3)
+			(4,1)--++(\angle:\w)
+			(4,2)--++(\angle:\w)
+			(4,3)--++(\angle:\w)
+			(0,0)--++(0,\h)
+			;
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\begin{itemize} %Số cột
+			\item Chiều dài khối gạch là: $22$\,cm.
+			\item Chiều rộng khối gạch là: $10 \times 2 = 20$\,(cm).
+			\item Chiều cao khối gạch là: $5{,}5 \times 3 = 16{,}5$\,(cm).
+			\item Diện tích xung quanh của khối gạch là 
+			\[ (22+20) \times 2 \times 16{,}5 = 1\,386 \text{ cm}^2. \]
+			\item Diện tích một đáy của khối gạch là 
+			\[ 22 \times 20 = 440 \text{ cm}^2. \]
+			\item Diện tích toàn phần của khối gạch là: 
+			\[ 1\,386 + 440 \times 2 = 2\,266 \text{ cm}^2. \]
+			\item Đáp số: Diện tích xung quanh: $1\,386$\,cm$^2$; diện tích toàn phần: $2\,266$\,cm$^2$.
+		\end{itemize}
+		
+	}
+\end{vd}
+
+
+\begin{vd}
+	Một người xếp các hình lập phương nhỏ có thể tích $1$\,(cm$^3$) thành một hình lập phương lớn có diện tích toàn phần là $294$\,cm$^2$. Hỏi phải dùng tất cả bao nhiêu hình lập phương nhỏ?
+	\loigiai{
+		\textbf{Cách 1:}
+		\begin{itemize}
+			\item Diện tích một mặt của hình lập phương lớn là 
+			\[ 294 \div 6 = 49 \text{ cm}^2. \]
+			\item Ta có: $49 = 7 \times 7$, nên độ dài cạnh hình lập phương lớn là $7$\,cm.
+			\item Thể tích hình lập phương lớn là: 
+			\[ 7 \times 7 \times 7 = 343 \text{ cm}^3. \]
+			\item Cần dùng số hình lập phương nhỏ là 
+			\[ 343 \div 1 = 343 \text{ hình}. \]
+			\item Đáp số: $343$ hình.
+		\end{itemize}
+		
+		\textbf{Cách 2:}
+		\begin{itemize}
+			\item Diện tích một mặt của hình lập phương lớn là 
+			\[ 294 \div 6 = 49 \text{ cm}^2. \]
+			\item Ta có: $49 = 7 \times 7$, nên độ dài cạnh hình lập phương lớn là $7$\,cm.
+			\item Cạnh hình lập phương lớn gấp cạnh hình lập phương nhỏ số lần là 
+			\[ 7 \div 1 = 7 \text{ lần}. \]
+			\item Cần dùng số hình lập phương nhỏ là 
+			\[ 7 \times 7 \times 7 = 343 \text{ hình}. \]
+			\item Đáp số: $343$ hình.
+		\end{itemize}
+	}
+\end{vd}
+
+
+\begin{vd}
+	Một thùng hình hộp chữ nhật dài $0{,}9$\,m, rộng $0{,}8$\,m, cao $0{,}6$\,m.
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Nếu người ta xếp các khối rubic hình lập phương cạnh $1$\,dm vào thùng thì xếp được bao nhiêu khối rubic?
+		\item Nếu người ta xếp các hộp bánh hình lập phương cạnh $2$\,dm vào thùng thì xếp được bao nhiêu hộp bánh? 
+	\end{enumEX}
+	\loigiai{
+		Đổi: $0{,}9$\,m$=9$\,dm; $0{,}8$\,m$=8$\,dm; $0{,}6$\,m$=6$\,dm.
+		\begin{enumEX}[a)]{1} %Số cột
+			\item Chiều dài của thùng gấp độ dài cạnh của khối rubic số lần là: 
+			\[ 9 \div 1 = 9 \text{ lần}. \]
+			\begin{itemize}
+				\item Chiều rộng của thùng gấp độ dài cạnh của khối rubic số lần là: 
+				\[ 8 \div 1 = 8 \text{ lần}. \]
+				\item Chiều cao của thùng gấp độ dài cạnh của khối rubic số lần là: 
+				\[ 6 \div 1 = 6 \text{ lần}. \]
+				\item Xếp được số khối rubic là: 
+				\[ 9 \times 8 \times 6 = 432 \text{ khối}. \]
+			\end{itemize}
+			\item Vì $9 \div 2 = 4$ (dư $1$), nên chiều dài của thùng gấp bốn lần độ dài cạnh của hộp bánh và thừa $1$\,dm.
+			\begin{itemize}
+				\item Chiều rộng của thùng gấp độ dài cạnh của hộp bánh số lần là: 
+				\[ 8 \div 2 = 4 \text{ lần}. \]
+				\item Chiều cao của thùng gấp độ dài cạnh của hộp bánh số lần là: 
+				\[ 6 \div 2 = 3 \text{ lần}. \]
+				\item Xếp được số hộp bánh là: 
+				\[ 4 \times 4 \times 3 = 48 \text{ hộp bánh}. \] 
+			\end{itemize}
+		\end{enumEX}
+		Đáp số: a) $432$ khối rubic; b) $48$ hộp bánh.
+	}
+\end{vd}
+
+
+\subsection{BÀI TẬP LUYỆN TẬP}
+\begin{ex}
+	Người ta xếp một số viên gạch dạng hình hộp chữ nhật thành một khối gạch hình lập phương cạnh $20$\,cm (như hình vẽ).
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tính $S_{\text{xq}}$ và $S_{\text{tp}}$ của khối gạch hình lập phương;
+		\item Tìm kích thước của mỗi viên gạch. 
+	\end{enumEX}
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+			\path
+			(3,0)--++(45:2) coordinate[pos=.5] (1)
+			(3,2)--++(45:2) coordinate[pos=.5] (2);
+			\foreach \x in {0,1,2,3,4}
+			\draw (0,\x)--++(3,0)--++(45:2);
+			\draw 
+			(0,4)--++(45:2)--++(3,0)--++(0,-4)
+			(1.5,4)--++(45:2)
+			(0,0)--++(0,4)
+			(3,0)--++(0,4)
+			(1.5,1)--++(0,1)
+			(1.5,3)--++(0,1)
+			(1)--++(0,1)
+			(2)--++(0,1);
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+
+\begin{ex}
+	Một khối gỗ dạng hình hộp chữ nhật có các kích thước như hình vẽ. Người ta cắt đi một phần khối gỗ có dạng hình lập phương cạnh $4$\,cm. Tính thể tích khối gỗ còn lại.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \footnotesize, scale = 1]
+			\draw 
+			(0,0)--++(9,0)--++(0,1)--++(-4,0)--++(0,4)--++(-5,0)--cycle
+			(0,5)--++(45:3)--++(9,0)--++(-135:.5)--++(-4,0)--(5,5)
+			(5,1)--++(45:2.5)--++(0,4)
+			(9,0)--++(45:3)--++(0,5)
+			(9,1)--++(45:2.5)--++(0,4)
+			(9,1)--++(45:2.5)--++(-4,0);
+			\path
+			(0,0)--(9,0) node[midway,below] {$9$ cm}
+			(5,1)--++(0,4) node[midway,left] {$4$ cm}
+			(9,0)--++(45:3) node[midway,right] {$6$ cm}
+			(0,0)--(0,5) node[midway,right] {$5$ cm};
+		\end{tikzpicture}
+	\end{center}
+\end{ex}
+
+\begin{ex}
+	Xếp chồng hai hình lập phương bằng nhau được một hình hộp chữ nhật có chiều cao $8$\,cm. Tính $S_{\text{xq}}$ và $S_{\text{tp}}$ hình hộp chữ nhật đó.
+\end{ex}
+
+\begin{ex}
+	Xếp các hình lập phương nhỏ cạnh $3$\,cm thành một hình lập phương lớn có cạnh $12$\,cm. Hỏi cần tất cả bao nhiêu hình lập phương nhỏ?
+\end{ex}
+
+\begin{ex}
+	Xếp các hình lập phương nhỏ cạnh $5$\,cm thành một hình hộp chữ nhật có chiều dài $0{,}8$\,m; chiều rộng $0{,}6$\,m; chiều cao $0{,}5$\,m. Hỏi cần tất cả bao nhiêu hình lập phương nhỏ?
+\end{ex}
+
+\begin{ex}
+	Xếp các hình lập phương nhỏ cạnh $2$\,cm thành một hình lập phương lớn có diện tích xung quanh là $144$\,cm$^2$. Hỏi cần tất cả bao nhiêu hình lập phương nhỏ?
+\end{ex}
+
+\begin{ex}
+	Xếp $64$ hình lập phương nhỏ, mỗi hình có thể tích là $8$\,cm$^3$ thành một hình lập phương lớn. Tính diện tích xung quanh và thể tích của hình lập phương lớn đó.
+\end{ex}
+
+\begin{ex}
+	Người ta xếp $216$ khối rubic cạnh $4$\,cm thành một khối lập phương lớn. Tính diện tích toàn phần và thể tích của khối lập phương lớn.
+\end{ex}
+
+\begin{ex}
+	Người ta xếp các khối lập phương nhỏ có cạnh là $1$\,cm thành một khối lập phương lớn có diện tích toàn phần là $150$\,cm$^2$. Sau đó từ mỗi đỉnh của khối lập phương lớn lấy ra một khối lập phương nhỏ. Tính diện tích toàn phần của khối còn lại.
+\end{ex}
+
+\begin{ex}
+	Xếp các hình lập phương nhỏ có cạnh $2$\,cm thành hình lập phương lớn có thể tích bằng $216$\,cm$^3$. Sau đó lấy đi một hình lập phương nhỏ ở chính giữa mặt trên hình lập phương lớn. Tính diện tích toàn phần của hình còn lại.
+\end{ex}
+
+\begin{ex}
+	Xếp $64$ hình lập phương nhỏ cạnh $2$\,cm thành một hình lập phương lớn. Sau đó, lấy ra một hình lập phương nhỏ trên mỗi cạnh (không lấy ở đỉnh) của hình lập phương lớn. Tính diện tích toàn phần của khối còn lại.
+\end{ex}
+
+\begin{ex}
+	Xếp $27$ hình lập phương nhỏ cạnh $1$\,cm thành một hình lập phương lớn. Sau đó, lấy ra tất cả các hình lập phương nhỏ trên cùng một cạnh của hình lập phương lớn. Tính diện tích toàn phần và thể tích của khối còn lại.
+\end{ex}
+
+\begin{ex}
+	Người ta xếp đầy một cái hộp hình hộp chữ nhật dài $0{,}8$\,m; rộng $3$\,dm; cao $\dfrac{1}{5}$\,m bằng các khối lập phương nhỏ cạnh $5$\,cm. Hỏi:
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Cần bao nhiêu khối lập phương nhỏ?
+		\item Nếu người ta xếp các hộp bánh hình lập phương cạnh $4$\,cm vào hộp đó thì xếp được nhiều nhất bao nhiêu hộp bánh? 
+	\end{enumEX}
+\end{ex}
+
+\begin{ex}
+	Một cái thùng hình hộp chữ nhật có chiều dài $1{,}2$\,dm, chiều rộng $9$\,cm, chiều cao $6$\,cm. Người ta xếp vào đó các khối hộp hình lập phương bằng nhau, sao cho đầy khít thùng. Tính số khối lập phương ít nhất có thể xếp được như vậy.
+\end{ex}
+
+\begin{ex}
+	Một cái thùng dạng hình hộp chữ nhật có chiều dài $50$\,dm, chiều rộng $30$\,dm và chiều cao $40$\,dm. Người ta xếp đầy thùng bằng các hộp hình lập phương có độ dài cạnh theo đơn vị đề-xi-mét là số tự nhiên. Hỏi xếp được nhiều nhất là bao nhiêu hộp? Ít nhất là bao nhiêu hộp?
+\end{ex}
+
+

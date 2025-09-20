@@ -1,0 +1,527 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÌNH TAM GIÁC ĐỀU}
+	{TOÁN 6}
+	{\namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]
+\vspace*{.5cm}
+\begin{center}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\subsubsection{Tam giác đều}
+\begin{center}
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+		\tikzset{
+			markx/.pic={\draw (45:.1)--(-135:.1) (-45:.1)--(135:.1);},
+			markl/.pic={\draw (90:.1)--(-90:.1);},
+			markll/.pic={
+				\draw[shift={(180:.02)}] (90:.1)--(-90:.1);
+				\draw[shift={(0:.02)}] (90:.1)--(-90:.1);
+			},
+			marklll/.pic={
+				\draw[shift={(180:.03)}] (90:.1)--(-90:.1);
+				\draw (90:.1)--(-90:.1);
+				\draw[shift={(0:.03)}] (90:.1)--(-90:.1);
+			}
+		}
+		\def\canh{5}
+		\path 
+		(0:0) coordinate (B)
+		+(0:\canh) coordinate (C)
+		++([turn]120:\canh) coordinate (A)
+		;
+		\draw (A)--(B)--(C)--cycle
+		;
+		\path pic["\scriptsize$60^\circ$"{shift={(0pt,0pt)}}, angle eccentricity=2,draw,angle radius=10pt]{angle= B--A--C}
+		pic["\scriptsize$60^\circ$"{shift={(0pt,0pt)}}, angle eccentricity=2,draw,angle radius=10pt]{angle= C--B--A}
+		pic["\scriptsize$60^\circ$"{shift={(0pt,0pt)}}, angle eccentricity=2,draw,angle radius=10pt]{angle= A--C--B}
+		(A)--(B) pic[pos = .5, sloped]{markll}
+		(C)--(B) pic[pos = .5, sloped]{markll}
+		(A)--(C) pic[pos = .5, sloped]{markll}
+		
+		;
+		
+		
+		\foreach \x/\g in {A/90,B/180,C/0}
+		\fill (\x) circle (1.5pt)
+		+(\g:3mm) node{$\x$};
+	\end{tikzpicture}\hspace*{1cm}
+		\includegraphics[width=6cm]{image/toan6/6.5.1.1.01.png}
+\end{center}
+\begin{itemize}
+	\item Tam giác đều có
+	\begin{itemize}
+		\item Ba cạnh bằng nhau.
+		\item Ba góc bằng nhau và bằng $60^\circ$.
+	\end{itemize}
+\end{itemize}
+\subsubsection{Vẽ tam giác đều}
+\begin{enumerate}
+	\item Sử dụng êke.
+	\begin{itemize}
+		\item Bước 1: Vẽ cạnh $AB = a$\,cm.
+		\item Bước 2: Dùng ê ke vẽ góc $xAB$ có số đo bằng $60^\circ$.
+		\item Bước 3: Dùng ê ke vẽ góc $yBA$ có số đo bằng $60^\circ$. Hai tia $Ax$ và $By$ cắt nhau tại $C$. Ta được tam giác đều $ABC$. 
+	\end{itemize}
+	\item Sử dụng compa.
+	\begin{itemize}
+		\item Bước 1: Vẽ đoạn thẳng $AB = a$\,cm.
+		\item Bước 2: Dùng compa vẽ hai đường tròn tâm $A$ và $B$, mỗi đường bán kính $a$\,cm.
+		\item Bước 3: Hai đường tròn cắt nhau tại hai điểm, chọn một điểm là $C$. Nối $AC$, $BC$ ta được tam giác đều $ABC$.
+	\end{itemize}
+%	\item Sử dụng thước đo độ.
+%	\begin{itemize}
+%		\item Bước 1: Vẽ cạnh $AB = a$\,cm.
+%		\item Bước 2: Dùng thước đo độ vẽ góc $xAB$ có số đo bằng $60^\circ$.
+%		\item Bước 3: Dùng thước đo độ vẽ góc $yBA$ có số đo bằng $60^\circ$. Hai tia $Ax$ và $By$ cắt nhau tại $C$. Ta được tam giác đều $ABC$. 
+%	\end{itemize}
+\end{enumerate}
+
+\subsubsection{Chu vi tam giác đều}
+\immini{
+\begin{itemize}
+	\item Chu vi tam giác đều cạnh $a$ là $C=3a$.
+	\item Khi biết chu vi của tam giác đều là $C$ thì tam giác có cạnh $a=\dfrac{C}{3}$.
+\end{itemize}
+}{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+	\def\canh{5}
+	\path 
+	(0:0) coordinate (B)
+	+(0:\canh) coordinate (C)
+	++([turn]120:\canh) coordinate (A)
+	($(B)!(A)!(C)$) coordinate (H)
+	(B)--(A) node[midway,left] {$a$}
+	(B)--(C) node[midway,below] {$a$}
+	(C)--(A) node[midway,right] {$a$}
+	;
+	\draw (A)--(B)--(C)--cycle
+%	(A)--(H) node[midway,right] {$h$}
+	;
+	
+	\foreach \x/\g in {A/90,B/180,C/0}
+	\fill (\x) circle (1.5pt)
+	+(\g:3mm) node{$\x$};
+	
+\end{tikzpicture}
+}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP VÍ DỤ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+
+%\subsection{ BÀI TẬP VÀ CÁC DẠNG TOÁN}
+\begin{dang}{Nhận dạng được hình tam giác đều}
+	\begin{itemize}
+		\item Dựa vào đặc điểm của tam giác đều để nhận dạng tam giác đều.
+	\end{itemize}
+\end{dang}
+
+%%==========Bài 1
+\begin{vd} %[Bài 1]
+	Xác định hình tam giác đều trong các hình sau:
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line 
+			cap=round,>=stealth]
+			\def\a{3};
+			\path 
+			(0,0) coordinate (B)  (\a,0) coordinate (C) ($(B)+(60:\a)$) 
+			coordinate (A)
+			(\a+2,0) coordinate (E)  (\a+5,0) coordinate (G) (\a/2+5,4) 
+			coordinate (D)
+			(3*\a+1,0) coordinate (K) 	(3*\a+5,0) coordinate (I) 
+			(4*\a,2) coordinate (H) 
+			;	
+			
+			\draw (A)--(B)--(C)--cycle  (D)--(E)--(G)--cycle 
+			(H)--(I)--(K)--cycle
+			;
+			\draw (B)--(C) node[midway, below] {Hình $a$}
+			(E)--(G) node[midway, below] {Hình $b$}
+			(K)--(I) node[midway, below] {Hình $c$};
+			\foreach \d/\g in {A/90, B/-135, 
+				C/-45,D/90,E/-135,G/-45,K/-135,I/-45,H/90}
+			\path[draw=black,fill=white] (\d) circle(1pt) + (\g:9pt) node 
+			{$\d$};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Hình tam giác đều là hình $a$.
+	}
+\end{vd}
+
+%%==========Bài 2
+\begin{lt} %[Bài 2]
+	Xác định hình tam giác đều trong các hình sau:
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line 
+			cap=round,>=stealth]
+			\def\a{3};
+			\path 
+			(0,0) coordinate (P)  (\a,0) coordinate (N) (\a/2,4) coordinate (M) 
+			;
+			\draw (P)--(N)--(M)--cycle (P)--(N) node[midway, below] {Hình $a$}
+			;
+			\foreach \d/\g in
+			{P/-135,N/-45,M/90}
+			\path[draw=black,fill=white] (\d) circle(1pt) + (\g:9pt) node {$\d$};		
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line 
+			cap=round,>=stealth]
+			\def\a{3};
+			\path 
+			(0,0) coordinate (N)  (\a,0) coordinate (M) ($(N)+(60:\a)$) coordinate (O)
+			;
+			\draw (O)--(N)--(M)--cycle  (N)--(M)node[midway, below] {Hình $b$}
+			;
+			\foreach \d/\g in
+			{O/90,N/-135,M/-45}
+			\path[draw=black,fill=white] (\d) circle(1pt) + (\g:9pt) node {$\d$};		
+		\end{tikzpicture}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line 
+			cap=round,>=stealth]
+			\def\a{4};
+			\path 
+			(0,0) coordinate (F)  (\a,0) coordinate (E) (\a/2,1.5) coordinate (D) 
+			;
+			\draw (D)--(E)--(F)--cycle  (F)--(E)node[midway, below] {Hình$c$}
+			;
+			\foreach \d/\g in
+			{D/90,E/-45,F/-135}
+			\path[draw=black,fill=white] (\d) circle(1pt) + (\g:9pt) node {$\d$};		
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Hình tam giác đều là hình $b$.
+	}
+	
+\end{lt}
+
+\begin{dang}{Đếm số tam giác đều trong hình}
+	\begin{itemize}
+		\item Đếm số tam giác đều có độ dài cạnh tăng dần.
+		\item Tính tổng số tam giác đều.
+	\end{itemize}
+\end{dang}
+
+%%==========Bài 3
+\begin{vd}
+	Đếm số tam giác đều trong các hình sau đây
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+			cap=round, >=stealth]
+			\def\a{3}	\def\b{4};
+			\begin{scope}
+				\path 
+				(0,0) coordinate (A)  (\a,0) coordinate (B) ($(A)+(60:\a)$) coordinate (C)
+				(barycentric cs:A=1,C=1)coordinate (tdAC)
+				(barycentric cs:B=1,C=1)coordinate (tdBC)
+				;
+				\draw (A)--(B)--(C)--cycle  (\a/2,0)--(tdAC)--(tdBC)--cycle
+				(\a/2,0) node[below] {Hình $a$}
+				;
+			\end{scope}
+			\begin{scope}
+				\path 
+				(4,0) coordinate (D)  ($(D)+(0:\a)$) coordinate (E) 
+				($(D)+(60:\a)$) coordinate (F)
+				($(D)!1/3!(F)$) coordinate (D') ($(D)!2/3!(F)$) coordinate (D'')
+				($(E)!1/3!(F)$) coordinate (E') ($(E)!2/3!(F)$) coordinate (E'')
+				(8,0) coordinate (M) ($(M)+(0:\b)$) coordinate (N) 
+				($(M)+(60:\b)$) coordinate (P) 
+				($(M)!1/4!(P)$) coordinate (M1) ($(M)!2/4!(P)$) coordinate (M2)
+				($(M)!3/4!(P)$) coordinate (M3)
+				($(N)!1/4!(P)$) coordinate (N1) ($(N)!2/4!(P)$) coordinate (N2)
+				($(N)!3/4!(P)$) coordinate (N3) ($(M)!1/4!(N)$) coordinate (M')
+				;
+				\draw (D)--(E)--(F)--cycle  (D')--(E') (D'')--(E'')
+				(4+\a/2,0) node[below] {Hình $b$}
+				(M)--(N)--(P)--cycle (M1)--(N1) (M2)--(N2)  (M3)--(N3) (M')--(N3)
+				(10,0) node[below] {Hình $c$}
+				;		
+			\end{scope}
+			
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Hình $a$ có $5$ tam giác đều.\\
+		Hình $b$ có $3$ tam giác đều.\\
+		Hình $c$ có $7$ tam giác đều.
+	}
+\end{vd}
+
+%%==========Bài 4
+\begin{lt}
+	Đếm số tam giác đều trong các hình sau đây
+	\begin{center}
+		\begin{tikzpicture}[font=\footnotesize,line join=round, line 
+			cap=round,>=stealth]
+			\def\a{3} \def\b{4};
+			\path 
+			(0,0) coordinate (A)  (\a,0) coordinate (B) ($(A)+(60:\a)$) coordinate (C)
+			($(A)!1/3!(C)$) coordinate (A1) ($(A)!2/3!(C)$) coordinate (A2)
+			($(B)!1/3!(C)$) coordinate (B1) ($(B)!2/3!(C)$) coordinate (B2)
+			($(A)!2/3!(B)$) coordinate (A')
+			(5,0) coordinate (M) ($(M)+(0:\b)$) coordinate (N)
+			($(M)+(60:\b)$) coordinate (P) ($(M)!1/4!(P)$) coordinate (M1)
+			($(M)!2/4!(P)$) coordinate (M2) ($(N)!1/4!(P)$) coordinate (N1)
+			($(N)!2/4!(P)$) coordinate (N2) ($(N)!3/4!(P)$) coordinate (N3)
+			($(M)!1/4!(N)$) coordinate (M')
+			;
+			\draw (A)--(B)--(C)--cycle (A1)--(B1) (A')--(A2)--(B2)
+			(M)--(N)--(P)--cycle (M1)--(N1) (M2)--(N2) (M')--(N3)
+			(\a/2,0) node[below] {Hình $a$}
+			(7,0) node[below] {Hình $b$}
+			;			
+		\end{tikzpicture}
+	\end{center}
+	
+	\loigiai{
+		Hình $a$ có $5$ tam giác đều.\\
+		Hình $b$ có $6$ tam giác đều.
+		
+	}		
+\end{lt}
+
+\begin{dang}{Vẽ hình tam giác đều}
+\begin{itemize}
+	\item Sử dụng các dụng cụ học tập để vẽ tam giác đều.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Nên sử dụng thành thạo compa để vẽ tam giác đều. 
+	\end{itemize}
+\end{luuy}
+\end{dang}
+%%==========Bài 5
+\begin{vd} Vẽ hình tam giác đều có độ dài cạnh bằng $4$ cm bằng hai cách.
+	\loigiai{
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+					cap=round, >=stealth]
+					\def\a{4};
+					\path 
+					(0,0) coordinate (A)  (\a,0) coordinate (B) ($(A)+(60:\a)$) coordinate (C)
+					;
+					\draw (A)--(B)--(C)--cycle;		
+				\end{tikzpicture}
+			\end{center}
+	}
+\end{vd}
+
+%%==========Bài 6
+\begin{lt} Vẽ hình tam giác đều có độ dài cạnh bằng $6$\,cm bằng hai cách.
+	\loigiai{
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+					cap=round, >=stealth]
+					\def\a{6};
+					\path 
+					(0,0) coordinate (A)  (\a,0) coordinate (B) ($(A)+(60:\a)$) coordinate (C)
+					;
+					\draw (A)--(B)--(C)--cycle;		
+				\end{tikzpicture}
+			\end{center}
+	}
+\end{lt}
+
+\begin{dang}{Tính chu vi tam giác đều}
+	\begin{itemize}
+		\item Tìm độ dài một cạnh của tam giác đều.
+		\item Tính chu vi tam giác đều.
+	\end{itemize}
+\end{dang}
+\begin{vd}
+	Tính chu vi tam giác đều có độ dài một cạnh bằng $3$\,cm.
+	\loigiai{
+	Chu vi tam giác đều có độ dài một cạnh bằng $3$\,cm là $C=3\cdot 3=9$\,cm.
+	
+	}
+\end{vd}
+\begin{lt}
+	Tính chu vi tam giác đều có độ dài một cạnh bằng $5$\,cm.
+	\loigiai{
+		Chu vi tam giác đều có độ dài một cạnh bằng $5$\,cm là $C=3\cdot 5=15$\,cm.
+		
+	}
+\end{lt}
+
+\begin{dang}{Bài toán có lời văn liên quan đến tam giác đều}
+	\begin{itemize}
+		\item Các bài toán dạng này thường liên quan đến tính chu vi của tam giác đều.
+	\end{itemize}
+\end{dang}
+\begin{vd}
+Một vườn hoa hình tam giác đều có cạnh dài $10$\,m. Người ta muốn rào xung quanh vườn hoa đó. Hỏi hàng rào cần dài bao nhiêu mét?
+\loigiai{
+Chiều dài hàng rào là
+\[3\times10=30\,\text{m}\]
+Đáp số: $30$\,m.
+}
+\end{vd}
+
+\begin{lt}
+	Một mảnh đất hình tam giác đều có cạnh dài $8$\,m. Một người đi bộ một vòng xung quanh mảnh đất đó. Hỏi người đó đã đi một quãng đường dài bao nhiêu mét?
+	\loigiai{
+		Quãng đường người đó đã đi là
+		\[3\times8=24\,\text{m}\]
+		Đáp số: $24$\,m.
+	}
+\end{lt}
+
+\begin{vd}
+	Một khu vườn hình tam giác đều có cạnh dài $12$\,m. Bác nông dân muốn dùng dây kẽm gai rào xung quanh khu vườn đó, và bác muốn rào $2$ vòng cho chắc chắn. Hỏi bác nông dân cần mua tất cả bao nhiêu mét dây kẽm gai?
+	\loigiai{
+		Để giải bài toán này, chúng ta cần làm hai bước:\\
+		\begin{enumerate}
+			\item Tính chu vi của khu vườn (chiều dài của $1$ vòng rào).\\
+			Chu vi của khu vườn là:
+			\[12 \times 3 = 36\,\text{(m)}\]
+			\item Tính tổng chiều dài dây kẽm gai cho $2$ vòng rào.\\
+			Vì bác nông dân muốn rào $2$ vòng, nên tổng chiều dài dây kẽm gai cần là:
+			\[36 \times 2 = 72\,\text{(m)}\]
+		\end{enumerate}
+		\textbf{Đáp số:} $72$\,m.
+	}
+\end{vd}
+
+\begin{lt}
+	Một sân chơi hình tam giác đều có cạnh dài $15$\,m. Người ta muốn sơn một đường viền xung quanh sân chơi đó. Để đường viền nổi bật, họ sơn $3$ vạch song song. Hỏi tổng chiều dài các vạch sơn là bao nhiêu mét?
+	\loigiai{
+		Bài toán được giải theo hai bước:
+		\begin{enumerate}
+			\item Tính chiều dài của một vạch sơn (chính là chu vi của sân chơi).\\
+			Chiều dài của một vạch sơn là:
+			\[15 \times 3 = 45\,\text{(m)}\]
+			\item Tính tổng chiều dài của cả 3 vạch sơn.\\
+			Vì người ta sơn 3 vạch, tổng chiều dài cần sơn là:
+			\[45 \times 3 = 135\,\text{(m)}\]
+		\end{enumerate}
+		\textbf{Đáp số:} $135$\,m.
+	}
+\end{lt}
+%\newpage
+%\subsection{BÀI TẬP TỰ LUYỆN}
+%
+%
+%%%==========Bài 7
+%\begin{bt}\,
+%	\begin{enumerate}
+%		\item Vẽ hình tam giác đều có độ dài cạnh bằng $5$.
+%		\item Vẽ hình vuông có độ dài cạnh bằng $6$.
+%	\end{enumerate}
+%	\loigiai{
+%		\begin{enumerate}
+%			\item Vẽ hình tam giác đều có độ dài cạnh bằng $5$.
+%			\begin{center}
+%				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+%					cap=round, >=stealth]
+%					\def\a{5};
+%					\path 
+%					(0,0) coordinate (A)  (\a,0) coordinate (B) ($(A)+(60:\a)$) 
+%					coordinate (C)
+%					;
+%					\draw (A)--(B)--(C)--cycle;		
+%				\end{tikzpicture}
+%			\end{center}
+%			\item Vẽ hình vuông có độ dài cạnh bằng $6$.
+%			\begin{center}
+%				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+%					cap=round, >=stealth]
+%					\def\a{6};
+%					\path 
+%					(0,0) coordinate (A)  (\a,0) coordinate (B) ($(A)+(90:\a)$) coordinate (D)
+%					($(B)+(90:\a)$) coordinate (C)
+%					;
+%					\draw (A)--(B)--(C)--(D)--cycle;		
+%				\end{tikzpicture}
+%			\end{center}
+%		\end{enumerate}
+%		
+%	}
+%	
+%\end{bt}
+%%%==========Bài 8
+%\begin{bt} Đếm số tam giác đều trong hình vẽ sau
+%	\begin{center}
+%		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+%			cap=round, >=stealth]
+%			\def\a{4};
+%			\path 
+%			(0,0) coordinate (A) ($(A)+(0:\a)$) coordinate (B)
+%			($(A)+(60:\a)$) coordinate (C)
+%			($(A)!1/4!(C)$) coordinate (A1) ($(A)!2/4!(C)$) coordinate (A2)
+%			($(A)!3/4!(C)$) coordinate (A3) ($(B)!1/4!(C)$) coordinate (B1)
+%			($(B)!2/4!(C)$) coordinate (B2) ($(B)!3/4!(C)$) coordinate (B3)
+%			($(A)!1/2!(B)$) coordinate (tdAB)
+%			;
+%			\draw (A)--(B)--(C)--cycle (A1)--(B1)  (A2)--(B2)--(tdAB) (A3)--(B3)
+%			(\a/2,0) node[below] {Hình~$4.22$}
+%			;
+%		\end{tikzpicture}
+%	\end{center}
+%	\loigiai{
+%		Có $6$ hình tam giác đều}
+%\end{bt}
+%%%==========Bài 9
+%\begin{bt} Cho hình vẽ
+%	\begin{center}
+%		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+%			cap=round, >=stealth]
+%			\def\a{3};
+%			\path 
+%			(0,0) coordinate (E) ($(E)+(0:\a)$) coordinate (D) 
+%			($(E)+(90:\a)$) coordinate (B) ($(D)+(90:\a)$) coordinate (C)
+%			($(B)+(60:\a)$) coordinate (A)
+%			;
+%			\draw (A)--(B)--(E)--(D)--(C)--cycle (B)--(C)
+%			(\a/2,0)node[below]{Hình~$4.23$}
+%			;
+%			\foreach \d/\g in
+%			{E/-135,D/-45,B/180,C/0,A/90}
+%			\path[draw=black,fill=white] (\d) circle(1pt) + (\g:9pt) node {$\d$};		
+%		\end{tikzpicture}	
+%	\end{center}
+%	\begin{enumerate}
+%		\item So sánh độ dài của AB và CD.
+%		\item Tính số đo của góc ABE.
+%	\end{enumerate}
+%	\loigiai{
+%		\begin{enumerate}
+%			\item So sánh độ dài của AB và CD.\\
+%			AB = BC = CD
+%			\item Tính số đo của góc ABE
+%			$90^\circ + 60^\circ = 150^\circ$
+%		\end{enumerate}
+%	}
+%\end{bt}
+%
+%%%==========Bài 10
+%\begin{bt}
+%	Đếm số hình vuông trên bàn cờ vua
+%	\begin{center}
+%		\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line 
+%			cap=round, >=stealth]
+%			\draw[thick] (0,0) rectangle (8,8);
+%			\foreach \y in {0,2,4,6}{
+%				\foreach \x in {0,2,4,6}{
+%					\fill[black]  (\x,\y) rectangle (\x+1,\y+1);
+%					\fill[black] (\x+1,\y+1) rectangle (\x+2,\y+2);
+%			}}
+%			\path (4,0) node [below]{Hình~$4.24$};
+%		\end{tikzpicture}
+%	\end{center}
+%	\loigiai{
+%		Tổng số ở vuông trên bàn cờ vua:
+%		$$1 \times 1+2 \times 2+3 \times 3+4 \times 4+5 \times 5+6 \times 6+7 \times 7+8 \times 8=204~\text{ô vuông}$$
+%	}
+%\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}

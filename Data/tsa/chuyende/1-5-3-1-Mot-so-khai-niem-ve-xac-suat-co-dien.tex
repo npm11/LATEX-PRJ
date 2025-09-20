@@ -1,0 +1,101 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{MỘT SỐ KHÁI NIỆM VỀ XÁC SUẤT CỔ ĐIỂN}
+	{XÁC SUẤT VÀ THỐNG KÊ}
+	{1.5.3.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Phép thử, không gian mẫu}
+	\begin{itemize}
+		\item Một trong những khái niệm cơ bản của lí thuyết xác suất là \emph{phép thử}. Một thí nghiệm, một phép đo hay một sự quan sát hiện tượng nào đó, $\ldots$ được gọi là \emph{phép thử}.
+		\item \emph{Phép thử ngẫu nhiên} là phép thử mà ta không đoán trước được kết quả của nó, mặc dù đã biết tập hợp tất cả các kết quả có thể có của phép thử đó.
+		\item Để đơn giản ta gọi tắt phép thử ngẫu nhiên là phép thử và trong chương trình toán phổ thông ta chỉ xét phép thử có hữu hạn kết quả.
+		\item Tập hợp các kết quả có thể xảy ra của một phép thử được gọi là \emph{không gian mẫu} của phép thử và kí hiệu là $\Omega$ (đọc là ô-mê-ga).
+	\end{itemize}
+	\subsubsection{Biến cố}
+	\begin{itemize}
+		\item \emph{Biến cố} là một tập con của không gian mẫu.
+		\item Mỗi biến cố liên quan đến một phép thử được mô tả bởi một tập con của không gian mẫu, tức là một tập hợp bao gồm các kết quả nào đó của phép thử.
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Biến cố có thể được cho dưới dạng một mệnh đề xác định tập hợp. Kí hiệu các biến cố bằng các chữ in hoa $A$, $B$, $C$, $\ldots$
+			\item Khi nói \emph{cho các biến cố $A$, $B$, $\ldots$} mà không nói gì thêm thì ta hiểu chúng cùng liên quan đến một phép thử.
+		\end{itemize}
+	\end{note}
+	\begin{itemize}
+		\item Tập $\varnothing $ được gọi là \emph{biến cố không thể} (gọi tắt là \emph{biến cố không}).
+		\item Tập $\Omega$ được gọi là \emph{biến cố chắc chắn}.
+		\item \emph{Biến cố $A$ xảy ra} trong một phép thử nào đó khi và chỉ khi kết quả của phép thử đó là một phần tử của $A$ (hay \emph{kết quả thuận lợi} cho $A$).
+	\end{itemize}
+	\subsubsection{Biến cố đối}
+	\immini{
+		\begin{itemize}
+			\item Giả sử $A$ và $B$ là hai biến cố liên quan đến một phép thử. 
+			\item Tập $\Omega \setminus A$ được gọi là \emph{biến cố đối} của biến cố $A$, kí hiệu $\overline{A}$.
+			\item $\overline{A}$ xảy ra khi và chỉ khi $A$ không xảy ra.
+		\end{itemize}
+	}
+	{
+		\begin{tikzpicture}[scale=.7, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			% Vẽ hình chữ nhật biểu diễn không gian mẫu
+			\draw[thick] (0,0) rectangle (6,4) node[below left] {$\Omega$};
+			% Vẽ hình tròn biểu diễn biến cố A
+			\draw[thick, fill=mauchuong, opacity=0.1] (2.5,2) circle (1.5);
+			\draw[thick] (2.5,2) circle (1.5) node at (2.5, 2) {$A$};
+			% Ghi chú phần bù của A
+			\node at (5, 1) {$\overline{A}$};
+		\end{tikzpicture}
+	}
+	\subsubsection{Định nghĩa cổ điển của xác suất}
+	\begin{itemize}
+		\item 	Xác suất của biến cố $A$ được tính bởi công thức:
+		\begin{center}
+			$\mathrm{P}(A)=\dfrac{n(A)}{n(\Omega)}$.
+		\end{center}
+		Trong đó 
+		\begin{itemize}
+			\item $n(A)$ là số kết quả thuận lợi của biến cố $A$; \item $n(\Omega)$ là số kết quả có thể xảy ra của phép thử.
+		\end{itemize}
+	\end{itemize}
+	\begin{nx}
+		\begin{itemize}
+			\item Giả sử $A$ và $B$ là các biến cố liên quan đến một phép thử có một số hữu hạn kết quả đồng khả năng xuất hiện. Khi đó, ta có
+			\begin{listEX}[1]
+				\item $\mathrm{P}(\varnothing)=0$, $\mathrm{P}(\Omega)=1$.
+				\item $0\le \mathrm{P}(A)\le 1$, với mọi biến cố $A$. 
+			\end{listEX}
+			\item Trong những phép thử đơn giản, ta đếm số phần tử của tập $\Omega$ và số phần tử của biến cố $A$ bằng cách liệt kê ra tất cả các phần tử của $2$ biến cố này.
+		\end{itemize}
+	\end{nx}
+	\subsubsection{Nguyên lí xác suất bé}
+	\begin{itemize}
+		\item Nếu một biến cố có xác suất rất bé thì trong một phép thử biến cố đó sẽ không xảy ra.
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Trong thực tế, xác suất của một biến cố được coi là bé phụ thuộc vào từng trường hợp cụ thể. Chẳng hạn, xác suất một chiếc điện thoại bị lỗi kĩ thuật là $0{,}001$ được coi là rất bé, nhưng nếu xác suất cháy nổ động cơ của một máy bay là $0{,}001$ thì xác suất này không được coi là rất bé.
+		\end{itemize}
+	\end{note}
+	\subsubsection{Các phương pháp sử dụng để tính xác suất}
+	\begin{listEX}[1]
+		\item Sử dụng phương pháp tổ hợp
+		\begin{itemize}
+			\item Trong nhiều bài toán, để tính số phần tử của không gian mẫu, của các biến cố, ta thường sử dụng các quy tắc đếm, các công thức tính số hoán vị, chỉnh hợp và tổ hợp.
+		\end{itemize}
+		\item Sử dụng sơ đồ hình cây
+		\begin{itemize}
+			\item Trong một số bài toán, phép thử $T$ được hình thành từ một vài phép thử, chẳng hạn: gieo xúc xắc liên tiếp bốn lần; lấy ba viên bi, mỗi viên từ một hộp; $\ldots$ Khi đó ta sử dụng sơ đồ hình cây để có thể mô tả đầy đủ, trực quan không gian mẫu và biến cố cần tính xác suất.
+		\end{itemize}
+	\end{listEX}
+	\subsubsection{Xác suất của biến cố đối}
+	\begin{itemize}
+		\item Với mọi biến cố $A$, ta có 
+		\[\mathrm{P}\left(\overline{A}\right)=1-\mathrm{P}(A).\]
+	\end{itemize}
+\end{tomtat}

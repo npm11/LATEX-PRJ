@@ -1,0 +1,790 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{NĂNG LƯỢNG LIÊN KẾT}
+	{3.1.7.2}
+	{\namhoc}
+\end{name}
+
+\subsection{KIẾN THỨC CẦN NHỚ}
+\begin{tomtat}	
+	\subsubsection{Lực hạt nhân}
+	\immini{
+		\begin{itemize}
+			\item Lực tương tác giữa các nucleon trong hạt nhân là lực hút, gọi là lực hạt nhân.
+			\item \textbf{Đặc điểm}
+			\begin{itemize}
+				\item Lực hạt nhân không phải là lực tĩnh điện; không phụ thuộc vào điện tích của nucleon.
+				\item Lực hạt nhân có cường độ rất lớn; bán kính tác dụng của lực hạt nhân cỡ $10^{-15}$\,m.
+			\end{itemize}
+		\end{itemize}
+	}
+	{
+		\includegraphics[width=4cm]{image/tsa/3.1.7.2.01}
+	}
+
+	\subsubsection{Năng lượng liên kết}
+	\begin{center}
+		\begin{tikzpicture}[scale=.9, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			
+			%Hệ trục Oxy và hàm số cần vẽ
+			\def\xmin{0}     \def\xmax{13}
+			\def\ymin{0}       \def\ymax{11}
+			\def\teny{$E_\text{lkr}$ (MeV)}
+			\def\tenx{$A$}
+			\path
+			(.1,1.11) coordinate (H)
+			(.2,7.07) coordinate (He)
+			(.6,7.68) coordinate (C)
+			(.8,7.98) coordinate (O)
+			(2.8,8.79) coordinate (Fe)
+			(3.15,8.75) coordinate (Cu)
+			(5.35,8.55) coordinate (Ag)
+			(9.85,7.92) coordinate (Au)
+			(11.9,7.57) coordinate (U)
+			(0.35,5.61) coordinate (Li)
+			(.45,6.46) coordinate (Be)
+			(.55,6.93) coordinate (B)
+			(.7,7.48) coordinate (N)
+			(.95,7.78) coordinate (F)
+			(1,8.03) coordinate (Ne)
+			(1.75,8.52) coordinate (Cl)
+			(3.75,8.67) coordinate (As)
+			(4.45,8.65) coordinate (Y)
+			(4.8,8.65) coordinate (Mo)
+			(5.6,8.57) coordinate (Cd)
+			(6.5,8.46) coordinate (Te)
+			(7.05,8.35) coordinate (Pr)
+			(8.2,8.27) coordinate (Dy)
+			(8.9,8.16) coordinate (Hf)
+			(10.45,7.85) coordinate (Bi)
+			;
+			\draw (H)--++(30:1cm) node[above right] {$^2$H};
+			\draw (Li)--++(-10:1cm) ++(-10:5mm) node {$^7$Li};
+			\draw (Be)--++(-30:.5cm)++(-30:5mm) node {$^9$Be};
+			\draw (B)--++(-20:1cm)++(-20:5mm) node {$^{11}$B};
+			\draw (He)--++(5:1cm)++(5:5mm) node {$^{4}$He};
+			\draw (N)--++(5:1.5cm)++(5:3mm) node {$^{14}$N};
+			\draw (O)--++(90:.6cm)++(90:3mm) node {$^{16}$O};
+			\draw (C)--++(100:.5cm)++(100:3mm) node {$^{12}$C};
+			\draw (Ne)--++(80:1cm)++(80:3mm) node {$^{20}$Ne};
+			\draw (F)--++(10:.5cm)++(10:3mm) node {$^{19}$F};
+			\draw (Cl)--++(70:.5cm)++(70:3mm) node {$^{35}$Cl};
+			\draw (Fe)--++(70:.5cm)++(70:3mm) node {$^{56}$Fe};
+			\draw (Cu)--++(60:1cm)++(60:3mm) node {$^{63}$Cu};
+			\draw (As)--++(-80:1cm)++(-80:3mm) node {$^{75}$As};
+			\draw (Y)--++(80:1cm)++(80:3mm) node {$^{89}$Y};
+			\draw (Mo)--++(-80:1cm)++(-80:3mm) node {$^{96}$Mo};
+			\draw (Ag)--++(80:1cm)++(80:3mm) node {$^{107}$Ag};
+			\draw (Cd)--++(-60:1cm)++(-60:3mm) node {$^{112}$Cd};
+			\draw (Te)--++(80:1cm)++(80:3mm) node {$^{130}$Te};
+			\draw (Pr)--++(-80:1cm)++(-80:3mm) node {$^{141}$Pr};
+			\draw (Dy)--++(80:1cm)++(80:3mm) node {$^{164}$Dy};
+			\draw (Hf)--++(-80:1cm)++(-80:3mm) node {$^{178}$Hf};
+			\draw (Au)--++(80:1cm)++(80:3mm) node {$^{197}$Au};
+			\draw (Bi)--++(-80:1cm)++(-80:3mm) node {$^{209}$Bi};
+			\draw (U)--++(120:1cm)++(120:3mm) node {$^{238}$U};
+			
+			
+			\draw[gray!50,xstep = 1, ystep = 1] (\xmin,\ymin) grid (\xmax,\ymax);
+			
+			%Vẽ hệ trục
+			\draw[->] (\xmin,0)--(0,0) node[below left]{$O$}--(\xmax,0) node[below]{\tenx};
+			\draw[->] (0,\ymin)--(0,\ymax) node[left]{\teny};
+			%Vẽ các điểm trên trục Ox
+			\foreach \x/\l in {1/20,2/40,3/60,4/80,5/100,6/120,7/140,8/160,9/180,10/200,11/220,12/240}
+			\draw[thin] (\x,4pt)--(\x,0pt) + (-90:3mm) node {$\l$};
+			
+			%Vẽ các điểm trên trục Oy
+			\foreach \y/\l in {1/1,2/2,3/3,4/4,5/5,6/6,7/7,8/8,9/9,10/10}
+			\draw[thin] (4pt,\y)--(0pt,\y) + (180:5mm) node {$\l$};
+			\foreach \x/\g in {H/-90,He/180,C/90,O/0,Fe/-90,Cu/-90,Ag/-90,Au/90,U/90,Li/90,Be/90,B/90,N/90,F/0,Ne/0,Cl/0,As/0,Y/0,Mo/0,Cd/0,Te/0,Pr/0,Dy/0,Hf/0,Bi/0}\fill[red] (\x) circle (1.5pt)+(\g:3mm) node{};
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Năng lượng liên kết hạt nhân bằng năng lượng tối thiểu để tách toàn bộ số nucleon ra khỏi hạt nhân.
+		\item Năng lượng liên kết riêng hạt nhân là năng lượng liên kết tính cho một nucleon
+		\[
+		E_{\text{lkr}} = \dfrac{E_{\text{lk}}}{A}
+		\]
+		\item Năng lượng liên kết riêng càng lớn, hạt nhân càng bền vững.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Thực tế các hạt nhân có số khối $A$ trong khoảng $50$ u đến $90$ u có năng lượng liên kết riêng lớn nhất ($\Delta E_0\approx 8{,}8$ MeV/1 nucleon) nên bền hơn các hạt nhân có số khối ngoài khoảng.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Độ hụt khối}
+	\begin{itemize}
+		\item Độ chênh lệch giữa tổng khối lượng của các nucleon tạo thành hạt nhân và khối lượng $m_\text{X}$ của hạt nhân gọi là độ hụt khối của hạt nhân, kí hiệu $\Delta m$
+		\[
+		\Delta m = [Zm_p + (A - Z)m_n] - m_\text{X}
+		\]
+	\end{itemize}
+	\subsubsection{Mối liên hệ giữa năng lượng và khối lượng}
+	\begin{itemize}
+		\item Theo thuyết tương đối của Einstein, một vật khối lượng $m$ thì cũng có năng lượng tương ứng là $E$ và ngược lại
+		\[
+		E = m c^2
+		\]
+		Trong đó
+		\begin{itemize}
+			\item $E$: năng lượng (J)
+			\item $m$: khối lượng (kg)
+			\item $c$: tốc độ ánh sáng trong chân không ($c \approx 3\times 10^8$\,m/s)
+		\end{itemize}
+		\item Một vật có khối lượng $m_0$ ở trạng thái nghỉ sẽ có năng lượng nghỉ:
+		\[
+		E_0 = m_0 c^2
+		\]\vspace*{-18pt}
+		\item Khối lượng tương đối tính của vật có khối lượng $m$
+		\[
+		m = \dfrac{m_0}{\sqrt{1 - \dfrac{v^2}{c^2}}}
+		\]
+		\item Năng lượng toàn phần của hạt khi chuyển động bằng năng lượng nghỉ của hạt cộng với động năng của hạt
+		\[
+		E=E_0+K = m_0c^2+K
+		\]
+		\item Động năng của vật
+		\[
+		K = E - E_0 = (m - m_0)c^2
+		\]
+		\item Năng lượng liên kết của hạt nhân được xác định bởi công thức
+		\[
+		E_{\text{lk}} = E_2 - E_1 = [Zm_p + (A - Z)m_n - m_\text{X}]c^2 = \Delta m c^2
+		\]
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi tính năng lượng liên kết nếu đơn vị của độ hụt khối là (kg) thì ta sẽ tính như sau:
+			\[
+			\Delta E \, (\text{J}) = \Delta m c^2 = \Delta m\, (\text{kg}) \cdot (3 \times 10^8)^2
+			\]
+			\item Khi tính năng lượng liên kết nếu đơn vị của độ hụt khối là (u) thì ta sẽ tính như sau:
+			\[
+			\Delta E \, (\text{MeV}) = \Delta m c^2 = \Delta m \cdot 931{,}5
+			\]
+			\item Khi tính năng lượng liên kết nếu đơn vị của độ hụt khối là $\dfrac{\text{MeV}}{c^2}$ thì ta sẽ tính như sau:
+			\[
+			\Delta E \, (\text{MeV}) = \Delta m c^2 = \Delta m \left( \dfrac{\text{MeV}}{c^2} \right) \cdot c^2
+			\]
+		\end{itemize}
+	\end{luuy}
+\end{tomtat}
+\newpage
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Câu hỏi lý thuyết}
+	\begin{pp}
+		\begin{itemize}
+			\item Sử dụng phần tóm tắt kiến thức để trả lời các câu hỏi.
+		\end{itemize}
+	\end{pp}
+\end{dang}
+\begin{vd}\textbf{[3.1.7.2.1.1]}
+	Các phát biểu sau đúng hay sai?
+	\begin{listEX}[1]
+		\item Năng lượng liên kết riêng là năng lượng liên kết tính trung bình cho một nucleon trong hạt nhân.
+		\item Năng lượng liên kết riêng là tỉ số giữa năng lượng liên kết và số hạt có trong nguyên tử.
+		\item Năng lượng liên kết của một hạt nhân càng lớn thì hạt nhân càng bền vững.
+		\item Năng lượng liên kết của một hạt nhân có thể bằng $0$.
+		\item Hạt nhân bền vững hơn nếu có độ hụt khối nhỏ hơn.
+		\item Hạt nhân bền vững hơn nếu có năng luợng liên kết riêng nhỏ hơn.
+		\item Lực hạt nhân là lực từ.
+		\item Lực hạt nhân là lực tương tác giữa các nucleon.
+	\end{listEX}
+	\loigiai{
+	\begin{listEX}[4]
+		\item Đúng.
+		\item Sai.
+		\item Sai.
+		\item Đúng.
+		\item Sai.
+		\item Sai.
+		\item Sai.
+		\item Đúng.
+	\end{listEX}
+	}
+\end{vd}
+
+\begin{dang}
+	{Tính độ hụt khối}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định khối lượng của các hạt nucleon 
+			\[m_0=Zm_p+Nm_n=Zm_p+(A-Z)m_n\]
+			\item Xác định khối lượng hạt nhân $m_\text{X}$
+			\item Xác định độ hụt khối
+			\[
+			\Delta = \left(Zm_p+Nm_n\right)-m_\text{X}= \left[Zm_p+(A-Z)m_n\right]-m_\text{X}
+			\]
+		\end{listEX}
+	\end{pp}
+\end{dang}
+
+\begin{vd}\textbf{[3.1.7.2.2.2]}
+	Xác định độ hụt khối của hạt nhân \(^{4}_{2}\text{He}\). Biết khối lượng proton \(m_p = 1{,}007276\)\,u, khối lượng neutron \(m_n = 1{,}008665\)\,u, và khối lượng hạt nhân helium \(^{4}_{2}\text{He}\) là \(m_\text{He} = 4{,}001506\)\,u.
+	\loigiai{
+		Ta có độ hụt khối của hạt nhân \(^4_2\text{ He }\) là
+		\[
+		\Delta m=[Zm_p+(A-Z)m_n]-m_\text{He}
+		\]
+		Thay số
+		\[
+		\Delta m=[2\times 1{,}007276+(4-2)\times 1{,}008665]-4{,} 001506\,\text{u}
+		\]
+		Tính toán
+		\[
+		\Delta m=(2{,}014552+2{,}017330)-4{,}001506=0{,}030376\,\text{u}
+		\]
+		Vậy độ hụt khối của hạt nhân helium \(^4_2\text{He}\) là \(0{,}030376\)\,u.
+	}
+\end{vd}
+
+\begin{dang}
+	{Năng lượng liên kết, năng lượng liên kết riêng}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định độ hụt khối
+			\[
+			\Delta m= \left(Zm_p+Nm_n\right)-m_\text{X}= \left[Zm_p+(A-Z)m_n\right]-m_\text{X}
+			\]
+			\item Xác định năng lượng liên kết
+			\[
+			E_\text{lk} =\Delta mc^2
+			\]
+			\item Xác định năng lượng liên kết riêng
+			\[
+			E_\text{lkr}=\dfrac{E_\text{lk}}{A}
+			\]
+		\end{listEX}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Đơn vị độ hụt khối nên để là u.
+			\item Đơn vị năng lượng liên kết thường sử dụng là MeV.
+			\item $1$ uc$^2$ $=$ $931{,}5$ MeV.
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+
+\begin{vd}\textbf{[3.1.7.2.2.3]}
+	Hạt nhân $^{12}_{6}\text{C}$ có độ hụt khối $\Delta m = 0{,}09894$\,u. Xác định năng lượng liên kết và năng lượng liên kết riêng của hạt nhân này. Cho biết $1$\,u $=$ $931{,}5$\,MeV/c$^2$.
+	\loigiai{
+		Năng lượng liên kết của hạt nhân được tính bằng công thức
+		\[
+		E_{\text{lk}} = \Delta m \times 931{,}5\,\text{MeV}
+		\]
+		Thay số vào ta được
+		\[
+		E_{\text{lk}} = 0{,}09894 \times 931{,}5 = 92{,}16\,\text{MeV}
+		\]
+		Năng lượng liên kết riêng của hạt nhân $^{12}_{6}\text{C}$ là
+		\[
+		E_{\text{lkr}} = \dfrac{E_{\text{lk}}}{A} = \dfrac{92{,}16}{12} = 7{,}68\,\text{MeV/nucleon}
+		\]
+		Vậy năng lượng liên kết của hạt nhân $^{12}_{6}\text{C}$ là $92{,}16\,\text{MeV}$ và năng lượng liên kết riêng là $7{,}68\,\text{MeV/nucleon}$.
+	}
+\end{vd}
+
+\begin{vd}\textbf{[3.1.7.2.2.3]}
+	Xác định năng lượng liên kết và năng lượng liên kết riêng của hạt nhân $^{16}_{8}\text{O}$. Biết khối lượng proton $m_p = 1{,}007276$\,u, khối lượng neutron $m_n = 1{,}008665$\,u, khối lượng hạt nhân oxy $^{16}_{8}\text{O}$ là $m_\text{O} = 15{,}994915$\,u, và $1\,\mathrm{u} = 931{,}5$\,MeV/c$^2$.
+	\loigiai{
+		Trước tiên ta tìm độ hụt khối của hạt nhân oxy $^{16}_{8}\text{O}$
+		\[
+		\Delta m = [Zm_p + (A-Z)m_n] - m_O
+		\]
+		Thay số:
+		\[
+		\Delta m = [8 \times 1{,}007276 + (16 - 8) \times 1{,}008665] - 15{,}994915\,\mathrm{u}
+		\]
+		Tính toán:
+		\[
+		\Delta m = (8{,}058208 + 8{,}069320) - 15{,}994915 = 0{,}132613\,\mathrm{u}
+		\]
+		Năng lượng liên kết của hạt nhân oxy là
+		\[
+		E_{\text{lk}} = \Delta m \times 931{,}5 = 0{,}132613 \times 931{,}5 = 123{,}54\,\text{MeV}
+		\]
+		Năng lượng liên kết riêng là
+		\[
+		E_{\text{lkr}} = \dfrac{E_{\text{lk}}}{A} = \dfrac{123{,}54}{16} = 7{,}72\,\text{MeV/nucleon}
+		\]
+		Vậy năng lượng liên kết của hạt nhân $^{16}_{8}\text{O}$ là $123{,}54\,\text{MeV}$ và năng lượng liên kết riêng là $7{,}72\,\text{MeV/nucleon}$.
+	}
+\end{vd}
+
+\begin{dang}
+	{Công thức Einstein}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Khối lượng tương đối tính $m$ của hạt là
+			\[
+			m = \dfrac{m_0}{\sqrt{1 - \dfrac{v^2}{c^2}}}
+			\]
+			\item Động năng của hạt bằng năng lượng toàn phần trừ đi năng lượng nghỉ
+			\[
+			K = (m - m_0)c^2
+			\]
+		\end{listEX}
+	\end{pp}
+\end{dang}
+
+\begin{vd}\textbf{[3.1.7.2.2.4]}
+	Một hạt có khối lượng nghỉ $m_0 = 2{,}0\,\text{u}$ chuyển động với vận tốc $v = 0{,}8$c. Xác định khối lượng tương đối tính và động năng của hạt. Cho biết $1$\,u $=$ $931{,}5$\,MeV/c$^2$.
+	\loigiai{
+		Khối lượng tương đối tính của hạt khi chuyển động được xác định bởi công thức
+		\[
+		m = \dfrac{m_0}{\sqrt{1 - \dfrac{v^2}{c^2}}}
+		\]
+		Thay số ta có
+		\[
+		m = \dfrac{2{,}0}{\sqrt{1 - 0{,}8^2}} = \dfrac{2{,}0}{\sqrt{1 - 0{,}64}} = \dfrac{2{,}0}{\sqrt{0{,}36}} = \dfrac{2{,}0}{0{,}6} = 2{,}5\,\text{u}
+		\]
+		
+		Động năng của hạt là
+		\[
+		K = (m - m_0)c^2
+		\]
+		Thay số ta được
+		\[
+		K = (2{,}5 - 2{,}0) \times 931{,}5 = 0{,}5 \times 931{,}5 = 465{,}75\,\text{MeV}
+		\]
+		
+		Vậy khối lượng tương đối tính của hạt là $2{,}5\,\text{u}$ và động năng của hạt là $465{,}75\,\text{MeV}$.
+	}
+\end{vd}
+
+
+
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\Opensolutionfile{ans}[Ans/3172-TN]
+
+\begin{ex}\textbf{[3.1.7.2.1.1]}
+	Lực hạt nhân là lực
+	\choice
+	{\True hút rất mạnh giữ các nucleon trong hạt nhân}
+	{đẩy rất mạnh giữa các electron trong nguyên tử}
+	{hút rất yếu giữa các nguyên tử}
+	{đẩy rất yếu giữa các proton trong hạt nhân}
+	\loigiai{
+		Lực hạt nhân là lực hút rất mạnh giữ các nucleon (proton và neutron) trong hạt nhân nguyên tử.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.1.1]}
+	Đặc điểm nào sau đây là đúng về lực hạt nhân?
+	\choice
+	{Chỉ xuất hiện giữa các electron}
+	{\True Chỉ tác dụng khi các nucleon ở rất gần nhau}
+	{Có bán kính tác dụng lớn hơn bán kính nguyên tử}
+	{Không ảnh hưởng đến độ bền của hạt nhân}
+	\loigiai{
+		Lực hạt nhân là lực tương tác mạnh, chỉ tác dụng khi các nucleon ở rất gần nhau, trong phạm vi kích thước hạt nhân.
+	}
+\end{ex}
+
+
+
+\begin{ex}\textbf{[3.1.7.2.1.2]}
+	Độ hụt khối của một hạt nhân là
+	\choice
+	{khối lượng của toàn bộ electron trong nguyên tử}
+	{\True hiệu giữa tổng khối lượng các nucleon và khối lượng của hạt nhân đó}
+	{tổng khối lượng proton trong hạt nhân}
+	{tổng khối lượng neutron trong hạt nhân}
+	\loigiai{
+		Độ hụt khối là hiệu giữa tổng khối lượng các nucleon (proton và neutron) và khối lượng thực tế của hạt nhân đó.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.1.2]}
+	Nguyên nhân gây ra độ hụt khối trong hạt nhân là
+	\choice
+	{do số proton nhiều hơn số neutron}
+	{do số neutron nhiều hơn số proton}
+	{\True do một phần khối lượng chuyển thành năng lượng liên kết hạt nhân}
+	{do sự chuyển đổi neutron thành proton trong hạt nhân}
+	\loigiai{
+		Độ hụt khối xuất hiện do một phần khối lượng các nucleon đã chuyển hóa thành năng lượng liên kết hạt nhân, giữ cho hạt nhân bền vững.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.1.3]}
+	Công thức nào dưới đây thể hiện mối liên hệ giữa độ hụt khối $\Delta m$ và năng lượng liên kết $E$ của hạt nhân?
+	\choice
+	{\True $E=\Delta m c^2$}
+	{$E=\Delta m + c^2$}
+	{$E=\dfrac{\Delta m}{c^2}$}
+	{$E=\dfrac{c^2}{\Delta m}$}
+	\loigiai{
+		Năng lượng liên kết được xác định bởi độ hụt khối theo công thức Einstein $E=\Delta m c^2$, trong đó $c$ là vận tốc ánh sáng trong chân không.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[3.1.7.2.2.2]}
+	Hạt nhân $_{8}^{16}\text{O}$ có khối lượng là $15{,}9949$\,u; proton có khối lượng $1{,}0073$\,u, neutron có khối lượng $1{,}0087$\,u. Độ hụt khối của hạt nhân $_{8}^{16}\text{O}$ là
+	\choice
+	{$0{,}1380$\,u}
+	{\True $0{,}1331$\,u}
+	{$0{,}1471$\,u}
+	{$0{,}1571$\,u}
+	\loigiai{
+		Độ hụt khối là
+		\[
+		(8\times 1{,}0073 + 8\times 1{,}0087) - 15{,}9949 = 0{,}1331\,\text{u}
+		\]
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.2.3]}
+	Năng lượng liên kết riêng của một nucleon trong đồng vị Americi $_{95}^{244}\text{Am}$ là bao nhiêu? Biết khối lượng nguyên tử và khối lượng neutron như sau:
+	\[
+	\begin{aligned}
+		&^{244}_{95}\text{Am}: 244{,}064\,279\,u;\quad ^{1}\text{H}: 1{,}007\,825\,u;\\
+		&\text{n}: 1{,}008\,665\,u
+	\end{aligned}
+	\]
+	
+	\choice
+	{$7{,}87$\,MeV}
+	{$8{,}31$\,MeV}
+	{\True $7{,}52$\,MeV}
+	{$8{,}73$\,MeV}
+	
+	\loigiai{
+		Năng lượng liên kết riêng được tính bằng công thức
+		\[
+		E=\left[Z m_{^1\text{H}}+(A-Z)m_n-m_\text{X}\right]\times 931{,}5\,\text{MeV}
+		\]
+		Ở đây
+		\[
+		\begin{aligned}
+			&Z=95;\quad A=244;\\
+			&m_{X}=244{,}064\,279\,u;\quad m_{^1\text{H}}=1{,}007\,825\,u;\quad m_n=1{,}008\,665\,u
+		\end{aligned}
+		\]
+		Thay số và tính toán
+		\[
+		E=\left[95\times 1{,}007\,825+149\times 1{,}008\,665 - 244{,}064\,279\right]\times 931{,}5\approx 1835{,}22\,\text{MeV}
+		\]
+		Năng lượng liên kết riêng bằng
+		\[
+		\dfrac{1835{,}22}{244}\approx 7{,}52\,\text{MeV}
+		\]
+		Vậy, đáp án đúng là $7{,}52\,\text{MeV}$.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.2.3]}
+	Cần năng lượng bao nhiêu để tách các hạt nhân trong $1$\,g $^{4}_{2}\text{He}$ thành các proton và neutron riêng biệt? Biết khối lượng các hạt như sau: 
+	$m_{_{\text{He}}}=4{,}0015$\,u; $m_n=1{,}0087$\,u; $m_p=1{,}0073$\,u; $1\,\text{u}=931{,}5\,\dfrac{\text{MeV}}{c^2}$. 
+	Năng lượng tối thiểu cần cung cấp là
+	\choice
+	{$5{,}36\times10^{11}$\,J}
+	{$4{,}54\times10^{11}$\,J}
+	{\True $6{,}84\times10^{11}$\,J}
+	{$8{,}27\times10^{11}$\,J}
+	\loigiai{
+		Số hạt trong $1$\,g heli là:
+		\[
+		N=\dfrac{0{,}001}{4{,}0015\times1{,}66055\times10^{-27}}\approx 1{,}504\times10^{23}\,\text{hạt}.
+		\]
+		Độ hụt khối của mỗi hạt nhân heli
+		\[
+		\Delta m=(2m_p+2m_n)-m_{He}=(2\times1{,}0073+2\times1{,}0087-4{,}0015)=0{,}03096\,\text{u}.
+		\]
+		Năng lượng liên kết của một hạt nhân heli là
+		\[
+		E=\Delta m\times931{,}5=0{,}03096\times931{,}5=28{,}84\,\text{MeV}.
+		\]
+		Năng lượng cần cung cấp để tách các hạt nhân trong $1$\,g heli là
+		\[
+		W=N\times E=1{,}504\times10^{23}\times28{,}84\,\text{MeV}=4{,}337\times10^{24}\,\text{MeV}.
+		\]
+		Đổi sang jun (J)
+		\[
+		W=4{,}54\times10^{24}\,\text{MeV}\times1{,}6\times10^{-13}=6{,}84\times10^{11}\,\text{J}.
+		\]
+		Vậy đáp án đúng là $W=6{,}84\times10^{11}$\,J.
+	}
+\end{ex}
+
+
+	
+\begin{ex}\textbf{[3.1.7.2.1.3]}
+	Hạt nhân nào sau đây có năng lượng liên kết riêng lớn nhất và bền vững nhất trong thực tế?
+	\choice
+	{$^{238}_{92}\text{U}$ (uranium)}
+	{\True $^{56}_{26}\text{Fe}$ (sắt)}
+	{$^{235}_{92}\text{U}$ (uranium)}
+	{$^{4}_{2}\text{He}$ (helium)}
+	\loigiai{
+		Hạt nhân sắt $^{56}_{26}\text{Fe}$ có năng lượng liên kết riêng lớn nhất (khoảng $8{,}8$\,MeV), nên đây là hạt nhân bền vững nhất trong tự nhiên.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.1.3]}
+	Nguyên nhân chủ yếu khiến năng lượng liên kết riêng của các nguyên tố nhẹ nhỏ hơn so với các nguyên tố trung bình (như sắt, niken, $\ldots$) là do
+	\choice
+	{\True số nucleon ít, lực hạt nhân không đủ mạnh}
+	{số electron lớn gây lực đẩy mạnh trong nguyên tử}
+	{hạt nhân không ổn định nên dễ bị phân rã}
+	{số neutron lớn hơn nhiều so với proton}
+	\loigiai{
+		Các nguyên tố nhẹ (như hydrogen, helium, $\ldots$) có ít nucleon nên số nucleon ở bề mặt hạt nhân lớn hơn so với số nucleon bên trong, dẫn đến năng lượng liên kết riêng thấp hơn so với các hạt nhân trung bình như sắt và niken.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.2.3]}
+	Một hạt nhân có số khối $A$, số proton $Z$, năng lượng liên kết $E_\text{lk}$, khối lượng proton và neutron tương ứng là $m_p$ và $m_n$, vận tốc ánh sáng là $c$. Khối lượng của hạt nhân đó là
+	\choice
+	{$A \cdot m_n + Z \cdot m_p - \dfrac{E_\text{lk}}{c^2}$}
+	{\True$(A - Z) \cdot m_n + Z \cdot m_p - \dfrac{E_\text{lk}}{c^2}$}
+	{$(A - Z) \cdot m_n + Z \cdot m_p + \dfrac{E_\text{lk}}{c^2}$}
+	{$A \cdot m_n + Z \cdot m_p + \dfrac{E_\text{lk}}{c^2}$}
+	\loigiai{
+		Ta có $E_\text{lk}=\left[(A-Z) \cdot m_n + Z \cdot m_p-m\right]c^2$
+		Suy ra
+		\[
+		m = A \cdot m_n + Z \cdot m_p - \dfrac{E_\text{lk}}{c^2}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.1.3]}
+	Trong một phản ứng phân hạch, hạt nhân uranium $_{92}^{235}\text{U}$ bị vỡ thành các hạt nhân nhẹ hơn kèm giải phóng năng lượng. Điều này xảy ra do
+	\choice
+	{\True năng lượng liên kết riêng của sản phẩm lớn hơn năng lượng liên kết riêng ban đầu}
+	{năng lượng liên kết riêng ban đầu lớn hơn sản phẩm}
+	{khối lượng sản phẩm lớn hơn khối lượng ban đầu}
+	{phản ứng làm giảm độ bền của hạt nhân}
+	\loigiai{
+		Phản ứng phân hạch xảy ra vì sản phẩm sinh ra có năng lượng liên kết riêng lớn hơn chất ban đầu, giải phóng năng lượng ra ngoài.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.1.3]}
+	Hạt nhân có năng lượng liên kết riêng cao nhất ($^{56}_{26}\text{Fe}$) có năng lượng liên kết riêng vào khoảng
+	\choice
+	{$2{,}2$\,MeV/nucleon}
+	{$5{,}5$\,MeV/nucleon}
+	{\True $8{,}8$\,MeV/nucleon}
+	{$10{,}2$ MeV/nucleon}
+	\loigiai{
+		Trên thực tế, hạt nhân có năng lượng liên kết riêng lớn nhất là sắt ($^{56}_{26}\text{Fe}$), có giá trị khoảng $8{,}8$ MeV/nucleon. Các giá trị khác đều quá nhỏ hoặc quá lớn so với thực tế.
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[3.1.7.2.1.3]}
+	Một hạt nhân có năng lượng liên kết riêng càng lớn thì
+	\choice
+	{càng dễ bị phân rã phóng xạ}
+	{\True càng bền vững hơn trong thực tế}
+	{càng dễ xảy ra phản ứng nhiệt hạch}
+	{càng dễ biến đổi thành nguyên tố khác}
+	\loigiai{
+		Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền, ít có khả năng phân rã. Các hạt nhân có năng lượng liên kết riêng cao nhất (như sắt) thường rất bền vững và khó bị phá vỡ trong tự nhiên.
+	}
+\end{ex}
+
+
+
+\begin{ex}\textbf{[3.1.7.2.2.1]}
+	Giả sử ban đầu có $Z$ proton và $N$ neutron đứng yên, chưa liên kết với nhau, tổng khối lượng của chúng là $m_0$. Khi các hạt này liên kết với nhau để tạo thành một hạt nhân thì hạt nhân có khối lượng $m$. Gọi $E$ là năng lượng liên kết và $c$ là vận tốc ánh sáng trong chân không. Biểu thức nào sau đây luôn đúng?
+	\choice
+	{$m = m_0$}
+	{$m > m_0$}
+	{\True $m < m_0$}
+	{$m = m_0 + \dfrac{E}{c^2}$}
+	\loigiai{
+		Khi các nucleon chưa liên kết với nhau, khối lượng ban đầu $m_0$ là tổng khối lượng của các nucleon riêng lẻ. Khi các nucleon liên kết với nhau để tạo thành hạt nhân, một phần khối lượng chuyển thành năng lượng liên kết, nên khối lượng sau liên kết sẽ nhỏ hơn so với khối lượng ban đầu, do đó luôn có $m < m_0$.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.2.3]}
+	(TSĐH–2007) Cho $m_c = 12{,}0000$\,u; $m_p = 1{,}00728$\,u; $m_n = 1{,}00867$\,u; $1\,\text{u} = 1{,}66058 \times 10^{-27}$\,kg; $1\,\text{eV} = 1{,}6 \times 10^{-19}$\,J; $c = 3 \times 10^8$\,m/s. Năng lượng tối thiểu để tách hạt nhân $^{12}_6$C thành các nucleon riêng biệt bằng
+	\choice
+	{$72{,}7$\,MeV}
+	{\True $89{,}4$\,MeV}
+	{$44{,}7$\,MeV}
+	{$8{,}94$\,MeV}
+	\loigiai{
+		Tính năng lượng tối thiểu để tách hạt nhân:
+		\[
+		E = \left[ Z m_p + (A - Z) m_n - m_c \right] c^2
+		\]
+		Thay số vào công thức:
+		\[
+		E = \left[ 6 \times 1{,}00728 + 6 \times 1{,}00867 - 12{,}0000 \right] \times 931{,}5\,\text{MeV} = 89{,}4\,\text{MeV}
+		\]
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[3.1.7.2.1.3]}
+	Hạt nhân helium ($^{4}_2\text{He}$) có năng lượng liên kết là $28{,}4$\,MeV; hạt nhân lithium ($^{7}_3\text{Li}$) có năng lượng liên kết là $39{,}2$\,MeV; hạt nhân deuterium ($^{2}_1\text{D}$) có năng lượng liên kết là $2{,}24$\,MeV. Hãy sắp theo thứ tự tăng dần về tính bền vững của chúng:
+	\choice
+	{lithium, helium, deuterium}
+	{\True deuterium, lithium, helium}
+	{helium, lithium, deuterium}
+	{deuterium, lithium, helium}
+	\loigiai{
+		Hạt nhân deuterium có năng lượng liên kết riêng thấp nhất, tiếp theo là lithium, và helium có năng lượng liên kết riêng lớn nhất, chứng tỏ hạt nhân helium bền vững nhất.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.2.3]}
+	Câu 14 (ĐH-2010): Cho khối lượng của proton, neutron, $^{40}_18\text{Ar}$; $^{6}_3\text{Li}$ lần lượt là: $1{,}0073\,\text{u}$, $1{,}0087\,\text{u}$, $39{,}9525\,\text{u}$, $6{,}0145\,\text{u}$ và $1\,\text{u} = 931{,}5\,\text{MeV}/c^2$. So với năng lượng liên kết riêng của hạt nhân $^{6}_3\text{Li}$ thì năng lượng liên kết riêng của hạt nhân $^{40}_18\text{Ar}$:
+	\choice
+	{lớn hơn một lượng là $5{,}20$\,MeV}
+	{\True lớn hơn một lượng là $3{,}42$\,MeV}
+	{nhỏ hơn một lượng là $5{,}20$\,MeV}
+	{nhỏ hơn một lượng là $3{,}42$\,MeV}
+	\loigiai{
+		Áp dụng công thức tính năng lượng liên kết:
+		\[
+		E = \left[ Z m_{p} + (A-Z) m_{n} - m_X \right] c^2
+		\]
+		Thay các giá trị vào để tính năng lượng liên kết của hai hạt nhân
+		\begin{itemize}
+			\item Năng lượng liên kết của $^{6}_3\text{Li} = 3{,}42\,\text{MeV}$.
+			\item Năng lượng liên kết của $^{40}_18\text{Ar} = 5{,}20\,\text{MeV}$
+		\end{itemize}
+	}
+\end{ex}
+
+
+
+
+
+\begin{ex}\textbf{[3.1.7.2.2.4]}
+	Cho $1\,\mathrm{u} = 1{,}66055\times 10^{-27}$\,kg; $c = 3\times 10^{8}$\,m/s; $1\,\text{eV} = 1{,}6\times 10^{-19}$\,J. Hạt proton có khối lượng $m_p = 1{,}007276$\,u, năng lượng nghỉ của proton là
+	\choice
+	{\True $940{,}86$\,MeV}
+	{$980{,}48$\,MeV}
+	{$9{,}804$\,MeV}
+	{$94{,}08$\,MeV}
+	\loigiai{
+		Năng lượng nghỉ của proton:
+		\[
+		E_0 = m_p c^2 = 1{,}007276\times 1{,}66055\times10^{-27}\times (3\times10^8)^2 
+		= 1{,}5035\times10^{-10}\,\text{J}
+		\]
+		
+		Đổi ra MeV:
+		\[
+		E_0=\dfrac{1{,}5035\times10^{-10}}{1{,}6\times10^{-13}}=940{,}86\,\text{MeV}
+		\]
+	}
+\end{ex}
+
+\begin{ex} \textbf{[3.1.7.2.2.3]}
+	Cho ba hạt nhân X, Y và Z có số nucleon tương ứng là $A_\text{X}$, $A_\text{Y}$, $A_\text{Z}$ với $A_\text{X} = 2A_\text{Y} = 0{,}5A_\text{Z}$. Biết năng lượng liên kết của từng hạt nhân tương ứng là $\Delta E_\text{X}$, $\Delta E_\text{Y}$, $\Delta E_\text{Z}$ với $\Delta E_\text{Z} < \Delta E_\text{X} < \Delta E_\text{Y}$. Sắp xếp các hạt nhân này theo thứ tự tính bền vững giảm dần là
+	\choice
+	{\True Y, X, Z}
+	{Y, Z, X}
+	{X, Y, Z}
+	{Z, X, Y}
+	\loigiai{
+		Ta có $A_\text{X} = 2A_\text{Y} = 0{,}5A_\text{Z}$ suy ra $A_\text{Z} = 4A_\text{Y}$ và $A_\text{X} = 2A_\text{Y}$ hay $A_\text{Z} > A_\text{X} > A_\text{Y}$.\\
+		Mặt khác $\Delta E_\text{Z} < \Delta E_\text{X} < \Delta E_\text{Y}$ suy ra $\dfrac{\Delta E_\text{Z}}{A_\text{Z}} < \dfrac{\Delta E_\text{X}}{A_\text{X}} < \dfrac{\Delta E_\text{Y}}{A_\text{Y}}$.\\
+		Vậy Y bền vững hơn X và Z, X bền vững hơn Z.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.2.4]}
+	Một electron được gia tốc đến vận tốc $v=0{,}5c$, năng lượng của electron khi đó tăng bao nhiêu phần trăm so với năng lượng nghỉ?
+	\choice
+	{$50\%$}
+	{$20\%$}
+	{\True $15{,}5\%$}
+	{$10\%$}
+	\loigiai{
+		Năng lượng của electron chuyển động được tính theo công thức:
+		\[
+		E=\dfrac{m_0c^2}{\sqrt{1-\dfrac{v^2}{c^2}}}=\frac{m_0c^2}{\sqrt{1-(0{,}5)^2}}=1{,}1547\,m_0c^2
+		\]
+		
+		Do đó năng lượng tăng thêm so với năng lượng nghỉ là
+		\[
+		(1{,}1547-1)m_0c^2=0{,}1547m_0c^2=15{,}47\%\approx15{,}5\%
+		\]
+	}
+\end{ex}
+
+
+\begin{ex}\textbf{[3.1.7.2.1.4]}
+	Theo công thức Einstein, năng lượng và khối lượng liên hệ với nhau bởi công thức nào sau đây?
+	\choice
+	{$E=mc$}
+	{\True $E=mc^2$}
+	{$E=mc^3$}
+	{$E=m/c^2$}
+	\loigiai{
+		Công thức nổi tiếng của Einstein biểu diễn mối liên hệ giữa khối lượng và năng lượng là $E = m c^2$.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.1.4]}
+	Trong công thức Einstein $E=m c^2$, ký hiệu $c$ là đại lượng nào sau đây?
+	\choice
+	{Tốc độ âm thanh trong không khí}
+	{\True Tốc độ ánh sáng trong chân không}
+	{Tốc độ electron trong nguyên tử}
+	{Tốc độ lan truyền sóng vô tuyến}
+	\loigiai{
+		Trong công thức Einstein $E=m c^2$, $c$ là tốc độ ánh sáng trong chân không, với giá trị khoảng $3\times10^8$\,m/s.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.2.4]}
+	Nếu $1$\,kg vật chất hoàn toàn chuyển thành năng lượng, năng lượng sinh ra xấp xỉ là bao nhiêu?
+	\choice
+	{$3\times10^8$\,J}
+	{$9\times10^{10}$\,J}
+	{\True $9\times10^{16}$\,J}
+	{$3\times10^{16}$\,J}
+	\loigiai{
+		Sử dụng công thức Einstein $E=m c^2$, ta có
+		\[
+		E=1\times(3\times10^8)^2=9\times10^{16}\,\text{J}
+		\]
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.1.4]}
+	Công thức Einstein giải thích hiện tượng nào dưới đây?
+	\choice
+	{Hiện tượng phản xạ ánh sáng}
+	{Hiện tượng tán sắc ánh sáng}
+	{\True Hiện tượng giải phóng năng lượng trong phản ứng hạt nhân}
+	{Hiện tượng khúc xạ ánh sáng}
+	\loigiai{
+		Công thức Einstein $E=m c^2$ giải thích được việc giải phóng năng lượng trong các phản ứng hạt nhân, như phân hạch và nhiệt hạch, khi có sự chuyển đổi giữa khối lượng và năng lượng.
+	}
+\end{ex}
+
+\begin{ex}\textbf{[3.1.7.2.2.4]}
+	Một hạt sơ cấp có động năng lớn gấp $3$ lần năng lượng nghỉ của nó. Tốc độ của hạt đó là
+	\choice
+	{\True $\dfrac{\sqrt{15}}{4}\,c$}
+	{$\dfrac{1}{3}\,c$}
+	{$\dfrac{\sqrt{13}}{4}\,c$}
+	{$\dfrac{\sqrt{5}}{3}\,c$}
+	\loigiai{
+		Ta có động năng của hạt
+		\[
+		K=\dfrac{m_0c^2}{\sqrt{1-\dfrac{v^2}{c^2}}}-m_0c^2=3m_0c^2.
+		\]
+		Suy ra
+		$\dfrac{1}{\sqrt{1-\dfrac{v^2}{c^2}}}=4\Rightarrow 1-\dfrac{v^2}{c^2}=\dfrac{1}{16}\Rightarrow v=\dfrac{\sqrt{15}}{4}c$.
+		
+	}
+\end{ex}
+
+
+\Closesolutionfile{ans}

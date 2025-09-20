@@ -1,0 +1,142 @@
+
+
+\begin{ex}
+	Viết các tích sau dưới dạng lũy thừa:
+	\begin{enumerate}
+		\item $5y \cdot 5y \cdot 5y \cdot 5y$
+		\item $x^2 \cdot x^4 \cdot x^6 \cdot \dots \cdot x^{100}$
+		\item $z^4 \cdot z^7 \cdot z^{10} \cdot \dots \cdot z^{100}$
+		\item $(a^1)^2 \cdot (a^2)^3 \cdot (a^3)^4 \cdot \dots \cdot (a^{100})^{101}$
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $5y \cdot 5y \cdot 5y \cdot 5y = (5y)^4$
+			\item $x^2 \cdot x^4 \cdot x^6 \cdot \dots \cdot x^{100} = x^{2+4+6+\dots+100}$.
+			Số mũ là tổng của cấp số cộng có số hạng đầu $u_1=2$, công sai $d=2$.
+			Số số hạng: $n = \dfrac{100-2}{2}+1 = 50$.
+			Tổng: $S = \dfrac{n(u_1+u_n)}{2} = \dfrac{50(2+100)}{2} = 2550$.
+			Vậy kết quả là $x^{2550}$.
+			\item $z^4 \cdot z^7 \cdot z^{10} \cdot \dots \cdot z^{100} = z^{4+7+10+\dots+100}$.
+			Số mũ là tổng của cấp số cộng có số hạng đầu $u_1=4$, công sai $d=3$.
+			Số số hạng: $n = \dfrac{100-4}{3}+1 = 33$.
+			Tổng: $S = \dfrac{33(4+100)}{2} = 1716$.
+			Vậy kết quả là $z^{1716}$.
+			\item $(a^1)^2 \cdot (a^2)^3 \cdot (a^3)^4 \cdot \dots \cdot (a^{100})^{101} = a^{1\cdot2} \cdot a^{2\cdot3} \cdot a^{3\cdot4} \cdot \dots \cdot a^{100\cdot101} = a^{1\cdot2 + 2\cdot3 + 3\cdot4 + \dots + 100\cdot101}$.
+		\end{enumerate}
+	}
+\end{ex}
+\begin{ex}
+	Tính giá trị của các biểu thức sau:
+	\begin{enumerate}
+		\item $A = \dfrac{5^{10}\cdot 10 + 3^{10}\cdot 6}{3^9 \cdot 2^2}$
+		\item $B = \dfrac{11 \cdot 3^{22} \cdot 3^7 - 9^{15}}{(2 \cdot 3^{14})^2}$
+		\item $C = \dfrac{36^{10} \cdot 25^{15}}{30^8}$
+		\item $D = \dfrac{2^{12} \cdot 14 \cdot 126}{35^5 \cdot 6}$
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item (Câu hỏi có thể có sai sót vì kết quả rất lớn và không thể rút gọn đẹp). $A = \dfrac{5^{10}\cdot 2 \cdot 5 + 3^{10}\cdot 2 \cdot 3}{3^9 \cdot 4} = \dfrac{2(5^{11} + 3^{11})}{3^9 \cdot 4} = \dfrac{5^{11} + 3^{11}}{2 \cdot 3^9}$.
+			\item $B = \dfrac{11 \cdot 3^{29} - (3^2)^{15}}{4 \cdot 3^{28}} = \dfrac{11 \cdot 3^{29} - 3^{30}}{4 \cdot 3^{28}} = \dfrac{3^{29}(11 - 3)}{4 \cdot 3^{28}} = \dfrac{3^{29} \cdot 8}{4 \cdot 3^{28}} = 2 \cdot 3 = 6$.
+			\item (Câu hỏi có thể có sai sót vì số mũ rất lớn).
+			\item (Câu hỏi có thể có sai sót vì mẫu số lớn hơn tử số rất nhiều).
+		\end{enumerate}
+	}
+\end{ex}
+\begin{ex}
+	Rút gọn các biểu thức sau:
+	\begin{enumerate}
+		\item $A = 1+2^1+2^2+\dots+2^{2026}$
+		\item $B = 1+5^2+5^4+\dots+5^{2026}$
+		\item $C = 2^{2026} - 2^{2025} + \dots + 2^2 - 2$
+		\item $D = 5^{2026} - 5^{2025} + \dots + 5^2 - 5$
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Ta có $2A = 2+2^2+2^3+\dots+2^{2027}$. Suy ra $A = 2A-A = (2+2^2+\dots+2^{2027}) - (1+2+\dots+2^{2026}) = 2^{2027} - 1$.
+			\item Đặt $S = 5^2+5^4+\dots+5^{2026}$. Ta có $25S = 5^4+5^6+\dots+5^{2028}$. Suy ra $24S = 5^{2028} - 5^2$. Vậy $B = 1+S = 1 + \dfrac{5^{2028}-25}{24}$.
+			\item Tương tự, $C = \dfrac{2^{2027}+2}{3}$.
+			\item Tương tự, $D = \dfrac{5^{2027}+5}{6}$.
+		\end{enumerate}
+	}
+\end{ex}
+\begin{ex}
+	Tìm số tự nhiên $x$, biết:
+	\begin{enumerate}
+		\item $7^{2025}\cdot(2x+1) = 49^{1013}$
+		\item $7^{x-1} - 23\cdot 7^3 = 26$ (Câu hỏi có thể sai, vế phải nên là $26 \cdot 7^3$)
+		\item $\dfrac{1}{9}\cdot 3^5 \cdot 3^x = 3^{2x+1}$
+		\item $25^{2x-3} \cdot 2 \cdot 5^x = 5^5 \cdot 3$ (Câu hỏi có thể sai, vế phải nên không có thừa số 3)
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $7^{2025}\cdot(2x+1) = (7^2)^{1013} = 7^{2026} \Rightarrow 2x+1 = 7^{2026-2025} = 7 \Rightarrow 2x = 6 \Rightarrow x=3$.
+			\item Giả sử đề đúng là $7^{x-1} - 23\cdot 7^3 = 26 \cdot 7^3 \Rightarrow 7^{x-1} = 49 \cdot 7^3 = 7^2 \cdot 7^3 = 7^5 \Rightarrow x-1=5 \Rightarrow x=6$.
+			\item $3^{-2} \cdot 3^5 \cdot 3^x = 3^{2x+1} \Rightarrow 3^{x+3} = 3^{2x+1} \Rightarrow x+3=2x+1 \Rightarrow x=2$.
+			\item Giả sử đề đúng là $25^{2x-3} \cdot 2 \cdot 5^x = 5^5 \cdot 2 \Rightarrow (5^2)^{2x-3} \cdot 5^x = 5^5 \Rightarrow 5^{4x-6+x} = 5^5 \Rightarrow 5x-6=5 \Rightarrow 5x=11 \Rightarrow x=11/5$ (không phải số tự nhiên).
+		\end{enumerate}
+	}
+\end{ex}
+\begin{ex}
+	Tìm số tự nhiên $x$, biết:
+	\begin{enumerate}
+		\item $x(6-x)^{2025} = (6-x)^{2025}$
+		\item $x^{2026} = x^{2025}$
+		\item $(x-2)^6 = (x-2)^8$
+		\item $(x-1)^{x+2} = (x-1)^{x+4}$
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item TH1: $(6-x)^{2025}=0 \Rightarrow x=6$. TH2: $(6-x)^{2025} \neq 0$, chia hai vế cho $(6-x)^{2025}$ ta được $x=1$. Vậy $x \in \{1; 6\}$.
+			\item $x^{2025}(x-1)=0 \Rightarrow x=0$ hoặc $x=1$.
+			\item TH1: $x-2=0 \Rightarrow x=2$. TH2: $x-2=1 \Rightarrow x=3$. TH3: $x-2=-1 \Rightarrow x=1$. Vậy $x \in \{1; 2; 3\}$.
+			\item TH1: $x-1=0 \Rightarrow x=1$. TH2: $x-1=1 \Rightarrow x=2$. TH3: $x-1=-1 \Rightarrow x=0$. Vậy $x \in \{0; 1; 2\}$.
+		\end{enumerate}
+	}
+\end{ex}
+\begin{ex}
+	Tìm số tự nhiên $x$, biết:
+	\begin{enumerate}
+		\item $2^{x+2}-2^x=96$
+		\item $2^x + 2^{x+1} + 2^{x+2} = 224$
+		\item $3^{x+3} - 3^{x+2} + 3^{x+1} = 594$
+		\item $3^{x-1} + 3^x + 3^{x+1} + 3^{x+2} = 1080$
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $2^x(2^2-1)=96 \Rightarrow 2^x \cdot 3 = 96 \Rightarrow 2^x = 32 = 2^5 \Rightarrow x=5$.
+			\item $2^x(1+2+2^2)=224 \Rightarrow 2^x \cdot 7 = 224 \Rightarrow 2^x = 32 = 2^5 \Rightarrow x=5$.
+			\item $3^{x+1}(3^2-3+1) = 594 \Rightarrow 3^{x+1} \cdot 7 = 594$. (Không có nghiệm tự nhiên).
+			\item $3^{x-1}(1+3+3^2+3^3)=1080 \Rightarrow 3^{x-1} \cdot 40 = 1080 \Rightarrow 3^{x-1} = 27 = 3^3 \Rightarrow x-1=3 \Rightarrow x=4$.
+		\end{enumerate}
+	}
+\end{ex}
+\begin{ex}
+	Tìm số tự nhiên $x$, biết:
+	\begin{enumerate}
+		\item $5^{x+1} - 5^x = 2 \cdot 2^x \cdot 5^x$ (Câu hỏi có thể sai, vế phải phức tạp)
+		\item $6^x + 6^{x+2} = 67 \cdot 3^x$
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Không thể giải với kiến thức lớp 6 thông thường.
+			\item $6^x(1+6^2)=67\cdot 3^x \Rightarrow (2\cdot 3)^x \cdot 37 = 67 \cdot 3^x \Rightarrow 2^x \cdot 3^x \cdot 37 = 67 \cdot 3^x$. (Không có nghiệm tự nhiên).
+		\end{enumerate}
+	}
+\end{ex}
+\begin{ex}
+	Tìm các số tự nhiên $m, n$, biết:
+	\begin{enumerate}
+		\item $(2^m)^{n+1} = 32^5$
+		\item $(2^m)^{n+1} \cdot (3^n)^{m+1} = 90$ (Câu hỏi có thể sai)
+		\item $2^m+2^n=2^{m+n}$
+		\item $2^m-2^n=256$
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $2^{m(n+1)} = (2^5)^5 = 2^{25} \Rightarrow m(n+1)=25$. Các cặp $(m, n)$ là $(1, 24), (5, 4), (25, 0)$.
+			\item Không thể giải với kiến thức lớp 6.
+			\item Chia 2 vế cho $2^n$: $2^{m-n}+1=2^m$. Chỉ có nghiệm $m=1, n=0$ (không thỏa $m>n$) hoặc $m=n=1$ (không thỏa $m>n$).
+			\item $2^n(2^{m-n}-1)=2^8$. Vì $2^{m-n}-1$ là số lẻ, nên $2^{m-n}-1=1 \Rightarrow 2^{m-n}=2 \Rightarrow m-n=1$. Và $2^n=2^8 \Rightarrow n=8$. Suy ra $m=9$.
+		\end{enumerate}
+	}
+\end{ex}

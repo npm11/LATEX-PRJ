@@ -1,0 +1,66 @@
+\documentclass{article}
+%\usepackage[margin=1in]{geometry}
+\usepackage{fourier}
+\usepackage{tikz}
+\usepackage[active,tightpage]{preview}
+\PreviewEnvironment{tikzpicture}
+\setlength\PreviewBorder{5pt}%
+\usetikzlibrary{calc,angles}
+\begin{document}
+\begin{tikzpicture}[scale=2.5,cap = round,>= stealth,
+declare function={al = 35;}]
+ \path (al:1) coordinate (A)
+ 		(1,1) coordinate (B)
+ 		(0,0) coordinate (O)
+ 		(1,0) coordinate (C)
+ 		(0,1) coordinate (D)
+ 		(-1,0) coordinate (E)
+ 		(intersection of O--A and C--B) coordinate (At)
+ 		(intersection of O--A and D--B) coordinate (Act)
+ 		($(O)!(A)!(C)$) coordinate (Ac)
+ 		($(O)!(A)!(D)$) coordinate (As)
+		(180+al:1) coordinate (Ad)
+  		(intersection of O--Ad and C--B) coordinate (Adt)
+ 		(intersection of O--Ad and D--B) coordinate (Adct)
+ 		($(O)!(Ad)!(D)$) coordinate (Ads) 
+ 		($(O)!(Ad)!(C)$) coordinate (Adc);
+\fill[red!9!white] (O)--(Ac)--(A)--cycle
+	(O)--(Ad)--(Adc)--cycle;
+% draw the coordinates
+\path pic[draw,angle radius=15pt,->]{angle= C--O--A} (15:8pt) node{$\alpha$};
+
+\path pic[draw,angle radius=15pt]{angle= E--O--Ad}; 
+\path (200:8pt) node{$\alpha$};
+
+\path pic[draw=red,angle radius=11pt,->]{angle= C--O--Ad} (-20:9pt); 
+\path (135:4.75pt) node[anchor=east,text=red]{$\pi+\alpha$};
+
+\draw[->] (-1.25,0) -- (1.35,0) node[shift={(-95:6pt)}] {$x$};
+\draw[->] (0,-1.25) -- (0,1.35) node[shift={(190:6pt)}] {$y$};
+% draw the unit circle
+\draw(0,0) circle[radius=1]
+	 (1,-1.25)--+(0,2.5)
+	 (-1.25,1)--+(2.5,0)
+	 (Ad)--(At)--(Act)
+	 (Adct)--(Adt);
+\draw[dashed] (As) -| (Ac) 	(Ads)-|(Adc);
+\begin{scope}[thick]
+	\draw[blue] (O)--(Ac) node[pos=0.6,above]{$\cos\alpha$};
+	\draw[blue] (O)--(Adc);
+	\draw[violet] (O)--(As) node[pos=0.6,above,sloped]{$\sin\alpha$}
+		(O)--(Ads) node[pos=0.6,above,sloped]{$\sin\left(\pi+\alpha\right)$};
+	\draw[purple] (C)--(At) node[midway,above=2pt,sloped,fill=white,inner sep=1pt]{$\tan\alpha$}
+		node[midway,below,sloped]{$\tan\left(\pi+\alpha\right)$};
+	\draw[teal] (D)--(Act) node[pos=0.45,above,sloped]{$\cot\left(\pi+\alpha\right)$}
+	node[midway,below,sloped]{$\cot\alpha$};
+\end{scope}
+\foreach \t in {O,A,Ac,As,At,Act,C,D,Ad,Ads,Adt,Adct}{
+	\fill (\t) circle (0.25pt);
+}
+
+\path (-.75,.7) node[fill=white,text=blue,inner sep=1pt]{$\cos\left(\pi+\alpha\right)=\cos\alpha$};
+
+\draw[->,blue] (-.75,.65) to[out=-90,in=90] ($(O)!0.6!(Adc)$);
+
+\end{tikzpicture}
+\end{document}

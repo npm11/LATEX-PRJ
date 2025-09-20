@@ -1,0 +1,99 @@
+
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÀM SỐ LIÊN TỤC}
+	{\chuyende}
+	{1.3.1.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Hàm số liên tục tại một điểm}
+\begin{kttt}
+	\begin{itemize}
+		\item Cho hàm số $y=f(x)$ xác định trên $\left(a;b\right)$ chứa điểm $x_0$. Hàm số $f(x)$ được gọi là \emph{liên tục tại điểm} $x=x_0$ nếu $\lim\limits_{x\to x_0}{f(x)}=f(x_0)$.
+		\item Hàm số $f(x)$ không liên tục tại điểm $x_0$ được gọi là \emph{gián đoạn} tại điểm đó.
+	\end{itemize}
+\end{kttt}
+
+\begin{nx}
+	\begin{itemize}
+		\item Hàm số $f(x)$ liên tục tại $x_0$ khi và chỉ khi $\lim\limits_{x\to x_0^+}{f(x)}=\lim\limits_{x\to x_0^-}{f(x)}=f(x_0)$.
+	\end{itemize}
+\end{nx}
+
+\subsubsection{Hàm số liên tục trên một khoảng}
+\begin{kttt}
+	\begin{itemize}
+		\item Hàm số $y=f(x)$ liên tục trên khoảng $\left(a;b\right)$ nếu nó liên tục tại mọi điểm thuộc khoảng này.
+		\item Hàm số $y=f(x)$ liên tục trên khoảng $\left[a;b\right]$ nếu nó liên tục trên $\left(a;b\right)$ và $\lim\limits_{x\to a^+}{f(x)}=f(a)$ và $\lim\limits_{x\to b^-}{f(x)}=f(b)$.
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Các khái niệm hàm số liên tục trên nửa khoảng như $(a;b]$, $[a;+\infty)$, $\ldots$ được định nghĩa theo cách tương tự. 
+		\item Có thể thấy đồ thị của hàm số liên tục trên một khoảng là một đường liền trên khoảng đó.
+	\end{itemize}
+\end{luuy}
+
+\begin{kttt}
+	\begin{itemize}
+		\item Hàm đa thức và các hàm số $y=\sin x$, $y=\cos x$ liên tục trên $\mathbb{R}$.
+		\item Các hàm số $y=\tan x$, $y=\cot x$, $y=\sqrt{x}$ và các hàm phân thức hữu tỉ (thương của các hàm đa thức) liên tục trên tập xác định của chúng.
+	\end{itemize}
+\end{kttt}
+
+\subsubsection{Một số tính chất cơ bản}
+
+\begin{kttt}
+	\begin{itemize}
+		\item Cho hai hàm số $y=f(x)$ và $y=g(x)$ liên tục tại $x_0$. Khi đó
+		\begin{itemize}
+			\item Các hàm số $f(x)+g(x)$, $f(x)-g(x)$, $f(x)\cdot g(x)$ liên tục tại $x_0$.
+			\item Hàm số $\dfrac{f(x)}{g(x)}$ liên tục tại $x_0$ nếu $g(x_0)\ne 0$.
+		\end{itemize}
+	\end{itemize}
+\end{kttt}
+\begin{nx}
+	\begin{itemize}
+		\item Nếu hàm số $y=f(x)$ liên tục trên đoạn $\left[a;b\right]$ và $f(a)f(b)<0$ thì tồn tại \emph{ít nhất} một điểm $c\in \left(a;b\right)$ sao cho $f(c)=0$.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth, line width=1pt]%<DTools>
+				%Gán số liệu.
+				\def\xmin{-3};\def\ymin{-3};\def\xmax{3};\def\ymax{3};
+				%Gán tọa độ.
+				\coordinate (O) at (0,0);
+				%Trục Oxy.
+				\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+				\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+				\fill[mauchuong] (O) node[below left]{$O$} circle(2pt);
+				%Giới hạn đồ thị.
+				\clip ({\xmin-0.1},{\ymin-0.1}) rectangle ({\xmax+0.1},{\ymax+0.1});
+				\foreach \x in {-2,-1,1,2}{
+					\fill (\x,0) node[below]{} circle(1pt);
+				}
+				\foreach \y in {-2,-1,1,2}{
+					\fill (0,\y) node[left]{} circle(1pt);
+				}
+				\path
+				(-2,0) node[above] {$a$}
+				(0,-2) node[right] {$f(a)$}
+				(2,0) node[below] {$b$}
+				(0,2) node[left] {$f(b)$}
+				(O) node[above right] {$c$}
+				;
+				\draw[thin,dashed]
+				(-2,0)|-(0,-2)
+				(2,0)|-(0,2)
+				;
+				%Vẽ đồ thị.
+				\draw[thick,samples=100,mauchuong] plot[domain=-4:4](\x,{(\x)^3-3*\x});
+			\end{tikzpicture}
+		\end{center}
+	\end{itemize}
+\end{nx}
+	
+\end{tomtat}

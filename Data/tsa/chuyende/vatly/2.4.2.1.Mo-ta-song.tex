@@ -1,0 +1,436 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{MÔ TẢ SÓNG}
+	{2.4.2.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\subsubsection{Khái niệm sóng cơ học}
+
+\begin{itemize}
+	\item Sóng cơ học là quá trình lan truyền dao động cơ học trong môi trường vật chất đàn hồi.
+	\item Mỗi phần tử vật chất trong môi trường có sóng truyền qua sẽ dao động điều hòa quanh vị trí cân bằng của phần tử vật chất đó.
+	\item Quá trình trình truyền sóng có là quá trình truyền năng lượng, truyền pha dao động,… nhưng không lan truyền các phần từ vật chất.
+\end{itemize}
+\subsubsection{Quá trình truyền sóng}
+\begin{enumerate}
+	\item Quá trình truyền sóng là quá trình truyền pha dao động
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			% Định nghĩa các biến
+			\def\A{2}         % Biên độ
+			\def\w{pi/2}    % Tần số góc (rad/s)
+			\def\p{0}         % Pha ban đầu (rad)
+			\pgfmathsetmacro \T{2*pi/\w} % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+			\def\xmax{8}
+			\def\xmin{0}
+			\def\ymax{2.5}
+			\def\ymin{-10}
+			% Grid
+%			\draw[very thin,gray!30] (0,\ymin-6) grid[xstep=.5,ystep=0.5] (\xmax+5,\ymax);
+			
+			% Trục
+			\draw[-stealth,thick] (\xmin,0) -- (\xmax,0) node[below] {$x=vt$};
+			\draw[-stealth,thick] (\xmin,-4) -- (\xmax,-4) node[below] {$x=vt$};
+			\draw[-stealth,thick] (\xmin,-8) -- (\xmax,-8) node[below] {$x=vt$};
+			\draw[-stealth,thick] (\xmin,-14) -- (\xmax,-14) node[below] {$x=vt$};
+			\draw[dashed] (0,\ymin-8) -- (0,\ymax) node[right] {};
+			\draw[thin,dashed]
+			(1,0)--++(-90:16)
+			(2,-4)--++(-90:10)
+			(3,-8)--++(-90:6)
+			(4,-14)--++(-90:4)
+			
+			;
+			%Bước sóng
+			\draw[stealth-stealth] (0,-17)--++(4,0) node[midway,above] {$\lambda$};
+			\draw[stealth-stealth] (0,-5)--++(1,0) node[midway,below] {$\dfrac{\lambda}{4}$};
+			\draw[stealth-stealth] (1,-5)--++(1,0) node[midway,below] {$\dfrac{\lambda}{4}$};
+			
+			
+			% Đồ thị li độ với biến
+			\draw[domain=0:1,samples=100,orange,ultra thick]
+			plot (\x,{\A*cos(deg(\w*\x+\p))}) node[above] {};
+			\draw[ultra thick,orange] (1,0)--(\xmax-1,0);
+			\fill (0,0) circle (1.5 pt) node[left] {$O$};
+			\draw (11,1) circle (1);
+			\path
+			(11,1) coordinate (I1)
+			+(-90:1) coordinate (M1)
+			+(0:1) coordinate (O1)
+			;
+			\fill[orange] (M1) circle (1.5pt) node[above] {$M$} node[below] {$-\dfrac{\pi}{2}$}
+			(O1) circle (1.5pt) node[left] {$O$} node[right] {$0$}
+			;
+			
+			\draw[-stealth,cyan,ultra thick] (1,0)--++(90:1);
+			\draw[thin,-stealth] (M1) arc (-90:-45:1);
+			
+			
+			
+			
+			\draw[domain=0:2,samples=100,orange,ultra thick]
+			plot (\x,{\A*cos(deg(\w*\x+\p-pi/2))-4}) node[above] {};
+			\draw[ultra thick,orange] (2,-4)--(\xmax-1,-4);
+			\draw[-stealth,cyan,ultra thick] (0,-4)--++(90:1);
+			\draw[-stealth,cyan,ultra thick] (2,-4)--++(90:1);
+			
+			
+			\fill (0,-4) circle (1.5 pt) node[left] {$O$};
+			\draw (11,-3) circle (1);
+			\path
+			(11,-3) coordinate (I2)
+			+(-90:1) coordinate (N2)
+			+(0:1) coordinate (M2)
+			+(90:1) coordinate (O2)
+			;
+			\fill[orange] 
+			(M2) circle (1.5pt) node[left] {$M$} node[right] {$0$}
+			(O2) circle (1.5pt) node[below] {$O$} node[above] {$\dfrac{\pi}{2}$}
+			(N2) circle (1.5pt) node[above] {$N$} node[below] {$-\dfrac{\pi}{2}$}
+			; 
+			\draw[thin,-stealth] (N2) arc (-90:-45:1);
+			\draw[thin,-stealth] (M2) arc (0:45:1);
+			
+			
+			
+			\draw[domain=0:3,samples=100,orange,ultra thick]
+			plot (\x,{\A*cos(deg(\w*\x+\p-pi))-8}) node[above] {};
+			\draw[ultra thick,orange] (3,-8)--(\xmax-1,-8);
+			\draw[-stealth,cyan,ultra thick] (1,-8)--++(-90:1);
+			\draw[-stealth,cyan,ultra thick] (3,-8)--++(90:1);
+			
+			\fill (0,-8) circle (1.5 pt) node[left] {$O$};
+			\draw (11,-7) circle (1);
+			\path
+			(11,-7) coordinate (I3)
+			+(-90:1) coordinate (P3)
+			+(0:1) coordinate (N3)
+			+(90:1) coordinate (M3)
+			+(180:1) coordinate (O3)
+			;
+			\fill[orange] 
+			(M3) circle (1.5pt) node[below] {$M$} node[above] {$\dfrac{\pi}{2}$}
+			(N3) circle (1.5pt) node[left] {$N$} node[right] {$0$}
+			(O3) circle (1.5pt) node[right] {$O$} node[left] {$\pi$}
+			(P3) circle (1.5pt) node[above] {$P$} node[below] {$-\dfrac{\pi}{2}$}
+			; 
+			\draw[thin,-stealth] (P3) arc (-90:-45:1);
+			\draw[thin,-stealth] (N3) arc (0:45:1);
+			\draw[thin,-stealth] (M3) arc (90:135:1);
+			
+			
+			
+			
+			
+			\draw[domain=0:4,samples=100,orange,ultra thick]
+			plot (\x,{\A*cos(deg(\w*\x+\p-pi-pi/2))-14}) node[above] {};
+			\draw[ultra thick,orange] (4,-14)--(\xmax-1,-14);
+			
+			
+			\draw[-stealth,cyan,ultra thick] (0,-14)--++(90:1);
+			\draw[-stealth,cyan,ultra thick] (2,-14)--++(-90:1);
+			\draw[-stealth,cyan,ultra thick] (4,-14)--++(90:1);
+			\draw (11,-13) circle (1);
+			\path
+			(11,-13) coordinate (I4)
+			+(0:1) coordinate (P4)
+			+(90:1) coordinate (N4)
+			+(180:1) coordinate (M4)
+			+(-90:1) coordinate (O4)
+			;
+			\draw[thin,-stealth] (O4) arc (-90:-45:1);
+			\draw[thin,-stealth] (P4) arc (0:45:1);
+			\draw[thin,-stealth] (N4) arc (90:135:1);
+			\draw[thin,-stealth] (M4) arc (180:225:1);
+			\fill (0,-14) circle (1.5 pt) node[left] {$O$};
+			\fill[orange] 
+			(M4) circle (1.5pt) node[right] {$M$} node[left] {$\pi$}
+			(N4) circle (1.5pt) node[below] {$N$} node[above] {$\dfrac{\pi}{2}$}
+			(O4) circle (1.5pt) node[above] {$O$} node[below] {$-\dfrac{\pi}{2}$}
+			(P4) circle (1.5pt) node[left] {$P$} node[right] {$0$}
+			
+			; 
+			
+			
+			
+			%Nhãn trục Ox
+			\foreach \x/\g/\l in {1/-45/M}
+			\fill (\x,0) circle (1.5pt) + (\g:3mm) node {$\l$};
+			\foreach \x/\g/\l in {1/-45/M,2/-45/N}
+			\fill (\x,-4) circle (1.5pt) + (\g:3mm) node {$\l$};
+			\foreach \x/\g/\l in {1/-45/M,2/-45/N,3/-45/P}
+			\fill (\x,-8) circle (1.5pt) + (\g:3mm) node {$\l$};
+			\foreach \x/\g/\l in {1/-45/M,2/-45/N,3/-45/P}
+			\fill (\x,-14) circle (1.5pt) + (\g:3mm) node {$\l$};
+			
+			
+			
+			%Nhãn trục Oy
+			\foreach \y/\g/\l in {}
+			\fill (0,\y) circle (1.5pt) + (\g:3mm) node {$\l$};
+			
+			%%Vận tốc
+			\draw[-stealth,thick,red] (1,2)--++(1,0) node[above] {$\overrightarrow{v}$};
+			\draw[-stealth,thick,red] (2,-2)--++(1,0) node[above] {$\overrightarrow{v}$};
+			\draw[-stealth,thick,red] (3,-6)--++(1,0) node[above] {$\overrightarrow{v}$};
+			\draw[-stealth,thick,red] (4,-12)--++(1,0) node[above] {$\overrightarrow{v}$};
+			
+			%%Kí hiệu tên hình
+			\path
+			(-.5,1) node {$a)$}
+			(-.5,-3) node {$b)$}
+			(-.5,-7) node {$c)$}
+			(-.5,-13) node {$d)$}
+			;
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Một sóng cơ học có nguồn sóng tại $O$, sau mỗi một phần tư chu kỳ, sóng lần lượt truyền qua các điểm $M$, $N$, $P$. Sự truyền sóng và độ lệch pha các phần tử môi trường trên phương truyền sóng được minh họa qua hình $a$ đến hình $d$.
+		\item Trong hình $a$, sóng truyền từ nguồn $O$ qua $M$. Pha dao động của nguồn $O$ là $0$\,rad, pha dao động của $M$ là $-\dfrac{\pi}{2}$\,rad. Nguồn sóng $O$ sớm pha hơn điểm $M$ một góc $\dfrac{\pi}{2}$.
+		\item Trong hình $b$, pha dao động của nguồn $O$ là $\dfrac{\pi}{2}$\,rad, pha dao động của $M$ là $0$\,rad và của $N$ là $-\dfrac{\pi}{2}$\,rad. Như vậy pha dao động của nguồn sóng $O$ đã truyền qua $M$ rồi đến $N$.
+		\item Tương tự như hình $a$ và hình $b$. Có thể đưa ra kết luận quá trình truyền sóng là quá trình truyền pha dao động. Nguồn sóng dao động sớm pha hơn điểm $M$ góc $\dfrac{\pi}{2}$, sóng tại $M$ sớm pha hơn sóng tại $N$ góc $\dfrac{\pi}{2}$ và sóng tại $N$ sớm pha hơn sóng tại $P$ góc $\dfrac{\pi}{2}$.
+		\item Nguyên nhân tạo nên sóng truyền
+		\begin{itemize}
+			\item Nguồn dao động từ bên ngoài tác động lên môi trường.
+			\item Lực liên kết giữa các phần tử trong môi trường.
+		\end{itemize}
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Các phần tử môi trường chỉ dao động trong một phạm vi không gian rất hẹp trong khi sóng truyền đi rất xa.
+			\item Tốc độ truyền sóng chỉ phụ thuộc vào tính chất của môi trường truyền sóng không phụ thuộc vào tần số dao động của nguồn hay của các phần tử của môi trường có sóng truyền qua.
+		\end{itemize}
+	\end{note}
+	\item Độ lệch pha giữa hai điểm trên cùng một phương truyền sóng
+	\begin{itemize}
+		\item Hai điểm nằm trên cùng một phương truyền sóng cách nhau một khoảng $x$. Độ lệch pha giữa hai điểm được xác định theo công thức
+		\[
+		\boxed{\Delta\varphi = \dfrac{2\pi x}{\lambda}}
+		\]
+		\begin{itemize}
+			\item Hai dao động \textbf{cùng pha} khi: $\Delta\varphi = 2k\pi$ hay $x = k\lambda$.
+			\item Hai dao động \textbf{ngược pha} khi: $\Delta\varphi = (2k+1)\pi$ hay $x = \left(k + \dfrac{1}{2}\right)\lambda$.
+			\item Hai dao động \textbf{vuông pha} khi: $\Delta\varphi = \dfrac{(2k+1)\pi}{2}$ hay $x = \left(k + \dfrac{1}{2}\right)\dfrac{\lambda}{2}$.
+		\end{itemize}
+		\item Mối quan hệ giữa độ lệch pha và khoảng cách giữa hai điểm
+		\begin{center}
+			\renewcommand{\arraystretch}{2}
+			\begin{longtable}{|l|c|}
+				\hline
+				\multicolumn{1}{|c|}{\textbf{Độ lệch pha giữa hai điểm liên tiếp}} & \multicolumn{1}{c|}{\textbf{Khoảng cách}} \\
+				\hline
+				Cùng pha $\Delta\varphi=2\pi$ & $x=\lambda$ \\
+				\hline
+				Ngược pha $\Delta\varphi=\pi$ & $x=\dfrac{\lambda}{2}$ \\
+				\hline
+				Vuông pha $\Delta\varphi=\dfrac{\pi}{2}$ & $x=\dfrac{\lambda}{4}$ \\
+				\hline
+				Lệch pha $\Delta\varphi=\dfrac{\pi}{3}$ & $x=\dfrac{\lambda}{6}$ \\
+				\hline
+				Lệch pha $\Delta\varphi=\dfrac{\pi}{4}$ & $x=\dfrac{\lambda}{8}$ \\
+				\hline
+			\end{longtable}
+		\end{center}
+	\end{itemize}
+\end{enumerate}
+\subsubsection{Các đại lượng đặc trưng cho sóng}
+\begin{enumerate}
+	\item Biên độ sóng:
+	\begin{itemize}
+		\item Biên độ sóng là biên độ dao động của phần tử vật chất môi trường có sóng truyền qua.
+		\item Biên độ sóng là độ cao hay độ sâu của một ngọn sóng so với mức cân bằng.
+		\item Sóng có biên độ càng lớn thì phần tử sóng dao động càng mạnh.
+	\end{itemize}
+	\item Bước sóng: Chúng ta có thể nêu ra 2 khái niệm cơ bản về bước sóng:
+	\begin{itemize}
+		\item Bước sóng là khoảng cách giữa hai điểm gần nhau nhất trên cùng một phương truyền sóng dao động cùng pha (cùng trạng thái dao động).
+		\item Bước sóng là quãng đường sóng truyền được trong mỗi chu kì.
+		\item Kí hiệu là $\lambda$, đơn vị là m (mét).
+	\end{itemize}
+	\item Chu kì sóng:
+	\begin{itemize}
+		\item Chu kì là thời gian sóng truyền được quãng đường dài một bước sóng trên cùng một phương truyền sóng.
+		\item Chu kì là khoảng thời gian để hai ngọn sóng liên tiếp chạy qua một điểm đang xét trên cùng một phương truyền sóng.
+		\item Chu kì sóng bằng với chu kì dao động của các phần tử vật chất nơi có sóng truyền qua.
+		\item Kí hiệu là $T$, đơn vị là s (giây)
+	\end{itemize}
+	\item Tần số sóng:
+	\begin{itemize}
+		\item Tần số sóng bằng với tần số dao động của các phần tử vật chất có sóng truyền qua.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Chu kì và tần số không đổi khi sóng truyền từ môi trường này sang môi trường khác.
+		\end{itemize}
+	\end{luuy}
+	\item Tốc độ truyền sóng
+	\begin{itemize}
+		\item Tốc độ truyền sóng là tốc độ lan truyền các dao động cơ học. Tốc độ truyền sóng phụ thuộc vào bản chất môi trường truyền sóng.
+		\item Với sóng cơ học, tốc độ truyền sóng tăng dần khi đi từ môi trường khí, lỏng và rắn.
+		\item Với sóng điện từ, tốc độ truyền sóng điện từ giảm dần khi đi từ môi trường chân không, khí, lỏng và rắn.
+	\end{itemize}
+	\item Cường độ sóng
+	\begin{itemize}
+		\item Cường độ sóng được xác định là năng lượng sóng truyền qua một đơn vị diện tích vuông góc với phương truyền sóng trong một đơn vị thời gian. 
+		\item Đơn vị cường độ sóng là ($\text{W/m}^2$).
+		\[
+		\boxed{I = \dfrac{P}{S}} \quad (\text{W/m}^2)
+		\]
+	\end{itemize}
+	\item Các công thức liên hệ giữa tốc độ sóng $v$, bước sóng $\lambda$, chu kỳ sóng $T$ và tần số sóng $f$
+	\begin{itemize}
+		\item Liên hệ giữa bước sóng và chu kỳ
+		\[
+		\boxed{\lambda = v \cdot T}
+		\]
+		\item Liên hệ giữa bước sóng và tần số
+		\[
+		\boxed{\lambda = \dfrac{v}{f}}
+		\]
+	\end{itemize}
+	
+	
+\end{enumerate}
+\subsubsection{Phương trình sóng}
+\begin{itemize}
+	\item Một nguồn sóng tại $O$ dao động điều hòa theo phương trình $u_O = a \cos(\omega t + \varphi)$, trong đó 
+	\begin{itemize}
+		\item $a$ là biên độ sóng.
+		\item $u$ là li độ sóng.
+		\item $\varphi$ là pha ban đầu.
+	\end{itemize}
+	\item Sóng tại $O$ truyền đến điểm $M$ cách nguồn $O$ một khoảng $x$, phương trình sóng tại $M$ có dạng 
+	\[ u_M = a \cos\left(\omega t - \dfrac{2\pi x}{\lambda} + \varphi\right) \]
+	\item Trong phương trình sóng, ta có thể rút ra các công thức sau 
+	\begin{itemize}
+		\item \textbf{Tốc độ truyền sóng} $v =\dfrac{\lambda}{T}=\dfrac{\lambda\cdot \omega}{2\pi}=\dfrac{\omega}{\tfrac{2\pi}{\lambda}}= \left| \dfrac{\text{hệ số } t}{\text{hệ số } x} \right|$
+		\item \textbf{Bước sóng} $\lambda = \left| \dfrac{2\pi}{\text{hệ số } x} \right|$
+	\end{itemize}
+\end{itemize}
+\begin{note}
+	\begin{itemize}
+		\item $k=\dfrac{2\pi}{\lambda}$ được gọi là số sóng. 
+	\end{itemize}
+\end{note}
+\subsubsection{Đồ thị của sóng}
+\begin{enumerate}
+	\item Đồ thị li độ thời gian $(u-t)$
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			% Định nghĩa các biến
+			\def\A{1}         % Biên độ
+			\def\w{pi/2}    % Tần số góc (rad/s)
+			\def\p{-pi/2}         % Pha ban đầu (rad)
+			\pgfmathsetmacro \T{2*pi/\w} % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+			\def\xmax{7.5}
+			\def\xmin{0}
+			\def\ymax{1.5}
+			\def\ymin{-1.5}
+			% Grid
+			\draw[very thin,gray!30] (0,\ymin) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+			
+			% Trục
+			\draw[-stealth,thick] (\xmin,0) -- (\xmax,0) node[below] {$t$};
+			\draw[-stealth,thick] (0,\ymin) -- (0,\ymax) node[right] {$u$};
+			
+			% Đồ thị li độ với biến
+			\draw[domain=0:7,samples=100,orange,thick]
+			plot (\x,{\A*cos(deg(\w*\x+\p))}) node[below] {};
+			%\draw[domain=0:7,samples=100,orange,thick]
+			%plot (\x,{\A*2*cos(deg(\w*\x+pi/2+pi/6))}) node[above] {};
+			
+			%Nhãn trục Ox
+			\foreach \x/\g/\l in {0/180/O}
+			\fill (\x,0) circle (1.5pt) + (\g:3mm) node {$\l$};
+			%Nhãn trục Oy
+			\foreach \y/\g/\l in {-1/180/-A,1/180/A}
+			\fill (0,\y) circle (1.5pt) + (\g:1mm) node[left] {$\l$};
+			
+			%Đường gióng biên độ
+			\draw[dashed,thin] 
+			(0,-1)--++(\xmax,0)
+			(0,1)--++(\xmax,0)
+			;
+			\draw[dashed,thin] 
+			(1,0)--++(0,1) node[below] {}
+			(3,0)--++(0,-1) node[below] {}
+			(5,0)--++(0,1) node[below] {}
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Đồ thị này mô tả dao động của một phần tử cụ thể trong môi trường theo thời gian.
+		\item Từ đồ thị $(u-t)$, ta thu được các thông tin sau
+		\begin{itemize}
+			\item Biên độ sóng.
+			\item Chu kì sóng, tần số sóng, tần số góc.
+			\item Pha ban đầu (giao điểm của đồ thị với trục $Ou$).
+			\item Li độ của phần tử sóng tại thời điểm $t$.
+			\item Vận tốc của phần tử sóng tại thời điểm $t$ (độ dốc của tiếp tuyến với đồ thị tại thời điểm $t$).
+		\end{itemize}
+	\end{itemize}
+	\item Đồ thị li độ - vị trí $(u-x)$
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			% Định nghĩa các biến
+			\def\A{1}         % Biên độ
+			\def\w{pi/2}    % Tần số góc (rad/s)
+			\def\p{-pi/2}         % Pha ban đầu (rad)
+			\pgfmathsetmacro \T{2*pi/\w} % Chu kỳ (T = 2*pi/omega với omega = 2*pi/5)
+			\def\xmax{7.5}
+			\def\xmin{0}
+			\def\ymax{1.5}
+			\def\ymin{-1.5}
+			% Grid
+			\draw[very thin,gray!30] (0,\ymin) grid[xstep=.5,ystep=0.5] (\xmax,\ymax);
+			
+			% Trục
+			\draw[-stealth,thick] (\xmin,0) -- (\xmax,0) node[below] {$x$};
+			\draw[-stealth,thick] (0,\ymin) -- (0,\ymax) node[right] {$u$};
+			
+			% Đồ thị li độ với biến
+			\draw[domain=0:7,samples=100,orange,thick]
+			plot (\x,{\A*cos(deg(\w*\x+\p))}) node[below] {};
+			%\draw[domain=0:7,samples=100,orange,thick]
+			%plot (\x,{\A*2*cos(deg(\w*\x+pi/2+pi/6))}) node[above] {};
+			
+			%Nhãn trục Ox
+			\foreach \x/\g/\l in {0/180/O}
+			\fill (\x,0) circle (1.5pt) + (\g:3mm) node {$\l$};
+			%Nhãn trục Oy
+			\foreach \y/\g/\l in {-1/180/-A,1/180/A}
+			\fill (0,\y) circle (1.5pt) + (\g:1mm) node[left] {$\l$};
+			
+			%Đường gióng biên độ
+			\draw[dashed,thin] 
+			(0,-1)--++(\xmax,0)
+			(0,1)--++(\xmax,0)
+			;
+			\draw[dashed,thin] 
+			(1,0)--++(0,1) node[below] {}
+			(3,0)--++(0,-1) node[below] {}
+			(5,0)--++(0,1) node[below] {}
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Đồ thị này mô tả hình dạng của sóng tại một thời điểm nhất định.
+		\item Từ đồ thị $(u-x)$, ta thu được các thông tin sau:
+		\begin{itemize}
+			\item Biên độ sóng.
+			\item Bước sóng.
+			\item Độ lệch pha giữa hai điểm trên phương truyền sóng.
+		\end{itemize}
+	\end{itemize}
+	
+	
+\end{enumerate}
+

@@ -1,0 +1,138 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{Làm quen với điểm và đoạn thẳng}
+	{HÌNH HỌC 6}
+	{Tiết 1}
+\end{name}
+\vspace*{.5cm}
+
+%\begin{center}
+%	{\bf TÓM TẮT KIẾN THỨC}\\[12pt]
+%	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+%\end{center}
+\subsection{Tóm tắt kiến thức}
+\subsubsection{Điểm}
+\immini{
+\begin{itemize}
+	\item Điểm là vị trí chỉ một chỗ trên mặt phẳng. 
+	\item ký hiệu bằng chữ cái in hoa ($A$, $B$, $C$, $\ldots$).
+\end{itemize}
+}
+{
+\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+	\path 
+	(0,0) coordinate (A)
+	+(0:3) coordinate (B)
+	+(10:2) coordinate (C)
+	
+	;
+	
+	\foreach \x/\g in {A/90,B/0,C/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+	
+\end{tikzpicture}
+}
+\subsubsection{Đoạn thẳng}
+\immini{
+\begin{itemize}
+	\item Đoạn thẳng là hình gồm hai điểm và tất cả các điểm nằm giữa chúng.
+\end{itemize}
+}
+{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\draw[thick] (0,0) node[above] {$A$}--(4,0) node[above] {$B$};
+		\fill (0,0) circle (1.5 pt)
+		(4,0) circle (1.5 pt)
+		;
+	\end{tikzpicture}
+}
+\begin{itemize}
+	\item Đoạn thẳng từ $A$ đến $B$: đoạn thẳng $AB$ (đọc là $A$ – $B$).
+\end{itemize}
+%\newpage
+\subsection{Ví dụ minh họa}
+%\begin{center}
+%	{\bf VÍ DỤ MINH HỌA}\\[12pt]
+%	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+%\end{center}
+\begin{vd}
+	Vẽ điểm $A$, điểm $B$ và đoạn thẳng $AB$.
+	\loigiai{
+		Dùng thước, đánh dấu điểm $A$, điểm $B$ rồi nối $A$ với $B$ được đoạn thẳng $AB$.
+	}
+\end{vd}
+
+\begin{vd}
+	Cho đoạn thẳng $CD$ dài $4$\,cm. Dùng thước vẽ đoạn thẳng $CD$.
+	\loigiai{
+		Chọn điểm $C$, đo trên thước $4$\,cm, đánh dấu điểm $D$, nối $C$ với $D$.
+	}
+\end{vd}
+%\newpage
+%\begin{center}
+%	{\bf LUYỆN TẬP}\\[12pt]
+%	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+%\end{center}
+\subsection{Luyện tập}
+\begin{bt}
+	\immini{
+	Gọi tên các điểm, đoạn thẳng có trong hình vẽ.
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\path 
+			(0,0) coordinate (A)
+			+(0:3) coordinate (B)
+			+(30:2) coordinate (C)
+			;
+			\draw (A)--(B)--(C)--cycle;
+			\foreach \x/\g in {A/90,B/0,C/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+			
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Quan sát hình, liệt kê các điểm ($A$, $B$, $C$, \ldots) và các đoạn thẳng ($AB$, $AC$, $BC$, \ldots).
+	}
+\end{bt}
+
+\begin{bt}
+	Vẽ đoạn thẳng $MN$ dài $5$\,cm.
+	\loigiai{
+		Dùng thước đo, xác định hai điểm $M$ và $N$ cách nhau $5$\,cm, nối lại được đoạn thẳng $MN$.
+	}
+\end{bt}
+
+\begin{bt}
+	Có mấy đoạn thẳng tạo thành từ $3$ điểm phân biệt $A$, $B$, $C$?
+	\loigiai{
+		Có $3$ đoạn thẳng: $AB$, $BC$, $CA$.
+	}
+\end{bt}
+
+%\newpage
+%\begin{center}
+%	{\bf BÀI TẬP VỀ NHÀ}\\[12pt]
+%	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+%\end{center}
+\subsection{Bài tập về nhà}
+\setcounter{bt}{0}
+\begin{bt}
+	Vẽ các đoạn thẳng $AB$, $BC$, $CA$ biết $AB = 3$\,cm, $BC = 4$\,cm, $CA = 5$\,cm.
+	\loigiai{
+		Dùng thước, vẽ lần lượt các đoạn $AB$, $BC$, $CA$ với độ dài đã cho.
+	}
+\end{bt}
+
+\begin{bt}
+	Gọi tên các đoạn thẳng tạo được từ $3$ điểm $A$, $B$, $C$.
+	\loigiai{
+		Có $3$ đoạn thẳng: $AB$, $BC$, $CA$.
+	}
+\end{bt}
+
+\begin{bt}
+	Cho ba điểm $A$, $B$, $C$. Vẽ thêm một điểm $D$ và vẽ tất cả các đoạn thẳng nối $D$ với $A$, $B$, $C$. Gọi tên các đoạn thẳng vừa vẽ.
+	\loigiai{
+		Các đoạn thẳng: $DA$, $DB$, $DC$.
+	}
+\end{bt}
+
+

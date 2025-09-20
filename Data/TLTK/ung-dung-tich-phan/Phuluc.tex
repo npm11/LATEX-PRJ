@@ -1,0 +1,421 @@
+\chapter*{MỘT SỐ ỨNG DỤNG TRONG CÁC BÀI TOÁN THI OLYMPIC}
+\addcontentsline{toc}{chapter}{Phụ lục: Một số ứng dụng trong các bài toán thi Olympic}
+\begin{ex}
+	Cho hàm số $f(x)$ khả vi trên $[0;1]$, có $f(0)=0$, $f(1)=1$, đồng thời $0\leq f(x)\leq 1$, $\forall x\in [0;1]$. Chứng minh $\exists a,b\in [0,1]$, $a\neq b$ để $f'(a)f'(b)=1$.
+	\loigiai{
+		Xét hàm $g(x)=f(x)+x-1$, ta có $g'(x)=f'(x)+1$ và có $g(0)=-1<0$, $g(1)=1>0$. Suy ra $\exists c\in (0;1)$ sao cho $g(c)=0$.\\
+		Từ đó theo định lý Lagrange $\exists a\in (0;c)$ sao cho $g'(a)\cdot c=g(c)-g(0)=1$ và $\exists b\in (c;1)$ sao cho $g'(b)\cdot (1-c)=g(1)-g(c)=1$.\\
+		Vậy tồn tại $a,b\in (0;1)$, $a\neq b$ sao cho $[f'(a)+1]c=[f'(b)+1](1-c)=1$\\
+		Suy ra $f'(a)=\dfrac{1-c}{c}$, $f'(b)=\dfrac{c}{1-c} \Rightarrow f'(a)\cdot f'(b)=1$.
+	}
+\end{ex}
+
+\begin{ex}
+	Chứng minh rằng tồn tại số thực $x\in (0;1)$ sao cho
+	\[
+	\int\limits_{x}^{1}\dfrac{t^{2000}}{(1+t)(1+t^{2})\cdots (1+t^{2001})}\mathrm{\,d}t = \dfrac{x^{2001}}{(1+x)(1+x^{2})\cdots(1+x^{2001})}
+	\]
+	\loigiai{
+		Xét các hàm số\\
+		$f(t)=\dfrac{t^{2000}}{(1+t)(1+t^{2})\cdots (1+t^{2001})}$, $t\in [0;1]$ và\\
+		$F(x)=x\dfrac{\mathrm{\,d}}{\mathrm{\,d}x}\left(\displaystyle\int\limits_{x}^{1}f(t)\mathrm{\,d}t\right)$, $x\in [0;1]$.\\
+		Ta có $F(0)=F(1)=0$ và do $f(t)$ liên tục trên $[0;1]$ nên $F(x)$ khả vi trong $(0;1)$. Theo định lý Rolle, tồn tại $x\in (0;1)$ để $F'(x)=0$. Thế mà\\
+		\begin{eqnarray*}
+			F'(x) &=& \dfrac{\mathrm{\,d}}{\mathrm{\,d}x}\left(x\displaystyle\int\limits_{x}^{1}f(t)\mathrm{\,d}t\right) = \displaystyle\int\limits_{x}^{1}f(t)\mathrm{\,d}t - x f(x)\\
+			&=& \displaystyle\int\limits_{x}^{1}\dfrac{t^{2000}}{(1+t)(1+t^{2})\cdots (1+t^{2001})}\mathrm{\,d}t - \dfrac{x^{2001}}{(1+x)(1+x^{2})\cdots(1+x^{2001})}
+		\end{eqnarray*}
+		Vậy ta có điều phải chứng minh.
+	}
+\end{ex}
+\begin{ex}
+	Cho hàm $f(x)$ liên tục trên đoạn $[-1;1]$, khả vi trong khoảng $(-1;1)$ và $f(-1)=f(1)=0$. Chứng minh rằng tồn tại $c\in (-1;1)$ sao cho
+	\[
+	f(c)=(1+c^{2})f'(c)
+	\]
+	{\itshape Gợi ý:} Xét hàm $g(x)=f(x)e^{-\arctan x}$ và áp dụng định lý Rolle.
+\end{ex}
+
+\begin{ex}
+	Cho dãy $\{u_{n}\}$ xác định như sau
+	\[
+	u_{1}=a\in\mathbb{R},\quad u_{n+1}=\dfrac{1}{2}\ln (1+u_{n}^{2}-2002),\quad n\geq 1
+	\]
+	Chứng minh rằng $\{u_{n}\}$ là một dãy hội tụ.
+	\loigiai{
+		Xét các hàm số\\
+		$f(x)=\dfrac{1}{2}\ln (1+x^{2}-2002)$, $x\in\mathbb{R}$ và $g(x)=x-f(x)$, $x\in\mathbb{R}$.\\
+		Ta thấy $f(x)$ và $g(x)$ liên tục trên $\mathbb{R}$ và có\\
+		$f'(x)=\dfrac{x}{1+x^{2}}\Rightarrow |f'(x)|=\dfrac{|x|}{1+x^{2}}\leq \dfrac{1}{2}$, $\forall x\in\mathbb{R}$.\\
+		$g'(x)=1-f'(x)=1-\dfrac{x}{1+x^{2}}=\dfrac{x^{2}-x+1}{1+x^{2}}>0$, $\forall x\in\mathbb{R}$.\\
+		Như thế $g(x)$ là hàm đơn điệu tăng thực sự trên $\mathbb{R}$.\\
+		Mặt khác, ta thấy $g(0)g(-2002)=-2002\cdot\ln (1+2002^{2})<0$ nên suy ra phương trình $g(x)=0$ hay phương trình $f(x)=x$ có duy nhất nghiệm $x=\alpha$.\\
+		Đến đây ta có $u_{n+1}-\alpha=f(u_{n})-f(\alpha)$.\\
+		Sử dụng định lý Lagrange cho hàm $f(x)$ ta thấy tồn tại $c\in\mathbb{R}$ sao cho\\
+		$f(u_{n})-f(\alpha)=f'(c)(u_{n}-\alpha)$, suy ra\\
+		$0\leq |u_{n+1}-\alpha|=|f(u_{n})-f(\alpha)|=|f'(c)||u_{n}-\alpha|\leq \dfrac{1}{2}|u_{n}-\alpha|$.\\
+		Từ đó dẫn đến\\
+		$0\leq |u_{n+1}-\alpha|\leq\dfrac{1}{2}|u_{n}-\alpha|\leq\cdots\leq \dfrac{1}{2^{n}}|u_{1}-\alpha|=\dfrac{1}{2^{n}}|a-\alpha|$.\\
+		Vậy ta được\\
+		$0\leq |u_{n}-\alpha|\leq \dfrac{1}{2^{n-1}}|a-\alpha|\to 0$ ($n\to\infty$), hay $\lim\limits_{n\to\infty}u_{n}=\alpha$.
+	}
+\end{ex}
+
+\begin{ex}
+	Cho hàm số $f(x)$ khả vi trên đoạn $[a;b]$ và thỏa mãn điều kiện
+	\[
+	f(a)=f(b)=0,\quad f(x)\neq 0,\ \forall x\in (a;b)
+	\]
+	Chứng minh rằng tồn tại dãy $\{x_{n}\}$, $x_{n}\in (a;b)$ sao cho
+	\[
+	\lim\limits_{n\to \infty}\dfrac{f'(x_{n})}{(\sqrt[n]{e}-1)f(x_{n})}=2002
+	\]
+	\loigiai{
+		Với mỗi $n\in\mathbb{N}$ ta xét hàm số $g_{n}(x)=e^{-\dfrac{2002x}{n}}f(x)$\\
+		Ta thấy rằng $g_{n}(x)$ khả vi trên đoạn $[a;b]$ và có $g_{n}(a)=g_{n}(b)=0$, nên theo định lý Rolle sẽ tồn tại $x_{n}\in (a;b)$ sao cho $g_{n}'(x_{n})=0$. Thế mà\\
+		\[
+		g'_{n}(x)=\dfrac{2002}{n}e^{-\frac{2002x}{n}}f(x)+e^{-\frac{2002x}{n}}f'(x)=e^{-\frac{2002x}{n}}\left[f'(x)-\dfrac{2002}{n}f(x)\right]
+		\]
+		nên từ việc $g'_{n}(x_{n})=0$ suy ra $f'(x_{n})-\dfrac{2002}{n}f(x_{n})=0$, hay $\dfrac{f'(x_{n})}{f(x_{n})}=\dfrac{2002}{n}$.\\
+		Mặt khác ta lại có
+		\[
+		\lim\limits_{n\to\infty}n(\sqrt[n]{e}-1)=\lim\limits_{n\to\infty}\dfrac{e^{\frac{1}{n}}-1}{\frac{1}{n}}=\lim\limits_{k\to 0}\dfrac{e^{k}-1}{k}=1\quad (k=\dfrac{1}{n})
+		\]
+		Từ đó dẫn đến
+		\[
+		\lim\limits_{n\to\infty}\dfrac{f'(x_{n})}{(\sqrt[n]{e}-1)f(x_{n})}=\lim\limits_{n\to\infty}\dfrac{2002}{n(\sqrt[n]{e}-1)}=2002
+		\]
+	}
+\end{ex}
+
+
+\begin{enumerate}
+%\item (Kiev-2002). Cho hàm $f(x)$ liên tục trên đoạn $[-1;1]$, khả vi trong khoảng $(-1;1)$ và $f(-1)=f(1)=0$. Chứng minh rằng tồn tại $c\in (-1;1)$ sao cho $$f(c)=(1+c^{2})f'(c)$$
+%{\itshape Gợi ý:} Xét hàm $g(x)=f(x)e^{-\arctan x}$ và áp dụng định lý Rolle.
+%\item (OLP-2002). Cho dãy $\{u_{n}\}$ xác định như sau $$u_{1}=a\in\mathbb{R}, u_{n+1}=\frac{1}{2}\ln (1+u_{n}^{2}-2002), n\geq 1$$
+%
+%Chứng minh rằng $\{u_{n}\}$ là một dãy hội tụ.
+%\loigiai{
+%Xét các hàm số
+%
+%$f(x)=\frac{1}{2}\ln (1+x^{2}-2002)$, $x\in\mathbb{R}$ và $g(x)=x-f(x)$, $x\in\mathbb{R}$.
+%
+%Ta thấy $f(x)$ và $g(x)$ liên tục trên $\mathbb{R}$ và có
+%
+%$f'(x)=\frac{1}{1+x^{2}}\Rightarrow |f'(x)|=\frac{|x|}{1+x^{2}}\leq \frac{1}{2}$, $\forall x\in\mathbb{R}$.
+%
+%$g'(x)=1-f'(x)=1-\frac{x}{1+x^{2}}=\frac{x^{2}-x+1}{1+x^{2}}>0$, $\forall x\in\mathbb{R}$.
+%
+%Như thế $g(x)$ là hàm đơn điệu tăng thực sự trên $\mathbb{R}$.
+%
+%Mặt khác, ta thấy $g(0)g(-2002)=-2002\cdot\ln (1+2002^{2})<0$ nên suy ra phương trình $g(x)=0$ hay phương trình $f(x)=x$ có duy nhất nghiệm $x=\alpha$.
+%
+%Đến đây ta có $u_{n+1}-\alpha=f(u_{n})-f(\alpha)$.
+%
+%Sử dụng định lý Lagrange cho hàm $f(x)$ ta thấy tồn tại $c\in\mathbb{R}$ sao cho
+%
+%$f(u_{n})-f(\alpha)=f'(c) (u_{n}-\alpha)$, suy ra 
+%
+%$0\leq |u_{n+1}-\alpha|=|f(u_{n})-f(\alpha)|=|f'(c)|\cdot|u_{n}-\alpha|\leq \frac{a}{2}|u_{n}-\alpha|$.
+%
+%Từ đó dẫn đến
+%
+%$0\leq |u_{n+1}-\alpha|\leq\frac{1}{2}|u_{n}-\alpha|\leq\ldots\leq \frac{1}{2^{n}}|u_{1}-\alpha|=\frac{1}{2^{n}}|a-\alpha|$.
+%
+%Vậy ta được
+%
+%$0\leq |u_{n}-\alpha|\leq \frac{1}{2^{n-1}}|a-\alpha|\to 0$ ($n\to\infty$) hay $\lim\limits_{n\to\infty}u_{n}=0$.
+%}
+%\item (OLP-2002). Cho hàm số $f(x)$ khả vi trên đoạn $[a;b]$ và thỏa mãn điều kiện $$f(a)=f(b)=0, f(x)\neq 0, \forall x\in (a;b)$$
+%
+%Chứng minh rằng tồn tại dãy $\{x_{n}\}$, $x_{n}\in (a;b)$ sao cho
+%$$\lim\limits_{n\to \infty}\frac{f'(x)}{(\sqrt[n]{e}-1)f(x_{n})}=2002$$
+%\loigiai{
+%Với mỗi $n\in\mathbb{N}$ ta xét hàm số $g_{n}(x)=e^{-\frac{2002x}{n}}f(x)$
+%
+%Ta thấy rằng $g_{n}(x)$ khả vi trên đoạn $[a;b]$ và có $g_{n}(a)=g_{n}(b)=0$, nên theo định lý Rolle sẽ tồn tại $x_{n}\in (a;b)$ sao cho $g_{n}'(x_{n})=0$. Thế mà
+%$$g'_{n}(x)=\frac{2002}{n}e^{-\frac{2002x}{n}}f(x)+e^{-\frac{2002x}{n}}f'(x)=e^{-\frac{2002x}{n}}\left[f'(x)-\frac{2002}{n}f(x)\right]$$
+%nên từ việc $g'_{n}(x_{n})=0$ suy ra $f'_{n}(x_{n})-\frac{2002}{n}f(x_{n})=0$, hay là $\frac{f'(x_{n})}{f(x_{n})}=\frac{2002}{n}$.
+%
+%Mặt khác ta lại có
+%$$\lim\limits_{n\to\infty}n(\sqrt[n]{e}-1)=\lim\limits_{n\to\infty}\frac{e^{\frac{1}{n}-1}}{\frac{1}{n}}=\lim\limits_{k\to 0}\frac{e^{k}-1}{k}=1, (k=\frac{1}{n})$$
+%
+%Từ đó dẫn đến 
+%$$\lim\limits_{n\to\infty}\frac{f'(x_{n})}{(\sqrt[n]{e}-1)f(x_{n})}=\lim\limits_{n\to\infty}\frac{2002}{n(\sqrt[n]{e}-1)}=2002$$
+%}
+\item Cho hàm $f(x)$ liên tục trên $[0;\pi]$, khả vi trong $(0;\pi)$ và thỏa mãn 
+$$f(0)=f(\pi), [f(x)]^{2}+[f'(x)]^{2}\neq 0, \forall x\in (0;\pi)$$
+Chứng minh rằng tồn tại $\alpha\in\left(0;\frac{\pi}{2}\right)$ sao cho $$\tan\alpha=\frac{f(2\alpha)+2f'(2\alpha)}{f(2\alpha)-2f'(2\alpha)}$$
+
+{\itshape Gợi ý.} Xét hàm $g(x)=f(x)\left(\sin\frac{x}{2}+\cos\frac{x}{2}\right)$ và sử dụng định lý Rolle.
+\item Cho hàm số $f(x)$ liên tục trên $[a;b]$, khả vi không triệt tiêu trong $(a;b)$. Chứng minh rằng tồn tại điểm $c\in (a;b)$ sao cho $$\frac{f'(c)}{f(c)}=\frac{1}{a-c}+\frac{1}{b-c}$$
+
+{\itshape Gợi ý.} Xét hàm $g(x)=(x-a)(x-b)f(x)$ và sử dụng định lý Rolle.
+\item Cho hàm số $f(x)$ liên tục trên đoạn $[a;b]$, ($a<b$), khả vi trong khoảng $(a;b)$. Chứng minh rằng tồn tại điểm $c\in (a;b)$ sao cho $$\frac{2}{a-c}<f'(c)<\frac{2}{b-c}$$
+
+\loigiai{
+Xét hàm số $g(x)=(x-a)(x-b)\exp\{f(x)\}$. Ta thấy $g(a)=g(b)=0$. Theo định lý Rolle tồn tại điểm $c\in (a;b)$ sao cho $g'(c)=0$. Thế mà
+\begin{align*}
+g'(x) &=(x-a)\exp\{f(x)\}+(x-b)\exp\{f(x)\}+(x-a)(x-b)f'(x)\exp\{f(x)\} \\
+&=[(2x-a-b)+(x-a)(x-b)f'(x)]\exp\{f(x)\}
+\end{align*}
+Nếu $g'(c)=0$ nghĩa là $[(2c-a-b)+(c-a)(c-b)f'(x)]\exp\{f(c)\}=0$
+
+Suy ra $(2c-a-b)+(c-a)(c-b)f'(c)=0$ hay $f'(c)=\frac{a+b-2c}{(a-c)(b-c)}$.
+
+Việc còn lại ta phải chứng minh $$\frac{2}{a-c}<f'(c)=\frac{a+b-2c}{(a-c)(b-c)}<\frac{2}{b-c}\qquad (*)$$
+Thật vậy, chú ý rằng $a-c<0$ và $b-c>0$ nên vế trái của $(*)$ là
+
+$\frac{2}{a-c}<\frac{a+b-2c}\Leftrightarrow 2(b-c)>a+b-2c\Leftrightarrow b>a$ đúng.
+
+còn vế phải của $(*)$ là
+
+$\frac{a+b-2c}{(a-c)(b-c)}<\frac{2}{b-c}\Leftrightarrow a+b-2c>2(a-c)\Leftrightarrow b>a$ đúng.
+}
+\item Cho hàm $f: [a;b]\to \mathbb{R}$ khả vi với $f(x)\neq k\pi$, $k\in\mathbb{Z}$, $\forall x\in [a;b]$.
+
+Chứng minh rằng tồn tại $c\in (a;b)$ sao cho $$\frac{2}{a-c}<f'(c)\cdot \cot [f(c)]<\frac{2}{b-c}$$
+{\itshape Gợi ý.} Sử dụng định lý Rolle cho hàm $$g(x)=(x-a)(x-b)\sin [f(x)], x\in [a;b]$$
+ta suy ra tồn tại $c\in (a;b)$ sao cho $$f'(x)\cot [f(c)]=\frac{1}{a-c}+\frac{1}{b-c}$$
+từ đó ta suy ra điều phải chứng minh.
+\item (OLP-2003). Cho hàm số $f(x)$ khả vi trên $[a;b]$, $(a<b)$ và thỏa mãn các điều kiện $$f(a)=\frac{1}{2}(a-b), f(b)==\frac{1}{2}(b-a), f\left(\frac{a+b}{2}\right)\neq 0$$
+Chứng minh rằng tồn tại các số $c_{1}$, $c_{2}$, $c_{3}$ phân biệt thuộc $(a;b)$ để $$f'(c_{1})f'(c_{2})f'(c_{3})=1.$$
+\loigiai{
+Theo định lý Lagrange, tồn tại $c_{1}\in (a;b)$ sao cho $$f'(c_{1})=\frac{f(b)-f(a)}{b-a}=\frac{\frac{1}{2}(b-a)-\frac{1}{2}(a-b)}{b-a}=1$$
+Xét hàm $g(x)=f(x)+x-\frac{a+b}{2}$, ta có $g(a)g(b)=-(b-a)^{2}<0$. Suy ra tồn tại $x_{0}\in (a;b)$ sao cho $g(x_{0})$, hay $f(x_{0})=\frac{a+b}{2}-x_{0}$.
+
+Chú ý rằng do $f\left(\frac{a+b}{2}\right)\neq 0$ nên suy ra $x_{0}\neq \frac{a+b}{2}$.
+
+Đến đây theo định lý Lagrange, tồn tại $c_{2}\in (a;x_{0})$ sao cho $$f'(c_{2})=\frac{f(x_{0})-f(a)}{x_{0}-a}=\frac{\frac{a+b}{2}-x_{0}-\frac{a-b}{2}}{x_{0}-a}=\frac{b-x_{0}}{x_{0}-a}\neq 1, \left(x_{0}\neq \frac{a+b}{2}\right)$$
+Vẫn theo định lý Lagrange, tồn tại $x_{3}\in (x_{0};b)$ sao cho $$f'(c_{3})=\frac{f(b)-f(x_{0})}{b-x_{0}}=\frac{\frac{b-a}{2}-\frac{a+b}{2}+x_{0}}{b-x_{0}}=\frac{b-x_{0}}{x_{0}-a}\neq 1, \left(x_{0}\neq\frac{a+b}{2}\right)$$
+Rõ ràng là $c_{2}\neq c_{3}$ và $f'(c_{2})f'(c_{3})=1$. Đồng thời $c_{2}\neq c_{1}$ và $c_{3}\neq c_{1}$, vì nếu chẳng hạn $c_{2}=c_{1}$ thì $f'(c_{2})=f'(c_{1})=1$ là mâu thuẫn với $f'(c_{2})\neq 1$.
+
+Vậy tồn tại $c_{1}$, $c_{2}$, $c_{3}$ phân biệt thuộc $(a;b)$ để $f'(c_{1})f'(c_{2})f'(c_{3})=1$.
+}
+\item Cho hàm $f$ khả vi trên $[0;1]$ và thỏa mãn $f(0)=0$, $f(1)=1$. Chứng minh rằng với $\alpha$, $\beta>0$, tồn tại $c_{1}$, $c_{2}\in (0;a)$, $c_{1}\neq c_{2}$ sao cho $$\frac{\alpha}{f'(c_{1})}+\frac{\beta}{f'(c_{2})}=\alpha+\beta$$
+\loigiai{
+Xét hàm $g(x)=f(x)-\frac{\alpha}{\alpha+\beta}$.
+
+Ta thấy $g(0)=-\frac{\alpha}{\alpha+\beta}<0$, $g(1)=\frac{\beta}{\alpha+\beta}>0$.
+
+Suy ra tồn tại $c\in (0;1)$ để $g(c)=0$, tức $f(c)=\frac{\alpha}{\alpha+\beta}$.
+
+Dùng định lý Lagrange cho $f$ trên $[0;c]$ thì tồn tại $c_{1}\in (0;c)$ sao cho $$f'(c_{1})=\frac{f(c)-f(0)}{c-0}=\frac{\alpha}{(\alpha+\beta)c}$$
+Dùng định lý Lagrange cho $f$ trên $[c;1]$ thì tồn tại $c_{2}\in (c;1)$ sao cho $$f'(c_{2})=\frac{f(1)-f(c)}{1-c}=\frac{\beta}{(\alpha+\beta)(1-c)}$$
+Dẫn tới $$\frac{\alpha}{f'(c_{1})}=(\alpha+\beta)c, \frac{\beta}{f'(c_{2})}=(\alpha+\beta)(1-c)$$
+Từ đây rõ ràng $c_{1}\neq c_{2}$ và suy ra điều phải chứng minh.
+
+Lấy $\beta=1-\alpha$ ta sẽ có bài thi OLP-2008 tại Nha Trang.
+\begin{itemize}
+\item (OLP-2008 Nha Trang). Cho hàm $f(x)$ liên tục trên $[0;1]$, khả vi trong $(0;1)$ và thỏa mãn $f(0)=0$, $f(1)=1$.
+
+Chứng minh rằng với mỗi $\alpha\in (0;1)$ tồn tại $x_{1}$, $x_{2}\in (0;1)$, $x_{1}\neq x_{2}$ sao cho $$\frac{\alpha}{f'(x_{1})}+\frac{\beta}{f'(x_{2})}=1$$
+\item Có thể mở rộng bài toán như sau:
+
+Cho hàm $f(x)$ khả vi trên $[0;1]$ và thỏa mãn $f(0)=0$, $f(1)=1$.
+
+Chứng minh rằng với các số dương $\alpha_{1}$, $\alpha_{2}$,\ldots, $\alpha_{n}$ cho trước, tồn tại các điểm phân biệt $x_{1}$, $x_{2}$,\ldots, $x_{n}\in [0;1]$ sao cho $$\sum\limits_{k=1}^{n}\frac{\alpha_{k}}{f'(x_{k})}=\sum\limits_{k=1}^{n}\alpha_{k}$$
+\item Bài toán tương tự
+
+Cho hàm $f(x)$ khả vi trên $[0;1]$ thỏa mãn $f(0)=0$, $f(1)=1$.
+
+1) Chứng tỏ rằng với mỗi $n\in\mathbb{N}$ tồn tại $x_{1}$, $x_{2}$,\ldots, $x_{n}\in [0;1]$ phân biệt sao cho $$\frac{1}{f'(x_{1})}+\frac{1}{f'(x_{2})}+\cdots+\frac{1}{f'(x_{n})}=n$$
+2) Chứng tỏ rằng với $n\in\mathbb{N}$ tồn tại $c_{1}$, $c_{2}$,\ldots, $c_{n}\in (0;1)$ phân biệt sao cho $$f'(c_{1})f'(c_{2})\ldots f'(c_{n})=1$$
+\end{itemize}
+}
+\item Cho các số $m$, $n\in\mathbb{N}$. Chứng minh rằng $$\left(1+\frac{1}{m}\right)^{m+1}>\left(1+\frac{1}{n}\right)^{n}.$$
+\loigiai{
+Xét hàm $f(x)=\ln (x+1)$, $x>-1$.
+
+Lấy số $a>0$, áp dụng định lý Lagrange cho hàm $f$ trên đoạn $[0;a]$ ta thấy $\exists \xi\in (0;a)$ để $$\frac{\ln (1+a)}{a}=\frac{f(a)-f(0)}{a-0}=f'(\xi)=\frac{1}{1+\xi}\in\left(\frac{1}{1+a};1\right)$$
+Điều này dẫn đến $\frac{a}{1+a}<\ln (1+a)<a$, $\forall a>0\qquad (*)$.
+
+Lấy $a=\frac{1}{m}$ trong $(*)$ ta được $$\frac{1}{1+m}<\ln\left(1+\frac{1}{m}\right)<\frac{1}{m}\Rightarrow \ln\left(1+\frac{1}{m}\right)^{m+1}>1\Rightarrow \left(1+\frac{1}{m}\right)^{m+1}>e$$
+Lấy $a=\frac{1}{n}$ trong $(*)$ ta được $$\frac{1}{1+n}<\ln\left(1+\frac{1}{n}\right)<\frac{1}{n}\Rightarrow \ln\left(1+\frac{1}{n}\right)^{n}<1\Rightarrow \left(1+\frac{1}{n}\right)^{n}<e$$
+Từ đây suy ra bất đẳng thức cần chứng minh.
+}
+\item Cho số thực $\alpha\geq 0$. Tính giới hạn $\lim\limits_{n\to\infty}\frac{1^{\alpha}+2^{\alpha}+\cdots+n^{\alpha}}{n^{\alpha +1}}$
+
+\loigiai{
+Xét hàm số $f(t)=\frac{t^{\alpha+1}}{\alpha+1}$, $t\in\mathbb{R}$.
+
+Hàm này khả vi liên tục trên $\mathbb{R}$. Áp dụng định lý Lagrange cho $f(t)$ trên mỗi đoạn $[k-1;k]$, $k\in\mathbb{N}$ ta được $$\frac{k^{\alpha+1}}{\alpha+1}-\frac{(k-1)^{\alpha+1}}{\alpha+1}=\eta^{\alpha}, \eta\in (k-1;k)$$
+Chú ý rằng $(k-1)^{\alpha}<\eta^{\alpha}<k^{\alpha}$ ta có $$(k-1)^{\alpha}<\frac{k^{\alpha+1}}{\alpha+1}-\frac{(k-1)^{\alpha+1}}{\alpha+1}<k^{\alpha}$$
+Cho $k$ chạy từ $1$ đến $n$ và cộng lại ta được $$\sum\limits_{k=1}^{n}(k-1)^{\alpha}<\frac{n^{\alpha+1}}{\alpha+1}<\sum\limits_{k=1}^{n}k^{\alpha}$$
+Từ đây dễ dàng suy ra $$\frac{1}{\alpha+1}<\frac{1^{\alpha}+2^{\alpha}+\cdots+n^{\alpha}}{n^{\alpha+1}}<\frac{1}{\alpha+1}+\frac{1}{n}$$
+Đến đây sử dụng định lý kẹp về giới hạn ta được $$\lim\limits_{n\to\infty}\frac{1^{\alpha}+2^{\alpha}+\cdots+n^{\alpha}}{n^{\alpha+1}}=\frac{1}{\alpha+1}$$
+}
+\item Tính giới hạn: $\lim\limits_{n\to\infty}\left[\left(1+\frac{1}{n+1}\right)^{n+1}-\left(1+\frac{1}{n}\right)^{n}\right]\sqrt{n}.$
+\loigiai{
+Gọi $f(x)=\left(1+\frac{1}{x}\right)^{x}$, $x>0$. Ta có $\ln f(x)=x\ln\left(1+\frac{1}{x}\right)$.
+
+Suy ra $$\frac{f'(x)}{f(x)}=\ln\left(1+\frac{1}{x}\right)+x\cdot\frac{-\frac{1}{x^{2}}}{1+\frac{1}{x}}=\ln\left(1+\frac{1}{x}\right)-\frac{1}{x+1}$$
+Nên $f'(x)=f(x)\left[\ln\left(1+\frac{1}{x}\right)-\frac{1}{x+1}\right]=\left(1+\frac{1}{x}\right)^{x}\left[\ln\left(1+\frac{1}{x}\right)-\frac{1}{x+1}\right]$.
+
+Rõ ràng hàm $f(x)$ liên tục trên đoạn $[n;n+1]$, khả vi trong khoảng $(n;n+1)$. Theo định lý Lagrange tồn tại số $c_{n}\in (n;n+1)$ sao cho 
+$$f(n+1)-f(n)=f'(c_{n})=\left(1+\frac{1}{c_{n}}\right)^{c_{n}}\left[\ln \left(1+\frac{1}{c_{n}}\right)-\frac{1}{c_{n}+1}\right].$$
+Vì $n<c_{n}<n+1$ nên suy ra
+\begin{align*}
+\ln\left(1+\frac{1}{n+1}\right)-\frac{1}{n+1}&<\ln\left(1+\frac{1}{c_{n}}\right)-\frac{1}{c_{n}+1} \\
+&<\ln\left( 1+\frac{1}{n}\right)-\frac{1}{n+2} \\
+\left[\ln\left(1+\frac{1}{n+1}\right)-\frac{1}{n+1}\right]\sqrt{n}&<\left[\ln\left(1+\frac{1}{c_{n}}\right)-\frac{1}{c_{n}+1}\right]\sqrt{n} \\
+&<\left[\ln \left(1+\frac{1}{n}\right)-\frac{1}{n+2}\right]\sqrt{n} \\
+\left[\ln\left(1+\frac{1}{n+1}\right)^{n+1}-1\right]\frac{\sqrt{n}}{n+1}&<\left[\ln\left(1+\frac{1}{c_{n}}\right)-\frac{1}{c_{n}+1}\right]\sqrt{n} \\
+&<\left[\ln\left(1+\frac{1}{n}\right)^{n+2}-1\right]\frac{\sqrt{n}}{n+2} 
+\end{align*}
+Ta thấy
+\begin{align*}
+\lim\limits_{n\to\infty}\frac{\sqrt{n}}{n+1}&=\lim\limits_{n\to\infty}\frac{\sqrt{n}}{n+2},\quad \lim\limits_{n\to\infty}\ln\left(1+\frac{1}{n+1}\right)^{n+1}=\ln e=1. \\ 
+\lim\limits_{n\to\infty}\ln\left(1+\frac{1}{n}\right)^{n+2}&=\lim\limits_{n\to\infty}\ln\left[\left(1+\frac{1}{n}\right)^{n}\left(1+\frac{1}{n}\right)^{2}\right] \\
+&=\lim\limits_{n\to\infty}\left[\ln\left(1+\frac{1}{n}\right)^{n}+\ln\left(1+\frac{1}{n}\right)^{2}\right] \\
+&=\lim\limits_{n\to\infty}\ln\left(1+\frac{1}{n}\right)^{n}+\lim\limits_{n\to\infty}\ln\left(1+\frac{1}{n}\right)^{2}=\ln e+\ln 1=1
+\end{align*}
+Do đó $\lim\limits_{n\to\infty}\left[\ln\left(1+\frac{1}{n+1}\right)^{n+1}-1\right]\frac{\sqrt{n}}{n+1}=\lim\limits_{n\to\infty}\left[\ln\left(1+\frac{1}{n}\right)^{n+2}-1\right]\frac{\sqrt{n}}{n+2}=0$
+
+nên suy ra $\lim\limits_{n\to\infty}\left[\ln\left(1+\frac{1}{c_{n}}\right)-\frac{1}{c_{n}+1}\right]\sqrt{n}=0$
+
+Vì $n<c_{n}<n+1$ nên $c_{n}\to\infty$ khi $n\to\infty$, từ đó $\lim\limits_{n\to\infty}\left(1+\frac{1}{c_{n}}\right)^{c_{n}}=e$.
+
+Đến đây giới hạn cần tính sẽ là
+\begin{align*}
+\lim\limits_{n\to\infty}\left[f(n+1)-f(n)\right]\sqrt{n}&=\lim\limits_{n\to\infty}f'(c_{n})\sqrt{n}\\ 
+& =\lim\limits_{n\to\infty}\left(1+\frac{1}{c_{n}}\right)^{c_{n}}\left[\ln\left(1+\frac{1}{c_{n}}\right)-\frac{1}{c_{n}+1}\right]\sqrt{n} \\
+&=\lim\limits_{n\to\infty}\left(1+\frac{1}{c_{n}}\right)^{c_{n}}\cdot\lim\limits_{n\to\infty}\left[\ln\left(1+\frac{1}{c_{n}}\right)-\frac{1}{c_{n}+1}\right]\sqrt{n} \\
+&=e\cdot 0=0
+\end{align*}
+}
+\item Cho $f$, $g:[a;b]\to\mathbb{R}$ là các hàm khả vi thỏa mãn $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=0$. 
+
+Chứng minh rằng tồn tại $c\in (a;b)$ sao cho $$f'(c)\int\limits_{a}^{b}f(x)\mathrm{\ d}x+g'(c)\int\limits_{a}^{b}g(x)\mathrm{\ d}x=2f(c)g(c).$$
+
+{\itshape Lời giải 1.} Đặt $h(t)=\int\limits_{a}^{t}f(x)\mathrm{\ d}x\cdot\int\limits_{b}^{t}g(x)\mathrm{\ d}x$. Ta có $h(a)=h(b)=0$ nên theo định lý Rolle tồn tại $\xi \in (a;b)$ sao cho $h'(\xi)=0$. Ta thấy $$h'(t)=f(t)\int\limits_{b}^{t}g(x)\mathrm{\ d}x+g(t)\int\limits_{a}^{t}f(x)\mathrm{\ d}x$$
+và do điều kiện $\int\limits_{a}^{b}f(x)\mathrm{\ d}x=0$ ta có $h'(b)=0=h'(\xi)$, nên theo định lý Rolle tồn tại $c\in (\xi;b)\subset (a;b)$ sao cho $h''(c=0)$, tức là
+\begin{align*}
+h''(t)&=f'(t)\int\limits_{b}^{t}g(x)\mathrm{\ d}x+f(t)g(t)+g'(t)\int\limits_{a}^{t}f(x)\mathrm{\ d}x+g(t)f(t) \\ 
+& =2f(t)g(t)-f'(t)\int\limits_{t}^{b}g(x)\mathrm{\ d}x+g'(t)\int\limits_{a}^{t}f(x)\mathrm{\ d}x \\
+0=h''(c)&=2f(c)g(c)-f'(c)\int\limits_{c}^{b}g(x)\mathrm{\ d}x+g'(c)\int\limits_{a}^{c}f(x)\mathrm{\ d}x \\
+&=2f(c)g(c)-f'(c)\int\limits_{c}^{b}g(x)\mathrm{\ d}x+g'(c)\left[\int\limits_{a}^{b}f(x)\mathrm{\ d}x-\int\limits_{c}^{b}f(x)\mathrm{\ d}x\right] \\
+&=2f(c)g(c)-f'(c)\int\limits_{c}^{b}g(x)\mathrm{\ d}x-g'(c)\int\limits_{c}^{b}f(x)\mathrm{\ d}x
+\end{align*}
+Điều này dẫn đến $f'(c)\int\limits_{c}^{b}f(x)\mathrm{\ d}x+g'(c)\int\limits_{c}^{b}g(x)\mathrm{\ d}x=2f(c)g(c)$.
+
+{\itshape Lời giải 2.} Xét các hàm $F$, $G$, $H:[a;b]\to \mathbb{R}$ như sau:
+$$F(x)=\int\limits_{x}^{b}f(t)\mathrm{\ d}t;\qquad G(x)=\int\limits_{x}^{b}g(t)\mathrm{\ d}t;\qquad H(x)=F(x)G(x),\quad x\in [a;b].$$
+Ta thấy $F(a)=F(b)=0$ và $G(b)=H(a)=H(b)=0$. Áp dụng định lý Rolle cho hàm $H$ thì tồn tại $x_{0}\in (a;b)$ sao cho $H'(x_{0})=0$.
+
+Mặt khác $H'(x)=F'(x)G(x)+F(x)G'(x)=-f(x)G(x)-F(x)g(x)$, nên $H'(b)=0$.
+
+Áp dụng định lý Rolle cho hàm $H'$ trên đoạn $[x_{0};b]$ thì tồn tại $c\in (x_{0};b)\subset (a;b)$ sao cho $H''(c)=0$. Lại có 
+\begin{align*}
+H''(x)&=f'(x)G(x)+f(x)g(x)-g'(x)H(x)+f(x)g(x) \\ 
+& =2f(x)g(x)-f'(x)\int\limits_{x}^{b}g(t)\mathrm{\ d}t-g'(x)\int\limits_{x}^{b}f(t)\mathrm{\ d}t
+\end{align*}
+Do đó với $x=c$ ta được $$f'(c)\int\limits_{c}^{b}g(x)\mathrm{\ d}x+g'(c)\int\limits_{c}^{b}f(x)\mathrm{\ d}x=2f(c)g(c)$$
+{\itshape Lời giải 3.} Xét hàm $$F(x)=\int\limits_{b}^{x}f(t)\mathrm{\ d}t;\qquad G(x)=\int\limits_{b}^{x}g(t)\mathrm{\ d}t,\qquad H(x)=f(x)G(x)+F(x)g(x)$$
+Ta có $F'(x)=f(x)$, $G'(x)=g(x)$, $F(a)=F(b)=G(b)=0$ và $$H'(x)=f'(x)G(x)+g'(x)F(x)+2f(x)g(x)$$
+Dùng tích phân ta được
+\begin{align*}
+\int\limits_{a}^{b}H(x)\mathrm{\ d}x&=\int\limits_{a}^{b}f(x)G(x)\mathrm{\ d}x+\int\limits_{a}^{b}g(x)F(x)\mathrm{\ d}x \\ 
+& =F(x)G(x)\Bigm\vert^{b}_{a} -\int\limits_{a}^{b}g(x)F(x)\mathrm{\ d}x+\int\limits_{a}^{b}g(x)F(x)\mathrm{\ d}x \\
+&=F(x)G(x)\Bigm\vert^{b}_{a}=0
+\end{align*}
+Dẫn đến $H(\xi)=0$ với $\xi\in (a;b)$ nào đó. Hiển nhiên là $H(b)=0$. Theo định lý Rolle tồn tại $c\in (\xi b)\subset (a;b)$, $H'(c)=0$ sao cho
+\begin{align*}
+0=H'(c)&=f'(c)G(c)+g'(c)F(c)+2f(c)g(c) \\ 
+& =f'(c)\int\limits_{b}^{c}g(x)\mathrm{\ d}x+g'(c)\int\limits_{b}^{c}f(x)\mathrm{\ d}x+2f(c)g(c) \\
+&=-f'(c)\int\limits_{c}^{b}g(x)\mathrm{\ d}x-g'(c)\int\limits_{c}^{b}f(x)\mathrm{\ d}x+2f(c)g(c)
+\end{align*}
+Điều này hoàn thành chứng minh.
+\item (OLP-2009). Cho $P(x)$ là đa thức bậc $n$ với hệ số thực. Chứng minh rằng phương trình $P(x)=2^{x}$ có không quá $n+1$ nghiệm thực phân biệt.
+\loigiai{
+Xét hàm số $f(x)=P(x)-2^{x}$. Giả sử phương trình $f(x)=0$ có quá $n+1$ nghiệm thực phân biệt (tức là có ít nhất $n+2$ nghiệm thực phân biệt).
+
+Theo định lý Rolle phương trình $f'(x)=P'(x)-2^{x}\ln 2=0$ có ít nhất $n$ nghiệm thực phân biệt,\ldots, phương trình $f^{(n-1)}(x)=P^{(n-1)}(x)-2^{x}(\ln 2)^{n-1}=0$ có ít nhất $3$ nghiệm thực phân biệt.
+
+Cuối cùng phương trình $f^{(n)}(x)=P^{(n)}(x)-2^{x}(\ln 2)^{n}$ có ít nhất hai nghiệm thực phân biệt. Tuy nhiên, giả sử $P(x)=a_{0}x^{n}+a_{1}x^{n-1}+\cdots+a_{n}$ thì phương trình $f^{(n)}(x)=P^{(n)}(x)-2^{x}(\ln 2)^{n}=0$ sẽ là phương trình $n!-2^{x}(\ln 2)^{n}=0$ chỉ có thể có nhiều nhất một nghiệm thực.
+
+Điều mâu thuẫn trên chứng tỏ phương trình $f(x)=0$ hay $P(x)=2^{x}$ có không quá $n+1$ nghiệm thực phân biệt.
+}
+\item (OLP-2009). Cho hàm $f(x)$ khả vi cấp hai trên $[0;1]$ và $f''(x)\geq 0$, $\forall x\in [0;1]$. Chứng minh rằng $$2\int\limits_{0}^{1}f(x)\mathrm{\ d}x\geq 3\int\limits_{0}^{1}f(x^{2})\mathrm{\ d}x-f(0).$$
+\loigiai{
+Vì $f''(x)\geq 0$, $\forall x\in [0;1]$ nên $f'(x)$ đơn điệu tăng trên $[0;1]$.
+
+Với mỗi $x\in (0;1)$ thì $x^{2}\in (0;1)$ và $x>x^{2}$.
+
+Áp dụng định lý Lagrange cho hàm $f$ trên $[x^{2};x]$ ta được $$\frac{f(x)-f(x^{2})}{x-x^{2}}=f'(t),\quad t\in (x^{2};x)$$
+Vì $f'(t)\geq f'(t^{2})$ và $x-x^{2}>0$ nên $f(x)-f(x^{2})\geq (x-x^{2})f'(x^{2})$.
+
+Từ đó dẫn đến $$\int\limits_{0}^{1}[f(x)-f(x^{2})]\mathrm{\ d}x\geq \int\limits_{0}^{1}(x-x^{2})f'(x^{2})\mathrm{\ d}x$$
+nên $$\int\limits_{0}^{1}f(x)\mathrm{\ d}x-\int\limits_{0}^{1}f(x^{2})\mathrm{\ d}x\geq \frac{1}{2}\int\limits_{0}^{1}(1-x)2xf'(x^{2})\mathrm{\ d}x$$
+Dùng tích phân từng phần với $u=1-x$, $\mathrm{\ d}u=-\mathrm{\ d}x$ và $\mathrm{\ d}v=2xf'(x^{2})\mathrm{\ d}x$, $v=f(x^{2})$ thì tích phân ở vế phải trở thành $$\int\limits_{0}^{1}(1-x)2xf(x^{2})\mathrm{\ d}x=(1-x)f(x^{2})\Bigm\vert^{1}_{0}+\int\limits_{0}^{1}f(x^{2})\mathrm{\ d}x=-f(0)+\int\limits_{0}^{1}f(x^{2})\mathrm{\ d}x.$$
+Vì thế ta suy ra 
+\begin{align*}
+\int\limits_{0}^{1}f(x)\mathrm{\ d}x-\int\limits_{0}^{1}f(x^{2})\mathrm{\ d}x&\geq \frac{1}{2}\left[ -f(0)+\int\limits_{0}^{1}f(x^{2})\mathrm{\ d}x\right] \\ 
+2\int\limits_{0}^{1}f(x)\mathrm{\ d}x& \geq 3\int\limits_{0}^{1}f(x^{2})\mathrm{\ d}x-f(0)
+\end{align*}
+}
+\item (OLP-2012). Cho hàm $f(x)$ liên tục trên $[0;2012]$ và thỏa mãn $f(x)+f(2012-x)=0$, $\forall x\in [0;2012]$
+
+Chứng minh $\int\limits_{0}^{2012}f(x)\mathrm{\ d}x=0$ và phương trình 
+
+$(x-2012)f(x)=2012\int\limits_{0}^{2012-x}f(t)\mathrm{\ d}t$ có nghiệm trong $(0;2012)$.
+\loigiai{
+Từ giả thiết ta có $f(x)=-f(2012-x)$, $\forall x\in [0;2012]$ nên
+\begin{align*}
+\int\limits_{0}^{2012}f(x)\mathrm{\ d}x&=-\int\limits_{0}^{2012}f(2012-x)\mathrm{\ d}x \\ 
+& =-\int\limits_{0}^{2012}f(t)\mathrm{\ d}(2012-t) \\
+&=\int\limits_{2012}^{0}f(t)\mathrm{\ d}t =-\int\limits_{0}^{2012}f(t)\mathrm{\ d}t
+\end{align*}
+suy ra $\int\limits_{0}^{2012}f(x)\mathrm{\ d}x=0$.
+
+Đặt $g(x)=(2012-x)^{2012}\int\limits_{0}^{2012-x}f(t)\mathrm{\ d}t$, $x\in [0;2012]$.
+
+Ta có $g(0)=g(2012)=0$ và
+\begin{align*}
+g'(x)&=-2012(2012-x)^{2011}\int\limits_{0}^{2012-x}f(t)\mathrm{\ d}t -(2012-x)^{2012}f(2012-x).\\ 
+& =-(2012-x)^{2011}\left[2012\int\limits_{0}^{2012-x}f(t)\mathrm{\ d}t+(2012-x)f(2012-x)\right] \\
+&=-(2012-x)^{2011}\left[2012\int\limits_{0}^{2012-x}f(t)\mathrm{\ d}t-(2012-x)f(x)\right].
+\end{align*}
+Theo định lý Rolle tồn tại $c\in (0;2012)$ để $g'(c)=0$, suy ra $$(2012-c)f(c)=2012\int\limits_{0}^{2012-c}f(t)\mathrm{\ d}t$$
+và ta được điều cần chứng minh.
+}
+\item Cho $0<a<b$ và hàm $f:[a;b]\to \mathbb{R}$ liên tục.
+
+Chứng minh rằng tồn tại $c\in (a;b)$ sao cho $$2f(c)=\frac{1}{\sqrt{c}}\left[\frac{\sqrt{a}+\sqrt{c}}{a-c}+\frac{\sqrt{b}+\sqrt{c}}{b-c}\right]\int\limits_{a}^{c}f(x)\mathrm{\ d}x$$
+\loigiai{
+Xét hàm $$g(x)=(\sqrt{x}-\sqrt{a})(\sqrt{x}-\sqrt{b})\int\limits_{a}^{x}f(t)\mathrm{\ d}t,\quad x\in [a;b].$$
+Ta thấy $g(a)=g(b)=0$ và $$g'(x)=\frac{1}{2\sqrt{x}}\left[(\sqrt{x}-\sqrt{a})+(\sqrt{x}-\sqrt{b})\right]\int\limits_{a}^{c}f(x)\mathrm{\ d}x+(\sqrt{c}-\sqrt{a})(\sqrt{c}-\sqrt{b})f(c)=0$$
+suy ra
+\begin{align*}
+2f(c)&=\frac{1}{\sqrt{c}}\cdot\frac{(\sqrt{a}-\sqrt{c})+(\sqrt{b}-\sqrt{c})}{(\sqrt{a}-\sqrt{c})(\sqrt{b}-\sqrt{c})}\int\limits_{a}^{c}f(x)\mathrm{\ d}x.\\ 
+& =\frac{1}{\sqrt{c}}\left[\frac{\sqrt{a}+\sqrt{c}}{a-c}+\frac{\sqrt{b}+\sqrt{c}}{b-c}\right]\int\limits_{a}^{c}f(x)\mathrm{\ d}x
+\end{align*}
+}
+\item Cho $f(x)$, $g(x)$ là các hàm dương, liên tục trên $[a;b]$ và cho số thực $\alpha$. Chứng minh rằng tồn tại $c\in (a;b)$ sao cho $$\frac{f(c)}{\int\limits_{a}^{c}f(x)\mathrm{\ d}x}-\frac{g(c)}{\int\limits_{c}^{b}g(x)\mathrm{\ d}x}=\alpha.$$
+\loigiai{
+Xét $h(x)=e^{-\alpha x}\int\limits_{a}^{x}f(t)\mathrm{\ d}t\int\limits_{x}^{b}g(t)\mathrm{\ d}t$, $x\in [a;b]$. Ta có $h(a)=h(b)=0$ và
+\begin{align*}
+h'(x)&=-\alpha e^{-\alpha x}\int\limits_{a}^{x}f(t)\mathrm{\ d}t\int\limits_{x}^{b}g(t)\mathrm{\ d}t+e^{-\alpha x}f(x)\int\limits_{x}^{b}g(t)\mathrm{\ d}t-e^{-\alpha x}g(x)\int\limits_{a}^{x}f(t)\mathrm{\ d}t. \\ 
+& -e^{-\alpha x}\left[\alpha \int\limits_{a}^{x}f(t)\mathrm{\ d}t\int\limits_{x}^{b}g(t)\mathrm{\ d}t-f(x)\int\limits_{x}^{b}g(t)\mathrm{\ d}t+g(x)\int\limits_{a}^{x}f(t)\mathrm{\ d}t\right]
+\end{align*}
+Sử dụng định lý Rolle thì tồn tại $c\in (a;b)$ để $h'(c)=0$.
+
+Chú ý $e^{-\alpha x}$, $f(x)$, $g(x)$ là các hàm dương, ta suy ra $$\alpha\int\limits_{a}^{c}f(t)\mathrm{\ d}t\int\limits_{c}^{b}g(t)\mathrm{\ d}t-f(x)\int\limits_{x}^{c}g(t)\mathrm{\ d}t+g(x)\int\limits_{a}^{c}f(t)\mathrm{\ d}t=0.$$
+hay là $\frac{f(c)}{\int\limits_{a}^{c}f(x)\mathrm{\ d}x}-\frac{g(c)}{\int\limits_{c}^{b}g(x)\mathrm{\ d}x}=\alpha.$
+}
+\item Hàm $f: [a;b]\to \mathbb{R}$, ($0<a<b$) liên tục trên $[a;b]$ và khả vi trong $(a;b)$. Chứng minh rằng tồn tại $\alpha$, $\beta\in (a;b)$ sao cho
+1) $f'(\alpha)=\frac{1}{a+b}+\frac{1}{a-\alpha}+\frac{1}{b-\alpha}$.
+2) $f'(\beta)=\frac{1}{a+b}+\left[f(\beta)+\frac{\beta}{a+b}\right]\left(\frac{1}{a-\beta}+\frac{1}{b-\beta}\right)$.
+{\itshape Gợi ý.} Xét các hàm 
+%1) $g(x)=(x-a)(x-b)\exp\{f(x)-\frac{x}{a+b}\}$.
+2) $h(x)=(a+b)(x-a)(x-b)f(x)+x(x-a)(x-b)$.
+\item Giả sử các hàm $f,g$ liên tục trên $[a;b]$ và khả vi trong $(a;b)$.
+Chứng minh rằng tồn tại $c\in (a;b)$ sao cho $$f'(c)(b-c)+g'(c)(c-a)=[g(b)-g(c)]+[f(c)-f(a)].$$
+{\itshape Gợi ý.} Sử dụng định lý Rolle cho hàm $$F(x)=[f(x)-f(a)](x-b)-[g(x)-g(b)](x-a).$$
+\item Cho $f(x)$ là hàm dương, liên tục trên $[a;b]$, khả vi trong $(a;b)$.
+%Chứng minh rằng tồn tại $c\in (a;b)$ sao cho $\frac{f(b)}{f(a)}=\exp\left\{ (b-a)\frac{f'(c)}{f(c)}\right\}.$
+\loigiai{
+Xét hàm $g(x)=\ln f(x)$. Ta có $g'(x)=\frac{f'(x)}{f(x)}.$
+Sử dụng định lý Lagrange ta thấy $\exists c\in (a;b)$ sao cho $$\frac{f'(c)}{f(c)}=g'(c)=\frac{g(b)-g(a)}{b-a}=\frac{\ln f(b)-\ln f(a)}{b-a}=\frac{\ln\frac{f(a)}{f(b)}}{b-a}.$$
+Suy ra $$\ln\frac{f(b)}{f(a)}=(b-a)\frac{f'(c)}{f(c)} \text{ hay } \frac{f(b)}{f(a)}=\exp\left\{ (b-a)\frac{f'(c)}{f(c)}\right\}.$$
+}
+\end{enumerate}

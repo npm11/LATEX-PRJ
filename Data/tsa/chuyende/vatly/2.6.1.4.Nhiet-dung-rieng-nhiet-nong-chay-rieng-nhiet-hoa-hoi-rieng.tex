@@ -1,0 +1,774 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{NHIỆT DUNG RIÊNG - NHIỆT NÓNG CHẢY RIÊNG - NHIỆT HÓA HƠI RIÊNG}
+	{2.6.1.4}
+	{\namhoc}
+\end{name}
+
+
+\subsubsection{Khái niệm nhiệt dung riêng.}
+Hệ thức tính nhiệt lượng trong quá trình truyền nhiệt để làm thay đổi nhiệt độ của vật là:
+\[ Q = mc\Delta T \]
+Trong đó: Q là nhiệt lượng vật cần nhận vào (J); m là khối lượng của vật (kg); $\Delta t$ là độ tăng nhiệt độ của vật (K). Với mỗi chất, hằng số trong hệ thức trên có tên là nhiệt dung riêng của chất làm vật, kí hiệu là c.
+\[ c = \dfrac{Q}{m\Delta T} \]
+đơn vị là J/kg.K.
+
+\subsubsection{Định nghĩa nhiệt dung riêng}
+Nhiệt dung riêng của một chất là nhiệt lượng cần truyền cho 1kg chất đó để làm cho nhiệt độ của nó tăng thêm 1$^{\circ}$C.
+\par Nhiệt dung riêng là một thông tin quan trọng được dùng trong khi thiết kế các hệ thống làm mát, sưởi ấm,...
+
+\begin{center}
+	\textbf{Nhiệt dung riêng của một số chất ở $0^{\circ}$C}
+	\begin{longtable}{|l|c|l|c|}
+		\hline
+		\textbf{Chất} & \textbf{Nhiệt dung riêng (J/kg.K)} & \textbf{Chất} & \textbf{Nhiệt dung riêng (J/kg.K)} \\
+		\hline
+		\endfirsthead
+		\hline
+		\textbf{Chất} & \textbf{Nhiệt dung riêng (J/kg.K)} & \textbf{Chất} & \textbf{Nhiệt dung riêng (J/kg.K)} \\
+		\hline
+		\endhead
+		Nhôm & $880$ & Nước & $4\,180$ \\
+		\hline
+		Đồng & $380$ & Nước biển & $3\,950$ \\
+		\hline
+		Chì & $126$ & Rượu & $2\,500$ \\
+		\hline
+		Nước đá & $1\,800$ & Thuỷ ngân & $140$ \\
+		\hline
+	\end{longtable}
+\end{center}
+
+\subsubsection{Thực hành đo nhiệt dung riêng của nước}
+\begin{enumerate}
+	\item Mục đích: Xác định nhiệt dung riêng của nước.
+	\item Dụng cụ thí nghiệm
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{-8};\def\ymin{0};\def\xmax{5};\def\ymax{7};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			+(-.2,3) coordinate (3)
+			(2,0) coordinate (1) 
+			+(.2,3) coordinate (2)
+			($(0)!2/3!(3)$) coordinate (4)
+			($(1)!2/3!(2)$) coordinate (5)
+			
+			;
+			%Lưới
+			\def\buoc{1}
+			%		\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			
+			\fill[cyan,opacity=.5] (4)[rounded corners=6pt]--(0)--(1)[rounded corners=0pt]--(5)--cycle;
+			
+			\draw[thick] (3)[rounded corners=6pt]--(0)--(1)[rounded corners=0pt]--(2)--cycle;
+			
+			\draw[decorate,decoration={zigzag,meta-segment length=1.5cm, amplitude = 0.1 cm,segment length=.1cm},black] (0.5,1) - - (1.5,1);
+			\draw[thick] (0.5,1)--++(0,2)
+			(1.5,1)--++(0,2)
+			;
+			
+			%Nút trên bình
+			\node[rectangle, fill = gray!90, anchor = south, outer sep = 0pt, minimum width = .2cm, minimum height = .5cm, rotate = 0] (n1) at (.5,3.28) {};
+			\node[rectangle, fill = gray!90, anchor = south, outer sep = 0pt, minimum width = .2cm, minimum height = .5cm, rotate = 0] (n2) at (1.5,3.28) {};
+			
+			%Nắp bình
+			\node[rectangle, line width = .2 mm, rounded corners = 0pt, draw = black, text = black, fill = gray!50, anchor = south, outer sep = 0pt, minimum width = 2.4cm, minimum height = .2cm, rotate = 0] (n) at (1,3) {};
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1.5cm, rotate = 0] (r) at (-3.5,1.5) {};
+			
+			\fill
+			(-4,2) circle (2pt)
+			(-4,1) circle (2pt)
+			(-3,2) circle (2pt)
+			(-3,1) circle (2pt)
+			;
+			%Dây nối tới oát kế
+			\draw[rounded corners=3pt,thick]
+			(n1.90)--(.5,4)--(-1,4)--++(0,-3)--++(-2,0)
+			;
+			\draw[rounded corners=3pt,thick]
+			(n2.90)--(1.5,5)--++(-3.5,0)--++(0,-3)--++(-1,0)
+			;
+			%Biến áp nguồn
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 2cm, rotate = 0] (r) at (-7.5,1.5) {};
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = white, anchor = center, outer sep = 0pt, minimum width = 1cm, minimum height = .2cm, rotate = 0] (r) at (-7.5,2) {};
+			\path
+			(-8,1.2) node {$+$}
+			(-7,1.2) node {$-$}
+			;
+			
+			\draw
+			(-8,.8) circle (1mm)
+			(-7,.8) circle (1mm)
+			(1,1)--++(-10:2) node[right] {Dây điện trở}
+			(2,3.2)--++(30:1) node[above] {Nhiệt lượng kế}
+			;
+			\draw[thick]
+			(-6,2)--(-4,2)
+			(-6,1)--(-4,1)
+			;
+			\path
+			(-3.5,2.5) node {Oát kế}
+			(-7.5,3) node {Biến áp nguồn}
+			;
+			
+			
+			
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Bình đun.
+		\item Bộ đo công suất nguồn điện (oát kế) có tích hợp chức năng đo thời gian.
+		\item Nhiệt kế điện tử hoặc cảm biến điện tử hoặc cảm biến nhiệt độ có thang đo từ $-20^{\circ}$C đến $110^{\circ}$C và độ phân giải $\pm 0{,}1^{\circ}$C.
+		\item Nhiệt lượng kế bằng nhựa có vỏ xốp, kèm điện trở nhiệt (gắn ở trong bình).
+		\item Cân điện tử (hoặc bình đong).
+		\item Các dây nối.
+	\end{itemize}
+	\item Tiến hành thí nghiệm
+	\begin{itemize}
+		\item Đo khối lượng nước và đổ nước vào bình nhiệt lượng kế. Sao cho toàn bộ điện trở nhiệt chìm trong nước, xác định khối lượng nước này.
+		\item Cắm đầu đo của nhiệt kế vào nhiệt kế vào nhiệt lượng kế và nguồn điện.
+		\item Nối oát kế với nhiệt lượng kế và nguồn điện.
+		\item Bật nguồn điện.
+		\item Khuấy liên tục để nước nóng đều. Cứ sau mỗi khoảng thời gian 3 phút đọc công suất dòng điện từ oát kế, nhiệt độ từ nhiệt kế rồi điền kết quả vào vở theo mẫu tương tự Bảng số liệu dưới.
+		\begin{center}
+			Bảng số liệu thực nghiệm đo nhiệt độ, thời gian và công suất, với khối lượng nước $m=0{,}15$.
+			\begin{longtable}{|c|c|c|}
+				\hline
+				\textbf{Nhiệt độ ($t$/$^{\circ}$C)} & \textbf{Thời gian ($\tau$/s)} & \textbf{Công suất ($\mathscr{P}$/W)} \\
+				\hline
+				\endfirsthead
+				\hline
+				\textbf{Nhiệt độ ($t$/$^{\circ}$C)} & \textbf{Thời gian ($\tau$/s)} & \textbf{Công suất ($\mathscr{P}$/W)} \\
+				\hline
+				\endhead
+				\hline
+				\endfoot
+				\endlastfoot
+				$25{,}2$ & $60$ & $15{,}04$ \\
+				\hline
+				$25{,}4$ & $120$ & $15{,}07$ \\
+				\hline
+				$27{,}0$ & $180$ & $15{,}03$ \\
+				\hline
+				$28{,}7$ & $240$ & $15{,}94$ \\
+				\hline
+				$31{,}2$ & $300$ & $15{,}84$ \\
+				\hline
+				$32{,}3$ & $360$ & $15{,}94$ \\
+				\hline
+				$33{,}8$ & $420$ & $15{,}94$ \\
+				\hline
+			\end{longtable}
+		\end{center}
+		\item Tắt nguồn điện.
+	\end{itemize}
+	\item Kết quả thí nghiệm
+	\begin{itemize}
+		\item Vẽ đồ thị.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Gán số liệu.
+				\def\xmin{0};\def\ymin{0};\def\xmax{5.5};\def\ymax{5};
+				\def\teny{$t$ ($^\circ$C)}
+				\def\tenx{$\tau$ (s)}
+				%Lưới
+				\def\buoc{.5}
+				\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+				%Trục Oxy.
+				\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+				\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+				%Gán tọa độ.
+				\path
+				(0,0) coordinate (0)
+				(.5,1.5) coordinate (1)
+				($(0)!(1)!(y)$) coordinate (1y) node[left] {$t_M$}
+				($(0)!(1)!(x)$) coordinate (1x) node[below] {$\tau_M$}
+				(4.5,3.5) coordinate (2)
+				($(0)!(2)!(y)$) coordinate (2y) node[left] {$t_N$}
+				($(0)!(2)!(x)$) coordinate (2x) node[below] {$\tau_N$}
+				;
+				%Số liệu
+				\foreach \x/\y in {1/1.8,2/2.4,3/2.8,4/3.2} \fill (\x,\y) circle (1.5pt);
+				%Các đường nét đứt kí hiệu
+				\foreach \x/\y in {1y/1x,2y/2x} \draw[dashed,thin] (\x)-|(\y);
+				%Vẽ đồ thị.
+				\foreach \x/\y in {1/2}
+				%ĐOẠN THẲNG - KHÔNG MŨI TÊN
+				\draw[thick,orange,shorten <= -2mm, shorten >= -2mm] (\x) --(\y);
+				%Nhãn trên các trục Ox
+				\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+				%Nhãn trên các trục Oy
+				\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+				%Kí hiệu điểm
+				\foreach \x/\g/\l in {0/-135/O,1/90/M,2/90/N}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+			\end{tikzpicture}
+			
+		\end{center}
+		\item Xác định nhiệt dung riêng của nước qua độ dốc của đồ thị.
+		\[
+		\text{Độ dốc}=\dfrac{\Delta t}{\Delta \tau}=\dfrac{t_N-t_M}{\tau_N-\tau_M}
+		\]
+		\item Xác định nhiệt dung riêng của nước bằng công thức:
+		\[ c = \dfrac{\overline{\mathscr{P}}\Delta \tau}{m \Delta t}=\dfrac{\overline{\mathscr{P}}(\tau_N-\tau_M) }{m (t_N-t_M)} \]
+		\item Tính sai số tuyệt đối của phép đo nhiệt dung riêng của nước.
+		\item So sánh giá trị nhiệt dung riêng xác định bằng hai cách đã thực hiện.
+	\end{itemize}
+\end{enumerate}
+
+\subsubsection{Nhiệt nóng chảy riêng}
+\begin{enumerate}
+	\item \textbf{Công thức tính nhiệt lượng trong quá trình nóng chảy.}\\
+	Công thức tính nhiệt lượng cần truyền để làm vật nóng chảy hoàn toàn ở nhiệt độ nóng chảy (nhiệt độ không đổi) là:
+	\[
+	Q = \lambda m
+	\]
+	Trong đó:
+	\begin{itemize}
+		\item $Q$ là nhiệt lượng vật cần thu vào (J);
+		\item $m$ là khối lượng của vật (kg);
+		\item $\lambda$ là nhiệt nóng chảy riêng của chất, có đơn vị là J/kg.
+	\end{itemize}
+	\item \textbf{Nhiệt nóng chảy riêng.}\\
+	Nhiệt nóng chảy riêng của một chất là nhiệt lượng cần thiết để làm nóng chảy hoàn toàn một đơn vị khối lượng của chất đó ở nhiệt độ nóng chảy.
+	\[
+	\lambda = \dfrac{Q}{m}
+	\]
+	Đơn vị của nhiệt nóng chảy riêng là J/kg.
+	\begin{center}
+		\begin{longtable}{|l|c|c|}
+			\caption{Giá trị gần đúng của nhiệt nóng chảy riêng của một số chất ở nhiệt độ nóng chảy và áp suất tiêu chuẩn}\\
+			\hline
+			\textbf{Chất} & \textbf{Nhiệt độ nóng chảy ($^{\circ}$C)} & \textbf{Nhiệt nóng chảy riêng (J/kg)} \\
+			\hline
+			\endfirsthead
+			\hline
+			\textbf{Chất} & \textbf{Nhiệt độ nóng chảy ($^{\circ}$C)} & \textbf{Nhiệt nóng chảy riêng (J/kg)} \\
+			\hline
+			\endhead
+			\hline
+			\endfoot
+			\endlastfoot
+			Nước đá & $0$ & $3{,}34\cdot10^{5}$ \\
+			\hline
+			Sắt & $1\,535$ & $2{,}27\cdot10^{5}$ \\
+			\hline
+			Đồng & $1\,084$ & $1{,}80\cdot10^{5}$ \\
+			\hline
+			Chì & $327$ & $0{,}25\cdot10^{5}$ \\
+			\hline
+		\end{longtable}
+	\end{center}
+\end{enumerate}
+\subsection{Thực hành đo nhiệt nóng chảy riêng}
+\begin{enumerate}
+	\item \textbf{Mục đích thí nghiệm.}\\
+	Xác định nhiệt nóng chảy riêng của nước đá.
+	\item \textbf{Dụng cụ thí nghiệm.}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{-8};\def\ymin{-4};\def\xmax{5};\def\ymax{7};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			+(-.2,3) coordinate (3)
+			(2,0) coordinate (1) 
+			+(.2,3) coordinate (2)
+			($(0)!2/3!(3)$) coordinate (4)
+			($(1)!2/3!(2)$) coordinate (5)
+			
+			;
+			%Lưới
+			\def\buoc{1}
+			%			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			
+			\fill[cyan,opacity=.5] 
+			(.4,.6) circle (5pt)
+			(.8,.8) circle (5pt)
+			(.55,1.7) circle (5pt)
+			(.65,1.12) circle (5pt)
+			(1.67,1.8) circle (5pt)
+			(1.8,1.3) circle (5pt)
+			(1.85,.9) circle (5pt)
+			(1.5,.7) circle (5pt)
+			(1.65,.3) circle (5pt)
+			(1.3,.2) circle (5pt)
+			(1.5,.7) circle (5pt)
+			(1.4,1.5) circle (5pt)
+			(.6,.2) circle (5pt)
+			(0.1,1.9) circle (5pt)
+			(.2,1.12) circle (5pt)
+			(1,1.85) circle (5pt)
+			
+			;
+			
+			\draw[thick] (3)[rounded corners=6pt]--(0)--(1)[rounded corners=0pt]--(2)--cycle;
+			
+			\draw[decorate,decoration={zigzag,meta-segment length=1.5cm, amplitude = 0.1 cm,segment length=.1cm},black] (0.5,1) - - (1.5,1);
+			\draw[thick] (0.5,1)--++(0,2)
+			(1.5,1)--++(0,2)
+			;
+			%Bình hứng
+			\draw[thick] (-1,0)[rounded corners=6pt]--++(.2,-2)--++(3.6,0)[rounded corners=0pt]--++(.2,2);
+			\fill[white] (1,0) circle (4pt);
+			%Cân
+			\fill[gray!30]
+			(0,-2)--++(2,0)--++(0,-.2)--++(-.8,0)--++(0,-.2)--++(-.4,0)--++(0,.2)--++(-.8,0)--cycle
+			;
+			\draw[black]
+			(0,-2)--++(2,0)--++(0,-.2)--++(-.8,0)--++(0,-.2)--++(-.4,0)--++(0,.2)--++(-.8,0)--cycle
+			;
+			\fill[gray!50]
+			(-0.5,-2.4)--++(3,0)--++(.5,-.6)--++(-4,0)--cycle
+			;
+			\draw[black]
+			(-0.5,-2.4)--++(3,0)--++(.5,-.6)--++(-4,0)--cycle
+			;
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 6cm, minimum height = 2cm, rotate = 0] (c) at (1,-4) {};
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = white, anchor = center, outer sep = 0pt, minimum width = 4cm, minimum height = 1cm, rotate = 0] (c) at (1,-3.7) {};
+			\fill
+			(0,-4.5) circle (3pt)
+			(1,-4.5) circle (3pt)
+			(2,-4.5) circle (3pt)
+			;
+			
+			%Nút trên bình
+			\node[rectangle, fill = gray!90, anchor = south, outer sep = 0pt, minimum width = .2cm, minimum height = .5cm, rotate = 0] (n1) at (.5,3.28) {};
+			\node[rectangle, fill = gray!90, anchor = south, outer sep = 0pt, minimum width = .2cm, minimum height = .5cm, rotate = 0] (n2) at (1.5,3.28) {};
+			
+			%Nắp bình
+			\node[rectangle, line width = .2 mm, rounded corners = 0pt, draw = black, text = black, fill = gray!50, anchor = south, outer sep = 0pt, minimum width = 2.4cm, minimum height = .2cm, rotate = 0] (n) at (1,3) {};
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1.5cm, rotate = 0] (r) at (-3.5,1.5) {};
+			
+			\fill
+			(-4,2) circle (2pt)
+			(-4,1) circle (2pt)
+			(-3,2) circle (2pt)
+			(-3,1) circle (2pt)
+			;
+			%Dây nối tới oát kế
+			\draw[rounded corners=3pt,thick]
+			(n1.90)--(.5,4)--(-1,4)--++(0,-3)--++(-2,0)
+			;
+			\draw[rounded corners=3pt,thick]
+			(n2.90)--(1.5,5)--++(-3.5,0)--++(0,-3)--++(-1,0)
+			;
+			%Biến áp nguồn
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 2cm, rotate = 0] (r) at (-7.5,1.5) {};
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = white, anchor = center, outer sep = 0pt, minimum width = 1cm, minimum height = .2cm, rotate = 0] (r) at (-7.5,2) {};
+			\path
+			(-8,1.2) node {$+$}
+			(-7,1.2) node {$-$}
+			;
+			
+			\draw
+			(-8,.8) circle (1mm)
+			(-7,.8) circle (1mm)
+			(1,1)--++(-10:2) node[right] {Dây điện trở}
+			(2,3.2)--++(30:1) node[above] {Nhiệt lượng kế}
+			(-.9,-1)--++(180:1) node[left] {Cốc nước hứng}
+			(-1.5,-3.5)--++(150:1) node[above left] {Cân}
+			;
+			\draw[thick]
+			(-6,2)--(-4,2)
+			(-6,1)--(-4,1)
+			;
+			\path
+			(-3.5,2.5) node {Oát kế}
+			(-7.5,3) node {Biến áp nguồn}
+			;
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\begin{itemize}
+		\item Biến áp nguồn.
+		\item Bộ đo công suất nguồn điện (oát kế) có tích hợp chức năng đo thời gian.
+		\item Nhiệt kế điện tử hoặc cảm biến nhiệt độ có thang đo từ $-20^{\circ}$C đến $110^{\circ}$C và độ phân giải $\pm0{,}1^{\circ}$C.
+		\item Nhiệt lượng kế bằng nhựa có vỏ xốp, kèm điện trở nhiệt.
+		\item Cân điện tử (hoặc bình đong).
+		\item Các dây nối.
+	\end{itemize}
+	\item \textbf{Tiến hành thí nghiệm.}
+	\textbf{\textit{Phương án 1: Cánh Diều}}
+	\begin{itemize}
+		\item Cho nước đá vào nhiệt lượng kế và hứng nước chảy ra bằng một chiếc cốc. Khi nước từ nhiệt lượng kế chảy ra đều, cho nước chảy vào cốc ở trên cân trong thời gian $t$ phút, xác định khối lượng $m$ của nước trong cốc này.
+		\item Bước 2: 
+		\begin{itemize}
+			\item Bật biến áp nguồn. 
+			\item Đọc số chỉ $\mathscr{P}$ của oát kế. 
+			\item Cho nước chảy thêm vào cốc trong thời gian $t$ phút. 
+			\item Xác định khối lượng $m$ của nước trong cốc lúc này.
+			\item Ghi các số liệu theo mẫu ở bảng dưới
+		\end{itemize}
+		\begin{center}
+			\begin{longtable}{|>{\raggedright\arraybackslash}m{10cm}|c|}
+				\hline
+				\textbf{Đại lượng} & \textbf{Kết quả đo} \\
+				\hline
+				\endfirsthead
+				Khối lượng $m$ (kg) của nước trong cốc (chưa bật biến áp nguồn) & $2{,}0 \cdot 10^{-3}$ \\
+				\hline
+				Khối lượng $M$ (kg) của nước trong cốc (đã bật biến áp nguồn) & $17{,}5 \cdot 10^{-3}$ \\
+				\hline
+				Thời gian đun $t$ (s) & $180$ \\
+				\hline
+				Công suất $\mathscr{P}$ (W) & $24$ \\
+				\hline
+			\end{longtable}
+		\end{center}
+		\item Bước 3: Xác định nhiệt nóng chảy riêng của nước đá bằng công thức
+		\[\lambda=\dfrac{\mathscr{P}t}{M-2m}\] 
+	\end{itemize}
+	\textbf{\textit{Phương án 2: Kết nối tri thức - Chân trời sáng tạo}}
+	\begin{enumerate}
+		\item Bước 1: Cho các viên nước đá hoặc một ít nước lạnh vào nhiệt lượng kế, sao cho toàn bộ dây điện trở chìm trong nước đá. Xác định khối lượng hỗn hợp nước đá trong bình.
+		\item Bước 2:
+		\begin{itemize}
+			\item Cắm đầu đo của nhiệt kế vào bình.
+			\item Nối oát kế với nhiệt lượng kế và nguồn điện.
+			\item Bật nguồn điện.
+		\end{itemize}
+		\item Bước 3: Khuấy liên tục nước đá; cứ sau mỗi $2$ phút, đọc số thời gian trên oát kế và nhiệt độ trên nhiệt kế, ghi kết quả vào bảng dưới.
+		\item Bước 4: Tắt nguồn điện.
+	\end{enumerate}
+	\item \textbf{Kết quả thí nghiệm.}
+	\begin{center}
+		\begin{longtable}{|c|c|c|}
+			\caption{Kết quả đo nhiệt độ và công suất theo thời gian}\\
+			\hline
+			\textbf{Thời gian ($\tau$/s)} & \textbf{Nhiệt độ ($t$/$^{\circ}$C)} & \textbf{Công suất ($\mathcal{P}$/W)}\\
+			\hline
+			\endfirsthead
+			\hline
+			\textbf{Thời gian ($\tau$/s)} & \textbf{Nhiệt độ ($t$/$^{\circ}$C)} & \textbf{Công suất ($\mathcal{P}$/W)}\\
+			\hline
+			\endhead
+			\hline
+			\endfoot
+			\endlastfoot
+			$0$ & & \\
+			\hline
+			$120$ & & \\
+			\hline
+			$240$ & & \\
+			\hline
+			$360$ & & \\
+			\hline
+			$480$ & & \\
+			\hline
+			$600$ & & \\
+			\hline
+			$720$ & & \\
+			\hline
+			$840$ & & \\
+			\hline
+			$960$ & & \\
+			\hline
+		\end{longtable}
+	\end{center}
+	Vẽ đồ thị nhiệt độ của nước theo thời gian.
+\end{enumerate}
+\subsubsection{Nhiệt hóa hơi riêng}
+\begin{enumerate}
+	\item Nhiệt hóa hơi riêng
+	\begin{itemize}
+		\item Nhiệt lượng cần cung cấp cho một lượng chất lỏng hóa hơi hoàn toàn ở nhiệt độ không đổi
+		\[
+		Q = L\,m.
+		\]
+		trong đó
+		\begin{itemize}
+			\item $L$: nhiệt hoá hơi riêng phụ thuộc vào bản chất của chất lỏng (đơn vị: J/kg).
+			\item $Q$: nhiệt lượng cần truyền cho chất lỏng (đơn vị: J).
+			\item $m$: khối lượng chất lỏng (đơn vị: kg).
+		\end{itemize}
+		\item Nhiệt hoá hơi riêng của một chất lỏng là nhiệt lượng cần để làm cho $1\,$kg chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ xác định.
+		\item {\bf Công thức liên hệ:}
+		\[
+		L = \dfrac{Q}{m}.
+		\]
+		\begin{center}
+			\begin{tabular}{lcc}
+				\hline
+				Chất & Nhiệt nóng chảy riêng (J/kg) & Nhiệt hoá hơi riêng (J/kg) \\
+				\hline
+				Đồng      & $1{,}80\cdot10^{5}$ & $4{,}693\cdot10^{6}$ \\
+				Oxy       & $2{,}78\cdot10^{4}$ & $4{,}263\cdot10^{5}$ \\
+				Nước đá   & $3{,}33\cdot10^{5}$ & $2{,}300\cdot10^{6}$ \\
+				Thủy ngân & $1{,}15\cdot10^{4}$ & $3{,}000\cdot10^{5}$ \\
+				\hline
+			\end{tabular}
+		\end{center}
+		\item {\bf Ứng dụng:}
+		\begin{itemize}
+			\item Là thông tin cần thiết trong thiết kế, chế tạo các thiết bị dùng hiện tượng hoá hơi.
+			\item Giúp tiết kiệm năng lượng và bảo vệ môi trường.
+		\end{itemize} 
+	\end{itemize}
+\end{enumerate}
+
+\subsubsection{Thực hành đo nhiệt hoá hơi riêng của nước}
+\begin{enumerate}
+	\item Mục đích: Xác định nhiệt hoá hơi riêng của nước ở nhiệt độ sôi ($100^\circ\mathrm{C}$). 
+	\item Dụng cụ thí nghiệm
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%Gán số liệu.
+			\def\xmin{-8};\def\ymin{-4};\def\xmax{5};\def\ymax{7};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (0)
+			+(-.2,3) coordinate (3)
+			(2,0) coordinate (1) 
+			+(.2,3) coordinate (2)
+			($(0)!2/3!(3)$) coordinate (4)
+			($(1)!2/3!(2)$) coordinate (5)
+			
+			;
+			%Lưới
+			\def\buoc{1}
+			%			\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+			%
+			
+			\fill[cyan,opacity=.5] (4)[rounded corners=6pt]--(0)--(1)[rounded corners=0pt]--(5)--cycle;
+			\draw[thick] (3)[rounded corners=6pt]--(0)--(1)[rounded corners=0pt]--(2)--cycle;
+			
+			\draw[decorate,decoration={zigzag,meta-segment length=1.5cm, amplitude = 0.1 cm,segment length=.1cm},red] (0.5,1) - - (1.5,1);
+			\draw[thick] (0.5,1)--++(0,2)
+			(1.5,1)--++(0,2)
+			;
+			
+			%Cân
+			\fill[gray!30]
+			(0,0)--++(2,0)--++(0,-.2)--++(-.8,0)--++(0,-.2)--++(-.4,0)--++(0,.2)--++(-.8,0)--cycle
+			;
+			\draw[red]
+			(0,0)--++(2,0)--++(0,-.2)--++(-.8,0)--++(0,-.2)--++(-.4,0)--++(0,.2)--++(-.8,0)--cycle
+			;
+			\fill[gray!50]
+			(-0.5,-.4)--++(3,0)--++(.5,-.6)--++(-4,0)--cycle
+			;
+			\draw[red]
+			(-0.5,-.4)--++(3,0)--++(.5,-.6)--++(-4,0)--cycle
+			;
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 6cm, minimum height = 2cm, rotate = 0] (c) at (1,-2) {};
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = white, anchor = center, outer sep = 0pt, minimum width = 4cm, minimum height = 1cm, rotate = 0] (c) at (1,-1.7) {};
+			\fill
+			(0,-2.5) circle (3pt)
+			(1,-2.5) circle (3pt)
+			(2,-2.5) circle (3pt)
+			;
+			
+			%Nút trên bình
+			\node[rectangle, fill = gray!90, anchor = south, outer sep = 0pt, minimum width = .2cm, minimum height = .5cm, rotate = 0] (n1) at (.5,3.28) {};
+			\node[rectangle, fill = gray!90, anchor = south, outer sep = 0pt, minimum width = .2cm, minimum height = .5cm, rotate = 0] (n2) at (1.5,3.28) {};
+			
+			%Nắp bình
+			\node[rectangle, line width = .2 mm, rounded corners = 0pt, draw = black, text = black, fill = gray!50, anchor = south, outer sep = 0pt, minimum width = 2.4cm, minimum height = .2cm, rotate = 0] (n) at (1,3) {};
+			\node[rectangle, line width = .2 mm, rounded corners = 0pt, draw = black, text = black, fill = white, anchor = south, outer sep = 0pt, minimum width = .4cm, minimum height = .2cm, rotate = 0] (hole) at (1,3) {};
+			
+			
+			
+			
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1.5cm, rotate = 0] (r) at (-3.5,1.5) {};
+			
+			
+			\fill
+			(-4,2) circle (2pt)
+			(-4,1) circle (2pt)
+			(-3,2) circle (2pt)
+			(-3,1) circle (2pt)
+			;
+			%Dây nối tới oát kế
+			\draw[rounded corners=3pt,thick]
+			(n1.90)--(.5,4)--(-1,4)--++(0,-3)--++(-2,0)
+			;
+			\draw[rounded corners=3pt,thick]
+			(n2.90)--(1.5,5)--++(-3.5,0)--++(0,-3)--++(-1,0)
+			;
+			%Biến áp nguồn
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 3cm, minimum height = 2cm, rotate = 0] (r) at (-7.5,1.5) {};
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = white, anchor = center, outer sep = 0pt, minimum width = 1cm, minimum height = .2cm, rotate = 0] (r) at (-7.5,2) {};
+			\path
+			(-8,1.2) node {$+$}
+			(-7,1.2) node {$-$}
+			;
+			
+			\draw
+			(-8,.8) circle (1mm)
+			(-7,.8) circle (1mm)
+			(1,1)--++(-10:2) node[right] {Dây điện trở}
+			(2,3.2)--++(30:1) node[above] {Nhiệt lượng kế}
+			(-1.5,-1.5)--++(150:1) node[above left] {Cân}
+			;
+			\draw[thick]
+			(-6,2)--(-4,2)
+			(-6,1)--(-4,1)
+			;
+			\path
+			(-3.5,2.5) node {Oát kế}
+			(-7.5,3) node {Biến áp nguồn}
+			;
+			
+		\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Biến áp nguồn.
+		\item Bộ đo công suất nguồn điện (oát kế) có tích hợp chức năng đo thời gian.
+		\item Nhiệt kế điện tử hoặc cảm biến nhiệt độ có thang đo từ $-20^\circ\mathrm{C}$ đến $110^\circ\mathrm{C}$ và độ phân giải $\pm0{,}1^\circ\mathrm{C}$ (3).
+		\item Nhiệt lượng kế bằng nhựa có vỏ xốp kèm điện trở nhiệt (gắn trong bình).
+		\item Cân điện tử hoặc bình đong.
+		\item Dây nối.
+		\item Một lượng nước nóng.
+	\end{itemize}
+	\item Tiến hành thí nghiệm
+	\begin{itemize}
+		\item Đặt nhiệt lượng kế lên cân. Đổ nước nóng vào nhiệt lượng kế và xác định khối lượng nước trong bình bằng cách ghi lại số chỉ trên cân.
+		\item Tháo nắp bình ra khỏi nhiệt lượng kế.
+		\item Nối oát kế với điện trở và nguồn điện.
+		\item Đặt bộ dây điện trở vào trong nhiệt lượng kế sao cho toàn bộ điện trở chìm hoàn toàn trong nước.
+		\item Bật nguồn điện.
+		\item Đun sôi nước trong bình nhiệt lượng kế. Sau mỗi khoảng thời gian $2$~phút, ghi lại:
+		\begin{itemize}
+			\item Công suất $\mathscr{P}$ trên oát kế,
+			\item Khối lượng $m$ của nước trong bình (ghi trên cân).
+		\end{itemize}
+		\item Ghi các kết quả vào bảng theo mẫu tương tự Bảng số liệu sau.
+		\begin{center}
+			\begin{longtable}{c c c}
+				\hline
+				Thời gian $\tau$ (s) & Công suất $\mathscr{P}$ (W) & Khối lượng $m$ (kg) \\
+				\hline
+				$0$   & $0$         & $0{,}1200$ \\
+				$120$ & $15{,}21$   & $0{,}1191$ \\
+				$240$ & $15{,}19$   & $0{,}1184$ \\
+				$360$ & $15{,}21$   & $0{,}1179$ \\
+				$480$ & $15{,}23$   & $0{,}1170$ \\
+				$600$ & $15{,}19$   & $0{,}1161$ \\
+				$720$ & $15{,}21$   & $0{,}1152$ \\
+				$840$ & $15{,}19$   & $0{,}1141$ \\
+				\hline
+			\end{longtable}
+		\end{center}
+		\item Tắt nguồn điện. 
+	\end{itemize}
+	\item Kết quả thí nghiệm
+	\begin{itemize}
+		\item Vẽ đồ thị khối lượng $m$ theo thời gian $\tau$.
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				%Gán số liệu.
+				\def\xmin{0};\def\ymin{0};\def\xmax{5};\def\ymax{4};
+				\def\tenx{$\tau$\,(s)}
+				\def\teny{$m$\,(kg)}
+				%Lưới
+				\def\buoc{.5}
+				\draw[gray!50,xstep = \buoc, ystep = \buoc] (\xmin,\ymin) grid (\xmax,\ymax);
+				%Trục Oxy.
+				\draw[-stealth] (\xmin,0)--(\xmax,0) coordinate (x) node[below]{\tenx};
+				\draw[-stealth] (0,\ymin)--(0,\ymax) coordinate (y) node[left]{\teny};
+				%Gán tọa độ.
+				\path
+				(0,0) coordinate (0)
+				(0,3.5) coordinate (1)
+				($(0)!(1)!(y)$) coordinate (1y) node[left] {}
+				($(0)!(1)!(x)$) coordinate (1x) node[below] {}
+				(4.5,.5) coordinate (2)
+				($(0)!(2)!(y)$) coordinate (2y) node[left] {}
+				($(0)!(2)!(x)$) coordinate (2x) node[below] {}
+				(1.5,2.5) coordinate (3)
+				($(0)!(3)!(y)$) coordinate (3y) node[left] {$m_P$}
+				($(0)!(3)!(x)$) coordinate (3x) node[below] {$\tau_P$}
+				(3,1.5) coordinate (4)
+				($(0)!(4)!(y)$) coordinate (4y) node[left] {$m_Q$}
+				($(0)!(4)!(x)$) coordinate (4x) node[below] {$\tau_Q$}
+				;
+				%Các đường nét đứt kí hiệu
+				\foreach \x/\y in {3y/3x,4y/4x} \draw[dashed,thin] (\x)-|(\y);
+				%Điểm số liệu
+				\foreach \x/\y in {.5/3.1,1/2.75,1.5/2.6,2/2.1,2.5/1.75,3/1.6,3.5/1.3,4/.75} \fill (\x,\y) circle (1.5pt);
+				%Vẽ đồ thị.
+				\foreach \x/\y in {1/2,3/4}
+				%ĐOẠN THẲNG - KHÔNG MŨI TÊN
+				\draw[thick,orange,shorten <= 0mm, shorten >= 0mm] (\x) --(\y);
+				%ĐOẠN THẲNG - MŨI TÊN
+				%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x)--(\y);
+				%ĐƯỜNG CONG BEND
+				%\foreach \x/\y/\g in {2/3/-20,4/1/20}
+				%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) to[bend left = \g]  (\y);
+				%ĐƯỜNG CONG CONTROL 2 ĐIỂM
+				%\foreach \x/\y in {1/2}
+				%\draw[decoration={markings,mark=at position 0.5 with {\arrow{stealth}}},postaction={decorate},thick,orange] (\x) .. controls ++(-90:1) and ++(0:1) ..  (\y);
+				%Nhãn trên các trục Ox
+				\foreach \x/\l in {} \fill (\x,0) circle (1.5pt) node[below ]{$\l$};
+				%Nhãn trên các trục Oy
+				\foreach \y/\l in {} \fill (0,\y) circle (1.5pt) node[left]{$\l$};
+				%Kí hiệu điểm
+				\foreach \x/\g/\l in {0/-135/O}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\l$};
+				\foreach \x/\g/\l in {3/-135/P,4/-135/Q}\fill (\x) circle (0pt)+(\g:3mm) node{$\l$};
+				
+			\end{tikzpicture}
+		\end{center}
+		\item Vẽ đường thẳng đi gần các điểm thực nghiệm nhất (tham khảo Hình vẽ). Chọn hai điểm $P$, $Q$ tùy ý trên đồ thị, xác định khối lượng $m_P$, $m_Q$ và thời gian $\tau_P$, $\tau_Q$ tương ứng.
+		\item Tính công suất trung bình $\overline{\mathscr{P}}$ của dòng điện qua điện trở của nhiệt lượng kế.
+		\[
+		\overline{\mathscr{P}}=\dfrac{\mathscr{P}_1+\mathscr{P}_2+\cdots+\mathscr{P}_n}{n}
+		\]
+		\item Tính nhiệt hoá hơi riêng của nước theo công thức:
+		\[
+		L =\dfrac{Q}{m}
+		=\dfrac{\overline{\mathscr{P}}(\tau_Q-\tau_P)}{\,m_P - m_Q\,}.
+		\]
+		\item Giải thích các đại lượng:
+		\begin{itemize}
+			\item $\overline{\mathscr{P}}(\tau_Q-\tau_P)$ là nhiệt lượng do dòng điện qua điện trở toả ra trong khoảng thời gian $\tau_Q - \tau_P$.
+			\item $m_P - m_Q$ là khối lượng nước đã hoá hơi trong khoảng thời gian đó.
+		\end{itemize}
+		\item Xác định sai số của phép đo nhiệt hoá hơi riêng của nước.
+	\end{itemize}
+\end{enumerate}
+\begin{luuy}
+	\begin{itemize}
+		\item Nhiệt thăng hoa riêng, còn gọi là entanpi thăng hoa, là nhiệt lượng cần thiết để $1\,$kg chất chuyển từ trạng thái rắn sang trạng thái khí ở một nhiệt độ và áp suất nhất định. Đơn vị của nhiệt thăng hoa riêng trong hệ SI là J/kg.
+		\item Người ta gọi nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là \emph{ẩn nhiệt riêng} vì trong hai quá trình này, năng lượng truyền vào không làm thay đổi nhiệt độ của chất mà chỉ dùng để phá vỡ liên kết nội phân tử.
+		\item  Các chất rắn vô định hình như thủy tinh, nhựa đường, nhựa, $\ldots$ không có nhiệt độ nóng chảy xác định. Khi nung nóng, chúng vừa tăng nhiệt độ, vừa mềm dần và chuyển sang thể lỏng. Do đó, không thể áp dụng khái niệm \emph{ẩn nhiệt} và cũng không xác định được nhiệt nóng chảy riêng cho chất rắn vô định hình.
+		\item Nhiệt dung riêng của đất có giá trị khoảng $800$\,J/kg.K, nhỏ hơn nhiều so với nhiệt dung riêng của nước biển. Do vậy, hiện tượng gió biển và gió đất được mô tả như sau:
+		\begin{itemize}
+			\item \textbf{Ban ngày:} Đất nóng lên nhanh hơn nước biển, không khí phía trên đất ấm lên và bốc lên cao. Không khí mát hơn từ biển sẽ di chuyển vào đất liền, tạo gió biển.
+			\item \textbf{Ban đêm:} Nước biển nguội chậm hơn, không khí phía trên biển giữ nhiệt lâu và ấm hơn so với không khí trên đất liền. Không khí ấm trên biển bốc lên, kéo không khí mát từ đất liền thổi ra biển, tạo gió đất.
+		\end{itemize}
+	\end{itemize}
+\end{luuy}
+
+
+\subsubsection{Bảo toàn nhiệt năng ảo}
+\begin{itemize}
+	\item {\bf Nhiệt năng ảo:} Vật có khối lượng $m$, nhiệt dung riêng $c$ và nhiệt độ $t$ thì nhiệt năng ảo — lượng nhiệt có thể toả ra khi vật giảm từ $t$ về $0^\circ\mathrm{C}$ — được xác định bởi
+	\[
+	Q_{\mathrm{ảo}} = m\,c\,t.
+	\]
+	\item {\bf Bảo toàn nhiệt năng ảo:} Nếu không có sự chuyển pha, tổng nhiệt năng ảo của hệ ban đầu bằng tổng nhiệt năng ảo của hệ sau khi cân bằng nhiệt (ở cùng nhiệt độ $t$):
+	\[
+	\sum_{i=1}^n m_i\,c_i\,t_i
+	= \Bigl(\sum_{i=1}^n m_i\,c_i\Bigr)\,t.
+	\]
+	Từ đó suy ra
+	\[
+	t = \dfrac{\sum_{i=1}^n m_i\,c_i\,t_i}{\sum_{i=1}^n m_i\,c_i}.
+	\]
+	Trường hợp các chất có cùng nhiệt dung riêng $c$, công thức rút gọn thành
+	\[
+	t = \dfrac{\sum_{i=1}^n m_i\,t_i}{\sum_{i=1}^n m_i}.
+	\]
+\end{itemize}
+
+

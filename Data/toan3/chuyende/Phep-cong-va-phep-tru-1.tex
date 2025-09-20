@@ -1,0 +1,453 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP CỘNG VÀ PHÉP TRỪ - PHẦN 1}
+	{TOÁN 3 (2023$-$2024)}
+	{Tuần \thedeso}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+%\section{PHÉP CỘNG VÀ PHÉP TRỪ - PHẦN 1}
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+\subsubsection{Phép cộng}
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+%		\draw[very thin,gray] (0,0) grid (10,10);
+		\foreach \x/\y/\i in {a/0/1,+/2/3,b/4/3,=/6/4,c/8/5}
+		\node[rectangle, minimum width = 1cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (\i) at (\y,0) {\Large $\x$}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S1) at (-1,-2) {Số hạng}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S2) at (3,-2) {Số hạng}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S3) at (7,-2) {Tổng số}; 
+		\draw[->] (S1.90) --(1.-90);
+		\draw[->] (S2.90) --(3.-90);
+		\draw[->] (S3.90) --(5.-90);
+	\end{tikzpicture}
+\end{center}
+\begin{enumerate}[\checkmark]
+	\item $a+b$ gọi là tổng số.
+	\item Mối quan hệ trong phép cộng:
+	\begin{enumerate}[\color{mautuongphan}$+$]
+		\item $\text{Số hạng chưa biết}=\text{Tổng}-\text{Số hạng đã biết}$
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) một trong hai số hạng bao nhiêu đơn vị, thì tổng cūng \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) bấy nhiêu đơn vị.
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) một số hạng bao nhiêu đơn vị và \textbf{\textit{giảm}} (hoặc \textbf{\textit{tăng}}) số hạng còn lại bấy nhiêu đơn vị thì tổng không thay đổi.
+	\end{enumerate}
+\end{enumerate}
+\subsubsection{Phép trừ}
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+%		\draw[very thin,gray] (0,0) grid (10,10);
+		\foreach \x/\y/\i in {a/0/1,-/2/3,b/4/3,=/6/4,c/8/5}
+		\node[rectangle, minimum width = 1cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (\i) at (\y,0) {\Large $\x$}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S1) at (-1,-2) {Số bị trừ}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S2) at (3,-2) {Số trừ}; 
+		
+		\node[rectangle, draw = black, minimum width = 3cm, minimum height = 1cm, anchor=south west, outer sep=0pt] (S3) at (7,-2) {Hiệu số}; 
+		\draw[->] (S1.90) --(1.-90);
+		\draw[->] (S2.90) --(3.-90);
+		\draw[->] (S3.90) --(5.-90);
+	\end{tikzpicture}
+\end{center}
+\begin{enumerate}[\checkmark]
+	\item $a-b$ gọi là hiệu số.
+	\item Mối quan hệ trong phép trừ:
+	\begin{enumerate}[$+$]
+		\item $\text{Số bị trừ}=\text{Số trừ}-\text{Hiệu số}$
+		\item $\text{Số trừ}=\text{Số bị  trừ}-\text{Hiệu số}$
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) số bị trừ bao nhiêu đơn vị thì hiệu cŭng \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) bấy nhiêu đơn vị.
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) số trừ bao nhiêu đơn vị thì hiệu \textbf{\textit{giảm}} (hoặc \textbf{\textit{tăng}}) bấy nhiêu đơn vị.
+		\item Nếu \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) số bị trừ bao nhiêu đơn vị và \textbf{\textit{tăng}} (hoặc \textbf{\textit{giảm}}) số bị trừ bấy nhiêu đơn vị thì hiệu không đổi.
+	\end{enumerate}
+\end{enumerate}
+\newpage
+\setcounter{dang}{0}
+\begin{center}
+	{\bf BÀI TẬP VÍ DỤ}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+\begin{dang}
+	{Tìm thành phần chưa biết của phép tính}
+Phương pháp chung: 
+\begin{enumerate}[1)]
+	\item Xác định vị trí của thành phần chưa biết.
+	\item Dựa vào mối quan hệ trong phép cộng, phép trừ để xác định thành phần chưa biết.
+\end{enumerate}
+
+\end{dang}
+\begin{vd}
+Tìm $x$:
+\begin{enumEX}[a)]{3} %Số cột
+	\item $x+1=3$
+	\item $2+3=x$
+	\item $x-3=6$
+	\item $6-x=1$
+	\item $9-3=x$
+\end{enumEX}
+\loigiai{
+\begin{enumEX}[a)]{1} %Số cột
+	\item $x+1=3 \Rightarrow x =3-1=2$.
+	\item $2+3=x \Rightarrow x=2+3=5$.
+	\item $x-3=6 \Rightarrow x=3+6=9$.
+	\item $6-x=1 \Rightarrow x=6-1=5$.
+	\item $9-3=x \Rightarrow x=9-3=6$.
+\end{enumEX}
+}
+\end{vd}
+\begin{dang}
+{Tìm tổng hay hiệu khi thay đổi thành phần trong phép tính}
+Phương pháp chung:
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Xác định thành phần thay đổi.
+	\item Dựa vào mối quan hệ trong phép cộng và phép trừ để xác định xem tổng hay hiệu thay đổi như thế nào.
+\end{enumerate}
+\end{dang}
+\begin{vd}
+Tổng của hai số là 140. Nếu giữ nguyên số hạng thứ nhất và tăng số hạng thứ hai lên 5 đơn vị thì tổng mới bằng bao nhiêu?
+\loigiai{
+Giữ nguyên số hang thứnhất và tăng số hạng thứ hai lên 5 đơn vị thì tổng tăng lên 5 đơn vị.\\
+Tổng mới là: $140+5=145$\\
+Đáp số: 145. 
+}
+\end{vd}
+
+\begin{vd}
+Hiệu của hai số là 136. Nếu tăng số bị trừ lên 9 đơn vị và giảm số trừ đi 3 đơn vị thì hiệu mới bằng bao nhiêu?
+\loigiai{
+	Khi tăng số bị trừ lên 9 đơn vị thì hiệu tăng lên 9 đơn vị\\
+	Khi giảm số trừ đi 3 đơn vị thì hiệu tăng lên 3 đơn vị\\
+	Vậy hiệu mới tăng thêm: $9+3=12$\\
+	Hiệu mới là: $136+12=148$ \\
+	Đáp số: 276
+}
+\end{vd}
+\newpage
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+\setcounter{bt}{0}
+%%==========Bài 1
+\begin{bt}
+Tìm $x$, biết:
+\begin{enumEX}[a)]{2} %Số cột
+	\item $200+x=369$
+	\item $x-112=123-23$
+	\item $300-111+x=400$
+	\item $85-x=34+12$.
+\end{enumEX}
+\oli{10}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+Tổng của hai số là 250. Nếu giữ nguyên số hạng thứ nhất và giảm số hạng thứ hai đi 20 đơn thì thì tổng mới bằng bao nhiêu?
+\oli{4}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+Hiệu hai số bằng 99. Nếu giữ nguyên số bị trừ và tăng số trừ thêm 40 đơn vị thì hiệu mới bằng bao nhiêu?
+\oli{4}
+\end{bt}
+\newpage
+\begin{center}
+	{\bf BÀI TẬP LUYỆN TẬP}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+\setcounter{bt}{0}
+%%==========Bài 4
+\begin{bt}
+Đặt tính rồi tính:
+\begin{enumEX}[a)]{4} %Số cột
+	\item $345+231$
+	\item $672+132$
+	\item $987-765$
+	\item $875-432$
+\end{enumEX}
+\oli{4}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+Tính:
+\begin{enumEX}[a)]{3} %Số cột
+	\item $450+25+10$
+	\item $99-23+342$
+	\item $686-60+121$
+\end{enumEX}
+\oli{5}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+Điền dấu $(<;>;=)$ thích hợp vào ô trống:
+\begin{enumEX}[a)]{2} %Số cột
+	\item $45-24 ~~\fbox{$\phantom{5}$}~~ 18+15$
+	\item $33+18 ~~\fbox{$\phantom{5}$}~~ 22+18$
+	\item $98-58 ~~\fbox{$\phantom{5}$}~~ 76-36$
+	\item $65-15 ~~\fbox{$\phantom{5}$}~~ 87-45$
+	\item $99-32 ~~\fbox{$\phantom{5}$}~~ 17+50$
+	\item $51+15 ~~\fbox{$\phantom{5}$}~~ 65-6$
+\end{enumEX}
+
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Điền chữ số thích hợp vào dấu sao trong mỗi phép tính sau:
+\setlength{\columnsep}{1cm}
+\begin{multicols}{4}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		%Số hàng 1
+		\def\a{1}
+		\def\b{*}
+		\def\c{3}
+		%Số hàng 2
+		\def\d{2}
+		\def\e{6}
+		\def\f{*}
+		\def\g{3}
+		\def\h{8}
+		\def\k{2}
+		%Hàng 1
+		\foreach \l/\x/\i in{a/\a/.5,b/\b/1,c/\c/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,1) {$\x$}; 
+		%Hàng 2
+		\foreach \l/\x/\i in{d/\d/.5,e/\e/1,f/\f/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,.5) {$\x$};
+		%Hàng kết quả
+		\foreach \l/\x/\i in{g/\g/.5,h/\h/1,k/\k/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,0) {$\x$};
+		%Dấu
+		\path (.25,1) node {$+$};
+		\draw[thick] (d.south west)--(f.south east);
+	\end{tikzpicture}
+	\columnbreak
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		%Số hàng 1
+		\def\a{2}
+		\def\b{3}
+		\def\c{*}
+		%Số hàng 2
+		\def\d{4}
+		\def\e{1}
+		\def\f{2}
+		%Kết quả
+		\def\g{6}
+		\def\h{*}
+		\def\k{7}
+		%Hàng 1
+		\foreach \l/\x/\i in{a/\a/.5,b/\b/1,c/\c/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,1) {$\x$}; 
+		%Hàng 2
+		\foreach \l/\x/\i in{d/\d/.5,e/\e/1,f/\f/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,.5) {$\x$};
+		%Hàng kết quả
+		\foreach \l/\x/\i in{g/\g/.5,h/\h/1,k/\k/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,0) {$\x$};
+		%Dấu
+		\path (.25,1) node {$+$};
+		\draw[thick] (d.south west)--(f.south east);
+	\end{tikzpicture}
+	\columnbreak
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		%Số hàng 1
+		\def\a{6}
+		\def\b{5}
+		\def\c{3}
+		%Số hàng 2
+		\def\d{2}
+		\def\e{*}
+		\def\f{5}
+		%Kết quả
+		\def\g{*}
+		\def\h{1}
+		\def\k{8}
+		%Hàng 1
+		\foreach \l/\x/\i in{a/\a/.5,b/\b/1,c/\c/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,1) {$\x$}; 
+		%Hàng 2
+		\foreach \l/\x/\i in{d/\d/.5,e/\e/1,f/\f/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,.5) {$\x$};
+		%Hàng kết quả
+		\foreach \l/\x/\i in{g/\g/.5,h/\h/1,k/\k/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,0) {$\x$};
+		%Dấu
+		\path (.25,1) node {$-$};
+		\draw[thick] (d.south west)--(f.south east);
+	\end{tikzpicture}
+	\columnbreak
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		%Số hàng 1
+		\def\a{*}
+		\def\b{5}
+		\def\c{4}
+		%Số hàng 2
+		\def\d{2}
+		\def\e{*}
+		\def\f{3}
+		%Kết quả
+		\def\g{5}
+		\def\h{5}
+		\def\k{*}
+		%Hàng 1
+		\foreach \l/\x/\i in{a/\a/.5,b/\b/1,c/\c/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,1) {$\x$}; 
+		%Hàng 2
+		\foreach \l/\x/\i in{d/\d/.5,e/\e/1,f/\f/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,.5) {$\x$};
+		%Hàng kết quả
+		\foreach \l/\x/\i in{g/\g/.5,h/\h/1,k/\k/1.5}
+		\node[rectangle, minimum width = .5cm, minimum height = .5cm, anchor=south west, outer sep=0pt] (\l) at (\i,0) {$\x$};
+		%Dấu
+		\path (.25,1) node {$-$};
+		\draw[thick] (d.south west)--(f.south east);
+	\end{tikzpicture}
+\end{multicols}
+\oli{3}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+Tìm $x$, biết:
+\begin{enumEX}[a)]{2} %Số cột
+	\item $132+x=314+125$
+	\item $x+130=766-132$
+	\item $893-x=442-275$
+	\item $x-324=435+289$.
+\end{enumEX}
+\oli{8}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Tính ra đề-xi-mét $(\mathrm{dm})$:
+	\begin{enumEX}[a)]{2} %Số cột
+		\item $2 \mathrm{~m}~1 \mathrm{~dm}+5 \mathrm{~m}~4 \mathrm{~dm}$
+		\item $3 \mathrm{~dm}~1 \mathrm{~cm}-1 \mathrm{~dm} ~2 \mathrm{~cm}$
+		\item $7 \mathrm{~dm}~ 5 \mathrm{~cm}+1 \mathrm{~dm} ~6 \mathrm{~cm}$
+		\item $8 \mathrm{~m} ~2 \mathrm{~cm}-7 \mathrm{~m} ~5\mathrm{~cm}$
+	\end{enumEX}
+\oli{6}	
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+Có ba xe chở hàng, xe thứ nhất chở 15 bao gạo, xe thứ hai chở nhiều hơn xe thứ nhất 6 bao gạo và nhiều hơn xe thứ ba 7 bao gạo. Hỏi cả ba xe chở được bao nhiêu bao gạo?
+\oli{3}
+\oli{6}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+Một sợi dây dài được cắt thành 3 đoạn. Đoạn thứ nhất dài hơn đoạn thứ hai $4\mathrm{~m}$, đoạn thứ hai ngắn hơn đoạn thứ ba $5\mathrm{~m}$, biết đoạn thứ ba dài $10\mathrm{~m}$. Hỏi sợi dây đó dài bao nhiêu mét?
+\oli{7}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+Nam có 15 cái kẹo, Thành có ít hơn Nam 5 cái kẹo nhưng có nhiều hơn Định 7 viên bi. Hỏi cả ba bạn có bao nhiêu cái kẹo?
+\oli{7}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+Tính tổng của số tròn chục lớn nhất có hai chữ số với số tròn chục nhỏ nhất có hai chữ số.
+\oli{5}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+Tổng của hai số lớn hơn số hạng thứ nhất 300 đơn vị. Số hạng thứ nhất nhỏ hơn số hạng thứ hai 200 đơn vị. Tìm hai số hạng đó.
+\oli{6}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+Tổng hai số là 150. Nếu số lớn giảm 30 đơn vị và số bé tăng 55 đơn vị thì tổng mới bằng bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 16
+\begin{bt}
+Hiệu của hai số bằng 20. Nếu giữ nguyên số trừ và tăng số bị trừ thêm 12 đơn vị thì hiệu mới bằng bao nhiêu?
+\oli{1}
+\oli{5}
+\end{bt}
+
+%%==========Bài 17
+\begin{bt}
+Hiệu của hai số bằng 81. Nếu giữ nguyên số bị trừ và tăng số trừ thêm 21 đơn vị thì hiệu mới bằng bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 18
+\begin{bt}
+Hai năm trước tổng số tuổi của 2 chị em Lan là 16 tuổi. Hỏi hai năm sau tổng số tuổi của 2 chị em Lan là bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 19
+\begin{bt}
+Ba năm trước tổng số tuổi của hai chị em là 18 tuổi. Hỏi sáu năm sau tổng số tuổi của hai chị em là bao nhiêu?
+\oli{1}
+\oli{5}
+\end{bt}
+
+%%==========Bài 20
+\begin{bt}
+Trong một phép trừ có số bị trừ lớn hơn hiệu 212 đơn vị và số trừ nhỏ hơn hiệu 132 đơn vị. Tìm số bị trừ.
+\oli{6}
+\end{bt}
+
+%%==========Bài 21
+\begin{bt}
+Đường gấp khúc $ABCD$ có đoạn $BC$ dài $7\mathrm{~dm} ~8\mathrm{~cm}$; đoạn $BC$ dài hơn đoạn $AB$  $10\mathrm{~cm}$ và ngắn hơn đoạn $CD$  $3\mathrm{~dm}$. Hỏi đường gấp khúc $ABCD$ dài bao nhiêu mét?
+\oli{6}
+\end{bt}
+
+%%==========Bài 22
+\begin{bt}
+	Một người dùng sợi dây thép dài $4\mathrm{~m}$ để uốn thành một hình tam giác, biết độ dài một cạnh là $1\mathrm{~m} ~50\mathrm{~cm}$. Hỏi tổng độ dài 2 cạnh còn lại là bao nhiêu cm?
+	\oli{1}
+	\oli{5}
+\end{bt}
+
+%%==========Bài 23
+\begin{bt}
+Hiệu của hai số là 461. Nếu tăng số bị trừ thêm 38 đơn vị và giảm số trừ đi 29 đơn vị thì hiệu mới bằng bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 24
+\begin{bt}
+Điền số thích hợp vào ô trắng:
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics,decoration={markings, 
+			mark= at position 0.25 with {\arrow{stealth}}}]
+		\foreach \x/\n in {0/7,2/8,4/,6/20}
+		\node[rectangle, draw = black, minimum width = 2cm, minimum height = 1cm, anchor=south west, outer sep=0pt] at (\x,0) {\large $\n$};
+		
+		\foreach \x/\n in {1/15,3/,5/30}
+		\node[rectangle, draw = black, minimum width = 2cm, minimum height = 1cm, anchor=south west, outer sep=0pt] at (\x,1) {\large $\n$};
+		
+		\foreach \x/\n in {2/,4/}
+		\node[rectangle, draw = black, minimum width = 2cm, minimum height = 1cm, anchor=south west, outer sep=0pt] at (\x,2) {\large $\n$};
+		
+		\foreach \x/\n in {3/}
+		\node[rectangle, draw = black, minimum width = 2cm, minimum height = 1cm, anchor=south west, outer sep=0pt] at (\x,3) {\large $\n$};
+	\end{tikzpicture}
+\end{center}
+
+\end{bt}
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

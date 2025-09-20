@@ -1,0 +1,44 @@
+\section{CẤP SỐ NHÂN}
+\subsection{Trọng tâm kiến thức}
+\begin{tomtat}
+	\subsubsection{Định nghĩa}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cấp số nhân là một dãy số (hữu hạn hay vô hạn), trong đó kể từ số hạng thứ hai, mỗi số hạng đều là tích của số hạng đứng ngay trước nó với một số không đổi $q$. Số $q$ được gọi là công bội của cấp số nhân.
+			\item Cấp số nhân $\left(u_{n}\right)$ với công bội $q$ được cho bởi hệ thức truy hồi
+			$$u_{n}=u_{n-1} \cdot q \text { với } n \geq 2.$$
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Dãy số $(u_n)$ là cấp số nhân thì $u^2 _n=u_{n-1}\cdot u_{n+1}$, với $n\geq 2$.
+			\item Khi $q=0$, cấp số nhân có dạng $u_1$, $0$, $0$, $0$, $\ldots$
+			\item Khi $q=1$, cấp số nhân có dạng $u_1$, $u_1$, $u_1$, $\ldots$
+			\item Khi $u_1=0$, cấp số nhân có dạng $0$, $0$, $0$, $0$, $\ldots$
+		\end{itemize}
+	\end{luuy}
+	%%==========
+	\subsubsection{Số hạng tổng quát}
+	\begin{kttt}
+		\begin{itemize}
+			\item Nếu một cấp số nhân có số hạng đầu $u_{1}$ và công bội $q$ thì số hạng tổng quát $u_{n}$ của nó được xác định bởi công thức
+			$$u_{n}=u_{1} \cdot q^{n-1} \text { với } n \geq 2.$$
+		\end{itemize}
+	\end{kttt}
+	\subsubsection{Tổng của $n$ số hạng đầu của một cấp số nhân}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho cấp số nhân $\left(u_{n}\right)$ với công bội $q \neq 1$. Đặt $S_{n}=u_{1}+u_{2}+\cdots+u_{n}$. Khi đó
+			$$S_{n}=\frac{u_{1}\left(1-q^{n}\right)}{1-q}.$$
+		\end{itemize}
+	\end{kttt}
+	
+	\subsubsection{Tính chất các số hạng của cấp số nhân}
+\begin{kttt}
+	\begin{itemize}
+		\item Trong một cấp số nhân, bình phương của mỗi số hạng (trừ số hạng đầu và cuối) đều là trung bình nhân của hai số hạng đứng kề với nó, nghĩa là 
+		$$u_k=\sqrt{u_{k-1} \cdot u_{k+1}} \text{ hay } u_k^2=u_{k-1} \cdot u_{k+1}\;(k \ge 2)$$
+		\item \emph{Hệ quả}: Nếu $a$, $b$, $c$ là ba số khác $0$, thì ba số $a$, $b$, $c$ theo thứ tự đó lập thành một cấp số nhân khi và chỉ khi $a c=b^2$.
+	\end{itemize}
+\end{kttt}
+\end{tomtat}

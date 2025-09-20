@@ -1,0 +1,294 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{CÁC SỐ ĐẶC TRƯNG ĐO MỨC ĐỘ PHÂN TÁN CHO MẪU SỐ LIỆU GHÉP NHÓM}
+	{XÁC SUẤT VÀ THỐNG KÊ}
+	{1.5.2.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\begin{tomtat}
+	\subsubsection{Giới thiệu về mẫu số liệu ghép nhóm}
+	\begin{itemize}
+		\item Mẫu số liệu ghép nhóm là mẫu số liệu cho dưới dạng bảng tần số của các nhóm số liệu. 
+		\item Mỗi nhóm số liệu là tập hợp gồm các giá trị của số liệu được ghép nhóm theo một tiêu chí xác định. 
+		\item Nhóm số liệu thường được cho dưới dạng $[a;b)$, trong đó $a$ là đầu mút trái, $b$ là đầu mút phải.
+	\end{itemize}
+	\begin{nx}
+		\begin{itemize}
+			\item Mẫu số liệu ghép nhóm được dùng khi ta không thể thu thập được số liệu chính xác hoặc do yêu cầu của bài toán mà ta phải biểu diễn mẫu số liệu dưới dạng ghép nhóm để thuận lợi cho việc tổ chức, đọc và phân tích số liệu.
+			\item Trong một số trường hợp, nhóm số liệu cuối cùng có thể lấy đầu mút bên phải.
+		\end{itemize}	
+	\end{nx}	
+	\subsubsection{Ghép nhóm mẫu số liệu}
+	\begin{itemize}
+		\item Để chuyển mẫu số liệu không ghép nhóm sang mẫu số liệu ghép nhóm, ta làm như sau:
+		\begin{itemize}
+			\item \textit{Bước 1:} Chia miền giá trị của mẫu số liệu thành một số nhóm theo tiêu chí cho trước.
+			\item \textit{Bước 2:} Đếm số giá trị của mẫu số liệu thuộc nhóm (tần số) và lập bảng thống kê cho mẫu số liệu ghép nhóm.
+		\end{itemize}
+	\end{itemize}
+	\subsubsection{Số trung bình của mẫu số liệu ghép nhóm}
+	\begin{itemize}
+		\item Cho mẫu số liệu ghép nhóm
+	\end{itemize}
+	\begin{center}
+		Bảng tần số của mẫu số liệu ghép nhóm\\[6pt]
+		{\everymath{}\color{black}
+			\begin{tabular}{|c|c|c|c|c|c|}
+				\hline
+				Nhóm	&\color{magenta}$\left[a_1;a_2 \right)$ & \color{magenta}$\ldots$ & \color{magenta}$\left[a_i;a_{i+1} \right)$ & $\ldots$ &\color{magenta}$\left[a_k;a_{k+1} \right)$ \\
+				\hline
+				Tần số 	& \color{magenta}$m_1$ & \color{magenta}$\ldots$ & \color{magenta}$m_i$ & \color{magenta}$\ldots$ & \color{magenta}$m_k$ \\
+				\hline
+			\end{tabular}
+		}
+	\end{center}\vspace*{6pt}
+	\begin{itemize}
+		\item Số trung bình của mẫu số liệu ghép nhóm kí hiệu là $\overline{x}$. \[\overline{x}=\dfrac{m_1x_1+\cdots+m_kx_k}{n}.\]
+		trong đó, $n=m_1+\cdots+m_k$ là cỡ mẫu và $x_i=\dfrac{a_i+a_{i+1}}{2}$ (với $i=1,\ldots,k$) là giá trị đại diện của nhóm $\left[a_i;a_{i+1} \right)$.
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Đối với số liệu rời rạc, người ta thường cho các nhóm dưới dạng $k_1-k_2$, trong đó $k_1$, $k_2\in \mathbb{N}$. Nhóm $k_1-k_2$ được hiểu là nhóm gồm các giá trị $k_1$, $k_1+1$, $\ldots$, $k_2$. Khi đó, ta cần hiệu chỉnh mẫu số liệu ghép nhóm để đưa về dạng Bảng $1$ trước khi thực hiện tính toán các số đặc trưng bằng cách hiệu chỉnh nhóm $k_1-k_2$ với $k_1$, $k_2\in \mathbb{N}$ thành nhóm $\left[k_1-0{,}5;k_2+0{,}5 \right)$. \item Chẳng hạn, với dữ liệu ghép nhóm điểm thi môn Toán trong bảng 
+		\end{itemize}
+		\begin{center}
+			{\everymath{}\color{black}
+			\begin{tabular}{|c|c|c|c|}
+				\hline
+				Điểm thi	& \color{magenta}$1-4$ & \color{magenta}$5-7$ &\color{magenta}$8-10$ \\
+				\hline
+				Số học sinh	& \color{magenta}$5$ & \color{magenta}$20$ & \color{magenta}$10$ \\
+				\hline
+			\end{tabular}
+			}
+		\end{center}\vspace*{4pt}
+		\begin{itemize}
+			\item[] sau khi hiệu chỉnh người ta được bảng:
+		\end{itemize}\vspace*{6pt}
+		\begin{center}
+			{\everymath{}\color{black}
+			\begin{tabular}{|c|c|c|c|}
+				\hline
+				Điểm thi	& \color{magenta}$\left[0{,}5;4{,}5 \right)$ & \color{magenta}$\left[4{,}5;7{,}5 \right)$ &\color{magenta}$\left[7{,}5;10{,}5 \right)$ \\
+				\hline
+				Số học sinh	& \color{magenta}$5$ & \color{magenta}$20$ & \color{magenta}$10$ \\
+				\hline
+			\end{tabular}
+			} 
+		\end{center}
+	\end{note}\vspace*{6pt}
+	\begin{itemize}
+		\item Số trung bình của mẫu số liệu ghép nhóm xấp xỉ cho số trung bình của mẫu số liệu gốc, nó cho biết vị trí trung tâm của mẫu số liệu và có thể dùng đại diện cho mẫu số liệu. 
+	\end{itemize}
+	\subsubsection{Trung vị của mẫu số liệu ghép nhóm}
+	\begin{itemize}
+		\item Cho mẫu số liệu ghép nhóm như trong Bảng dưới đây.
+	\end{itemize}
+	\begin{center}
+		Bảng tần số của mẫu số liệu ghép nhóm.\\[6pt]
+		{\everymath{}\color{black}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Nhóm	&\color{magenta}$\left[a_1;a_2 \right)$ & \color{magenta}$\ldots$ & \color{magenta}$\left[a_i;a_{i+1} \right)$ & $\ldots$ &\color{magenta}$\left[a_k;a_{k+1} \right)$ \\
+			\hline
+			Tần số 	& \color{magenta}$m_1$ & \color{magenta}$\ldots$ & \color{magenta}$m_i$ & \color{magenta}$\ldots$ & \color{magenta}$m_k$ \\
+			\hline
+		\end{tabular}
+		}
+	\end{center}\vspace*{6pt}
+	\begin{itemize}
+		\item Để tính trung vị của mẫu số liệu ghép nhóm, ta làm như sau:
+		\begin{itemize}
+			\item \textbf{Bước 1:} Xác định nhóm chứa trung vị. Giả sử đó là nhóm thứ $p:\left[a_p;a_{p+1} \right)$.
+			\item \textbf{Bước 2:} Trung vị là $M_e=a_p+\dfrac{\dfrac{n}{2}-\left(m_1+\cdots+m_{p-1}\right)}{m_p}\cdot \left(a_{p+1}-a_p\right)$.
+		\end{itemize}	
+		Trong đó $n$ là cỡ mẫu, $m_p$ là tần số nhóm $p$. Với $p=1$, ta quy ước $m_1+\cdots+m_{p-1}=0$.
+	\end{itemize}
+	\begin{itemize}
+		\item Trung vị của mẫu số liệu ghép nhóm xấp xỉ cho trung vị của mẫu số liệu gốc, nó chia mẫu số liệu thành hai phần, mỗi phần chứa $50\%$ giá trị.
+	\end{itemize}
+	\subsubsection{Tứ phân vị của mẫu số liệu ghép nhóm}
+	\begin{itemize}
+		\item Cho mẫu số liệu ghép nhóm như trong Bảng dưới đây.
+		\begin{center}
+			Bảng tần số của mẫu số liệu ghép nhóm.\\[6pt]
+			{\everymath{}\color{black}
+			\begin{tabular}{|c|c|c|c|c|c|}
+				\hline
+				Nhóm	&\color{magenta}$\left[a_1;a_2 \right)$ & \color{magenta}$\ldots$ & \color{magenta}$\left[a_i;a_{i+1} \right)$ & \color{magenta}$\ldots$ &\color{magenta}$\left[a_k;a_{k+1} \right)$ \\
+				\hline
+				Tần số 	& \color{magenta}$m_1$ & \color{magenta}$\ldots$ & \color{magenta}$m_i$ & \color{magenta}$\ldots$ & \color{magenta}$m_k$ \\
+				\hline
+			\end{tabular}
+			}
+		\end{center}\vspace*{6pt}
+		\item Để tính tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm, trước hết ta xác định nhóm chứa $Q_1$, giả sử đó là nhóm thứ $p:\left[a_p;a_{p+1} \right)$. Khi đó 
+		\[Q_1=a_p+\dfrac{\dfrac{n}{4}-\left(m_1+\cdots+m_{p-1}\right)}{m_p}\cdot \left(a_{p+1}-a_p\right).\]
+		trong đó, $n$ là cỡ mẫu, $m_p$ là tần số nhóm $p$. Với $p=1$, ta quy ước $m_1+\cdots+m_{p-1}=0$.
+		\item Để tính tứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm, trước hết ta xác định nhóm chứa $Q_3$, giả sử đó là nhóm thứ $p:\left[a_p;a_{p+1} \right)$. Khi đó 
+		\[Q_3=a_p+\dfrac{\dfrac{3n}{4}-\left(m_1+\cdots+m_{p-1}\right)}{m_p}\cdot \left(a_{p+1}-a_p\right).\]
+		Trong đó $n$ là cỡ mẫu, $m_p$ là tần số nhóm $p$. Với $p=1$, ta quy ước $m_1+\cdots+m_{p-1}=0$.
+		\item Tứ phân vị thứ hai $Q_2$ chính là trung vị $M_e$.
+	\end{itemize}
+	\begin{nx}
+		\begin{itemize}
+			\item Ta cũng có thể xác định nhóm chứa tứ phân vị thứ $r$ nhờ tính chất: có khoảng $\left(\dfrac{r\cdot n}{4}\right)$ giá trị nhỏ hơn tứ phân vị này.
+		\end{itemize}
+		
+	\end{nx}
+	\begin{itemize}
+		\item Các tứ phân vị của mẫu số liệu ghép nhóm xấp xỉ cho các tứ phân vị của mẫu số liệu gốc, chúng chia mẫu số liệu gồm $4$ phần, mỗi phần chứa $25\%$ giá trị.
+	\end{itemize}
+	\subsubsection{Mốt của mẫu số liệu ghép nhóm}
+	\begin{itemize}
+		\item Cho mẫu số liệu ghép nhóm như trong bảng tần số của mẫu số liệu ghép nhóm. 
+		Để tìm mốt của mẫu số liệu ghép nhóm, ta thực hiện theo các bước sau:
+		\begin{enumerate}[$\bullet$]
+			\item \textbf{Bước 1:} Xác định nhóm có tần số lớn nhất (gọi là nhóm chứa mốt), giả sử là nhóm $j:\left[a_j;a_{j+1} \right)$.
+			\item \textbf{Bước 2:} Mốt được xác định là $M_o=a_j+\dfrac{m_j-m_{j-1}}{\left(m_j-m_{j-1}\right)+\left(m_j-m_{j+1}\right)}\cdot h$.\\
+		\end{enumerate}
+		trong đó, $m_j$ là tần số nhóm $j$ (quy ước $m_0=m_{k+1}=0$) và $h$ là độ dài của nhóm.	
+	\end{itemize}
+	\begin{note}
+		\begin{itemize}
+			\item Người ta chỉ định nghĩa mốt cho mẫu ghép nhóm có độ dài các nhóm bằng nhau. Một mẫu có thể không có mốt hoặc có nhiều hơn một mốt.	
+		\end{itemize}
+	\end{note}
+	\begin{itemize}
+		\item Mốt của mẫu số liệu ghép nhóm xấp xỉ cho mốt của mẫu số liệu gốc, nó được dùng để đo xu thế trung tâm của mẫu số liệu.
+	\end{itemize}
+	
+	
+	\subsubsection{Khoảng biến thiên của mẫu số liệu ghép nhóm}
+	\begin{itemize}
+		\item Khoảng biến thiên, kí hiệu $R$, của mẫu số liệu ghép nhóm là hiệu số giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên có chứa dữ liệu của mẫu số liệu.
+	\end{itemize}
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Xét mẫu số liệu ghép nhóm được cho dưới bảng sau
+			\begin{center}
+				\textbf{Bảng tần số của mẫu số liệu ghép nhóm}\\[6pt]
+				{\everymath{}\color{black}
+				\begin{tabular}{|>{\centering\arraybackslash}m{3cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|}
+					\hline
+					Nhóm & \color{magenta}$[u_1;u_2)$ & \color{magenta}$[u_2;u_3)$ & \color{magenta}$\ldots$ & \color{magenta}$[u_k;u_{k+1})$ \\
+					\hline
+					Tần số & \color{magenta}$n_1$ & \color{magenta}$n_2$ & \color{magenta}$\ldots$ & \color{magenta}$n_k$\\
+					\hline
+				\end{tabular}
+				}
+				\vspace*{6pt}
+			\end{center}
+			Nếu $n_1$ và $n_k$ cùng khác $0$ thì 
+			\begin{center}
+				$R = u_{k+1} - u_1.$
+			\end{center}
+			\item Đối với mẫu số liệu ghép nhóm mà ta biết mẫu số liệu không ghép nhóm sinh ra nó thì ta cũng có thể chọn khoảng biến thiên của mẫu số liệu không ghép nhóm chính là khoảng biến thiên của số liệu ghép nhóm.
+		\end{itemize}
+		
+	\end{luuy}
+	
+	\begin{nx}
+		\textbf{\textit{Ý nghĩa của khoảng biến thiên của mẫu số liệu ghép nhóm}}
+		\begin{itemize}
+			\item Khoảng biến thiên của mẫu số liệu ghép nhóm là giá trị xấp xỉ khoảng biến thiên của mẫu số liệu gốc và có thể dùng để đo mức độ phân tán của mẫu số liệu. Cụ thể, khoảng biến thiên càng lớn thì mẫu số liệu càng phân tán, và ngược lại.
+			\item Trong các đại lượng đo mức độ phân tán của mẫu số liệu ghép nhóm, khoảng biến thiên là đại lượng dễ hiểu, dễ tính toán nhưng chưa phản ánh được đầy đủ mức độ phân tán của phần lớn các số liệu. Hơn nữa, do khoảng biến thiên chỉ sử dụng hai giá trị $u_1$ và $u_{k+1}$ của mẫu số liệu nên đại lượng đó dễ bị ảnh hưởng bởi các \textit{giá trị bất thường}. Do đó, để phản ánh mức độ phân tán của dữ liệu, người ta còn dùng các số đặc trưng khác. 
+		\end{itemize}
+	\end{nx}
+	\subsubsection{Khoảng tứ phân vị của mẫu số liệu ghép nhóm}
+	\begin{itemize}
+		\item Tứ phân vị thứ $i$, kí hiệu là $Q_i$ với $i = 1, \, 2, \, 3$ của mẫu số liệu ghép nhóm trong bảng \vspace*{12pt}
+		\begin{center}
+			{\everymath{}\color{black}
+			\begin{tabular}{|>{\centering\arraybackslash}m{3cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|}
+				\hline
+				Nhóm & \color{magenta}$[u_1;u_2)$ & \color{magenta}$[u_2;u_3)$ & \color{magenta}$\ldots$ & \color{magenta}$[u_k;u_{k+1})$ \\
+				\hline
+				Tần số & \color{magenta}$n_1$ & \color{magenta}$n_2$ & \color{magenta}$\ldots$ & \color{magenta}$n_k$\\
+				\hline
+			\end{tabular}
+			}
+			\vspace*{12pt}
+		\end{center}
+		được xác định như sau
+		\[Q_i = u_m + \dfrac{\dfrac{i \cdot n}{4} - C}{n_m} \cdot (u_{m+1} - u_m),\]
+		trong đó 
+		\begin{itemize}
+			\item $n = n_1 + n_2 + \cdots + n_k$ là cỡ mẫu;
+			\item $[u_m; u_{m+1})$ là nhóm chứa tứ phân vị thứ $i$;
+			\item $n_m$ là tần số của nhóm chứa tứ phân vị thứ $i$;
+			\item $C = n_1 + n_2 + \cdots + n_{m-1}$.
+		\end{itemize}
+	\end{itemize}
+	
+	\begin{itemize}
+		\item Khoảng tứ phân vị của mẫu số liệu ghép nhóm, kí hiệu $\Delta_{Q}$, là hiệu giữa tứ phân vị thứ ba $Q_3$ và tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm, tức là \[\Delta_{Q} = Q_3 - Q_1.\]
+	\end{itemize}
+
+	
+	\begin{nx}
+		\textit{\textbf{Ý nghĩa của khoảng tứ phân vị của mẫu số liệu ghép nhóm}}
+		\begin{itemize}
+			\item Khoảng tứ phân vị của mẫu số liệu ghép nhóm là giá trị xấp xỉ khoảng tứ phân vị của mẫu số liệu gốc và có thể dùng để đo mức độ phân tán của nửa giữa của mẫu số liệu (tập hợp gồm $50 \%$ số liệu nằm chính giữa mẫu số liệu). Cụ thể, khoảng tứ phân vị của mẫu số liệu càng nhỏ thì dữ liệu càng tập trung xung quanh trung vị.	
+			\item Khoảng tứ phân vị được dùng để xác định giá trị bất thường trong mẫu số liệu. Giá trị $x$ trong mẫu số liệu là giá trị bất thường nếu $x > Q_3 + 1{,}5\Delta_{Q}$ hoặc $x < Q_1 - 1{,}5\Delta_{Q}$.
+			\item Khoảng tứ phân vị của mẫu số liệu ghép nhóm không bị ảnh hưởng nhiều bởi các giá trị bất thường trong mẫu số liệu, chính vì thế nó thường được sử dụng thay cho khoảng biến thiên.
+		\end{itemize}
+	\end{nx}		
+	%
+	
+	
+	\subsubsection{Phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm}
+	\begin{itemize}
+		\item Giá trị đại diện của nhóm $[a;b)$ là $c = \dfrac{1}{2} (a + b)$.
+		\item Tương tự như cách tính số trung bình, phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm có thể được xác định thông qua giá trị đại diện và tần số của mỗi nhóm.
+		\item Xét mẫu số liệu ghép nhóm được cho dưới bảng sau
+		\begin{center}
+			{\everymath{}\color{black}
+			\begin{tabular}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|>{\centering\arraybackslash}m{2cm}|}
+				\hline
+				Nhóm & \color{magenta}$[u_1;u_2)$ & \color{magenta}$[u_2;u_3)$ & \color{magenta}$\ldots$ & \color{magenta}$[u_k;u_{k+1})$ \\
+				\hline
+				Giá trị đại diện & \color{magenta}$x_1$ & \color{magenta}$x_2$ & \color{magenta}$\ldots$ & \color{magenta}$x_k$\\
+				\hline
+				Tần số & \color{magenta}$n_1$ & \color{magenta}$n_2$ & \color{magenta}$\ldots$ & \color{magenta}$n_k$\\
+				\hline
+			\end{tabular}
+			}
+		\end{center}
+	\end{itemize}
+	\begin{itemize}
+		\item \emph{Phương sai} của mẫu số liệu ghép nhóm, kí hiệu $S^2$, được tính bởi công thức 
+		\[S^2 = \dfrac{1}{n} \left[ n_1(x_1 - \overline{x})^2 + n_2(x_2 - \overline{x})^2 + \ldots + n_k(x_k - \overline{x})^2\right],\]
+		trong đó
+		\begin{itemize}
+			\item $n = n_1 + n_2 + \ldots + n_k$ là cỡ mẫu;
+			\item $\overline{x} = \dfrac{1}{n} (n_1 x_1 + n_2 x_2 + \cdots + n_k x_k)$ là số trung bình.
+		\end{itemize}
+		\emph{Độ lệch chuẩn} của mẫu số liệu ghép nhóm, kí hiệu $S$, là căn bậc hai số học của phương sai, nghĩa là $s  = \sqrt{S^2}$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Phương sai của mẫu số liệu ghép nhóm có thể được tính theo công thức sau
+			\[S^2 = \dfrac{1}{n} (n_1 x_1^2 + n_2 x_2^2 + \cdots + n_k x_k^2) - \overline{x}^2.\]
+			\item Trong thống kê người ta còn dùng đại lượng sau để đo mức độ phân tán của mẫu số liệu ghép nhóm
+			\[\hat{s}^2 = \dfrac{1}{n-1} \left[ n_1(x_1 - \overline{x})^2 + n_2(x_2 - \overline{x})^2 + \cdots + n_k(x_k - \overline{x})^2\right].\]
+			\item Nên sử dụng máy tính để tính phương sai và độ lệch chuẩn cho nhanh.
+		\end{itemize}
+	\end{luuy}
+	
+	\begin{nx}
+		\textbf{\textit{Ý nghĩa của phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm}}
+		\begin{itemize}
+			\item Phương sai (độ lệch chuẩn) của mẫu số liệu ghép nhóm là giá trị xấp xỉ cho phương sai (độ lệch chuẩn) của mẫu số liệu gốc. Chúng được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm xung quanh số trung bình của mẫu số liệu. Cụ thể, phương sai và độ lệch chuẩn càng lớn thì dữ liệu càng phân tán.	
+			\item Độ lệch chuẩn có cùng đơn vị với đơn vị của mẫu số liệu.
+			\item Khi hai mẫu số liệu ghép nhóm có cùng đơn vị đo và có số trung bình bằng nhau (hoặc xấp xỉ nhau), mẫu số liệu nào có độ lệch chuẩn nhỏ hơn thì mức độ phân tán (so với số trung bình cộng) của các số liệu trong mẫu đó sẽ thấp hơn.
+		\end{itemize}
+	\end{nx}
+	
+	
+\end{tomtat}

@@ -1,0 +1,319 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{TÌM MỘT TRONG CÁC PHẦN BẰNG NHAU CỦA MỘT SỐ}
+	{TOÁN 3 (2023$-$2024)}
+	{Tuần \thedeso}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\setcounter{vd}{0}
+%\section{PHÉP CỘNG VÀ PHÉP TRỪ - PHẦN 2}
+
+\begin{center}
+	{\bf KIẾN THỨC CẦN NHỚ}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+\setcounter{vd}{0}
+%\section{TÌM MỘT TRONG CÁC PHẦN BẰNG NHAU CỦA MỘT SỐ}
+%\subsection{TÓM TẮT KIẾN THỨC}
+\begin{enumerate}[\color{mautuongphan}$-$]
+	\item Muốn tìm một trong các phần bằng nhau của một số ta lấy số đó chia cho số phần.
+	\item Cho $\dfrac{1}{\textbf{3}}$ của $A$ có nghĩa $A$ được chia làm \textbf{3} phần bằng nhau. 
+	\item Nếu biểu diễn $A$ bằng sơ đồ thì ta chia một đoạn thẳng làm ba đoạn bằng nhau.
+\end{enumerate}
+\newpage
+\setcounter{dang}{0}
+\begin{center}
+	{\bf BÀI TẬP VÍ DỤ}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+%\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Tìm một trong các phần bằng nhau của một số}
+\textbf{\textit{Phương pháp chung:}}
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Xác định số phần bằng nhau.
+	\item Lấy số đã cho chia cho số phần bằng nhau.
+\end{enumerate}
+\end{dang}
+\begin{vd}
+	Tìm $\dfrac{1}{4}$ của $16\mathrm{~m}$ dây.
+\loigiai{
+\begin{phantich}
+Ta thấy 16 m dây sẽ được chia thành 4 phần bằng nhau. Mỗi phần đó là $\dfrac{1}{4} \mathrm{~m}$ dây. 
+\end{phantich}
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+%		\draw (0,0) grid (10,10);
+		\foreach \x in {0,2,4,6,8}
+		\fill  (\x,0) circle (2pt);
+		\draw[dashed] (0,0) to[bend right = 15] (8,0);
+		\draw[dashed] (0,0) to[bend right = -20] (2,0);
+		\draw[thick] (0,0)--(8,0);
+		\path
+		(0,0)--(8,0) node[midway,below=.8cm] {$16 \mathrm{~m}$}
+		(0,0)--(2,0) node[midway,above=.2cm] {$? \mathrm{~m}$}
+		;
+	\end{tikzpicture}
+\end{center}
+Ta có $\dfrac{1}{4}$ của $16\mathrm{~m}$ là:
+$$16:4=4 \mathrm{~m}$$
+Đáp số: 4 m.
+}
+	
+\end{vd}
+
+\begin{dang}
+{Xác định một số khi biết giá trị của một trong các phần bằng nhau của số đó}
+\textbf{\textit{Phương pháp chung:}}
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Xác định số phần bằng nhau.
+	\item Xác định giá trị của một phần bằng nhau.
+	\item $\text{Số cần tìm}=\text{Giá trị của một phần bằng nhau}\times \text{Số phần bằng nhau}$.
+\end{enumerate}
+\end{dang}
+
+\begin{vd}
+Tìm số $A$, biết $\dfrac{1}{4}$ của $A$ là 5.
+\loigiai{
+\begin{phantich}
+	Ta thấy số $A$ sẽ được chia thành 4 phần bằng nhau. Mỗi phần có giá trị bằng 5.
+\end{phantich}
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		%		\draw (0,0) grid (10,10);
+		\foreach \x in {0,2,4,6,8}
+		\fill  (\x,0) circle (2pt);
+		\draw[dashed] (0,0) to[bend right = 15] (8,0);
+		\draw[dashed] (0,0) to[bend right = -20] (2,0);
+		\draw[thick] (0,0)--(8,0);
+		\path
+		(0,0)--(8,0) node[midway,below=.8cm] {$? \mathrm{~m}$}
+		(0,0)--(2,0) node[midway,above=.2cm] {$5 \mathrm{~m}$}
+		;
+	\end{tikzpicture}
+\end{center}
+Giá trị của $A$ là: $$5\times 4=20$$\\
+Đáp số: 24.
+}
+\end{vd}
+
+
+\begin{dang}
+{Giải toán bằng cách chia số phần bằng nhau}
+\textbf{\textit{Phương pháp chung:}}
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Phân tích bài toán vẽ sơ đồ.
+	\item Từ sơ đồ giải bài toán.
+\end{enumerate}
+\end{dang}
+
+\begin{vd}
+Hiện nay, mẹ hơn con 21 tuổi, tuổi con bằng $\dfrac{1}{4}$ tuổi mẹ. Tính tuổi của mỗi người hiện nay.
+\loigiai{
+Ta có sơ đồ:
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		\pgfmathsetmacro\a{2*1} %3 là số đoạn,2 là độ dài đoạn.
+		\pgfmathsetmacro\b{2*4}%4 là số đoạn,2 là độ dài đoạn.
+		\def\tenA{Tuổi con:}
+		\def\tenB{Tuổi mẹ:}
+		\foreach \x in {0,2,...,\a}
+		{
+			\fill  (\x,2) circle (2pt);
+			\draw[thick] (0,2)--++(\a,0);
+			\node[left=2mm] (A) at (0,2) {\tenA};
+		}
+		\foreach \x in {0,2,...,\b}
+		{
+			\fill  (\x,0) circle (2pt);
+			\draw[thick] (0,0)--++(\b,0);
+			\node[left=2mm] (B) at (0,0) {\tenB};
+		}
+		\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+		\draw[dashed] (0,2) to[bend right = -20] node[midway,above] {?} (\a,2);
+		\draw[dashed] (2,0) to[bend right = -20] node[midway,above] {21 tuổi} (\b,0);
+	\end{tikzpicture}
+\end{center}
+Hiệu số phần bằng nhau là: $$4-1=3~\text{(phần)}.$$ Tuổi con hiện nay là: $$21:3 \times 1=7 ~\text{(tuổi)}.$$
+Tuổi mẹ hiện nay là: $$7+21=28 ~\text{(tuổi)}.$$
+Đáp số: Con: 7 tuổi; Mẹ: 28 tuổi.
+}
+\end{vd}
+
+\begin{vd}
+Nam đọc một quyển truyện dày 120 trang. Biết $\dfrac{1}{3}$ số trang đã đọc bằng $\dfrac{1}{2}$ số trang chưa đọc. Hỏi Nam đã đọc được bao nhiêu trang? Còn bao nhiêu trang chưa đọc?
+\loigiai{
+Ta có sơ đồ:
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,use optics,decoration={markings, 
+			mark= at position 0.25 with {\arrow{stealth}}}]
+%		\draw[very thin,gray] (0,0) grid (10,10);
+		\pgfmathsetmacro\a{2*3} %3 là số đoạn,2 là độ dài đoạn.
+		\pgfmathsetmacro\b{2*2}%4 là số đoạn,2 là độ dài đoạn.
+		\def\tenA{Số trang đã đọc:}
+		\def\tenB{Số trang chưa đọc:}
+		\foreach \x in {0,2,...,\a}
+		{
+			\fill  (\x,2) circle (2pt);
+			\draw[thick] (0,2)--++(\a,0);
+			\node[left=2mm] (A) at (0,2) {\tenA};
+		}
+		
+		\foreach \x in {0,2,...,\b}
+		{
+			\fill  (\x,0) circle (2pt);
+			\draw[thick] (0,0)--++(\b,0);
+			\node[left=2mm] (B) at (0,0) {\tenB};
+		}
+		\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {? trang} (\b,0);
+		\draw[dashed] (0,2) to[bend right = -20] node[midway,above] {? trang} (\a,2);
+		
+		\def\r{10} %dieu chinh do cao cua ngoac do
+		\draw [pen colour={black},
+		decorate, 
+		decoration = {calligraphic brace,
+			raise=\r pt,
+			amplitude=10pt},thick] (\a,2.2) -- ++ (0,-2.4)
+		node[pos=0.5,midway,right=\r+10pt,black]{120 trang};
+		
+	\end{tikzpicture}
+\end{center}
+Tổng số phần bằng nhau là: $$3+2=5~\text{(phần)}.$$
+Lan đã đọc được số trang là: $$45:5\times 3=27~\text{(trang)}.$$
+Còn số trang chưa đọc là: $$45-27=18~\text{(trang)}.$$
+Đáp số: Đã đọc: 27 trang; Chưa đọc: 18 trang.
+}
+
+\end{vd}
+\newpage
+%\setcounter{dang}{0}
+\begin{center}
+	{\bf BÀI TẬP VẬN DỤNG}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+%\subsection{BÀI TẬP VẬN DỤNG}
+\begin{ex}
+Tìm $\dfrac{1}{6}$ của: $36~\text{kg};~12~\text{lít};~24~\mathrm{m^2}$.
+\oli{5}
+\end{ex}
+
+\begin{ex}
+Ngân lấy $\dfrac{1}{3}$ số bi của hộp bi đỏ thì được 6 viên, lấy $\dfrac{1}{4}$ số bi của hộp bi xanh thì được 5 viên. Hỏi hai hộp bi đỏ và bi xanh có tất cả bao nhiêu viên bi?
+\oli{6}
+\end{ex}
+
+\begin{ex}
+Mẹ Nhung mua 28 quả táo gồm 2 loại: táo xanh và táo đỏ. Biết $\dfrac{1}{2}$ số táo xanh bằng $\dfrac{1}{5}$ số táo đỏ. Hỏi mẹ Nhung mua bao nhiêu quả mỗi loại?
+\oli{7}
+\end{ex}
+
+\begin{ex}
+Một lớp học gồm các bạn nam và bạn nữ, biết $\dfrac{1}{3}$ số bạn nam bằng $\dfrac{1}{5}$ số bạn nữ và số bạn nữ nhiều hơn số bạn nam là 10 bạn. Hỏi trong lớp học có bao nhiêu bạn nam và bao nhiêu bạn bạn nữ?
+\oli{8}
+\end{ex}
+
+\newpage
+%\setcounter{dang}{0}
+\begin{center}
+	{\bf BÀI TẬP LUYỆN TẬP}\\
+	\tikz{\path[mautuongphan] (0,0)  to [ornament=88] +(0.4\textwidth,0);}
+\end{center}
+\setcounter{bt}{0}
+
+%%==========Bài 1
+\begin{bt}
+Điền dấu $\left(>;<;=\right)$ thích hợp vào ô trống để được phép so sánh đúng:
+\begin{enumEX}[a)]{2} %Số cột
+	\item $10 \mathrm{~cm}~~\fbox{$\phantom{5}$}~~\dfrac{1}{3}~\text{của}~ 45\mathrm{~cm}$
+	\item $\dfrac{1}{5}~\text{của}~ 40~\text{phút}~~\fbox{$\phantom{5}$}~~ 8~\text{phút}$
+	\item $\dfrac{1}{5}~\text{của}~ 30 \mathrm{~kg}~~\fbox{$\phantom{5}$}~~\dfrac{1}{5}~\text{của}~ 10\mathrm{~kg}$
+	\item $\dfrac{1}{5}~\text{của}~ 25~\text{ngày}~~\fbox{$\phantom{5}$}~~\dfrac{1}{3}~\text{của}~ 18~\text{ngày}$
+	\item $\dfrac{1}{2}~\text{của}~ 18~\mathrm{m}~~\fbox{$\phantom{5}$}~~\dfrac{1}{4}~\text{của}~ 36\mathrm{~m}$
+	\item $\dfrac{1}{4}~\text{của}~ 50~\text{lít}~~\fbox{$\phantom{5}$}~~\dfrac{1}{6}~\text{của}~ 60~\text{lít}$
+\end{enumEX}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+Một bao gạo nặng 50 kg, người ta lấy ra $\dfrac{1}{5}$ số gạo trong bao đó. Hỏi trong bao còn lại bao nhiêu ki-lô-gam gạo?
+\oli{8}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+Đức có 30 thẻ bài. Hùng có số thẻ bài bằng $\dfrac{1}{6}$ số thẻ bài của Đức. Hỏi Đức có nhiều hơn Hùng bao nhiêu thẻ bài?
+\oli{8}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+Tấm vải trắng dài $21 \mathrm{~m}$, tấm vải đen dài bằng $\dfrac{1}{3}$ tấm vải trắng. Hỏi cả hai tấm vải dài bao nhiêu mét?
+\oli{6}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+Tâm có 36 quyển truyện. Hoàng có số quyển truyện bằng $\dfrac{1}{9}$ số quyển truyện của Tâm. Hỏi Hoàng có ít hơn Tâm bao nhiêu quyển truyện?
+\oli{7}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+Biết $\dfrac{1}{4}$ tuổi cháu là 3 tuổi, $\dfrac{1}{6}$ tuổi bà là 12 tuổi. Hỏi bà hơn cháu bao nhiêu tuổi? Tổng số tuổi của hai bà cháu lúc này bằng bao nhiêu?
+\oli{6}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+Định có 54 viên bi gồm 3 màu: xanh, đỏ, vàng. Biết số bi xanh, bi đỏ lần lượt bằng $\dfrac{1}{6};\dfrac{1}{9}$ tổng số bi, còn lại là bi vàng. Hỏi Định có bao nhiêu viên bi mỗi loại?
+\oli{8}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+Có một bao cám, nếu lấy $\dfrac{1}{4}$ số cám trong bao thì được $8~\mathrm{kg}$. Hỏi nếu lấy $\dfrac{1}{2}$ số cám trong bao đó thì được bao nhiêu ki-lô-gam?
+\oli{7}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+Lan có tủ sách gồm hai ngăn sách, ngăn I có 30 quyển sách, ngăn II sau khi lấy đi 10 quyển thì số sách còn lại bằng $\dfrac{1}{3}$ số sách ở ngăn I. Hỏi trước khi lấy đi, ngăn II có bao nhiêu quyển sách?
+\oli{4}
+\oli{4}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+Một đội công nhân gồm 3 tổ. Biết số công nhân tổ I gấp đôi tổ II, tổ III bằng $\dfrac{1}{2}$ số công nhân tổ I; tổ II có 8 người. Hỏi ba tổ có tất cả bao nhiêu công nhân?
+\oli{7}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+Hai bố con Nam và Định đi nghỉ mát tại resort cách nhà 42 km. Đi được một lúc Định hỏi bố:~\lq\lq Bố ơi! Sắp tới chưa nhỉ? Con thấy đi lâu thế?\rq\rq. Bố Nam đáp:~\lq\lq Còn $\dfrac{1}{3}$ quãng đường nữa là tới con à!\rq\rq. Hỏi hai bố con còn cách resort bao nhiêu km nữa? Hai bố con đã đi được bao nhiêu km?
+\oli{8}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+Thành có số kẹo bằng $\dfrac{1}{3}$ số kẹo của Nam. Nếu Nam cho Thành 10 cái kẹo thì số kẹo của hai bạn bằng nhau. Tính số kẹo của mỗi bạn.
+\oli{6}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+Hải trồng được nhiều hơn Quang 9 cây hoa, biết $\dfrac{1}{7}$ số cây hoa của Hải trồng bằng $\dfrac{1}{4}$ số hoa Quang trồng. Hỏi mỗi bạn trồng được bao nhiêu cây hoa?
+\oli{6}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+Đức chia 36 viên bi thành ba phần, phần thứ nhất được $\dfrac{1}{3}$ số bi, phần thứ hai được $\dfrac{1}{6}$ số bi. Hỏi phần thứ ba có bao nhiêu viên bi?
+\oli{6}
+\end{bt}
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

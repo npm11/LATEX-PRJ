@@ -1,0 +1,117 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{ĐƯỜNG TRÒN TRONG MẶT PHẲNG TỌA ĐỘ}
+	{\chuyende}
+	{1.4.2.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Phương trình đường tròn có tâm và bán kính cho trước}
+	\begin{itemize}
+		\item Trong mặt phẳng $Oxy$, đường tròn $(C)\colon \heva{& \text{ \color{black}tâm } I(a;b) &(1)\\& \text{ \color{black}bán kính } R &(2)}$ có phương trình 
+		\[\fbox{$(x-a)^2+(y-b)^2=R^2$}  \quad(\star)\]
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item  Muốn viết phương trình đường tròn, ta cần xác định được hai yếu tố $(1)$ và $(2)$. Sau đó, thay vào công thức $(\star)$.
+			\item  Phương trình đường tròn có tâm là gốc tọa độ $O$ và bán kính $R$ là $x^2+y^2=R^2.$
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Dạng khai triển}
+	\begin{itemize}
+		\item Ta có thể khai triển $(\star)$, biến đổi phương trình về dạng 
+		\[\fbox{$x^2+y^2-2ax-2by+c=0$} \quad (\star \star)\], trong đó $c=a^2+b^2-R^2$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item  Trong trường hợp tổng quát, điều kiện để $(\star \star)$ là phương trình đường tròn là \[a^2+b^2-c>0.\]
+			\item  Để xác định tâm và bán kính của đường tròn ở dạng $(\star \star)$, ta làm như sau:
+			\begin{itemize}
+				\item Lấy hệ số trước $x$, $y$ chia cho $-2$. Ta được tâm $I(a;b)$.
+				\item Tính bán kính theo công thức $R=\sqrt{a^2+b^2-c}$. 
+			\end{itemize}
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Phương trình tiếp tuyến của đường tròn}
+	\immini{
+		\begin{itemize}
+			\item Cho đường tròn $(C)$ có tâm $I(a;b)$ và bán kính $R$.
+			\item Đường thẳng $\Delta $ là tiếp tuyến với $(C)$ tại điểm $M_0\left(x_0;y_0\right)$. Khi đó
+			\begin{itemize}
+				\item  $M_0\left(x_0;y_0\right)$ thuộc $\Delta $.
+				\item  $\overrightarrow{IM}_0=(x_0-a;y_0-b)$ là véctơ pháp tuyến của $\Delta $.
+			\end{itemize}
+%			
+		\end{itemize}
+	}{\hspace{.3cm}
+		\begin{tikzpicture}[scale=.7, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def \R{2}
+			\path 
+			(0:0) coordinate (I)
+			++(0:\R) coordinate (M_0)
+			+(90:\R) coordinate (1)
+			+(-90:\R) coordinate (2)
+			;
+			\draw[thick,color=mauchuong] (I) circle (\R)
+			(I)--(M_0)
+			(1)--(2)
+			;
+			\draw[thin] pic[draw, angle radius = 9pt]{right angle = 1--M_0--I};
+			\path (1) node[right] {$\Delta$};
+			\foreach \x/\g in {I/-90,M_0/0}
+			\fill (\x) circle (1pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	}
+	\begin{itemize}
+		\item Do đó $\Delta $ có phương trình là
+					\[\fbox{$\left(x_0-a\right)\left(x-x_0\right)+\left(y_0-b\right)\left(y-y_0\right)=0.$}\]
+	\end{itemize}
+	\subsubsection{Vị trí tương đối giữa điểm và đường tròn}
+	\begin{itemize}
+		\item Cho điểm $M(x_0;y_0)$ và đường tròn $(C)\colon (x-a)^2+(y-b)^2=R^2$ có tâm $I(a;b)$.
+		\item Để xét vị trí tương đối giữa điểm và đường tròn ta cần xác định khoảng cách $IM$ từ tâm $I$ tới điểm $M$.
+	\[
+	IM=\sqrt{(x_0-a)^2+(y_0-b)^2}.
+	\]
+	\begin{listEX}[1]
+		\item $IM<R \Rightarrow$ điểm $M$ nằm trong đường tròn $(C)$.
+		\item $IM=R \Rightarrow$ điểm $M$ nằm trên đường tròn $(C)$.
+		\item $IM>R \Rightarrow$ điểm $M$ nằm ngoài đường tròn $(C)$.
+	\end{listEX}
+\end{itemize}
+	\subsubsection{Vị trí tương đối giữa đường thẳng và đường tròn}
+	\begin{itemize}
+		\item Xét:
+		\begin{itemize}
+			\item Đường thẳng $(\Delta)\colon Ax+By+C=0$.
+			\item Đường tròn $(C)\colon (x-a)^2+(y-b)^2=R^2$ có tâm $I(a;b)$.
+		\end{itemize}
+		\item Để xét vị trí tương đối giữa đường thẳng và đường tròn ta cần xác định khoảng cách từ tâm $I$ tới đường thẳng $(\Delta)$ là $\mathrm{d}\left(I;(\Delta)\right)$.
+	\begin{listEX}[1]
+		\item $\mathrm{d}\left(I;(\Delta)\right)<R \Rightarrow$ đường thẳng $(\Delta)$ cắt đường tròn $(C)$ tại hai điểm phân biệt.
+		\item $\mathrm{d}\left(I;(\Delta)\right)=R \Rightarrow$ đường thẳng $(\Delta)$ tiếp xúc đường tròn $(C)$.
+		\item $\mathrm{d}\left(I;(\Delta)\right)>R \Rightarrow$ đường thẳng $(\Delta)$ không cắt đường tròn $(C)$.
+	\end{listEX}
+\end{itemize}
+	\subsubsection{Vị trí tương đối giữa hai đường tròn}
+\begin{itemize}
+	\item Xét:
+	\begin{itemize}
+		\item Đường tròn $(C_1)\colon (x-a_1)^2+(y-b_1)^2=R_1^2$ có tâm $I(a_1;b_1)$. \item Đường tròn $(C_2)\colon (x-a_2)^2+(y-b_2)^2=R_2^2$ có tâm $I(a_2;b_2)$.
+	\end{itemize}
+	\item Để xác định vị trí tương đối của hai đường tròn ta cần tính khoảng cách giữa hai tâm của hai đường đường tròn (độ dài đường nối tâm) $I_1I_2$.
+	\begin{listEX}[1]
+		\item $I_1I_2>R_1+R_2 \Rightarrow$ Hai đường tròn ở ngoài nhau (không có điểm chung).
+		\item $I_1I_2<\left|R_1-R_2\right| \Rightarrow$ Hai đường tròn đựng nhau (không có điểm chung).
+		\item $I_1I_2=R_1+R_2 \Rightarrow$ Hai đường tròn tiếp xúc ngoài (có một điểm chung).
+		\item $I_1I_2=\left|R_1-R_2\right| \Rightarrow$ Hai đường tròn tiếp xúc trong (có một điểm chung).
+		\item $\left|R_1-R_2\right|<I_1I_2<R_1+R_2 \Rightarrow$ Hai đường tròn cắt nhau tại hai điểm.
+	\end{listEX}
+\end{itemize}
+\end{tomtat}

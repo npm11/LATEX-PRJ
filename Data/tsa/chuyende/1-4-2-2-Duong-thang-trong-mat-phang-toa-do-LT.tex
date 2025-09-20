@@ -1,0 +1,150 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{ĐƯỜNG THẲNG TRONG MẶT PHẲNG TỌA ĐỘ}
+	{\chuyende}
+	{1.4.2.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Véctơ chỉ phương của đường thẳng}
+\begin{itemize}
+	\item Véctơ $\vec{u}$ gọi là véctơ chỉ phương của đường thẳng $\Delta$ nếu $\vec{u}\ne \vec{0}$ và giá của $\vec{u}$ song song hoặc trùng với $\Delta$.
+\end{itemize}
+\subsubsection{Phương trình tham số của đường thẳng}
+\begin{itemize}
+	\item Cho đường thẳng $\Delta$  đi qua $M_0(x_0;y_0)$ và có véctơ chỉ phương $\vec{u}=(u_1;u_2)$. 
+	\item Phương trình tham số của \fbox{$\Delta\colon\heva{&x={x_0}+t{u_1}\\&y={y_0}+t{u_2}}$} $(1)$ ($t$ là tham số).
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item $M(x;y)\in\Delta\Leftrightarrow\exists t\in\mathbb{R}:\heva{&x={x_0}+t{u_1}\\&y={y_0}+t{u_2}.}$
+	\end{itemize}
+\end{luuy}
+\subsubsection{Phương trình chính tắc của đường thẳng}
+\begin{itemize}
+	\item Cho đường thẳng $\Delta$  đi qua $M_0(x_0;y_0)$ và có véctơ chỉ phương $\vec{u}=(u_1;u_2)$, trong đó $u_1$ và $u_2 \ne 0$. 
+	\item Phương trình chính tắc của đường thẳng $\Delta$ là
+	\begin{center}
+		\fbox{$\dfrac{x-x_0}{a}=\dfrac{y-y_0}{b}$.}
+	\end{center}
+\end{itemize}
+\subsubsection{Véctơ pháp tuyến của đường thẳng}
+\begin{itemize}
+	\item Véctơ $\vec{n}$ gọi là véctơ pháp tuyến của đường thẳng $\Delta$ nếu $\vec{n}\ne \vec{0}$ và giá của $\vec{n}$ vuông góc với $\Delta$.
+\end{itemize}
+\subsubsection{Phương trình tổng quát của đường thẳng}
+\begin{itemize}
+	\item Phương trình $Ax + By+C=0$ (với $A^2 + B^2 \ne 0$) được gọi là phương trình tổng quát của đường thẳng.
+\end{itemize}
+\begin{note}
+	\begin{itemize}
+		\item Nếu đường thẳng $\Delta$ có phương trình $Ax + By = C$ thì đường thẳng $\Delta$ có véctơ pháp tuyến $\overrightarrow{n} = (A;B)$, véctơ chỉ phương là $ \overrightarrow{u} = (B;-A) \text{ hoặc } \overrightarrow{u'} = (-B;A)$.
+		\item Nếu đường thẳng $\Delta$ đi qua $M\left(x_0;y_0 \right)$ và có một véctơ pháp tuyến $\overrightarrow{n} = (A;B)$ thì phương trình đường thẳng $\Delta : A\left( x - x_0 \right) + B \left( y - y_0 \right) = 0$.
+		\item Đường thẳng $\Delta$ đi qua hai điểm $A(a;0)$, $B(0;b)$ (với $a.b \ne 0$) thì phương trình đường thẳng $\Delta$ có dạng: $ \dfrac{x}{a} + \dfrac{y}{b} = 1$. Đây gọi là phương trình đường thẳng theo đoạn chắn.
+		\item Đường thẳng $\Delta$ đi qua điểm $M \left(x_0; y_0 \right)$ và có hệ số góc $k$ thì phương trình đường thẳng $\Delta$ là: $ y - y_0 = k \left(x - x_0 \right)$. Đây là phương trình đường thẳng theo hệ số góc.
+		\item Nếu đường thẳng $\Delta$ có véctơ chỉ phương $\vec{u}=(u_1;u_2)$ thì nó có hệ số góc là $k=\dfrac{u_2}{u_1}$. Ngược lại, nếu đường thẳng $\Delta$ có hệ số góc $k=\dfrac{a}{b}$ thì một véctơ chỉ phương của nó là $\vec{u}=(1;k)$.
+	\end{itemize}
+\end{note}
+\subsubsection{ Vị trí tương đối của hai đường thẳng}
+\begin{itemize}
+	\item Xét hai đường thẳng có phương trình tổng quát là
+	\begin{itemize}
+		\item ${\Delta}_1\colon a_1x+b_1y+c_1=0$.
+		\item ${\Delta}_2 \colon a_2x+b_2y+c_2=0$.
+	\end{itemize}
+	\item Để kiểm tra vị trí tương đối giữa chúng, ta có thể làm theo một trong hai cách sau:
+	\begin{listEX}[1]
+		\item Xét hệ $\heva{
+			& a_1x+b_1y+c_1=0 \\ 
+			& a_2x+b_2y+c_2=0.}$
+		\begin{itemize}
+			\item Nếu hệ có một nghiệm $\left(x_0;y_0\right)$ thì ${\Delta}_1$ cắt ${\Delta}_2$ tại điểm $M_0\left(x_0;y_0\right).$
+			\item Nếu hệ có vô số nghiệm thì ${\Delta}_1$ trùng với ${\Delta}_2$.
+			\item Nếu hệ vô nghiệm thì ${\Delta}_1$ và ${\Delta}_2$ không có điểm chung, hay ${\Delta}_1$ song song với ${\Delta}_2$.
+		\end{itemize}
+		\item Xét tỉ số như sau (với $a_2$, $b_2$, $c_2$ khác $0$)
+		\begin{itemize}
+			\item Nếu $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}=\dfrac{c_1}{c_2}$ thì ${\Delta}_1$ trùng với ${\Delta}_2$.
+			\item Nếu $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}\ne \dfrac{c_1}{c_2}$ thì ${\Delta}_1$ song song ${\Delta}_2$.
+			\item  Nếu $\dfrac{a_1}{a_2}\ne \dfrac{b_1}{b_2}$ thì ${\Delta}_1$ cắt ${\Delta}_2$.
+		\end{itemize}
+	\end{listEX}
+\end{itemize}
+\subsubsection{Góc giữa hai đường thẳng}
+\begin{itemize}
+	\item \emph{Công thức tính:} Cho hai đường thẳng 
+	${\Delta}_1\colon a_1x+b_1y+c_1=0$ và 
+	${\Delta}_2\colon a_2x+b_2y+c_2=0$.  Gọi $\varphi $ là góc tạo bởi giữa hai đường thẳng ${\Delta}_1$ và ${\Delta}_2$.
+	Khi đó
+	\begin{center}
+		\fbox{$\cos \varphi =\left| \cos \left(\overrightarrow{n_1},\overrightarrow{n_2}\right)\right|=\dfrac{\left| \overrightarrow{n_1}\cdot\overrightarrow{n_2}\right|}{\left| \overrightarrow{n_1}\right|\cdot \left| \overrightarrow{n_2}\right|}=\dfrac{\left| a_1\cdot a_2+b_1\cdot b_2\right|}{\sqrt{a_1^2+b_1^2}\cdot\sqrt{a_2^2+b_2^2}}$.}
+	\end{center}
+	với $\overrightarrow{n_1}=\left(a_1;b_1\right)$, $\overrightarrow{n_2}=\left(a_2;b_2\right)$ lần lượt là véctơ pháp tuyến của $\Delta_1$ và $\Delta_2$.
+	\immini{
+	\begin{luuy}
+		\begin{itemize}
+			\item $0^\circ \le \varphi \le 90^\circ$.
+			\item Nếu $\Delta_1$ song song hoặc trùng $\Delta_2$ thì $\varphi=0^\circ$.
+			\item Nếu $\Delta_1$ vuông góc $\Delta_2$ thì $\varphi=90^\circ$ hay \fbox{$a_1a_2+b_1b_2=0$}.
+		\end{itemize}
+	\end{luuy}
+	}{
+		\begin{tikzpicture}[scale=0.7, line join=round, line cap=round]
+			\tkzDefPoints{0/0/A,4/0/B,0.5/-0.5/C,4/3/D,1/0/M}
+			\tkzDrawSegments(A,B D,C)
+			\tkzMarkAngles[size=0.7,arc=ll](B,M,D)
+			\tkzLabelAngles[pos=1,rotate=30](B,M,D){$\varphi$}
+			
+			\tkzDrawPoints[fill=black](M)
+			\draw (4,0)node[below]{$\Delta_1$} (4,3)node[below right]{$\Delta_2$};
+	\end{tikzpicture}}
+\end{itemize}
+
+
+\subsubsection{ Khoảng cách từ một điểm đến một đường thẳng}
+\begin{itemize}
+	\immini{%
+		\item \emph{Công thức tính:} Khoảng cách từ $M_0\left(x_0;y_0\right)$ đến đường thẳng $\Delta\colon ax+by+c=0$ được tính theo công thức
+		\begin{center}
+			\fbox{$\mathrm{d}\left(M_0,\Delta \right)=M_0H=\dfrac{\left| ax_0+by_0+c\right|}{\sqrt {a^2+b^2}}$.}
+		\end{center}
+	}{
+		\begin{tikzpicture}[scale=1, line join=round, line cap=round]
+			\draw[-] (0,0)--(4,0) node [below]{$\Delta$};
+			\draw[->] (2,0)node [below]{$H$}--(2,1.5) node [right]{$M_0$};
+			\draw[fill=black] (2,0) circle(1pt) (2,1.5) circle(1pt);
+	\end{tikzpicture}}
+	\immini{\item Các trường hợp đặc biệt:
+		\begin{itemize}
+			\item $d\left(M_0,Ox \right)=M_0H=\big|y_0\big|$.
+			\item $d\left(M_0,Oy \right)=M_0K=\big|x_0\big|$.
+		\end{itemize}
+	}{
+		\begin{tikzpicture}[smooth,samples=300,scale=0.8,>=stealth,font=\footnotesize]
+			\draw[->] (-0.8,0)--(3.7,0) node[below]{$x$};
+			\draw[->] (0,-0.5)--(0,2.5) node[right]{$y$};
+			\draw (0,0) node[below left]{$O$};
+			\draw[fill=black] (2,0) circle(1pt) (2,1) circle(1pt) (0,1) circle(1pt);
+			\draw[dashed] (2,0)node[below]{$H$}--(2,1)node[above]{$M_0$}--(0,1)node[left]{$K$};
+			%\node[right] at (2,2.4) {$2$};
+	\end{tikzpicture}}
+\end{itemize}
+
+\begin{luuy}
+	\begin{itemize}
+		\item Phương trình các đường phân giác góc tạo bởi hai đường thẳng cắt nhau.
+		\begin{itemize}
+			\item Cho hai đường thẳng $\Delta_1\colon a_1x+b_1y+c_1=0$ và ${\Delta}_2\colon a_2x+b_2y+c_2=0$ cắt nhau.
+			\item Phương trình hai đường phân giác của góc tạo bởi hai đường thẳng trên là
+			\begin{center}
+				\fbox{$\dfrac{a_1x+b_1y+c_1}{\sqrt{a_1^2+b_1^2}}=\pm \dfrac{a_2x+b_2y+c_2}{\sqrt{a_2^2+b_2^2}}.$}
+			\end{center}
+		\end{itemize}
+	\end{itemize}
+\end{luuy}
+
+\end{tomtat}

@@ -1,0 +1,278 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{TÍCH PHÂN - ỨNG DỤNG HÌNH HỌC CỦA TÍCH PHÂN}
+	{\chuyende}
+	{1.3.4.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Diện tích hình thang cong}
+	\begin{center}
+		\begin{tikzpicture}[line join = round, line cap = round,>=stealth,font=\footnotesize,scale =1] 
+			\draw[->] (-1,0) -- (6,0) node[below] {$x$};
+			\draw[->] (0,-1.2) -- (0,5) node[right] {$y$};
+			\fill (0,0) circle(1pt) node[shift=(-135:0.25)]{$O$}; 
+			\clip(-1,-1) rectangle (5,5);
+			\draw[thick,smooth,samples=100,domain=0.2:5,color=mauchuong] plot(\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+3});
+			\filldraw [pattern=north west lines, opacity=0.5] 
+			{plot[domain=1:4] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+3})--(4.5,3.5)--(4.5,0)--(1,0)--(1,2.8)--cycle};
+			\draw (1,0)--(1,2.8) (4.5,0)--(4.5,3.5);
+			\draw (1,0)node[below]{$a$};
+			\draw (4.5,0)node[below]{$b$};
+			\draw (3,3.5)node[above]{$y=f(x)$};
+			\draw[thick,smooth,samples=100,domain=0.2:5,color=mauchuong] plot(\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+3});
+			\path (2.5,1.5) node[circle, text = black, fill = white, anchor = center, outer sep = 0pt, minimum size = .5cm]  {$S$}
+			;
+		\end{tikzpicture}
+		
+	\end{center}
+	\begin{itemize}
+		\item Cho hàm số $y=f(x)$ liên tục và không âm trên đoạn $[a;b]$. Hình phẳng giới hạn bởi đồ thị hàm số $y=f(x)$, trục hoành và hai đường thẳng $x=a$, $x=b$ được gọi là \textit{hình thang cong}.
+		\item Nếu hàm số $y=f(x)$ liên tục và không âm trên đoạn $[a;b]$ thì diện tích $S$ của hình thang cong giới hạn bởi đồ thị hàm số $y=f(x)$, trục hoành và hai đường thẳng $x=a$, $x=b$ được tính bởi \begin{center}
+			\fbox{$S=F(b)-F(a),$}
+		\end{center}
+		trong đó $F(x)$ là một nguyên hàm của $f(x)$.
+	\end{itemize}
+	\subsubsection{Khái niệm tích phân}
+	\begin{itemize}
+		\item Cho hàm số $f(x)$ liên tục trên đoạn $[a;b]$. Nếu $F(x)$ là một nguyên hàm của $f(x)$ trên đoạn $[a;b]$ thì hiệu số $F(b)-F(a)$ gọi là tích phân từ $a$ đến $b$ của hàm số $f(x)$, kí hiệu $\displaystyle\int\limits_{a}^{b}f(x)\mathrm{\,d}x$.
+		\item Hiệu số $F(b)-F(a)$ còn được kí hiệu là $F(x)\big|_{a}^{b}$.
+		\item Vậy \fbox{$\displaystyle\int\limits_{a}^{b}f(x)\mathrm{\,d}x=F(x)\big|_{a}^{b}=F(b)-F(a).$}
+		\item Ta gọi $\displaystyle\int\limits_{a}^{b}$ là dấu tích phân, $a$ và $b$ là cận tích phân, $a$ là cận dưới, $b$ là cận trên, $f(x)\mathrm{\,d}x$ là biểu thức dưới dấu tích phân và $f(x)$ là hàm số dưới dấu tích phân.
+	\end{itemize}
+		
+	\begin{note}
+		\begin{itemize}
+			\item Trong trường hợp $a=b$ hoặc $a>b$, ta quy ước \fbox{$\displaystyle\int\limits_{a}^{b}f(x)\mathrm{\,d}x=\displaystyle\int\limits_{a}^{a}f(x)\mathrm{\,d}x=0$} và 
+			\begin{center}
+				\fbox{$\displaystyle\int\limits_{a}^{b}f(x)\mathrm{\,d}x=-\int\limits_{b}^{a}f(x)\mathrm{\,d}x.$}
+			\end{center}
+			\item Người ta chứng minh được rằng, tích phân chỉ phụ thuộc vào hàm số $f$ và các cận $a$, $b$ mà không phụ thuộc vào biến số $x$ hay $t$, nghĩa là \fbox{$\displaystyle\int\limits_{a}^{b}f(x)\mathrm{\,d}x=\int\limits_{a}^{b}f(x)\mathrm{\,d}t.$}
+			\item Ý nghĩa hình học của tích phân.\\
+			\immini{Nếu hàm số $y=f(x)$ liên tục và không ân trên đoạn $[a;b]$ thì $\displaystyle\int\limits_{a}^{b}f(x)\mathrm{\,d}x$ là diện tích $S$ của hình thang cong giới hạn bởi đồ thị hàm số $f(x)$, trục hoành và hai đường thẳng $x=q$, $x=b$.\\
+				Vậy \fbox{$S=\displaystyle\int\limits_{a}^{b}f(x)\mathrm{\,d}x.$}}{\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]
+					\def \xmin{-1.0};
+					\def \xmax{5.7};
+					\def \ymin{-1.0};
+					\def \ymax{3.7};
+					\draw[->] (\xmin, 0.) -- (\xmax,0.) node[anchor=north] {$x$};
+					\draw[->] (0.,\ymin) -- (0.,\ymax) node[anchor=west] {$y$};
+					\clip(\xmin,\ymin) rectangle (\xmax,\ymax);
+					\draw[thick,smooth,samples=100,domain=1:4.5] plot(\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+2});
+					\filldraw [pattern=north west lines, opacity=0.5] 
+					{plot[domain=1:4.5] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+2})--(4.5,2.5)--(4.5,0)}--(1,0)--cycle;
+					\draw (1,0)--(1,1.8) (4.5,0)--(4.5,2.5);
+					\draw (1,0)node[below]{$a$};
+					%	\draw (2.5,0)node[below]{$x$};
+					\draw (3,2.5)node[above]{$y=f(x)$};
+					\draw (4.5,0)node[below]{$b$};
+					\draw[draw=white,fill=white] (2.3,1.1) rectangle ++(0.4,0.4);
+					\draw (2.5,1.3) node{$S$};
+					\draw[fill=black] (0,0) circle (1pt) node[below left] {$O$};
+			\end{tikzpicture}}
+		\end{itemize}
+	\end{note}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu hàm số $f(x)$ có đạo hàm $f^{\prime}(x)$ và $f^{\prime}(x)$ liên tục trên đoạn $[a; b]$ thì
+			\begin{center}
+				\fbox{$f(b)-f(a)=\displaystyle\int\limits_a^b f^{\prime}(x) \mathrm{\,d}x.$}
+			\end{center}
+			\item Ta đã biết rằng, đạo hàm của quãng đường di chuyển theo thời gian bằng tốc độ của chuyển động tại mỗi thời điểm $\left(v(t)=s^{\prime}(t)\right)$. Do đó, nếu biết tốc độ $v(t)$ tại mọi thời điểm $t \in[a; b]$ thì tính được quãng đường di chuyển trong khoảng thời gian từ $a$ đến $b$ theo công thức
+		\begin{center}
+			\fbox{$
+			s=s(b)-s(a)=\displaystyle\int\limits_a^b v(t) \mathrm{\,d}t.
+			$}
+		\end{center}
+		\item Tốc độ chuyển động $v(t)$ luôn nhận giá trị không âm.
+		\end{itemize}
+	\end{luuy}
+	\begin{nx}
+		Cho hàm số $f(x)$ liên tục trên đoạn $[a; b]$. Khi đó \fbox{$\dfrac{1}{b-a} \displaystyle\int\limits_a^b f(x) \mathrm{\,d} x$} được gọi là \emph{giá trị trung bình} của hàm số $f(x)$ trên đoạn $[a; b]$.
+	\end{nx}
+	\subsubsection{Tính chất của tích phân}
+	\begin{itemize}
+		\item Cho hàm số $y=f(x)$ liên tục trên đoạn $[a ; b]$, $k$ là số thực. Khi đó:
+		\begin{center}
+			\fbox{$
+		\displaystyle\int\limits_a^b k f(x) \mathrm{\,d} x=k \displaystyle\int\limits_a^b f(x) \mathrm{\,d} x.
+		$}
+		\end{center}
+		\item Cho hai hàm số $y=f(x)$, $y=g(x)$ liên tục trên đoạn $[a; b]$. Khi đó:
+		\begin{center}
+			\fbox{$
+		\begin{aligned}
+			& \displaystyle\int\limits_a^b[f(x)+g(x)] \mathrm{\,d} x=\displaystyle\int\limits_a^b f(x) \mathrm{\,d} x+\displaystyle\int\limits_a^b g(x) \mathrm{\,d} x ; \\
+			& \displaystyle\int\limits_a^b[f(x)-g(x)] \mathrm{\,d} x=\displaystyle\int\limits_a^b f(x) \mathrm{\,d} x-\displaystyle\int\limits_a^b g(x) \mathrm{\,d} x .
+		\end{aligned}
+		$}
+		\end{center}
+		\item Cho hàm số $y=f(x)$ liên tục trên đoạn $[a ; b], c \in(a ; b)$. Khi đó,
+		\begin{center}
+			\fbox{$
+		\displaystyle\int\limits_a^b f(x) \mathrm{\,d} x=\displaystyle\int\limits_a^c f(x) \mathrm{\,d} x+\displaystyle\int\limits_c^b f(x) \mathrm{\,d} x .
+		$}
+		\end{center}
+	\end{itemize}
+	\subsubsection{Tính diện tích hình phẳng}
+	\begin{listEX}[1]
+		\item Hình giới hạn bởi đồ thị của một hàm số, trục hoành và hai đường thẳng $x=a$,~$x=b$
+		\begin{itemize}
+			\item Cho hàm số $y=f(x)$ liên tục trên đoạn $[a ; b]$. Khi đó, diện tích hình phẳng giới hạn bởi đồ thị của hàm số $y=f(x)$, trục hoành và hai đường thẳng $x=a$, $x=b$ được tính bởi công thức:
+			\begin{center}
+				\fbox{$
+			S=\displaystyle\int\limits_a^b|f(x)| \mathrm{\,d} x .
+			$}
+			\end{center}
+		\end{itemize}
+		\begin{luuy}
+			\begin{itemize}
+				\item Giả sử hàm số $y=f(x)$ liên tục trên đoạn $[a ; b]$.
+				\begin{itemize}
+					\item Nếu $f(x)$ không đổi dấu trên đoạn $[a ; b]$ thì
+					\begin{center}
+						\fbox{$
+					\displaystyle\int\limits_a^b|f(x)| \mathrm{\,d} x=\left|\displaystyle\int\limits_a^b f(x) \mathrm{\,d} x\right|.
+					$}
+					\end{center}
+					\item Nếu phương trình $f(x)=0$ không có nghiệm trên khoảng $(a ; b)$ thì công thức trên vẫn đúng.
+				\end{itemize}
+				\item Khi hàm $f(x)$ và các cận đã được xác định thì nên sử dụng máy tính Casio để tính.
+			\end{itemize}
+		\end{luuy}
+		\item Hình phẳng giới hạn bởi đồ thị của hai hàm số $y=f(x)$ và $y=g(x)$.
+		\begin{itemize}
+			\item Giải phương trình $f(x)=g(x)$ để tìm nghiệm nhỏ nhất (cận dưới $a$) và nghiệm lớn nhất (cận trên $b$).
+			\item Diện tích hình phẳng là
+			\begin{center}
+				\fbox{$S=\displaystyle\int\limits_{a}^{b} |f(x)-g(x)|
+					\mathrm{\,d}x.$}
+			\end{center}
+		\end{itemize}
+		\item Hình phẳng giới hạn bởi ba hàm trở lên thì ta nên vẽ hình để tìm cận rồi mới áp dụng công thức tính diện tích giới hạn bởi hai hàm số trên từng khoảng.
+		\item Hình phẳng giới hạn bởi đồ thị của hai hàm số và hai đường thẳng $x=a$, $x=b$
+		\begin{center}
+			\begin{tikzpicture}
+				\clip (-0.7,-0.7) rectangle(5.2,5.2);
+				\draw[->] (-2,0)--(5,0)node[below]{$x$};
+				\draw[->] (0,-2)--(0,5)node[left]{$y$};
+				\filldraw [fill=black,pattern=north east lines,pattern color=black] 
+				{plot[domain=1:4] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+3})--
+					plot[domain=4:1] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+1})};
+				\draw plot[domain=1:4] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+3});
+				\draw plot[domain=1:4] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+1});
+				\draw plot[domain=1:1] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+3})--
+				plot[domain=1:1] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+1});
+				\draw plot[domain=4:4] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+3})--
+				plot[domain=4:4] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+1});
+				\draw[dashed] (1,0)node[below]{$a$}--
+				plot[domain=1:1] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+1});
+				\draw[dashed] (4,0)node[below]{$b$}--
+				plot[domain=4:4] (\x,{-(1/10)*((\x)-0.5)*((\x)-2)*((\x)-5)+1});
+				\foreach \i/\dd in {(2.5,0.5)/y=f(x),(2.5,4)/y=g(x)}{\path \i node[]{$\dd$};}.
+				\path (0,0)node[below left]{$O$};
+				\path (2.5,2.2) node[circle, text = black, fill = white, anchor = center, outer sep = 0pt, minimum size = .5cm] {$S$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{itemize}
+			\item Cho hai hàm số $y=f(x)$, $y=g(x)$ liên tục trên đoạn $[a;b]$. Khi đó, diện tích hình phẳng giới hạn bởi đồ thị của hai hàm số $y=f(x)$, $y=g(x)$ và hai đường thẳng $x=a$, $x=b$ được tính bởi công thức:
+			\begin{center}
+				\fbox{$S=\displaystyle\int\limits_{a}^{b} |f(x)-g(x)|
+			\mathrm{\,d}x.$}
+			\end{center}
+		\end{itemize}
+	\end{listEX}
+	\subsubsection{Tính thể tích hình khối}
+	\begin{center}
+		\begin{tikzpicture}[scale=1]
+		%\path (5,-3.2)node[below]{Hình $9$};
+		\draw[->] (9,-1.5)--(11,-1.5) node[below] {$x$};
+		\draw[dashed] (9,-1.5)--(8,-1.5); \draw[dashed] (5,-1.5)--(4,-1.5); \draw[dashed] (1,-1.5)--(0,-1.5);
+		\draw (-1,-1.5)--(0,-1.5); \draw (8,-1.5)--(5,-1.5);\draw (4,-1.5)--(1,-1.5);
+		\draw[smooth,samples=100,domain=1:4] plot(\x,{sin(\x/2 r)+2});
+		\draw[dashed,smooth,samples=100,domain=4:5] plot(\x,{sin(\x/2 r)+2});
+		\draw[smooth,samples=100,domain=5:8] plot(\x,{sin(\x/2 r)+2});
+		\draw[dashed,smooth,samples=100,domain=8:9] plot(\x,{sin(\x/2 r)+2});
+		\draw[smooth,samples=100,domain=5:8] plot(\x,{(\x-1)*(\x-9)/16});
+		\draw[dashed,smooth,samples=100,domain=4:5] plot(\x,{(\x-1)*(\x-9)/16});
+		\draw[smooth,samples=100,domain=1:4] plot(\x,{(\x-1)*(\x-9)/16});
+		\draw[dashed,smooth,samples=100,domain=8:9] plot(\x,{(\x-1)*(\x-9)/16});
+		\draw (2.5,3)--(2.5,4)--(0,3)--(0,-3)--(2.5,-2)--(2.5,-0.6); \draw[dashed] (2.5,3)--(2.5,-0.6);
+		\draw (6.5,1.9)--(6.5,4)--(3.9,3)--(3.9,-3)--(6.5,-2)--(6.5,-0.8); \draw[dashed] (6.5,1.9)--(6.5,-0.7);
+		\draw (10.5,4)--(8,3)--(8,-3)--(10.5,-2)--(10.5,4);
+		\draw [thick] (1,2.5) to[out=190,in=160] (1,0);
+		\draw [dashed,thick] (1,2.5) to[out=-20,in=0] (1,0);
+		\draw [thick] (5,2.6) to[out=200,in=150] (5,-1);
+		\draw [dashed,thick] (5,2.6) to[out=-20,in=0] (5,-1);
+		\draw [thick,] (9,1) to[out=190,in=160] (9,0);
+		\draw [thick] (9,1) to[out=-20,in=0] (9,0);
+		\draw[dashed] (1,0)--(1,-1.5) node[below] {$a$};
+		\draw[dashed] (9,0)--(9,-1.5) node[below] {$b$};
+		\draw[dashed] (5,-1)--(5,-1.5) node[below] {$x$};
+		\draw[fill=black,pattern=north east lines,pattern color=black] (5,2.6) to[out=200,in=150] (5,-1)
+		to[out=0,in=-20] (5,2.6)--cycle;
+		\draw (0,-3)node[above right]{$P$};
+		\draw ($(0,-3)+(20:1)$) arc (20:90:1);
+		\draw (8,-3)node[above right]{$Q$};
+		\draw ($(8,-3)+(20:1)$) arc (20:90:1);
+		\path (-1,-1.5)node[above]{$O$} ;
+		\fill (-1,-1.5)circle(1.5pt);
+		\draw[->] (7.2, 0.4)node[above]{$S(x)$}--(5.5,0);
+	\end{tikzpicture}
+	\end{center}
+	\begin{itemize}
+		\item Trong không gian, cho một vật thể nằm trong khoảng không gian giữa hai mặt phẳng $(P)$ và $(Q)$ cùng vuông góc với trục $Ox$ tại các điểm $a$ và $b$. Mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ $x\,(a \le x \le b)$ cắt vật thể theo mặt cắt có diện tích $S(x)$. 
+		\item Khi đó, nếu $S(x) $ là hàm số liên tục trên $[a;b]$ thì thể tích của vật thể được tính bằng công thức:
+		\begin{center}
+			\fbox{$V=\displaystyle\int\limits_{a}^{b}S(x)\mathrm{\,d}x.$}
+		\end{center}
+	\end{itemize}
+	\subsubsection{Thể tích khối tròn xoay}
+	\begin{center}
+		\begin{tikzpicture}[scale=1]
+			%\path (3,-3)node[below]{Hình 13};
+			\fill[fill=black,pattern=north east lines,pattern color=black] (1,0)--(1,1.05)-- 
+			plot[domain=1:5](\x,{\x*\x*1/20+1})-- (5,2.26)--(5,0)--(1,0);
+			\draw plot[domain=1:5](\x,{\x*\x*1/20+1});
+			\draw[dashed] plot[domain=1:5](\x,{-\x*\x*1/20-1});
+			\draw[dashed] (1,0) ellipse [x radius=0.3, y radius=1.05];
+			\fill[fill=black,pattern=north east lines,pattern color=black] (3,0) ellipse [x radius=0.35, y radius=1.45];
+			\draw[dashed] (3,0) ellipse [x radius=0.35, y radius=1.45];
+			\draw[dashed] (5,0) ellipse [x radius=0.45, y radius=2.25];
+			\draw[->] (-0.7,0)--(6.5,0)node[below]{$x$};
+			\draw[->] (0,-3)--(0,3)node[left]{$y$};
+			\draw[->,>=Stealth] ($(3,-2)+(-10:0.7)$)node[below]{$S(x)$} arc (0:50:2);
+			\draw (1,0)node[below]{$a$}--(1,1.05) (3,0)node[circle,below,fill=white]{$x$}--(3,1.45)node[above left]{$y=f(x)$} (5,0)node[below]{$b$}--(5,2.26);
+			\path(0,0)node[below left]{$O$};
+		\end{tikzpicture}
+	\end{center}
+		\begin{itemize}
+			\item Cho $y=f(x)$ là hàm số liên tục và không âm trên đoạn $[a; b]$. Gọi $D$ là hình phẳng giới hạn bởi đồ thị hàm số $y=f(x)$, trục hoành và hai đường thẳng $x=a$, $x=b$. Quay $D$ xung quanh trục $Ox$ ta được một hình khối gọi là \textit{khối tròn xoay}. Cắt khối tròn xoay trên bởi mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ $x$ với $x\in[a;b]$, ta được mặt cắt là hình tròn có bán kính bằng $f(x)$ và diện tích là 
+			\begin{center}
+				\fbox{$S(x) = \pi f^2(x).$}
+			\end{center} 
+			(diện tích hình tròn bán kính $f(x)$)
+			\item Vậy khối tròn xoay có thể tích là
+			\begin{center}
+				\fbox{$V=\pi\displaystyle\int\limits_{a}^{b}f^2(x)\mathrm{\,d}x.$}
+			\end{center}
+		\item Thể tích khối tròn xoay được sinh ra khi quay hình phẳng giới hạn bởi các đường $x=g(y)$, trục tung và hai đường thẳng $y=c$, $y=d$ quanh trục $Oy$
+		\begin{center}
+			\fbox{$V=\pi\displaystyle\int\limits_{c}^{d}g^2(y)\mathrm{\,d}y.$}
+		\end{center}
+		\item Thể tích khối tròn xoay được sinh ra khi quay hình phẳng giới hạn bởi các đường $y=f(x)$, $y=g(x)$ (cùng nằm một phía so với $Ox$) và hai đường thẳng $x=a$, $x=b$ quanh trục $Ox$.
+		\begin{center}
+			\fbox{$V=\pi\displaystyle\int\limits_{a}^{b}\left| f^2(x)-g^2(x)\right|\mathrm{\,d}x.$}
+		\end{center}
+	\end{itemize}
+\subsubsection{Kinh nghiệm trong các bài toán ứng dụng tính phân}
+\begin{listEX}[1]
+	\item Vẽ hình nếu thấy cần thiết.
+	\item Tìm tọa độ các cận.
+	\item Sử dụng máy tính Casio.
+\end{listEX}
+\end{tomtat}

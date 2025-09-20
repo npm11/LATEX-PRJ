@@ -1,0 +1,615 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{THỨ TỰ THỰC HIỆN PHÉP TÍNH}
+	{TOÁN 6 - CẤP ĐỘ A}
+	{\namhoc}
+\end{name}
+
+
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]
+\vspace*{.5cm}
+\begin{center}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+
+\subsubsection{Biểu thức không có dấu ngoặc}
+\begin{enumerate}
+	\item Nếu chỉ có phép cộng và phép trừ (hoặc chỉ có phép nhân và phép chia) thì thực hiện các phép tính từ trái qua phải.
+	\item Nếu có phép tính cộng, trừ, nhân, chia và nâng lên lũy thừa thì thực hiện phép nâng lên lũy thừa trước, rồi đến nhân và chia, cuối cùng đến cộng và trừ.
+\end{enumerate}
+\subsubsection{Biểu thức có ngoặc}
+\begin{enumerate}
+	\item Biểu thức chỉ có một dấu ngoặc: thực hiện phép tính trong ngoặc trước.
+	\item Biểu thức có nhiều dấu ngoặc: trong ngoặc trước, ngoài ngoặc sau
+	\[ () \rightarrow [] \rightarrow\{\}.\]
+\end{enumerate}
+\begin{note}
+	\begin{itemize}
+		\item Trong một biểu thức có thể có chứa chữ. Để tính giá trị của biểu thức đó khi cho giá trị của các chữ, ta thay thế giá trị đã cho vào biểu thức rồi tính giá trị của biểu thức nhận được.
+	\end{itemize}
+\end{note}
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP VÍ DỤ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{dang}{0}
+
+\begin{dang}{Thực hiện phép tính theo thứ tự}
+	\begin{enumerate}
+		\item Kiểm tra xem biểu thức có dấu ngoặc hay không có dấu ngoặc.
+		\item Thực hiện tính toán theo thứ tự
+		\begin{itemize}
+			\item Biểu thức không có dấu ngoặc
+			\begin{center}
+				Luỹ thừa $\rightarrow$ Nhân và chia $\rightarrow$ Cộng và trừ
+			\end{center}
+			\item Biểu thức có dấu ngoặc
+			\[ () \rightarrow [] \rightarrow\{\}\]
+		\end{itemize}
+	\end{enumerate}
+\end{dang}
+
+
+%%==========Ví dụ 1
+\begin{vd}
+	Thực hiện phép tính: 
+	\begin{listEX}[2]			
+		\item $2^2 \cdot 3^{2}-2 \cdot 3 \cdot 5$;
+		\item $2 \cdot 5^2+20: 2^2$;
+		\item $7^2 \cdot 15-5 \cdot 7^2$;
+		\item $5^6: 5^4+3 \cdot 3^2-2021^0$. 
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $\begin{aligned}[t]
+				&2^{2} \cdot 3^{2}-2 \cdot 3 \cdot 5\\
+				=&~4\cdot9-30\\
+				=&~36-30\\
+				=&~6.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				&2 \cdot 5^2+20: 2^2\\
+				=&~	2\cdot25+20:4\\
+				=&~	50 + 5\\
+				= &~  55.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				&7^{2} \cdot 15-5 \cdot 7^{2}\\
+				=& ~49 \cdot15 - 5\cdot49\\
+				=& ~49 \left( 15-5\right) \\
+				=& ~49 \cdot 10\\
+				=&~ 490.
+			\end{aligned}
+			$
+			\item $\begin{aligned}[t]
+				&5^6: 5^4+3 \cdot 3^2-2021^0\\
+				=&~ 5^2 + 3 \cdot9 -1\\
+				=&~ 25 + 27 -1\\
+				=&~ 51.
+			\end{aligned}$
+		\end{listEX}
+	}
+\end{vd}
+
+%%==========Ví dụ 2
+\begin{lt}
+	Thực hiện phép tính: 
+	\begin{listEX}[2]			
+		\item $5^{3}: 5^{2}+2^{2} \cdot 3$;
+		\item $4^{3} \cdot 125-125: 5^{2}$; 
+		\item $6^{2} \cdot 28+72 \cdot 6^{2}$;
+		\item $3 \cdot 5^{2}+15 \cdot 2^{2}-1^{2} \cdot 3$. 
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $\begin{aligned}[t]
+				&5^{3}: 5^{2}+2^{2} \cdot 3\\
+				=&~5^1 +4 \cdot 3\\
+				=& ~5 + 12 \\
+				=&~17.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				&4^{3} \cdot 125-125: 5^{2}\\
+				=&~ 64\cdot 125 - 125 : 25\\
+				=&~  8000 - 5 \\
+				=&~  7995.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				&6^{2} \cdot 28+72 \cdot 6^{2}\\
+				=&~ 36\cdot 28 + 72 \cdot 36\\
+				=&~ 36\cdot(28+72)\\
+				=&~ 36 \cdot 100\\
+				=&~ 3600.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				&3 \cdot 5^{2}+15 \cdot 2^{2}-1^{2} \cdot 3\\
+				=&~3\cdot 25 + 15 \cdot 4 -1\cdot3\\
+				=&~75 + 60 -3\\
+				=&~ 132.
+			\end{aligned}$
+		\end{listEX}
+	}
+\end{lt}
+
+%%==========Ví dụ 3
+\begin{vd}
+	Tính giá trị của các biểu thức sau: 
+	\begin{enumerate}
+		\item $A=\{132-[116-(16-8)]: 2\} \cdot 5$;
+		\item $B=36:\{336:[200-(12+8 \cdot 20)]\}$;
+		\item $C=55-\left[49-\left(2^{3} \cdot 17-2^{3} \cdot 14\right)\right]$. 
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $\begin{aligned}[t]
+				A&=\{132-[116-(16-8)]: 2\} \cdot 5\\
+				A&= \{132-[116-8]: 2\} \cdot 5\\
+				A&= \{132-108: 2\} \cdot 5\\
+				A&= \{132-54\} \cdot 5\\
+				A&= 78 \cdot 5\\
+				A&= 390.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				B&=36:\{336:[200-(12+8 \cdot 20)]\}\\
+				B&=36:\{336:[200-(12+160)]\}\\
+				B&=36:\{336:[200-172]\}\\
+				B&=36:\{336:28\}\\
+				B&=36:12\\
+				B&=3.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				C&=55-\left[49-\left(2^{3} \cdot 17-2^{3} \cdot 14\right)\right]\\
+				C&=55-\left[49-\left(8 \cdot 17-8 \cdot 14\right)\right]\\
+				C&=55-\left[49-8\left(17- 14\right)\right]\\
+				C&=55-\left[49-8\cdot3\right]\\
+				C&=55-\left[49-24\right]\\
+				C&=55-25\\
+				C&=30.
+			\end{aligned}$ 
+		\end{enumerate}
+	}
+\end{vd}
+
+
+%%==========Ví dụ 4
+\begin{lt}
+	Tính giá trị của các biểu thức sau 
+	\begin{enumerate}
+		\item $M=\{145-[130-(246-236)]: 2\} \cdot 5$;
+		\item $N=325-5 \cdot\left[4^{3}-\left(27-5^{2}\right): 1^{2021}\right]$;
+		\item $P=17^{0}+\left[5^{13}: 5^{11}+(135-130)^{3}\right]$. 
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $\begin{aligned}[t]
+				M&=\{145-[130-(246-236)]: 2\} \cdot 5\\
+				M&=\{145-[130-10]: 2\} \cdot 5\\
+				M&=\{145-120: 2\} \cdot 5\\
+				M&=\{145-120: 2\} \cdot 5\\
+				M&=\{145-60\} \cdot 5\\
+				M&=85 \cdot 5\\
+				M&= 425.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				N&=325-5 \cdot\left[4^{3}-\left(27-5^{2}\right): 1^{2021}\right]\\
+				N&=325-5 \cdot\left[64-\left(27-25\right): 1\right]\\
+				N&=325-5 \cdot\left[64-2: 1\right]\\
+				N&=325-5 \cdot\left[64-2\right]\\
+				N&=325-5 \cdot62\\
+				N& = 325 - 310\\
+				N& = 15.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				P&=17^{0}+\left[5^{13}: 5^{11}+(135-130)^{3}\right]\\
+				P&=1+\left[5^2+5^3\right]\\
+				P&=1+\left[25+125\right]\\
+				P&=1+\left[25+125\right]\\
+				P&=1+150\\
+				P&=151.
+			\end{aligned}$ 
+		\end{enumerate}
+	}
+\end{lt}
+
+\begin{dang}{Biểu thức chứa chữ}
+	\begin{enumerate}
+		\item Rút gọn biểu thức.
+		\item Tính giá trị biểu thức bằng cách thay số ứng với từng chữ.
+	\end{enumerate}
+\begin{luuy}
+	\begin{itemize}
+		\item Không thay số vào biểu thức chứa chữ khi chưa rút gọn.
+	\end{itemize}
+\end{luuy}	
+\end{dang}
+
+%%==========Ví dụ 5
+\begin{vd}
+	Tính giá trị của biểu thức có chứa chữ sau
+	\begin{enumerate}
+		\item $2021-(a-b)+2^{2}$ khi $a=12 ; b=10$;
+		\item $a^4-(b+1)^{3}+15$ khi $a=b=5$;
+		\item $x^2+2 x y+y^2$ khi $x=30 ; y=20$.  
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Thay $a=12; b=10$ vào biểu thức ta có\\
+			$2021-(12-10)+2^2 = 2021-2+4=2023$. 
+			\item Thay $a=5; b=5$ vào biểu thức ta có\\
+			$5^4-(5+1)^3+15 =625-216+15=424.$ 
+			\item Thay $x=30; y=20$ vào biểu thức ta có\\
+			$30^2+2 \cdot 30\cdot20+20^2 = 900+1200+400=2500.$ 
+		\end{enumerate}
+	}
+\end{vd}
+
+%%==========Ví dụ 6
+\begin{lt}
+	Tính giá trị của biểu thức có chứa chữ sau
+	\begin{enumerate}
+		\item $5+(2 m-n)+2021^{0}$ khi $m=11 ; n=10$;
+		\item $(10-t)^{3}+(t+1)^{3}+1$ khi $t=5$;
+		\item $x^{2}-2 x y+y^{2}$ khi $x=20 ; y=10$. 
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Thay $m=20; n=10$ vào biểu thức ta có\\
+			$5+(2 \cdot 20-10)+2021^0= 5+(40-10)+1=5+30+1=36.$
+			\item Thay $t=5$ vào biểu thức ta có\\
+			$(10-5)^3+(5+1)^3+1=5^3+6^3+1=125+216+1=342.$ 
+			\item Thay $x=20; y=10$ vào biểu thức ta có\\
+			$20^{2}-2 \cdot20\cdot 10+10^{2}=100.$
+			
+		\end{enumerate} 
+	}
+\end{lt}
+
+
+\begin{dang}{Tìm x}
+\begin{pp}
+	\begin{enumerate}
+		\item Phép cộng
+		\begin{enumerate}
+			\item Số hạng chưa biết bằng tổng số trừ đi số hạng đã biết.
+			\item Tổng số bằng tổng các số hạng đã biết.
+		\end{enumerate}
+		\item Phép trừ
+		\begin{enumerate}
+			\item Số bị trừ bằng hiệu số cộng với số trừ.
+			\item Số trừ bằng số bị trừ trừ đi hiệu số.
+			\item Hiệu số bằng số bị trừ trừ đi số trừ.
+		\end{enumerate}
+		\item Phép nhân
+		\begin{enumerate}
+			\item Thừa số chưa biết bằng tích số chia cho thừa số đã biết.
+			\item Tích số chưa biết bằng tích hai thừa số đã biết.
+		\end{enumerate}
+		\item Phép chia
+		\begin{enumerate}
+			\item Số bị chia bằng số chia nhân với thương số.
+			\item Số chia bằng số bị chia chia cho thương số.
+			\item Thương số bằng số bị chia chia cho số chia.
+		\end{enumerate}
+	\end{enumerate}
+\end{pp}
+\end{dang}
+
+%%==========Ví dụ 11
+\begin{vd}
+	Tìm $x$ biết: 
+	\begin{listEX}[2]
+		\item $210-5 x=200$;
+		\item $210: x-10=20$;
+		\item $210-5(x-11)=200$;
+		\item $(2 x+1): 7=2^{2}+3^{2}$;
+		\item $450:[41-(2 x-5)]=3^{2} \cdot 5$;
+		\item $(5 x-9) \cdot 7+3=80$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $\begin{aligned}[t]
+				210-5 x&= 200\\
+				5x &= 210-200\\
+				5x&= 10\\
+				x &=  10:2\\ 
+				x&= 5.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				210: x-10&=20\\
+				210: x &= 20 +10\\
+				210:x &= 30\\
+				x &= 210: 30\\
+				x &= 7.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				210-5(x-11)&=200\\
+				5(x-11)&=210-200\\
+				5(x-11)&=10\\
+				x-11&=10:5\\
+				x-11 &= 2\\
+				x &= 2+11\\
+				x&=13.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				(2 x+1): 7&=2^2+3^2\\
+				(2x+1):7&=4+9\\
+				(2x+1):7&=13\\
+				2x+1&=13\cdot7\\
+				2x+1&=91\\
+				2x&=91-1\\
+				2x&=90\\
+				x&=90:2\\
+				x&=45.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				450:[41-(2 x-5)]&=3^2 \cdot 5\\
+				450:[41-(2 x-5)]&=9 \cdot 5\\	
+				450:[41-(2 x-5)]&=45\\
+				41-(2 x-5)&=450:45\\
+				41-(2 x-5)&=10\\
+				2 x-5&= 41-10\\
+				2 x-5&= 31\\
+				2x&=31+5\\
+				2x&=36\\
+				x&=36:2\\
+				x&=18.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				(5 x-9) \cdot 7+3&=80\\
+				(5 x-9) \cdot 7&=80-3\\
+				(5 x-9) \cdot 7&=77\\
+				5 x-9 &=77:7\\
+				5 x-9 &=11\\
+				5x&=11+9\\
+				5x&=20\\
+				x&=20:5\\
+				x&=4.
+			\end{aligned}$
+		\end{listEX}
+	}
+\end{vd}
+
+%%==========Ví dụ 12
+\begin{lt}
+	Tìm $x$ biết: 
+	\begin{listEX}[2]
+		\item $400-3 x=100$;
+		\item $250: x+15=25$;
+		\item $36:(x-5)=2^{2}$;
+		\item $96-3(x+8)=42$;
+		\item $15\cdot 5 \cdot(x-25)-225=0$;
+		\item $[3 \cdot(70-x)+5]: 2=46$. 
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $\begin{aligned}[t]
+				400-3 x&=100\\
+				3x&=400-100\\
+				3x&=300\\
+				x&=300:3\\
+				x&=100.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				250: x+15=25\\
+				250: x=25-15\\
+				250: x=10\\
+				x=250:10\\
+				x=25.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				36:(x-5)&=2^2\\
+				36:(x-5)&=4\\
+				x-5&=36:4\\
+				x-5&=9\\
+				x&=9+5\\
+				x&=14.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				96-3(x+8)&=42\\
+				3(x+8)&=96-42\\
+				3(x+8)&=54\\
+				x+8&=54:3\\
+				x+8&=18\\
+				x&=18-8\\
+				x&=10.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				15\cdot 5 \cdot(x-25)-225&=0\\
+				75\cdot(x-25)&=0+225\\
+				75\cdot(x-25)&=225\\
+				x-25&=225:75\\
+				x-25&=3\\
+				x&=3+25\\
+				x&=28.
+			\end{aligned}$
+			\item $\begin{aligned}[t]
+				[3 \cdot(70-x)+5]: 2&=46\\
+				3 \cdot(70-x)+5&=46\cdot2\\
+				3 \cdot(70-x)+5&=92\\
+				3 \cdot(70-x)&=92-5\\
+				3 \cdot(70-x)&=87\\
+				70-x&=87:3\\
+				70-x&=29\\
+				x&=70-29\\
+				x&=41.
+			\end{aligned}$
+		\end{listEX}
+	}
+\end{lt}
+
+\begin{dang}{So sánh giá trị của hai biểu thức số}
+\begin{pp}
+\begin{enumerate}
+	\item Rút gọn hai biểu thức số.
+	\item Tính giá trị hai biểu thức số.
+	\item So sánh giá trị của hai biểu thức số.
+\end{enumerate}
+\end{pp}
+\end{dang}
+
+%%==========Ví dụ 13
+\begin{vd}
+	So sánh giá trị các biểu thức $A$ và $B$ biết: 
+	\begin{enumerate}
+		\item  $A=5^2+12^2$ và $B=(5+12)^2$;
+		\item  $A=4^3-2^3$ và $B=2\cdot(4-2)^3$; 
+		\item  $A=2^2 \cdot 3-\left(1^{10}+8\right): 3^2$ và $B=5^2\cdot 3^2-25 \cdot 2^2$. 
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item  
+			Ta có \\
+			$A=5^2+12^2= 25+144=169$.\\
+			$B=(5+12)^2=17^2=289$.\\
+			Vậy $A<B$.
+			\item  
+			Ta có \\
+			$A=4^3-2^3=64-8=56$.\\
+			$B=2\cdot(4-2)^3=2\cdot2^3=2\cdot8=16$.\\
+			Vậy $A>B$.
+			\item   và 
+			Ta có \\
+			$A=2^2 \cdot 3-\left(1^{10}+8\right): 3^2=4\cdot3 - 9:9=12-1=11$.\\
+			$B=5^2\cdot 3^2-25 \cdot 2^2=25\cdot9-25\cdot4=25(9-4)=25\cdot5=125$. \\
+			Vậy $A<B$.
+		\end{enumerate}	
+	}
+\end{vd}
+
+
+%%==========Ví dụ 14
+\begin{lt}
+	So sánh giá trị các biểu thức $M$ và $N$ biết: 
+	\begin{enumerate}
+		\item  $M=(5+6)^{2}$ và $N=5^{2}+6^{2}$.
+		\item  $M=3 \cdot 5^{2}+15 \cdot 2^{2}$ và $N=17 \cdot 2^{2}-2 \cdot 5^{2}$.
+		\item  $M=30-2^{20}: 2^{18}$ và $N=3^{5}:\left(1^{2021}+2^{3}\right)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item 
+			Ta có \\
+			$M=(5+6)^{2}=11^2=121$.\\
+			$N=5^{2}+6^{2}=25+36=61$.
+			Vậy $A>B$.
+			\item  Ta có\\
+			$M=3 \cdot 5^{2}+15 \cdot 2^{2}=3\cdot25+15\cdot4=135$. \\
+			$N=17 \cdot 2^{2}-2 \cdot 5^{2}=17\cdot4-2\cdot25=18$.\\
+			Vậy $A>B$.
+			\item Ta có\\
+			$M=30-2^{20}: 2^{18}=30-2^2=30-4=26$.\\
+			$N=3^{5}:\left(1^{2021}+2^{3}\right)=243:(1+8)=243:9=27$.\\
+			Vậy $A<B$.
+		\end{enumerate}
+	}
+\end{lt}
+
+\begin{dang}{Bài toán có lời văn liên quan đến thứ tự thực hiện phép tính}
+\begin{pp}
+		\begin{enumerate}
+		\item Tóm tắt bài toán.
+		\item Thiết lập biểu thức.
+		\item Giải bài toán.
+	\end{enumerate}
+\end{pp}
+
+\end{dang}
+%%==========Ví dụ 7
+\begin{vd}
+	~\begin{enumerate}
+		\item  Lập biểu thức tính diện tích của hình chữ nhật $A B C D$ ở hình dưới
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				\def\canhDC{5};\def\canhAD{3};
+				%Định nghĩa điểm.
+				\coordinate (D) at (0,0);
+				\coordinate (A) at ($(D)+(90:\canhAD)$);
+				\coordinate (C) at ($(D)+(0:\canhDC)$);
+				\coordinate (B) at ($(A)+(0:\canhDC)$);
+				%Vẽ hình chữ nhật ADCB.
+				\draw (A) rectangle (C)
+				(A)--(B) node[above, pos=.5,sloped]{$2t$}
+				(A)--(D) node[pos=.5, left]{$t$};
+				%Hiển thị các điểm.
+				\foreach \x/\y in {A/90, D/-90, C/-90, B/90}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		\end{center}
+		\item Tính diện tích hình chữ nhật đó khi $t=4 \mathrm{~cm}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item $S= AB\cdot AD = 2t\cdot t = 2t^2.$
+			\item Thay $t=4$ vào biểu thức $S$ ta có\\
+			$S=2\cdot 4^2 = 32.$
+		\end{enumerate}
+	}
+\end{vd}
+
+
+%%==========Ví dụ 8
+\begin{lt}
+	~\begin{enumerate}
+		\item  Lập biểu thức tính chu vi của hình vuông $MNPQ$ như  hình dưới
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				\def\canhMQ{4};
+				%Định nghĩa điểm.
+				\coordinate (Q) at (0,0);
+				\coordinate (M) at ($(Q)+(90:\canhMQ)$);
+				\coordinate (P) at ($(Q)+(0:\canhMQ)$);
+				\coordinate (N) at ($(M)+(0:\canhMQ)$);
+				%Vẽ hình vuông MQPN.
+				\draw (M) rectangle (P)
+				(M)--(N) node[above,pos=.5,sloped]{$a-2$}
+				;
+				%Hiển thị các điểm.
+				\foreach \x/\y in {M/90,Q/-90,P/-90,N/90}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+			\end{tikzpicture}
+		\end{center}
+		\item  Tính chu vi của hình vuông đó khi $a=8 \mathrm{~cm}$. 
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item  Chu vi hình vuông $MNPD$ là $P=2(a-2)$.
+			\item Thay $a=8$ vào biểu thức $P$, ta có
+			\[P=2(8-2)=12.\]
+		\end{enumerate}
+	}
+\end{lt}
+\begin{vd}
+	Để chuẩn bị cho một cuộc thi nấu ăn, bạn Linh cần mua $5$\,kg rau xanh, $2$\,kg cà chua và $1$\,kg cà rốt. Giá của mỗi kg rau xanh, cà chua và cà rốt lần lượt là $5\,000$ đồng, $7\,500$ đồng và $6\,000$ đồng. Ngoài ra, bạn Linh còn cần mua thêm $15\,000$ đồng các nguyên liệu khác. Viết biểu thức tính tổng chi phí bạn Linh cần dùng và tính giá trị của biểu thức đó.
+	\loigiai{
+		Biểu thức tính tổng chi phí của bạn Linh dùng là
+		\[5\cdot5\,000+2\cdot7\,500+1\cdot6\,000+15\,000.\]
+		Tính giá trị biểu thức
+		\begin{eqnarray*}
+			& & 5\cdot5\,000+2\cdot7\,500+1\cdot6\,000+15\,000 \\
+			&=& 25\,000+15\,000+6\,000+15\,000 \\
+			&=& 61\,000.
+		\end{eqnarray*}
+	}
+\end{vd}
+
+\begin{lt}
+	Trong tháng thứ nhất, một cửa hàng bán được $650$ chiếc điện thoại với giá $1\,200\,000$ đồng mỗi chiếc. Tháng thứ hai, cửa hàng đó bán được $725$ chiếc điện thoại với giá $1\,350\,000$ đồng mỗi chiếc. Viết biểu thức tính tổng số tiền cửa hàng thu được và tính giá trị của biểu thức đó.
+	\loigiai{
+		Biểu thức tính tổng số tiền cửa hàng thu được là
+		\[650\cdot1\,200\,000+725\cdot1\,350\,000.\]
+		Tính giá trị biểu thức
+		\begin{eqnarray*}
+			& & 650\cdot1\,200\,000+725\cdot1\,350\,000 \\
+			&=& 780\,000\,000+978\,750\,000 \\
+			&=& 1\,758\,750\,000.
+		\end{eqnarray*}
+	}
+\end{lt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}

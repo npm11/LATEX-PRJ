@@ -1,0 +1,87 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{NHẬN DIỆN ĐIỂM VÀ ĐOẠN THẲNG}
+	{HÌNH HỌC 6}
+	{Tiết 2}
+\end{name}
+\vspace*{.5cm}
+\subsection{TÓM TẮT KIẾN THỨC}
+\begin{itemize}
+	\item Tên điểm được viết bằng chữ cái in hoa: $A$, $B$, $C$, \ldots
+	\item Đoạn thẳng $AB$ khác đoạn thẳng $AC$.
+	\item Một đoạn thẳng có thể có nhiều tên nếu thay đổi thứ tự hai điểm (ví dụ: $AB = BA$).
+\end{itemize}
+
+\subsection{VÍ DỤ MINH HỌA}
+\begin{vd}
+	\immini{
+	Trong hình có $4$ điểm $A$, $B$, $C$, $D$. Gọi tên các đoạn thẳng có thể tạo thành.
+	}
+	{
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		\path 
+		(0,0) coordinate (A)
+		+(0:3) coordinate (B)
+		+(10:2) coordinate (C)
+		+(-30:1) coordinate (D)
+		;
+		
+		\foreach \x/\g in {A/90,B/0,C/90,D/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		
+	\end{tikzpicture}
+	}
+	\loigiai{
+		Các đoạn thẳng: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
+	}
+\end{vd}
+
+\begin{vd}
+	Điền Đúng/Sai: Đoạn thẳng $AB = $ đoạn thẳng $BA$.
+	\loigiai{
+		Đúng, đoạn thẳng không phụ thuộc vào thứ tự tên điểm.
+	}
+\end{vd}
+
+\subsection{BÀI LUYỆN TẬP TRÊN LỚP}
+\begin{bt}
+	Gọi tên tất cả đoạn thẳng tạo bởi các điểm $M$, $N$, $P$.
+	\loigiai{
+		Có $3$ đoạn thẳng: $MN$, $MP$, $NP$.
+	}
+\end{bt}
+
+\begin{bt}
+	Có thể đặt tên đoạn thẳng theo nhiều cách không?
+	\loigiai{
+		Có, ví dụ đoạn thẳng $AB$ cũng có thể gọi là $BA$.
+	}
+\end{bt}
+
+\begin{bt}
+	Vẽ và tô màu đoạn thẳng $MN$ có độ dài $6$\,cm.
+	\loigiai{
+		Thực hành dùng thước đo, sau đó dùng bút màu tô đậm đoạn $MN$.
+	}
+\end{bt}
+
+\subsection{BÀI TẬP VỀ NHÀ}
+\setcounter{bt}{0}
+\begin{bt}
+	Vẽ $3$ điểm $X$, $Y$, $Z$ bất kỳ và nối để tạo các đoạn thẳng. Ghi tên từng đoạn.
+	\loigiai{
+		Có $3$ đoạn thẳng: $XY$, $XZ$, $YZ$.
+	}
+\end{bt}
+
+\begin{bt}
+	Điền vào chỗ trống: “Đoạn thẳng đi qua điểm $A$ và $B$ là đoạn thẳng \dotfill”
+	\loigiai{
+		Đáp án: $AB$ hoặc $BA$.
+	}
+\end{bt}
+
+\begin{bt}
+	(Tự chọn) Vẽ thêm điểm $E$ không trùng với các điểm $X$, $Y$, $Z$ đã vẽ ở trên. Nối $E$ với các điểm còn lại và gọi tên tất cả các đoạn thẳng mới.
+	\loigiai{
+		Các đoạn thẳng mới: $EX$, $EY$, $EZ$.
+	}
+\end{bt}

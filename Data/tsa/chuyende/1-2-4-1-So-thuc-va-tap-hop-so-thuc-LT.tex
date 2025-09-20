@@ -1,0 +1,200 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{SỐ THỰC VÀ TẬP HỢP SỐ THỰC}
+	{\chuyende}
+	{1.2.4.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\begin{tomtat}
+\subsubsection{Số thập phân vô hạn tuần hoàn}
+\begin{itemize}
+	\item Khi chia $5$ cho $18$, ta thấy phép chia không bao giờ chấm dứt và nếu cứ tiếp tục chia thì trong thương $0{,}2777\ldots$, chữ $7$ được lặp lại mãi. Ta nói phân số $\dfrac{5}{18}$ viết được dưới dạng số thập phân là $0{,}2777\ldots$
+	\item Tương tự, ta có $\dfrac{17}{11} = 1{,}\overline{54}$ hay $-1{,}545454\ldots$
+	\item Các số $0{,}2777\ldots$; $-1{,}545454\ldots$ là những \emph{số thập phân vô hạn tuần hoàn}.
+	\item Số $0{,}2777\ldots$ được viết gọn là $0{,}2\overline{7}$. Kí hiệu $(7)$ được hiểu là chữ số $7$ được lặp lại vô hạn lần. Số $7$ được gọi là \textbf{chu kì} của số thập phân vô hạn tuần hoàn $0{,}2\overline{7}$.
+	\item Tương tự, $-1{,}545454\ldots$ có chu kì là $54$ và được viết gọn là $-1{,}\overline{54}$.
+	\item Các số thập phân đã học như $0{,}8$; $1{,}25$; $\ldots$ còn được gọi là \emph{số thập phân hữu hạn}.
+\end{itemize}
+\subsubsection{Làm tròn số thập phân căn cứ vào độ chính xác cho trước}
+\begin{kttt}
+	\begin{itemize}
+		\item Khi làm tròn số đến một hàng nào đó, kết quả làm tròn có độ chính xác bằng một nửa đơn vị hàng làm tròn.
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Muốn làm tròn số thập phân với độ chính xác cho trước, ta có thể xác định hàng làm tròn thích hợp bằng cách sử dụng bảng sau.
+		\begin{center}
+			\renewcommand{\arraystretch}{1.2}
+			{\everymath{}\color{black}
+				\begin{tabular}{|>{\centering\arraybackslash}m{4cm}|>{\centering\arraybackslash}m{4cm}|}
+					\hline
+					Hàng làm tròn& Độ chính xác \\ \hline
+					trăm & \color{magenta}$50$ \\ \hline
+					chục & \color{magenta}$5$ \\ \hline
+					đơn vị & \color{magenta}$0{,}5$ \\ \hline
+					phần mười & \color{magenta}$0{,}05$ \\ \hline
+					phần trăm & \color{magenta}$0{,}005$ \\ \hline
+				\end{tabular}
+				
+			}
+			
+		\end{center}
+	\end{itemize}
+\end{luuy}
+\subsubsection{Số vô tỉ}
+\begin{kttt}
+	\begin{itemize}
+		\item \emph{Số vô tỉ} là số viết dưới dạng thập phân vô hạn không tuần hoàn. 
+	\end{itemize}
+\end{kttt}
+\subsubsection{Căn bậc hai số học}
+\begin{kttt}
+	\begin{itemize}
+		\item \emph{Căn bậc hai số học} của một số $a$ không âm, kí hiệu là $\sqrt{a}$, là số $x$ không âm sao cho $x^2 = a$.
+	\end{itemize}
+\end{kttt}
+\subsubsection{Số thực}
+\begin{kttt}
+	\begin{itemize}
+		\item Số hữu tỉ và số vô tỉ được gọi chung là \emph{số thực}.
+		\item Tập hợp các số thực được kí hiệu là $\mathbb{R}$. 
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Cũng như số hữu tỉ, mỗi số thực $a$ đều có một \textit{số đối} kí hiệu là $-a$;
+		\item Trong tập số thực cũng có các phép toán với các tính chất như trong tập số hữu tỉ.
+		\item Số $\pi$ cũng là một số thực.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Biểu diễn số thực trên trục số}
+\begin{kttt}
+	\begin{itemize}
+		\item Mỗi số thực đều được biểu diễn bởi một điểm trên trục số. 
+		\item Ngược lại, mỗi điểm trên trục số đều biểu diễn một số thực. Vì vậy, người ta gọi trục số là trục số thực. 
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Vì mỗi điểm trên trục số đều biểu diễn một số thực nên các số thực lấp đầy trục số.
+		\item Để nhấn mạnh điều này, người ta cũng gọi trục số là \emph{trục số thực}
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\pgfmathsetmacro \a{-2-1/3}
+				\pgfmathsetmacro \b{-sqrt(2)}
+				\pgfmathsetmacro \c{-3/5}
+				\pgfmathsetmacro \d{3/10}
+				\pgfmathsetmacro \e{sqrt(2)}
+				\pgfmathsetmacro \f{2+1/3}
+				\pgfmathsetmacro \g{25/6}
+				
+				\path
+				(\a,0) coordinate (A)
+				(\b,0) coordinate (B)
+				(\c,0) coordinate (C)
+				(\d,0) coordinate (D)
+				(\e,0) coordinate (E)
+				(\f,0) coordinate (F)
+				(\g,0) coordinate (G)
+				;
+				%Hệ trục Oxy và hàm số cần vẽ
+				\def\xmin{-5}     \def\xmax{5}
+				
+				
+				\def\tenx{$x$}
+				%Vẽ các điểm trên trục Ox
+				%Vẽ các điểm trên trục Ox
+				\foreach \x in {-4,-3,-2,-1,1,2,3,4}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:5mm) node {$\x$};
+				\foreach \x in {0}
+				\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:5mm) node {};
+				%Vẽ hệ trục
+				\draw[->] (\xmin,0)--(0,0) node[below]{$O$}--(\xmax,0) node[below]{\tenx};
+				
+				\foreach \x/\l in {A/-2\dfrac{1}{3},B/-\sqrt{2},C/-\dfrac{3}{5},D/0{,}3,E/\sqrt{2},F/2\dfrac{1}{3},G/4{,}1(6)}\fill[magenta] (\x) circle (1.5pt) node[below] {$\x$} node[above]{$\l$};
+			\end{tikzpicture}
+		\end{center}
+	\end{itemize}
+\end{luuy}
+\subsubsection{Thứ tự trong tập hợp số thực}
+\begin{itemize}
+	\item Các số thực đều viết được dưới dạng số thập phân (hữu hạn hoặc vô hạn). Vì thế có thể so sánh hai số thực tương tự như so sánh hai số hữu tỉ viết dưới dạng số thập phân.
+	\begin{vd*}
+		Ví dụ $0{,}2477\ldots > 0{,}2382\ldots \quad \Rightarrow \quad 0{,}24(7) > 0{,}2382\ldots$.\\
+		$\sqrt{2} = 1{,}414\ldots > 1{,}410 \quad \Rightarrow \quad -\sqrt{2} < -1{,}41$.
+	\end{vd*}
+	\item Cùng như với các số hữu tỉ, ta có
+	\begin{itemize}
+		\item Với hai số thực $a$ và $b$ bất kì ta luôn có $a = b$ hoặc $a < b$ hoặc $a > b$.
+		\item Cho ba số $a$, $b$, $c$. Nếu $a < b$ và $b < c$ thì $a < c$ (tính chất bắc cầu).
+	\end{itemize}
+	\item Trên trục số thực, nếu $a < b$ thì điểm $a$ nằm trước điểm $b$. Nói riêng, các điểm nằm trước gốc $O$ biểu diễn các số âm, còn các điểm nằm sau gốc $O$ biểu diễn các số dương. Bởi vậy ta viết $x < 0$ nếu $x$ là số âm.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\pgfmathsetmacro \a{1}
+			\pgfmathsetmacro \b{4}
+			\pgfmathsetmacro \c{3/2}
+			\pgfmathsetmacro \d{sqrt(5)}
+			
+			\path
+			(\a,0) coordinate (A)
+			(\b,0) coordinate (B)
+			(\c,0) coordinate (C)
+			(\d,0) coordinate (D)
+			;
+			%Hệ trục Oxy và hàm số cần vẽ
+			\def\xmin{-5}     \def\xmax{5}
+			
+			
+			\def\tenx{$x$}
+			%Vẽ các điểm trên trục Ox
+			%Vẽ các điểm trên trục Ox
+			\foreach \x in {-4,-3,-2,-1,1,2,3,4}
+			\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {$\x$};
+			\foreach \x in {0}
+			\draw[thin] (\x,2pt)--(\x,-2pt) + (-90:3mm) node {};
+			
+			%Vẽ hệ trục
+			\draw[->] (\xmin,0)--(0,0) node[below]{$O$}--(\xmax,0) node[below]{\tenx};
+			
+			\foreach \x/\l in {A/A,B/B,C/\dfrac{3}{2},D/\sqrt{5}}\fill[magenta] (\x) circle (1.5pt) node[above] {} node[above]{$\l$};
+			
+			
+			
+			
+		\end{tikzpicture}
+	\end{center}
+	Nếu $x$ là số thỏa mãn điều kiện $1<x<4$ thì điểm biểu diễn $x$ sẽ nằm giữa hai điểm $A$ và $B$ như hình vẽ trên.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Nếu $0 < a < b$ thì $\sqrt{a} < \sqrt{b}$.
+		Ta thường dùng tính chất này để so sánh một căn bậc hai số học với một số hữu tỉ hoặc so sánh hai căn bậc hai số học với nhau.
+		Chẳng hạn, $\sqrt{2} < \sqrt{5}$ vì $2 < 5$.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Giá trị tuyệt đối của số thực}
+\begin{kttt}
+	\begin{itemize}
+		\item Khoảng cách từ điểm $a$ trên trục số đến gốc $O$ là giá trị tuyệt đối của số $a$, kí hiệu là $|a|$.
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Hai số đối nhau có giá trị tuyệt đối bằng nhau.
+		\item Giá trị tuyệt đối của $0$ là $0$;
+		\item Giá trị tuyệt đối của một số dương là chính nó, chẳng hạn: $|2| = 2$; \quad $\left| \dfrac{5}{8} \right| = \dfrac{5}{8}$;
+		\item Giá trị tuyệt đối của một số âm là số đối của nó, chẳng hạn
+		\[
+		|-2| = 2; \quad |-5{,}1| = 5{,}1; \quad -\sqrt{2} \Rightarrow |\ -\sqrt{2}\ | = \sqrt{2}.
+		\] 
+		\item Nhờ nhận xét này ta có thể tính được giá trị tuyệt đối của một số thực bất kì mà không cần biểu diễn số đó trên trục số.
+	\end{itemize}
+\end{luuy}
+\end{tomtat}

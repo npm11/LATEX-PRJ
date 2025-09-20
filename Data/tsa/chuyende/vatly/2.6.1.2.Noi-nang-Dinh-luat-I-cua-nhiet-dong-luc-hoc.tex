@@ -1,0 +1,370 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{NỘI NĂNG - ĐỊNH LUẬT I CỦA NHIỆT ĐỘNG LỰC HỌC}
+	{2.6.1.2}
+	{\namhoc}
+\end{name}
+%%=================================
+
+\subsubsection{Nội năng}
+\hinhphai{
+\begin{itemize}
+	\item Vì các phân tử chuyển động không ngừng nên chúng có động năng, được gọi là \textbf{động năng phân tử}. Động năng phân tử phụ thuộc vào tốc độ chuyển động của phân tử.
+\end{itemize}
+}
+{
+\begin{center}
+	\includegraphics[width=7cm]{image/tsa/2.6.1.2.01.png}
+\end{center}
+}
+\hinhphai{
+\begin{itemize}
+	\item Vì các phân tử tương tác với nhau nên chúng có thế năng, được gọi là \textbf{thế năng tương tác phân tử} (gọi tắt là thế năng phân tử). Thế năng phân tử phụ thuộc vào khoảng cách giữa các phân tử.
+	\item Tổng động năng và thế năng của các phân tử cấu tạo nên vật được gọi là \textbf{nội năng} của vật. Nội năng được kí hiệu bằng chữ $U$ và có đơn vị là jun ($J$).
+	\item Nội năng của một vật phụ thuộc vào \textbf{nhiệt độ} và \textbf{thể tích} của vật.
+\end{itemize}
+}
+{
+\begin{center}
+	\includegraphics[width=4cm]{image/tsa/2.6.1.2.02.png}
+\end{center}
+}
+\subsubsection{Các cách làm thay đổi nội năng}
+\begin{enumerate}
+	\item \textbf{\textit{Thực hiện công:}} Quá trình thực hiện công làm cho nội năng của vật thay đổi, vật nhận công thì nội năng tăng, vật thực hiện công cho vật khác thì nội năng giảm.
+	\begin{center}
+			\colorlet{mydarkblue}{blue!50!black}
+			\colorlet{myblue}{blue!30}
+			\colorlet{mydarkred}{red!60!black}
+			\colorlet{myred}{red!30}
+			\colorlet{mydarkgreen}{green!60!black}
+			\colorlet{mygreen}{green!30}
+			\colorlet{mydarkorange}{yellow!40!red}
+			\colorlet{myorange}{yellow!80!red}
+			\colorlet{myyellow}{yellow!80}
+			\colorlet{mygrey}{black!15}
+			\colorlet{mydarkgrey}{black!50}
+			
+			\tikzstyle{piston}=[blue!40!black,top color=blue!40!black!30,bottom color=blue!40!black!30,
+			middle color=blue!50!black!15,shading angle=0]
+			\tikzstyle{walldark}=[blue!25!black,top color=blue!20!black!12,bottom color=blue!20!black!20,shading angle=-30]
+			\tikzstyle{wall}=[blue!20!black,top color=blue!35!black!6,bottom color=blue!25!black!12,shading angle=30]
+			
+			% GAS MOLECULE with vector
+			\tikzset{
+				gasparticle/.pic={
+					\tikzset{/gasparticle/.cd,#1}
+					\draw[-{Latex[length=4,width=3]},green!60!black,thick] (0,0) -- (\vec);
+					\node[circle,fill,inner sep=1.5,ball color=black!80!blue] at (0,0) {};
+				}
+				/gasparticle/.search also={/tikz},
+				/gasparticle/.cd,
+				vec/.store in=\vec, vec={90:0.5},
+			}
+			\begin{tikzpicture}
+				\def\Ra{0.5}
+				\def\Rb{1.0}
+				\def\ra{0.1}
+				\def\rb{0.2}
+				\def\w{0.08} % wall thickness
+				\def\x{2.9}  % piston position
+				\def\L{3.7}  % container length
+				\def\l{2.2}  % piston arm length
+				\def\v{0.68} % velocity
+				
+				% WALL
+				\draw[wall]
+				(0,\Rb) -- (0,-\Rb) --++ (\L,0) arc (-90:90:{\Ra} and {\Rb}) -- cycle;
+				\draw[walldark] (0,0) ellipse ({\Ra} and \Rb);
+				
+				% SHELL
+				\draw[walldark]
+				(0,\Rb) rectangle++ (\L,\w);
+				\draw[walldark]
+				(0,-\Rb) rectangle++ (\L,-\w);
+				\draw[walldark]
+				(\L,\Rb+\w) arc (90:-90:{\Ra+\w} and {\Rb+\w}) --++ (0,\w) arc (-90:90:{\Ra} and {\Rb}) -- cycle;
+				\draw[walldark]
+				(0,\Rb) arc (90:270:{\Ra} and {\Rb}) --++ (0,-\w) arc (-90:-270:{\Ra+\w} and {\Rb+\w}) -- cycle;
+				
+				% PISTON
+				\draw[walldark]
+				(\x,\Rb) arc (90:270:{\Ra} and {\Rb}) --++ (-2*\w,0) arc (-90:-270:{\Ra} and {\Rb}) -- cycle;
+				\draw[piston] (\x,0) ellipse ({\Ra} and \Rb);
+				\draw[piston]
+				(\x,\rb) arc (90:270:{\ra} and {\rb}) --++ (\l,0) --++ (0,2*\rb) -- cycle;
+				\draw[walldark] (\x+\l,0) ellipse ({\ra} and \rb);
+				
+				% LABELS
+				\draw[stealth-,very thick,orange!90!black] (\x,0.5*\Rb) --++ (0.15*\L,0)
+				node[right=-1mm,orange!90!black] {$\overrightarrow{F}$};
+				\node[right,blue!60!black,above] at (\L/2-\Ra,\Rb+\w) {$p$, $V$, $T$};
+				\draw[<-,thick,blue!60!black] (\x,0.7*\Rb) to[in=-30] (\x,1.2*\Rb)
+				node[above] {$S$};
+				
+				% GAS PARTICLE
+				\pic at (-0.12*\x, 0.2*\Rb) {gasparticle={vec={ -40:0.7*\v}}};
+				\pic at (-0.07*\x,-0.5*\Rb) {gasparticle={vec={  48:0.6*\v}}};
+				\pic at ( 0.00*\x, 0.3*\Rb) {gasparticle={vec={ 105:0.6*\v}}};
+				\pic at ( 0.05*\x,-0.5*\Rb) {gasparticle={vec={-100:0.6*\v}}};
+				\pic at ( 0.08*\x, 0.0*\Rb) {gasparticle={vec={  70:0.5*\v}}};
+				\pic at ( 0.07*\x, 0.7*\Rb) {gasparticle={vec={ -10:0.9*\v}}};
+				\pic at ( 0.15*\x,-0.2*\Rb) {gasparticle={vec={  30:0.7*\v}}};
+				\pic at ( 0.20*\x,-0.8*\Rb) {gasparticle={vec={ -10:0.6*\v}}};
+				\pic at ( 0.35*\x, 0.6*\Rb) {gasparticle={vec={-110:0.7*\v}}};
+				\pic at ( 0.35*\x,-0.6*\Rb) {gasparticle={vec={ 140:0.4*\v}}};
+				\pic at ( 0.40*\x, 0.9*\Rb) {gasparticle={vec={ -40:0.7*\v}}};
+				\pic at ( 0.43*\x,-0.2*\Rb) {gasparticle={vec={  75:0.8*\v}}};
+				\pic at ( 0.50*\x, 0.5*\Rb) {gasparticle={vec={-170:0.5*\v}}};
+				\pic at ( 0.52*\x,-0.7*\Rb) {gasparticle={vec={ 120:0.6*\v}}};
+				\pic at ( 0.60*\x, 0.4*\Rb) {gasparticle={vec={ -80:0.5*\v}}};
+				\pic at ( 0.63*\x,-0.6*\Rb) {gasparticle={vec={  42:0.5*\v}}};
+				\pic at ( 0.65*\x,-0.2*\Rb) {gasparticle={vec={ 150:0.6*\v}}};
+				\pic at ( 0.68*\x,-0.8*\Rb) {gasparticle={vec={ 190:0.5*\v}}};
+				\pic at ( 0.72*\x, 0.8*\Rb) {gasparticle={vec={ 160:0.5*\v}}};
+				\pic at ( 0.72*\x, 0.3*\Rb) {gasparticle={vec={  80:0.6*\v}}};
+				%  \draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+				\path ($(current bounding box.south)+(0,-.5)$) node {Trường hợp khí nén};
+				
+			\end{tikzpicture}
+	\end{center}
+	\item \textbf{\textit{Truyền nhiệt:}} Khi hai vật có nhiệt độ khác nhau tiếp xúc với nhau thì xảy ra quá trình truyền nhiệt. Quá trình này làm thay đổi nội năng của các vật. 
+	\begin{center}
+		\includegraphics[width=6cm]{image/tsa/2.6.1.2.03.png}
+	\end{center}
+\end{enumerate}
+
+\subsubsection{Nhiệt lượng và nhiệt dung riêng}
+\begin{itemize}
+	\item Số đo độ biến thiên nội năng trong quá trình truyền nhiệt gọi là nhiệt lượng. 
+	\item Nhiệt lượng vật trao đổi (toả ra hoặc nhận vào) được xác định bằng công thức:
+	\[Q=m c(T_2-T_1)\]
+	trong đó $c$ là hằng số phụ thuộc vào chất cấu tạo nên vật, gọi là nhiệt dung riêng.
+	\item Nhiệt dung riêng của một chất có giá trị bằng nhiệt lượng để làm tăng nhiệt độ của $1$ kg của chất đó lên $1K$. Biểu thức:
+	\[c=\dfrac{Q}{m(T_2-T_1)}.\] 
+	\item Đơn vị của nhiệt dung riêng là J/kg.K.
+	\item Nhiệt lượng có thể dương hoặc âm
+	\begin{itemize}
+		\item $Q>0$: vật nhận nhiệt lượng, nhiệt độ của vật tăng lên.
+		\item $Q<0$: vật truyền nhiệt lượng cho vật khác, nhiệt độ của vật giảm xuống.
+	\end{itemize}
+\end{itemize}
+\subsubsection{Định luật I Nhiệt động lực học}
+\begin{itemize}
+	\item Định luật I nhiệt động học: \textit{Độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng mà hệ nhận được.}
+		\[\Delta U=Q+A\]
+	trong đó \begin{itemize}
+		\item $Q$ và $A$ là các giá trị đại số. 
+		\item Nếu $Q>0$, hệ nhận nhiệt lượng. 
+		\item Nếu $Q<0$, hệ toả nhiệt lượng. 
+		\item Nếu $A>0$, hệ nhận công. 
+		\item Nếu $A<0$, hệ sinh công.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 4cm] (c) at (0,0) {\Huge Hệ};
+			
+			\draw[ultra thick,orange,-{Stealth[length=12pt, width=5pt]}] (c.45)--++(45:3) node[midway,sloped,above] {\large $Q<0$};
+			\draw[ultra thick,cyan,-{Stealth[length=12pt, width=5pt]}] (c.-45)--++(-45:3) node[midway,sloped,above] {\large $A<0$};
+			
+			\draw[ultra thick,orange,{Stealth[length=12pt, width=5pt]}-] (c.135)--++(135:3) node[midway,sloped,above] {\large $Q>0$};
+			\draw[ultra thick,cyan,{Stealth[length=12pt, width=5pt]}-] (c.-135)--++(-135:3) node[midway,sloped,above] {\large $A>0$};
+			
+		\end{tikzpicture}
+	\end{center}
+\end{itemize}
+\begin{note}
+	\begin{itemize}
+		\item Quá trình đẳng tích: $\Delta V=0\Rightarrow A=0$ nên $\Delta U=Q$.
+		\item Quá trình đẳng nhiệt: $\Delta T=0\Rightarrow Q=0$ nên $\Delta U=A$.
+		\item Quá trình đẳng áp $\Delta p =0$: $A=p\Delta V$.
+		\item Khối khí thực hiện chu trình: Khi thực hiện một quá trình kín (còn gọi là chu trình) thì trạng thái cuối (2) trùng với trạng thái đầu (1). Từ định luật I của nhiệt động lực học ta thu được 
+		\[\Delta U=A+Q=0\to Q=-A.\]
+		Như vậy, khi khối khí nhận nhiệt từ môi trường thì nhiệt lượng đó chuyển thành công thực hiện ra bên ngoài. Đây cũng là một phần nguyên tắc hoạt động của động cơ nhiệt, nghĩa là một động cơ nhiệt muốn sinh công thì phải nhận nhiệt.
+	\end{itemize}
+\end{note}
+
+\subsubsection{Động cơ nhiệt}
+\hinhphai{
+\begin{itemize}
+	\item Động cơ nhiệt hoạt động dựa trên nguyên tắc biến đổi nội năng của nhiên liệu thành cơ năng.
+	\item Cấu tạo của động cơ nhiệt.
+	\begin{itemize}
+		\item Nguồn nóng có nhiệt độ $T_1$ cung cấp nhiệt lượng cho động cơ.
+		\item Bộ phận phát động, trong đó tác nhân nhận nhiệt từ nguồn nóng và giãn nở sinh công (trong máy hơi nước, tác nhân là hơi nước; trong động cơ đốt trong, tác nhân là khí do nhiên liệu bị đốt cháy tỏa ra trong xi lanh).
+		\item Nguồn lạnh có nhiệt độ $T_2 < T_1$ nhận nhiệt lượng do động cơ tỏa ra.
+	\end{itemize}
+\end{itemize}
+}
+{
+\begin{center}
+	
+	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+		%		\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+		\def\r{2}
+		\def\h{1}
+		\path
+		(0,0) coordinate (0)
+		(\r,0) coordinate (1)
+		(\r,5) coordinate (2)
+		(0,5) coordinate (3)
+		(0,\h) coordinate (4)
+		(\r,\h) coordinate (5)
+		;
+		
+		
+		\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 2cm] (c) at (0,0) {Máy nhiệt};
+		
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (s1) at (0,3) {Nguồn nóng $T_1$};
+		
+		\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum width = 2cm, minimum height = 1cm, rotate = 0] (s2) at (0,-3) {Nguồn nóng $T_2$};
+		
+		\draw[line width= 1mm,-stealth] (s1.-90)--(c.90) node[midway,right] {$Q_1$};
+		\draw[line width= 1mm,-stealth] (c.-90)--(s2.90) node[midway,right] {$Q_2$};
+		\draw[line width= 1mm,-stealth] (c.0)--++(0:2) node[midway,above] {$A$};
+		
+		
+	\end{tikzpicture}
+\end{center}
+}
+\begin{itemize}
+	\item Hiệu suất của động cơ nhiệt
+	$$H=\dfrac{A}{Q_1}\cdot 100\% =\dfrac{Q_1-|Q_2|}{Q_1}\cdot 100\%$$
+\end{itemize}
+\begin{center}
+	\tikzset{>=latex} % for LaTeX arrow head
+	
+	\colorlet{knob}{blue!20!black!40}
+	\colorlet{mylightblue}{blue!10}
+	\colorlet{mydarkblue}{blue!30!black}
+	\tikzstyle{arrow}=[->,very thick,mydarkblue]
+	\tikzstyle{vector}=[->,line width=2,green!50!black]
+	
+	% ANGLE
+	\newcommand{\getangle}[3]{%
+		\pgfmathanglebetweenpoints{\pgfpointanchor{#2}{center}}
+		{\pgfpointanchor{#3}{center}}
+		\global\let#1\pgfmathresult  
+	}
+	
+	
+	% ENGINE
+	\def\gas{red!50}
+	\def\engine#1{
+		\def\R{2}
+		\def\l{1}
+		\def\L{4.6}
+		\def\p{1.8}
+		\def\P{3.2}
+		\def\Ra{.35} % crankshaft
+		\def\Rb{.6}  % crankshaft
+		\def\Rc{.2}  % crankshaft
+		\def\a{40} % wall
+		\def\b{30} % rod
+		\coordinate (O)   at (0,0);
+		\coordinate (CS)  at (#1:\l);
+		\coordinate (P)   at (0,{\l*sin(#1)+sqrt(\P^2-(\l*cos(#1))^2)});
+		\coordinate (RL)  at (180-\a:\R);
+		\coordinate (RR)  at (\a:\R);
+		\coordinate (TL)  at ($(RL)+(0,\L)$);
+		\coordinate (TR)  at ($(RR)+(0,\L)$);
+		\coordinate (T)   at ($(TL)!.5!(TR)$);
+		\coordinate (PL)  at ($(RL)+(0,{\l*(1.4+sin(#1))})$);
+		
+		\coordinate (PR)  at ($(PL-|RR)+(0,\p)$);
+		\coordinate (S)   at ($(T)+(0,.8)$);
+		\coordinate (VLo) at ($(TL)!.2!(S)$);
+		\coordinate (VL)  at ($(TL)!.4!(S)$);
+		\coordinate (VLm) at ($(TL)!.6!(S)$);
+		\coordinate (VRo) at ($(TR)!.2!(S)$);
+		\coordinate (VR)  at ($(TR)!.4!(S)$);
+		\coordinate (VRm) at ($(TR)!.6!(S)$);
+		\getangle{\c}{CS}{P}
+		\getangle{\vl}{VLo}{VLm}
+		\getangle{\vr}{VRo}{VRm}
+		
+		% GAS
+		\fill[\gas,draw=white,line width=3] (PL) -| (TR) -- (S) -- (TL) -- cycle;
+		
+		% CRANKSHAFT
+		\draw[thick,mydarkblue,top color=blue!30!black!40,bottom color=blue!30!black!10,shading angle=180]
+		(O) ++ (180+#1:\Ra) to[out={-90+#1},in={180+#1},looseness=.8]
+		($(CS)+(-90+#1:\Rb)$) arc (-90+#1:90+#1:\Rb) to[out=180+#1,in=90+#1,looseness=.8] cycle;
+		
+		% ROD
+		\draw[thick,mydarkblue,top color=blue!30!black!50,bottom color=blue!30!black!20,shading angle=\c]
+		(CS) ++ (\c-\b:\Rb) arc (\c-\b:-360+\c+\b:\Rb) -- ($(P)+(\c+90:\Rc)$) -- ($(P)+(\c-90:\Rc)$) -- cycle;
+		
+		% PISTON
+		\draw[mydarkblue,thick,top color=blue!20!black!30,bottom color=blue!20!black!30,middle color=blue!5,shading angle=90]
+		(PL) rectangle (PR);
+		\draw[thick,mydarkblue,fill=knob]
+		(PL) ++ (0,.65*\p) rectangle ($(PR)+(0,-.25*\p)$);
+		
+		% DECORATION
+		\draw[thick,mydarkblue,fill=knob] (O) circle (\Rc/2);
+		\draw[thick,mydarkblue,fill=knob] (CS) circle (\Rc);
+		\draw[thick,mydarkblue,fill=knob] (P) circle (\Rc);
+		
+		% WALL
+		\wall
+	}
+	
+	% WALL
+	\def\wall{
+		\draw[line width=4,blue!10!black!50]
+		(VRo) ++ (1.5,0.6) to[out=180,in=60] (VRo) -- (TR) -- %to[out=-30,in=90,looseness=0.5]
+		(RR) arc (\a:-180-\a:\R) --
+		(TL) -- (VLo) to[out=110,in=0] ++ (-1.5,0.6); %to[out=90,in=200,looseness=0.8]
+		\draw[line width=4,blue!10!black!50]
+		(VLo) ++ (-1.5,1.3) to[out=0,in=110] (VLm) -- (S) --
+		(VRm) to[out=60,in=180] ($(VRo)+(1.5,1.3)$);
+		
+		\fill[blue!30!black!60]
+		(S) ++ (.07,.2) to[out=90,in=-150]++ (1,1.4) -- ($(S)+(1,1.74)$)
+		to[out=-150,in=90] ($(S)+(-.07,.2)$);
+		\draw[blue!30!black!80]
+		(S) ++ (.07,.2) to[out=90,in=-150]++ (1,1.4)
+		(S) ++ (-.07,.2) to[out=90,in=-150]++ (1.07,1.54);
+		\draw[blue!10!black,fill=blue!20!black]
+		(S) ++ (-.09,-.16) --++ (.09,-.1) coordinate (X) --++ (.09,.1) -- cycle;
+		\draw[blue!30!black,fill=blue!30!black!80]
+		(S) ++ (-.1,-.15) --++ (.2,0) --++ (0,.35) --++ (-.2,0) -- cycle;
+	}
+	
+	% VALVE
+	\def\valveL#1{
+		\fill[thick,blue!20!black]
+		(VLo) ++ (\vl-90:#1) -- ($(VLm)+(\vl-90:#1)$) -- ($(VLo)!.64!(VLm)+(\vl+90:.2-#1)$) --++ (\vl+90:2)
+		-- ($(VLo)!.36!(VLm)+(\vl+90:2.2-#1)$) -- ($(VLo)!.36!(VLm)+(\vl+90:.2-#1)$) -- cycle;
+	}
+	
+	% VALVE
+	\def\valveR#1{
+		\fill[thick,blue!20!black]
+		(VRo) ++ (\vr+90:#1) -- ($(VRm)+(\vr+90:#1)$) -- ($(VRo)!.64!(VRm)+(\vr-90:.2-#1)$) --++ (\vr-90:2)
+		-- ($(VRo)!.36!(VRm)+(\vr-90:2.2-#1)$) -- ($(VRo)!.36!(VRm)+(\vr-90:.2-#1)$) -- cycle;
+	}
+	\begin{tikzpicture}
+		\def\g{-60}
+		\engine{10};
+		\draw[vector] (\g:.6*\R) arc (\g:\g-80:.55*\R);
+		\fill[\gas]
+		(VLo) to[out=110,in=0] ++ (-1.5,0.6) -- ($(VLo)+(-1.5,1.3)$) to[out=0,in=110] (VLm) to[out=\vl-90,in=\vl-90] cycle;
+		\wall
+		\valveL{.3}
+		\valveR{.1}
+		\draw[arrow] (VL) ++ (-.3,.2) --++ (-1,-.5)
+		node[below left,align=right,scale=1] {van nạp};
+		\draw[arrow] (VR) ++ (.3,.1) --++ (1,-.5)
+		node[below right,align=left,scale=1] {van xả};
+		\draw[arrow] (O) ++ (-.5,.4) --++ (-1.8,.9)
+		node[above left,scale=1] {trục khuỷu};
+		\draw[arrow] (P) ++ (1.1,-.2) --++ (1.2,-.5)
+		node[below right,scale=1] {piston};
+		\draw[arrow] (S) ++ (150:.2) --++ (-.5,.7)
+		node[above,align=center,scale=1] {bugi};
+		\path ($(current bounding box.south)+(0,-1)$) node[text width= 10cm,align=center] {Sơ đồ nguyên tắc hoạt động của động cơ đốt trong};
+	\end{tikzpicture}
+	
+\end{center}

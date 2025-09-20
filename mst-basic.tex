@@ -1,0 +1,254 @@
+\documentclass[12pt,a4paper,openany,twoside]{book}
+\usepackage[utf8]{vietnam}
+\usepackage{xcolor}
+\usepackage{diagbox}
+\usepackage[shortlabels]{enumitem}
+\usepackage[a4paper,left=2cm, right=1.35cm, top=1.75cm, bottom=1.75cm]{geometry}
+\usepackage{setspace}
+\usepackage{miama}
+\usepackage{fontawesome}
+\setstretch{1.1}
+\def\trentrai{Hệ thống học và luyện thi CodeMath}
+\def\trentrai{\huge \fmmfamily Lớp toán cô Hạnh Dung}
+\def\trentrai{\Large \fmmfamily Học cùng Châu Nhi}
+\def\trenphai{\faGlobe~ mst.edu.vn}
+\def\trenphai{\fmmfamily \Large Hoàng Đức Nam - Trần Thiên Đức}
+
+%\def\trentrai{\Large \fmmfamily Thầy Đức HUST - CLB MST}
+%\def\trentrai{Thầy Nam - CLB MST}
+%\def\trenphai{0902468000}
+%\def\trenphai{0988624083}
+\def\chantrang{\includegraphics[width=3cm]{image/Logo_DGNL.pdf}}
+\def\chantrang{\fmmfamily \large Hotline: 0975912207 - 0902468000}
+%\def\chantrang{\fmmfamily \large 20H1 Tôn Thất Tùng, phường Tam thắng thành phố Hồ Chí Minh}
+%\def\chantrang{\faGlobe~\fmmfamily\Huge mst.edu.vn - \Large B5 Lô 19 Khu Đô Thị Định Công, Hoàng Mai, Hà Nội}
+
+
+\def\logo{mst_b.pdf}
+%\def\logo{cm-facon.png}
+\def\namhoc{$2025-2026$}
+\everymath{\color{magenta}}
+%\everydisplay{\color{magenta}}
+
+%
+%
+%\def\logo{cm.pdf}
+%\def\namhoc{$2024-2025$}
+
+
+%\def\trentrai{Thầy Đức HUST - CLB MST}
+%\def\trenphai{0902468000}
+%\def\logo{mst.pdf}
+
+
+
+\setlength{\parskip}{6pt}
+\input{Khaibao/Zalo}
+\input{Khaibao/KhaibaoToan}
+\input{Khaibao/Khaibao}
+\input{Khaibao/HeaderAndFooter}
+\input{Khaibao/MucLuc}
+\input{Khaibao/CacHop}
+\input{Khaibao/CacHopThem}%Thêm các môi trường từ dự án ngoài
+\input{Khaibao/PackageThem}%Thêm các gói bổ sung
+
+
+%\input{Khaibao/background}
+\input{Khaibao/nhanxet}
+\input{Khaibao/phuongphapchung}
+\input{Khaibao/khungdang}
+
+%\input{Khaibao/tikz-collection}
+
+\usepackage{ex_test}
+\newcommand{\smartspacing}{\ifnum\prevgraf>0 \vspace*{0pt} \else \vspace*{-12pt} \fi}
+\renewcommand{\[}{\begin{equation*}\color{magenta}}%really really not recommended
+	%	%%	\renewcommand{\]}{\end{equation*}}
+\renewcommand{\]}{\end{equation*}\smartspacing}
+
+\def\footerinfo{LaTeX Theme and Related Topics}
+\setlist[enumerate,1]{label*=\circlenum{\arabic*},itemsep=-1pt,topsep=0pt}
+\setlist[enumerate,2]{itemsep=0pt,topsep=0pt,label=\circlenumH{\alph*},wide=0cm,leftmargin=!}
+\setlist[enumerate,3]{itemsep=0pt,topsep=0pt,label=\protect{\textcolor{teal}{\roman*)}},wide=1cm,leftmargin=1cm}
+\setlist[itemize,1]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\rhombusdot}}
+\setlist[itemize,2]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\starletdot},wide=0.35cm,
+leftmargin=0.35cm}
+\setlist[itemize,3]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\faAngellist},wide=0.5cm,leftmargin=.5cm}
+
+\input{Khaibao/PhanTracNghiem}
+
+\usepackage{tkz-euclide,tkz-tab}
+\usetikzlibrary{angles,intersections,shapes.geometric,arrows,decorations.markings,arrows.meta,patterns.meta}
+\usetikzlibrary{shadows.blur,patterns,quotes}
+\raggedbottom
+\tikzset{>=stealth,line join=round,line cap=butt}
+\newcommand{\khungct}[1]{\tcboxmath[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\newcommand{\khung}[1]{\tcbox[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\usetikzlibrary{bending,matrix}%Mũi tên chỗ vòng cung
+\tikzset{line cap=round,line join=round,>=stealth}
+\def\chongbang{\rule[-14pt]{0pt}{33pt}}
+\usepackage{tasks}
+\usepackage{bm}
+\usepackage{paracol}
+\usepackage{casio580x}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{3}
+%\tableofcontents %bậc và tắt mục lục
+\hienthiloigiai%bậc lời giải
+%\anloigiai
+\newpage
+%\chapter{abc}
+%	\input{Data/Bai1Chuong1}
+%	\input{Data/Bai2Chuong1}
+%	\input{Data/Bai3Chuong1}
+
+%\input{Data/vatli12/dethi/gk1/GK1-LTV-01}
+
+
+\fontsize{14}{20}\selectfont
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Tap-hop}
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Cach-ghi-so-tu-nhien}
+%\newpage\setcounter{section}{20}\input{Data/toan6/chuyende/beginner/0-Thu-tu-trong-tap-hop-so-tu-nhien}
+
+
+
+
+
+%\setcounter{section}{67}\input{Data/tsa/baitap/dh-01}
+%\setcounter{section}{67}\input{Data/tsa/baitap/dh-02}
+
+
+
+%\newpage\setcounter{section}{20}\input{Data/mst/starter/HH6}
+%\newpage\setcounter{section}{20}\input{Data/mst/starter/Dinh-ly-Thales-thuan-dao-he-qua}
+
+%\newpage\setcounter{section}{20}\input{Data/mst/starter/Bai-toan-so-nguyen}
+
+%MẤT GỐC 4 TUẦN
+
+
+
+
+%\newpage\setcounter{section}{20}\input{Data/mst/starter/HH6-01}
+%\newpage\setcounter{section}{20}\input{Data/mst/starter/BCC}
+
+%\newpage\setcounter{subsection}{0}\input{Data/mst/starter/HH6-01}
+%\newpage\setcounter{subsection}{0}\setcounter{bt}{0}\input{Data/mst/starter/HH6-02}
+%\newpage\setcounter{subsection}{0}\setcounter{bt}{0}\input{Data/mst/starter/HH6-03}
+%\newpage\setcounter{subsection}{0}\setcounter{bt}{0}\input{Data/mst/starter/HH6-04}
+
+%\input{Data/tsa/chuyende/1-3-2-2-Cac-quy-tac-tinh-dao-ham-LT}
+%\newpage\input{Data/tsa/chuyende/1-3-2-2-Cac-quy-tac-tinh-dao-ham-TN}
+
+
+
+
+
+
+
+
+
+
+%\newpage\setcounter{subsection}{0}\setcounter{bt}{0}\input{Data/mst/starter/HH6-Tam-giac-deu}
+%Toán 12
+%\dongkeHaicot
+%\newpage\setcounter{section}{20}\input{Data/toan12/Su-dong-bien-nghich-bien-cua-ham-so}
+\newpage\setcounter{section}{20}\input{Data/toan12/Su-dong-bien-nghich-bien-cua-ham-so-VD}
+
+
+
+
+%\input{Data/tsa/chuyende/1-4-4-1-He-truc-toa-do-trong-khong-gian-LT}
+%\newpage\input{Data/tsa/chuyende/1-4-4-1-He-truc-toa-do-trong-khong-gian-VD}
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan12/Phuong-phap-toa-do-trong-khong-gian}
+
+
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan12/Xac-suat-co-dieu-kien-VD}
+
+
+%\newpage\setcounter{section}{20}\input{Data/toan12/Cong-thuc-xác-suat-toan-phan-VD}
+
+
+%\newpage\setcounter{vd}{0}\input{Data/toan12/1.5.3.3.1.Nhan-biet-xac-suat-co-dieu-kien}
+%\newpage\setcounter{vd}{0}\input{Data/toan12/1.5.3.3.2.Tinh-xac-suat-co-dieu-kien-theo-cong-thuc-xac-suat-co-dieu-kien}
+%\newpage\setcounter{vd}{0}\input{Data/toan12/1.5.3.3.3.Cong-thuc-nhan-xac-suat}
+%%
+%\newpage\setcounter{vd}{0}\input{Data/toan12/1.5.3.4.1.Cong-thuc-tinh-xác-suat-toan-phan}
+%\newpage\setcounter{vd}{0}\input{Data/toan12/1.5.3.4.2.Cong-thuc-Bayes}
+
+
+
+
+
+
+
+
+%\setcounter{section}{44}\input{Data/tsa/chuyende/1-3-3-1-Tinh-don-dieu-cua-ham-so-LT}
+
+%KIỂM TRA 
+%\setcounter{section}{44}\input{Data/vatli10/kiemtra/KTDV-10-01-2526}
+
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.1.Dao-dong-dieu-hoa}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.1.Dao-dong-dieu-hoa-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.1.Dao-dong-dieu-hoa-TN}
+
+
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.2.Van-toc-va-gia-toc-trong-dao-dong-dieu-hoa}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.2.Van-toc-va-gia-toc-trong-dao-dong-dieu-hoa-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.2.Van-toc-va-gia-toc-trong-dao-dong-dieu-hoa-TN}
+
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.3.Dong-nang-the-nang-su-chuyen-hoa-giua-dong-nang-va-the-nang-trong-dao-dong-dieu-hoa}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.3.Dong-nang-the-nang-su-chuyen-hoa-giua-dong-nang-va-the-nang-trong-dao-dong-dieu-hoa-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.4.1.3.Dong-nang-the-nang-su-chuyen-hoa-giua-dong-nang-va-the-nang-trong-dao-dong-dieu-hoa-TN}
+
+
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.1.1.1.Lam-quen-voi-vat-li}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.1.1.1.Lam-quen-voi-vat-li-VD}
+%\newpage\input{Data/tsa/chuyende/vatly/2.1.1.1.Lam-quen-voi-vat-li-TN}
+
+
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.1.1.2.An-toan-trong-vat-li}
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.1.1.2.An-toan-trong-vat-li-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.1.1.2.An-toan-trong-vat-li-TN}
+
+%\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.1.2.2.Do-luong-va-sai-so}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.1.2.2.Do-luong-va-sai-so-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.1.2.2.Do-luong-va-sai-so-TN}
+
+
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.1.Do-dich-chuyen-va-quang-duong}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.1.Do-dich-chuyen-va-quang-duong-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.1.Do-dich-chuyen-va-quang-duong-TN}
+
+
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.2.Toc-do-va-van-toc}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.2.Toc-do-va-van-toc-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.2.Toc-do-va-van-toc-TN}
+
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.3.Do-thi-do-dich-chuyen-thoi-gian}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.3.Do-thi-do-dich-chuyen-thoi-gian-VD}
+%\newpage\setcounter{section}{20}\input{Data/tsa/chuyende/vatly/2.2.1.3.Do-thi-do-dich-chuyen-thoi-gian-TN}
+
+
+
+%\input{Data/toan12/dethi/KTDV-01}
+%\input{Data/toan10/dethi/KTDV-01}
+
+
+%\input{Data/toan8/dethi/KT08-T08}
+%\input{Data/toan7/chuyende/OTC-1}
+%\input{Data/toan7/chuyende/Lam-quen-voi-so-thap-phan-vo-han-tuan-hoan}
+%\input{Data/toan7/chuyende/Lam-quen-voi-so-thap-phan-vo-han-tuan-hoan}
+
+%\input{Data/toan7/chuyende/So-vo-ti-can-bac-hai-so-hoc}
+
+
+%\input{Data/toan6/phieubai/NC-1}
+%\input{Data/khtn4/chuyende/Tinh-chat-cua-nuoc-va-nuoc-voi-cuoc-song}
+\end{document}

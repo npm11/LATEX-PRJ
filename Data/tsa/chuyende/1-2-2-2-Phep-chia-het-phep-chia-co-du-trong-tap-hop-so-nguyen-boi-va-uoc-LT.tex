@@ -1,0 +1,250 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP CHIA HẾT, PHÉP CHIA CÓ DƯ TRONG TẬP HỢP SỐ NGUYÊN. BỘI VÀ ƯỚC}
+	{SỐ HỌC}
+	{1.2.2.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+
+\begin{tomtat}
+\subsubsection{Phép chia hết}
+\begin{itemize}
+	\item Cho hai số nguyên $a$, $b$, trong đó $b \ne 0$. Ta nói $a$ chia hết cho $b$ nếu tồn tại số nguyên $q$ sao cho $a = bq$. 
+	\item Ký hiệu $a \vdots b$.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Khi đó $b$ được gọi là ước của $a$ và $a$ được gọi là bội của $b$.
+		\item Ta cũng có thể nói $b$ chia hết $a$. Ký hiệu $b \mid a$.
+	\end{itemize}
+\end{luuy}
+
+\subsubsection{Tính chất chia hết trong số nguyên}
+\begin{listEX}[1]
+	\item Tính chất cơ bản
+	\begin{center}
+		{\everymath{}\color{black}
+			\begin{tabular}{|p{6.5cm}|p{6.5cm}|}
+				\hline
+				Nếu \textcolor{magenta}{$a\ \vdots\ b$} và \textcolor{magenta}{$b\ \vdots\ c$} thì \textcolor{magenta}{$a\ \vdots\ c$} & Nếu \textcolor{magenta}{$b \mid a$} và \textcolor{magenta}{$c \mid b$} thì \textcolor{magenta}{$c \mid a$} \\
+				\hline
+				\textcolor{magenta}{$\forall a$}, \textcolor{magenta}{$a\ \vdots\ 1$} & \textcolor{magenta}{$\forall a$}, \textcolor{magenta}{$1 \mid a$} \\
+				\hline
+				\textcolor{magenta}{$\forall a \ne 0$}, \textcolor{magenta}{$a\ \vdots\ a$} & \textcolor{magenta}{$\forall a \ne 0$}, \textcolor{magenta}{$a \mid a$} \\
+				\hline
+				\textcolor{magenta}{$\forall a \ne 0$}, \textcolor{magenta}{$0\ \vdots\ a$} & \textcolor{magenta}{$\forall a \ne 0$}, \textcolor{magenta}{$a \mid 0$} \\
+				\hline
+			\end{tabular}
+		}
+	\end{center}
+	\item Tính chất chia hết của tổng và hiệu
+	\begin{itemize}
+		\item Nếu $a$, $b$ cùng chia hết cho $m$ thì $a + b$ chia hết cho $m$ và $a - b$ chia hết cho $m$.
+		\item Tổng của hai số chia hết cho $m$ và một trong hai số đó chia hết cho $m$ thì số còn lại cũng chia hết cho $m$.
+		\item Nếu $1$ trong $2$ số $a$, $b$ chia hết cho $m$, số kia không chia hết cho $m$ thì tổng, hiệu của chúng không chia hết cho $m$.
+		\item Nếu $r$ là số dư trong phép chia $a$, $b$ cho $m$ thì $a - b$ chia hết cho $m$.
+		\item Nếu $r$, $s$ là số dư trong phép chia $a$, $b$ cho $m$ và $r + s = m$ thì $a + b$ chia hết cho $m$.
+	\end{itemize}
+	\item Tính chất của một tích
+	\begin{itemize}
+		\item Nếu một thừa số của tích chia hết cho $m$ thì tích chia hết cho $m$.
+		\item Nếu $a$ chia hết cho $m$, $b$ chia hết cho $n$ thì $a\cdot b$ chia hết cho $m\cdot n$.
+		\item Nếu $a$ chia hết cho $b$ thì $a^n$ chia hết cho $b^n$.
+	\end{itemize}
+\end{listEX}
+\subsubsection{Dấu hiệu chia hết}
+\begin{itemize}
+	\item Dấu hiệu chia hết cho $2$: Chữ số tận cùng là số chẵn.
+	\item Dấu hiệu chia hết cho $3$ (hoặc cho $9$): Tổng các chữ số của số đó chia hết cho $3$ (hoặc cho $9$).
+	\item Dấu hiệu chia hết cho $5$: Chữ số tận cùng là $0$ hoặc $5$.
+	\item Dấu hiệu chia hết cho $4$ (hoặc $25$): Hai chữ số tận cùng của số đó chia hết cho $4$ (hoặc cho $25$).
+	\item Dấu hiệu chia hết cho $7$: Lấy $5$ nhân với chữ số tận cùng rồi cộng vào phần còn lại của số thu được, một số chia hết cho $7$.
+	\item Dấu hiệu chia hết cho $8$ (hoặc cho $125$): Ba chữ số tận cùng của nó chia hết cho $8$ (hoặc cho $125$).
+	\item Dấu hiệu chia hết cho $11$: Hiệu của tổng các chữ số hàng lẻ và tổng các chữ số hàng chẵn chia hết cho $11$.
+\end{itemize}
+\subsubsection{Ước chung - Ước chung lớn nhất}
+\begin{itemize}
+	\item Cho các số nguyên $a_1, a_2, \ldots, a_n$. Số nguyên $d$ được gọi là ước chung của các $a_i$ nếu $d\,|\,a_i$.\\
+	\item Tập hợp các số $d$ như thế gọi là tập các ước chung ƯC$(a_1, \ldots, a_n)$.
+	\item Số $d$ được gọi là ƯCLN của $a_1, \ldots, a_n$ (kí hiệu là $(a_1, \ldots, a_n)$) nếu $d$ là ước chung của $a_1, \ldots, a_n$ và $d$ chia hết cho mọi ước chung của $a_1, \ldots, a_n$.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Ước của $0$ là mọi số nguyên.
+		\item Nếu $(a_1, \ldots, a_n) = 1$ thì ta nói $a_1, \ldots, a_n$ nguyên tố cùng nhau.
+		\item Nếu $a$, $b$ nguyên tố cùng nhau thì cũng có thể nói $a$ nguyên tố với $b$.
+		\item \emph{Định lý Bezout:} Các số nguyên $a_1, \ldots, a_n$ nguyên tố cùng nhau nếu và chỉ nếu tồn tại các số nguyên $x_1, \ldots, x_n$ sao cho $\displaystyle\sum_{i=1}^n a_i x_i = 1$.
+		\item \emph{Hệ quả:}
+		\begin{itemize}
+			\item Tồn tại các số nguyên $x_1, \ldots, x_n$ sao cho: $c = \displaystyle\sum_{i=1}^n a_i x_i$ nguyên khi và chỉ khi $(a_1, \ldots, a_n)\,|\,c$.
+			\item Nếu các số nguyên $a_1, \ldots, a_n$ cùng nguyên tố với $a$ thì $a_1 \cdots a_n$ cũng nguyên tố với $a$.
+		\end{itemize}
+		\item \emph{Định lý chia hết khi hai số nguyên tố cùng nhau:} Cho các số nguyên $a$, $b$, $c \in \mathbb{Z}$. Nếu:
+		\begin{itemize}
+			\item $(a,b) = 1$ \quad ($a$ và $b$ nguyên tố cùng nhau).
+			\item $b\,|\,ac$ \quad ($b$ chia hết tích $ac$).
+		\end{itemize}
+	\end{itemize}
+\end{luuy}
+\subsubsection{Bội chung – Bội chung nhỏ nhất}
+\begin{itemize}
+	\item Cho các số nguyên $a_1, \ldots, a_n$ khác $0$. Số nguyên $m$ được gọi là bội chung của các $a_i$ nếu $a_i\,|\,m$.
+	\item Tập hợp các số $m$ như thế gọi là tập các bội chung BC$(a_1, \ldots, a_n)$.
+	\item Số $m$ được gọi là BCNN của $a_1, \ldots, a_n$ (kí hiệu là $[a_1, \ldots, a_n]$) nếu:
+	\begin{itemize}
+		\item $m$ là bội chung của $a_1, \ldots, a_n$;
+		\item $m$ là ước của mọi bội chung của $a_1, \ldots, a_n$.
+	\end{itemize}
+\end{itemize}
+\subsubsection{Tính chất của ƯCLN, BCNN}
+\begin{listEX}[1]
+	\item[(i)] Cho $a$ và $b$ là hai số nguyên khác $0$. Khi đó ta có: $[a,b](a,b) = |a\cdot b|=|a|\cdot |b|$.
+	\item[(ii)] Cho các số nguyên $a_1, \ldots, a_n$ khác $0$. Khi đó:
+	\begin{itemize}
+		\item $[a_1, \ldots, a_n]$ luôn tồn tại và $[a_1, \ldots, a_n] = [[a_1, \ldots, a_{n-1}], a_n]$;
+		\item Nếu $a_1, \ldots, a_n$ đôi một nguyên tố cùng nhau thì $[a_1, \ldots, a_n] = a_1 \cdots a_n$.
+	\end{itemize}
+\end{listEX}
+
+\subsubsection{Phương trình Diophante}
+\begin{itemize}
+	\item Cho các số nguyên $a$, $b$, $c$. Khi đó phương trình $ax + by = c$ với các ẩn số $x$, $y$ nguyên được gọi là phương trình Diophante.
+	\item Phương trình Diophante $ax + by = c$ có nghiệm nguyên khi và chỉ khi $(a,b)\,|\,c$.
+	\item Nếu $ax + by = c$ có một nghiệm riêng $(x_0, y_0)$ thì nó có nghiệm tổng quát là:
+	\[
+	\heva{
+		&x = x_0 + \dfrac{b}{d}t\\
+		&y = y_0 - \dfrac{a}{d}t
+	} \quad (t \in \mathbb{Z})
+	\]
+	trong đó $d=(a,b)$.
+\end{itemize}
+
+\subsubsection{Thuật toán Euclid tìm ƯCLN}
+\begin{itemize}
+	\item Cho $a$ và $b$ là hai số nguyên khác $0$. Thực hiện phép chia $a$ cho $b$, ta được:
+	\[
+	a = bq_0 + r_0 \quad \text{với } q_0 \in \mathbb{Z},\ 0 \leq r_0 < |b|
+	\]
+	\begin{itemize}
+		\item Tiếp tục thực hiện phép chia $b$ cho $r_0$, ta được: $b = r_0q_1 + r_1$ với $q_1 \in \mathbb{Z}$, $0 \leq r_1 < r_0$.
+		\item Tiếp tục thực hiện phép chia $r_0$ cho $r_1$, ta được: $r_0 = r_1q_2 + r_2$ với $q_2 \in \mathbb{Z}$, $0 \leq r_2 < r_1$.
+		\item Tương tự cho tới phép chia $r_k$ cho $r_{k+1}$ mà: $r_k = r_{k+1}q_{k+2}$ với $q_{k+2} \in \mathbb{Z}$.
+	\end{itemize}
+	\item Lúc này, $(a,b) = r_{k+1}$.
+\end{itemize}
+\subsubsection{Giải phương trình Diophante bằng thuật toán Euclid}
+\begin{listEX}[1]
+	\item Kiểm tra điều kiện có nghiệm nguyên $(a,b)\ \mid \ c$.
+	\item Tìm $d=(a,b)$ bằng thuật toán Euclid.
+	\item Tính ngược từ dưới lên để thu được phương trình $a\times m+b\times n=d$.
+	\item Nhân hai vế với số thích hợp để được phương trình $a\times m\times p+b\times n\times p=c$.
+	\item Một nghiệm của phương trình sẽ là $x_0=m\times p$ và $y_0=n\times p$.
+	\item Nghiệm tổng quát của phương trình là
+	\[
+	\heva{
+		&x = x_0 + \dfrac{b}{d}t\\
+		&y = y_0 - \dfrac{a}{d}t
+	} \quad (t \in \mathbb{Z})
+	\]
+\end{listEX}
+\begin{vd*}
+	Tìm tất cả các nghiệm của phương trình $258x + 147y = 369$.
+	\loigiai{
+	\begin{itemize}
+		\item Đầu tiên, ta xét $(258, 147) = 3$, vì $369\ \vdots\ 3$ nên phương trình chắc chắn có nghiệm.
+		\item Áp dụng thuật toán Euclid, ta có:
+		\[
+		\begin{aligned}
+			258 &= 147 \times 1 + 111 \\
+			147 &= 111 \times 1 + 36 \\
+			111 &= 36 \times 3 + 3 \\
+			36 &= 3 \times 12.
+		\end{aligned}
+		\]
+		\item Bây giờ, ta tìm cách biểu diễn $3$ bằng một mối quan hệ tuyến tính giữa $258$ và $147$. Dựa vào trên, ta có:
+		\[
+		\begin{aligned}
+			3 &= 111 - 36 \times 3 \\
+			&= 111 - 3\times (147 - 111\times 1) \\
+			&= 4\times 111 - 3\times 147 \\
+			&= 4\times (258 - 147\times 1) - 3\times147 \\
+			&= 4 \times 258 - 7 \times 147.
+		\end{aligned}
+		\]
+		\item Tiếp theo, ta viết $258 \times 4 + 147 \times (-7) = 3$, và nhân phương trình cho $123$ vì $3 \times 123 = 369$. Ta được:
+		\[
+		258 \times (492) + 147 \times (-861) = 369
+		\]
+		\item Vậy một nghiệm của phương trình là: $x = 492$, $y = -861$, và các nghiệm khác có dạng:
+		\[
+		\begin{aligned}
+			x &= 492 - \dfrac{147}{3}r = 492 - 49t,\\
+			y &= -861 + \dfrac{258}{3}r = -861 + 86t. \quad (t \in \mathbb{Z})
+		\end{aligned}
+		\]
+	\end{itemize}
+	
+	
+	}
+\end{vd*}
+
+	\subsubsection{Đồng dư thức}
+\begin{listEX}[1]
+	\item Định nghĩa
+	\begin{itemize}
+		\item Cho $a, b$ là các số nguyên và $n$ là số nguyên dương. Ta định nghĩa $a$ đồng dư với $b$ theo môđun $n$ và ký hiệu là: 
+		\[
+		a \equiv b \pmod{n}
+		\]
+		nếu $a$ và $b$ có cùng số dư khi chia cho $n$.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item $a \equiv b \pmod{m}$ là một đồng dư thức với $a$ là vế trái, $b$ là vế phải.
+			\item $a \equiv b \pmod{m} \Leftrightarrow a - b$ chia hết cho $m \Leftrightarrow \exists\, t \in \mathbb{Z}$ sao cho $a = b + mt$.
+			\item Nếu $a$ và $b$ không đồng dư với nhau theo môđun $m$ thì ký hiệu:
+			\[
+			a \not\equiv b \pmod{m}.
+			\]\vspace*{-12pt}
+			\item Nếu $a$ chia cho $b$ dư $r$ thì $a \equiv r \pmod{b}$. 
+		\end{itemize}
+	\end{luuy}
+	\item Tính chất
+	\begin{listEX}[1]
+		\item \emph{Tính chất phản xạ:} $a \equiv a \pmod{m}$.
+		\item \emph{Tính chất đối xứng:} $a \equiv b \pmod{m} \Rightarrow b \equiv a \pmod{m}$.
+		\item \emph{Tính chất bắc cầu:} $a \equiv b \pmod{m},\ b \equiv c \pmod{m} \Rightarrow a \equiv c \pmod{m}$.
+		\item \emph{Cộng hoặc trừ từng vế:} $a \equiv b \pmod{m},\ c \equiv d \pmod{m} \Rightarrow a \pm c \equiv b \pm d \pmod{m}$.\\
+		\emph{Tổng quát:} Nếu $a_i \equiv b_i \pmod{m}$ với $i = 1, 2, \dots, k$ thì:
+		\[
+		a_1 \pm a_2 \pm \dots \pm a_k \equiv b_1 \pm b_2 \pm \dots \pm b_k \pmod{m}.
+		\]\vspace*{-12pt}
+		\item \emph{Nhân hai vế:}
+		\begin{itemize}
+			\item Với một số nguyên $k \in \mathbb{Z}$: $a \equiv b \pmod{m} \Rightarrow ka \equiv kb \pmod{m}$.
+			\item Với một số nguyên dương $k \in \mathbb{N}^*$: $a \equiv b \pmod{m} \Rightarrow ka \equiv kb \pmod{km}$.
+		\end{itemize}
+		\item \emph{Nhân từng vế của nhiều đồng dư thức:} $a \equiv b \pmod{m},\ c \equiv d \pmod{m} \Rightarrow ac \equiv bd \pmod{m}$.\\
+		\emph{Tổng quát:} Nếu $a_i \equiv b_i \pmod{m}$ với $i = 1, 2, \dots, k$, thì:
+		\[
+		a_1 a_2 \dots a_k \equiv b_1 b_2 \dots b_k \pmod{m}.
+		\]\vspace*{-12pt}
+		\item \emph{Lũy thừa đồng dư:} $a \equiv b \pmod{m} \Rightarrow a^k \equiv b^k \pmod{m},\ k \in \mathbb{N}^*$.
+		\item Nếu hai số đồng dư với nhau theo nhiều môđun thì chúng đồng dư với nhau theo môđun là BCNN của các môđun ấy.
+		\[a \equiv b \pmod{m_i},\ i = 1, 2, \dots, k \Rightarrow a \equiv b \pmod{\left[m_1, m_2, \ldots, m_k\right]}\]
+		\emph{Đặc biệt nếu} $(m_i, m_j) = 1$ với $i \ne j$ thì
+		\[a \equiv b \pmod{m_i} \Rightarrow a \equiv b \pmod{m_1 m_2 \dots m_k}.\]\vspace*{-12pt}
+		\item Nếu $a \equiv b \pmod{m}$ thì tập hợp các ước chung của $a$ và $m$ bằng tập hợp các ước chung của $b$ và $m$.\\
+		\emph{Đặc biệt:} $a \equiv b \pmod{m} \Rightarrow (a, m) = (b, m)$.
+		\item Chia hai vế và môđun của một đồng dư cho một ước dương chung của chúng:\\
+		$a \equiv b \pmod{m},\ k \in \mathrm{UC}(a,b,m),\ k > 0 \Rightarrow \dfrac{a}{k} \equiv \dfrac{b}{k} \pmod{\dfrac{m}{k}}$.\\[6pt]
+		\emph{Đặc biệt:} $ac \equiv bc \pmod{m} \Rightarrow a \equiv b \pmod{\dfrac{m}{(c, m)}}$.
+	\end{listEX}
+\end{listEX}
+
+\end{tomtat}

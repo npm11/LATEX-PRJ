@@ -1,0 +1,97 @@
+
+\begin{dang}{Định luật phóng xạ}
+	\begin{pp}
+		\begin{itemize}
+			\item Tóm tắt bài toán
+			\item Đổi đơn vị của $t$ và chu kì bán rã $T$ về cùng đơn vị (nếu cần)
+			\item Áp dụng các công thức liên quan đến định luật phóng xạ để tính toán giải bài toán.
+		\end{itemize}
+	\end{pp}
+\end{dang}
+\begin{vd}
+	Ban đầu có $1$ kg chất phóng xạ Coban $^{60}\text{Co}$, chu kì bán rã $T = 5{,}33$ năm
+	\begin{enumerate}
+		\item Sau $15$ năm, lượng chất Coban còn lại bao nhiêu?
+		\item Sau bao lâu khối lượng Coban chỉ còn bằng $10$\,g.
+		\item Sau bao lâu khối lượng Coban chỉ còn bằng $62{,}5$\,g.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Tính lượng Coban còn lại sau $t = 15$ năm
+			\[
+			m(t) = m_0 \mathrm{e}^{-\lambda t} = 1000\,\text{g} \cdot \mathrm{e}^{-\lambda 15} = 1000\,\text{g} \cdot \mathrm{e}^{\frac{\ln 2}{5{,}33} \cdot 15} = 142{,}175\,\text{g}
+			\]
+			\item Tìm thời gian $t$ khi $m = 10$\,g
+			\[
+			m(t) = m_0 \mathrm{e}^{-\lambda t} \Rightarrow 10 = 1000\,\text{g} \cdot \mathrm{e}^{-\lambda t} \Rightarrow \mathrm{e}^{-\lambda t} = \dfrac{1}{100}
+			\]
+			\[
+			\Rightarrow \lambda t = -\ln \left(\dfrac{1}{100}\right) = 4{,}6
+			\]
+			Từ đó ta có
+			\[
+			t = \dfrac{4{,}6}{\lambda} = \dfrac{4{,}6T}{\ln 2} = \dfrac{4{,}6 \cdot 5{,}33}{0{,}693} = 35{,}38\,\text{năm}
+			\]
+			Vậy sau $35{,}38$\,năm thì lượng Coban chỉ còn lại $10$\,g
+			\item Tìm thời gian $t$ khi $m = 62{,}5$\,g
+			\[
+			m(t) = 62{,}5 = 1000\,\text{g} \cdot 2^{-\dfrac{t}{T}} \Rightarrow 2^{\dfrac{t}{T}} = \dfrac{1}{16}
+			\]
+			\[
+			\Rightarrow t = 4T = 4 \cdot 5{,}33 = 21{,}32\,\text{năm}
+			\]
+			Vậy sau $21{,}32$\,năm thì lượng Coban chỉ còn lại $62{,}5$\,g.
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{vd}
+	Một chất phóng xạ có hằng số phóng xạ $\lambda$. Sau một khoảng thời gian bằng $1/\lambda$ thì tỉ lệ số hạt nhân của chất phóng xạ bị phân rã so với số hạt nhân ban đầu xấp xỉ bằng bao nhiêu phần trăm
+	\loigiai{
+		Theo công thức phân rã phóng xạ, ta có tỉ lệ
+		\[
+		\dfrac{\Delta N}{N_0} = \dfrac{N_0 - N}{N_0} = \dfrac{N_0 (1 - \mathrm{e}^{-\lambda t})}{N_0} = 1 - \mathrm{e}^{-\lambda t}
+		\]
+		Với $t = \dfrac{1}{\lambda}$, ta có
+		\[
+		1 - \mathrm{e}^{-1} = 1 - \dfrac{1}{\mathrm{e}} \approx 0{,}632 = 63{,}2\%
+		\]
+		Vậy sau một khoảng thời gian $1/\lambda$, số hạt nhân bị phân rã chiếm khoảng $63{,}2\%$ tổng số hạt nhân ban đầu
+	}
+\end{vd}
+
+\begin{vd}
+	Pôlôni $^{210}_{84}\text{Po}$ là chất phóng xạ $\alpha$. Ban đầu có một mẫu $^{210}_{84}\text{Po}$ nguyên chất. Khối lượng $^{210}_{84}\text{Po}$ trong mẫu ở các thời điểm $t = t_0$, $t = t_0 + 2\Delta t$ và $t = t_0 + 3\Delta t$ $(\Delta t > 0)$ có giá trị lần lượt là $m_0$, $8$ g và $1$ g. Tính $m_0$
+	\loigiai{
+		Gọi $M$ là khối lượng ban đầu của pôlôni $^{210}_{84}\text{Po}$, ta có
+		\[
+		m_0 = M \cdot 2^{-\dfrac{t_0}{T}}
+		\]
+		\[
+		m_1 = M \cdot 2^{-\dfrac{t_0 + 2\Delta t}{T}} = 8\,\text{g}
+		\]
+		\[
+		\Rightarrow \dfrac{m_1}{m_2} = 2^{\dfrac{\Delta t}{T}} = 8 \Rightarrow \Delta t = 3T
+		\]
+		\[
+		m_2 = M \cdot 2^{-\dfrac{t_0 + 3\Delta t}{T}} = 1\,\text{g}
+		\]
+		Nên ta có
+		\[
+		\dfrac{m_0}{m_2} = 2^{\frac{3\Delta t}{T}} = 2^9 = 512
+		\]
+		Vậy $m_0 = 512$ g
+	}
+\end{vd}
+
+
+
+\begin{dang}{Độ phóng xạ}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Tóm tắt bài toán.
+			\item Xác định hằng số phóng xạ
+			\item Xác định độ phóng xạ
+		\end{listEX}
+	\end{pp}
+\end{dang}

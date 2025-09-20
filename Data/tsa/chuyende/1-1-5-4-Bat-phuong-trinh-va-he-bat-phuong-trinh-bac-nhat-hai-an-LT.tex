@@ -1,0 +1,186 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{BẤT PHƯƠNG TRÌNH VÀ HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẨN}
+	{\chuyende}
+	{1.1.5.4}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Bất phương trình bậc nhất hai ẩn}
+	\begin{kttt}
+		\begin{itemize}
+			\item Bất phương trình bậc nhất hai ẩn $x$, $y$ là bất phương trình có một trong các dạng sau 
+			\[
+			ax+by\le c; ax+by<c ; ax+by\ge c; ax+by>c
+			\]\vspace*{-18pt}
+			\item[] trong đó $a$, $b$, $c$ là những số thực đã cho, $a$ và $b$ không đồng thời bằng $0$, $x$ và $y$ là các ẩn số.
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item Cho bất phương trình bậc nhất hai ẩn $ax+b y<c~(*)$.
+			\item Mỗi cặp số $(x_0;y_0)$ sao cho $a x_0+b y_0<c$ được gọi là một nghiệm của bất phương trình $(*)$.
+			\item Trong mặt phẳng tọa độ $O x y$, tập hợp các điểm có tọa độ là nghiệm của bất phương trình $(*)$ được gọi là miền nghiệm của bất phương trình đó.
+		\end{itemize}
+	\end{kttt}
+	
+	
+	\begin{note}
+		\begin{itemize}
+			\item Nghiệm và miền nghiệm của các bất phương trình dạng $a x+b y>c;a x+b y\le c$ và $a x+b y\ge c$ được định nghĩa tương tự.
+		\end{itemize}
+	\end{note}
+	
+	\subsubsection{Biểu diễn tập nghiệm của bất phương trình bậc nhất hai ẩn}
+	\begin{kttt}
+		\begin{itemize}
+			\item Trong mặt phẳng tọa độ $Oxy$, phương trình $a x+b y=c$ (với $a$ và $b$ không đồng thời bằng $0$) xác định một đường thẳng $d$ như sau
+			\begin{itemize}
+				\item $d$ có phương trình là $x=\dfrac{c}{a}$ nếu $b=0$;
+				\item $d$ có phương trình là $y=-\dfrac{a}{b} x+\dfrac{c}{b}$ nếu $b\ne 0$.
+			\end{itemize}
+		\end{itemize}
+	\end{kttt}
+	\begin{kttt}
+		\begin{itemize}
+			\item Trong mặt phẳng tọa độ $Oxy$, đường thẳng $d\colon ax+by=c$ chia mặt phẳng thành hai nửa mặt phẳng. Một trong hai nửa mặt phẳng (không kể $d$) là miền nghiệm của bất phương trình $ax+by<c$, nửa mặt phẳng còn lại (không kể $d$) là miền nghiệm của bất phương trình $ax+by>c$.
+		\end{itemize}
+	\end{kttt}
+	
+	\begin{note}
+		\begin{itemize}
+			\item Đối với bất phương trình dạng $a x+b y\le c$ hoặc $a x+b y\ge c$ thì miền nghiệm là nửa mặt phẳng kể cả đường thẳng $d$.
+			\item Miền nghiệm của bất phương trình được quy ước là miền không bị gạch.
+			\item Điểm nào nằm trong miền không bị gạch thì điểm đó là nghiệm của bất phương trình.
+			\item Điểm nào trong miền bị gạch thì điểm đó không phải là nghiệm của bất phương trình
+			\item Điểm nằm trên đường thẳng $d$ cũng là nghiệm của bất phương trình dạng
+			$a x+b y\le c$ hoặc $a x+b y\ge c$.		
+		\end{itemize}
+		
+	\end{note}
+	\begin{kttt}
+		\begin{itemize}
+			\item Các bước biểu diễn miền nghiệm của bất phương trình $a x+b y<c$ trong mặt phẳng tọa độ $Oxy$:
+			\begin{listEX}[1]
+				\item Vẽ đường thẳng $d: a x+b y=c$. Đường thẳng $d$ chia mặt phẳng tọa độ thành hai nửa mặt phẳng .
+				\item Lấy một điểm $M(x_0;y_0)$ không nằm trên $d$ (ta thường lấy gốc tọa độ $O$ nếu $c\ne 0$). Tính $a x_0+b y_0$ và so sánh với $c$.
+				\item Kết luận 
+				\begin{itemize}
+					\item Nếu $a x_0+b y_0<c$ thì nửa mặt phẳng (không kể $d$) chứa điểm $M$ là miền nghiệm của bất phương trình $a x+b y<c$
+					\item Nếu $a x_0+b y_0>c$ thì nửa mặt phẳng (không kể $d$) không chứa điểm $M$ là miền nghiệm của bất phương trình $a x+b y<c$
+				\end{itemize}
+			\end{listEX}
+		\end{itemize}
+	\end{kttt}
+	
+	
+	\subsubsection{Hệ bất phương trình bậc nhất hai ẩn}
+	\begin{kttt}
+		\begin{itemize}
+			\item Hệ bất phương trình bậc nhất hai ẩn là một hệ gồm hai hay nhiều bất phương trình bậc nhất hai ẩn.
+			\item Mỗi nghiệm chung của các bất phương trình trong hệ được gọi là một nghiệm của hệ bất phương trình đó.
+		\end{itemize}
+	\end{kttt}
+	
+	\subsubsection{Biểu diễn miền nghiệm của hệ bất phương trình bậc nhất hai ẩn trên mặt phẳng toạ độ}
+	\begin{kttt}
+		\begin{itemize}
+			\item Trong mặt phẳng toạ độ, tập hợp các điểm có toạ độ là nghiệm của hệ bất phương trình bậc nhất hai ẩn là miền nghiệm của hệ bất phương trình đó.
+			\item Miền nghiệm của hệ là giao các miền nghiệm của các bất phương trình trong hệ.  
+		\end{itemize}
+	\end{kttt}
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Phương trình của trục $Ox$ là $y=0$ và phương trình của trục $Oy$ là $x=0$.
+		\end{itemize}
+	\end{luuy}
+	
+	\begin{kttt}
+		\begin{itemize}
+			\item  Cách xác định miền nghiệm của một hệ bất phương trình bậc nhất hai ẩn
+			\begin{listEX}[1]
+				\item Trên cùng một mặt phẳng toạ độ, xác định miền nghiệm của mỗi bất phương trình bậc nhất hai ẩn trong hệ và gạch bỏ miền còn lại.
+				\item Miền không bị gạch là miền nghiệm của hệ bất phương trình đã cho. 
+			\end{listEX}
+		\end{itemize}
+	\end{kttt}
+	\begin{itemize}
+		
+		\begin{vd}
+			\immini{
+				Biểu diễn miền nghiệm của hệ bất phương trình:
+				$\heva{&2 x+y \le 4
+					\\&x+y \le 3
+					\\&x \ge 0
+					\\&y \ge 0.
+				}$
+				\loigiai{
+					\begin{enumerate}[\color{mauchuong}$-$]
+						\item Vẽ các đường thẳng:
+						$d_1:2x+y=4;d_2: x+y=3;d_3: x=0$ là trục tung; $d_4: y=0$ là trục hoành.
+						\item Gạch đi các phần không thuộc miền nghiệm của mỗi bất phương trình.
+						\item Miền nghiệm của hệ bất phương trình là tứ giác $OABC$ kể cả miền trong (còn gọi là miền tứ giác $OABC$) với $O(0;0),A(0;3),B(1;2),C(2;0)$
+					\end{enumerate}
+			}}
+			{
+				\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round,>=stealth]%<DTools>
+					%Gán số liệu.
+					\def\xmin{-1};\def\ymin{-2};\def\xmax{4};\def\ymax{4};
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					\path 
+					(0,3) coordinate (A)
+					(1,2) coordinate (B)
+					(2,0) coordinate (C)
+					;
+					%Trục Oxy.
+					\draw[->] (\xmin,0)--(\xmax,0) node[below]{$x$};
+					\draw[->] (0,\ymin)--(0,\ymax) node[left]{$y$};
+					\fill (O) node[below left]{$O$} circle(1pt);
+					%Giới hạn đồ thị.
+					\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+					\foreach \x in {1,2,3}{
+						\fill (\x,0) node[below]{$\x$} circle(1pt);
+					}
+					\foreach \y in {-1,1,2,3}{
+						\fill (0,\y) node[left]{$\y$} circle(1pt);
+					}
+					%Định nghĩa màu.
+					\definecolor{mau1}{HTML}{000000};
+					\definecolor{mau2}{HTML}{000000};
+					\definecolor{mau3}{HTML}{000000};
+					\definecolor{mau4}{HTML}{000000};
+					%Tô miền nghiệm.
+					\fill[draw = none, pattern = north west lines, pattern color = mau1] (\xmin, {-2*(\xmin)+4})--(\xmin,\ymax)--(\xmax,\ymax)--(\xmax,{-2*(\xmax)+4});
+					\fill[draw = none, pattern = north east lines, pattern color = mau2] (\xmin, {-1*(\xmin)+3})--(\xmin,\ymax)--(\xmax,\ymax)--(\xmax,{-1*(\xmax)+3});
+					\fill[draw = none, pattern = horizontal lines, pattern color = mau3] (\xmin,\ymin) rectangle (0,\ymax);
+					\fill[draw = none, pattern = vertical lines, pattern color = mau4] (\xmin,\ymin) rectangle (\xmax,0);
+					\draw[mau1, thick, samples=100] plot[domain=-1:4](\x,{-2*\x+4});
+					\draw[mau2, thick, samples=100] plot[domain=-1:4](\x,{-\x+3});
+					\draw[mau3, thick] (0,\ymin)--(0,\ymax);
+					\draw[mau4, thick] (\xmin,0)--(\xmax,0);
+					\foreach \x/\g in {A/-80,B/200,C/160} 
+					\fill[mauchuong] (\x) circle (1.5pt) ($(\x)+(\g:3mm)$) node{$\x$};
+					\path 
+					(4,-1) node[fill=white,circle,left] {$d_2$}
+					(0,4) node[fill=white,circle,below right] {$d_1$}
+					(-1,0) node[fill=white,circle,right] {$d_4$}
+					(0,-2) node[fill=white,circle,above] {$d_3$}
+					;
+				\end{tikzpicture}
+			}
+		\end{vd}
+	\end{itemize}
+	\subsubsection{Ứng dụng của hệ bất phương trình bậc nhất hai ẩn}
+	\begin{kttt}
+		\begin{itemize}
+			\item Tổng quát, người ta chứng minh được rằng giá trị \emph{lớn nhất} (hay \emph{nhỏ nhất}) của biểu thức $F(x ; y)=a x+b y$, với $(x ; y)$ là toạ độ các điểm thuộc miền đa giác $A_{1} A_{2} \ldots A_{n}$, tức là các điểm nằm bên trong hay nằm trên các cạnh của đa giác, đạt được tại \emph{một trong các đỉnh} của đa giác đó. 
+		\end{itemize}
+	\end{kttt}
+	
+\end{tomtat}

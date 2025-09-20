@@ -1,0 +1,334 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÌNH KHỐI HỘP}
+	{TOÁN 5}
+	{\namhoc}
+\end{name}
+
+\setcounter{subsection}{0}
+
+\subsection{TÓM TẮT KIẾN THỨC}
+\subsubsection{Hình hộp chữ nhật}
+\begin{center}
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+		\def \canh{4}
+		\path 
+		(0:0) coordinate (D')
+		+(90:.7*\canh) coordinate (D)
+		+(0:\canh) coordinate (C')
+		+(40:.6*\canh) coordinate (A')
+		($(C')+(D)-(D')$) coordinate (C)
+		($(D)+(A')-(D')$) coordinate (A)
+		($(C')+(A')-(D')$) coordinate (B')
+		($(C)+(A)-(D)$) coordinate (B)
+		(C')--(D') node[midway,below] {$a$}
+		(C')--(B') node[midway,right=2mm] {$b$}
+		(B')--(B) node[midway,right] {$c$}
+		;
+		\draw[dashed] 
+		(A')--(A) (A')--(B') (A')--(D')
+		;
+		\fill[gray!20,opacity=.5] (B)--(C)--(C')--(B')--cycle; 
+		\draw 
+		(A)--(B)--(B')--(C')--(D')--(D)--cycle
+		(C)--(B) (C)--(D) (C)--(C')
+		;
+		%		\foreach \x/\g in {D'/-90,C'/-90,D/180,A'/135,C/-45,A/90,B'/0,B/90}
+		%		\fill (\x) circle (1.5pt)
+		%		+(\g:3mm) node {$\x$};
+	\end{tikzpicture}
+\end{center}
+Gọi chiều dài, chiều rộng, chiều cao của 
+hình hộp chữ nhật lần lượt là $a,b,c$ $(a,b,c>0)$
+\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+	\item \textit{Diện tích xung quanh:}
+	Diện tích xung quanh của hình hộp chữ nhật $\left(S_{\text{xq}}\right)$ là tổng diện tích bốn mặt bên của hình hộp chữ nhật.
+	$$S_{\text{xq}}=\text{chu vi đáy} \times \text{chiều cao}=(a+b) \times 2 \times c $$
+	\item \textit{Diện tích toàn phần:}
+	Diện tích toàn phần của hình hộp chữ nhật ($S_{t p}$) là tổng của diện tích xung quanh và diện tích hai đáy.
+	$$S_{t p}=S_{x q}+S_{\text{đáy}} \times 2=(a+b) \times 2 \times c+a \times b \times 2$$
+	\item \textit{Thể tích:}
+	Thể tích hình hộp chữ nhật bằng tích của chiều dài, chiều rộng và chiều cao.
+	$$V=a \times b \times c$$
+\end{enumEX}
+\subsubsection{Hình lập phương}
+\begin{center}
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+		\def \canh{4}
+		\path 
+		(0:0) coordinate (D')
+		+(90:1*\canh) coordinate (D)
+		+(0:\canh) coordinate (C')
+		+(40:.6*\canh) coordinate (A')
+		($(C')+(D)-(D')$) coordinate (C)
+		($(D)+(A')-(D')$) coordinate (A)
+		($(C')+(A')-(D')$) coordinate (B')
+		($(C)+(A)-(D)$) coordinate (B)
+		(C')--(D') node[midway,below] {$a$}
+		(C')--(B') node[midway,right=2mm] {$a$}
+		(B')--(B) node[midway,right] {$a$}
+		
+		
+		;
+		\draw[dashed] 
+		(A')--(A) (A')--(B') (A')--(D')
+		;
+		\fill[gray!20,opacity=.5] (B)--(C)--(C')--(B')--cycle; 
+		\draw 
+		(A)--(B)--(B')--(C')--(D')--(D)--cycle
+		(C)--(B) (C)--(D) (C)--(C')
+		;
+		%		\foreach \x/\g in {D'/-90,C'/-90,D/180,A'/135,C/-45,A/90,B'/0,B/90}
+		%		\fill (\x) circle (1.5pt)
+		%		+(\g:3mm) node {$\x$};
+	\end{tikzpicture}
+\end{center}
+\begin{enumEX}[\color{\maubullet}$-$]{1} %Số cột
+	\item Hình lập phương là hình hộp chữ nhật có các cạnh bằng nhau
+	\item Hình lập phương có 6 mặt là các hình vuông bằng nhau
+	\item Gọi cạnh hình lập phương là $a~(a>0)$
+	\begin{enumEX}[\color{\maubullet}$+$]{1} %Số cột
+		\item \textit{Diện tích xung quanh:} bằng 4 lần diện tích một mặt.
+		$$S_{\text{xq}}=a \times a \times 4$$
+		\item \textit{Diện tích toàn phần:} bằng 6 lần diện tích một mặt.
+		$$S_{t p}=a \times a \times 6$$
+		\item \textit{Thể tích:} bằng diện tích đáy nhân chiều cao.
+		$$V=a \times a \times a$$
+	\end{enumEX}
+\end{enumEX}
+
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{vd}
+	Một hình hộp chữ nhật có diện tích đáy là $56\mathrm{~cm^2}$. Chiểu dài hơn chiều cao $4\mathrm{~cm}$, chiều cao bằng $\dfrac{1}{2}$ chiều dài. Tính diện tích xung quanh, diện tích toàn phần và thể tích hình hộp chữ nhật đó
+	\loigiai{
+		\begin{enumEX}[\color{\maubullet}$-$]{1} %Số cột
+			\item Chiều cao hình hộp chữ nhật là: $$4\times 1=4~\mathrm{(cm)}$$
+			\item Chiều dài hình hộp chữ nhật là: $$4\times 2=8~\mathrm{(cm)}$$
+			\item Chiều rộng hình hộp chữ nhật là: $$56:8=7~\mathrm{(cm)}$$
+			\item Diện tích xung quanh hình hộp chữ nhật là: $$(7+8)\times 2\times 4=120~\mathrm{(cm^2)}$$
+			\item Diện tích toàn phần hình hộp chữ nhật là: $$120+56\times 2=232~\mathrm{(cm^2)}$$
+			\item Thể tích hình hộp chữ nhật là: $$8\times 7\times 4=224 ~\mathrm{(cm^3)}$$
+			\item Đáp số:  Diện tích xung quanh: $120\mathrm{~cm^2}$; diện tích toàn phần: $232\mathrm{~cm^2}$; thể tích: $224~\mathrm{~cm^3}$.
+		\end{enumEX}
+		
+	}
+\end{vd}
+
+\begin{vd}
+	Một hình lập phương có diện tích toàn phần là $486\mathrm{~cm^2}$. Tính diện tích xung quanh và thể tích của hình lập phương đó
+	\loigiai{
+		\begin{enumEX}[\color{\maubullet}$-$]{1} %Số cột
+			\item Diện tích một mặt của hình lập phương là: $$486:6=81~\mathrm{(cm^2)}$$
+			\item Vì $81=9\times 9$ nên độ dài một cạnh của hình lập phương là $9\mathrm{~cm}$
+			\item Diện tích xung quanh của hình lập phương là: $$9\times 9\times 4=324~\mathrm{(cm^2)}$$
+			\item Thể tích hình lập phương đó là: $$9\times 9\times 9=729~\mathrm{(cm^2)}$$
+			\item Đáp số:  Diện tích xung quanh: $324\mathrm{~cm^2}$; thể tích: $729\mathrm{~cm^3}$.
+		\end{enumEX}
+		
+	}
+	
+\end{vd}
+
+
+
+\subsection{BÀI TẬP LUYỆN TẬP}
+%[Câu 1]
+\begin{ex}
+	Viết số thích hợp vào chỗ trống:
+	\begin{enumEX}[a)]{2} %Số cột
+		\item $0,00176~\mathrm{m^3}=\ldots\ldots\ldots\mathrm{~dm}^3$;
+		\item $3,284~\mathrm{m^3}=\ldots\ldots\ldots\mathrm{~dm}^3$;
+		\item $423~\mathrm{cm^3}=\ldots\ldots\ldots\mathrm{~dm}^3$;
+		\item $535~\mathrm{dm^3}=\ldots\ldots\ldots\mathrm{m^3}$;
+		\item $13~\mathrm{m^3}~23~\mathrm{dm^3}=\ldots\ldots\mathrm{m^3}$;
+		\item $8~\mathrm{m^3}~7230~\mathrm{cm^3}=\ldots\ldots\mathrm{m^3}$;
+		\item $0,05~\mathrm{m^3}=\ldots\ldots\mathrm{~dm}^3$;
+		\item $63~\mathrm{dm^3}~57~\mathrm{cm^3}=\ldots\ldots\mathrm{dm}^3$.
+	\end{enumEX}
+	
+\end{ex}
+
+%[Câu 2]
+\begin{ex}
+	Viết số thích hợp vào chỗ trống:
+	\begin{enumEX}[a)]{2} %Số cột
+		\item $6~\mathrm{m^3}=
+		\ldots\mathrm{~dm}^3=\ldots
+		\mathrm{cm^3}$;
+		\item $1~\mathrm{dm^3}=\ldots\mathrm{m^3}=\ldots\mathrm{cm^3}$;
+		\item $15,104 ~\mathrm{m^3}=\ldots\ldots\mathrm{dm^3}$;
+		\item $\dfrac{3}{5} ~\mathrm{m^3}=\ldots\ldots\mathrm{dm^3}$;
+		\item $4,342~\mathrm{dm^3}=\ldots\ldots\mathrm{cm^3}$;
+		\item $\dfrac{1}{8} \mathrm{~dm}^3=\ldots\ldots\mathrm{cm^3}$;
+		\item $125000 ~\mathrm{cm^3}=\ldots\ldots\mathrm{m^3}$;
+		\item $9,145~\mathrm{dm^3}=\ldots\ldots\mathrm{m^3}$;
+		\item $8~\mathrm{dm^3}~413 ~\mathrm{cm^3}=\ldots\mathrm{~dm^3}$;
+		\item $2 \dfrac{1}{5} \mathrm{~dm^3}=\ldots\ldots\mathrm{m^3}$;
+		\item $0,00176~\mathrm{m^3}=\ldots\ldots\mathrm{dm^3}$;
+		\item $14 ~\mathrm{m^3}~250 ~\mathrm{cm^3}=\ldots\mathrm{m^3}$;
+		\item $10,419 ~\mathrm{m^3}=\ldots\mathrm{~dm^3}$;
+		\item $28~\mathrm{dm^3}~2~\mathrm{cm^3}=\ldots\mathrm{dm^3}$.
+	\end{enumEX}
+\end{ex}
+
+%[Câu 3]
+\begin{ex}
+	Cho hình hộp chữ nhật như hình vẽ bên. Biết độ dài các cạnh $QD=3\mathrm{~cm}$; $QP=6~\mathrm{cm};QM=4\mathrm{~cm}$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Hãy cho biết độ dài các cạnh $CP,M N,PN$
+		\item Tính diện tích mặt đáy $MNPQ$ và các mặt bên $ABNM$, $ADQM$.
+	\end{enumEX}
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+			\def \canh{4}
+			\path 
+			(0:0) coordinate (Q)
+			+(90:.7*\canh) coordinate (D)
+			+(0:\canh) coordinate (P)
+			+(40:.6*\canh) coordinate (M)
+			($(P)+(D)-(Q)$) coordinate (C)
+			($(D)+(M)-(Q)$) coordinate (A)
+			($(P)+(M)-(Q)$) coordinate (N)
+			($(C)+(A)-(D)$) coordinate (B)
+			(D)--(Q) node[midway,left] {3 cm}
+			(M)--(Q) node[midway,right=2mm] {4 cm}
+			(Q)--(P) node[midway,below] {6 cm}
+			;
+			\draw[dashed] 
+			(M)--(A) (M)--(N) (M)--(Q)
+			;
+			%		\fill[gray!20,opacity=.5] (B)--(C)--(P)--(N)--cycle; 
+			\draw 
+			(A)--(B)--(N)--(P)--(Q)--(D)--cycle
+			(C)--(B) (C)--(D) (C)--(P)
+			;
+			\foreach \x/\g in {Q/-90,P/-90,D/180,M/160,C/-45,A/90,N/0,B/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {$\x$};
+		\end{tikzpicture}
+	\end{center}
+	
+	
+\end{ex}
+%[Câu 4]
+\begin{ex}
+	Một hình hộp chữ nhật có chiều dài $30\mathrm{~cm}$, chiều rộng $20\mathrm{~cm}$ và chiều cao $15\mathrm{~cm}$. Tính:
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Chu vi mặt đáy của hình hộp chữ nhật đó
+		\item Diện tích xung quanh của hình hộp chữ nhật đó
+		\item Diện tích toàn phần của hình hộp chữ nhật đó. 
+	\end{enumEX}
+	
+\end{ex}
+
+%[Câu 5]
+\begin{ex}
+	Một bể nước dạng hình hộp chữ nhật có diện tích xung quanh là $5,1~\mathrm{m^2}$ và chiều cao là $0,85\mathrm{~m}$. Tính chu vi đáy, chiều dài và chiều rộng của bể, biết chiều dài hơn chiều rộng $0,6\mathrm{~m}$.
+\end{ex}
+
+%[Câu 6]
+\begin{ex}
+	Một hình hộp chữ nhật có diện tích đáy là $40\mathrm{~cm^2}$. Chiều dài hơn chiều cao $6\mathrm{~cm}$, chiều cao bằng $\dfrac{1}{4}$ chiều dài. Tính diện tích xung quanh, diện tích toàn phần của hình hộp chữ nhật đó.
+\end{ex}
+
+%[Câu 7]
+\begin{ex}
+	Một cái hộp dạng hình hộp chữ nhật có chiều dài $30\mathrm{~cm}$, chiều rộng $25\mathrm{~cm}$ và chiều cao $15\mathrm{~cm}$. Bạn Thủy dán giấy màu đỏ vào các mặt xung quanh và giấy màu vàng vào hai mặt đáy của cái hộp đó (chỉ dán mặt ngoài). Hỏi diện tích giấy màu nào lớn hơn và lớn hơn bao nhiêu xăng-ti-mét vuông?
+\end{ex}
+
+%[Câu 8]
+\begin{ex}
+	Một hình hộp chữ nhật có chu vi đáy là $27,8\mathrm{~cm}$. Chiều dài hơn chiều rộng $4,1\mathrm{~cm}$; chiều cao bằng $\dfrac{2}{3}$ chiều dài. Tính diện tích xung quanh của hình hộp chữ nhật đó.
+\end{ex}
+
+%[Câu 9]
+\begin{ex}
+	Một bể bơi có chiều dài $12\mathrm{~m}$, chiều rộng $5\mathrm{~m}$ và sâu $2\mathrm{~m}$. Hỏi người thợ phải dùng bao nhiêu viên gạch men để lát kín đáy và xung quanh thành bể? Biết rằng mỗi viên gạch có kích thước $40~\mathrm{cm}\times 50\mathrm{~cm}$ và diện tích mạch vữa là không đáng kể.
+\end{ex}
+
+%[Câu 10]
+\begin{ex}
+	Một hổ bơi dài $15\mathrm{~m}$, rộng $8,5\mathrm{~m}$ và sâu $2\mathrm{~m}$. Người ta lát kín đáy và xung quanh hổ bơi bằng những viên gạch hình vuông cạnh $1\mathrm{~dm}$. Tính diện tích lát gạch và số viên gạch cẩn dùng.
+\end{ex}
+
+%[Câu 11]
+\begin{ex}
+	Một cái hộp làm bằng tôn~(không có nắp) dạng hình hộp chữ nhật có chiều dài $40\mathrm{~cm}$, chiều rộng $30\mathrm{~cm}$ và chiều cao $20\mathrm{~cm}$. Tính diện tích tôn dùng để làm cái hộp đó (không tính mép hàn).
+\end{ex}
+
+%[Câu 12]
+\begin{ex}
+	Người ta quét vôi các bức tường xung quanh của một căn phòng hình hộp chữ nhật có chiều dài $10\mathrm{~m}$, chiều rộng $4,5\mathrm{~m}$ và chiều cao $3,25\mathrm{~m}$. Tính diện tích cần quét vôi, biết tổng diện tích của các cửa là $6~\mathrm{m^2}$.
+\end{ex}
+
+%[Câu 13]
+\begin{ex}
+	Phải dùng tờ giấy màu có diện tích tối thiểu là bao nhiêu xăng-ti-mét vuông để dán kín mặt ngoài một cái hộp có dạng hình hộp chữ nhật có chiều dài $25\mathrm{~cm}$, chiều rộng $1,2\mathrm{~dm}$ và chiều cao $0,75\mathrm{~dm}$?
+\end{ex}
+
+%[Câu 14]
+\begin{ex}
+	Một cái thùng sắt hình hộp chữ nhật có chiều rộng bằng $\dfrac{4}{7}$ chiều dài và kém chiều dài $4,5~\mathrm{m}$; chiều cao bằng $2\mathrm{~m}$
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Tính diện tích toàn phần của cái thùng
+		\item Người ta sơn kín mặt ngoài của cái thùng, cứ $4~\mathrm{m^2}$ tốn $3~\mathrm{kg}$ sơn. Hỏi cần bao nhiêu ki-lô-gam sơn? 
+	\end{enumEX}
+	
+\end{ex}
+
+%[Câu 15]
+\begin{ex}
+	Một hình lập phương có diện tích toàn phần là $294\mathrm{~cm^2}$. Tính diện tích xung quanh của hình lập phương đó.
+\end{ex}
+
+
+%[Câu 16]
+\begin{ex}
+	Một hình hộp chữ nhật có chiều dài $7\mathrm{~cm}$, chiều rộng $5\mathrm{~cm}$ và chiều cao $6\mathrm{~cm}$. Một hình lập phương có độ dài cạnh bằng trung bình cộng ba kích thước của hình hộp chữ nhật trên. Tính:
+	\begin{enumEX}[a)]{1} %Số cột
+		\item Thể tích hình hộp chữ nhật
+		\item Thể tích hình lập phương. 
+	\end{enumEX}
+	
+\end{ex}
+
+%[Câu 17]
+\begin{ex}
+	Hình lập phương $B$ có cạnh gấp hai lần cạnh hình lập phương $A$. Hỏi thể tích hình lập phương $B$ gấp bao nhiêu lần thể tích hình lập phương $A$?
+\end{ex}
+
+%[Câu 18]
+\begin{ex}
+	Tính thể tích của một hình hộp chữ nhật có diện tích xung quanh là $448\mathrm{~cm^2}$, chiều cao là $8\mathrm{~cm}$, chiều dài hơn chiều rộng $4\mathrm{~cm}$.
+\end{ex}
+
+%[Câu 19]
+\begin{ex}
+	Một khối kim loại hình lập phương có cạnh là $\dfrac{1}{5} \mathrm{~m}$, biết mỗi $~\mathrm{cm^3}$ kim loại nặng 6,2g. Hỏi khối kim loại đó cân nặng bao nhiêu ki-lô-gam?
+\end{ex}
+
+%[Câu 20]
+\begin{ex}
+	Một bể nước hình hộp chữ nhật có chiều dài $2,6\mathrm{~m}$; chiều rộng $1,2\mathrm{~m}$ và chiều cao 1,5m. Nước trong bể hiện chiếm $40\%$ thể tích của bể. Hỏi phải đổ thêm bao nhiêu lít nước nữa để thể tích nước trong bể chiếm $85\%$ thể tích của bể?
+\end{ex}
+
+%[Câu 21]
+\begin{ex}
+	Có hai bể cá hình hộp chữ nhật:
+	\begin{enumEX}[\color{\maubullet}$-$]{1} %Số cột
+		\item Bể lớn đang cạn dài $1,4~\mathrm{m}$; rộng $0,9~\mathrm{m}$; cao 1,1 m
+		\item Bể nhỏ chứa đầy nước dài $1,1~\mathrm{m}$; rộng $0,9~\mathrm{m};$ cao 0,7 m
+	\end{enumEX}
+	Người ta đổ hết nước từ bể nhỏ sang bể lớn thì mặt nước cách miệng bể bao nhiêu mét?
+\end{ex}
+
+%[Câu 22]
+\begin{ex}
+	Một bể kính hình lập phương có cạnh $8\mathrm{~dm}$, mực nước trong bể là $6\mathrm{~dm}$. Sau khi thả vào bể một cây san hô ngập hoàn toàn trong nước thì mực nước trong bể là $7\mathrm{~dm}$. Hỏi thể tích của cây san hô đó là bao nhiêu để-xi-mét khối?
+\end{ex}
+
+%[Câu 23]
+\begin{ex}
+	Một bể kính nuôi cá hình hộp chữ nhật có chiều dài $30\mathrm{~cm}$, chiều rộng $20\mathrm{~cm}$, chiều cao 0,5m. Lúc đầu mực nước trong bể bằng $\dfrac{3}{4}$ chiều cao của bể. Lúc sau người ta bỏ vào trong bể một hòn đá ngập hoàn toàn trong nước thì mực nước trong bể dâng lên bằng $\dfrac{4}{5}$ chiều cao của bể. Tính thể tích của hòn đá.
+\end{ex}
+

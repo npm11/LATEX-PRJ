@@ -1,0 +1,430 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{RÚT GỌN BIỂU THỨC}
+	{TOÁN 9}
+	{Năm học: 2022-2023}
+\end{name}
+
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]	
+
+
+
+\begin{dang}
+	{Tìm giá trị nguyên của $x$ để biểu thức nhận giá trị nguyên}
+	\begin{pp}
+		\begin{enumerate}
+			\item Biến đổi về dạng $P=M+\dfrac{a}{N}$, với $a$ là một hằng số, $N$ là biểu thức theo $x$, $M$ có thể là một biểu thức hoặc một số.
+			\item $P$ nguyên khi $M$ nguyên và $N$ là ước của $a$.
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+\begin{vd}
+Cho $P=\dfrac{\sqrt{x}}{2 \sqrt{x}-3}$. Tìm giá trị nguyên của $x$ để $P$ nhận giá trị nguyên.
+\loigiai{
+Cách 1:\\
+Ta có $P = \dfrac{\sqrt{x}}{2\sqrt{x} - 3} = \dfrac{1}{2-\dfrac{3}{\sqrt{x}}} \quad \left( \text{Với } x > 0 \Rightarrow \sqrt{x} > 0 \right)$.\\
+$P$ nhận giá trị nguyên khi và chỉ khi $\dfrac{1}{2-\dfrac{3}{\sqrt{x}}}$ nguyên $\Leftrightarrow 2 - \dfrac{3}{\sqrt{x}} \in \text{Ư}(1) = \{ 1; -1 \}$.\\
+Khi đó, $P = 1$ hoặc $P = -1$.\\
+Với $P = 1 \Leftrightarrow 2 - \dfrac{3}{\sqrt{x}} = 1 \Leftrightarrow \sqrt{x} = 3 \Leftrightarrow x = 9 \quad (\text{thỏa mãn})$.\\
+Với $P = -1 \Leftrightarrow 2 - \dfrac{3}{\sqrt{x}} = -1 \Leftrightarrow \sqrt{x} = 1 \Leftrightarrow x = 1 \quad (\text{thỏa mãn})$.\\
+Vậy $x \in \{1; 9\}$ thì $P$ nhận giá trị nguyên.
+Cách 2:\\
+Để $P$ nguyên thì $\sqrt{x}\,\vdots\,\left( 2\sqrt{x} - 3 \right) \Rightarrow 2\sqrt{x}\,\vdots\,\left( 2\sqrt{x} - 3 \right)$.
+
+Mà $\left( 2\sqrt{x} - 3 \right)\,\vdots\,\left( 2\sqrt{x} - 3 \right) \Rightarrow \left( 2\sqrt{x} - 3 \right) - 2\sqrt{x} \,\vdots\, \left( 2\sqrt{x} - 3 \right) \Leftrightarrow -3 \,\vdots\, \left( 2\sqrt{x} - 3 \right)$.
+
+Suy ra $\left( 2\sqrt{x} - 3 \right) \in \text{Ư}(-3) = \{ \pm 1; \pm 3 \}$. Giải rồi thử lại điều kiện và kết luận.
+
+
+}
+
+
+\end{vd}
+
+
+\begin{vd}
+	Cho $P=\dfrac{x-7}{\sqrt{x}+2}$ với $x>0$ và $x\ne 4$. Tìm giá trị nguyên của $x$ để $P$ nhận giá trị nguyên.
+	\loigiai{
+	 	+ Xét $P = 0 \Leftrightarrow \dfrac{x - 7}{\sqrt{x + 2}} = 0 \Leftrightarrow x - 7 = 0 \Leftrightarrow x = 7$ (thỏa mãn điều kiện).
+	 	
+	 	+ Xét $P \neq 0$.
+	 	
+	 	\textbf{TH1:} $x \in \mathbb{Z}; x \neq 7; \sqrt{x}$ là số vô tỉ $\Rightarrow P \notin \mathbb{Z}$ (loại).
+	 	
+	 	\textbf{TH2:} $x \in \mathbb{Z}; \sqrt{x} \in \mathbb{Z}$.
+	 	
+	 	Ta có: $P = \dfrac{x - 4 - 3}{\sqrt{x + 2}} = \dfrac{x - 4}{\sqrt{x + 2}} - \dfrac{3}{\sqrt{x + 2}} = \dfrac{\sqrt{x - 2} - 3}{\sqrt{x + 2}}$.
+	 	
+	 	Để $P \in \mathbb{Z} \Leftrightarrow \dfrac{\sqrt{x - 2} - 3}{\sqrt{x + 2}} \in \mathbb{Z} \Leftrightarrow \sqrt{x + 2} \in U(3)$.
+	 	
+	 	$\Leftrightarrow \sqrt{x + 2} \in \{1; 3\}$.
+	 	
+	 	Do $\sqrt{x + 2} \geq 2 \Rightarrow \sqrt{x + 2} = 3 \Leftrightarrow \sqrt{x} = 1 \Leftrightarrow x = 1$ (thỏa mãn).
+	 	
+	 	Vậy với $x \in \{1; 7\}$ thì $P$ có giá trị nguyên.
+	 	
+		
+		
+	}
+	
+	
+\end{vd}
+
+\begin{vd}
+	Cho $P=\dfrac{4}{25-x}$ với $x\geq 0$ và $x\ne25$. Tìm tất cả các giá trị nguyên của $x$ để biểu thức $P$ đạt giá trị nguyên lớn nhất.
+	\loigiai{
+		$$
+		x \in \mathbb{Z} \Rightarrow P \in \mathbb{Z} \Leftrightarrow \dfrac{4}{25 - x} \in \mathbb{Z} \Rightarrow 4 : (25 - x) \Rightarrow (25 - x) \in U(4)
+		$$
+		
+		Mà $U(4) = \{ \pm 1 ; \pm 2 ; \pm 4 \} \Rightarrow (25 - x) \in \{ \pm 1 ; \pm 2 ; \pm 4 \}$.
+		
+		Ta có bảng giá trị:
+		
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			$25 - x$ & -4 & -2 & -1 & 1 & 2 & 4 \\
+			\hline
+			$x$ & 29 & 27 & 26 & 24 & 23 & 1 \\
+			\hline
+			$P$ & -1 & -2 & -4 & 4 & 2 & 1 \\
+			\hline
+		\end{tabular}
+		
+		$\Rightarrow x \in \{23 ; 24 ; 26 ; 27 ; 29\}$ thì $P \in \mathbb{Z}$.
+		
+		Qua bảng giá trị ta thấy với $x = 24$ thì $P = 4$ là số nguyên lớn nhất.
+		
+		Vậy $x = 24$ thỏa mãn điều kiện bài toán.
+		
+		
+		
+	}
+\end{vd}
+
+
+
+\begin{dang}
+	{Tìm $x$ thỏa mãn biểu thức}
+	\begin{pp}
+		\begin{enumerate}
+			\item Biến đổi về dạng $P=M+\dfrac{a}{N}$, với $a$ là một hằng số, $N$ là biểu thức theo $x$, $M$ có thể là một biểu thức hoặc một số.
+			\item $P$ nguyên khi $M$ nguyên và $N$ là ước của $a$.
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+
+
+
+
+\begin{vd}
+	Cho $M=\dfrac{1}{\sqrt{x}}$ với $x>0$; $x\ne 1$, tìm $x$ thỏa mãn $(x-\sqrt{x}-3) \cdot M=1$.
+	\loigiai{
+	Với $x > 0$, $x \neq 1$.
+	
+	$\left( x - \sqrt{x - 3} \right) \cdot M = 1 \Leftrightarrow \left( x - \sqrt{x - 3} \right) \cdot \dfrac{1}{\sqrt{x}} = 1 \Leftrightarrow x - \sqrt{x - 3} = \sqrt{x} \Leftrightarrow x - 2\sqrt{x - 3} = 0$.
+	
+	$\Leftrightarrow \left( \sqrt{x + 1} \right) \left( \sqrt{x - 3} \right) = 0 \Leftrightarrow \sqrt{x + 1} = 0 \quad (\text{loại}) \quad \text{hoặc} \quad \sqrt{x - 3} = 0 \Leftrightarrow x = 9 \quad (\text{thỏa mãn } x > 0, x \neq 1)$.
+	
+	Vậy $x = 9$ thỏa mãn yêu cầu của bài.
+	
+	
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Tìm $x$ để biểu thức đạt giá trị lớn nhất, giá trị nhỏ nhất}
+	\begin{pp}
+		\begin{enumerate}
+			\item Sử dụng bất đẳng thức Cauchy hoặc hằng đẳng thức
+			\item 
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+\begin{vd}
+	Cho $A=\dfrac{4\sqrt{x}}{z+4}$ với $x\geq 0$; $x\ne 1$. Tìm giá trị lớn nhất của biểu thức
+	\loigiai{
+	+ Với $x = 0$ (Thỏa mãn điều kiện xác định), suy ra $A = \dfrac{4 \cdot \sqrt{0}}{0 + 4} = 0$.
+	
+	+ Với $x > 0, x \neq 1 \Rightarrow \sqrt{x} > 0 \Rightarrow 4\sqrt{x} > 0$.
+	
+	Ta có: $A = \dfrac{4\sqrt{x}}{x + 4} \Rightarrow \dfrac{1}{A} = \dfrac{x + 4}{4\sqrt{x}} = \dfrac{\sqrt{x}}{4} + \dfrac{1}{\sqrt{x}}$ (có thể chia cả tử và mẫu cho $\sqrt{x}$ mà không cần phải nghịch).
+	
+	Đạo hàm $A$:
+	
+	Áp dụng bất đẳng thức Cô-si cho hai số dương $\dfrac{\sqrt{x}}{4}$ và $\dfrac{1}{\sqrt{x}}$ ($x > 0$), ta có:
+	
+	\[
+	\dfrac{\sqrt{x}}{4} + \dfrac{1}{\sqrt{x}} \geq 2 \sqrt{\dfrac{\sqrt{x}}{4} \cdot \dfrac{1}{\sqrt{x}}}
+	\]
+	
+	\[
+	\Rightarrow \dfrac{1}{A} \geq 2 \sqrt{\dfrac{1}{4}} \Rightarrow A \leq 1 \Rightarrow A \geq 1
+	\]
+	
+	Dấu "$=$" xảy ra khi $\dfrac{\sqrt{x}}{4} = \dfrac{1}{\sqrt{x}} \Rightarrow x = 4$ (thỏa mãn).
+	
+	Vậy giá trị lớn nhất của biểu thức $A = 1$ khi $x = 4$.
+	
+		
+		
+		
+	}
+\end{vd}
+
+\begin{vd}
+	Cho $M=\dfrac{\sqrt{x}+5}{\sqrt{x}+1}$ với $x\geq 0$; $x\ne 1$ và $x\ne \dfrac{1}{4}$. Tìm giá trị lớn nhất của biểu thức $M$.
+	\loigiai{
+		Ta có: 
+		\[
+		M = \dfrac{\sqrt{x} + 5}{\sqrt{x} + 1} = 1 + \dfrac{4}{\sqrt{x} + 1}.
+		\]
+		
+		Với $x \geq 0 \Rightarrow \sqrt{x} \geq 0 \Rightarrow \sqrt{x} + 1 \geq 1 \Rightarrow \dfrac{\sqrt{x} + 1}{4} \geq \dfrac{1}{4} \Rightarrow \dfrac{4}{\sqrt{x} + 1} \leq 4 \Rightarrow 1 + \dfrac{4}{\sqrt{x} + 1} \leq 5 \Rightarrow M \leq 5$.
+		
+		Dấu "$=$" xảy ra $\Leftrightarrow \sqrt{x} = 0 \Leftrightarrow x = 0$ (thỏa mãn điều kiện xác định).
+		
+		Vậy khi $x = 0$ thì biểu thức $M$ đạt giá trị lớn nhất bằng $5$.
+		
+		
+	}
+\end{vd}
+
+
+
+
+
+
+\begin{dang}
+	{Tìm $x$ để thỏa mãn bất phương trình}
+	\begin{pp}
+		\begin{enumerate}
+			\item Sử dụng bất đẳng thức Cauchy hoặc hằng đẳng thức
+			\item 
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+\begin{vd}
+	Cho $A=\dfrac{\sqrt{x}}{\sqrt{x}-3}$ với $x\geq 0$, $x\ne 9$ và $x\ne 1$; $x\ne 1$. Tìm $x$ để $A<1$.
+	\loigiai{
+	$A = \dfrac{\sqrt{x}}{\sqrt{x - 3}} < 1$
+	
+	\[
+	\Leftrightarrow \dfrac{\sqrt{x}}{\sqrt{x} - 3} - 1 < 0 \Leftrightarrow \dfrac{\sqrt{x} - \sqrt{x} + 3}{\sqrt{x} - 3} < 0 \Leftrightarrow \dfrac{3}{\sqrt{x} - 3} < 0 \Leftrightarrow \sqrt{x} - 3 < 0 \Leftrightarrow x < 9
+	\]
+	
+	Mà $x \geq 0 \Rightarrow 0 \leq x < 9$.
+	
+	Mà $x$ là số nguyên tố nên $x \in \{2; 3; 5; 7\}$.
+	
+		
+		
+		
+	}
+\end{vd}
+
+
+
+
+\begin{dang}
+	{Bài toán liên quan đến giá trị tuyệt đối của biểu thức}
+	\begin{pp}
+		\begin{enumerate}
+			\item $|A|>A$ khi và chỉ khi $A<0$
+			\item $|A|\geq A$ khi và chỉ khi $A\leq0$
+			\item $|A|=A$ khi và chỉ khi $A\geq 0$
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+
+\begin{vd}
+	Cho $A=\dfrac{\sqrt{x}-2}{\sqrt{x}+1}$ với $x\geq 0$, $x\ne 4$ và $x\ne 9$. Tìm số nguyên $x$ để $|A|>A$.
+	\loigiai{
+		Ta có: $|A| > A \Leftrightarrow A < 0 \Leftrightarrow \dfrac{\sqrt{x} - 2}{\sqrt{x} + 1} < 0 \Leftrightarrow \sqrt{x} - 2, \sqrt{x} + 1$ trái dấu.
+		
+		\[
+		\begin{aligned}
+			& \Rightarrow \sqrt{x} - 2 < 0 \text{ vì } (\sqrt{x} + 1 > 0) \\
+			& \Leftrightarrow x < 4
+		\end{aligned}
+		\]
+		
+		Kết hợp điều kiện ta có: $0 \leq x < 4$ mà $x \in \mathbb{Z}$ nên $x \in \{0; 1; 2; 3\}$.
+		
+		
+		
+		
+	}
+\end{vd}
+
+
+
+
+
+\begin{dang}
+	{So sánh biểu thức $M$ với một số $a$}
+	\begin{pp}
+		\begin{enumerate}
+			\item Rút gọn và xét dấu $M-a$
+			\begin{itemize}
+				\item $M-a>0$ thì $M>a$
+				\item $M-a=0$ thì $M=a$
+				\item $M-a<0$ thì $M<a$
+			\end{itemize}
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+
+\begin{vd}
+	Cho $C=\dfrac{\sqrt{x}}{x+\sqrt{x}+1}$ với $x \geq 0$ và $x \neq 1$. So sánh giá trị của biểu thức $C$ với $1$.
+	\loigiai{
+		Xét $C - 1 = \dfrac{\sqrt{x}}{x + \sqrt{x} + 1} - 1 = \dfrac{\sqrt{x} - x - \sqrt{x} - 1}{x + \sqrt{x} + 1} = \dfrac{-(x + 1)}{x + \sqrt{x} + 1}$.
+		
+		Vì $x \geq 0$ nên $x + 1 > 0$; $x + \sqrt{x} + 1 > 0$ do đó $C - 1 = \dfrac{-(x + 1)}{x + \sqrt{x} + 1} < 0 \Leftrightarrow C < 1$.
+		
+		Vậy $C < 1$.
+		
+		
+		
+		
+	}
+\end{vd}
+
+
+\begin{dang}
+	{So sánh biểu thức $M$ và $\sqrt{M}$}
+	\begin{pp}
+		\begin{enumerate}
+			\item Xét dấu của $M$ và $M-1$
+			\begin{itemize}
+				\item $M(M-1)>0$ thì $M^2>M$ hay $M>\sqrt{M}$
+				\item $M(M-1)<0$ thì $M^2<M$ hay $M<\sqrt{M}$
+			\end{itemize}
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+\begin{vd}
+	Cho $P=\dfrac{\sqrt{x}}{\sqrt{x}+2}$ với $x\geq 0$; $x\ne 4$. So sánh $P$ với $\sqrt{P}$.
+	\loigiai{
+	Ta có $P - 1 = \dfrac{\sqrt{x}}{\sqrt{x} + 2} - 1 = \dfrac{\sqrt{x} - \sqrt{x} - 2}{\sqrt{x} + 2} = \dfrac{-2}{\sqrt{x} + 2}$.
+	
+	Với $x \geq 0, x \neq 4$ thì $\sqrt{x} \geq 0 \Rightarrow \sqrt{x} + 2 \geq 2 > 0$ mà $-2 < 0$.
+	
+	Suy ra:
+	\[
+	P - 1 = \dfrac{-2}{\sqrt{x} + 2} < 0 \Rightarrow P < 1 \quad \text{mà} \quad P \geq 0 \text{ với mọi } x \geq 0, x \neq 4.
+	\]
+	
+	\[
+	\Rightarrow P(P - 1) \leq 0 \Leftrightarrow P^2 - P \leq 0 \Leftrightarrow P^2 \leq P \Leftrightarrow P \leq \sqrt{P}.
+	\]
+	
+	Vậy với $x \geq 0, x \neq 4$ thì $\sqrt{P} \geq P$.
+	
+	
+	} 
+\end{vd}
+
+\subsection{LUYỆN TẬP}
+
+\begin{bt}
+	Cho $P=\dfrac{\sqrt{x}+2}{\sqrt{x}+1}$ với $x\geq 0$ và $x\ne 4$. Tìm $x$ để $P>\dfrac{3}{2}$.
+	\loigiai{
+	Để $P > \dfrac{3}{2} \Leftrightarrow \dfrac{\sqrt{x} + 2}{\sqrt{x} + 1} > \dfrac{3}{2} \Leftrightarrow 2 \left( \sqrt{x} + 2 \right) > 3 \left( \sqrt{x} + 1 \right)$.
+	
+	\[
+	\Leftrightarrow 2\sqrt{x} + 4 > 3\sqrt{x} + 3 \Leftrightarrow \sqrt{x} < 1 \Leftrightarrow x < 1
+	\]
+	
+	Kết hợp với điều kiện ta được $0 \leq x < 1$ thì $P > \dfrac{3}{2}$.
+	
+	
+	}
+	
+	
+\end{bt}
+
+\begin{bt}
+	Cho $M=\dfrac{x-3}{\sqrt{x}+3}$ với $x\geq 0$ và $x\ne 4$. Tìm $x$ để $M$ nhận giá trị nguyên.
+	\loigiai{
+	 $$
+	 M = \dfrac{x - 3}{\sqrt{x} + 3} = \dfrac{x - 9 + 6}{\sqrt{x} + 3} = \dfrac{(\sqrt{x} - 3)(\sqrt{x} + 3) + 6}{\sqrt{x} + 3} = \sqrt{x} - 3 + \dfrac{6}{\sqrt{x} + 3}
+	 $$
+	 
+	 + Xét $x = 3 \Rightarrow M = 0 \in \mathbb{Z}$. Vậy $x = 3$ thỏa mãn.
+	 
+	+ Xét $x \neq 3$, $x \in \mathbb{Z}$ nhưng $\sqrt{x} \notin \mathbb{Z} \Rightarrow M \notin \mathbb{Z}$.
+	
+	+ Xét $x \in \mathbb{Z}$ và $\sqrt{x} \in \mathbb{Z} \Rightarrow M \in \mathbb{Z} \Leftrightarrow \dfrac{6}{\sqrt{x} + 3} \in \mathbb{Z} \Leftrightarrow (\sqrt{x} + 3) \in U(6)$.
+	
+	Mà $U(6) = \{ \pm 1; \pm 2; \pm 3; \pm 6 \}$ và $\sqrt{x + 3} \geq 3$ với $x \geq 0; x \neq 4$ nên $(\sqrt{x + 3}) \in \{3; 6\}$.
+	
+	+) Nếu $\sqrt{x + 3} = 3 \Rightarrow \sqrt{x} = 0 \Leftrightarrow x = 0$ (Thỏa mãn).
+	
+	+) Nếu $\sqrt{x + 3} = 6 \Rightarrow \sqrt{x} = 3 \Leftrightarrow x = 9$ (Thỏa mãn).
+	
+	Vậy khi $x \in \{0; 3; 9\}$ thì $M$ nhận giá trị nguyên.
+	
+		
+	}
+	
+	
+\end{bt}
+
+\begin{bt}
+	Cho $B = \dfrac{4\sqrt{x} + 4}{\sqrt{x} +3}$ với $x\geq 0$ và $x\ne 1$. Tìm giá trị của $m$ để có $x$ thỏa mãn $M=m$.
+	\loigiai{
+		Để $M = m \Leftrightarrow \dfrac{4 \sqrt{x} + 4}{\sqrt{x} + 3} = m \Leftrightarrow 4 \sqrt{x} + 4 = m(\sqrt{x} + 3)$
+		
+		\[
+		\Leftrightarrow 4 \sqrt{x} + 4 = m \sqrt{x} + 3m \Leftrightarrow 4 \sqrt{x} - m \sqrt{x} = 3m - 4 \Leftrightarrow \sqrt{x}(4 - m) = 3m - 4
+		\]
+		
+		Xét $m = 4 \Rightarrow 0 \cdot \sqrt{x} = 8 \Rightarrow (*)$ vô nghiệm.
+		
+		Với $m \neq 4 \Rightarrow \sqrt{x} = \dfrac{3m - 4}{4 - m}$.
+		
+		Để có giá trị của $x$ thì 
+		\[
+		\heva{
+			&\dfrac{3m - 4}{4 - m} \geq 0, \\
+			&\dfrac{3m - 4}{4 - m} \neq 1
+		}
+		\Leftrightarrow
+		\heva{
+			&\dfrac{4}{3} \leq m < 4, \\
+			&m \neq 2
+		}
+		\]
+		
+		Vậy với $\dfrac{4}{3} \leq m < 4$ và $m \neq 2$ để có $x$ thỏa mãn $M = m$.
+		
+		
+		
+	}
+	
+	
+\end{bt}
+
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

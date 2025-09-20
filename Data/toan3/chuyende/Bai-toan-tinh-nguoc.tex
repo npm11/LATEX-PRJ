@@ -1,0 +1,265 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{BÀI TOÁN TÍNH NGƯỢC}
+	{TOÁN 3 }
+	{2023 $-$ 2024}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\subsection{TÓM TẮT KIẾN THỨC}
+
+\begin{enumerate}[\color{mautuongphan}1)]
+	\item Một số bài toán mà ta có thể tìm được số chưa biết bằng cách thực hiện liên tiếp các phép tính ngược với các phép tính đã cho trong đề bài.
+	\item Kết quả tìm được trong bước trước chính là thành phần đã biết của phép tính liền sau đó.
+	\item Sau khi thực hiện hết dãy các phép tính ngược với các phép tính đã cho trong đề bài, ta nhận được kết quả cần tìm.
+\end{enumerate}
+
+
+
+
+
+\newpage
+\subsection{MỘT SỐ DẠNG TOÁN}
+\setcounter{dang}{0}
+\begin{vidu}
+	Tìm một số, biết nếu lấy số đó gấp lên ba lần rồi trừ đi 2, được bao nhiêu chia cho 4 thì được kết quả là 7
+	\loigiai{
+		Theo đề bài ta có
+		\begin{center}
+			
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\foreach \i/\l in {0/?,2/A,4/B,6/7}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (c\i) at (\i,0) {$\l$};
+				}
+				\draw[-stealth] (c0.0)--(c2.180) node[midway,above] {$\times 3$};
+				\draw[-stealth] (c2.0)--(c4.180) node[midway,above] {$- 2$};
+				\draw[-stealth] (c4.0)--(c6.180) node[midway,above] {$\div 4$};
+			\end{tikzpicture}
+			
+		\end{center}
+		$B$ là $7\times 4=28$.\\
+		$A$ là $28+2=30$.\\
+		Số cần tìm là $30:3=10$.\\
+		Đáp số: 10.
+	}
+	
+\end{vidu}
+
+\begin{vidu}
+	Lan, Chi và Nga gấp được một số ngôi sao. Nếu Lan cho Chi 12 ngôi sao và cho Nga 11 ngôi sao thi khi đó số ngôi sao của ba bạn bằng nhau và bằng 25 ngôi sao. Hỏi lúc đầu, mỗi bạn gấp được bao nhiêu ngôi sao?
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+				%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+				\foreach \i/\l in {0/?,2/?,4/25}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (c\i) at (\i,0) {\l};
+				}
+				\draw[-stealth] (c0.0)--(c2.180) node[midway,above] {$-12$};
+				\draw[-stealth] (c2.0)--(c4.180) node[midway,above] {$-11$};
+				\path (c0.180) node[left] {Lan};
+				
+				
+				
+				\foreach \i/\l in {0/?,2/25}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (b\i) at (\i,-1.5) {$\l$};
+				}
+				\draw[-stealth] (b0.0)--(b2.180) node[midway,above] {$+12$};
+				\path (b0.180) node[left] {Chi};
+				
+				
+				\foreach \i/\l in {0/?,2/25}
+				{
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (a\i) at (\i,-3) {$\l$};
+				}
+				\draw[-stealth] (a0.0)--(a2.180) node[midway,above] {$+11$};
+				\path (a0.180) node[left] {Nga};
+				
+				
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		Lúc đầu, Lan gấp được số ngôi sao là $$25+12+11=38~\text{(ngôi sao)}.$$ 
+		Lúc đầu, Chi gấp được số ngôi sao là: $$25-12=13~\text{(ngôi sao)}.$$ 
+		Lúc đầu, Nga gấp được số ngôi sao là: $$25-11=14~\text{(ngôi sao)}.$$
+		Đáp số:  Lan: 38 ngôi sao, Chi: 13 ngôi sao, Nga: 14 ngôi sao.
+	}
+	
+	
+\end{vidu}
+
+\begin{vidu}
+	An đọc một cuốn sách. Sau khi An đọc được $\dfrac{1}{4}~\text{số}$ trang của cuốn sách đó thi An còn 30 trang chưa đọc. Hỏi cuốn sách An đọc dày bao nhiêu trang?
+	\loigiai{
+		Theo đề bài ta có sơ đồ:
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+				\def\ten{Số trang sách:}
+				\def\tixich{2}
+				\def\a{1*\tixich}
+				\def\b{3*\tixich}
+				\pgfmathsetmacro \n{\a+\b}
+				\def\tenac{? trang}
+				\def\tenab{Đã đọc}
+				\def\tenbc{30 trang}
+				\draw[thick] (0,0) coordinate (A) --++(\a,0) coordinate (B) --++(\b,0)coordinate (C);
+				\fill (A) circle (1.5pt)
+				(B) circle (1.5 pt)
+				(C) circle (1.5 pt)
+				;
+				\draw[dashed] (A) to[bend right = -20] node[midway,above] {\tenac} (C);
+				\draw[dashed] (A) to[bend right = 30] node[midway,below] {\tenab} (B);
+				\draw[dashed] (B) to[bend right = 20] node[midway,below] {\tenbc} (C);
+				\node[left=2mm] at (A) {\ten};
+				\foreach \x/\g in {B/-90,C/-90,A/-90}
+				\fill (\x) circle (1.5pt)
+				+(\g:3mm) node{};
+				\foreach \x in {0,\tixich,...,\n} \fill (\x,0) circle (1.5pt);
+			\end{tikzpicture}
+		\end{center}
+		Cuốn sách An đọc dãy số trang là $$30:3\times 4=40~\text{(trang)}.$$
+		Đáp số: 40 trang sách
+	}
+	
+\end{vidu}
+
+\newpage
+\subsection{BÀI TẬP ÁP DỤNG}
+
+\begin{bt}
+	Điền số thích hợp vào các chỗ trống:
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/,2/,4/,6/60}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (c\i) at (\i,0) {\l};
+			}
+			\draw[-stealth] (c0.0)--(c2.180) node[midway,above] {$\times 5$};
+			\draw[-stealth] (c2.0)--(c4.180) node[midway,above] {$\div 4$};
+			\draw[-stealth] (c4.0)--(c6.180) node[midway,above] {$\times 6$};
+		\end{tikzpicture}\\[12pt]
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1,draw=mautuongphan,fill=mautuongphan]
+			%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			\foreach \i/\l in {0/,2/,4/,6/75}
+			{
+				\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = center, outer sep = 0pt, minimum size = 1cm] (c\i) at (\i,0) {\l};
+			}
+			\draw[-stealth] (c0.0)--(c2.180) node[midway,above] {$- 617$};
+			\draw[-stealth] (c2.0)--(c4.180) node[midway,above] {$-5$};
+			\draw[-stealth] (c4.0)--(c6.180) node[midway,above] {$\times 5$};
+		\end{tikzpicture}
+		
+	\end{center}
+\oli{8}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Tìm một số, biết số đó nhân với 5 được bao nhiêu rồi trừ đi 42 thì được kết quả là 53.
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Tìm một số, biết số đó trừ đi 817 được bao nhiêu rồi chia cho 4 thì được kết quả là 78.
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Tìm một số, biết rằng nếu đem số đó chia cho 5 rồi cộng với 174, được bao nhiêu đem chia cho 3 thì được kết quả là 86.
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Cô có một túi bút. Lần đầu, cô lấy ra $\dfrac{1}{2}~\text{số}$ bút trong túi để thưởng cho tổ Một. Sau đó, cô lại lấy ra một nửa số bút còn lại tặng cho các bạn đạt thành tích cao trong phong trào văn nghệ. Cuối cùng, trong túi còn lại 5 chiếc bút. Hỏi lúc đầu, trong túi có tất cả bao nhiêu chiếc bút?
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Tìm một số, biết rằng số đó chia cho 3 thì bằng hiệu của 839 và 567.
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Tìm một số biết rằng nếu giảm số đó đi 2 lần, rồi lại tiếp tục giảm đi 4 lần thì được số mới bằng $\dfrac{1}{5}$ của số 500.
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Huệ có một số viên kẹo. Huệ cho Lan $\dfrac{1}{3}~\text{số}$ kẹo thì còn lại 18 viên kẹo. Hỏi lúc đầu Huệ có bao nhiêu viên kẹo?
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+
+\begin{bt}
+	Có 85 quả bóng bàn và quả cầu lông đựng trong hai thùng. Bạn học sinh lấy 7 quả bóng và 2 quả cấu lông thì lúc này số quả bóng bàn và số quả cầu lông bằng nhau. Hỏi lúc đầu, có bao nhiêu quả bóng bàn, có bao nhiêu quả cầu lông?
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Hà có 39 nhãn vở, Hà cho Phượng 9 nhãn vỡ và dùng hết 5 nhãn vở thi lúc này số nhãn vở của hai bạn bằng nhau. Hỏi lúc đầu, Phượng có bao nhiêu nhãn vỡ?
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Mai có 28 bông hoa, Mai cho Hòa 8 bông hoa, Hoà lại cho Hông 5 bông hoa thì lúc này số hoa của ba bạn bằng nhau. Hỏi lúc đầu, Hoà và Hồng mỗi bạn có bao nhiêu bông hoa?
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	Ba bạn Bắc, Trung, Nam có tổng cộng 90 viên bi. Nếu Bắc cho Trung 5 viên bi, Trung cho Nam 3 viên bi, Nam cho Bắc 9 viên bi thì số viên bi của ba bạn bằng nhau. Tính số viên bi của mỗi bạn lúc đầu.
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	(*) Hai đội tham gia trồng cây. Tổng số cây hai đội trồng được là số chẵn lớn nhất có hai chữ số. Nếu đội thứ nhất trồng thêm 8 cây, đội thứ hai trồng bớt đi 4 cây thì số cây của mỗi đội trồng được bằng nhau. Hỏi lúc đầu, mỗi đội trồng được bao nhiêu cây?
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	(*) Ba lớp $3A,3B,3C$ trồng được một số cây. Biết $\dfrac{1}{3}$ tổng số cây ba lớp trồng được là 40 cây. Nếu lớp $3A$ trồng ít đi 5 cây, lớp $3B$ trồng thêm 6 cây, lớp $3C$ trồng ít đi 4 cây thì số cây ba lớp trồng sẽ bằng nhau. Tính số cây mỗi lớp đã trồng.
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+\begin{bt}
+	(**) Cô giáo lấy bút để tặng cho các bạn trong lớp. Lân thứ nhất cô lấy $\dfrac{1}{2}~\text{số}$ bút và 1 chiếc. Lần thứ hai cô lấy $\dfrac{1}{2}~\text{số}$ bút còn lại và thêm 1 chiếc. Lân thứ ba cô lấy 15 chiếc thi vừa hết. Hỏi ban đầu cô có bao nhiêu chiếc bút?
+\oli{10}
+\loigiai{
+}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

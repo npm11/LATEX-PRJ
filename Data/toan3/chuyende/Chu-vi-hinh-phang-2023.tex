@@ -1,0 +1,656 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{CHU VI HÌNH PHẲNG}
+	{}
+	{}
+%	{Năm học: \namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+
+\subsection{KIẾN THỨC CẦN NHỚ}
+\subsubsection{Trung điểm}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Điểm ở giữa đoạn thẳng được hiểu là điểm nằm giữa hai điểm thẳng hàng.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+			\path
+			(0,0) coordinate (A)
+			+(0:4) coordinate (B)
+			($(A)!.3!(B)$) coordinate (C)
+			;
+			\draw (A)--(B);
+			\foreach \x/\g in {A/90,B/90,C/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+\begin{vidu0}
+	Điểm $C$ là điểm nằm giữa hai điểm $A$ và $B$.
+\end{vidu0}
+	\item Trung điểm của đoạn thẳng được hiểu là điểm ở giữa đoạn thẳng và chia đoạn thẳng lúc đầu thành 2 đoạn với chiều dài bằng nhau.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+			\path
+			(0,0) coordinate (A)
+			+(0:4) coordinate (B)
+			($(A)!.5!(B)$) coordinate (M)
+			;
+			\draw (A)--(B);
+			\foreach \x/\g in {A/90,B/90,M/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{$\x$};
+		\end{tikzpicture}
+	\end{center}
+\begin{vidu0}
+	Điểm $M$ là trung điểm của đoạn thẳng $AB$.
+\end{vidu0}
+	\item Tính chất của trung điểm đoạn thẳng
+	\begin{enumerate}[\color{mautuongphan}$+$]
+		\item Trung điểm của đoạn thẳng còn được gọi bằng một cái tên khác đó là điểm chính giữa của đoạn thẳng.
+		\item Nếu $M$ được gọi là trung điểm của đoạn $AB$, vậy $MA=MB=AB:2$.
+		\item Một đường thẳng chỉ có duy nhất 1 điểm chính giữa (trung điểm).
+		\item Mỗi đường thẳng sẽ có nhiều điểm nằm giữa đường thẳng.
+		\item Trung điểm luôn là điểm nằm giữa và có khoảng cách đều với 2 đầu mút của đoạn thẳng.
+	\end{enumerate}
+\end{enumerate}
+
+\subsubsection{Hình tròn}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Hình tròn gồm
+	\vspace*{-3mm}
+	\immini{
+	\begin{enumerate}[\color{mautuongphan}$+$]
+		\item Tâm: điểm nằm chính giữa hình tròn.
+		\item Đường kính: đường thẳng qua tâm hình tròn và cắt đường tròn tại hai điểm.
+		\item Bán kính: Đường thẳng đi qua tâm và cắt đường tròn tại một điểm.
+	\end{enumerate}
+	}
+	{
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = .8]
+			\path 
+			(0:0) coordinate (A)
+			+(0:4) coordinate (B)
+			($(A)!.5!(B)$) coordinate (O)
+			+(60:2) coordinate (C)
+			;
+			\draw 
+			(A)--(B)
+			let \p1=($(O)-(A)$) in (O) circle ({veclen(\x1,\y1)})
+			(O)--(C) node[midway,above left] {\large$R$}
+			;
+			\foreach \x/\g in {O/-90,A/180,B/0,C/30}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {\large$\x$};
+		\end{tikzpicture}
+		}
+\begin{vidu0}
+	Tâm đường tròn là điểm $O$.\\
+	Đường kính đường tròn là đoạn thẳng $AB$.\\
+	Bán kính đường tròn là đoạn thẳng $OC$; $OA$; $OB$.
+\end{vidu0}
+	\item Tính chất của đường tròn.
+	\begin{enumerate}[\color{mautuongphan}$+$]
+		\item Tâm của đường tròn là trung điểm của đường kính.
+		\item Độ dài đường kính gấp đôi độ dài bán kính.
+		\item Hình tròn có một tâm và vô số các đường kính và bán kính.
+	\end{enumerate}
+\begin{vidu0}
+	Tâm $O$ là trung điểm của đường kính $AB$.\\
+	Độ dài đường kính $AB$ gấp đôi độ dài đường kính $OC$.
+\end{vidu0}
+\end{enumerate}
+
+\subsubsection{Góc, góc không vuông, góc vuông}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Góc là hình gồm hai tia chung gốc.
+%	
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			\path 
+			(0:0) coordinate (A)
+			+(0:4) coordinate (B)
+			($(A)!.5!(B)$) coordinate (O)
+			(6,0) coordinate (E)
+			+(90:3) coordinate (D)
+			+(0:3) coordinate (F)
+			(2,5) coordinate (N)
+			+(120:3) coordinate (M)
+			+(0:3) coordinate (K)
+			(6,5) coordinate (Q)
+			+(30:3) coordinate (P)
+			+(0:3) coordinate (R)
+			;
+			\draw
+			(A)--(B)
+			(D)--(E)--(F)
+			(M)--(N)--(K)
+			(P)--(Q)--(R)
+			;
+			\path
+			(2,-1) node {\Large Góc bẹt}
+			(7.5,-1) node {\Large Góc vuông}
+			(2,4) node {\Large Góc tù}
+			(7.5,4) node {\Large Góc nhọn}
+			;
+			\foreach \x/\g in {A/90,B/90,O/90,D/180,E/-90,F/-90,M/180,N/-90,K/-90,P/90,Q/-90,R/-90}\fill (\x) circle (1.5pt)+(\g:3mm) node{\large $\x$};
+		\end{tikzpicture}
+%		\vspace{-5mm}
+	\end{center}
+	\item Có bốn loại góc là góc tù, góc bẹt, góc nhọn, góc vuông.
+	\item Góc vuông là góc được cắt bởi hai đường thẳng, hai đoạn thẳng tạo với nhau một góc 90$^\circ$.
+	\item Góc không vuông là góc có số đo khác 90$^\circ$.
+\end{enumerate}
+
+\subsubsection{Các hình phẳng}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Hình tam giác có ba đỉnh, 3 cạnh và 3 góc.
+	\item Hình tứ giác có 4 đỉnh, 4 cạnh và 4 góc.
+	\item Hình chữ nhật có 4 đỉnh, 4 góc vuông, 2 cạnh dài có độ dài bằng nhau và 2 cạnh ngắn có độ dài bằng nhau. Độ dài cạnh dài gọi là chiều dài, độ dài cạnh ngắn gọi là chiều rộng.
+	\item Hình vuông có 4 đỉnh, 4 góc vuông và 4 cạnh có độ dài bằng nhau.
+\end{enumerate}
+
+\subsubsection{Chu vi hình tam giác, hình tứ giác}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Tổng độ dài các cạnh của hình tam giác (hình tứ giác) là chu vi của hình đó. (Độ dài các cạnh cùng đơn vị đo).
+	\item Chu vi hình chữ nhật $=$ (Số đo chiều dài $+$ Số đo chiều rộng) $\times$ 2.
+	\item Chu vi hình vuông $=$ Độ dài cạnh $\times$ 4.
+\end{enumerate}
+
+\newpage\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Tính chu vi tam giác, tứ giác}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Đổi về cùng đơn vị.
+			\item Tìm chiều dài các cạnh.
+			\item Tính tổng chiều dài các cạnh để thu được chu vi của hình.
+			\item Kết luận.
+		\end{enumerate}
+	\end{pp}
+\begin{note}
+	Chú ý:
+	\begin{enumerate}[\color{mautuongphan}$\bullet$]
+		\item Đối với tam giác đều ta chỉ cần tìm độ dài một cạnh.
+		\item Chu vi của tam giác đều = cạnh $\times3$.
+	\end{enumerate}
+\end{note}
+\end{dang}
+
+\begin{vidu}
+	Tính chu vi tam giác với độ dài các cạnh $CA = 7~\mathrm{cm}$, $CB = 8 ~\mathrm{cm}$ và $AB = 11~\mathrm{cm}$.
+\loigiai{
+\begin{nscenter}
+		Chu vi tam giác là:
+			$$7+8+11\SP=26~\mathrm{(cm)}.$$
+\end{nscenter}
+	\UP\dapso{$26$ cm}
+	}
+\end{vidu}
+
+\begin{vidu}
+	Tính chu vi của tam giác đều có cạnh dài $6$ cm.
+\loigiai{
+	\begin{nscenter}\vspace{-4mm}
+		Tam giác đều có ba cạnh bằng nhau.\\
+		Vì vậy, cạnh của tam giác là $6$ cm.\\
+		Chu vi tam giác đều là:
+		$$
+		3\times 6\SP=18~\mathrm{(cm)}.
+		$$
+	\end{nscenter}
+	\UP\dapso{$18$ cm}
+	}
+\end{vidu}
+
+\begin{dang}
+	{Tính chu vi hình chữ nhật, hình vuông}
+	\begin{pp}[CHU VI HÌNH VUÔNG]
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Đổi về cùng đơn vị.
+			\item Tìm độ dài một cạnh của hình vuông.
+			\item Chu vi hình vuông $=$ Cạnh $\times$ 4.
+			\item Kết luận.
+		\end{enumerate}
+	\end{pp}
+	\begin{pp}[CHU VI HÌNH CHỮ NHẬT]
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Đổi về cùng đơn vị.
+			\item Tìm độ dài chiều dài và độ dài chiều rộng.
+			\item Chu vi hình chữ nhật $=$ (Chiều dài + Chiều rộng) $\times$ 2.
+			\item Kết luận.
+		\end{enumerate}
+	\end{pp}
+\begin{note}
+	Chú ý:
+	\begin{enumerate}[\color{mautuongphan}$\bullet$]
+		\item Nửa chu vi hình chữ nhật $=$ Chiều dài $+$ Chiều rộng.
+		\item Chu vi $=$ Nửa chu vi $\times$ 2.
+	\end{enumerate}
+\end{note}
+\end{dang}
+\begin{vidu}
+	Tính chu vi hình chữ nhật có chiều dài $2$ dm, chiều rộng $15$ cm.
+\loigiai{
+	\begin{nscenter}
+		Đổi $2\mathrm{~dm}=20~\mathrm{cm}$.\\
+	Chu vi hình chữ nhật là:
+	\[(20+15) \times 2\SP=70 ~\mathrm{(cm)}.\]
+	\end{nscenter}
+	\UP\dapso{$70$ cm}
+	}
+\end{vidu}
+\begin{vidu}
+	Cho hình vuông $ABCD$ với cạnh $AB = 4~\mathrm{cm}$. Tính chu vi hình vuông $ABCD$.
+\loigiai{
+	\begin{nscenter}
+		Chu vi hình vuông $ABCD$ là:
+	$$4 \times 4\SP=16 ~\mathrm{(cm)}.$$
+	\end{nscenter}
+\UP\dapso{$16$ cm}
+	}
+	
+\end{vidu}
+\vspace{-5mm}
+\begin{dang}
+	{Chu vi hình phẳng liên quan tới hình tròn}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Đổi về cùng đơn vị.
+			\item Tìm độ dài các cạnh dựa trên mối quan hệ giữa các cạnh với bán kính (đường kính) của hình tròn.
+			\item Tính tổng chiều dài các cạnh để thu được chu vi của hình.
+			\item Kết luận.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+
+\begin{vidu}
+	Cho hai hình tròn giống nhau có đường kính là 6 $\mathrm{~cm}$ và hình chữ nhật $ABCD$ như hình vẽ. Tính chu vi hình chữ nhật $ABCD$.
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = .8]
+			\path 
+			(0:0) coordinate (D)
+			+(0:6) coordinate (C)
+			+(90:3) coordinate (A)
+			($(A)+(C)-(D)$) coordinate (B)
+			(1.5,1.5) coordinate (O)
+			(4.5,1.5) coordinate (I)
+			(0,1.5) coordinate (M)
+			(3,1.5) coordinate (N)
+			(M)--(N) node[midway,above] {\large $6$ cm}
+			;
+			\draw 
+			(A)--(B)--(C)--(D)--cycle
+			(O) circle (1.5)
+			(I) circle (1.5)
+			(M)--(N)
+			;
+			\foreach \x/\g in {D/-90,C/-90,A/90,B/90,M/180,N/0}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node{\large$\x$};
+		\end{tikzpicture}
+	\end{center}
+\vspace{-5mm}
+\loigiai{
+	\begin{nscenter}
+	Độ dài đoạn thẳng $AD$ là $6\mathrm{~cm}$.\\
+	Độ dài đoạn thẳng $AB$ là: 
+	$$6\times 2=12~\mathrm{(cm)}.$$
+	Chu vi hình chữ nhật $ABCD$ là: 
+	$$(6+12)\times 2\SP=36~\mathrm{(cm)}.$$
+	\end{nscenter}
+\UP\dapso{$36$ cm}
+	}
+	
+\end{vidu}
+
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+
+%%==========Bài 1
+\begin{bt}
+	Cho đoạn thẳng $AB$ dài $76\mathrm{~cm}$. $M$ là trung điểm của đoạn thẳng $AB$, $N$ là trung điểm của đoạn thẳng $AM$. Tính độ dài đoạn thẳng $NB$.
+%	\vspace*{-5mm}
+	\oli{8}
+	\loigiai{\\
+	\begin{nscenter}
+		Độ dài đoạn thẳng $AM$ là \[76:2=38\mathrm{~(cm)}.\]
+	Độ dài đoạn thẳng $AN$ là \[38:2=19\mathrm{~(cm)}.\]
+	Độ dài đoạn thẳng $NB$ là \[76-19\SP=57~\mathrm{(cm)}.\]
+	\end{nscenter}
+	\UP \dapso{$57$ cm}
+	}
+\end{bt}
+
+
+%%==========Bài 2
+\begin{bt}
+	Cho hình tứ giác $ABCD$. Biết rằng $M$ là trung điểm của $AB$, $AM=3~\mathrm{cm}$. $N$ là trung điểm của $BC$, $BN=4\mathrm{~cm}$. $P$ là trung điểm của $CD$, $CP=5\mathrm{~cm}$. $Q$ là trung điểm của $AD$, $DQ=2\mathrm{~cm}$. Tính chu vi hình tứ giác $ABCD$.
+%	\vspace*{-3mm}
+	\oli{11}
+\loigiai{\\
+	\begin{nscenter}
+		Độ dài cạnh $AB$ là \[3\times 2 =6\mathrm{~\mathrm{(cm)}}.\]
+	Độ dài cạnh $BC$ là \[4\times 2=8\mathrm{~(cm)}.\]
+	Độ dài cạnh $CD$ là \[5\times 2=10\mathrm{~(cm)}.\]
+	Độ dài cạnh $AD$ là \[2\times 2=4\mathrm{~(cm)}.\]
+	Chu vi hình tứ giác $ABCD$ là \[4+10+8+6\SP=28\mathrm{~(cm)}.\]
+	\end{nscenter}
+	\UP \dapso{$28$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 3
+\begin{bt}
+	\immini{
+	Cho ba hình tròn có cùng tâm $O$ có bán kính theo thứ tự là $OA$, $OB$, $OC$ như hình vẽ bên. Biết $A$ là trung điểm của $OB$, $B$ là trung điểm của $AC$ và độ dài bán kính $OA=3\mathrm{~cm}$. Hỏi độ dài bán kính $OC$ bằng bao nhiêu xăng-ti-mét?
+	}
+	{
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = .6]
+		\path 
+		(0:0) coordinate (O)
+		+(0:1) coordinate (A)
+		+(0:2) coordinate (B)
+		+(0:3) coordinate (C)
+		;
+		\draw (O) circle (1)
+		(O) circle (2)
+		(O) circle (3)
+		(O)--(C)
+		;
+		\foreach \x/\g in {O/-90,A/-60,B/-60,C/0}
+		\fill (\x) circle (1.5pt)
+		+(\g:5mm) node {\large $\x$};
+	\end{tikzpicture}
+	}
+	\vspace*{-2mm}
+	\oli{8}
+\loigiai{\\
+	\begin{nscenter}
+		Độ dài cạnh $AB$ là $3\mathrm{~cm}.$\\[12pt]
+		Độ dài cạnh $AC$ là \[3\times 3=6\mathrm{~(cm)}.\]
+		Độ dài bán kính $OC$ là \[6+3\SP=9\mathrm{~(cm)}.\]
+	\end{nscenter}
+	\UP\dapso{$9$ cm}
+	}
+	
+\end{bt}
+
+
+
+%%==========Bài 4
+\begin{bt}
+	\immini{
+	Cho hình vẽ bên, biết hình tròn tâm $O$ có bán kính $4\mathrm{~cm}$, hình tròn tâm $I$ có bán kính $3\mathrm{~cm}$. Hãy tính chu vi hình tam giác $COD$.
+	}
+	{
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = .8]
+			\def \R{2}
+			\path
+			(0:0) coordinate (O)
+			+(0:\R) coordinate (D)
+			+(120:\R) coordinate (C)
+			($(C)!.5!(D)$) coordinate (I)
+			;
+			\draw (O) circle (\R)
+			(O)--(C)--(D)--cycle
+			(I) circle (1.735)
+			;
+			\foreach \x/\g in {O/-90,C/120,D/-30,I/90}
+			\fill (\x) circle (1.5pt)
+			+(\g:3mm) node {\large $\x$};
+		\end{tikzpicture}
+	}
+	\oli{8}
+\loigiai{\\
+	\begin{nscenter}
+		Ta có $OC=OD=4\mathrm{~cm}$.\\[12pt]
+	Cạnh $CD$ dài là \[3\times 2=6\mathrm{~(cm)}.\]
+	Chu vi hình tam giác $COD$ là 
+	\[6+4+4\SP=14 ~\mathrm{(cm)}.\]
+	\end{nscenter}
+	\UP \dapso{$14$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 5
+\begin{bt}
+	\immini{
+	Hình vuông lớn dưới đây được tạo thành từ các hình vuông nhỏ cạnh $1\mathrm{~cm}$. Tính chu vi hình vuông lớn.
+	}
+	{
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+		\draw[xstep = 1, ystep = 1] (0,0) grid (3,3);
+		\def\r{10} %dieu chinh do cao cua ngoac do
+		\draw [pen colour={mautuongphan},
+		decorate, 
+		decoration = {calligraphic brace,
+			raise=\r pt,
+			amplitude=3pt},thick] (3.1,3) -- ++ (0,-1)
+		node[pos=0.5,midway,right=\r+5pt,black]{\large 1 cm};
+	\end{tikzpicture}
+	}
+	\oli{6}
+\loigiai{\\
+	\begin{nscenter}
+	Cạnh hình vuông lớn là \[1\times 3=3\mathrm{~(cm)}.\]
+	Chu vi hình vuông lớn là \[3\times 4\SP=12\mathrm{~(cm)}.\]
+	\end{nscenter}
+	\UP \dapso{$12$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 6
+\begin{bt}
+	Biết chu vi của hình vuông là $2\mathrm{~dm}~4\mathrm{~cm}$. Tìm độ dài cạnh hình vuông.
+	\oli{6}
+\loigiai{\\
+	\begin{nscenter}
+	Đổi $2\mathrm{~dm} ~4~\mathrm{cm}=24\mathrm{~cm}$.\\[12pt]
+	Độ dài cạnh hình vuông là 
+	\[24:4\SP=6 ~\mathrm{(cm)}. \]
+	\end{nscenter}
+	\UP\dapso{$6$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 7
+\begin{bt}
+	Một hình chữ nhật có chiều dài là $2\mathrm{~dm}$, chiều rộng là $15\mathrm{~cm}$. Tính chu vi hình chữ nhật.
+	\oli{5}
+\loigiai{\\
+	\begin{nscenter}
+		Đổi $2\mathrm{~dm}=20\mathrm{~cm}.$\\[12pt]
+	Chu vi hình chữ nhật là 
+	\[(20+15)\times 2\SP=70~\mathrm{(cm)}.\]
+	\end{nscenter}
+	\UP\dapso{$70$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 8
+\begin{bt}
+	Hình tứ giác $ABCD$ có bốn cạnh dài bằng nhau và đều bằng $6\mathrm{~cm}$. Nếu mỗi cạnh tăng lên $2\mathrm{~cm}$ thì chu vi của hình tứ giác đó tăng thêm bao nhiêu xăng-ti-mét?
+	\oli{4}
+\loigiai{\\
+	\begin{nscenter}
+		Chu vi hình tứ giác tăng thêm số cm là \[2\times 4\SP=8~\mathrm{(cm)}.\]
+	\end{nscenter}
+\UP\dapso{$8$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 9
+\begin{bt}
+	Một hình tam giác có chu vi là $2\mathrm{~dm}~6\mathrm{~cm}$. Biết tổng độ dài hai cạnh là $18\mathrm{~cm}$. Tính độ dài cạnh còn lại.
+	\oli{4}
+\loigiai{\\
+		\begin{nscenter}
+			Đổi $2\mathrm{~dm}~ 6~\mathrm{cm}=26\mathrm{~cm}$.\\[12pt]
+			Độ dài cạnh còn lại là \[26-18\SP=8\mathrm{(cm)}.\]
+		\end{nscenter}
+		\UP\dapso{$8$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 10
+\begin{bt}
+	Một tứ giác có bốn cạnh dài bằng nhau. Tính độ dài mỗi cạnh của tứ giác đó, biết chu vi của tứ giác đó là $3\mathrm{~dm}~6\mathrm{~cm}$.
+	\oli{4}
+\loigiai{\\
+	\begin{nscenter}
+		Đổi $3\mathrm{~dm}~ 6~\mathrm{cm}=36\mathrm{~cm}$.\\[12pt]
+		Độ dài mỗi cạnh của tứ giác đó là 
+		\[36:4\SP=9~\mathrm{(cm)}.\]
+	\end{nscenter}
+	\UP\dapso{$9$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 11
+\begin{bt}
+	Hình tứ giác $ABCD$ có độ dài cạnh $CD$ bằng $8\mathrm{~cm}$, độ dài cạnh $BC$ bằng $10\mathrm{~cm}$. Tổng độ dài cạnh $CD$ và $BC$ gấp đôi tổng độ dài cạnh $AB$ và $AD$. Tính chu vi hình tứ giác $ABCD$.
+	\oli{8}
+	\loigiai{\\
+		\begin{nscenter}
+			Tổng độ dài cạnh $CD$ và $BC$ là \[8+10=18\mathrm{~(cm)}.\]
+		Tổng độ dài cạnh $AB$ và $AD$ là \[18:2=9\mathrm{~(cm)}.\]
+		Chu vi hình tứ giác là \[18+9\SP=27~\mathrm{(cm)}.\]
+		\end{nscenter}
+		\UP\dapso{$27$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 12
+\begin{bt}
+	Tính chu vi của hình tam giác $ABC$. Biết rằng, tổng độ dài của hai cạnh $AB$ và $BC$ là $39\mathrm{~cm}$, tổng độ dài hai cạnh $BC$ và $AC$ là $40\mathrm{~cm}$, tổng độ dài hai cạnh $AC$ và $AB$ là $41\mathrm{~cm}$.
+	\oli{4}
+	\loigiai{\\
+		\begin{nscenter}
+			Chu vi hình tam giác $ABC$ là 
+		\[(39+40+41):2\SP=60 ~\mathrm{(cm)}.\]
+		\end{nscenter}
+		\UP \dapso{$60$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 13
+\begin{bt}[\faStar] So sánh tổng chu vi của các hình tam giác và tổng chu vi của các hình tứ giác trong hình vẽ bên dưới?
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			\path
+			(0,0) coordinate (A)
+			+(0:8) coordinate (B)
+			+(90:6) coordinate (D)
+			(B)+(90:6) coordinate (C)
+			($(A)!.5!(B)$) coordinate (M)
+			($(C)!.5!(B)$) coordinate (N)
+			($(D)!.5!(C)$) coordinate (P)
+			($(A)!.5!(D)$) coordinate (Q)
+			(A)--(M) node[midway,below] {\large 4 cm}
+			(B)--(M) node[midway,below] {\large 4 cm}
+			(C)--(P) node[midway,above] {\large 4 cm}
+			(D)--(P) node[midway,above] {\large 4 cm}
+			(M)--(N) node[midway,below,sloped] {\large 5 cm}
+			(P)--(N) node[midway,above,sloped] {\large 5 cm}
+			(P)--(Q) node[midway,above,sloped] {\large 5 cm}
+			(M)--(Q) node[midway,below,sloped] {\large 5 cm}
+			
+			(A)--(Q) node[midway,left] {\large 3 cm}
+			(D)--(Q) node[midway,left] {\large 3 cm}
+			(B)--(N) node[midway,right] {\large 3 cm}
+			(C)--(N) node[midway,right] {\large 3 cm}
+			
+			;
+			
+			\draw (A) rectangle ++(8,6)
+			(M)--(N)--(P)--(Q)--cycle
+			;
+		\end{tikzpicture}
+	\end{center}
+	\oli{7}
+\loigiai{\\
+	\begin{center}
+		Tổng chu vi các hình tam giác là 
+	\[(3+4+5) \times 4=48 ~\mathrm{(cm)}.\]
+	Tổng chu vi các hình tứ giác là 
+	\[(4+4+3+3) \times 2+5 \times 4=48 ~\mathrm{(cm)}.\]
+	Ta có $48=48$. \\[12pt]
+	Vậy tổng chu vi các hình tam giác $=$ tổng chu vi các hình tứ giác.
+	\end{center}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 14
+\begin{bt}
+	[\faStar] Hình tứ giác $ABCD$ có chu vi là $46\mathrm{~cm}$. Tổng độ dài ba cạnh $AB$, $BC$, $CD$ là $30\mathrm{~cm}$, Tổng độ dài hai cạnh $CD$, $DA$ là $26\mathrm{~cm}$. Tính độ dài cạnh $CD$.
+	\oli{7}
+\loigiai{\\
+	\begin{nscenter}
+		Độ dài cạnh $DA$ là \[46-30=16\mathrm{~(cm)}.\]
+		Độ dài cạnh $CD$ là \[26-16\SP=10\mathrm{~(cm)}.\]
+	\end{nscenter}
+	\UP\dapso{$10$ cm}
+	}
+	
+\end{bt}
+
+
+%%==========Bài 15
+\begin{bt}
+	\immini{
+	[\faStar \faStar] Mai dùng 3 hình vuông và 1 hình chữ nhật để ghép thành một hình vuông lớn như hình vẽ bên. Biết chu vi của một hình vuông nhỏ nhất là $16\mathrm{~cm}$. Hỏi chu vi của hình chữ nhật được tô đậm là bao nhiêu xăng-ti-mét?
+	}
+	{
+	\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = 1]
+		\fill[gray!90,opacity=.5] (0,2) rectangle ++(3,1);
+		\draw (0,0) rectangle ++(3,3)
+		(0,2) --++(3,0)
+		(2,0)--++(0,2)
+		(2,1)--++(1,0)
+		;
+	\end{tikzpicture}
+	}
+	\oli{8}
+\loigiai{\\
+	\begin{nscenter}
+		Chiều rộng của hình vuông tô đậm là \[16:4=4\mathrm{~\mathrm{(cm)}}.\]
+	Chiều dài của hình chữ nhật tô đậm là \[4\times 3=12\mathrm{~(cm)}.\]
+	Chu vi hình chữ nhật được tô đậm là \[(12+4)\times2\SP=32~\mathrm{(cm)}.\]
+	\end{nscenter}
+	\UP\dapso{$32$ cm}
+	}
+	
+\end{bt}
+
+
+
+
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

@@ -1,0 +1,699 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{CẤU TRÚC CỦA CHẤT. SỰ CHUYỂN THỂ}
+	{2.6.1.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+
+\begin{center}
+	{\bf TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\[12pt]
+	(\textit{Mỗi câu hỏi thí sinh chỉ chọn một đáp án})\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2611-TN]
+
+%%%==============Cau_1==============%%%
+\begin{ex}
+	Câu nào sau đây nói về chuyển động của phân tử là \textbf{không đúng}?
+	\choice
+	{\True Chuyển động của phân tử là do lực tương tác phân tử gây ra}
+	{Các phân tử chuyển động không ngừng}
+	{Các phân tử chuyển động càng nhanh thì nhiệt độ càng cao}
+	{Các phân tử khí không dao động quanh vị trí cân bằng}
+	\loigiai
+	{
+		Chuyển động không ngừng của các phân tử là do năng lượng nhiệt của chúng. Lực tương tác phân tử quyết định trạng thái (rắn, lỏng, khí) và cấu trúc của vật chất, chứ không phải là nguyên nhân gây ra chuyển động nhiệt.
+	}
+\end{ex}
+%%%==============HetCau_1==============%%%
+
+%%%==============Cau_2==============%%%
+\begin{ex}
+	Câu nào sau đây nói về lực tương tác phân tử là \textbf{không đúng}?
+	\choice
+	{Lực phân tử chỉ đáng kể khi các phân tử ở rất gần nhau}
+	{Lực hút phân tử có thể lớn hơn lực đẩy phân tử}
+	{\True Lực hút phân tử không thể lớn hơn lực đẩy phân tử}
+	{Lực hút phân tử có thể bằng lực đẩy phân tử}
+	\loigiai
+	{
+		Lực tương tác phân tử gồm cả lực hút và lực đẩy. Khi các phân tử ở khoảng cách xa, lực hút chiếm ưu thế. Khi chúng ở rất gần, lực đẩy chiếm ưu thế. Do đó, lực hút có thể lớn hơn lực đẩy ở các khoảng cách trung bình.
+	}
+\end{ex}
+%%%==============HetCau_2==============%%%
+
+%%%==============Cau_3==============%%%
+\begin{ex}
+	Trong các tính chất sau, tính chất nào là của các phân tử chất rắn?
+	\choice
+	{Không có hình dạng cố định}
+	{Chiếm toàn bộ thể tích của bình chứa}
+	{\True Có lực tương tác phân tử lớn}
+	{Chuyển động hỗn loạn không ngừng}
+	\loigiai
+	{
+		Đặc trưng của trạng thái rắn là các phân tử liên kết với nhau rất chặt chẽ bởi lực tương tác mạnh, khiến chúng chỉ có thể dao động quanh các vị trí cân bằng cố định.
+	}
+\end{ex}
+%%%==============HetCau_3==============%%%
+
+%%%==============Cau_4==============%%%
+\begin{ex}
+	Điều nào sau đây đúng khi nói về cấu tạo chất?
+	\choice
+	{Các chất được cấu tạo từ các nguyên tử, phân tử}
+	{Các nguyên tử, phân tử chuyển động hỗn độn không ngừng, các nguyên tử, phân tử chuyển động càng nhanh thì nhiệt độ của vật càng cao}
+	{Các nguyên tử, phân tử đồng thời hút nhau và đẩy nhau}
+	{\True Cả $A$, $B$, $C$ đều đúng}
+	\loigiai
+	{
+		Cả ba phát biểu A, B và C đều là những nội dung cơ bản của thuyết động học phân tử về cấu tạo chất.
+	}
+\end{ex}
+%%%==============HetCau_4==============%%%
+
+%%%==============Cau_5==============%%%
+\begin{ex}
+	Đổ vào ba bình có cùng diện tích đáy một lượng nước như nhau, đun ở điều kiện như nhau thì 
+	\begin{center}
+		
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+			
+			\def\ha{.3}
+			\def\hb{.6}
+			\def\hc{2}
+			\path
+			(0,0) coordinate (1)
+			++(2,0) coordinate (2)
+			++(1,4) coordinate (3)
+			++(-4,0) coordinate (4)
+			($(1)!\ha!(4)$) coordinate (5)
+			($(2)!\ha!(3)$) coordinate (6)
+			
+			(4,0) coordinate (7)
+			++(2,0) coordinate (8)
+			++(-.5,4) coordinate (9)
+			++(-1,0) coordinate (10)
+			
+			($(7)!\hb!(10)$) coordinate (11)
+			($(8)!\hb!(9)$) coordinate (12)
+			
+			(1,0) node[below=.5cm] {\huge $A$}
+			(5,0) node[below=.5cm] {\huge $B$}
+			(9,0) node[below=.5cm] {\huge $C$}
+			
+			;
+			\fill[top color = cyan,bottom color=white]
+			(1)--(2)--(6)--(5)--cycle
+			;
+			\fill[top color = cyan,bottom color=white]
+			(7)--(8)--(12)--(11)--cycle
+			;
+			\fill[top color = cyan,bottom color=white]
+			(8,0)--++(2,0)--++(0,\hc)--++(-2,0)--cycle
+			;
+			
+			\fill [pattern = north west lines] (-1,0) rectangle ++(12,-.2);
+			\draw[thick] (-1,0) -- ++(12,0);
+			
+			
+			
+			
+			\draw[thick]
+			(0,0)--++(2,0)--++(1,4)--++(-4,0)--cycle
+			;
+			
+			\draw[thick]
+			(4,0)--++(2,0)--++(-.5,4)--++(-1,0)--cycle
+			;
+			
+			
+			\draw[thick]
+			(8,0)--++(2,0)--++(0,4)--++(-2,0)--cycle
+			;
+			
+			
+		\end{tikzpicture}
+		
+		
+	\end{center}
+	\choice
+	{\True Bình $A$ sôi nhanh nhất}
+	{Bình $B$ sôi nhanh nhất}
+	{Bình $C$ sôi nhanh nhất}
+	{Ba bình sôi cùng nhau}
+	\loigiai
+	{
+		Vì ba bình chứa cùng một lượng nước và được đun ở điều kiện như nhau (nhận cùng một nhiệt lượng trên một đơn vị thời gian).\\
+		Do bề mặt bình A là lớn nhất nên trong giai đoạn chuyển đầu của quá trình chuyển pha, nhiều phân tử có khả năng thoát ra khỏi pha lỏng cùng lúc hơn nên quá trình sôi ban đầu sẽ nhanh hơn.
+	}
+\end{ex}
+%%%==============HetCau_5==============%%%
+
+%%%==============Cau_6==============%%%
+\begin{ex}
+	Các tính chất nào sau đây là tính chất của chất lỏng?
+	\choice
+	{Các phân tử chuyển động không ngừng theo mọi phương}
+	{\True Hình dạng phụ thuộc bình chứa}
+	{Lực tương tác phân tử yếu}
+	{Các tính chất $A$, $B$, $C$}
+	\loigiai
+	{
+		Một trong những tính chất vĩ mô đặc trưng của chất lỏng là không có hình dạng riêng mà lấy hình dạng của phần bình chứa nó.
+	}
+\end{ex}
+%%%==============HetCau_6==============%%%
+
+%%%==============Cau_7==============%%%
+\begin{ex}
+	\immini{
+		Tại sao khi cầm vào vỏ bình ga mini đang sử dụng ta thường thấy có một lớp nước rất mỏng trên đó?
+	}
+	{
+		\includegraphics[width=1cm]{image/tsa/C1B1-08}
+	}
+	\choice
+	{Do hơi nước từ tay ta bốc ra}
+	{Nước từ trong bình ga thấm ra}
+	{\True Do vỏ bình ga lạnh hơn nhiệt độ môi trường nên hơi nước trong không khí ngưng tụ trên đó}
+	{Cả $B$ và $C$ đều đúng}
+	\loigiai
+	{
+		Khi khí ga từ trong bình thoát ra, nó giãn nở nhanh chóng, làm cho vỏ bình lạnh đi đột ngột. Nhiệt độ của vỏ bình thấp hơn nhiệt độ môi trường, khiến cho hơi nước có sẵn trong không khí bị ngưng tụ thành các giọt nước li ti trên bề mặt vỏ bình.
+	}
+\end{ex}
+%%%==============HetCau_7==============%%%
+
+%%%==============Cau_8==============%%%
+\begin{ex}
+	Các tính chất nào sau đây là tính chất của chất rắn?
+	\choice
+	{Các phân tử chất rắn dao động quanh vị trí cân bằng}
+	{Lực tương tác phân tử mạnh}
+	{Có hình dạng và thể tích xác định}
+	{\True Các tính chất $A$, $B$, $C$}
+	\loigiai
+	{
+		Các phát biểu A, B, và C đều là những đặc tính cơ bản của vật chất ở trạng thái rắn.
+	}
+\end{ex}
+%%%==============HetCau_8==============%%%
+
+%%%==============Cau_9==============%%%
+\begin{ex}
+	Chất rắn vô định hình có đặc tính sau:
+	\choice
+	{\True Đẳng hướng và nóng chảy ở nhiệt độ không xác định}
+	{Dị hướng và nóng chảy ở nhiệt độ xác định}
+	{Dị hướng và nóng chảy ở nhiệt độ không xác định}
+	{Đẳng hướng và nóng chảy ở nhiệt độ xác định}
+	\loigiai
+	{
+		Chất rắn vô định hình (như thủy tinh, nhựa đường) có các tính chất vật lí giống nhau theo mọi hướng (đẳng hướng) và không có nhiệt độ nóng chảy xác định mà mềm dần ra khi bị đun nóng.
+	}
+\end{ex}
+%%%==============HetCau_9==============%%%
+
+%%%==============Cau_10==============%%%
+\begin{ex}
+	Trong các hiện tượng sau đây, hiện tượng nào không liên quan đến sự đông đặc?
+	\choice
+	{Tuyết rơi}
+	{Đúc tượng đồng}
+	{Làm đá trong tủ lạnh}
+	{\True Rèn thép trong lò rèn}
+	\loigiai
+	{
+		Sự đông đặc là quá trình chuyển từ thể lỏng sang thể rắn. Rèn thép là quá trình dùng lực để làm biến dạng vật thể rắn, không phải là sự chuyển thể.
+	}
+\end{ex}
+%%%==============HetCau_10==============%%%
+
+%%%==============Cau_11==============%%%
+\begin{ex}
+	Chất rắn nào dưới đây là chất rắn vô định hình?
+	\choice
+	{\True Thủy tinh}
+	{Băng phiến}
+	{Đường}
+	{Kim loại}
+	\loigiai
+	{
+		Thủy tinh là một chất rắn vô định hình tiêu biểu. Băng phiến, đường, và kim loại đều là các chất rắn kết tinh.
+	}
+\end{ex}
+%%%==============HetCau_11==============%%%
+
+%%%==============Cau_12==============%%%
+\begin{ex}
+	Đặc điểm và tính chất nào dưới đây liên quan đến chất rắn vô định hình?
+	\choice
+	{Có dạng hình học xác định}
+	{Có cấu trúc tinh thể}
+	{Có tính dị hướng}
+	{\True Không có nhiệt độ nóng chảy xác định}
+	\loigiai
+	{
+		Một trong những đặc điểm nhận biết quan trọng nhất của chất rắn vô định hình là chúng không có một nhiệt độ nóng chảy cụ thể mà nóng chảy trong một khoảng nhiệt độ.
+	}
+\end{ex}
+%%%==============HetCau_12==============%%%
+
+%%%==============Cau_13==============%%%
+\begin{ex}
+	Cho đồ thị biểu diễn sự thay đổi nhiệt độ theo thời gian của nước đá như hình vẽ. Thời gian nước đá tan từ phút nào:
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+			\draw[gray!50,xstep = 1, ystep = 1,dashed] (0,-3) grid (9,5);
+			
+			\def\teny{Nhiệt độ ($^\circ$C)}
+			\def\tenx{Thời gian (phút)}
+			\path
+			(0,0) coordinate (1)
+			(6,6) coordinate (2)
+			;
+			\foreach \x/\l in {0/,2/5,4/10,6/15,8/20} \draw[thin] (\x,2pt)--(\x,-2pt) node[below]{$\l$};
+			\foreach \y/\l in {-2/-10,-1/-5,1/5,2/10,3/15,4/20} \draw[thin] (2pt,\y)--(-2pt,\y) node[left]{$\l$};
+			\draw[->] (0,0) node[below left]{$O$}--(9,0) node[above]{\tenx};
+			\draw[->] (0,-3)--(0,5) node[right]{\teny};
+			
+			
+			
+			\draw[ultra thick,orange] 
+			(0,-1.2) .. controls ++(90:.5) and ++(180:.5) .. (2.4,0)--(4,0) .. controls ++(-0:1) and ++(180:1) .. (8,4)
+			
+			;
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\choice
+	{Từ phút thứ $5$ đến phút thứ $10$}
+	{Từ phút thứ $10$ trở đi}
+	{Từ $0$ đến phút thứ $5$}
+	{Từ phút thứ $10$ đến phút thứ $15$}
+	\loigiai
+	{
+		Quá trình nóng chảy của một chất rắn kết tinh (như nước đá) xảy ra ở nhiệt độ không đổi. Trên đồ thị, đây là đoạn nằm ngang ứng với nhiệt độ $0^\circ\text{C}$. Dựa vào các mốc trên trục thời gian, đoạn này tương ứng với khoảng thời gian từ phút thứ 5 đến phút thứ 10.
+	}
+\end{ex}
+%%%==============HetCau_13==============%%%
+
+%%%==============Cau_14==============%%%
+\begin{ex}
+	Trong suốt thời gian sôi, nhiệt độ của chất lỏng
+	\choice
+	{tăng dần lên}
+	{giảm dần đi}
+	{khi tăng khi giảm}
+	{\True không thay đổi}
+	\loigiai
+	{
+		Sự sôi là một quá trình chuyển thể từ lỏng sang khí xảy ra ở một nhiệt độ không đổi (gọi là nhiệt độ sôi) dưới một áp suất cho trước. Toàn bộ nhiệt lượng cung cấp trong quá trình này được dùng để hóa hơi chất lỏng.
+	}
+\end{ex}
+%%%==============HetCau_14==============%%%
+
+\begin{ex}
+	Điều nào sau đây là sai khi nói về sự đông đặc?
+	\choice
+	{Sự đông đặc là quá trình chuyển từ thể lỏng sang thể rắn}
+	{\True Với một chất rắn, nhiệt độ đông đặc luôn nhỏ hơn nhiệt độ nóng chảy}
+	{Trong suốt quá trình đông đặc, nhiệt độ của vật không thay đổi}
+	{Nhiệt độ đông đặc của các chất thay đổi theo áp suất bên ngoài}
+	\loigiai
+	{
+		Đối với mỗi chất kết tinh, nhiệt độ đông đặc và nhiệt độ nóng chảy là như nhau ở một áp suất xác định.
+	}
+\end{ex}
+%%%==============HetCau_15==============%%%
+
+%%%==============Cau_16==============%%%
+\begin{ex}
+	Tốc độ bay hơi của chất lỏng không phụ thuộc vào yếu tố nào sau đây?
+	\choice
+	{\True Thể tích của chất lỏng}
+	{Gió}
+	{Nhiệt độ}
+	{Diện tích mặt thoáng của chất lỏng}
+	\loigiai
+	{
+		Tốc độ bay hơi phụ thuộc vào nhiệt độ, diện tích mặt thoáng và gió trên bề mặt. Nó không phụ thuộc vào tổng thể tích hay khối lượng của chất lỏng.
+	}
+\end{ex}
+%%%==============HetCau_16==============%%%
+
+%%%==============Cau_17==============%%%
+\begin{ex}
+	Chọn câu trả lời đúng. Trong sự nóng chảy và đông đặc của các chất rắn:
+	\choice
+	{Mỗi chất rắn nóng chảy ở một nhiệt độ xác định, không phụ thuộc vào áp suất bên ngoài}
+	{Nhiệt độ đông đặc của chất rắn kết tinh không phụ thuộc áp suất bên ngoài}
+	{\True Mỗi chất rắn kết tinh nóng chảy và đông đặc ở cùng một nhiệt độ xác định trong điều kiện áp suất xác định}
+	{Mỗi chất rắn nóng chảy ở nhiệt độ nào thì cũng sẽ đông đặc ở nhiệt độ đó}
+	\loigiai
+	{
+		Đây là phát biểu đầy đủ và chính xác nhất. Nhiệt độ nóng chảy/đông đặc của chất kết tinh là một hằng số tại một áp suất xác định.
+	}
+\end{ex}
+%%%==============HetCau_17==============%%%
+
+%%%==============Cau_18==============%%%
+\begin{ex}
+	Tính chất nào sau đây \textbf{không phải} là của phân tử?
+	\choice
+	{\True Có lúc đứng yên, có lúc chuyển động}
+	{Chuyển động không ngừng}
+	{Chuyển động càng nhanh thì nhiệt độ của vật càng cao}
+	{Va chạm vào thành bình, gây áp suất lên thành bình}
+	\loigiai
+	{
+		Theo thuyết động học phân tử, các phân tử luôn luôn chuyển động không ngừng (chuyển động nhiệt). Chúng chỉ thực sự đứng yên ở nhiệt độ không tuyệt đối ($0$\,K).
+	}
+\end{ex}
+%%%==============Cau_1==============%%%
+\begin{ex}
+	Tìm câu \textbf{sai}.
+	\choice
+	{Các chất được cấu tạo từ các hạt riêng gọi là nguyên tử, phân tử}
+	{\True Các nguyên tử, phân tử đứng sát nhau và giữa chúng không có khoảng cách}
+	{Lực tương tác giữa các phân tử ở thể rắn lớn hơn lực tương tác giữa các phân tử ở thể lỏng và thể khí}
+	{Các nguyên tử, phân tử chất lỏng dao động xung quanh các vị trí cân bằng không cố định}
+	\loigiai
+	{
+		Theo thuyết cấu tạo chất, giữa các nguyên tử, phân tử luôn có khoảng cách, ngay cả trong chất rắn. Do đó, phát biểu B là sai.
+	}
+\end{ex}
+%%%==============HetCau_1==============%%%
+
+%%%==============Cau_2==============%%%
+\begin{ex}
+	Các tính chất nào sau đây \textbf{không} là tính chất của các phân tử chất lỏng?
+	\choice
+	{Chuyển động không ngừng theo mọi phương}
+	{\True Hình dạng phụ thuộc bình chứa}
+	{Lực tương tác phân tử lớn hơn chất khí}
+	{Lực tương tác phân tử nhỏ hơn chất rắn}
+	\loigiai
+	{
+		"Hình dạng phụ thuộc bình chứa" là tính chất của cả khối chất lỏng (tính chất vĩ mô), không phải là tính chất của một phân tử riêng lẻ. Các phân tử không có hình dạng.
+	}
+\end{ex}
+%%%==============HetCau_2==============%%%
+
+%%%==============Cau_3==============%%%
+\begin{ex}
+	Các tính chất nào sau đây là tính chất của chất rắn?
+	\choice
+	{Các phân tử dao động quanh vị trí cân bằng cố định}
+	{Lực tương tác phân tử mạnh}
+	{Có hình dạng và thể tích xác định}
+	{\True Các tính chất $A$, $B$, $C$}
+	\loigiai
+	{
+		Cả ba phát biểu A, B, và C đều là những đặc tính cơ bản của vật chất ở trạng thái rắn.
+	}
+\end{ex}
+%%%==============HetCau_3==============%%%
+
+%%%==============Cau_4==============%%%
+\begin{ex}
+	Chọn phương án đúng khi nói về các tính chất của chất khí
+	\choice
+	{Bành trướng là chiếm một phần thể tích của bình chứa}
+	{Khi áp suất tác dụng lên một lượng khí tăng thì thể tích của khí tăng đáng kể}
+	{\True Chất khí có tính dễ nén}
+	{Chất khí có khối lượng riêng lớn so với chất rắn và chất lỏng}
+	\loigiai
+	{
+		Do khoảng cách giữa các phân tử rất lớn, chất khí có thể bị nén lại một cách dễ dàng. Các phương án khác sai: khí bành trướng chiếm toàn bộ thể tích, áp suất tăng thì thể tích giảm, và khí có khối lượng riêng nhỏ.
+	}
+\end{ex}
+%%%==============HetCau_4==============%%%
+
+%%%==============Cau_5==============%%%
+\begin{ex}
+	Chọn phương án sai khi nói về các tính chất của chất khí
+	\choice
+	{\True Bành trướng là chiếm một phần thể tích của bình chứa}
+	{Khi áp suất tác dụng lên một lượng khí tăng thì thể tích của khí giảm đáng kể}
+	{Chất khí có tính dễ nén}
+	{Chất khí có khối lượng riêng nhỏ so với chất rắn và chất lỏng}
+	\loigiai
+	{
+		Phát biểu A là sai. Tính chất bành trướng của chất khí có nghĩa là nó luôn chiếm toàn bộ thể tích của bình chứa.
+	}
+\end{ex}
+%%%==============HetCau_5==============%%%
+
+%%%==============Cau_6==============%%%
+\begin{ex}
+	Chất rắn vô định hình có đặc điểm và tính chất là
+	\choice
+	{có tính dị hướng}
+	{có cấu trúc tinh thể}
+	{có dạng hình học xác định}
+	{\True có nhiệt độ nóng chảy không xác định}
+	\loigiai
+	{
+		Chất rắn vô định hình (như thủy tinh) không có nhiệt độ nóng chảy xác định mà mềm dần trong một khoảng nhiệt độ. Chúng cũng có tính đẳng hướng.
+	}
+\end{ex}
+%%%==============HetCau_6==============%%%
+
+%%%==============Cau_7==============%%%
+\begin{ex}
+	Trong các tính chất sau, tính chất nào là của các phân tử chất rắn?
+	\choice
+	{Không có hình dạng cố định}
+	{Chiếm toàn bộ thể tích của bình chứa}
+	{\True Có lực tương tác phân tử lớn}
+	{Chuyển động hỗn loạn không ngừng}
+	\loigiai
+	{
+		Lực tương tác phân tử mạnh là đặc trưng của chất rắn, giữ cho các phân tử liên kết chặt chẽ với nhau trong một cấu trúc nhất định.
+	}
+\end{ex}
+%%%==============HetCau_7==============%%%
+
+%%%==============Cau_8==============%%%
+\begin{ex}
+	Vật rắn tinh thể có đặc tính nào sau đây?
+	\choice
+	{Có cấu trúc tinh thể, có tính dị hướng, có nhiệt độ nóng chảy xác định}
+	{Có cấu trúc tinh thể, có tính đẳng hướng, có nhiệt độ nóng chảy xác định}
+	{Có cấu trúc tinh thể, có tính đẳng hướng hoặc dị hướng, không có nhiệt độ nóng chảy xác đinh}
+	{\True Có cấu trúc mạng tinh thể, có tính đẳng hướng hoặc dị hướng, có nhiệt độ nóng chảy xác định}
+	\loigiai
+	{
+		Đây là mô tả đầy đủ nhất: vật rắn tinh thể có cấu trúc mạng, có nhiệt độ nóng chảy xác định, và có thể đẳng hướng (với vật đa tinh thể) hoặc dị hướng (với vật đơn tinh thể).
+	}
+\end{ex}
+%%%==============HetCau_8==============%%%
+
+%%%==============Cau_9==============%%%
+\begin{ex}
+	Vật nào sau đây \textbf{không} có cấu trúc tinh thể?
+	\choice
+	{\True Chiếc cốc thuỷ tinh}
+	{Hạt muối ăn}
+	{Viên kim cương}
+	{Miếng thạch anh}
+	\loigiai
+	{
+		Thủy tinh là một chất rắn vô định hình, không có cấu trúc tinh thể. Muối ăn, kim cương và thạch anh đều là các chất rắn kết tinh.
+	}
+\end{ex}
+%%%==============HetCau_9==============%%%
+
+%%%==============Cau_10==============%%%
+\begin{ex}
+	Hiện tượng vào mùa đông ở các nước vùng băng tuyết thường xảy ra sự cố vỡ đường ống nước là do:
+	\begin{center}
+		\includegraphics[width=10cm]{image/tsa/C1B1-09}
+		\end{center}
+		\choice
+		{tuyết rơi nhiều đè nặng thành ống}
+		{\True thể tích nước khi đông đặc tăng lên gây ra áp lực lớn lên thành ống}
+		{trời lạnh làm đường ống bị cứng dòn và rạn nứt}
+		{các phương án đưa ra đều sai}
+		\loigiai
+		{
+			Nước là một chất đặc biệt, khi đông đặc thành đá, thể tích của nó tăng lên. Sự gia tăng thể tích này trong một không gian kín của đường ống gây ra một áp suất cực lớn, đủ sức làm vỡ ống.
+		}
+	\end{ex}
+	%%%==============HetCau_10==============%%%
+	
+	%%%==============Cau_11==============%%%
+	\begin{ex}
+		Phát biểu nào sau đây là \textbf{sai} khi nói về sự nóng chảy và sự đông đặc?
+		\choice
+		{Các chất khác nhau sẽ nóng chảy (hay đông đặc) ở nhiệt độ khác nhau}
+		{Đối với một chất nhất định, nếu nóng chảy ở nhiệt độ nào thì sẽ đông đặc ở nhiệt độ ấy}
+		{\True Nhiệt độ của vật sẽ tăng dần trong quá trình nóng chảy và giảm dần trong quá trình đông đặc}
+		{Phần lớn các chất nóng chảy (hay đông đặc) ở một nhiệt độ nhất định}
+		\loigiai
+		{
+			Quá trình nóng chảy và đông đặc của các chất kết tinh xảy ra ở một nhiệt độ không đổi. Nhiệt lượng cung cấp (hoặc lấy đi) được dùng cho quá trình chuyển thể.
+		}
+	\end{ex}
+	%%%==============HetCau_11==============%%%
+	
+	%%%==============Cau_12==============%%%
+	\begin{ex}
+		Trong các câu so sánh nhiệt độ nóng chảy và nhiệt độ đông đặc của nước dưới đây, câu nào \textbf{đúng}?
+		\choice
+		{Nhiệt độ nóng chảy cao hơn nhiệt độ đông đặc}
+		{Nhiệt độ nóng chảy thấp hơn nhiệt độ đông đặc}
+		{Nhiệt độ nóng chảy có thể cao hơn, cũng có thể thấp hơn nhiệt độ đông đặc}
+		{\True Nhiệt độ nóng chảy bằng nhiệt độ đông đặc}
+		\loigiai
+		{
+			Đối với một chất tinh khiết ở một áp suất nhất định, nhiệt độ nóng chảy và nhiệt độ đông đặc là bằng nhau. Đối với nước, đó là $0^\circ\text{C}$ (ở áp suất chuẩn).
+		}
+	\end{ex}
+	%%%==============HetCau_12==============%%%
+	
+	%%%==============Cau_13==============%%%
+	\begin{ex}
+		Nhiệt độ đông đặc của rượu là $-117^\circ$C, của thủy ngân là $-38{,}83^\circ$C. Ở xứ lạnh người ta dùng nhiệt kế rượu hay nhiệt kế thủy ngân? Vì sao?
+		\begin{center}
+			\includegraphics[width=10cm]{image/tsa/C1B1-10}
+		\end{center}
+		\choice
+		{Dùng nhiệt kế thủy ngân vì nhiệt kế thủy ngân rất chính xác}
+		{Dùng nhiệt kế thủy ngân vì nhiệt độ đông đặc của thủy ngân cao hơn nhiệt độ đông đặc của rượu}
+		{Dùng nhiệt kế thủy ngân vì ở âm vài chục $^\circ$C rượu bay hơi hết}
+		{\True Dùng nhiệt kế rượu vì nhiệt kế rượu có thể đo nhiệt độ môi trường $-50^\circ$C}
+		\loigiai
+		{
+			Ở các xứ lạnh, nhiệt độ có thể xuống dưới $-38{,}83^\circ$C, làm thủy ngân bị đông đặc và không thể sử dụng để đo. Rượu có nhiệt độ đông đặc rất thấp ($-117^\circ$C) nên vẫn ở thể lỏng và có thể đo được nhiệt độ rất thấp.
+		}
+	\end{ex}
+	%%%==============HetCau_13==============%%%
+	
+	%%%==============Cau_14==============%%%
+	\begin{ex}
+		Khi trời lạnh, ô tô có bật điều hòa và đóng kín cửa, hành khách ngồi trên ô tô thấy hiện tượng gì?
+		\begin{center}
+			\includegraphics[width=10cm]{image/tsa/C1B1-11}
+		\end{center}
+		\choice
+		{Nước bốc hơi trên xe}
+		{\True Hơi nước ngưng tụ tạo thành giọt nước phía trong kính xe}
+		{Hơi nước ngưng tụ tạo thành giọt nước phía ngoài kính xe}
+		{Không có hiện tượng gì}
+		\loigiai
+		{
+			Không khí bên trong xe ấm và chứa nhiều hơi nước từ hơi thở của hành khách. Kính xe lạnh do tiếp xúc với không khí lạnh bên ngoài. Khi không khí ấm bên trong tiếp xúc với mặt kính lạnh, hơi nước sẽ ngưng tụ thành những giọt nước li ti ở mặt trong của kính.
+		}
+	\end{ex}
+	%%%==============HetCau_14==============%%%
+	
+	%%%==============Cau_15==============%%%
+	\begin{ex}
+		Trường hợp nào sau đây \textbf{không} liên quan đến sự nóng chảy và đông đặc?
+		\choice
+		{Ngọn nến vừa tắt}
+		{Ngọn nến đang cháy}
+		{Cục nước đá lấy ra khỏi tủ lạnh}
+		{\True Ngọn đèn dầu đang cháy}
+		\loigiai
+		{
+			Ngọn đèn dầu cháy là một phản ứng hóa học (sự oxi hóa). Các trường hợp còn lại đều liên quan đến sáp nến hoặc nước đá nóng chảy hoặc đông đặc lại.
+		}
+	\end{ex}
+	%%%==============HetCau_15==============%%%
+	
+	%%%==============Cau_16==============%%%
+	\begin{ex}
+		Mây được tạo thành từ
+		\choice
+		{nước bay hơi}
+		{khói}
+		{nước đông đặc}
+		{\True hơi nước ngưng tụ}
+		\loigiai
+		{
+			Mây là tập hợp của các giọt nước rất nhỏ hoặc các tinh thể băng được tạo thành khi hơi nước trong không khí ở trên cao lạnh đi và ngưng tụ lại.
+		}
+	\end{ex}
+	%%%==============HetCau_16==============%%%
+	
+	%%%==============Cau_17==============%%%
+	\begin{ex}
+		Dựa vào đồ thị dưới đây, hãy cho biết thời gian nước đá đông đặc từ phút nào:
+		\begin{center}
+			\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+				\draw[gray!50,xstep = 1, ystep = 1,dashed] (0,0) grid (5,4);
+				
+				\def\teny{Nhiệt độ ($^\circ$C)}
+				\def\tenx{Thời gian (phút)}
+				\path
+				(0,0) coordinate (1)
+				(6,6) coordinate (2)
+				;
+				\foreach \x/\l in {0/,1/6,2/12,3/18} \draw[thin] (\x,2pt)--(\x,-2pt) node[below]{$\l$};
+				\foreach \y/\l in {0/-4,1/0,2/4,3/8} \draw[thin] (2pt,\y)--(-2pt,\y) node[left]{$\l$};
+				\draw[->] (0,0) node[below]{$O$}--(5,0) node[above]{\tenx};
+				\draw[->] (0,0)--(0,4) node[above right]{\teny};
+				
+				
+				
+				\draw[ultra thick,cyan] 
+				(0,3)--++(1,-2)--++(1,0)--++(1,-1)
+				;
+			\end{tikzpicture}
+		\end{center}
+		\choice
+		{Từ phút thứ $6$ đến phút thứ $18$}
+		{Từ phút thứ $12$ trở đi}
+		{Từ $0$ đến phút thứ $6$}
+		{\True Từ phút thứ $6$ đến phút thứ $12$}
+		\loigiai
+		{
+			Quá trình đông đặc xảy ra ở nhiệt độ không đổi. Trên đồ thị, đoạn nằm ngang ứng với nhiệt độ $0^\circ\text{C}$ là quá trình đông đặc. Đoạn này kéo dài từ phút thứ 6 đến phút thứ 12.
+		}
+	\end{ex}
+	%%%==============HetCau_17==============%%%
+	
+	%%%==============Cau_18==============%%%
+	\begin{ex}
+		Dựa vào đồ thị dưới đây, hãy cho biết thời gian từ phút $0$ đến $6$ chất này ở thể nào?
+		\begin{center}
+			\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+				\draw[gray!50,xstep = 1, ystep = 1,dashed] (0,0) grid (5,4);
+				
+				\def\teny{Nhiệt độ ($^\circ$C)}
+				\def\tenx{Thời gian (phút)}
+				\path
+				(0,0) coordinate (1)
+				(6,6) coordinate (2)
+				;
+				\foreach \x/\l in {0/,1/6,2/12,3/18} \draw[thin] (\x,2pt)--(\x,-2pt) node[below]{$\l$};
+				\foreach \y/\l in {0/-4,1/0,2/4,3/8} \draw[thin] (2pt,\y)--(-2pt,\y) node[left]{$\l$};
+				\draw[->] (0,0) node[below]{$O$}--(5,0) node[above]{\tenx};
+				\draw[->] (0,0)--(0,4) node[above right]{\teny};
+				
+				
+				
+				\draw[ultra thick,cyan] 
+				(0,3)--++(1,-2)--++(1,0)--++(1,-1)
+				;
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		\choice
+		{Rắn}
+		{\True Lỏng}
+		{Hơi}
+		{Không xác định được}
+		\loigiai
+		{
+			Từ phút $0$ đến phút $6$, đồ thị cho thấy chất đang nguội dần từ nhiệt độ $8^\circ\text{C}$ xuống $0^\circ\text{C}$. Vì quá trình đông đặc (chuyển sang thể rắn) bắt đầu ở phút thứ 6 (tại $0^\circ\text{C}$), nên trong khoảng thời gian trước đó, chất phải ở thể lỏng.
+		}
+	\end{ex}
+\Closesolutionfile{ans}
+

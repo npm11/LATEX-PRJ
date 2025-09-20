@@ -1,0 +1,372 @@
+\begin{name}{DẠNG BÀI}
+	{NHẬN BIẾT XÁC SUẤT CÓ ĐIỀU KIỆN}
+	{1.5.3.3.1}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\Huge \fmmfamily PHƯƠNG PHÁP}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\begin{itemize}
+	\item Cho hai biến cố $A$ và $B$. Xác suất của biến cố $B$ khi biến cố $A$ đã xảy ra được gọi là \textbf{xác suất của $B$ với điều kiện $A$}, kí hiệu là $\mathrm{P}(B \mid A)$.
+	\item Sử dụng định nghĩa để tính xác suất có điều kiện (áp dụng với các bài có thể tìm được số phần tử của các biến cố).
+\end{itemize}
+\begin{center}{\Huge \fmmfamily VÍ DỤ MẪU}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+%%%=============VD_1=============%%%
+\begin{vd}%[CKP, Mức độ 1]
+	%[2D5H1-2]
+	Một hộp có $5$ viên bi cùng kích thước và khối lượng, trong đó có $3$ viên bi màu đỏ và $2$ viên bi màu xanh. Lấy ngẫu nhiên lần lượt $2$ viên bi và không hoàn lại. Tính xác suất để lấy được viên bi thứ hai có màu xanh, biết rằng viên bi thứ nhất có màu đỏ.
+	\loigiai{
+		Gọi
+		\begin{itemize}
+			\item  $A$ là biến cố \lq\lq Lấy được viên bi thứ hai có màu xanh\rq\rq;
+			\item  $B$ là biến cố \lq\lq Lấy được viên bi thứ nhất có màu đỏ\rq\rq.
+		\end{itemize}
+		Khi đó xác suất để lấy được viên bi thứ hai có màu xanh, biết rằng viên bi thứ nhất có màu đỏ chính là xác suất của $A$ với điều kiện $B$.\\
+		Vì một viên bi đỏ đã được lấy ra ở lần thứ nhất nên trong hộp còn lại $4$ viên bi, trong đó có $2$ viên bi xanh.\\
+		Từ đó ta có $\mathrm{P}(A \mid B)=\dfrac{2}{4}=0{,}5$.\\
+		Vậy xác suất để lấy được viên bi thứ hai có màu xanh, biết rằng viên bi thứ nhất có màu đỏ là $0{,}5$.
+	}
+\end{vd}
+%%%=============VD_2=============%%%
+\begin{vd}%[CTST, Mức độ 2]
+	%[2D5H2-2]
+	Câu lạc bộ cờ của nhà trường gồm $35$ thành viên, mỗi thành viên biết chơi ít nhất một trong hai môn cờ vua hoặc cờ tướng. Biết rằng có $25$ thành viên biết chơi cờ vua và $20$ thành viên biết chơi cờ tướng. Chọn ngẫu nhiên $1$ thành viên của câu lạc bộ. Tính xác suất thành viên được chọn biết chơi cờ vua, biết rằng thành viên đó biết chơi cờ tướng.
+	\choice
+	{$0{,}3$}
+	{$0{,}4$}
+	{\True $0{,}5$}
+	{$0{,}6$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Thành viên được chọn biết chơi cờ tướng\rq\rq \,và $B$ là biến cố \lq\lq Thành viên được chọn biết chơi cờ vua\rq\rq.\\
+		Số thành viên của câu lạc bộ biết chơi cả hai môn cờ là $20+25-35=10$.\\
+		Do đó, trong số $20$ thành viên biết chơi cờ tướng, có đúng $10$ thành viên biết chơi cờ vua.\\
+		Vậy nên xác suất thành viên được chọn biết chơi cờ vua, biết rằng thành viên đó biết chơi cờ tướng là $\mathrm{P}(B \mid A)=\dfrac{10}{20}=0{.}5$.
+	}
+\end{vd}
+%%%=============VD_3=============%%%
+\begin{vd}%[CTST]
+	%[2D5H2-2]
+	Một hộp chứa ba tấm thẻ cùng loại được ghi số lần lượt từ $1$ đến $3$. Bạn Hà lấy ra một cách ngẫu nhiên một thẻ từ hộp, bỏ thẻ đó ra ngoài và lại lấy ra một cách ngẫu nhiên thêm một thẻ nữa. Xét các biến cố:\\
+	$A$ : \lq\lq Thẻ lấy ra lần thứ nhất ghi số 1\rq\rq;\\
+	$B$ :  \lq\lq Thẻ lấy ra lần thứ nhất ghi số 2\rq\rq;\\
+	$C$ :  \lq\lq Thẻ lấy ra lần thứ hai ghi số lẻ\rq\rq.
+	\choiceTF
+	{\True Không gian mẫu của phép thử có số kết quả là $6$}
+	{Tập hợp các kết quả thuận lợi cho biến cố $A$, $B$, $C$ lần lượt là $\{(1 ; 2) ;\,(1 ; 3)\}$; $\{(2 ; 1) ;\,(2 ; 3)\}$; $\{(3 ; 1) ;\,(1 ; 3) ;\,(2 ; 3)\}$}
+	{Xác suất để thẻ lấy ra lần thứ hai ghi số lẻ, biết rằng thẻ lấy ra lần thứ nhất ghi số $1$ là $\dfrac{1}{3}$}
+	{\True Xác suất để thẻ lấy ra lần thứ hai ghi số lẻ, biết rằng thẻ lấy ra lần thứ nhất ghi số $2$ là $1$}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Không gian mẫu của phép thử
+			\[
+			\Omega=\{(1 ; 2) ;(1 ; 3) ;(2 ; 1) ;(2 ; 3) ;(3 ; 1) ;(3 ; 2)\},
+			\]
+			trong đó $(i ; j)$ là kết quả lần thứ nhất lấy được thẻ ghi số $i$, lần thứ hai lấy được thẻ ghi số $j$.\\
+			Do đó không gian mẫu của phép thử có số kết quả là $6$.
+			\item Tập hợp các kết quả thuận lợi cho biến cố $C$ là $\{(2 ; 1) ;\,(3 ; 1) ;\,(1 ; 3) ;\,(2 ; 3)\}$.
+			\item Khi biến cố $A$ xảy ra thì kết quả của phép thử là $(1 ; 2)$ hoặc $(1 ; 3)$. Trong hai kết quả đồng khả năng này chỉ có kết quả $(1 ; 3)$ là thuận lợi cho biến cố $C$.\\
+			Vậy xác suất để thẻ lấy ra lần thứ hai ghi số lẻ, biết rằng thẻ lấy ra lần thứ nhất ghi số 1 là $\mathrm{P}(C \mid A)=\dfrac{1}{2}$
+			\item Khi biến cố $B$ xảy ra thì kết quả của phép thử là $(2 ; 1)$ hoặc $(2 ; 3)$. Cả hai kết quả này đều thuận lợi cho biến cố $C$.\\
+			Vậy xác suất để thẻ lấy ra lần thứ hai ghi số lẻ, biết rằng thẻ lấy ra lần thứ nhất ghi số 2 là $\mathrm{P}(C \mid B)=1$.
+		\end{enumerate}
+	}
+\end{vd}
+%%%=============VD_4=============%%%
+\begin{vd}%[KNTT, Mức độ 1]
+	%[2D5H2-2]
+	Một hộp có $20$ viên bi trắng và $10$ viên bi đen, các viên bi có cùng kích thước và khối lượng. Bạn Bình lấy ngẫu nhiên một viên bi trong hộp, không trả lại. Sau đó bạn An lấy ngẫu nhiên một viên bi trong hộp đó.\\
+	Gọi $A$ là biến cố: \lq\lq An lấy được viên bi trắng\rq\rq\; $B$ là biến cố: \lq\lq Bình lấy được viên bi trắng\rq\rq. Biết rằng $\mathrm{P}(A\mid B)$ sau khi làm tròn đến hàng phần trăm có dạng $0{,}\overline{ab}$. Hãy tính $a+b$.
+	\par\shortans{$12$}
+	\loigiai{
+		Nếu $B$ xảy ra tức là Bình lấy được viên bi trắng. \\
+		Khi đó, trong hộp còn lại $29$ viên bi với $19$ viên bi trắng và $10$ viên bi đen.\\
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{19}{29}\approx 0{,}66$.\\
+		Do đó $a=6$ và $b=6$.\\
+		Vậy $a+b=12$.
+	}
+\end{vd}
+%BÀI TẬP TỰ LUẬN
+\newpage
+\begin{center}{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\textit{Thí sinh trình bày lời giải chi tiết.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+%%%=============BT_1=============%%%
+\begin{bt}%%[2D5H1-2]
+	Có hai hộp chứa các thẻ được đánh số. Hộp thứ nhất có các thẻ được đánh số từ $1$ đến $4$, hộp thứ hai có các thẻ được đánh số từ $5$ đến $6$. Các thẻ có cùng kích thước và khối lượng. Bạn Phương lấy ngẫu nhiên một thẻ từ hộp thứ nhất bỏ vào hộp thứ hai. Sau đó bạn lại lấy ngẫu nhiên một thẻ từ hộp thứ hai. Liệt kê các kết quả của phép thử biết lần thứ nhất bạn Phương lấy được một thẻ đánh số chẵn.
+	\loigiai{
+		Vì đã biết lần thứ nhất bạn Phương lấy được một thẻ đánh số chẵn. Nghĩa là lúc đó bạn Phương có thể lấy được thẻ đánh số $2$ hoặc $4$.\\
+		Nếu bạn Phương lấy được thẻ đánh số $2$ và bỏ vào hộp thứ hai, thì lúc này trong hộp thứ hai có các thẻ đánh số từ $5$ đến $6$ và $2$. Do đó ta có các khả năng $(2;5),(2;6),(2;7),(2;2)$.\\
+		Tương tự như vậy nếu bạn Phương lấy được thẻ đánh số $4$, ta có các khả năng $(4;5),(4;6),(4,7),(4,4)$.\\
+		Vậy các kết quả của phép thử biết lần thứ nhất bạn Phương lấy được một thẻ đánh số chẵn là $(2;5),(2;6),(2;7),(2;2),(4;5),(4;6),(4,7),(4,4)$.
+	}
+\end{bt}
+%%%=============BT_2=============%%%
+\begin{bt}%%[2D5H1-2]
+	Trong một hộp kín có $7$ chiếc bút bi xanh và $5$ chiếc bút bi đen, các chiếc bút có cùng kích thước và khối lượng. Bạn Sơn lấy ngẫu nhiên một chiếc bút bi trong hộp, không trả lại. Sau đó Tùng lấy ngẫu nhiên một trong $11$ chiếc bút còn lại. Tính xác suất để Tùng lấy được bút bi xanh nếu biết rằng Sơn đã lấy được bút bi đen.
+	\loigiai{
+		Sau khi Sơn lấy được bút bi đen thì trong hộp kín còn lại $7$ chiếc bút bi xanh và $5$ chiếc bút bi đen.\\
+		Vậy xác suất để Tùng lấy được bút bi xanh là $\dfrac{7}{11}$.
+	}
+\end{bt}
+%%%=============BT_3=============%%%
+\begin{bt}%%[2D5H1-2]
+	Một hộp có $20$ viên bi trắng và 10 viên bi đen, các viên bi có cùng kích thước và khối lượng. Bạn Bình lấy ngẫu nhiên một viên bi trong hộp, không trả lại. Sau đó bạn An lấy ngẫu nhiên một viên bi trong hộp đó.\\
+	Gọi $A$ là biến cố: \lq\lq An lấy được viên bi trắng\rq\rq; $B$ là biến cố: \lq\lq Bình lấy được viên bi trắng\rq\rq. Tính $P\left(A\mid B\right)$.
+	\loigiai{
+		$B$ xảy ra tức là Bình lấy được viên bi trắng.\\
+		Khi đó trong hộp còn lại $29$ viên bi với $19$ viên bi trắng và $10$ viên bi đen.\\
+		Vậy $\mathrm{P}(A\mid\overline{B})=\dfrac{19}{29}$.
+	}
+\end{bt}
+%%%=============BT_4=============%%%
+\begin{bt}%%[2D5H1-2]
+	Một hộp có $20$ viên bi trắng và 10 viên bi đen, các viên bi có cùng kích thước và khối lượng. Bạn Bình lấy ngẫu nhiên một viên bi trong hộp, không trả lại. Sau đó bạn An lấy ngẫu nhiên một viên bi trong hộp đó.\\
+	Gọi $A$ là biến cố: \lq\lq An lấy được viên bi trắng\rq\rq; $B$ là biến cố: \lq\lq Bình lấy được viên bi trắng\rq\rq. Tính $P\left(A\mid\overline{B}\right)$.
+	\loigiai{
+		Nếu $\overline{B}$ xảy ra tức là Bình lấy được viên bi đen.\\
+		Khi đó trong hộp còn lại $29$ viên bi với $20$ viên bi trắng và $9$ viên bi đen.\\
+		Vậy $\mathrm{P}(A\mid\overline{B})=\dfrac{20}{29}$.
+	}
+\end{bt}
+%%%=============BT_5=============%%%
+\begin{bt}%%[2D5H1-2]
+	Hộp thứ nhất chứa $4$ viên bi xanh và $3$ viên bi đỏ. Hộp thứ hai chứa $3$ viên bi xanh và $5$ viên bi đỏ. Các viên bi có cùng kích thước và khối lượng. Bạn Thanh lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ vào hộp thứ hai, sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra ở lần thứ hai là viên bi đỏ, biết viên bi lấy ra ở lần thứ nhất là viên bi xanh.
+	\loigiai{
+		$A$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ hai là viên bi đỏ\rq\rq; $B$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ nhất là viên bi xanh\rq\rq.\\
+		Biến cố $B$ xảy ra, nghĩa là lần thứ nhất lấy $1$ viên bi xanh và bỏ vào hộp thứ hai. Khi đó trong hộp thứ hai sẽ có $4$ viên bi xanh và $5$ viên bi đỏ.\\
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{5}{9}$.
+	}
+\end{bt}
+%%%=============BT_6=============%%%
+\begin{bt}%%[2D5H1-2]
+	Hộp thứ nhất chứa $4$ viên bi xanh và $3$ viên bi đỏ. Hộp thứ hai chứa $3$ viên bi xanh và $5$ viên bi đỏ. Các viên bi có cùng kích thước và khối lượng. Bạn Thanh lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ vào hộp thứ hai, sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra ở lần thứ hai là viên bi đỏ, biết viên bi lấy ra ở lần thứ nhất là viên bi đỏ.
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq viên bi lấy ra lần thứ hai là viên bi đỏ\rq\rq; $B$ là biến cố \lq\lq viên bi lấy ra lần thứ hai là viên bi đỏ\rq\rq.\\
+		Biến cố $B$ xảy ra, nghĩa là lần thứ nhất lấy được viên bi đỏ và bỏ vào hộp thứ hai. Khi đó trong hộp thứ hai sẽ có $3$ viên bi xanh và $6$ viên bi đỏ.\\
+		Vậy $\mathrm{P}(A \mid B)= \dfrac{6}{9}=\dfrac{2}{3}$.
+	}
+\end{bt}
+%BÀI TẬP TRẮC NGHIỆM NHIỀU LỰA CHỌN
+\newpage
+\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/15331-TN]
+\setcounter{ex}{0}
+
+%%%=============EX_1=============%%%
+\begin{ex}%[Mức độ 1]
+	%[2D5H1-2]
+	Từ một hộp có $4$ tấm thẻ cùng loại được ghi số lần lượt từ $1$ đến $4$. Bạn Tiên lấy ra một cách ngẫu nhiên một thẻ từ hộp, bỏ thẻ đó ra ngoài và lại lấy ra một cách ngẫu nhiên thêm một thẻ nữa. Xét biến cố $A$ là  \lq\lq thẻ lấy ra lần thứ nhất ghi số $1$\rq\rq. Số các kết quả thuận lợi của biến cố $A$ là
+	\choice
+	{$1$}
+	{$4$}
+	{\True $3$}
+	{$2$}
+	\loigiai{
+		Tập hợp các kết quả thuận lợi của biến cố $A$ là $\left\{ (1;2); (1;3); (1;4)\right\}$.\\
+		Vậy $n(A)=3$.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}%[Mức độ 1]
+	%[2D5H1-2]
+	Từ một hộp có $4$ viên bi xanh cùng kích thước và khối lượng được đánh số lần lượt từ $1$ đến $4$. Bạn Phúc lấy ra một cách ngẫu nhiên một viên bi từ hộp, bỏ viên bi đó ra ngoài và lại lấy ra một cách ngẫu nhiên thêm một viên bi nữa. Xét biến cố $A$ là  \lq\lq viên bi lấy ra lần thứ hai ghi số lẻ\rq\rq. Số các kết quả thuận lợi của biến cố $A$ là
+	\choice
+	{$8$}
+	{\True $6$}
+	{$4$}
+	{$2$}
+	\loigiai{
+		Tập hợp các kết quả thuận lợi của biến cố $A$ là \[\left\{ (1;3); (3;1); (2;1); (2;3); (4;1); (4;3)\right\}.\]
+		Vậy $n(A)=6$.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}%[Mức độ 2]
+	%[2D5H2-2]
+	Hộp thứ nhất chứa $2$ viên bi xanh và $1$ viên bi đỏ. Hộp thứ hai chứa $2$ viên bi xanh và $3$ viên bi đỏ. Các viên bi có cùng kích thước và khối lượng. Bạn Thanh lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ vào hộp thứ hai, sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra ở lần thứ hai là viên bi đỏ, biết viên bi lấy ra ở lần thứ nhất là viên bi xanh.
+	\choice
+	{\True $\dfrac{1}{2}$}
+	{$\dfrac{1}{3}$}
+	{$\dfrac{4}{9}$}
+	{$\dfrac{3}{4}$}
+	\loigiai{
+		Gọi $A$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ hai là viên bi đỏ\rq\rq; $B$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ nhất là viên bi xanh\rq\rq.\\
+		Biến cố $B$ xảy ra, nghĩa là lần thứ nhất lấy $1$ viên bi xanh và bỏ vào hộp thứ hai. Khi đó trong hộp thứ hai sẽ có $3$ viên bi xanh và $3$ viên bi đỏ.\\
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{3}{6}=\dfrac{1}{2}$.
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}%[Mức độ 2]
+	%[2D5H2-2]
+	Hộp thứ nhất chứa $6$ viên bi đánh số từ $1$ đến $6$. Hộp thứ hai chứa $8$ viên bi đánh số từ $7$ đến $11$. Các viên bi có cùng kích thước và khối lượng. Bạn Phong lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ vào hộp thứ hai, sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra ở lần thứ hai là viên bi đánh số lẻ, biết viên bi lấy ra ở lần thứ nhất là viên bi đánh số chẵn.
+	\choice
+	{\True $1$}
+	{$4$}
+	{$3$}
+	{$2$}
+	\loigiai{
+		Gọi $A$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ hai đánh số lẻ\rq\rq; $B$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ nhất đánh số chẵn\rq\rq.\\
+		Biến cố $B$ xảy ra, nghĩa là lần thứ nhất lấy $1$ viên bi đánh số chẵn và bỏ vào hộp thứ hai. Khi đó trong hộp thứ hai sẽ có $3$ viên bi đánh số chẵn và $3$ viên bi đánh số lẻ.\\
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{3}{6}=\dfrac{1}{2}$.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}%[Mức độ 3]
+	%[2D5H3-2]
+	Một lớp học có $40$ học sinh, trong đó có $25$ bạn học sinh đạt điểm giỏi môn Toán, $14$ bạn học sinh đạt điểm giỏi môn Lý và $4$ bạn học sinh không đạt điểm giỏi cả hai môn. Chọn ngẫu nhiên một học sinh của lớp học này. Xác suất để học sinh được chọn giỏi môn Toán, biết rằng học sinh đó giỏi môn Lý là
+	\choice
+	{$\dfrac{7}{20}$}
+	{\True $\dfrac{1}{7}$}
+	{$\dfrac{14}{37}$}
+	{$\dfrac{1}{10}$}
+	\loigiai{
+		Gọi $A$ là biến cố: \lq\lq học sinh được chọn giỏi môn Toán\rq\rq; $B$ là biến cố: \lq\lq học sinh được chọn giỏi môn Lý\rq\rq.\\
+		Số học sinh trong lớp giỏi ít nhất một trong hai môn Toán hoặc Lý là $40-3=37$.\\
+		Số học sinh trong lớp giỏi cả hai môn Toán và Lý là $25+14-37=2$.\\
+		Biến cố $B$ xảy ra, nghĩa là học sinh chọn đã giỏi môn Lý, trong $14$ học sinh có thể chọn có $2$ kết quả thuận lợi để chọn được học sinh giỏi môn Toán.
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{2}{14}=\dfrac{1}{7}$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+%TRẮC NGHIỆM ĐÚNG SAI
+\newpage
+\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+	\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ansbook}[Ansbook/15331-TF]
+\setcounter{ex}{0}
+
+%%%=============EX_6=============%%%
+\begin{ex}%%[2D5H2-2]
+	Một vòng quay được chia thành $12$ phần bằng nhau và được đánh số từ $1$ đến $12$ như hình vẽ bên dưới.
+	\begin{center}
+		\begin{tikzpicture}
+			\pie[text=inside, hide number]{8.333/1, 8.333/2, 8.333/3, 8.333/4, 8.333/5, 8.333/6, 8.333/7, 8.333/8, 8.333/9, 8.333/10, 8.333/11, 8.333/12}
+			\path
+			(0,0) coordinate (O)
+			(1.5,1.5) coordinate (A)
+			;
+			\draw [line width=2pt,color=red, ->] (O)--(A);
+			\foreach \x/\g in {O/90} \draw[fill=black] (\x) circle (.05) +(\g:.3) node {}
+			;
+		\end{tikzpicture}
+	\end{center}
+	Xét phép thử An và Bình lần lượt quay vòng quay trên.\\
+	Gọi $A$ là biến cố \lq\lq An quay được số chia hết cho $3$\rq\rq; $B$ là biến cố \lq\lq An quay được số chia hết cho $5$\rq\rq; $C$ là biến cố \lq\lq Bình quay được số chẵn\rq\rq
+	\choiceTF
+	{Không gian mẫu của phép thử có số kết quả là $24$}
+	{\True Số kết quả thuận lợi cho biến cố $A$, $B$, $C$ lần lượt là $48$, $24$, $72$}
+	{Xác suất để Bình quay được số chẵn, biết An quay được số chia hết cho $3$ là $\dfrac{1}{6}$}
+	{Xác suất để An quay được số chia hết cho $5$, biết Bình quay được số lẻ là $\dfrac{1}{12}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Khi An quay thì có $12$ khả năng xảy ra. Khi Bình quay thì có $12$ khả năng xảy ra. Theo quy tắc nhân có $12\cdot 12 =144$ khả năng xảy ra.\\
+			Do đó $n(\Omega) = 144$.
+			\itemch Xét biết cố $A$, An quay được số chia hét cho $3$ thì có $4$ khả năng. Bình quay một số ngẫu nhiên có $12$ khả năng. Theo quy tắc nhân có $4 \cdot 12 = 48$ khả năng. Do đó $n(A)=48$.\\
+			Xét biến cố $B$, An quay được số chia hết cho $5$ có $2$ khả năng. Bình quay một số ngẫu nhiên có $12$ khả năng. Theo quy tắc nhân có $2 \cdot 12 = 24$ khả năng. Do đó $n(B)=24$.\\
+			Xét biến cố $C$, An quay một số ngẫu nhiên có $12$ khả năng. Bình quay một số chẵn có $6$ khả năng. Theo quy tắc nhân có $12 \cdot 6 = 72$ khả năng. Do đó $n(C)=72$.
+			\itemch Khi An quay được số chia hết cho $3$ thì số khả năng Bình quay được số chẵn là $6$ khả năng. Do đó xác suất để Bình quay được số chẵn biết An quay được số chia hết cho $3$ là $\dfrac{6}{12}=\dfrac{1}{2}$.
+			\itemch Khi Bình quay được số lẻ thì số khả năng An quay được số chia hết cho $5$ là $2$ khả năng. Do đó xác suất để An quay được số chia hết cho $5$, biết Bình quay được số lẻ là $\dfrac{2}{12}=\dfrac{1}{6}$.
+		\end{itemchoice}
+	}
+\end{ex}
+%%%=============EX_7=============%%%
+\begin{ex}%%[2D5H3-2]
+	Một lớp có $35$ học sinh trong đó có $20$ học sinh nam và $15$ học sinh nữ. Đầu tiên giáo viên chủ nhiệm chọn một học sinh để phụ giáo viên đem các đề cương cho các bạn học sinh, tuy nhiên vì số lượng đề cương quá nhiều nên giáo viên lại gọi tiếp một bạn học sinh nữa.\\
+	Gọi $A$ là biến cố \lq\lq Bạn học sinh thứ nhất được chọn là một học sinh nam\rq\rq; $B$ là biến cố \lq\lq Bạn học sinh thứ hai được chọn là một bạn học sinh nam\rq\rq.
+	\choiceTF
+	{\True Không gian mẫu của phép thử có số kết quả là $1190$}
+	{Số kết quả thuận lợi của biến cố $B$ là $19$}
+	{\True Xác suất để bạn học sinh thứ hai là một học sinh nam, biết bạn học sinh thứ nhất cũng là một học sinh nam là $\dfrac{19}{34}$}
+	{Xác suất để bạn học sinh thứ nhất là một học sinh nữ, biết bạn học sinh thứ hai là một học sinh nam là $\dfrac{1}{2}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Chọn $1$ học sinh trong $35$ học sinh có $35$ cách.\\
+			Chọn $1$ học sinh trong $34$ học sinh còn lại có $34$ cách.\\
+			Theo quy tắc nhân có $34 \cdot 35 = 1190$ cách.
+			\itemch TH1: Chọn $1$ học sinh nam trong $20$ học sinh nam có $20$ cách.\\
+			Chọn $1$ học sinh nam trong $19$ học sinh nam còn lại có $19$ cách.\\
+			Theo quy tắc nhân có $20 \cdot 19= 380$ cách.\\
+			TH2: Chọn $1$ học sinh nữ trong $15$ học sinh nữ có $15$ cách.\\
+			Chọn $1$ học sinh nam trong $20$ học sinh nam có $20$ cách.\\
+			Theo quy tắc nhân có $15\cdot 20 = 300 $ cách.\\
+			Theo quy tắc cộng có $380 + 300 = 680$ cách.\\
+			Vậy $n(B)=680$.
+			\itemch Biến cố $A$ xảy ra, nghĩa là chọn $1$ bạn học sinh nam. Lúc này còn $19$ học sinh nam và $15$ học sinh nữ. Do đó để bạn học sinh thứ hai là một học sinh nam, biết bạn học sinh thứ nhất cũng là một học sinh nam là $\mathrm{P}(B\mid A)=\dfrac{19}{19+15}=\dfrac{19}{34}$
+			\itemch Có tất cả $680$ kết quả thuận lợi của biến cố lần thứ hai chọn học sinh nam và trong các kết quả này, có $300$ kêt quả để học sinh bạn đầu tiên được chọn là học sinh nữ.\\
+			Do đó xác suất để bạn học sinh thứ nhất là một học sinh nữ, biết bạn học sinh thứ hai là một học sinh nam là $\dfrac{15}{34}$
+		\end{itemchoice}
+	}
+\end{ex}
+\Closesolutionfile{ans}
+%TRẮC NGHIỆM TRẢ LỜI NGẮN
+\newpage
+\begin{center}{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+	\textit{Thí sinh trả lời ngắn.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/15331-SA]
+\setcounter{ex}{0}
+
+%%%=============EX_8=============%%%
+\begin{ex}%[Mức độ 1]
+	%[2D5H1-2]
+	Một hộp chứa $2$ bi xanh và $3$ bi đỏ có cùng cân nặng và kích thước. Xét phép thử bốc $2$ lần liên tiếp, lần thứ nhất bốc một viên bi, ghi lại màu sắc sau đó bỏ lại viên bi đã chọn vào hộp và bốc lần thứ hai. Gọi $A$ là biến cố: \lq\lq Lần thứ nhất bốc được viên bi xanh\rq\rq. Tìm số kết quả thuận lợi của biến cố $A$.
+	\par\shortans{$10$}
+	\loigiai{
+		Chọn $1$ viên bi xanh ở lần thứ nhất có $2$ cách.\\
+		Chọn $1$ viên bi bất kì trong lần thứ hai có $5$ cách.\\
+		Theo quy tắc nhân có $2 \cdot 5=10$ cách.\\
+		Vậy $n(A)=10$.
+	}
+\end{ex}
+%%%=============EX_9=============%%%
+\begin{ex}%[Mức độ 2]
+	%[2D5H2-2]
+	Một hộp chứa $6$ bi xanh và $8$ bi đỏ có cùng cân nặng và kích thước. Xét phép thử bốc $2$ lần liên tiếp, lần thứ nhất bốc một viên bi, ghi lại màu sắc sau đó bỏ lại viên bi đã chọn vào hộp và bốc lần thứ hai. Tính theo phần trăm xác suất để lần thứ hai bốc được bi đỏ, biết lần thứ nhất bốc được bi xanh (làm tròn đến hàng đơn vị).
+	\par\shortans{$57$}
+	\loigiai{
+		Khi lần thứ nhất bốc được bi xanh thì số kết quả thuận lợi của hành động bốc bi đỏ ở lần thứ hai là $8$ khả năng so với tổng kết quả có thể xảy ra là $14$. Vậy xác suất để lần thứ hai bốc được bi đỏ, biết lần thứ nhất bốc được bi xanh là $\dfrac{8}{14}\approx 57 \%$
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}%[Mức độ 2]
+	%[2D5H2-2]
+	Một hộp chứa $7$ bi xanh và $5$ bi đỏ có cùng cân nặng và kích thước. Xét phép thử bốc $2$ lần liên tiếp không hoàn lại. Tính theo phần trăm xác suất để lần thứ hai bốc được bi xanh, biết lần thứ nhất bốc được bi đỏ (làm tròn đến hàng đơn vị).
+	\par\shortans{$63$}
+	\loigiai{
+		Khi lần thứ nhất bốc được bi đỏ thì số kết quả thuận lợi của hành động bốc bi xanh ở lần thứ hai là $7$ khả năng so với tổng kết quả có thể xảy ra là $11$. Vậy xác suất để lần thứ hai bốc được bi đỏ, biết lần thứ nhất bốc được bi xanh là $\dfrac{7}{11}\approx 63 \%$
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}%[Mức độ 2]
+	%[2D5H2-2]
+	Một hộp chứa $6$ bi xanh và $10$ bi đỏ có cùng cân nặng và kích thước. Xét phép thử bốc $2$ lần liên tiếp không hoàn lại. Tính theo phần trăm xác suất để lần thứ hai bốc được bi xanh, biết lần thứ nhất bốc được bi xanh (làm tròn đến hàng đơn vị).
+	\par\shortans{$33$}
+	\loigiai{
+		Khi lần thứ nhất bốc được bi xanh thì số kết quả thuận lợi của hành động bốc bi xanh ở lần thứ hai là $5$ khả năng so với tổng kết quả có thể xảy ra là $15$. Vậy xác suất để lần thứ hai bốc được bi đỏ, biết lần thứ nhất bốc được bi xanh là $\dfrac{5}{15}\approx 33 \%$
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}%[Mức độ 2]
+	%[2D5H2-2]
+	Lớp $10A$ có $35$ học sinh. Mỗi học sinh đều biết chơi cờ vua hoặc cờ tướng với $25$ em biết chơi cờ vua và $17$ em biết chơi cờ tướng. Chọn một học sinh bất kỳ trong lớp, xác suất để học sinh được chọn biết chơi cờ tướng, biết rằng học sinh đó biết chơi cờ vua bằng $\dfrac{14}{a}$ với $a\in \mathbb{N}$. Hãy tìm $a$.
+	\par\shortans{$50$}
+	\loigiai{
+		Gọi $A$ là biến cố: \lq\lq học sinh được chọn biết chơi cờ tướng\rq\rq; $B$ là biến cố: \lq\lq học sinh được chọn biết chơi cờ vua\rq\rq.\\
+		Số học sinh trong lớp biết chơi cả cờ vua và cờ tướng là $25+17-35=7$.\\
+		Biến cố $B$ xảy ra, nghĩa là học sinh chọn đã biết chơi cờ vua, trong $25$ học sinh có thể chọn có $7$ kết quả thuận lợi để chọn được học sinh biết chơi cờ tướng.
+		Do đó $\mathrm{P}(A\mid B)=\dfrac{7}{25}=\dfrac{14}{50}$.
+		Vậy $a=50$.
+	}
+\end{ex}
+\Closesolutionfile{ans}

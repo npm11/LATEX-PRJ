@@ -1,0 +1,1218 @@
+\begin{name}{CHUYÊN ĐỀ}
+	{PHẢN ỨNG HẠT NHÂN}
+	{3.1.7.3}
+	{\namhoc}
+\end{name}
+\subsection{KIẾN THỨC CẦN NHỚ}
+\begin{tomtat}
+	\subsubsection{Phản ứng hạt nhân}
+	\begin{itemize}
+		\item \textbf{Phản ứng hạt nhân:} Quá trình biến đổi từ hạt nhân này thành hạt nhân khác.
+		\item \textbf{Phản ứng hạt nhân kích thích:} là quá trình tương tác giữa các hạt nhân tạo thành hạt nhân mới (ví dụ: phản ứng hợp hạt nhân).
+		\item \textbf{Phản ứng hạt nhân tự phát:} là quá trình tự phân rã của một hạt nhân không bền thành các hạt nhân mới (ví dụ: hiện tượng phân rã hạt nhân $^{238}_{92}U$).
+	\end{itemize}
+	\subsubsection{Các định luật bảo toàn trong phản ứng hạt nhân}
+	\begin{itemize}
+		\item Xét phản ứng hạt nhân tổng quát:
+		\[
+		{}_{Z_1}^{A_1} \text{A} + {}_{Z_2}^{A_2}\text{B} \rightarrow {}_{Z_3}^{A_3} \text{C} + {}_{Z_4}^{A_4} \text{D}
+		\]
+		\begin{listEX}[1]
+			\item Bảo toàn điện tích: $Z_1 + Z_2 = Z_3 + Z_4$
+			\item Bảo toàn số nucleon: $A_1 + A_2 = A_3 + A_4$
+			\item Bảo toàn động lượng: $\vec{p}_\text{A} + \vec{p}_\text{B} = \vec{p}_\text{C} + \vec{p}_\text{D}$
+			\item Bảo toàn năng lượng toàn phần:
+			\textit{Năng lượng toàn phần bằng tổng năng lượng nghỉ và động năng của hạt nhân:}
+			\[
+			m_\text{A} c^2 + K_\text{A} + m_\text{B} c^2 + K_\text{B} = m_\text{C} c^2 + K_\text{C} + m_\text{D} c^2 + K_\text{D}
+			\]
+		\end{listEX}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trong phản ứng hạt nhân không bảo toàn khối lượng, số neutron và năng lượng nghỉ.
+			\item Mối quan hệ giữa độ lớn động lượng và động năng $p^2=2mK \Leftrightarrow p=\sqrt{2mK}$.
+			\item Các trường hợp đặc biệt khi sử dụng định luật bảo toàn động lượng.
+			\begin{listEX}[1]
+				\item Trường hợp phóng xạ
+				\begin{center}
+					\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+						\path
+						(0,0) coordinate (O) node[below] {$\overrightarrow{p}_\text{A}=\overrightarrow{0}$}
+						+(0:2) coordinate (C)
+						+(180:2) coordinate (D)
+						;
+						
+						\draw[-stealth, thick] (O) -- (C) node[above] {$\overrightarrow{p}_\text{C}$};
+						\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+						\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+					\end{tikzpicture}
+				\end{center}
+				\[
+				^{A_1}_{Z_1}\mathrm{A} \rightarrow _{Z_3} ^{A_3}\mathrm{C} + _{Z_4} ^{A_4} \mathrm{D} \,\left( \text{Bỏ qua tia } \gamma \right)
+				\]
+				Vì \( p_\text{C} = p_\text{D} \) ta có
+				\[
+				\heva{
+					&m_\text{C} v_\text{C} = m_\text{D} v_\text{D} \Rightarrow \dfrac{m_\text{C}}{m_\text{D}} = \dfrac{v_\text{D}}{v_\text{C}} \\
+					&\sqrt{2 m_\text{C} K_\text{C}} = \sqrt{2 m_\text{D} K_\text{D}} \Rightarrow m_\text{C} = \dfrac{K_\text{D}}{K_\text{C}} \cdot m_\text{D}
+				}\Rightarrow \dfrac{m_\text{C}}{m_\text{D}} = \dfrac{v_\text{D}}{v_\text{C}} = \dfrac{K_\text{D}}{K_\text{C}}
+				\]
+				\item Có một hạt bay vuông góc với hạt khác (giả sử hạt C bay vuông góc với hạt A)
+				\immini{
+					\[
+					\begin{aligned}
+						&p_{\text{D}}^2 = p_{\text{C}}^2 + p_{\text{A}}^2
+						\\&\Rightarrow 2m_{\text{D}}K_{\text{D}} = 2m_{\text{C}}K_{\text{C}} + 2m_{\text{A}}K_{\text{A}}
+						\\&\Rightarrow m_{\text{D}}K_{\text{D}} = m_{\text{C}}K_{\text{C}} + m_{\text{A}}K_{\text{A}}
+					\end{aligned}
+					\]
+				}
+				{
+					\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+						\path
+						(0,0) coordinate (O)
+						+(0:3) coordinate (A)
+						+(-90:2) coordinate (C)
+						($(A)+(O)-(C)$) coordinate (D)
+						;
+						
+						\draw[-stealth, thick] (O) -- (C) node[left] {$\overrightarrow{p}_\text{C}$};
+						\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+						\draw[-stealth, thick] (O) -- (A) node[right] {$\overrightarrow{p}_\text{A}$};
+						\draw[thin] pic[draw, angle radius = 6pt]{right angle = C--O--A};
+						\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+					\end{tikzpicture}
+				}
+				\item Hai hạt sinh ra cùng vận tốc
+				\immini{
+					\[
+					p_{\text{A}} = p_{\text{C}} + p_{\text{D}}
+					\Leftrightarrow m_{\text{A}} v_{\text{A}} = m_{\text{C}} v_{\text{C}} + m_{\text{D}} v_{\text{D}}
+					\]
+				}
+				{
+					\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+						\path
+						(0,0) coordinate (O)
+						+(0:3) coordinate (A)
+						++(0:2) coordinate (C)
+						+(0:1) coordinate (D)
+						;
+						
+						\draw[-stealth, thick] (O) -- (C) node[above] {$\overrightarrow{p}_\text{C}$};
+						\draw[-stealth, thick] (C) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+						\draw[-stealth, thick,yshift=1cm] ($(O)+(-90:3mm)$) -- ($(A)+(-90:3mm)$) node[below] {$\overrightarrow{p}_\text{A}$};
+						
+						\fill ($(O)+(-90:3mm)$) circle (1.5pt);
+						
+						\foreach \x/\g in {O/90,C/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+					\end{tikzpicture}
+				}
+				\item Sản phẩm bay ra có góc lệch $\alpha$ so với đạn.
+				\immini{
+					\[
+					\begin{aligned}
+						&p_{\text{D}}^2 = p_{\text{C}}^2 + p_{\text{A}}^2 - 2p_{\text{C}}p_{\text{A}} \cos\alpha
+						\\&\Rightarrow 2m_{\text{D}} K_{\text{D}} = 2m_{\text{C}} K_{\text{C}} + 2m_{\text{A}} K_{\text{A}} - 2\sqrt{2m_{\text{C}} K_{\text{C}} 2m_{\text{A}} K_{\text{A}} \cos\alpha}
+						\\&\Rightarrow m_{\text{D}} K_{\text{D}} = m_{\text{C}} K_{\text{C}} + m_{\text{A}} K_{\text{A}} - 2 \sqrt{m_{\text{C}} K_{\text{C}} m_{\text{A}} K_{\text{A}} \cos\alpha}
+						\\&\Rightarrow \cos\alpha = \frac{m_{\text{C}} K_{\text{C}} + m_{\text{A}} K_{\text{A}} - m_{\text{D}} K_{\text{D}}}{2 \sqrt{m_{\text{C}} K_{\text{C}} m_{\text{A}} K_{\text{A}}}}
+					\end{aligned}
+					\]
+				}
+				{
+					\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+						\path
+						(0,0) coordinate (O)
+						+(0:3) coordinate (A)
+						++(-60:2) coordinate (C)
+						($(A)+(O)-(C)$) coordinate (D)
+						
+						;
+						
+						\draw[-stealth, thick] (O) -- (C) node[below] {$\overrightarrow{p}_\text{C}$};
+						\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+						\draw[-stealth, thick] (O) -- (A) node[right] {$\overrightarrow{p}_\text{A}$};
+						\draw[thin,dashed] (D)--(A)--(C);
+						
+						\draw[thin] pic[draw, angle radius = 12pt, "$\varphi$", angle eccentricity = 1.5]{ angle = C--O--A};
+						\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+					\end{tikzpicture}
+				}
+				\item Tạo ra hai hạt giống nhau chuyển động cùng tốc độ.
+				(trong đó: A là đạn và B là hạt bia)\\
+				\immini{
+					Ta có \\$
+					\begin{aligned}
+						&p_{\text{A}} = 2p_{\text{C}} \cos \varphi
+						\\&\Rightarrow \heva{
+							&m_{\text{A}} v_{\text{A}} = 2m_{\text{C}} v_{\text{C}} \cos \varphi \\
+							&m_{\text{A}} K_{\text{A}} = 4m_{\text{C}} K_{\text{C}} \cos^2 \varphi}
+					\end{aligned}
+					$
+				}
+				{
+					\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+						\path
+						(0,0) coordinate (O)
+						+(0:2) coordinate (A)
+						+(-60:2) coordinate (C)
+						+(60:2) coordinate (D)
+						;
+						
+						\draw[-stealth, thick] (O) -- (C) node[below] {$\overrightarrow{p}_\text{C}$};
+						\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_\text{D}$};
+						\draw[-stealth, thick] (O) -- (A) node[right] {$\overrightarrow{p}_\text{A}$};
+						\draw[thin,dashed] (D)--(A)--(C);
+						
+						\draw[thin] pic[draw, angle radius = 12pt, "$\alpha$", angle eccentricity = 1.5]{ angle = C--O--A};
+						
+						\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+					\end{tikzpicture}
+				}
+			\end{listEX}
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Năng lượng của phản ứng hạt nhân}
+	\begin{listEX}[1]
+		\item Tính theo khối lượng
+		\[
+		\Delta E = (m_t - m_s)c^2
+		\]
+		trong đó
+		\begin{itemize}
+			\item $m_t = m_\text{A} + m_\text{B}$: Tổng khối lượng các hạt trước phản ứng.
+			\item $m_s = m_\text{C} + m_\text{D}$: Tổng khối lượng các hạt sau phản ứng.
+		\end{itemize}
+		\item Tính theo động năng
+		\[
+		\Delta E = K_\text{C}+K_\text{D}-K_\text{A}-K_\text{B}
+		\]
+		\item Tính theo độ hụt khối
+		\[
+		\Delta E = \left(\Delta m_\text{D}+\Delta m_\text{C}-\Delta m_\text{B}-\Delta m_\text{A}\right) \cdot c^2
+		\]
+		\item Tính theo năng lượng liên kết
+		\[
+		\Delta E = E_\text{lkD}+E_\text{lkC}-E_\text{lkB}-E_\text{lkA}
+		\]
+		\item Tính theo năng lượng liên kết riêng
+		\[
+		\Delta E = E_\text{lkrD} A_4+E_\text{lkrC} A_3- E_\text{lkrB} A_2-E_\text{lkrA} A_1
+		\]
+	\end{listEX}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu $\Delta E > 0\colon$ Phản ứng tỏa năng lượng.
+			\item Nếu $\Delta E < 0\colon$ Phản ứng thu năng lượng.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Phản ứng phân hạch}
+	\begin{itemize}
+		\item \emph{Phản ứng phân hạch} là một hạt nhân rất nặng hấp thụ một neutron chậm sẽ trở thành hai hạt nhân trung bình, cùng với một vài neutron mới sinh ra.
+		\item Phương trình phản ứng phân hạch có dạng tổng quát
+		\[
+		^{1}_0n + \,^{A}_Z \text{X} \rightarrow \,^{A+1}_{Z}\text{X}^* \rightarrow \,^{A_1}_{Z_1}\text{X}_1 + \,^{A_2}_{Z_2}\text{X}_2 + k^{1}_0n
+		\]
+		trong đó
+		\begin{itemize}
+			\item $\text{X}_1$ và $\text{X}_2$ là các hạt nhân có số khối trung bình và hầu hết là các hạt nhân phân hạch;
+			\item $k=1$, $2$, $3$ là số hạt neutron được sinh ra.
+		\end{itemize}
+		\item Quá trình phân hạch của $^{A}_{Z}\text{X}$ là không trực tiếp mà phải trang thái kích thích $^{A+1}_{Z}\text{X}^*$ không bền vững.
+		\begin{center}
+			\includegraphics[width=12cm]{image/tsa/3.1.7.3.01.pdf}
+		\end{center}
+		\item Phản ứng phân hạch Uranium ($^{235}_{92}$U):
+		\[
+		^{235}_{92}\text{U} + ^1_0n \rightarrow ^{236}_{92}\text{U} \rightarrow ^{A}_Z\text{X} + ^{A'}_Z\text{Y} + k_0 + 200\,\text{MeV}
+		\]
+		\item \emph{Phản ứng phân hạch dây chuyền:} Nếu sự phân hạch tiếp diễn thành một dây chuyền thì ta có phản ứng phân hạch dây chuyền, khi đó số phân hạch tăng lên nhanh chóng trong một thời gian rất ngắn và có năng lượng rất lớn được tỏa ra.
+		\item Điều kiện để xảy ra phản ứng dây chuyền:
+		\begin{listEX}[1]
+			\item Xét số neutron trung bình $k$ sinh ra sau mỗi phản ứng phân hạch ($k$ là hệ số neutron).
+			\begin{itemize}
+				\item Nếu $k < 1$: thì phản ứng dây chuyền không thể xảy ra.
+				\item Nếu $k = 1$: thì phản ứng dây chuyền sẽ dễ dàng tự điều khiển được.
+				\item Nếu $k > 1$: thì phản ứng dây chuyền xảy ra không điều khiển được.
+			\end{itemize}
+			\item Ngoài ra khối lượng $^{235}\text{U}$ phải đạt tới giới hạn tối thiểu gọi là khối lượng tối hạn $m_\text{th}$.
+		\end{listEX}
+		\begin{center}
+			\includegraphics[width=12cm]{image/tsa/3.1.7.3.02.pdf}
+		\end{center}
+	\end{itemize}
+	\subsubsection{Phản ứng nhiệt hạch}
+	\begin{itemize}
+		\item \emph{Phản ứng nhiệt hạch:}
+		Phản ứng nhiệt hạch là phản ứng kết hợp hai hạt nhân nhẹ thành một hạt nhân nặng hơn.
+		\[
+		{}^2_1\text{H} + {}^2_1\text{H} \rightarrow {}^3_1\text{H} + {}^1_0n + 3{,}25\,\text{MeV}
+		\]
+		\item \emph{Điều kiện xảy ra phản ứng nhiệt hạch:}
+		\begin{listEX}[1]
+			\item Nhiệt độ cao khoảng từ $50$ triệu độ tới $100$ triệu độ.
+			\item Hỗn hợp nhiên liệu phải \lq\lq giam hãm\rq\rq\, trong một không gian rất nhỏ.
+			\item Duy trì trạng thái đủ dài.
+		\end{listEX}
+	\end{itemize}
+	\immini{
+		\begin{itemize}
+			\item \emph{Năng lượng nhiệt hạch:}
+			\begin{itemize}
+				\item Tuy một phản ứng nhiệt hạch tỏa năng lượng ít hơn một phản ứng phân hạch nhưng nếu tính theo khối lượng nhiên liệu thì phản ứng nhiệt hạch tỏa ra năng lượng lớn hơn.
+				\item Nhiên liệu nhiệt hạch là vô tận trong thiên nhiên: đó là deuteri, triti rất nhiều trong nước sông và biển.
+				\item Về mặt sinh thái, phản ứng nhiệt hạch sạch hơn so với phản ứng phân hạch vì không có bức xạ hay cặn bã phóng xạ làm ô nhiễm môi trường.
+			\end{itemize}
+			
+		\end{itemize}
+	}
+	{
+		\includegraphics[width=5cm]{image/tsa/3.1.7.3.03.pdf}
+	}
+\end{tomtat}
+\newpage\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}{Câu hỏi lý thuyết liên quan chủ đề phản ứng hạt nhân}
+	\begin{pp}
+		\begin{itemize}
+			\item Sử dụng phần tóm tắt kiến thức để trả lời các câu hỏi.
+		\end{itemize}
+	\end{pp}
+\end{dang}
+\begin{vd}\textbf{[3.1.7.3.2.1]}
+	Xét tính đúng sai của các mệnh đề sau
+	\begin{listEX}[1]
+		\item Trong phản ứng hạt nhân, tổng số proton và neutron được bảo toàn.
+		\item Phản ứng hạt nhân luôn bảo toàn tổng điện tích.
+		\item Phản ứng nhiệt hạch tỏa năng lượng nhiều hơn phản ứng phân hạch.
+		\item Phản ứng nhiệt hạch dễ thực hiện hơn phản ứng phân hạch trên Trái Đất.
+		\item Phản ứng nhiệt hạch thường xảy ra ở nhiệt độ thấp.
+		\item Năng lượng từ Mặt trời là kết quả của phản ứng nhiệt hạch giữa các hạt nhân hidro.
+		\item Hiện nay con người đã kiểm soát được phản ứng phân hạch và phản ứng nhiệt hạch.
+		\item Phần lớn năng lượng giải phóng trong phản ứng phân hạch là động năng của các mảnh.
+		\item Phản ứng nhiệt hạch là phản ứng trong đó một hạt nhân nặng vỡ thành các hạt nhân nhẹ hơn.
+		\item Điều kiện cần phải có để tạo ra phản ứng hạt nhân dây chuyền là nhiệt độ phải được đưa lên cao.
+		\item Phản ứng phân hạch và phản ứng nhiệt hạch đều là phản ứng hạt nhân tỏa năng lượng.
+		\item Để xảy ra phản ứng phân hạch kích thích của hạt nhân X cần truyền cho X một năng lượng đủ lớn vào cỡ vài MeV.
+	\end{listEX}
+	\loigiai{
+	\begin{listEX}[5]
+		\item Sai
+		\item Đúng
+		\item Đúng
+		\item Sai
+		\item Sai
+		\item Đúng
+		\item Sai
+		\item Đúng
+		\item Sai
+		\item Sai
+		\item Đúng
+		\item Đúng
+	\end{listEX}
+	
+	}
+\end{vd}
+\begin{dang}{Viết phương trình phản ứng hạt nhân}
+	\begin{pp}
+		\begin{itemize}
+			\item Xác định số khối và điện tích của những hạt đã biết.
+			\item Sử dụng định luật bảo toàn điện tích và số khối để viết phương trình.
+			\begin{itemize}
+				\item Định luật bảo toàn số nuclôn (số khối $A$) $A_1+A_2=A_3+A_4$.
+				\item Định luật bảo toàn điện tích (nguyên tử số $Z$) $Z_1+Z_2=Z_3+Z_4$.
+			\end{itemize}
+			
+		\end{itemize}
+	\end{pp}
+\end{dang}
+%%%=============VD_1=============%%%
+\begin{vd}
+	\textbf{[3.1.7.3.1.2]}
+	Trong phản ứng sau đây:
+	\[
+	n + \, ^{235}_{92}\text{U} \rightarrow ^{95}_{42}\text{Mo} + ^{139}_{57}\text{La} + 2\text{X} + 7\beta^-
+	\]
+	Hãy xác định hạt X là gì.
+	\loigiai{
+		Ta cần xác định số proton và số khối của các tia và hạt còn lại trong phản ứng. \\
+		\begin{itemize}
+			\item Hạt $n$ có số khối bằng $1$, điện tích bằng $0$.
+			\item Hạt $\beta^-$ có số khối bằng $0$, điện tích bằng $-1$
+		\end{itemize}
+		Áp dụng định lý bảo toàn điện tích và số khối ta có:
+		\begin{itemize}
+			\item \textbf{Số proton:} $2Z = 0 + 92 - 42 - 57 - 7(-1) = 0$
+			\item \textbf{Số khối:} $2A = 1 + 235 - 95 - 139 - 7\cdot0 = 2$
+		\end{itemize}
+		Vậy ta suy ra X có $Z = 0$ và $A = 1$, do đó X là hạt \textbf{neutron}.
+	}
+\end{vd}
+%%%=============VD_2=============%%%
+\begin{vd}
+	\textbf{[3.1.7.3.2.2]}
+	Sau bao nhiêu lần phóng xa $\alpha$ và bao nhiêu lần phóng xa $\beta^-$ thì hạt nhân $^{232}_{90}\text{Th}$ biến đổi thành hạt nhân $^{208}_{82}\text{Pb}$?
+	\loigiai{
+		Áp dụng định lý bảo toàn điện tích và số khối, ta có quá trình phản ứng:
+		\[
+		^{232}_{90}\text{Th} \rightarrow ^{208}_{82}\text{Pb} + x\,^{4}_{2}\text{He} + y\,^{0}_{-1}\beta^-
+		\]
+		Áp dụng định lý bảo toàn điện tích và số khối, ta được:
+		\[
+		\begin{aligned}
+			4x + 0y &= 232 - 208 = 24 \\
+			2x + (-1)y &= 90 - 82 = 8
+		\end{aligned}
+		\]
+		Suy ra:
+		\[
+		x = 6, \quad y = 4
+		\]
+		Vậy có $6$ hạt $\alpha$ và $4$ hạt $\beta^-$.
+	}
+\end{vd}
+\begin{dang}{Năng lượng phản ứng hạt nhân}
+	\begin{pp}
+		\begin{itemize}
+			\item Xác định thông tin đề bài đã cho (khối lượng, độ hụt khối, động năng, năng lượng liên kết, năng lượng liên kết riêng).
+			\item Sử dụng công thức tính năng lượng
+			\begin{listEX}[1]
+				\item Tính theo khối lượng
+				\[
+				\Delta E = (m_t - m_s)c^2
+				\]
+				trong đó
+				\begin{itemize}
+					\item $m_t = m_\text{A} + m_\text{B}$: Tổng khối lượng các hạt trước phản ứng.
+					\item $m_s = m_\text{C} + m_\text{D}$: Tổng khối lượng các hạt sau phản ứng.
+				\end{itemize}
+				\item Tính theo động năng
+				\[
+				\Delta E = K_\text{C}+K_\text{D}-K_\text{A}-K_\text{B}
+				\]
+				\item Tính theo độ hụt khối
+				\[
+				\Delta E = \left(\Delta m_\text{D}+\Delta m_\text{C}-\Delta m_\text{B}-\Delta m_\text{A}\right) \cdot c^2
+				\]
+				\item Tính theo năng lượng liên kết
+				\[
+				\Delta E = E_\text{lkD}+E_\text{lkC}- E_\text{lkB}-E_\text{lkA}
+				\]
+				\item Tính theo năng lượng liên kết riêng
+				\[
+				\Delta E = E_\text{lkrD} A_4+E_\text{lkrC} A_3- E_\text{lkrB} A_2-E_\text{lkrA} A_1
+				\]
+			\end{listEX}
+		\end{itemize}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Để xác định phản ứng thu hay tỏa ta tính năng lượng phản ứng rồi nhận xét.
+			\begin{itemize}
+				\item $\Delta E>0$ phản ứng tỏa nhiệt.
+				\item $\Delta E<0$ phản ứng thu nhiệt.
+			\end{itemize}
+			
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+%%%=============VD_3=============%%%
+\begin{vd}\textbf{[3.1.7.3.1.3]}
+	Cho phản ứng hạt nhân $\text{D} + \text{Li} \rightarrow n + \text{X}$. Động năng của các hạt D, Li, n và X lần lượt là $4$\,MeV; $0$\,MeV; $12$\,MeV và $6$\,MeV. Tính năng lượng tỏa ra trong phản ứng này.
+	\loigiai{
+		Để tính năng lượng tỏa ra trong phản ứng, ta áp dụng định lý bảo toàn năng lượng
+		\[
+		\Delta E = K_\text{C}+K_\text{D}-K_\text{A}-K_\text{B}
+		\]
+		Ở đây, năng lượng của các hạt sản phẩm là $12 + 6$\,MeV, còn năng lượng của các hạt phản ứng là $4$ MeV.\\
+		Vậy năng lượng tỏa ra là
+		\[
+		Q = (12 + 6) - 4 = 14\, \text{MeV}
+		\]
+		Vậy, năng lượng tỏa ra trong phản ứng này là 14 MeV.
+	}
+\end{vd}
+%%%=============VD_4=============%%%
+\begin{vd}\textbf{[3.1.7.3.2.3]}
+	Cho phản ứng hạt nhân
+	\[
+	^{A_1}_{Z_1}\text{A} + ^{A_1}_{Z_1}\text{B} \rightarrow \,^{A_1}_{Z_1}\text{C} + ^{A_1}_{Z_1}\text{D}.
+	\]
+	Độ hụt khối của các hạt nhân tương ứng là: $\Delta m_{\text{A}}$, $\Delta m_{\text{B}}$, $\Delta m_{\text{C}}$, $\Delta m_{\text{D}}$. Thiết lập biểu thức tính độ hụt khối của phản ứng, từ đó suy ra công thức tính năng lượng tỏa ra (thu vào) của phản ứng.
+	\loigiai{
+		Xét các hạt nhân \text{A}, \text{B}, \text{C}, \text{D} ta có:
+		\[
+		\begin{aligned}
+			&\Delta m_{\text{A}} = (Z_1 m_p + N_1 m_n) - m_{\text{A}}  \Leftrightarrow  m_{\text{A}} = (Z_1 m_p + N_1 m_n) - \Delta m_{\text{A}}\\
+			&\Delta m_{\text{B}} = (Z_2 m_p + N_2 m_n) - m_{\text{B}}  \Leftrightarrow  m_{\text{B}} = (Z_2 m_p + N_2 m_n) - \Delta m_{\text{B}}\\
+			&\Delta m_{\text{C}} = (Z_3 m_p + N_3 m_n) - m_{\text{C}}  \Leftrightarrow  m_{\text{C}} = (Z_3 m_p + N_3 m_n) - \Delta m_{\text{C}}\\
+			&\Delta m_{\text{D}} = (Z_4 m_p + N_4 m_n) - m_{\text{D}}  \Leftrightarrow  m_{\text{D}} = (Z_4 m_p + N_4 m_n) - \Delta m_{\text{D}}
+		\end{aligned}
+		\]
+		Độ hụt khối của phản ứng là
+		\[
+		\begin{aligned}
+			\Delta m &= (m_{\text{A}} + m_{\text{B}}) - (m_{\text{C}} + m_{\text{D}})\\
+			&= [(Z_1 + Z_2) - (Z_3 + Z_4)] m_p + [(N_1 + N_2) - (N_3 + N_4)] m_n - (\Delta m_{\text{A}} + \Delta m_{\text{B}}) + (\Delta m_{\text{C}} + \Delta m_{\text{D}})\\
+			&= (\Delta m_{\text{C}} + \Delta m_{\text{D}}) - (\Delta m_{\text{A}} + \Delta m_{\text{B}}).
+		\end{aligned}
+		\]
+		Năng lượng tỏa ra (thu vào) của phản ứng là
+		\[
+		\begin{aligned}
+			\Delta E &= \Delta m c^2 \\
+			&=\left[(\Delta m_{\text{C}} + \Delta m_{\text{D}}) - (\Delta m_{\text{A}} + \Delta m_{\text{B}})\right]c^2\\
+			&=E_\text{lkC}+E_\text{lkD}-E_\text{lkA}-E_\text{lkB}\\
+			&=E_\text{lkrC}A_3+E_\text{lkrD}A_4-E_\text{lkrA}A_1-E_\text{lkrB}A_2
+		\end{aligned}
+		\]
+	}
+\end{vd}
+%%%=============VD_5=============%%%
+\begin{vd}\textbf{[3.1.7.3.2.3]}
+	Cho phản ứng hạt nhân
+	\[
+	{}^{3}_{1}\text{T} + {}^{2}_{1}\text{D} \rightarrow {}^{4}_{2}\text{He} + \text{X} + 17{,}6\,\text{MeV}.
+	\]
+	Tính năng lượng toả ra từ phản ứng trên khi tổng hợp được $2$ g Hêli.
+	\loigiai{
+		Số nguyên tử hêli có trong $2$ g hêli
+		\[
+		N = \dfrac{mN_A}{A} = \frac{2\cdot 6{,}023 \times 10^{23}}{4} = 3{,}01 \times 10^{23}\,\text{(hạt)}.
+		\]
+		Năng lượng toả ra gấp $N$ lần năng lượng của một phản ứng nhiệt hạch
+		\[
+		E = N \cdot Q = 3{,}01 \times 10^{23} \cdot 17{,}6 = 52{,}976 \times 10^{23}\,\text{MeV}.
+		\]
+	}
+\end{vd}
+%%%=============VD_6=============%%%
+\begin{vd}\textbf{[3.1.7.3.2.3]}
+	Cho hạt $\alpha$ bắn phá vào hạt nhân nhôm ${}^{27}_{13}\text{Al}$ đang đứng yên, sau phản ứng sinh ra hạt neutron và hạt nhân X, biết: $m_{\alpha} = 4{,}0015$\,u, $m_{\text{Al}} = 26{,}974$\,u, $m_{X} = 29{,}970$\,u, ${m_n = 1{,}0087}$\,u, $1$\,u$c^2$ $=$ $931{,}5$\,MeV.
+	Phản ứng này toả hay thu năng lượng?
+	\loigiai{
+		\[
+		\begin{aligned}
+			\Delta m &= (m_{\alpha} + m_{\text{Al}}) - (m_\text{X} + m_n)\\
+			&= (4{,}0015 + 26{,}974) - (29{,}970 + 1{,}0087)\\
+			&=30{,}9755 - 30{,}9787 = -0{,}0032\,\text{u}.
+		\end{aligned}
+		\]
+		Năng lượng của phản ứng hạt nhân
+		\[
+		E = \Delta m \cdot 931{,}5 = -0{,}0032 \cdot 931{,}5 = -2{,}9892\,\text{MeV}.
+		\]
+		Do $\Delta m$ âm, nên phản ứng này thu năng lượng.
+	}
+\end{vd}
+\begin{dang}{Động năng, động lượng, vận tốc các hạt trong phản ứng hạt nhân}
+	\begin{itemize}
+		\item Năng lượng trong phản ứng hạt nhân
+		\[
+		\Delta E = K_\text{C}+K_\text{D}-K_\text{A}-K_\text{B}
+		\]
+		\item Bảo toàn động lượng
+		\[
+		\vec{p}_\text{A} + \vec{p}_\text{B} = \vec{p}_\text{C} + \vec{p}_\text{D}
+		\]
+		\item Bảo toàn năng lượng toàn phần
+		\[
+		m_\text{A} c^2 + K_\text{A} + m_\text{B} c^2 + K_\text{B} = m_\text{C} c^2 + K_\text{C} + m_\text{D} c^2 + K_\text{D}
+		\]
+		\item Mối quan hệ giữa động năng và động lượng $p^2=2mK$
+	\end{itemize}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Tóm tắt bài toán.
+			\item Viết phương trình phản ứng.
+			\item Sử dụng định luật bảo toàn động lượng để xác định mối quan hệ giữa động lượng các hạt (nên vẽ biểu thức vectơ bảo toàn động lượng).
+			\item Sử dụng mối quan hệ giữa động lượng và động năng để xác định mối quan hệ giữa động năng các hạt.
+			\item Xác định mối quan hệ giữa năng lượng phản ứng và động năng (định luật bảo toàn năng lượng toàn phần).
+			\item Giải bài toán.
+		\end{listEX}
+	\end{pp}
+\end{dang}
+%%%=============VD_7=============%%%
+\begin{vd}\textbf{[3.1.7.3.3.4]}
+	Hạt nhân $^{226}_{88}\text{Ra}$ đứng yên phân rã thành hạt $\alpha$ ($^{4}_{2}\text{He}$) và hạt nhân X (không kèm theo tia $\gamma$). Biết năng lượng mà phản ứng tỏa ra là $3{,}6$ MeV và khối lượng của các hạt gần bằng số khối của chúng tính ra đơn vị amu. Tính động năng của hạt $\alpha$ và hạt nhân X.
+	\loigiai{
+		Phương trình phân rã:
+		\[
+		^{226}_{88}\text{Ra} \rightarrow ^{4}_{2}\text{He} + ^{222}_{86}\text{Rn}
+		\]
+		Ta có:
+		\[
+		\heva{
+			& p = mv \\
+			& K = \dfrac{mv^2}{2} \Rightarrow p^2 = 2mK
+		}
+		\Rightarrow p^2 = 2mK
+		\]
+		Theo định luật bảo toàn động lượng:
+		\[
+		\vec{p}_{\alpha} + \vec{p}_{\text{X}} = \vec{0} \Rightarrow p_{\alpha} = m_{\alpha}v_{\alpha} = p_{\text{X}} = m_{\text{X}} v_{\text{X}} \Rightarrow 2m_{\alpha}K_{\alpha} = 2m_{\text{X}} K_{\text{X}}
+		\Rightarrow K_{\text{X}} = \dfrac{m_{\alpha}}{m_{\text{X}}}K_{\alpha}
+		\]
+		Năng lượng tỏa ra trong phản ứng là:
+		\[
+		\Delta E = K_{\text{X}} + K_{\alpha} = \dfrac{m_{\alpha} + m_{\text{X}}}{m_{\text{X}}}K_{\alpha}
+		\Rightarrow K_{\alpha} = \dfrac{m_{\text{X}} \Delta E}{m_{\alpha} + m_{\text{X}}} = 3{,}536 \text{ MeV}
+		\Rightarrow K_{\text{X}} = \dfrac{m_{\alpha}}{m_{\text{X}}} K_{\alpha} = 0{,}064 \text{ MeV}
+		\]
+	}
+\end{vd}
+%%%=============VD_8=============%%%
+\begin{vd}\textbf{[3.1.7.3.3.4]}
+	Bắn một hạt anpha ($^{4}_{2}\text{He}$) vào hạt nhân nito $^{14}_{7}\text{N}$ đang đứng yên tạo ra phản ứng
+	\[
+	^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + ^{17}_{8}\text{O}.
+	\]
+	Năng lượng của phản ứng là $\Delta E = 1{,}21$ MeV. Giả sử hai hạt sinh ra có cùng vectơ vận tốc. Động năng của hạt anpha bằng bao nhiêu? (Xem khối lượng hạt nhân tính theo đơn vị amu gần bằng số khối của nó).
+	\loigiai{
+		Phương trình phân rã:
+		\[
+		^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + ^{17}_{8}\text{O}
+		\]
+		Theo định luật bảo toàn động lượng, ta có:
+		\[
+		m_{\alpha} v_{\alpha} = (m_{\text{H}} + m_{\text{O}}) v
+		\]
+		với $v$ là vận tốc của hai hạt sau phản ứng. Do đó:
+		\[
+		v = \dfrac{m_{\alpha} v_{\alpha}}{m_{\text{H}} + m_{\text{O}}} = \dfrac{2}{9} v_{\alpha}
+		\]
+		Động năng của hạt anpha:
+		\[
+		K_{\alpha} = \dfrac{m_{\alpha} v_{\alpha}^2}{2} = 2v_{\alpha}^2
+		\]
+		Động năng của hạt H và O:
+		\[
+		K_{\text{H}} + K_{\text{O}} = \dfrac{(m_{\text{H}} + m_{\text{O}}) v^2}{2} = \dfrac{(m_{\text{H}} + m_{\text{O}}) \left(\dfrac{2}{9} v_{\alpha}\right)^2}{2} = \dfrac{2}{9} K_{\alpha}
+		\]
+		Từ phương trình năng lượng:
+		\[
+		K_{\alpha} = K_{\text{H}} + K_{\text{O}} + \Delta E
+		\]
+		Thay $K_{\text{H}} + K_{\text{O}}$ vào:
+		\[
+		K_{\alpha} - \dfrac{2}{9} K_{\alpha} = \Delta E \Leftrightarrow
+		\dfrac{7}{9} K_{\alpha} = \Delta E \Leftrightarrow
+		\Rightarrow K_{\alpha} = \dfrac{9}{7} \Delta E = \dfrac{9}{7} \times 1{,}21 = 1{,}5557 \text{ MeV}
+		\]
+	}
+\end{vd}
+%%%=============VD_9=============%%%
+\begin{vd}\textbf{[3.1.7.3.2.4]}
+	Người ta dùng hạt proton có động năng $1{,}6$ MeV bắn vào hạt nhân $^{7}_{3}\text{Li}$ đứng yên, sau phản ứng thu được hai hạt giống nhau có cùng động năng. Giả sử phản ứng không kèm theo bức xạ $\gamma$. Biết năng lượng tỏa ra của phản ứng là $17{,}4$ MeV. Động năng của mỗi hạt sinh ra bằng bao nhiêu?
+	\loigiai{
+		Theo định luật bảo toàn năng lượng toàn phần:
+		\[
+		\Delta E + K_{\text{p}} = K_1 + K_2
+		\]
+		Vì $K_1 = K_2$, suy ra:
+		\[
+		K_1 = K_2 = \dfrac{\Delta E + K_{\text{p}}}{2} = \dfrac{17{,}4 + 1{,}6}{2} = 9{,}5 \text{ MeV}
+		\]
+	}
+\end{vd}
+%%%=============VD_10=============%%%
+\begin{vd}\textbf{[3.1.7.3.3.4]}
+	Bắn hạt proton có động năng $5{,}5$ MeV vào hạt nhân $^{7}_{3}\text{Li}$ đang đứng yên gây ra phản ứng hạt nhân:
+	\[
+	^{1}_{1}\text{H} + ^{7}_{3}\text{Li} \rightarrow ^{4}_{2}\text{He} + \text{X}.
+	\]
+	Giả sử phản ứng không kèm theo bức xạ $\gamma$, hai hạt $\alpha$ có cùng động năng và bay theo hai hướng tạo với nhau góc $160^\circ$. Coi khối lượng của mỗi hạt tính theo đơn vị u gần bằng số khối của nó. Năng lượng mà phản ứng tỏa ra là bao nhiêu?
+	\loigiai{
+		\immini{
+			Theo định luật bảo toàn động lượng:
+			\[
+			\vec{p}_{\text{p}} = \vec{p}_{\alpha 1} + \vec{p}_{\alpha 2}
+			\]
+			Ta có
+			$p^2 = 2mK$ ($K$ là động năng).\\
+			Từ hình vẽ
+			\[
+			\cos \dfrac{\varphi}{2} = \dfrac{P_{\text{p}}}{2P_{\alpha}} = \dfrac{1}{2} \sqrt{\dfrac{2m_{\text{p}}K_{\text{p}}}{m_{\alpha}K_{\alpha}}} = \dfrac{1}{2} \sqrt{\dfrac{m_{\text{p}}K_{\text{p}}}{m_{\alpha}K_{\alpha}}} = \dfrac{1}{2} \sqrt{\dfrac{1K_{\text{p}}}{4K_{\alpha}}}
+			\]
+			Suy ra
+			\[
+			\cos \varphi = \dfrac{1}{4} \sqrt{\dfrac{K_{\text{p}}}{K_{\alpha}}} \Rightarrow K_{\alpha} = \dfrac{K_{\text{p}}}{16\cos^2 80^\circ} = 2{,}073 K_{\text{p}} = 11{,}4 \text{ MeV}
+			\]
+		}
+		{
+			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+				\path
+				(0,0) coordinate (O)
+				+(0:2) coordinate (A)
+				+(-60:2) coordinate (C)
+				+(60:2) coordinate (D)
+				;
+				
+				\draw[-stealth, thick] (O) -- (C) node[below] {$\overrightarrow{p}_{\alpha1}$};
+				\draw[-stealth, thick] (O) -- (D) node[above] {$\overrightarrow{p}_{\alpha2}$};
+				\draw[-stealth, thick] (O) -- (A) node[right] {$\overrightarrow{p}_p$};
+				\draw[thin,dashed] (D)--(A)--(C);
+				
+				\draw[thin] pic[draw, angle radius = 12pt, "$\dfrac{\varphi}{2}$", angle eccentricity = 1.7]{ angle = C--O--A};
+				
+				\foreach \x/\g in {O/90}\fill (\x) circle (1.5pt)+(\g:3mm) node{};
+			\end{tikzpicture}
+		}
+		Năng lượng mà phản ứng tỏa ra:
+		\[
+		\Delta E = 2K_{\alpha} - K_{\text{p}} = 22{,}8 - 5{,}5 = 17{,}3 \text{ MeV}
+		\]
+	}
+\end{vd}
+\Opensolutionfile{ans}[Ans/3173-TN]
+
+\newpage\subsection{BÀI TẬP LUYỆN TẬP}
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Phát biểu nào sau đây là \textbf{đúng} khi nói về phản ứng hạt nhân?
+	\choice
+	{Phản ứng hạt nhân là sự va chạm giữa các hạt nhân}
+	{Phản ứng hạt nhân là sự tác động từ bên ngoài vào hạt nhân làm hạt nhân đó bị vỡ ra}
+	{\True Phản ứng hạt nhân là mọi quá trình dẫn đến sự biến đổi của chúng thành các hạt nhân khác}
+	{Phản ứng hạt nhân luôn tỏa ra năng lượng}
+	\loigiai{
+		Phản ứng hạt nhân có thể là phân rã tự nhiên hoặc do sự tương tác giữa các hạt nhân, không nhất thiết phải là sự tác động từ bên ngoài hay chỉ là sự va chạm giữa các hạt nhân. Nó là quá trình dẫn đến sự biến đổi của các hạt nhân thành hạt nhân khác.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Hãy chỉ ra câu \textbf{sai}. Trong một phản ứng hạt nhân có định luật bảo toàn:
+	\choice
+	{năng lượng toàn phần}
+	{điện tích}
+	{\True động năng}
+	{số nucleon}
+	\loigiai{
+		Trong một phản ứng hạt nhân, năng lượng toàn phần luôn được bảo toàn, nhưng động năng không phải lúc nào cũng được bảo toàn do có thể có sự chuyển hóa giữa động năng và năng lượng liên kết.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Khi nói về phản ứng hạt nhân, phát biểu nào sau đây là \textbf{đúng}?
+	\choice
+	{Tổng động năng của các hạt trước và sau phản ứng hạt nhân luôn được bảo toàn}
+	{Tất cả các phản ứng hạt nhân đều thu năng lượng}
+	{Tổng khối lượng nghỉ (tĩnh) của các hạt trước và sau phản ứng hạt nhân luôn được bảo toàn}
+	{\True Năng lượng toàn phần trong phản ứng hạt nhân luôn được bảo toàn}
+	\loigiai{
+		Trong phản ứng hạt nhân, tổng động năng có thể thay đổi do sự chuyển đổi giữa năng lượng liên kết và động năng, nhưng năng lượng toàn phần (bao gồm cả động năng và năng lượng liên kết) luôn được bảo toàn.
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Trong một phản ứng hạt nhân tỏa năng lượng, gọi tổng khối lượng nghỉ của các hạt trước phản ứng là $m$ và tổng khối lượng nghỉ của các hạt sau phản ứng là $m_s$. Hệ thức nào sau đây đúng?
+	\choice
+	{$m_t < m_s$}
+	{$m_t \geq m_s$}
+	{\True $m_t > m_s$}
+	{$m_t \leq m_s$}
+	\loigiai{
+		Trong phản ứng hạt nhân tỏa năng lượng, một phần khối lượng nghỉ được chuyển hóa thành năng lượng theo phương trình Einstein $E = mc^2$, do đó tổng khối lượng nghỉ sau phản ứng sẽ nhỏ hơn trước phản ứng.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.4]}
+	Cho phản ứng hạt nhân $\text{A} \rightarrow \text{B} + \text{C}$. Biết hạt nhân mẹ A ban đầu đứng yên. Có thể kết luận gì về hướng và trị số của vận tốc các hạt sau phản ứng?
+	\choice
+	{Cùng phương, cùng chiều, độ lớn tỉ lệ với khối lượng}
+	{Cùng phương, cùng chiều, độ lớn tỉ lệ nghịch với khối lượng}
+	{\True Cùng phương, ngược chiều, độ lớn tỉ lệ nghịch với khối lượng}
+	{Cùng phương, ngược chiều, độ lớn tỉ lệ với khối lượng}
+	\loigiai{
+		Theo định luật bảo toàn động lượng, khi hạt nhân mẹ đứng yên phân rã thành hai hạt, hai hạt này sẽ có động lượng bằng nhau nhưng ngược chiều nhau. Vận tốc của mỗi hạt sẽ tỉ lệ nghịch với khối lượng của nó theo công thức $m_B v_B = m_C v_C$.
+	}
+\end{ex}
+%%%=============EX_6=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Hạt nhân nào sau đây \textbf{không} thể phân hạch?
+	\choice
+	{$^{239}_{92}\text{U}$}
+	{$^{238}_{92}\text{U}$}
+	{\True $^{12}_{6}\text{C}$}
+	{$^{235}_{92}\text{U}$}
+	\loigiai{
+		Các hạt nhân có số khối lớn như $^{239}_{92}\text{U}$, $^{238}_{92}\text{U}$, và $^{235}_{92}\text{U}$ có thể xảy ra phân hạch khi hấp thụ neutron. Tuy nhiên, $^{12}_{6}\text{C}$ là một hạt nhân nhẹ, rất bền vững và không thể phân hạch.
+	}
+\end{ex}
+%%%=============EX_7=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Phát biểu nào sau đây là \textbf{sai} khi nói về phản ứng phân hạch?
+	\choice
+	{Phản ứng phân hạch là phản ứng trong đó hạt nhân vỡ thành hai mảnh nhẹ hơn}
+	{Phản ứng phân hạch kích thích là phản ứng trong đó hạt nhân hấp thụ một neutron rồi chuyển sang trạng thái kích thích, sau đó phân hạch hoàn toàn và kèm một vài neutron}
+	{\True Phản ứng phân hạch xảy ra khi hạt nhân nặng được truyền một năng lượng kích hoạt cỡ vài MeV}
+	{Phản ứng phân hạch là phản ứng tỏa năng lượng}
+	\loigiai{
+		Phản ứng phân hạch không tự xảy ra mà cần một neutron kích thích, nhưng năng lượng kích hoạt cần thiết thường rất nhỏ (chỉ vài eV), không cần đến vài MeV như trong phát biểu sai.
+	}
+\end{ex}
+%%%=============EX_8=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.3.3]}
+	Gọi $k$ là số neutron trung bình còn lại sau mỗi phân hạch, thì điều kiện để phản ứng dây chuyền xảy ra là
+	\choice
+	{$k < 1$}
+	{$k = 1$}
+	{$k > 1$}
+	{\True $k \geq 1$}
+	\loigiai{
+		Phản ứng dây chuyền chỉ xảy ra khi số neutron còn lại sau mỗi lần phân hạch ít nhất bằng $1$ để tiếp tục kích thích phân hạch tiếp theo.
+	}
+\end{ex}
+%%%=============EX_9=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Chọn câu \textbf{sai} khi nói về phân ứng phân hạch?
+	\choice
+	{Phản ứng phân hạch là phản ứng tỏa năng lượng}
+	{Phản ứng phân hạch là một hạt nhân nặng vỡ thành hai mảnh nhẹ hơn}
+	{\True Phản ứng phân hạch con người chưa thể kiểm soát được}
+	{Phản ứng phân hạch con người có thể kiểm soát được}
+	\loigiai{
+		Phản ứng phân hạch đã được con người kiểm soát trong lò phản ứng hạt nhân để tạo ra điện năng, không phải là một quá trình ngoài tầm kiểm soát.
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Hạt nhân $^{235}_{92}\text{U}$ hấp thụ một neutron thì vỡ ra thành hai hạt nhân nhẹ hơn. Đây là
+	\choice
+	{quá trình phóng xạ}
+	{phản ứng nhiệt hạch}
+	{\True phản ứng phân hạch}
+	{phản ứng thu năng lượng}
+	\loigiai{
+		Phản ứng phân hạch là quá trình một hạt nhân nặng như $^{235}_{92}\text{U}$ hấp thụ neutron và vỡ thành các mảnh nhẹ hơn, giải phóng năng lượng và các neutron khác.
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Phản ứng nhiệt hạch là sự
+	\choice
+	{phân chia một hạt nhân nặng thành hai hạt nhân nhẹ hơn kèm theo sự tỏa nhiệt}
+	{kết hợp hai hạt nhân có số khối trung bình thành một hạt nhân rất nặng ở nhiệt độ rất cao}
+	{phân chia một hạt nhân rất nặng thành các hạt nhân nhẹ hơn}
+	{\True kết hợp hai hạt nhân rất nhẹ thành một hạt nhân nặng hơn trong điều kiện nhiệt độ rất cao}
+	\loigiai{
+		Phản ứng nhiệt hạch là quá trình hai hạt nhân rất nhẹ (như hạt nhân hydro) kết hợp lại để tạo thành một hạt nhân nặng hơn (như heli) trong điều kiện nhiệt độ rất cao, như xảy ra trong Mặt Trời.
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.1]}
+	Chọn câu \textbf{sai} khi nói về phản ứng nhiệt hạch?
+	\choice
+	{Phản ứng nhiệt hạch là phản ứng tỏa năng lượng}
+	{Phản ứng nhiệt hạch chỉ xảy ra ở nhiệt độ rất cao}
+	{\True Phản ứng nhiệt hạch xảy ra ở nhiệt độ cao nên gọi là phản ứng thu năng lượng}
+	{Phản ứng nhiệt hạch con người chưa thể kiểm soát được}
+	\loigiai{
+		Phản ứng nhiệt hạch tỏa năng lượng chứ không thu năng lượng, bởi năng lượng giải phóng từ phản ứng nhiệt hạch rất lớn do sự chuyển đổi khối lượng thành năng lượng theo phương trình Einstein $E=mc^2$.
+	}
+\end{ex}
+%%%=============EX_13=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Cho phản ứng hạt nhân $^{2}_{1}\text{H} + ^{2}_{1}\text{H} \rightarrow ^{4}_{2}\text{He}$. Đây là
+	\choice
+	{\True phản ứng nhiệt hạch}
+	{phản ứng phân hạch}
+	{phóng xạ $\beta$}
+	{phóng xạ $\alpha$}
+	\loigiai{
+		Phản ứng này là phản ứng nhiệt hạch vì hai hạt nhân hydro ($^{2}_{1}\text{H}$) kết hợp lại tạo thành hạt nhân heli ($^{4}_{2}\text{He}$) và giải phóng năng lượng.
+	}
+\end{ex}
+%%%=============EX_14=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Các hạt nhân nào sau đây được dùng làm nhiên liệu cho phản ứng phân hạch?
+	\choice
+	{$^{1}_{1}\text{H}$ và $^{12}_{6}\text{C}$}
+	{\True $^{235}_{92}\text{U}$ và $^{239}_{94}\text{Pu}$}
+	{$^{235}_{92}\text{U}$ và $^{2}_{1}\text{H}$}
+	{$^{1}_{1}\text{H}$ và $^{12}_{6}\text{C}$}
+	\loigiai{
+		Nhiên liệu phân hạch phổ biến nhất là các hạt nhân nặng như $^{235}_{92}\text{U}$ và $^{239}_{94}\text{Pu}$, vì chúng dễ hấp thụ neutron và trải qua quá trình phân hạch.
+	}
+\end{ex}
+%%%=============EX_15=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Cho các hạt nhân: $^{235}_{92}\text{U}$, $^{238}_{92}\text{U}$, $^{4}_{2}\text{He}$ và $^{239}_{94}\text{Pu}$. Hạt nhân \textbf{không thể} phân hạch là
+	\choice
+	{$^{238}_{92}\text{U}$}
+	{$^{239}_{94}\text{Pu}$}
+	{\True $^{4}_{2}\text{He}$}
+	{$^{235}_{92}\text{U}$}
+	\loigiai{
+		Hạt nhân $^{4}_{2}\text{He}$ (hạt alpha) là một hạt nhân rất bền và không thể phân hạch. \\
+		Ngược lại, các hạt nhân $^{235}_{92}\text{U}$, $^{238}_{92}\text{U}$, và $^{239}_{94}\text{Pu}$ là những hạt nhân nặng, có khả năng tham gia vào phản ứng phân hạch khi hấp thụ neutron.
+	}
+\end{ex}
+%%%=============EX_16=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.1.1]}
+	Phản ứng hạt nhân nào sau đây \textbf{không phải} là phản ứng nhiệt hạch?
+	\choice
+	{$^{2}_{1}\text{H} + ^{3}_{1}\text{H} \rightarrow ^{4}_{2}\text{He} + ^{0}_{1}\text{n}$}
+	{$^{1}_{1}\text{H} + ^{3}_{1}\text{H} \rightarrow ^{4}_{2}\text{He}$}
+	{$^{2}_{1}\text{H} + ^{2}_{1}\text{H} \rightarrow ^{4}_{2}\text{He}$}
+	{\True $^{210}_{82}\text{Po} \rightarrow ^{4}_{2}\text{He} + ^{206}_{82}\text{Pb}$}
+	\loigiai{
+		Phản ứng nhiệt hạch là quá trình hai hạt nhân nhẹ hợp nhất thành một hạt nhân nặng hơn. \\
+		Phản ứng $^{210}_{82}\text{Po} \rightarrow ^{4}_{2}\text{He} + ^{206}_{82}\text{Pb}$ là một quá trình phân rã alpha, không phải phản ứng nhiệt hạch.
+	}
+\end{ex}
+%%%=============EX_17=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Khi bắn phá hạt nhân $^{14}_{7}\text{N}$ bằng hạt $\alpha$, người ta thu được một hạt proton và một hạt nhân X. Hạt nhân X là
+	\choice
+	{$^{12}_{6}\text{C}$}
+	{$^{16}_{8}\text{O}$}
+	{\True $^{17}_{8}\text{O}$}
+	{$^{14}_{6}\text{C}$}
+	\loigiai{
+		Phương trình phản ứng hạt nhân
+		\[
+		^{14}_{7}\text{N} + ^{4}_{2}\text{He} \rightarrow ^{1}_{1}p + ^{17}_{8}\text{O}
+		\]
+		Từ phương trình trên, ta xác định được hạt nhân X là $^{17}_{8}\text{O}$.
+	}
+\end{ex}
+%%%=============EX_18=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Cho phản ứng hạt nhân: $^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + \text{X}$. Số proton và neutron của hạt nhân X lần lượt là
+	\choice
+	{$9$ và $17$}
+	{$8$ và $17$}
+	{$9$ và $8$}
+	{\True $8$ và $9$}
+	\loigiai{
+		Phương trình phản ứng hạt nhân
+		\[
+		^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + \text{X}
+		\]
+		Tổng số proton trước phản ứng: $2 + 7 = 9$, sau phản ứng: $1 + Z_\text{X} \Rightarrow Z_\text{X} = 8$.\\
+		Tổng số nucleon trước phản ứng: $4 + 14 = 18$, sau phản ứng: $1 + A_X \Rightarrow A_\text{X} = 17$.\\
+		Số neutron của X: $A_\text{X} - Z_\text{X} = 17 - 8 = 9$.\\
+		Vậy hạt nhân X có $8$ proton và $9$ neutron.
+	}
+\end{ex}
+%%%=============EX_19=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Xác định ký hiệu hạt nhân nguyên tử $\text{X}$ của phương trình
+	\[
+	^{4}_{2}\text{He} + ^{27}_{13}\text{Al} \rightarrow ^{30}_{15}\text{P} + \text{X}
+	\]
+	\choice
+	{\True $^{1}_{0}n$}
+	{$^{24}_{11}\text{Na}$}
+	{$^{23}_{11}\text{Na}$}
+	{$^{24}_{10}\text{Ne}$}
+	\loigiai{
+		Áp dụng bảo toàn số proton và số nucleon
+		\[
+		A_{\text{X}} = 4 + 27 - 30 = 1, Z_{\text{X}} = 2 + 13 - 15 = 0
+		\]
+		Do đó, hạt nhân $\text{X}$ chính là neutron $^{1}_{0}n$
+	}
+\end{ex}
+%%%=============EX_20=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Chọn câu trả lời \textbf{đúng}. Phương trình phóng xạ
+	\[
+	^{37}_{17}\text{Cl} + ^{A}_{Z}\text{X} \rightarrow n + ^{37}_{18}\text{Ar}
+	\]
+	Trong đó $Z$, $A$ là
+	\choice
+	{\True $Z = 1$, $A = 1$}
+	{$Z = 2$, $A = 3$}
+	{$Z = 1$, $A = 3$}
+	{$Z = 2$, $A = 4$}
+	\loigiai{
+		Áp dụng bảo toàn số proton và số nucleon
+		\[
+		A_{\text{X}} = 37 + A - 1 - 37 = 1, \quad Z_{\text{X}} = 17 + Z - 0 - 18 = 1
+		\]
+		Do đó, hạt nhân $\text{X}$ chính là proton $^{1}_{1}p$
+	}
+\end{ex}
+%%%=============EX_21=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.2]}
+	Cho phản ứng hạt nhân $^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + \text{X}$. Số proton và neutron của hạt nhân $\text{X}$ lần lượt là
+	\choice
+	{$9$ và $17$}
+	{$8$ và $17$}
+	{$9$ và $8$}
+	{\True $8$ và $9$}
+	\loigiai{
+		Phương trình phản ứng hạt nhân
+		\[
+		^{4}_{2}\text{He} + ^{14}_{7}\text{N} \rightarrow ^{1}_{1}\text{H} + \text{X}.
+		\]
+		Tổng số proton trước phản ứng
+		$2 + 7 = 9$, sau phản ứng $1 + Z_{\text{X}} \Rightarrow Z_{\text{X}} = 8$.\\
+		Tổng số nucleon trước phản ứng $4 + 14 = 18$, sau phản ứng $1 + A_{\text{X}} \Rightarrow A_{\text{X}} = 17$.\\
+		Số neutron của $\text{X}$ là $A_{\text{X}} - Z_{\text{X}} = 17 - 8 = 9$.\\
+		Vậy hạt nhân $\text{X}$ có $8$ proton và $9$ neutron.
+	}
+\end{ex}
+%%%=============EX_22=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.4]}
+	Bắn một proton vào hạt nhân $^{7}_{3}\text{Li}$ đứng yên. Phản ứng tạo ra hai hạt nhân $\text{X}$ giống nhau bay ra với cùng tốc độ và theo các phương hợp với phương tới của proton các góc bằng nhau là $60^\circ$. Lấy khối lượng của mỗi hạt nhân tính theo đơn vị u bằng số khối của nó. Tỉ số giữa tốc độ của proton và tốc độ của hạt nhân $\text{X}$ là
+	\choice
+	{$\dfrac{1}{4}$}
+	{$2$}
+	{$\dfrac{1}{2}$}
+	{\True $4$}
+	\loigiai{
+		Theo định luật bảo toàn động lượng, vì hai hạt nhân $\text{X}$ có cùng tốc độ và bay theo hai phương hợp góc $60^\circ$, ta có
+		\[
+		p_p = 2 p_{\text{X}} \cos 60^\circ
+		\]
+		Với $p = m v$, ta thay vào
+		\[
+		m_p v_p = 2 m_{\text{X}} v_{\text{X}} \cos 60^\circ
+		\]
+		Vì $\cos 60^\circ = \dfrac{1}{2}$, nên
+		\[
+		m_p v_p = m_{\text{X}} v_{\text{X}}
+		\]
+		Do $m_p = 1$ và $m_{\text{X}} = 4$, ta suy ra
+		\[
+		v_p = 4 v_{\text{X}}
+		\]
+	}
+\end{ex}
+%%%=============EX_23=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.3]}
+	Pôlôni phóng xạ biến thành chì theo phản ứng
+	\[
+	^{210}_{84}\text{Po} \rightarrow \alpha + ^{206}_{82}\text{Pb}
+	\]
+	Biết $m_{\text{He}} = 4{,}0015$\,u, $m_{\text{Po}} = 209{,}9373$\,u, $m_{\text{Pb}} = 205{,}9294$\,u.
+	Năng lượng tỏa ra ở phản ứng trên là
+	\choice
+	{\True $Q = 95{,}4 \times 10^{-14}$\,J}
+	{$Q = 86{,}7 \times 10^{-14}$\,J}
+	{$Q = 5{,}93 \times 10^{-14}$\,J}
+	{$Q = 106{,}5 \times 10^{-14}$\,J}
+	\loigiai{
+		Năng lượng tỏa ra của phản ứng được tính theo công thức
+		\[
+		Q = \Delta m \cdot 931{,}5\,\text{MeV}
+		\]
+		Trong đó, $\Delta m$ là độ hụt khối
+		\[
+		\Delta m = m_{\text{Po}} - m_{\text{He}} - m_{\text{Pb}}
+		\]
+		Thay số:
+		\[
+		\Delta m = 209{,}9373 - 4{,}0015 - 205{,}9294
+		\]
+		\[
+		\Delta m = 0{,}0064\,\text{u}
+		\]
+		Đổi sang năng lượng
+		\[
+		Q = 0{,}0064 \times 931{,}5 = 5{,}96\,\text{MeV}
+		\]
+		Chuyển đổi sang đơn vị Joule
+		\[
+		1\,\text{MeV} = 1{,}602 \times 10^{-13}\,\text{J}
+		\]
+		\[
+		Q = 5{,}96 \times 1{,}602 \times 10^{-13} = 95{,}4 \times 10^{-14}\,\text{J}
+		\]
+	}
+\end{ex}
+
+\begin{ex}[3.1.7.3.1.3]
+	Độ hụt khối khi tạo thành các hạt nhân $^{2}_{1}\text{D}$, $^{3}_{1}\text{T}$, $^{4}_{2}\text{He}$ lần lượt là $\Delta m_{\text{D}} = 0{,}0024$\,u, $\Delta m_{\text{T}} = 0{,}0087$\,u, $\Delta m_{\text{He}} = 0{,}0305$\,u$ $  
+	Phản ứng hạt nhân
+	\[
+	^{2}_{1}\text{D} + {}^{3}_{1}\text{T} \to {}^{4}_{2}\text{He} + {}^{1}_{0}\text{n}
+	\]
+	tỏa hay thu bao nhiêu năng lượng
+	\choice
+	{$18{,}0614$\,eV}
+	{$\text{Thu }18{,}0614$\,MeV}
+	{\True $\text{Tỏa }18{,}0711$\,MeV}
+	{$\text{Thu }18{,}0614$\,MeV}
+	\loigiai{
+		Năng lượng của phản ứng hạt nhân được tính theo công thức Einstein  
+		\[
+		\Delta E = \Delta m \cdot c^2
+		\]
+		Với $\Delta m = \Delta m_{\text{D}} + \Delta m_{\text{T}} - \Delta m_{\text{He}} - m_{\text{n}}$  
+		Thay số vào ta được  
+		\[
+		\Delta E = 18{,}0711\,\text{MeV}
+		\]
+	}
+\end{ex}
+
+\begin{ex}[3.1.7.3.1.3]
+	Polonium $^{210}_{84}\text{Po}$ phóng xạ $\alpha$ và biến đổi thành lead (Pb). Biết khối lượng các hạt nhân $\text{Po}$, $\alpha$, $\text{Pb}$ lần lượt là $209{,}937303$\,u, $4{,}001506$\,u, $205{,}929442$\,u và $1$\,u$c^2 = 931{,}5$\,MeV  
+	Năng lượng tỏa ra khi một hạt nhân polonium phân rã xấp xỉ bằng
+	\choice
+	{\True $5{,}92$\,MeV}
+	{$2{,}96$\,MeV}
+	{$29{,}60$\,MeV}
+	{$59{,}20$\,MeV}
+	\loigiai{
+		Năng lượng tỏa ra được tính theo công thức
+		\[
+		\Delta E = \Delta m \cdot c^2
+		\]
+		Với $\Delta m = m_{\text{Po}} - (m_{\alpha} + m_{\text{Pb}})$  
+		Thay số vào ta được
+		\[
+		\Delta E \approx 5{,}92\,\text{MeV}
+		\]
+	}
+\end{ex}
+
+
+%%%=============EX_24=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.4]}
+	Một hạt nhân $\text{X}$ đứng yên, phóng xạ $\alpha$ và biến thành hạt nhân $\text{Y}$. Gọi $m_1$ và $m_2$, $v_1$ và $v_2$, $K_1$ và $K_2$ tương ứng là khối lượng, tốc độ, động năng của hạt $\alpha$ và hạt nhân $\text{Y}$. Hệ thức nào sau đây là \textbf{đúng}?
+	\choice
+	{$\dfrac{v_1}{v_2} = \dfrac{m_2}{m_1} = \dfrac{K_2}{K_1}$}
+	{\True $\dfrac{v_1}{v_2} = \dfrac{m_1}{m_2} = \dfrac{K_1}{K_2}$}
+	{$\dfrac{v_2}{v_1} = \dfrac{m_1}{m_2} = \dfrac{K_1}{K_2}$}
+	{$\dfrac{v_2}{v_1} = \dfrac{m_2}{m_1} = \dfrac{K_1}{K_2}$}
+\end{ex}
+%%%=============EX_25=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.2.4]}
+	Hạt nhân $\text{A}$ đang đứng yên thì phân rã thành hạt nhân $\text{B}$ có khối lượng $m_{\text{B}}$ và hạt $\alpha$ có khối lượng $m_{\alpha}$. Tỉ số giữa động năng của hạt nhân $\text{B}$ và động năng của hạt $\alpha$ ngay sau phân rã bằng
+	\choice
+	{$\dfrac{m_{\text{B}}}{m_{\alpha}}$}
+	{$\left(\dfrac{m_{\text{B}}}{m_{\alpha}}\right)^2$}
+	{\True $\dfrac{m_{\alpha}}{m_{\text{B}}}$}
+	{$\left(\dfrac{m_{\alpha}}{m_{\text{B}}}\right)^2$}
+	\loigiai{
+		Theo định luật bảo toàn động lượng, vì hạt nhân $\text{A}$ đứng yên trước phân rã, nên
+		\[
+		m_{\text{B}} v_{\text{B}} = m_{\alpha} v_{\alpha}
+		\]
+		Động năng của hạt nhân $\text{B}$ và hạt $\alpha$ được tính bằng
+		\[
+		K_{\text{B}} = \dfrac{1}{2} m_{\text{B}} v_{\text{B}}^2, \quad K_{\alpha} = \dfrac{1}{2} m_{\alpha} v_{\alpha}^2
+		\]
+		Lấy tỉ số:
+		\[
+		\dfrac{K_{\text{B}}}{K_{\alpha}} = \dfrac{\dfrac{1}{2} m_{\text{B}} v_{\text{B}}^2}{\dfrac{1}{2} m_{\alpha} v_{\alpha}^2} = \dfrac{m_{\text{B}} v_{\text{B}}^2}{m_{\alpha} v_{\alpha}^2}
+		\]
+		Vì từ bảo toàn động lượng ta có
+		\[
+		\dfrac{v_{\alpha}}{v_{\text{B}}} = \dfrac{m_{\text{B}}}{m_{\alpha}}
+		\]
+		Nên:
+		\[
+		\dfrac{K_{\text{B}}}{K_{\alpha}} = \dfrac{m_{\alpha}}{m_{\text{B}}}
+		\]
+	}
+\end{ex}
+%%%=============EX_26=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.3.4]}
+	Hạt $^{210}_{82}\text{Po}$ phóng xạ $\alpha$ giải phóng $10$\,MeV. Tính tốc độ của hạt $\alpha$ và hạt nhân con.
+	\choice
+	{$2{,}18 \times 10^7$\,m/s và $0{,}24 \times 10^6$\,m/s}
+	{\True $2{,}17 \times 10^7$\,m/s và $0{,}42 \times 10^6$\,m/s}
+	{$2{,}10 \times 10^7$\,m/s và $0{,}24 \times 10^6$\,m/s}
+	{$2{,}18 \times 10^7$\,m/s và $0{,}54 \times 10^6$\,m/s}
+	\loigiai{
+		Theo định luật bảo toàn động lượng, vì hạt nhân $^{210}_{82}\text{Po}$ đứng yên trước khi phân rã, nên động lượng của hạt $\alpha$ và hạt nhân con phải bằng nhau về độ lớn
+		\[
+		m_{\alpha} v_{\alpha} = m_{\text{Pb}} v_{\text{Pb}}
+		\]
+		Động năng của hạt $\alpha$ và hạt nhân con được tính bằng
+		\[
+		K_{\alpha} + K_{\text{Pb}} = Q
+		\]
+		Trong đó $Q = 10$\,MeV là năng lượng phân rã, $m_{\alpha} = 4$\,u, $m_{\text{Pb}} = 206$\,u.
+		Vì động năng tỉ lệ nghịch với khối lượng, ta có
+		\[
+		K_{\text{Pb}} = \dfrac{m_{\alpha}}{m_{\text{Pb}}} K_{\alpha}
+		\]
+		\[
+		K_{\alpha} + \dfrac{4}{206} K_{\alpha} = 10
+		\]
+		\[
+		K_{\alpha} \left(1 + \dfrac{4}{206}\right) = 10
+		\]
+		\[
+		K_{\alpha} = \dfrac{10}{1 + \dfrac{4}{206}} \approx 9{,}8\,\text{MeV}
+		\]
+		Từ động năng, ta tính tốc độ
+		\[
+		v = \sqrt{\dfrac{2K}{m}}
+		\]
+		Thay số, ta được
+		\[
+		v_{\alpha} \approx 2{,}17 \times 10^7\,\text{m/s}, \quad v_{\text{Pb}} \approx 0{,}42 \times 10^6\,\text{m/s}
+		\]
+	}
+\end{ex}
+%%%=============EX_27=============%%%
+\begin{ex}
+	\textbf{[3.1.7.3.3.4]}
+	Hạt nhân $^{226}_{88}\text{Ra}$ ban đầu đang đứng yên thì phóng ra hạt $\alpha$ có động năng $4{,}80$\,MeV. Coi khối lượng mỗi hạt nhân xấp xỉ với số khối của nó. Năng lượng toàn phần tỏa ra trong sự phân rã này là
+	\choice
+	{\True $4{,}89$\,MeV}
+	{$4{,}92$\,MeV}
+	{$4{,}97$\,MeV}
+	{$5{,}12$\,MeV}
+	\loigiai{
+		Theo định luật bảo toàn động lượng
+		\[
+		m_{\alpha} v_{\alpha} = m_{\text{Rn}} v_{\text{Rn}}
+		\]
+		Động năng của hạt $\alpha$ và hạt nhân con được tính bằng
+		\[
+		K_{\alpha} + K_{\text{Rn}} = \Delta E
+		\]
+		Với $K_{\alpha} = 4{,}80$\,MeV, ta có
+		\[
+		K_{\text{Rn}} = \dfrac{m_{\alpha}}{m_{\text{Rn}}} K_{\alpha}
+		\]
+		Khối lượng xấp xỉ của hạt nhân
+		\[
+		m_{\alpha} = 4, \quad m_{\text{Rn}} = 222
+		\]
+		\[
+		K_{\text{Rn}} = \dfrac{4}{222} \times 4{,}80
+		\]
+		\[
+		K_{\text{Rn}} \approx 0{,}09\,\text{MeV}
+		\]
+		Do đó $\Delta E = 4{,}80 + 0{,}09 = 4{,}89\,\text{MeV}$
+	}
+\end{ex}
+\Closesolutionfile{ans}

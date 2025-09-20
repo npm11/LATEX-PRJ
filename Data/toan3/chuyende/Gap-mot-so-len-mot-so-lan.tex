@@ -1,0 +1,354 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{GẤP MỘT SỐ LÊN MỘT SỐ LẦN}
+	{TOÁN 3 (2023$-$2024)}
+	{Tuần \thedeso}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+
+\subsection{TÓM TẮT KIẾN THỨC}
+\begin{enumEX}[\checkmark]{1} %Số cột 
+	\item Muốn gấp một số lên một số lần, ta lấy số đó nhân với số lần.
+	\begin{vidu}
+		\begin{enumEX}[\color{mautuongphan}$+$]{1} %Số cột
+			\item Gấp 5 lên 6 lần ta được:
+			$$
+			5 \times 6 = 30
+			$$
+			\item Gấp 2 lên 3 lần ta được:
+			$$
+			2 \times 3= 6
+			$$
+		\end{enumEX}
+	\end{vidu}
+	\item Sử dụng sơ đồ biểu diễn:
+	\begin{enumEX}[\color{mautuongphan}1)]{1} %Số cột
+		\item Biểu diễn số cần gấp bằng một đoạn thẳng
+		\item Xác định số lần cần gấp lên (giả sử cần gấp lên 3 lần)
+		\item Biểu diễn đoạn thẳng thứ hai có chiều dài bằng với 3 đoạn thẳng biểu diễn số cần gấp.
+		\item Từ sơ đồ xác định số cần tìm.
+	\end{enumEX}
+	\begin{vidu}
+		Gấp 5 lên 3 lần\\
+		Ta có sơ đồ:
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+				%			\draw[very thin,gray] (0,0) grid (10,10);
+				\pgfmathsetmacro\a{2*1} %3 là số đoạn,2 là độ dài đoạn.
+				\pgfmathsetmacro\b{2*3}%4 là số đoạn,2 là độ dài đoạn.
+				\def\tenA{Số trước khi gấp:}
+				\def\tenB{Số sau khi gấp:}
+				\foreach \x in {0,2,...,\a}
+				{
+					\fill  (\x,1) circle (2pt);
+					\draw[thick] (0,1)--++(\a,0);
+					\node[left=2mm] (A) at (0,1) {\tenA};
+				}
+				
+				\foreach \x in {0,2,...,\b}
+				{
+					\fill  (\x,0) circle (2pt);
+					\draw[thick] (0,0)--++(\b,0);
+					\node[left=2mm] (B) at (0,0) {\tenB};
+				}
+				\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+				\draw[dashed] (0,1) to[bend right = -20] node[midway,above] {5} (\a,1);
+			\end{tikzpicture}
+		\end{center}
+		Từ sơ đồ ta có số 5 sau khi gấp 3 lần là:
+			$$
+			5\times 3=15
+			$$
+	\end{vidu}
+\end{enumEX}
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\setcounter{vd}{0}
+\begin{dang}
+{Điền giá trị chưa biết}
+\textbf{\textit{Phương pháp chung: }}Dựa vào bảng nhân để xác định giá trị cần tìm.
+\end{dang}
+\begin{vd}
+Điền số vào ô trống:
+
+\begin{center}
+	\begin{tabular}{|l|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|}
+	\hline Số đã cho & 2 & 4 & ? & 3 & 6 \\
+	\hline Gấp số đã cho lên 4 lần & 8 & ? & 36 & ? & ? \\
+	\hline
+\end{tabular}
+\end{center}
+\end{vd}
+\begin{dang}
+{Bài toán có lời văn}
+\textbf{\textit{Phương pháp chung:}}
+\begin{enumEX}[1)]{1} %Số cột
+	\item Vẽ sơ đồ bài toán.
+	\item Phân tích sơ đồ tìm ra lời giải.
+\end{enumEX}
+\end{dang}
+\begin{vd}
+Đoạn thẳng $AB$ dài $3\mathrm{~cm}$, đoạn thẳng $CD$ dài gấp 3 lần đoạn thẳng $AB$. Hỏi đoạn thẳng $CD$ dài bao nhiêu xăng-ti-mét?
+\loigiai{
+Ta có sơ đồ:
+\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		\pgfmathsetmacro\a{2*1} %3 là số đoạn,2 là độ dài đoạn.
+		\pgfmathsetmacro\b{2*3}%4 là số đoạn,2 là độ dài đoạn.
+		\def\tenA{AB:}
+		\def\tenB{CD:}
+		\foreach \x in {0,2,...,\a}
+		{
+			\fill  (\x,2) circle (2pt);
+			\draw[thick] (0,2)--++(\a,0);
+			\node[left=2mm] (A) at (0,2) {\tenA};
+		}
+		\foreach \x in {0,2,...,\b}
+		{
+			\fill  (\x,0) circle (2pt);
+			\draw[thick] (0,0)--++(\b,0);
+			\node[left=2mm] (B) at (0,0) {\tenB};
+		}
+		\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {? cm} (\b,0);
+		\draw[dashed] (0,2) to[bend right = -20] node[midway,above] {3 cm} (\a,2);
+	\end{tikzpicture}
+\end{center}
+Độ dài đoạn thẳng $CD$ là:
+$$3 \times 3=9 ~(\mathrm{cm})$$
+Đáp số: $9\mathrm{~cm}$
+}
+\end{vd}
+
+\begin{vd}
+Tổng của hai số là 50, số lớn gấp 4 lần số bé. Tìm hai số đó.
+\loigiai{
+Ta có sơ đồ:
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		\pgfmathsetmacro\a{2*1} %3 là số đoạn,2 là độ dài đoạn.
+		\pgfmathsetmacro\b{2*4}%4 là số đoạn,2 là độ dài đoạn.
+		\def\tenA{Số bé:}
+		\def\tenB{Số lớn:}
+		\foreach \x in {0,2,...,\a}
+		{
+			\fill  (\x,2) circle (2pt);
+			\draw[thick] (0,2)--++(\a,0);
+			\node[left=2mm] (A) at (0,2) {\tenA};
+		}
+		
+		\foreach \x in {0,2,...,\b}
+		{
+			\fill  (\x,0) circle (2pt);
+			\draw[thick] (0,0)--++(\b,0);
+			\node[left=2mm] (B) at (0,0) {\tenB};
+		}
+		\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+		\draw[dashed] (0,2) to[bend right = -20] node[midway,above] {?} (\a,2);
+		\def\r{10} %dieu chinh do cao cua ngoac do
+		\draw [pen colour={black},
+		decorate, 
+		decoration = {calligraphic brace,
+			raise=\r pt,
+			amplitude=10pt},thick] (\b,2.2) -- ++ (0,-2.4)
+		node[pos=0.5,midway,right=\r+10pt,black]{50};
+	\end{tikzpicture}
+\end{center}
+Tổng số phần bằng nhau là: $$1+5=6~\text{(phần)}$$
+Số bé là: $48:6=8$\\
+Số lớn là: $8\times 5=40$\\
+Đáp số: Số bé 8; số lớn 40
+}
+\end{vd}
+
+\begin{vd}
+Nam có số bi xanh nhiều hơn số bi đỏ là 30 viên. Biết số bi xanh gấp 4 lần số bi đỏ. Hỏi Nam có bao nhiêu viên bi mỗi loại?
+\loigiai{
+Ta có sơ đồ:
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+		\def\tixich{2}
+		\pgfmathsetmacro\a{\tixich*1} %3 là số đoạn,2 là độ dài đoạn.
+		\pgfmathsetmacro\b{\tixich*4}%4 là số đoạn,2 là độ dài đoạn.
+		\def\tenA{Bi đỏ:}
+		\def\tenB{Bi xanh:}
+		\foreach \x in {0,\tixich,...,\a}
+		{
+			\fill  (\x,2) circle (2pt);
+			\draw[thick] (0,2)--++(\a,0);
+			\node[left=2mm] (A) at (0,2) {\tenA};
+		}
+		\foreach \x in {0,\tixich,...,\b}
+		{
+			\fill  (\x,0) circle (2pt);
+			\draw[thick] (0,0)--++(\b,0);
+			\node[left=2mm] (B) at (0,0) {\tenB};
+		}
+		\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+		\draw[dashed] (0,2) to[bend right = -20] node[midway,above] {?} (\a,2);
+		\draw[dashed] (2,0) to[bend right = -15] node[midway,above] {30 viên} (\b,0);
+	\end{tikzpicture}
+\end{center}
+Hiệu số phần bằng nhau là: $4-1=3~\text{(phần)}$\\
+Số bi đỏ là: $30:3=10$ (viên)\\
+Số bi xanh là: $10\times 4=40$ (viên)\\
+Đáp số: Bi đỏ 10 viên; bi xanh 40 viên
+}
+
+\end{vd}
+
+\begin{vd}
+Nam có 30 quyển vở. Nếu Hoàng có thêm 8 quyển vở thì số vở của Hoàng sẽ gấp 2 lần số vở của Nam. Hỏi Hoàng có bao nhiêu nhãn vở?
+\loigiai{
+Ta có sơ đồ:
+\begin{center}
+	\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=1]
+	\def\tixich{4}
+	\pgfmathsetmacro\a{\tixich*1} %3 là số đoạn,2 là độ dài đoạn.
+	\pgfmathsetmacro\b{\tixich*2}%4 là số đoạn,2 là độ dài đoạn.
+	\def\tenA{A}
+	\def\tenB{B}
+	\foreach \x in {0,\tixich,...,\a}
+	{
+		\fill  (\x,2) circle (2pt);
+		\draw[thick] (0,2)--++(\a,0);
+		\node[left=2mm] (A) at (0,2) {\tenA};
+	}
+	
+	\foreach \x in {0,\tixich,...,\b}
+	{
+		\fill  (\x,0) circle (2pt);
+		\draw[thick] (0,0)--++(\b,0);
+		\node[left=2mm] (B) at (0,0) {\tenB};
+	}
+	\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {?} (\b,0);
+	\draw[dashed] (0,2) to[bend right = -20] node[midway,above] {30 quyển} (\a,2);
+	\draw[dashed] (6,0) to[bend right = -15] node[midway,above] {8 quyển} (\b,0);
+	\fill  (6,0) circle (2pt);
+\end{tikzpicture}
+\end{center}
+Nếu Hoàng có thêm 8 quyển vở thi lúc đó số quyển vở của Hoàng là:
+$$30 \times 2=60~ \text{(quyển vở)}$$
+Hoàng có số quyển vở là: $60-8=52$ (quyển vở)\\
+Đáp số:52 quyển vở
+}
+\end{vd}
+\subsection{BÀI TẬP VẬN DỤNG}
+\setcounter{bt}{0}
+\begin{bt}
+Viết số thích hợp vào ô trống theo mẫu:
+\begin{center}
+	\begin{tabular}{|l|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|>{\centering\arraybackslash}m{.5cm}|}
+	\hline Số đã cho & 1 & 5 & 13 & 34 & 65 & 91 \\
+	\hline Nhiều hơn 7 đơn vị & 8 & & & & & \\
+	\hline Gấp 6 lần & 6 & & & & & \\
+	\hline
+	\end{tabular}
+\end{center}
+
+\end{bt}
+
+\begin{bt}
+Thứ hai, cửa hàng bán được $35\mathrm{~m}$ dây. Thứ ba, cửa hàng đó bán được số mét vải gấp 5 lần số dây ngày thứ hai. Hỏi thứ ba, của hàng đó bán được bao nhiêu mét dây?
+\end{bt}
+
+\begin{bt}
+Khuê và Minh có 36 quyển vở, Khuê có số vở gấp đôi số vở của bạn Minh. Hỏi mỗi bạn có bao nhiêu quyển vở?
+\end{bt}
+
+\begin{bt}
+Lan mua hai giỏ táo để đi thăm bố mẹ, giỏ thứ nhất có 10 quả. Nếu thêm vào giỏ thứ hai 2 quả thì số quả ở giỏ thứ hai sẽ gấp hai lần số quả ở giỏ thứ nhất. Hỏi lúc đầu, giỏ thứ hai có bao nhiêu quả táo?
+\end{bt}
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+\begin{bt}
+Trong chuyến đi dã ngoại ở biển, lớp $3D$ tổ chức hoạt động ngoại khóa thu dọn rác ở khu xung quanh bãi biển. Lớp được chia làm 2 nhóm. Nhóm thứ nhất thu được 5 ki-lô-gram rác, nhóm thứ hai thu được gấp 2 lần nhóm thứ nhất. Tính tổng số ki-lô-gram rác mà lớp $3D$ đã thu được.
+\end{bt}
+
+\begin{bt}
+Bình có 20 thẻ bài, Bình có số thẻ gấp 4 lần số thẻ của Đạt. Hỏi Bình có nhiều hơn Đạt bao nhiêu thẻ bài?
+\end{bt}
+
+\begin{bt}
+Có hai thùng dầu, thùng thứ nhất có 46 lít dầu, thùng thứ hai nếu thèm 16 lít thì sẽ có số dấu gấp đôi thùng thứ nhất. Hỏi thùng thứ hai có bao nhiêu lít dầu?
+\end{bt}
+
+
+
+\begin{bt}
+Cửa hàng nhập về ba thùng gạo, thùng thứ nhất nặng gấp 3 lần thùng thứ hai, thùng thứ hai nặng gấp đôi thùng thứ ba. Hỏi thùng thứ nhất và thùng thứ ba mỗi thùng nặng bao nhiêu ki-lô-gam, biết thùng thứ hai nặng $10~\mathrm{kg}$?
+\end{bt}
+
+\begin{bt}
+Có hai hộp bánh, hộp thứ nhất có 6 cái bánh, hộp thứ hai có số bánh gấp 2 lần số bánh ở hộp thứ nhất. Hỏi phải chuyển bao nhiêu cái bánh từ hộp thứ hai sang hộp thứ nhất để hai hộp có số bánh bằng nhau?
+\end{bt}
+
+\begin{bt}
+Trên sân có một đàn vịt và đàn dê. Người ta đếm được có 100 chân dê và biết số con vịt gấp 3 lần số con dê. Hỏi trên sân có bao nhiêu con vịt?
+\end{bt}
+
+\begin{bt}
+An và Bình có một số viên bi, biết An có 48 viên bi. Sau khi An cho Bình 6 viên bi thì số bi còn lại của An gấp 3 lần tổng số bi của Bình. Hỏi lúc đầu Bình có bao nhiêu viên bi?
+\end{bt}
+
+\begin{bt}
+Có ba bao gạo, bao thứ nhất nặng $6\mathrm{~kg}$, bao thứ hai nặng gấp 2 lần bao thứ nhất, bao thứ ba nhẹ hơn bao thứ hai $2\mathrm{~kg}$. Hỏi cả ba bao nặng bao nhiêu ki-lô-gram?
+\end{bt}
+
+\begin{bt}
+Nam viết ra giấy một số. Biết rằng số bé nhất có ba chữ số gấp số đó 5 lần. Tìm số Nam đã viết.
+\end{bt}
+
+\begin{bt}
+Tổng của hai số là 40, biết số lớn gấp 7 lần số bé. Tìm hai số đó.
+\end{bt}
+
+\begin{bt}
+Định đang tìm một số mà tích của số đó với số tự nhiên lớn nhất có một chữ số thì bằng 63. Tìm số Định đang tìm.
+\end{bt}
+
+\begin{bt}
+Mẹ rót nước chanh vào hai chiếc bình. Bình nhỏ có 1 lít nước chanh, bình to có số lít nước chanh gấp 2 lần bình nhỏ. Hỏi bình to có bao nhiêu lít nước chanh?
+\end{bt}
+
+\begin{bt}
+Trong danh sách đăng kí học ngoại khoá thể dục thể thao, có 5 em đăng kí học cầu lông. Số em đăng kí học các môn thể thao khác gấp 3 lần số em đăng kí học bơi. Hỏi có bao nhiêu em đăng kí học các môn thể thao khác?
+\end{bt}
+
+\begin{bt}
+Có hai hộp bi, hộp thứ nhất có 9 viên bi. Nếu bớt đi 3 viên bi ở hộp thứ hai thì số bi còn lại ở hộp thứ hai gấp ba lần số bi ở hộp thứ nhất. Hỏi ban đầu, hộp thứ hai hơn hộp thứ nhất bao nhiêu viên bi? Tổng số bi của hai hộp bằng bao nhiêu?
+\end{bt}
+
+\begin{bt}
+Hiện nay, tuổi bố gấp 4 lần tuổi Nam, tuổi mẹ gấp 5 lần tuổi Nam. Bố kém mẹ 9 tuổi. Tính tuổi của mỗi người hiện nay.
+\end{bt}
+
+\begin{bt}
+Tìm một số, biết số đó gấp lên 5 lần rồi thêm 18 đơn vị thì được kết quả bằng số trước số lớn nhất có 2 chữ số.
+\end{bt}
+
+\begin{bt}
+Có hai thùng xăng, thùng thứ nhất có 20 lít xăng, thùng thứ hai có số xăng gấp 4 lần số xăng trong thùng thứ nhất. Hỏi hai thùng có tất cả bao nhiêu lít xăng?
+\end{bt}
+\begin{bt}
+Long có 10 cái kẹo, Nam có số kẹo gấp 2 lần số kẹo của Long, Đăng có số kẹo ít hơn Nam là 5 cái. Hỏi Đăng có bao nhiêu cái kẹo?
+\end{bt}
+
+\begin{bt}
+Tổng số tem sưu tầm của ba bạn Trung, Lan, Hùng là 81. Số tem của Trung gấp 4 lần số tem của Lan, số tem của Lan gấp 2 lần số tem của Hùng. Hỏi mỗi bạn sưu tầm được bao nhiêu tem?
+\end{bt}
+\newpage
+\subsection{PHẦN LÀM BÀI}
+\oli{24}
+\oli{25}
+\oli{25}
+\oli{25}
+\oli{25}
+\oli{25}
+\oli{25}
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

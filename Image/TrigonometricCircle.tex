@@ -1,0 +1,68 @@
+\documentclass{article}
+%\usepackage[margin=1in]{geometry}
+\usepackage{fourier}
+\usepackage{tikz}
+\usepackage[active,tightpage]{preview}
+\PreviewEnvironment{tikzpicture}
+\setlength\PreviewBorder{5pt}%
+\begin{document}
+\begin{tikzpicture}[scale=4.5,cap = round,>= stealth,
+lbl/.style ={fill=white,sloped,inner sep=1.25pt}]
+% draw dots, labels
+\foreach \i/\j/\k in {
+    30/\frac{\pi}{6}/{\left(\frac{\sqrt{3}}{2},\frac{1}{2}\right)},
+    45/\frac{\pi}{4}/{\left(\frac{\sqrt{2}}{2},\frac{\sqrt{2}}{2}\right)},
+    60/\frac{\pi}{3}/{\left(\frac{1}{2},\frac{\sqrt{3}}{2}\right)},
+    90/\frac{\pi}{2}/{},
+    120/\frac{2\pi}{3}/{\left(\frac{-1}{2},\frac{\sqrt{3}}{2}\right)},
+    135/\frac{3\pi}{4}/{\left(\frac{-\sqrt{2}}{2},\frac{\sqrt{2}}{2}\right)},
+    150/\frac{5\pi}{6}/{\left(\frac{-\sqrt{3}}{2},\frac{1}{2}\right)},
+    180/\pi/{},
+    210/\frac{7\pi}{6}/{\left(\frac{-1}{2},\frac{-\sqrt{3}}{2}\right)},
+    225/\frac{5\pi}{4}/{\left(\frac{-\sqrt{2}}{2},\frac{-\sqrt{2}}{2}\right)},
+    240/\frac{4\pi}{3}/{\left(\frac{-\sqrt{3}}{2},\frac{-1}{2}\right)},
+    270/\frac{3\pi}{2}/{},
+    300/\frac{5\pi}{3}/{\left(\frac{1}{2},\frac{-\sqrt{3}}{2}\right)},
+    315/\frac{7\pi}{4}/{\left(\frac{\sqrt{2}}{2},\frac{-\sqrt{2}}{2}\right)},
+    330/\frac{11\pi}{6}/{\left(\frac{1}{2},\frac{-\sqrt{3}}{2}\right)},
+    360/2\pi/{}
+  }
+{
+\pgfmathparse{\i<270 &&\i>90?int(1):int(0)}
+\ifnum \pgfmathresult>0
+\path (\i:1) -- (\i:1.025) node[sloped,near end,minimum width=1cm,anchor=east]{\Large$\k$} ;
+\else
+\path (\i:1) -- (\i:1.025) node[sloped,near end,minimum width=1cm,anchor=west]{\Large$\k$} ;
+\fi
+	\path[draw=gray]  (\i:0) -- (\i:0.5)
+        -- node[lbl] {$\i^\circ$} (\i:0.75)
+        -- node[lbl] {$\j$} (\i:1) ;
+      \fill (\i:1)  circle (0.25pt);
+}
+
+
+%%Four interger points 
+\foreach \pa/\goc/\t in {(1,0)/45/1,(0,1)/45/1,(-1,0)/135/-1,(0,-1)/-45/-1}{
+	\path \pa node[shift={(\goc:11pt)}]{\Large$ \t $};
+}
+
+% draw the coordinates
+\draw[->,thick] (-1.25,0) -- (1.35,0) node[shift={(100:6pt)}] {$x$};
+\draw[->,thick] (0,-1.25) -- (0,1.35) node[shift={(190:6pt)}] {$y$};
+% draw the unit circle
+\draw[thick] (0,0) circle[radius=1];
+
+\foreach \i/\j/\k in {
+    90/\frac{\pi}{2}/{},
+    180/\pi/{},
+    270/\frac{3\pi}{2}/{},
+    360/2\pi/{}
+  }
+{
+	\path (\i:0) -- (\i:0.5)
+        -- node[lbl] {$\i^\circ$} (\i:0.75)
+        -- node[lbl] {$\j$} (\i:1) ;
+}
+
+\end{tikzpicture}
+\end{document}

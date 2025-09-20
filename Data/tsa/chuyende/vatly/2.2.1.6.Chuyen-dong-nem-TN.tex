@@ -1,0 +1,995 @@
+\begin{name}{PHIẾU BÀI TẬP}
+	{CHUYỂN ĐỘNG NÉM}
+	{2.2.1.6}
+	{\namhoc}
+\end{name}
+\vspace*{.5cm}
+\begin{center}{\bf TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\[12pt]
+	(\textit{Mỗi câu hỏi thí sinh chỉ chọn một đáp án})\\[12pt]
+	\tikz{\path[magenta] (0,0)  to [ornament=84] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[Ans/2216-TN]
+\setcounter{ex}{0}
+
+%%%=============EX_1=============%%%
+\begin{ex}
+	Một vật có khối lượng $M$, được ném ngang với vận tốc ban đầu $v$ ở độ cao $0$ h. Bỏ qua sức cản không khí. Tầm bay xa của vật phụ thuộc vào
+	\choice
+	{$M$ và $v$}
+	{$M$ và $h$}
+	{\True $v$ và $h$}
+	{$M$, $v$ và $h$}
+	\loigiai{
+		Tầm bay xa của vật phụ thuộc vào vận tốc ban đầu và thời gian ném, mà thời gian ném thì phụ thuộc vào độ cao của vật.
+	}
+\end{ex}
+%%%=============EX_2=============%%%
+\begin{ex}
+	Trong hình vẽ, gia tốc của vật tại đỉnh $I$ có
+	\begin{center}
+		\begin{tikzpicture}[scale=1, transform shape]
+			%projectile motion
+			%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+			%Vẽ trục Oxy bên ngoài
+			\draw[-stealth] (0,0) coordinate (O) node[above,left] {$O$}--++(8,0) coordinate (x) node[above] {$x$};
+			\draw[-stealth] (0,0)--++(0,4) coordinate (y) node[left] {$y$};
+			\begin{axis}
+				[
+				width=10cm, %set bigger width
+				height=5cm,
+				xmin=0,xmax=11.5,
+				ymin=0,ymax=4,
+				xlabel=$x$,
+				ylabel=$y$,
+				axis x line = none,
+				axis y line = none,
+				axis line style={-stealth},
+				%axis on top,
+				ticks = none,clip=false,
+				]
+				
+				\tikzset{every mark/.append style={fill=white,mark size=1pt}}
+				
+				%variable definitions
+				\def\g{-9.8} %gravity
+				\def\v{10} %velocity
+				\def\ang{51} %angle
+				\def\s{0.2}
+				\pgfmathsetmacro{\t}{0}
+				%flight path
+				\addplot[cyan,
+				domain=0:10,
+				samples=100,]
+				{{\g*(x^2)/(2*\v^2*cos(\ang)^2)+x*tan(\ang)}}
+				node[midway,above]{};
+				
+				%vector at start
+				\coordinate (A) at (axis cs: {\v*cos(\ang)*\t}, {\v*\t*sin(\ang)+0.5*\g*(\t^2)});
+				\coordinate (B) at (axis cs: {\v*cos(\ang)*\t+\s*\v*cos(\ang)}, {\v*\t*sin(\ang)+0.5*\g*\t^2+\s*(\v*sin(\ang)+\g*\t)});
+				\draw[orange,-stealth](A)--(B)
+				node[sloped,above]{$\overrightarrow{v}_{0}$};
+				\draw[densely dashed,orange,-stealth](A)--(B|-A)
+				node[below]{$\overrightarrow{v}_{0x}$};
+				\draw[densely dashed,orange,-stealth](A)--(B-|A)
+				node[left]{$\overrightarrow{v}_{0y}$};
+				
+				\path plot[mark=*] coordinates {(A)};
+				
+				%dashed box around start vector
+				\draw[dashed](B-|A)--(B);
+				\draw[dashed](B|-A)--(B);
+				
+				%vector at end
+				\pgfmathsetmacro{\a}{{-1*(2/\g)*\v*sin(\ang)}}
+				\coordinate (E) at (axis cs:{\v*cos(\ang)*\a},{\v*\a*sin(\ang)+0.5*\g*(\a^2)}){};
+				\coordinate (F) at (axis cs:{\v*cos(\ang)*\a+\s*\v*cos(\ang))}, {\v*\a*sin(\ang)+0.5*\g*\a^2+\s*(\v*sin(\ang)+\g*\a)});
+				%\draw[orange,-stealth](E)--(F)
+				%node[midway,sloped,above]{$\overrightarrow{v}$};
+				%\draw[densely dashed,orange,-stealth](E)--(F |- E)
+				%node[midway,above]{$\overrightarrow{v}_x$};
+				%\draw[densely dashed,orange,-stealth](E)--(F-| E)
+				%node[midway,left]{$\overrightarrow{v}_y$};
+				
+				\path plot[mark=*] coordinates {(E)};
+				
+				%vector 1/2 up
+				\pgfmathsetmacro{\b}{{(-1*(2/\g)*\v*sin(\ang))/4}}
+				\coordinate (H) at (axis cs:{\v*cos(\ang)*\b},{\v*\b*sin(\ang)+0.5*\g*(\b^2)});
+				\coordinate (I) at (axis cs: {\v*cos(\ang)*\b+\s*\v*cos(\ang)},{\v*\b*sin(\ang)+0.5*\g*\b^2+\s*(\v*sin(\ang)+\g*\b)});
+				%\draw[orange,-stealth](H)--(I)
+				%node[midway,sloped,above]{$\overrightarrow{v}$};
+				%\draw[densely dashed,orange,-stealth](H)--(I-|H)
+				%node[midway,left]{$\overrightarrow{v}_x$};
+				%\draw[densely dashed,orange,-stealth](H)--(I|-H)
+				%node[midway,below]{$\overrightarrow{v}_y$};
+				
+				\path plot[mark=*] coordinates {(H)};
+				
+				%vector halfway
+				\pgfmathsetmacro{\c}{{(-1*(2/\g)*\v*sin(\ang))/2}}
+				\coordinate (L) at (axis cs:{\v*cos(\ang)*\c},{\v*\c*sin(\ang)+0.5*\g*(\c^2)});
+				\coordinate (M) at (axis cs:{\v*cos(\ang)*\c+\s*\v*cos(\ang))},{\v*\c*sin(\ang)+0.5*\g*\c^2+\s*(\v*sin(\ang)+\g*\c)});
+				\draw[orange,-stealth](L)--(M)
+				node[sloped,above]{$\overrightarrow{v}$};
+				
+				%T2 line; halfway up flight path
+				%\draw[loosely dashed] (L) -- (axis cs:{\v*cos(\ang)*\c},0)
+				%node[midway,right] {$H$};
+				
+				\path plot[mark=*] coordinates {(L)};
+				
+				%vector 1/2 down
+				\pgfmathsetmacro{\d}{{(-1*(2/\g)*\v*sin(\ang))*0.75}}
+				\coordinate (P) at (axis cs:{\v*cos(\ang)*\d},{\v*\d*sin(\ang)+0.5*\g*(\d^2)});
+				\coordinate (Q) at (axis cs:{(\v*cos(\ang)*\d+\s*\v*cos(\ang))},{\v*\d*sin(\ang)+0.5*\g*\d^2+\s*(\v*sin(\ang)+\g*\d)});
+				%\draw[orange,-stealth](P)--(Q)
+				%node[midway,sloped,below]{$\overrightarrow{v}_0$};
+				%\draw[densely dashed,orange,-stealth](P)--(Q|-P)
+				%node[midway,above]{$\overrightarrow{v}_{0x}$};
+				%\draw[densely dashed,orange,-stealth](P)--(Q-|P)
+				%node[midway,left]{$\overrightarrow{v}_{0y}$};
+				
+				\path plot[mark=*] coordinates {(P)};
+				
+				%start vector angle label
+				\node[circle,minimum size=25pt] at (A) (circ) {};
+				\node[right] at (circ.30) {$\alpha$};
+				\path[clip] (A) -- (B) -- (B|-A) -- cycle;
+				\node[circle,draw,minimum size=25pt] at (A) (circ) {};
+			\end{axis}
+			\path
+			(L) node[above] {$I$}
+			($(O)!(L)!(y)$) coordinate (H) node[left] {$H$}
+			($(O)!(L)!(x)$) coordinate (K) node[below] {$K$}
+			;
+			\draw[dashed] (H)--(L)--(K);
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{hướng ngang theo chiều từ $H$ đến $I$}
+	{hướng ngang theo chiều từ $I$ đến $H$}
+	{\True hướng thẳng đứng xuống dưới}
+	{hướng thẳng đứng lên trên}
+	\loigiai{
+		Gia tốc của vật tại đỉnh $I$ là gia tốc rơi tụ do $\to$ hướng thẳng xuống dưới.
+	}
+\end{ex}
+%%%=============EX_3=============%%%
+\begin{ex}
+	Quỹ đạo chuyển động của vật ném ngang là một
+	\choice
+	{đường tròn}
+	{đường thẳng}
+	{đường xoáy ốc}
+	{\True nhánh parabol}
+	\loigiai{
+		Quỹ đạo chuyển động của vật ném ngang là một nhánh parabol.
+	}
+\end{ex}
+%%%=============EX_4=============%%%
+\begin{ex}
+	Từ trên một máy bay đang chuyển động đều theo phương nằm ngang, người ta thả một vật rơi xuống đất. Bỏ qua sức cản của không khí. Nhận xét nào sau đây là sai?
+	\choice
+	{Người quan sát đứng trên mặt đất nhìn thấy quỹ đạo của vật là một phần của Parabol}
+	{\True Người quan sát đứng trên máy bay nhìn thấy quỹ đạo của vật là một phần của Parabol}
+	{Người quan sát đứng trên máy bay nhìn thấy quỹ đạo của vật là một đường thẳng đứng}
+	{Vị trí chạm đất ở ngay phía dưới máy bay theo phương thẳng đứng}
+	\loigiai{
+		Người quan sát đứng trên máy bay nhìn thấy quỹ đạo của vật là một đường thẳng đứng.
+	}
+\end{ex}
+%%%=============EX_5=============%%%
+\begin{ex}
+	Trong chuyển động ném ngang, gia tốc của vật tại một vị trí bất kỳ luôn có đặc điểm là hướng theo
+	\choice
+	{phương ngang, cùng chiều chuyển động}
+	{phương ngang, ngược chiều chuyển động}
+	{phương thẳng đứng, chiều từ dưới lên trên}
+	{\True phương thẳng đứng, chiều từ trên xuống dưới}
+	\loigiai{
+		Trong chuyển động ném ngang, gia tốc của vật tại một vị trí bất kỳ luôn có đặc điểm là hướng theo phương thẳng đứng, chiều từ trên xuống dưới
+	}
+\end{ex}
+%%%=============EX_6=============%%%
+\begin{ex}
+	Một vật được ném theo phương ngang từ độ cao $h$ so với mặt đất. Chọn hệ quy chiếu Oxy tại mặt đất thì phương trình quỹ đạo nào sau đây là đúng?
+	\choice
+	{$y=\dfrac{1}{2}gt^2$}
+	{$y=h+\dfrac{1}{2}gt^2$}
+	{\True $y=h-\dfrac{1}{2}gt^2$}
+	{$y=h-gt^2$}
+	\loigiai{
+		Phương trình quỹ đạo: $y=h-\dfrac{1}{2}gt^2$.
+	}
+\end{ex}
+%%%=============EX_7=============%%%
+\begin{ex}
+	Một vật được ném ngang từ độ cao $h$ với vận tốc $v_0$ nào đó. Bỏ qua sức cản của không khí. Thời gian vật rơi đến mặt đất $(t)$ là
+	\choice
+	{\True $\sqrt{\dfrac{2h}{g}}$}
+	{$\sqrt{\dfrac{h}{g}}$}
+	{$\sqrt{\dfrac{v_0}{g}}$}
+	{$\sqrt{\dfrac{h}{2g}}$}
+	\loigiai{
+		Thời gian chạm đất $t=\sqrt{\dfrac{2h}{g}}$.
+	}
+\end{ex}
+%%%=============EX_8=============%%%
+\begin{ex}
+	Tầm xa của vật là
+	\choice
+	{$v_0\sqrt{\dfrac{h}{g}}$}
+	{\True $v_0\sqrt{\dfrac{2h}{g}}$}
+	{$\dfrac{v_0^2}{g}$}
+	{$\dfrac{v_0^2}{2g}$}
+	\loigiai{
+		Tầm ném xa: $L=x_{\max}=v_0\cdot t=v_0\cdot\sqrt{\dfrac{2h}{g}}$.
+	}
+\end{ex}
+%%%=============EX_9=============%%%
+\begin{ex}
+	Một vật được ném từ mặt đất với vận tốc vo nghiêng một góc $\alpha$ với phương ngang. Lấy $g=10$ m/s$^2$. Hãy xác định góc $\alpha$ để tầm xa lớn nhất.
+	\choice
+	{\True $\alpha=\dfrac{\pi}{4}$}
+	{$\alpha=\dfrac{\pi}{3}$}
+	{$\alpha=\dfrac{\pi}{2}$}
+	{$\alpha=\dfrac{\pi}{6}$}
+	\loigiai{
+		Tầm xa: $L=\dfrac{v_0^2\sin2\alpha}{g}$ lớn nhất khi $\sin2\alpha=1\Rightarrow2\alpha=\dfrac{\pi}{2}\Rightarrow\alpha=\dfrac{\pi}{4}$.
+	}
+\end{ex}
+%%%=============EX_10=============%%%
+\begin{ex}
+	Vật $A$ có khối lượng gấp hai lần vật $B$. Ném hai vật theo phương ngang với cùng tốc độ đầu ở cùng một vị trí. Nếu bỏ qua mọi lực cản thì
+	\choice
+	{vị trí chạm đất của vật $A$ xa hơn vị trí chạm đất của vật $B$}
+	{vị trí chạm đất của vật $B$ xa hơn vị trí chạm đất của vật $A$}
+	{\True vật $A$ và $B$ rơi cùng vị trí}
+	{chưa đủ dữ kiện để kết luận}
+	\loigiai{
+		Tầm xa của vật rơi theo phương ngang không phụ thuộc vào khối lượng của vật, chỉ phụ thuộc vào tốc độ đầu và vị trí ném.\\
+		Hai vật được ném theo phương ngang với cùng tốc độ đầu ở cùng một vị trí thì tầm xa của hai vật là như nhau.
+	}
+\end{ex}
+%%%=============EX_11=============%%%
+\begin{ex}
+	Từ sân thượng cao 60 m một người ném một hòn đá theo phương ngang với $v_0=20$ m/s. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Chọn $Ox$ tại mặt đất, $Oy$ hướng lên đi qua điểm ném. Phương trình chuyển động của hòn sỏi theo trục $Ox$, $Oy$ là
+	\choice
+	{\True $y=60-\dfrac{x^2}{80}$}
+	{$y=60-\dfrac{x^2}{400}$}
+	{$y=60+\dfrac{x^2}{80}$}
+	{$y=60-\dfrac{x^2}{20}$}
+	\loigiai{
+		Phương trình chuyển động: $\left.
+		\begin{aligned}
+			&y=h-\dfrac{gt^2}{2}=60-5t^2\\
+			&x=v_0t=20t
+		\end{aligned}
+		\right\}\Rightarrow y=60-\dfrac{x^2}{80}$ (m).
+	}
+\end{ex}
+%%%=============EX_12=============%%%
+\begin{ex}
+	Ném một vật nhỏ theo phương ngang với vận tốc ban đầu là $5$ m/s, tầm xa của vật là $15$ m. Coi sức cản không khí không đáng kể. Thời gian rơi của vật là
+	\choice
+	{$2$ s}
+	{$4$ s}
+	{$1$ s}
+	{\True $3$ s}
+	\loigiai{
+		Thời gian rơi của vật:\\
+		$L=v_0\cdot t\Rightarrow t=\dfrac{15}{5}=3$ (s).
+	}
+\end{ex}
+%%%=============EX_13=============%%%
+\begin{ex}
+	Phương trình quỹ đạo của một vật được ném theo phương nằm ngang có dạng $y=\dfrac{x^2}{10}$. Biết $g=9{,}8$ m/s$^2$. Vận tốc ban đầu của vật là
+	\choice
+	{\True $7$ m/s}
+	{$5$ m/s}
+	{$2{,}5$ m/s}
+	{$4{,}9$ m/s}
+	\loigiai{
+		Vận tốc ban đầu của vật: $\dfrac{g}{2\cdot v_0^2}=\dfrac{1}{10}\Rightarrow v_0=7$ m/s.
+	}
+\end{ex}
+%%%=============EX_14=============%%%
+\begin{ex}
+	Ném một vật nhỏ theo phương ngang với vận tốc ban đầu là $5$ m/s, tầm xa của vật là $15$ m. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Độ cao của vật so với mặt đất là
+	\choice
+	{$50$ m}
+	{\True $45$ m}
+	{$75$ m}
+	{$30$ m}
+	\loigiai{
+		Vận tốc ban đầu của vật: $L=v_0\cdot\sqrt{\dfrac{2h}{g}}\Leftrightarrow15=5\cdot\sqrt{\dfrac{2\cdot h}{10}}\Rightarrow h=45$ m.
+	}
+\end{ex}
+%%%=============EX_15=============%%%
+\begin{ex}
+	Ném một vật nhỏ theo phương ngang với vận tốc ban đầu là $5$ m/s, tầm xa của vật là $15$ m. Coi sức cản không khí không đáng kể. Thời gian rơi của vật là
+	\choice
+	{$2$ s}
+	{$4$ s}
+	{$1$ s}
+	{\True $3$ s}
+	\loigiai{
+		$t=\dfrac{L}{v_0}=\dfrac{15}{5}=3$ (s).
+	}
+\end{ex}
+%%%=============EX_16=============%%%
+\begin{ex}
+	Một vật được ném với vận tốc $12$ m/s từ mặt đất với góc ném $\alpha=30^\circ$ so với mặt phẳng ngang. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Vật đạt đến độ cao cực đại là
+	\choice
+	{$3{,}6$ m}
+	{\True $1{,}8$ m}
+	{$9{,}8$ m}
+	{$7{,}2$ m}
+	\loigiai{
+		$H=\dfrac{v_0^2\sin^2\alpha}{2g}=\dfrac{12^2\sin^230^\circ}{2\cdot10}=1{,}8$ m.
+	}
+\end{ex}
+%%%=============EX_17=============%%%
+\begin{ex}
+	Một vật được ném theo phương ngang từ độ cao $125$ m, có tầm ném xa là $120$ m. Bỏ qua sức cản của không khí. Lấy $g=10$ m/s$^2$. Vận tốc ban đầu và vận tốc của vật lúc chạm đất là
+	\choice
+	{$v_0=44$ m/s; $v=40$ m/s}
+	{$v_0=34$ m/s; $v=46,5520$ m/s}
+	{\True $v_0=24$ m/s; $v=55,462$ m/s}
+	{$v_0=24$ m/s; $v=50,25$ m/s}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Leftrightarrow t=\sqrt{\dfrac{2\cdot125}{10}}\Rightarrow t=5$ s.\\
+		$L=v_0\cdot t\Rightarrow v_0=\dfrac{L}{t}=\dfrac{120}{5}=24$ m/s.\\
+		$v=\sqrt{v_0^2+(gt)^2}=\sqrt{24^2+(10\cdot5)^2}\approx55{,}462$ m/s.
+	}
+\end{ex}
+%%%=============EX_18=============%%%
+\begin{ex}
+	Một máy bay ném bom đang bay theo phương ngang ở độ cao 2 km với $v_0=504$ km/h. Hỏi viên phi công phải thả bom từ xa cách mục tiêu bao nhiêu để bom rơi trúng mục tiêu? Biết quả bom được thả theo phương ngang, lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể.
+	\choice
+	{$2$ km}
+	{\True $3{,}44$ km}
+	{$3$ km}
+	{$3{,}8$ km}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Leftrightarrow t=\sqrt{\dfrac{2\cdot2000}{10}}\Rightarrow t=20$ s.\\
+		$L=v_0\cdot t\Rightarrow L=20\cdot140=2800m=2{,}8$ km.\\
+		Chọn đúng nếu theo câu hỏi trên: $\sqrt{2^2+2{,}8^2}=3{,}44$ km.
+	}
+\end{ex}
+%%%=============EX_19=============%%%
+\begin{ex}
+	Một vật được ném ngang với vận tổc $v_0=30$ m/s, ở độ cao $h=80$ m. Lấy $g=10$ m/s$^2$, coi sức cản không khí không đáng kể. Tầm bay xa và vận tốc của vật khi chạm đất là
+	\choice
+	{\True $120$ m, $50$ m/s}
+	{$50$ m, $120$ m/s}
+	{$120$ m, $70$ m/s}
+	{$120$ m, $10$ m/s}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Leftrightarrow t=\sqrt{\dfrac{2\cdot80}{10}}\Rightarrow t=4$ s.\\
+		$L=v_0\cdot t\Rightarrow L=30\cdot4=120$ m.\\
+		$v=\sqrt{v_0^2+(gt)^2}=\sqrt{30^2+(10\cdot4)^2}=50$ m/s.
+	}
+\end{ex}
+%%%=============EX_20=============%%%
+\begin{ex}
+	Một viên đạn được bắn theo phương nằm ngang từ một khẩu súng đặt ở độ cao $20$ m so với mặt đất. Tốc độ của đạn lúc vừa ra khỏi nòng súng là $300$ m/s, lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Điểm đạn rơi xuống cách điểm bắn theo phương ngang là
+	\choice
+	{\True $600$ m}
+	{$360$ m}
+	{$480$ m}
+	{$180$ m}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Leftrightarrow t=\sqrt{\dfrac{2\cdot20}{10}}\Rightarrow t=2$ s.\\
+		$L=v_0\cdot t\Rightarrow L=300\cdot2=600$ m.
+	}
+\end{ex}
+%%%=============EX_21=============%%%
+\begin{ex}
+	Một vật ở độ cao $h$ được ném theo phương ngang với tốc độ $v_0$ và rơi xuống đất sau $5$ s. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Vật được ném từ độ cao
+	\choice
+	{$100$ m}
+	{\True $125$ m}
+	{$30$ m}
+	{$200$ m}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Leftrightarrow5=\sqrt{\dfrac{2\cdot h}{10}}\Rightarrow h=125$ m.
+	}
+\end{ex}
+%%%=============EX_22=============%%%
+\begin{ex}
+	Một vật được ném theo phương ngang với tốc độ $v_0=50$ m/s và rơi chạm đất sau $10$ s. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Tầm xa của vật là
+	\choice
+	{$300$ m}
+	{$700$ m}
+	{\True $500$ m}
+	{$400$ m}
+	\loigiai{
+		$L=v_0\cdot t\Rightarrow L=50\cdot10=500$ m.
+	}
+\end{ex}
+%%%=============EX_23=============%%%
+\begin{ex}
+	Một vật được ném theo phương ngang với tốc độ $v_0=15$ m/s và rơi chạm đất sau $2$ s. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Khi chạm đất vật đạt tốc độ
+	\choice
+	{\True $25$ m/s}
+	{$10$ m/s}
+	{$30$ m/s}
+	{$40$ m/s}
+	\loigiai{
+		$v=\sqrt{v_0^2+(gt)^2}=\sqrt{15^2+(10.2)^2}=25$ m/s.
+	}
+\end{ex}
+%%%=============EX_24=============%%%
+\begin{ex}
+	Một vật được ném theo phương ngang với vận tốc ban đầu $_0$ từ độ cao $2000$ m so với mặt đất. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Vật chạm đất sau thời gian
+	\choice
+	{$30$ s}
+	{\True $20$ s}
+	{$5$ s}
+	{$14$ s}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Leftrightarrow t=\sqrt{\dfrac{2.2000}{10}}\Rightarrow t=20$ s.
+	}
+\end{ex}
+%%%=============EX_25=============%%%
+\begin{ex}
+	Một vật được ném theo phương ngang với vận tốc $v_0$, sau thời gian $3$ s vật rơi cách vị trí ném $30$ m. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Vận tốc $v_0$ bằng
+	\choice
+	{$8$ m/s}
+	{$20$ m/s}
+	{\True $10$ m/s}
+	{$40$ m/s}
+	\loigiai{
+		$L=v_0\cdot t\Rightarrow v_0=\dfrac{L}{t}=\dfrac{30}{3}=10$ m/s.
+	}
+\end{ex}
+%%%=============EX_26=============%%%
+\begin{ex}
+	Một vật được ném xiên từ mặt đất lên với vận tốc ban đầu là $v_0=10$ m/s theo phương họp với phương ngang góc $30^\circ$. Cho $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Vật đạt đến độ cao cực đại là
+	\choice
+	{$22{,}5$ m}
+	{$45$ m}
+	{\True $1{,}25$ m}
+	{$60$ m}
+	\loigiai{
+		$H=\dfrac{v_0^2\sin^2\alpha}{2g}=\dfrac{10^2\sin^230^\circ}{2\cdot10}=1{,}25$ m.
+	}
+\end{ex}
+%%%=============EX_27=============%%%
+\begin{ex}
+	Một vật được ném xiên từ mặt đất lên với vận tốc ban đầu là $v_0=10$ m/s theo phương họp với phương ngang góc $30^\circ$. Cho $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Tính tầm bay xa của vật
+	\choice
+	{\True $8{,}66$ m}
+	{$4{,}33$ m}
+	{$5$ m}
+	{$10$ m}
+	\loigiai{
+		$L=\dfrac{v_0^2\sin2\alpha}{g}=\dfrac{10^2\cdot\sin(2\cdot30)}{10}\approx8{,}66$ m.
+	}
+\end{ex}
+%%%=============EX_28=============%%%
+\begin{ex}
+	Môt hòn bi lăn theo cạnh của một mặt bàn nằm ngang cao $1{,}25$ m. Khi ra khỏi mép bàn nó rơi xuống nền nhà cách mép bàn là 2 m (theo phương ngang), lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Vận tốc khỏi mép bàn là
+	\choice
+	{$2$ m/s}
+	{\True $4$ m/s}
+	{$1$ m/s}
+	{$5$ m/s}
+	\loigiai{
+		$L=v_0\cdot\sqrt{\dfrac{2h}{g}}\Rightarrow2=v_0\cdot\sqrt{\dfrac{2\cdot1{,}25}{10}}\Rightarrow v_0=4$ m/s.
+	}
+\end{ex}
+%%%=============EX_29=============%%%
+\begin{ex}
+	Một viên bi được ném theo phương ngang với vận tốc $2$ m/s từ độ cao $h=5$ m so với mặt đất. Cho $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Tầm ném xa của viên bi là
+	\choice
+	{\True $2$ m}
+	{$1$ m}
+	{$1{,}41$ m}
+	{$2{,}82$ m}
+	\loigiai{
+		$L=v_0\cdot\sqrt{\dfrac{2h}{g}}\Rightarrow L=2\cdot\sqrt{\dfrac{2.5}{10}}\Rightarrow L=2$ m.
+	}
+\end{ex}
+%%%=============EX_30=============%%%
+\begin{ex}
+	Một người đứng ở một vách đá nhô ra biển và ném một hòn đá theo phương ngang xuống biển với tốc độ $18$ m/s. Vách đá cao $50$ m so với mặt nước biển. Lấy $g=9{,}8$ m/s$^2$. Coi sức cản không khí không đáng kể. Thời gian hòn đá chạm vào mặt nước là
+	\choice
+	{\True $3{,}2$ s}
+	{$4{,}5$ s}
+	{$9$ s}
+	{$\sqrt{3}$ s}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Rightarrow t=\sqrt{\dfrac{2.50}{9{,}8}}\Rightarrow t\approx3{,}2$ (s).
+	}
+\end{ex}
+%%%=============EX_31=============%%%
+\begin{ex}
+	Một người đứng ở một vách đá nhô ra biển và ném một hòn đá theo phương ngang xuống biển với tốc độ $18$ m/s. Vách đá cao $50$ m so với mặt nước biển. Lấy $g=9{,}8$ m/s$^2$. Coi sức cản không khí không đáng kể. Tốc độ của hòn đá lúc chạm vào mặt nước là
+	\choice
+	{$32$ m/s}
+	{\True $36$ m/s}
+	{$45$ m/s}
+	{$18$ m/s}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Rightarrow t=\sqrt{\dfrac{2.50}{9{,}8}}\Rightarrow t\approx3{,}2$ (s).\\
+		$v=\sqrt{v_0^2+(gt)^2}2=\sqrt{18^2+(9{,}8\cdot3{,}2)^2}\approx36$ m/s.
+	}
+\end{ex}
+%%%=============EX_32=============%%%
+\begin{ex}
+	Một quả bóng tennit được đặt trên mặt bàn và được truyền một vận tốc đầu theo phương ngang. Hình nào miêu tả quỹ đạo của quả bóng khi rơi ra khỏi bàn?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+			\def\h{-2}
+			\def\l{-2}
+			\path
+			(0,0) coordinate (O)
+			+(0,\h) coordinate (A)
+			+(\l,0) coordinate (B)
+			;
+			\fill[pattern = north east lines] (A)--++(-.25,0)--++(0,-\h-.25)--++(\l+.25,0)--(B)--(O)--cycle;
+			\draw[thick] (A)--(O)--(B);
+			
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum size = 1cm] (c) at (-1,0) {};
+			
+			\draw[-stealth,orange, thick] (c.0)--++(2,0)--++(0,-1);
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $A$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+			\def\h{-2}
+			\def\l{-2}
+			\path
+			(0,0) coordinate (O)
+			+(0,\h) coordinate (A)
+			+(\l,0) coordinate (B)
+			;
+			\fill[pattern = north east lines] (A)--++(-.25,0)--++(0,-\h-.25)--++(\l+.25,0)--(B)--(O)--cycle;
+			\draw[thick] (A)--(O)--(B);
+			
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum size = 1cm] (c) at (-1,0) {};
+			
+			\draw[-stealth,orange, thick] (c.0)--++(.5,0) parabola (1.5,-.5);
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $B$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+			\def\h{-2}
+			\def\l{-2}
+			\path
+			(0,0) coordinate (O)
+			+(0,\h) coordinate (A)
+			+(\l,0) coordinate (B)
+			;
+			\fill[pattern = north east lines] (A)--++(-.25,0)--++(0,-\h-.25)--++(\l+.25,0)--(B)--(O)--cycle;
+			\draw[thick] (A)--(O)--(B);
+			
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum size = 1cm] (c) at (-1,0) {};
+			
+			\draw[-stealth,orange, thick] (c.0)--++(2,0) parabola (2.5,-.5);
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $C$};
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%			\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+			\def\h{-2}
+			\def\l{-2}
+			\path
+			(0,0) coordinate (O)
+			+(0,\h) coordinate (A)
+			+(\l,0) coordinate (B)
+			;
+			\fill[pattern = north east lines] (A)--++(-.25,0)--++(0,-\h-.25)--++(\l+.25,0)--(B)--(O)--cycle;
+			\draw[thick] (A)--(O)--(B);
+			
+			\node[circle, line width = .2 mm, draw = black, text = black, fill = gray!10, anchor = south, outer sep = 0pt, minimum size = 1cm] (c) at (-1,0) {};
+			
+			\draw[-stealth,orange, thick] (c.0)--++(.5,0) --++ (1,-.5);
+			
+			\path ($(current bounding box.south)+(0,-.5)$) node {Hình $D$};
+		\end{tikzpicture}
+	\end{center}
+	
+	\choice
+	{Hình A}
+	{\True Hình B}
+	{Hình C}
+	{Hình D}
+	\loigiai{
+		Dạng chuyển động ném ngang $\rightarrow$ Hình B.
+	}
+\end{ex}
+%%%=============EX_33=============%%%
+\begin{ex}
+	Một quả bóng được ném theo phương ngang với vận tốc đầu $v_0=20$ m/s và rơi xuống đất sau $3$ s. Lấy $g=10$ m/s$^2$ và bỏ qua sức cản của không khí. Quả bóng được ném từ độ cao
+	\choice
+	{$60$ m}
+	{$90$ m}
+	{\True $45$ m}
+	{$30$ m}
+	\loigiai{
+		$t=\sqrt{\dfrac{2h}{g}}\Leftrightarrow3=\sqrt{\dfrac{2\cdot\mathrm{~h}}{10}}\Rightarrow h=45$ m.
+	}
+\end{ex}
+%%%=============EX_34=============%%%
+\begin{ex}
+	Từ đỉnh một ngọn tháp cao $80$ m, một quả cầu được ném theo phương ngang với vận tốc đầu $20$ m/s. Lấy $g=10$ m/s$^2$ và bỏ qua sức cản của không khí. Phương trình tọa độ của quả cầu và tọa độ của quả cầu sau khi ném $2$ s là
+	\choice
+	{\True $y=5t^2$; $x=20t$; $x=40$ cm; $y=20$ cm}
+	{$y=10t^2$; $x=20t$; $x=40$ cm; $y=40$ cm}
+	{$y=5t^2$; $x=40t$; $x=20$ cm; $y=40$ cm}
+	{$y=10t^2$; $x=10t$; $x=20$ cm; $y=40$ cm}
+	\loigiai{
+		Phương trình tọa độ: $y=\dfrac{1}{2}gt^2=5t^2$.\\
+		$t=2s\to y=5\cdot2^2=20$ cm; $x=v_0t=20\cdot2=40$ cm.
+	}
+\end{ex}
+%%%=============EX_35=============%%%
+\begin{ex}
+	Từ độ cao $7{,}5$ m một quả cầu được ném lên xiên góc $\alpha=45^\circ$ so với phương ngang với vận tốc $10$ m/s. Lấy $g=10$ m/s$^2$ và bỏ qua sức cản của không khí. Phương trình quỹ đạo của quả cầu là
+	\choice
+	{\True $y=-\dfrac{1}{10}x^2+x$}
+	{$y=-\dfrac{1}{10}x^2+x$}
+	{$y=-\dfrac{1}{10}x^2-x$}
+	{$y=-\dfrac{1}{10}x^2-x$}
+	\loigiai{
+		Phương trình quỹ đạo của quả cầu:\\
+		$y=\dfrac{-gx^2}{2v_0^2\cos^2\alpha}+(\tan\alpha)x=\dfrac{-10\cdot x^2}{2\cdot10^2\cdot\cos^2\left(45^\circ\right)}+\tan\left(45^\circ\right)x=\dfrac{-1}{10}x^2+x$.\\
+	}
+\end{ex}
+%%%=============EX_36=============%%%
+\begin{ex}
+	Một vật được ném theo phương ngang với vận tốc $v_0=8$ m/s. Lấy $g=10$ m/s$^2$ và bỏ qua sức cản của không khí. Sau khi ném $2$ s phương của vận tốc và phương ngang hợp nhau một góc
+	\choice
+	{$37{,}5^\circ$}
+	{$84{,}7^\circ$}
+	{$48{,}6^\circ$}
+	{\True $68{,}2^\circ$}
+	\loigiai{
+		$\tan(\alpha)=\dfrac{v_y}{v_x}=\dfrac{gt}{v_0}=\dfrac{10.2}{8}=2,5\Rightarrow\alpha\approx68{,}2^\circ$.
+	}
+\end{ex}
+%%%=============EX_37=============%%%
+\begin{ex}
+	Một vật được ném từ độ cao $10$ m so với mặt đất với góc ném $\alpha=60^\circ$ so với mặt phẳng ngang (hướng chếch lên). Vật rơi đến đất cách chỗ ném theo phương ngang một khoảng $100$ m. Lấy $g=10$ m/s$^2$ và bỏ qua sức cản của không khí. Vận tốc của vật khi ném là
+	\choice
+	{\True $33$ m/s}
+	{$50$ m/s}
+	{$18$ m/s}
+	{$27$ m/s}
+	\loigiai{
+		$x=v_0\cdot\cos\alpha\cdot t\Rightarrow t=\dfrac{100}{v_0\cdot\cos\left(60^\circ\right)}$.\\
+		$y=H+v_0\sin\alpha\cdot t-\dfrac{1}{2}gt^2$.\\
+		Khi vật rơi đến đất: $y=0$.\\
+		$\Rightarrow0=10+v_0\sin\alpha\cdot\dfrac{x}{v_0\cdot\cos\alpha}-\dfrac{1}{2}g\dfrac{x^2}{v_0^2\cdot\cos^2\alpha}=10+100\cdot\tan\left(60^\circ\right)-\dfrac{1}{2}10\cdot\dfrac{100^2}{v_0^2\cdot\cos^2\left(60^\circ\right)}$.\\
+		$\Rightarrow v_0=33$ m/s.
+	}
+\end{ex}
+%%%=============EX_38=============%%%
+\begin{ex}
+	Một người đang chơi ở đỉnh tòa nhà cao 45 m cầm một vật có khối lượng m ném theo phương ngang với vận tốc ban đầu là $20$ m/s xuống đất{,} bỏ qua lực cản của không khí. Cho $g=10$ m/s$^2$. Tốc độ của vật khi chạm đất là
+	\choice
+	{$30$ m/s}
+	{\True $36{,}1$ m/s}
+	{$30{,}5$ m/s}
+	{$25{,}5$ m/s}
+	\loigiai{
+		$v=\sqrt{v_x^2+v_y^2}=\sqrt{20^2+\left(10\cdot\sqrt{\dfrac{2.45}{10}}\right)^2}\approx36{,}1$ m/s.
+	}
+\end{ex}
+%%%=============EX_39=============%%%
+\begin{ex}
+	(Trích Sách bài tập-Chân trời sáng tạo) Một vận động viên sút một quả bóng bầu dục ba lần theo các quỹ đạo $a$, $b$ và $c$ như Hình vẽ. Quỹ đạo nào tương ứng với thời gian chuyển động trong không khí của quả bóng là lâu nhất nếu bỏ qua mọi lực cản?
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%			\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (10,5);
+			\def\h{-2}
+			\def\l{8}
+			\path
+			(-1,0) coordinate (O)
+%			+(0,\h) coordinate (A)
+			+(\l,0) coordinate (B)
+			;
+			\fill[pattern = north east lines] (O) rectangle ++(\l,-.1);
+			\draw[thick] (O)--(B);
+			\draw[thick,orange] (0,0) parabola bend (1,4) (2,0) node[below] {$(a)$};
+			\draw[thick,orange] (0,0) parabola bend (2,4) (4,0) node[below] {$(b)$};
+			\draw[thick,orange] (0,0) parabola bend (3,4) (6,0) node[below] {$(c)$};
+			\node at (-.4,.5) {\includegraphics[width=1cm]{image/tsa/2.2.1.6.01.png}};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(a)$}
+	{$(b)$}
+	{$(c)$}
+	{\True $(a)$; $(b)$; $(c)$ như nhau}
+	\loigiai{
+		Độ cao cực đại của quả bóng:\\
+		$h=\dfrac{v_0^2\sin^2\alpha}{2g}\Rightarrow v_0\sin\alpha=\sqrt{2gh}$.\\
+		Thời gian chuyển động của quả bóng:\\
+		$t=\dfrac{2v_0\sin\alpha}{g}=2\sqrt{\dfrac{2h}{g}}$.\\
+		Như vậy, thời gian chuyển động trong ba trường hợp là như nhau.
+	}
+\end{ex}
+%%%=============EX_40=============%%%
+\begin{ex}
+	Một hòn sỏi nhỏ được ném thẳng dứng xuống dưới vận tốc đầu bằng $9{,}8$ m/s từ độ cao $39{,}2$ m. Lấy $g=9{,}8$ m/s$^2$. Bỏ qua lực cản của không khí. Thời gian hòn sỏi rơi tới đất là
+	\choice
+	{\True $2$ s}
+	{$4$ s}
+	{$2\sqrt{2}$ s}
+	{$1$ s}
+	\loigiai{
+		$h=v_0\cdot t+\dfrac{1}{2}gt^2\Leftrightarrow39{,}2=9{,}8\cdot t+\dfrac{1}{2}9{,}8\cdot t^2\Rightarrow\hoac{
+			&t=2\,(\mathrm{s})\\
+			&t=-4\,(\mathrm{s})\\}$.
+	}
+\end{ex}
+%%%=============EX_41=============%%%
+\begin{ex}
+	Một hòn đá ném từ độ cao $2{,}1$ m so với mắt đất với góc ném $\alpha=45^\circ$ so với mặt phẳng nằm ngang. Hòn đá rơi đến đất cách chỗ ném theo phương ngang một khoảng $42$ m. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Vận tốc của hòn đá khi ném là
+	\choice
+	{\True $20$ m/s}
+	{$4{,}2$ m/s}
+	{$42$ m/s}
+	{$2$ m/s}
+	\loigiai{
+		Chọn gốc tọa độ $O$ tại mặt đất.\\
+		Trục $Ox$ nằm ngang.\\
+		Trục $Oy$ thẳng đứng hướng lên (qua điểm ném).\\
+		Gốc thời gian lúc ném hòn đá.\\
+		$x=v_0\cdot\cos\alpha\cdot t\Rightarrow t=\dfrac{42}{v_0\cdot\cos\left(45^\circ\right)}$.\\
+		$y=H+v_0\sin\alpha\cdot t-\dfrac{1}{2}gt^2$.\\
+		Khi vật rơi đến đất: $y=0$, $x=42$.\\
+		$\Rightarrow0=H+v_0\sin\alpha\cdot\dfrac{x}{v_0\cdot\cos\alpha}-\dfrac{1}{2}g\dfrac{x^2}{v_0^2\cdot\cos^2\alpha}=2{,}1+42\cdot\tan\left(45^\circ\right)-\dfrac{1}{2}10\cdot\dfrac{42^2}{v_0^2\cdot\cos^2\left(45^\circ\right)}$.\\
+		$\Rightarrow v_0=20$ m/s.
+	}
+\end{ex}
+%%%=============EX_42=============%%%
+\begin{ex}
+	Một vật được ném lên từ mặt đất theo phương xiên góc. Tại điểm cao nhất của quỹ đạo vật có vận tốc bằng nữa vận tốc ban đầu và độ cao $h_0=15$ m. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Tầm ném xa của vật là
+	\choice
+	{\True $20$ m/s}
+	{$18$ m/s}
+	{$21{,}5$ m/s}
+	{$24$ m/s}
+	\loigiai{
+		Khi vật đạt độ cao cực đại thì $v_x=v_0\cdot\cos\alpha$; $v_y=0$.\\
+		Mà $\Rightarrow v=\sqrt{v_x^2+v_y^2}=v_0\cdot\cos\alpha$.\\
+		Tại vị trí cao nhất: $v=\dfrac{v_0}{2}\Leftrightarrow v_0\cdot\cos\alpha=\dfrac{v_0}{2}\Rightarrow\alpha=60^\circ$.\\
+		Độ cao cực đại của vật:\\
+		$H=h_0=\dfrac{v_0^2\sin^2\alpha}{2g}\Leftrightarrow15=\dfrac{v_0^2\sin^2\left(60^\circ\right)}{2.10}\Rightarrow v_0=20$ (m/s).
+	}
+\end{ex}
+%%%=============EX_43=============%%%
+\begin{ex}
+	Phương trình nào sau đây là phương trình quỹ đạo của vật?
+	\choice
+	{$y=\dfrac{g\cdot x^2}{2v_0}$}
+	{\True $y=\dfrac{g\cdot x^2}{2v_0^2}$}
+	{$y=\dfrac{g\cdot x^2}{v_0^2}$}
+	{$y=\dfrac{g\cdot x}{2v_0^2}$}
+	\loigiai{
+		Phương trình quỹ đạo: $y=\dfrac{g\cdot x^2}{2v_0^2}$.
+	}
+\end{ex}
+%%%=============EX_44=============%%%
+\begin{ex}
+	Cho hai vật $A$; $B$ ban đầu nằm yên tại cùng độ cao, đặt cạnh nhau. Tại thời điểm ban đầu, vật thứ nhất $A$ được thả rơi tự do và vật thứ hai là $B$ thì ném ngang. Sau thời điểm $t=0$ cả $2$ vật chuyển động tự do. Vật nào chạm đất trước tiên?\\
+	\textbf{(HÌNH VẼ)}
+	\choice
+	{Vật $A$}
+	{Vật $B$}
+	{\True Cả $2$ chạm đất cùng lúc}
+	{Phụ thuộc vật vào khối lượng vật}
+	\loigiai{
+		$t=\sqrt{\dfrac{2\cdot h}{g}}$.\\
+		Thời gian rơi tự do bằng thời gian vật ném ngang.
+	}
+\end{ex}
+%%%=============EX_45=============%%%
+\begin{ex}
+	Một quả bóng được ném theo phương ngang với vận tốc đầu $v_0=20$ m/s và rơi xuống đất sau $4$ s. Hỏi quả bóng được ném từ độ cao nào? Lấy $g=10$ m/s$^2$ và bỏ qua sức cản của không khí.
+	\choice
+	{$60$ m}
+	{\True $80$ m}
+	{$90$ m}
+	{$100$ m}
+	\loigiai{
+		$t=\sqrt{\dfrac{2\cdot h}{g}}\Leftrightarrow4=\sqrt{\dfrac{2\cdot h}{10}}\Rightarrow h=80$ m.
+	}
+\end{ex}
+%%%=============EX_46=============%%%
+\begin{ex}
+	Một vật được ném ngang từ độ cao $9$ m với vận tốc ban đầu $v_0$. Vật bay xa cách vị trí ném một khoảng $18$ m. Tính vận tốc ban đầu $v_0$. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể.
+	\choice
+	{$19$ m/s}
+	{\True $13{,}4$ m/s}
+	{$10$ m/s}
+	{$3{,}16$ m/s}
+	\loigiai{
+		$L=v_0\cdot\sqrt{\dfrac{2\cdot h}{g}}\Leftrightarrow18=v_0\sqrt{\dfrac{2\cdot9}{10}}\Rightarrow v_0\approx13{,}4$ m/s.
+	}
+\end{ex}
+%%%=============EX_47=============%%%
+\begin{ex}
+	Một vật được ném theo phương ngang với vận tốc $\overrightarrow{v}_0$ từ độ cao $h$ so với mặt đất. Chọn hệ trục toạ độ $Oxy$ sao cho gốc $O$ trùng với vị trí ném, $Ox$ theo phương vận tốc ban đầu, $Oy$ hướng thẳng đứng xuống dưới, gốc thời gian là lúc ném. Độ lớn vận tốc của vật tại thời điểm $t$ xác định bằng biểu thức
+	\choice
+	{$v=v_0+gt$}
+	{\True $v=\sqrt{v_0^2+g^2t^2}$}
+	{$v=\sqrt{v_0+gt}$}
+	{$v=gt$}
+	\loigiai{
+		Độ lớn vận tốc của vật tại thời điểm $t$: $v=\sqrt{v_0^2+g^2t^2}$.
+	}
+\end{ex}
+%%%=============EX_48=============%%%
+\begin{ex}
+	Một vật được ném xiên từ mặt đất lên với vận tốc ban đầu là $v_0=10$ m/s theo phương hợp với phương ngang góc $60^\circ$. Cho $g=10$ m/s$^2$, coi sức cản không khí không đáng kể. Tầm bay xa của vật là
+	\choice
+	{\True $8{,}66$ m}
+	{$4{,}33$ m}
+	{$5$ m}
+	{$10$ m}
+	\loigiai{
+		$L=\dfrac{v_0^2\sin2\alpha}{g}=\dfrac{10^2\cdot\sin\left(2\cdot60^\circ\right)}{10}\approx8{,}66$ m.
+	}
+\end{ex}
+%%%=============EX_49=============%%%
+\begin{ex}
+	Để tăng tầm xa của vật ném theo phương ngang với sức cản không khí không đáng kể thì biện pháp nào sau đây có hiệu quả nhất?
+	\choice
+	{Giảm khối lượng vật ném}
+	{Tăng độ cao điểm ném}
+	{Giảm độ cao điểm ném}
+	{\True Tăng vận tốc ném}
+	\loigiai{
+		Ta có, tầm xa của vật ném ngang: $L=x_{\max}=v_0\sqrt{\dfrac{2\cdot h}{g}}$.\\
+		$\Rightarrow$ Để tăng tầm xa của vật ném, ta có thể tăng vận tốc hoặc tăng độ cao của điểm nén.\\
+		Trong hai cách đó thì tăng vận tốc ném có hiệu quả hơn.
+	}
+\end{ex}
+%%%=============EX_50=============%%%
+\begin{ex}
+	Một máy bay đang thẳng đều ở độ cao $h$, với tốc độ $v_0$ thì thả rơi một vật. Khi vật chạm đất, máy bay cách chỗ thả vật (bỏ qua sức cản của không khí)
+	\choice
+	{\True $s=v_0\sqrt{\dfrac{2\cdot h}{g}}$}
+	{$s=\dfrac{2g\cdot h}{v_0}$}
+	{$s=2v_0\cdot\sqrt{gh}$}
+	{$s=\sqrt{\dfrac{2\cdot h\cdot v_0^2}{g}}$}
+	\loigiai{
+		$s=L=x_{\max}=v_0\sqrt{\dfrac{2\cdot h}{g}}$.
+	}
+\end{ex}
+%%%=============EX_51=============%%%
+\begin{ex}
+	Một vật được ném ngang từ độ cao $h$ so với mặt đất với vận tốc ném là vo. Nếu vật vẫn ở độ cao đó nhưng vận tốc ban đầu của vật tăng lên gấp đôi thì
+	\choice
+	{thời gian bay sẽ tăng gấp đôi}
+	{thời gian bay sẽ tăng lên $\sqrt{2}$ lần}
+	{\True thời gian bay không thay đổi}
+	{thời gian bay sẽ tăng lên gấp bốn}
+	\loigiai{
+		Thời gian chuyển động ném ngang không phụ thuộc vào vận tốc ban đầu.
+	}
+\end{ex}
+%%%=============EX_52=============%%%
+\begin{ex}
+	Từ độ cao $h=11{,}6$ m một vật được ném theo phương thẳng đứng hướng lên trên với vận tốc ban đầu $4$ m/s. Chọn trục Oy thẳng đứng hướng xuống dưới, gốc tọa độ tại vị trí ném, lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Thời gian vật chạm đất là
+	\choice
+	{$t=1{,}6$ s}
+	{$t=0{,}4$ s}
+	{$t=2{,}9$ s}
+	{\True $t=2$ s}
+	\loigiai{
+		$t=\dfrac{v_0}{g}=\dfrac{4}{10}=0{,}4$ (s).\\
+		Độ cao cục đại của vật:\\
+		$H=h+v_0t-\dfrac{1}{2}gt^2=11{,}6+4\cdot0{,}4-\dfrac{1}{2}10\cdot0{,}4^2=12{,}5$ m.\\
+		Thời gian từ độ cao cực đại đến lúc chạm đất: $t'=\sqrt{\dfrac{2\cdot h_{\max}}{g}}=\sqrt{\dfrac{2\cdot12{,}5}{10}}\approx1{,}6$ (s).\\
+		Thời gian của vật ngay khi chạm đất: $T=t+t'=0{,}4+1{,}6=2$ (s).
+	}
+\end{ex}
+%%%=============EX_53=============%%%
+\begin{ex}
+	Một vật được ném ngang từ độ cao $h$ so với mặt đất với vận tốc ném là vo. Biết rằng khi tiếp đất thì vận tốc của nó bằng $2v_0$. Cho gia tốc trọng trường là $g$. Độ cao $h$ bằng
+	\choice
+	{$\dfrac{v_0^2}{2g}$}
+	{\True $\dfrac{3v_0^2}{2g}$}
+	{$\dfrac{v_0^2}{g}$}
+	{$\dfrac{2v_0^2}{g}$}
+	\loigiai{
+		$v=\sqrt{v_0^2+2gh}=2v_0\Rightarrow h=\dfrac{3v_0^2}{2g}$.
+	}
+\end{ex}
+%%%=============EX_54=============%%%
+\begin{ex}
+	Một pháo sáng được thả ra từ máy bay đang bay đều theo phương thẳng nằm ngang. Bỏ qua sức cản của không khí, pháo sáng sẽ chuyển động ra sao?
+	\choice
+	{Bay phía sau máy bay trên cùng mặt ngang}
+	{\True Giữ thẳng đứng dưới máy bay}
+	{Di chuyển phía trước máy bay trên cùng mặt ngang}
+	{Phụ thuộc vào độ nhậnh theo mặt ngang của máy bay}
+	\loigiai{
+		Pháo sáng sẽ giữ thẳng đứng dưới máy bay.
+	}
+\end{ex}
+%%%=============EX_55=============%%%
+\begin{ex}
+	Một máy bay đang bay ngang với tốc độ $150$ m/s ở độ cao $490$ m thì thả một gói hàng. Lấy $g=9{,}8$ m/s$^2$. Coi sức cản không khí không đáng kể. Bao lâu sau thì gói hàng sẽ rơi đến đất?
+	\choice
+	{\True $10$ s}
+	{$4{,}5$ s}
+	{$9$ s}
+	{$\sqrt{3}$ s}
+	\loigiai{
+		$t=\sqrt{\dfrac{2\cdot h}{g}}=\sqrt{\dfrac{2\cdot490}{9{,}8}}=10$ (s).
+	}
+\end{ex}
+%%%=============EX_56=============%%%
+\begin{ex}
+	Một máy bay đang bay ngang với tốc độ $150$ m/s ở độ cao $490$ m thì thả một gói hàng. Lấy $g=9{,}8$ m/s$^2$. Coi sức cản không khí không đáng kể. Tầm bay xa (tính theo phương ngang) của gói hàng là
+	\choice
+	{\True $1500$ m}
+	{$1000$ m}
+	{$1410$ m}
+	{$2820$ m}
+	\loigiai{
+		$L=v_0\cdot t=v_0\cdot\sqrt{\dfrac{2\cdot h}{g}}=150\cdot\sqrt{\dfrac{2\cdot490}{9{,}8}}=1500$ (m).
+	}
+\end{ex}
+%%%=============EX_57=============%%%
+\begin{ex}
+	Ném vật theo phương ngang với vận tốc $10$ m/s từ độ cao $40$ m xuống đất. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Tọa độ của vật sau 2 s là (theo phương ngang của trục ox)
+	\choice
+	{\True $20$ m}
+	{$4{,}28$ m}
+	{$84$ m}
+	{$42{,}5$ m}
+	\loigiai{
+		$x=v_0\cdot t=10\cdot2=20$ (m).
+	}
+\end{ex}
+%%%=============EX_58=============%%%
+\begin{ex}
+	Một vật được ném ngang từ độ cao $h=5$ m. Vận tốc ban đầu vo. Vật bay xa $18$ m. Cho g $=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Tốc độ ban đầu của vật là
+	\choice
+	{$50$ m/s}
+	{$1{,}8$ m/s}
+	{\True $18$ m/s}
+	{$3{,}6$ m/s}
+	\loigiai{
+		$L=v_0\cdot\sqrt{\dfrac{2\cdot h}{g}}\Leftrightarrow18=v_0\cdot\sqrt{\dfrac{2.5}{10}}\Rightarrow v_0=18$ m/s.
+	}
+\end{ex}
+%%%=============EX_59=============%%%
+\begin{ex}
+	Một người đứng ở độ cao 80 m ném một vật với vận tốc ban đầu v 0, lúc chạm đất có $v=$ $50$ m/s, lấy $g=10$ m/s$^2$, bỏ qua lực cản của không khí. Tầm ném xa của vật là
+	\choice
+	{$30$ m}
+	{$65$ m}
+	{\True $120$ m}
+	{$100$ m}
+	\loigiai{
+		$v=\sqrt{v_0^2+2\mathrm{gh}}\Leftrightarrow50=\sqrt{v_0^2+2.80\cdot10}\Rightarrow v_0=30$ m/s.\\
+		$L=v_0\cdot\sqrt{\dfrac{2.h}{g}}\Leftrightarrow L=30\cdot\sqrt{\dfrac{2.80}{10}}\Rightarrow L=120$ m.
+	}
+\end{ex}
+%%%=============EX_60=============%%%
+\begin{ex}
+	Người ta ném một vật từ mặt đất lên cao theo phương thẳng đứng với vận tốc $9{,}8$ m/s. Lấy $g=10$ m/s$^2$. Coi sức cản không khí không đáng kể. Độ cao cực đại vật đạt được là
+	\choice
+	{\True $4{,}9$ m}
+	{$9{,}8$ m}
+	{$19{,}6$ m}
+	{$2{,}45$ m}
+	\loigiai{
+		$t=\dfrac{v_0}{g}=\dfrac{9{,}8}{9{,}8}=1$ (s).\\
+		$H=h+v_0t-\dfrac{1}{2}gt^2=0+9{,}8\cdot1-\dfrac{1}{2}9{,}8\cdot1^2=4{,}9$ m.
+	}
+\end{ex}
+\Closesolutionfile{ansbook}

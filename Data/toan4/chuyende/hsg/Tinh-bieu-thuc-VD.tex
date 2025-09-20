@@ -1,0 +1,514 @@
+\begin{name}
+	{BÀI TẬP VÍ DỤ}
+	{TÍNH GIÁ TRỊ BIỂU THỨC}
+	{TOÁN 4}
+	{\namhoc}
+\end{name}
+
+\begin{dang}
+	{Biểu thức là dãy số cách đều}
+	\begin{pp}[Xác định số cặp và giá trị một cặp]
+		\begin{listEX}[1]
+			\item Tìm số số hạng của dãy số đó.
+			\item Tính số cặp có thể tạo được từ số các số hạng đó (lấy số các số hạng chia $2$)
+			\item Nhóm các số hạng thành từng cặp, thông thường nhóm số hạng đầu tiên với số cuối cùng của dãy số, cứ lần lượt làm như vậy đến hết.
+			\item Tính giá trị của một cặp (các giá trị của từng cặp là bằng nhau)
+			\item Tính tổng của dãy số bằng cách lấy số cặp nhân với giá trị của một cặp.
+		\end{listEX}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Trường hợp khi chia số cặp còn dư $1$ số, ta cũng làm tương tự nhưng có một số không ghép cặp, ta nên chọn số không ghép cặp đó cho phù hợp, thông thường ta nên chọn số đứng đầu tiên của dãy hoặc số đứng cuối cùng của dãy.
+		\end{itemize}
+	\end{luuy}
+	\begin{pp}[Công thức tổng các số hạng]
+		\begin{listEX}[1]
+			\item Tìm số số hạng của dãy số đó.
+			\item Xác định số đầu và số cuối.
+			\item Tổng số các số hạng là
+			\begin{center}
+				Tổng số $=$ (Số đầu $+$ Số cuối) $\times$ Số số hạng $:$ $2$
+			\end{center}
+		\end{listEX}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Tính tổng của các số tự nhiên từ $1$ đến $100$: $1 + 2 + 3 + 4 + 5 + \cdots + 98 + 99 + 100$.
+	\loigiai{
+	\textbf{\textit{Cách 1:}}
+	\begin{listEX}[1]
+		\item Số số hạng của dãy số là
+		\[(100-1):1+1=100\text{ (số).}\]
+		\item Số cặp trong dãy số là
+		\[100:2=50\text{ (cặp).}\]
+		\item Nhóm các số hạng thành từng cặp
+		\[(1+100)+(2+99)+\cdots+(50+51).\]
+		\item Giá trị một cặp là $101$.
+		\item Tính tổng của dãy số là
+		\[101\times 50 = 5\,050\]
+	\end{listEX}
+	\textbf{\textit{Cách 2:}}
+	\begin{listEX}[1]
+		\item Số số hạng của dãy số là
+		\[(100-1):1+1=100\text{ (số).}\]
+		\item Số hạng đầu là $1$, số hạng cuối là $100$.
+		\item Tính tổng của dãy số là
+		\[(1+100)\times 100:2 = 5\,050.\]
+	\end{listEX}
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Tính nhanh}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Quan sát kĩ biểu thức để tìm các số chung
+			\item Áp dụng các tính chất để nhóm tạo thành các số tròn chục, tròn trăm, \ldots
+			\item Tính giá trị biểu thức.
+		\end{listEX}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Tổng (hiệu) các tích có thừa số giống nhau bằng tích của thừa số giống nhau với tổng (hiệu) các thừa số còn lại.
+			\[a\times b+a\times c=a\times (b+c)\]
+			\item Tổng (hiệu) của các thương của các phép chia có số chia giống nhau bằng thương của tổng (hiệu) các số bị chia với số chia giống nhau.
+			\[a: c+b : c=(a+b):c\]
+			\item Nhân một số với nhiều thừa số liên tiếp ta có thể nhân số đó với tích các thừa số còn lại.
+			\[a\times b\times c=a\times (b\times c)\]
+			\item Chia một số cho nhiều số chia liên tiếp ta có thể chia số đó với tích các số chia.
+			\[a: b:c=a: (b\times c)\]
+			\item Thay đổi thứ tự các phép tính nhân chia liên tiếp một cách thích hợp.
+			\[a\times b:c\times d :e=a:c:e\times b\times d\]
+			\item Tách thừa số phức tạp ra thành tích nhiều thừa số thích hợp để xuất hiện các tích cho số đẹp.
+			\[184 \times 125=8\times 23 \times 125 =23\times 8 \times 125 = 23\times 1\,000=23\,000\]
+		\end{itemize}
+	\end{luuy}
+\end{dang}
+
+\begin{vd}
+	Tính nhanh các biểu thức sau:
+	\begin{enumerate}[a)]
+		\item $349 + 602 + 651 + 398$;
+		\item $3\,145 - 246 + 2\,347 - 145 + 426 - 347$;
+		\item $19 \times 82 + 18 \times 19$;
+		\item $35 \times 18 - 9 \times 70 + 100$;
+		\item $326 \times 78 + 327 \times 22$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item 
+			\begin{eqnarray*}
+				349 + 602 + 651 + 398 &=& (349 + 651) + (602 + 398) \\
+				&=& 1\,000 + 1\,000 \\
+				&=& 2\,000.
+			\end{eqnarray*}
+			\item 
+			\begin{eqnarray*}
+				&&3\,145 - 246 - 2\,347 - 145 + 426 - 347 \\
+				&=& (3\,145 - 145) - (2\,347 + 246) + (426 - 347) \\
+				&=& 3\,000 - 2\,593 + 79 \\
+				&=& 407 + 79 \\
+				&=& 486.
+			\end{eqnarray*}
+			\item 
+			\begin{eqnarray*}
+				19 \times 82 + 18 \times 19 &=& 19 \times (82 + 18) \\
+				&=& 19 \times 100 \\
+				&=& 1\,900.
+			\end{eqnarray*}
+			\item 
+			\begin{eqnarray*}
+				35 \times 18 - 9 \times 70 + 100 &=& 35 \times 18 - 630 + 100 \\
+				&=& 630 - 630 + 100 \\
+				&=& 100.
+			\end{eqnarray*}
+			\item 
+			\begin{eqnarray*}
+				326 \times 78 + 327 \times 22 &=& 326 \times 78 + 326 \times 22 + 22 \\
+				&=& 326 \times (78 + 22) + 22 \\
+				&=& 326 \times 100 + 22 \\
+				&=& 32\,600 + 22 \\
+				&=& 32\,622.
+			\end{eqnarray*}
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{vd}
+	Tính: $69 \times 2\,016 : 3 \times 2 : 23 = \ ?$
+	\loigiai{
+		Ta có:
+		\begin{eqnarray*}
+			69 \times 2\,016 : 3 \times 2 : 23 &=& 60:3:23\times 2\,016 \times 2 \\
+			&=& 69:(3\times 23) \times 2\,016 \times 2\\
+			&=& 69:69\times 4\,032\\
+			&=& 4\,032.
+		\end{eqnarray*}
+		Vậy kết quả bằng $4\,032$.
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Tìm $x$}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định vai trò của $x$
+			\item Biến đổi rút gọn về dạng cơ bản.
+			\item Tìm giá trị $x$
+		\end{listEX}
+	\end{pp}
+
+\end{dang}
+
+
+\begin{vd}
+	Tìm $x$ biết: $x \times 24 + x \times 6 = 240$.
+	\loigiai{
+		$x$ là thừa số chung.\\
+		Ta có:
+		\begin{eqnarray*}
+			x \times 24 + x \times 6 &=& 240 \\
+			x \times (24 + 6) &=& 240 \\
+			x \times 30 &=& 240 \\
+			x &=& 240:30 = 8.
+		\end{eqnarray*}
+		Vậy $x = 8$.
+	}
+\end{vd}
+
+\begin{vd}
+	Tìm $x$ biết: $2\,250 : x + 750 : x = 8$.
+	\loigiai{
+		Ta có:
+		\begin{eqnarray*}
+			2\,250:x + 750:x &=& 8 \\
+			(2\,250 + 750):x &=& 8 \\
+			3\,000:x &=& 8 \\
+			x &=& 3\,000:8\\
+			x &=& 375.
+		\end{eqnarray*}
+		Vậy $x = 375$.
+	}
+\end{vd}
+
+\begin{vd}
+	Tìm $x$ biết: $x \times 2 \times 5 = 154 \times 4 \times 25$.
+	\loigiai{
+		Ta có:
+		\begin{eqnarray*}
+			x \times 2 \times 5 &=& 154 \times 4 \times 25 \\
+			x \times 10 &=& 154 \times 100 \\
+			x \times 10 &=& 15\,400 \\
+			x &=& 15\,400:10\\
+			x &=& 1\,540.
+		\end{eqnarray*}
+		Vậy $x = 1\,540$.
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Biểu thức là tổng các phân số theo quy luật}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định quy luật của các phân số.
+			\item Biến đổi (tách, quy đồng, rút gọn) để đưa về dạng đơn giản.
+			\item Rút gọn rồi tính.
+		\end{listEX}
+	\end{pp}
+\begin{luuy}
+	\begin{itemize}
+		\item Quy luật 1:
+		\begin{eqnarray*}
+		\left(1 - \dfrac{1}{2}\right) \times \left(1 - \dfrac{1}{3}\right) \times \cdots \times \left(1 - \dfrac{1}{n}\right)&=&\dfrac{1}{2}\times\dfrac{2}{3}\times \dfrac{3}{4}\times \cdots \times \dfrac{n-1}{n}\\
+ 		&=&\dfrac{1}{n}
+		\end{eqnarray*}
+		\item Quy luật 2: 
+		\begin{eqnarray*}
+			\left(1+ \dfrac{1}{2}\right) \times \left(1 + \dfrac{1}{3}\right) \times \cdots \times \left(1 + \dfrac{1}{n}\right)&=&\dfrac{3}{2}\times\dfrac{4}{3}\times \dfrac{3}{4}\times \cdots \times \dfrac{n+1}{n}\\
+			&=&\dfrac{n+1}{2}.
+		\end{eqnarray*}
+		\item Quy luật 3: 
+		\[\dfrac{1}{n\times (n+a)}=\dfrac{1}{a}\left(\dfrac{1}{n}-\dfrac{1}{n+a}\right).\]
+		\item Quy luật 4:
+		\[\dfrac{2a}{n (n+a)(n+2a)}=\dfrac{1}{n(n+a)}-\dfrac{1}{(n+a)(n+2a)}.\]
+		\item Quy luật 5:
+		$$
+		\dfrac{1}{n^2}<\dfrac{1}{(n-1)n}
+		$$
+	\end{itemize}
+\end{luuy}
+\end{dang}
+
+\begin{vd}
+	Tính tổng sau bằng cách hợp lý:
+	\[
+	A = \dfrac{2}{3 \times 5} + \dfrac{2}{5 \times 7} + \dfrac{2}{7 \times 9} + \cdots + \dfrac{2}{97 \times 99}.
+	\]
+	\loigiai{
+		\begin{phantich}
+			\begin{itemize}
+				\item Mỗi phân số có dạng $\dfrac{2}{(2n+1)(2n+3)}$ có thể tách thành hiệu hai phân số đơn giản.
+			\end{itemize}
+		\end{phantich}
+		Cụ thể
+		\[
+		\dfrac{2}{(2n+1)(2n+3)} = \dfrac{1}{2n+1} - \dfrac{1}{2n+3}.
+		\]
+		Do đó, tổng $A$ trở thành:
+		\begin{eqnarray*}
+			A &=& \left( \dfrac{1}{3} - \dfrac{1}{5} \right) + \left( \dfrac{1}{5} - \dfrac{1}{7} \right) + \left( \dfrac{1}{7} - \dfrac{1}{9} \right) + \cdots + \left( \dfrac{1}{97} - \dfrac{1}{99} \right) \\
+			&=& \dfrac{1}{3} - \dfrac{1}{99} \\
+			&=& \dfrac{33 - 1}{99} \\
+			&=& \dfrac{32}{99}.
+		\end{eqnarray*}
+		Vậy $A = \dfrac{32}{99}$.
+	}
+\end{vd}
+
+
+\begin{vd}
+	Tính bằng cách thuận tiện:
+	\[
+	\dfrac{1}{2} + \dfrac{5}{6} + \dfrac{11}{12} + \dfrac{19}{20} + \dfrac{29}{30} + \dfrac{41}{42} + \dfrac{55}{56}.
+	\]
+	\loigiai{
+		\begin{phantich}
+			\begin{itemize}
+				\item Mẫu là tích hai số tự nhiên liên tiếp $2=1\times 2$; $6=2\times 3$; $\ldots$; $56=7\times 8$.
+			\end{itemize}
+		\end{phantich}
+		
+		Tiến hành quy đồng và tính:
+		\begin{eqnarray*}
+			&&\dfrac{1}{2} + \dfrac{5}{6} + \dfrac{11}{12} + \dfrac{19}{20} + \dfrac{29}{30} + \dfrac{41}{42} + \dfrac{55}{56}\\
+			&=&1-\dfrac{1}{2}+1-\dfrac{1}{6}+1-\dfrac{1}{12}+1-\dfrac{1}{20}+1-\dfrac{1}{30}+1-\dfrac{1}{42}+1-\dfrac{1}{56}
+			\\&=&7-\left(\dfrac{1}{2}+\dfrac{1}{6}+\dfrac{1}{12}+\dfrac{1}{20}+\dfrac{1}{30}+\dfrac{1}{42}+\dfrac{1}{56}\right)
+			\\&=&7-\left(\dfrac{1}{1\times2}+\dfrac{1}{2\times3}+\dfrac{1}{3\times4}+\dfrac{1}{4\times5}+\dfrac{1}{5\times6}+\dfrac{1}{6\times7}+\dfrac{1}{7\times8}\right)
+			\\&=&7-\left(1-\dfrac{1}{2}+\dfrac{1}{2}-\dfrac{1}{3}+\dfrac{1}{3}-\dfrac{1}{4}+\dfrac{1}{4}-\dfrac{1}{5}+\dfrac{1}{5}-\dfrac{1}{6}+\dfrac{1}{6}-\dfrac{1}{7}+\dfrac{1}{7}-\dfrac{1}{8}\right)
+			\\&=&7-\left(1-\dfrac{1}{8}\right)
+			\\&=&7-\dfrac{7}{8}
+			\\&=&\dfrac{49}{8}.
+		\end{eqnarray*}
+		Vậy kết quả bằng $\dfrac{49}{8}$.
+	}
+\end{vd}
+
+\begin{dang}
+	{Biểu thức liên quan tới rút gọn phân số}
+
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Xác định quy luật của các phân số.
+			\item Biến đổi (tách, quy đồng, rút gọn) để đưa về dạng đơn giản.
+			\item Rút gọn rồi tính.
+		\end{listEX}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi muốn nhân một số có $2$ chữ số với $101$, ta chỉ cần viết thêm vào bên phải số đó chính số đó.
+			$$12\times 101=1\,212$$
+			\item Tương tự khi muốn nhân $1$ số có $3$ chữ số, $4$ chữ số, $\ldots$ với $1\,001$, $10\,001$, $\ldots$ ta cũng chỉ cần viết thêm vào bên phải số đó chính số đó.
+			$$123\times 1\,001=123\,123$$
+			\item Để nhân một số có $2$ chữ số với $1\,001$, ta phải thêm một chữ số $0$ sau đó rồi áp dụng mẹo trên. Tuy nhiên, kết quả phải xóa bớt đi chữ số $0$ tận cùng của kết quả đó thì ta mới có được kết quả đúng.
+			$$15\times 1\,001 = 15015\xcancel{0}$$
+			\item Khi nhân một số có $2$ chữ số với $10\,101$, $1\,010\,101$, $\ldots$, ta hãy đếm xem có bao nhiêu nhóm số $01$ thì hãy viết thêm vào bên phải số đó bấy nhiêu lần.
+			$$23 \times 10\,101 = 232\,323; 56 \times 10\,101\,01 = 56\,565\,656$$
+			\item Nhân nhẩm $1$ số có $3$ chữ số với $1\,001\,001,1\,001\,001\,001,\dots$; nhân nhẩm số có $4$ chữ số với $1\,0001\,0001,1\,0001\,0001\,0001,\dots$ bằng cách đếm có bao nhiêu nhóm $001$; $0001$ thì viết thêm vào bên phải số đó bấy nhiêu lần.
+			\begin{eqnarray*}
+				453 \times 1\,001\,001 &=& 453\,453\,453\\
+				469 \times 1\,001\,001\,001 &=& 469\,469\,469\,469\\
+				1\,234 \times 100\,010\,001 &=& 123\,412\,341\,234
+			\end{eqnarray*}
+			\item Để nhân một số có $2$ chữ số với $1\,001\,001$, ta thêm vào $1$ số $0$ để được $1$ số có $3$ chữ số rồi áp dụng mẹo trên. Sau đó hãy bỏ chữ số $0$ tận cùng của kết quả.
+			$$12 \times 1\,001\,001 = 12\,012\,012\xcancel{0}$$
+			\item Nếu chia số có $3$ chữ số cho $1\,001$ thì được $1$ thương là $1$ số thập phân $6$ chữ số, trong đó $3$ chữ số đầu là $1$ số kém số bị chia $1$ đơn vị, $3$ chữ số sau là $1$ số bù thương ứng với $3$ chữ số trước để được $999$.
+			\begin{center}
+				$325 : 1\,001 = 0{,}324675$ (Vì $325 - 1 = 324$; $999 - 324 = 675$)
+			\end{center}
+			\item Nếu chia số có $2$ chữ số cho $1\,001$ thì được thương là $1$ số thập phân có $6$ chữ số, trong đó hàng phần mười là $0$, phần trăm nghìn là $1$ số kém số bị chia $1$ đơn vị, $3$ chữ số sau bù tương ứng với $3$ chữ số trước để được $999$.
+			\begin{center}
+				$25 : 1\,001 = 0{,}024975$ (Vì $25 - 1 = 24$; $999 - 024 = 975$)
+			\end{center}
+			\item Rút gọn phân số nên sử dụng dấu hiệu chia hết cho $2$, $3$, $5$, $9$ để rút gọn.
+			
+		\end{itemize}
+	\end{luuy}
+
+\begin{pp}[Rút gọn phân số theo hiệu của tử và mẫu]
+	\begin{listEX}[1]
+		\item Xác định hiệu của tử và mẫu (lấy số lớn trừ số bé)
+		\item Phân tích hiệu bằng tích hai số tự nhiên.
+		\item Kiểm tra xem tử và mẫu sẽ chia hết cho số tự nhiên nào để rút gọn
+	\end{listEX}
+\end{pp}
+\begin{vd*}
+	Rút gọn phân số $\dfrac{124}{217}$.
+	\loigiai{
+	$217-124=93=3\times 31$.\\
+	Kiểm tra thấy $124$ và $217$ chia hết cho $31$ nên ta rút gọn được như sau
+	$$\dfrac{124:31}{217:31}=\dfrac{4}{7}$$
+}
+\end{vd*}
+
+\end{dang}
+
+\begin{vd}
+	Tính giá trị biểu thức:
+	\[
+	S = \left( \dfrac{2\,019}{2\,021} + \dfrac{20\,192\,019}{20\,212\,021} + \dfrac{20\,192\,019\,2019}{20\,212\,021\,2021} \right) : \dfrac{2\,019}{2\,021}.
+	\]
+	\loigiai{
+		Ta có:
+		\begin{eqnarray*}
+			S &=& \left( \dfrac{2\,019}{2\,021} + \dfrac{20\,192\,019}{20\,212\,021} + \dfrac{20\,192\,019\,2019}{20\,212\,021\,2021} \right) : \dfrac{2\,019}{2\,021} \\
+			&=& \left( \dfrac{2\,019}{2\,021} + \dfrac{2\,019 \times 10\,001}{2\,021 \times 10\,001} + \dfrac{2\,019 \times 10\,001\,0001}{2\,021 \times 10\,001\,0001} \right) : \dfrac{2\,019}{2\,021} \\
+			&=& \left( \dfrac{2\,019}{2\,021} + \dfrac{2\,019}{2\,021} + \dfrac{2\,019}{2\,021} \right) : \dfrac{2\,019}{2\,021} \\
+			&=& 3.
+		\end{eqnarray*}
+		Vậy $S = 3$.
+	}
+\end{vd}
+
+\begin{vd}
+	Tính giá trị biểu thức
+	\[
+	S =\dfrac{1}{3}+\dfrac{1}{3 + 6} +\dfrac{1}{3 + 6 + 9} + \cdots+ \dfrac{1}{3 + 6 + 9 + \cdots + 2\,016}.
+	\]
+	\loigiai{
+		Ta có
+		\begin{eqnarray*}
+			S &=& \dfrac{1}{3} \times \left(1+ \dfrac{1}{1 + 2} + \dfrac{1}{1 + 2 + 3} +\cdots+ \dfrac{1}{1 + 2 + 3 + \cdots + 672} \right) \\
+			&=& \dfrac{1}{3} \times \left(1+\dfrac{2}{1 \times 2} + \dfrac{2}{2 \times 3} + \dfrac{2}{3 \times 4} + \cdots + \dfrac{2}{672 \times 673} \right) \\
+			&=& \dfrac{2}{3} \times \left(\dfrac{1}{2}+\dfrac{1}{2} - \dfrac{1}{3} + \dfrac{1}{3} - \dfrac{1}{4} + \dfrac{1}{4} - \dfrac{1}{5} + \cdots + \dfrac{1}{672} - \dfrac{1}{673} \right) \\
+			&=& \dfrac{2}{3} \times \left( 1 - \dfrac{1}{673} \right) \\
+			&=& \dfrac{2}{3} \times \dfrac{672}{673}\\
+			&=& \dfrac{448}{673}
+		\end{eqnarray*}
+		Vậy $S = \dfrac{448}{673}$.
+	}
+\end{vd}
+
+\begin{dang}
+	{So sánh một tổng với một số}
+	\begin{pp}
+		\begin{listEX}[1]
+			\item Tìm số chữ số của tổng
+			\item Tách số cố định thành tổng các chữ số.
+			\item So sánh từng chữ số của tổng với chữ số vừa tách.
+			\item Kết luận
+		\end{listEX}
+	\end{pp}
+	\begin{luuy}
+		\begin{itemize}
+			\item $\dfrac{1}{a-m}\dfrac{1}{a}<\dfrac{1}{a+n}$,\\ trong đó $a$, $m$, $n$ là các số tự nhiên, $a\ne 0$, $a-m\ne 0$ và $a+n\ne 0$. 
+			\item $\dfrac{a}{a-1}>\dfrac{1}{a^2}>\dfrac{a}{a+1}$ với $a$ là số tự nhiên lớn hơn $1$.
+		\end{itemize}
+			
+	\end{luuy}
+\end{dang}
+
+\begin{vd}
+	\begin{ex}
+		So sánh các biểu thức sau:
+		\begin{enumerate}
+			\item $\dfrac{1}{101}+\dfrac{1}{102}+\cdots+\dfrac{1}{199}+\dfrac{1}{200}$ với $1$.
+			\item $\dfrac{1}{101}+\dfrac{1}{102}+\cdots+\dfrac{1}{149}+\dfrac{1}{150}$ với $\dfrac{1}{3}$.
+			\item $\dfrac{1}{101}+\dfrac{1}{102}+\cdots+\dfrac{1}{199}+\dfrac{1}{200}$ với $\dfrac{7}{12}$.
+		\end{enumerate}
+		\loigiai{
+			\begin{enumerate}
+				\item Từ $\dfrac{1}{101}$ tới $\dfrac{1}{200}$ có tất cả $100$ số hạng.\\
+				Mà $1 = \dfrac{1}{100} + \dfrac{1}{100} + \cdots + \dfrac{1}{100}$ (có $100$ số hạng là $\dfrac{1}{100}$).\\
+				Vì $\dfrac{1}{101} < \dfrac{1}{100}$; $\dfrac{1}{102} < \dfrac{1}{100}$; $\ldots$; $\dfrac{1}{200} < \dfrac{1}{100}$ nên:
+				\[
+				\dfrac{1}{101}+\dfrac{1}{102}+\cdots+\dfrac{1}{199}+\dfrac{1}{200}
+				< \underbrace{\dfrac{1}{100} + \cdots + \dfrac{1}{100}}_{100 \text{ số hạng}} = 1
+				\]
+				Vậy $\dfrac{1}{101}+\dfrac{1}{102}+\cdots+\dfrac{1}{199}+\dfrac{1}{200} < 1$.
+				\item Từ $\dfrac{1}{101}$ tới $\dfrac{1}{150}$ có tất cả $50$ số hạng.\\
+				Tách:
+				\[
+				\dfrac{1}{150} + \dfrac{1}{150} + \cdots + \dfrac{1}{150} \quad (\text{có tất cả $50$ số hạng là } \dfrac{1}{150})
+				\]
+				Vì $\dfrac{1}{101} > \dfrac{1}{150}$, $\dfrac{1}{102} > \dfrac{1}{150}$, $\ldots$, $\dfrac{1}{149} > \dfrac{1}{150}$ nên:
+				\[
+				\dfrac{1}{101} + \dfrac{1}{102} + \cdots + \dfrac{1}{149} + \dfrac{1}{150} 
+				> \underbrace{\dfrac{1}{150} + \dfrac{1}{150} + \cdots + \dfrac{1}{150}}_{50 \text{ số hạng}} = \dfrac{50}{150} = \dfrac{1}{3}
+				\]
+				Kết luận
+				\[
+				\dfrac{1}{101} + \dfrac{1}{102} + \cdots + \dfrac{1}{149} + \dfrac{1}{150} > \dfrac{1}{3}
+				\]
+				\item Ta có:
+				\[
+				\dfrac{1}{101}+\dfrac{1}{102}+\cdots+\dfrac{1}{150} > \dfrac{1}{3} \tag{1}
+				\]
+				Lại có
+				\[
+				\dfrac{1}{151}+\dfrac{1}{152}+\cdots+\dfrac{1}{200} > \underbrace{\dfrac{1}{200}+\cdots+\dfrac{1}{200}}_{50 \text{ số hạng}} = \dfrac{50}{200} = \dfrac{1}{4} \tag{2}
+				\]
+				Mà $\dfrac{1}{151} < \dfrac{1}{150}$; $\dfrac{1}{152} < \dfrac{1}{150}$; $\ldots$; $\dfrac{1}{200} < \dfrac{1}{150}$ nên
+				\[
+				\dfrac{1}{151} + \dfrac{1}{152} + \cdots + \dfrac{1}{200} > \dfrac{1}{4}
+				\]
+				Cộng (1) và (2) ta được
+				\[
+				\dfrac{1}{101} + \dfrac{1}{102} + \cdots + \dfrac{1}{200} > \dfrac{1}{3} + \dfrac{1}{4} = \dfrac{7}{12}
+				\]
+				Kết luận
+				\[
+				\dfrac{1}{101} + \dfrac{1}{102} + \cdots + \dfrac{1}{199} + \dfrac{1}{200} > \dfrac{7}{12}
+				\]
+			\end{enumerate}
+		}
+	\end{ex}
+\end{vd}
+
+\begin{vd}
+	Cho tổng $S = \dfrac{1}{31} + \dfrac{1}{32} + \cdots + \dfrac{1}{60}$. Chứng minh rằng:
+	$\dfrac{3}{5} < S < \dfrac{4}{5}$
+	\loigiai{
+		Ta nhóm
+		\[
+		S = \left(\dfrac{1}{31} + \dfrac{1}{32} + \cdots + \dfrac{1}{40}\right)
+		+ \left(\dfrac{1}{41} + \cdots + \dfrac{1}{50}\right)
+		+ \left(\dfrac{1}{51} + \cdots + \dfrac{1}{60}\right)
+		\]
+		Ta có:
+		\[
+		S < \left(\dfrac{1}{30} + \cdots + \dfrac{1}{30}\right) + \left(\dfrac{1}{40} + \cdots + \dfrac{1}{40}\right) + \left(\dfrac{1}{50} + \cdots + \dfrac{1}{50}\right)
+		\]
+		Vì mỗi nhóm có $10$ số hạng nên:
+		\[
+		S < \dfrac{10}{30} + \dfrac{10}{40} + \dfrac{10}{50} = \dfrac{1}{3} + \dfrac{1}{4} + \dfrac{1}{5}
+		\]
+		Tính gần đúng:
+		\[
+		\dfrac{1}{3} + \dfrac{1}{4} + \dfrac{1}{5} = \dfrac{20}{60} + \dfrac{15}{60} + \dfrac{12}{60} = \dfrac{47}{60} < \dfrac{48}{60} = \dfrac{4}{5}
+		\Rightarrow S < \dfrac{4}{5} \tag{1}
+		\]
+		Mặt khác, ta có
+		\[
+		S > \left(\dfrac{1}{40} + \cdots + \dfrac{1}{40}\right)
+		+ \left(\dfrac{1}{50} + \cdots + \dfrac{1}{50}\right)
+		+ \left(\dfrac{1}{60} + \cdots + \dfrac{1}{60}\right)
+		\]
+		Tương tự, mỗi nhóm có $10$ số hạng nên:
+		\[
+		S > \dfrac{10}{40} + \dfrac{10}{50} + \dfrac{10}{60} = \dfrac{1}{4} + \dfrac{1}{5} + \dfrac{1}{6}
+		\]
+		Tính gần đúng:
+		\[
+		\dfrac{1}{4} + \dfrac{1}{5} + \dfrac{1}{6} = \dfrac{15}{60} + \dfrac{12}{60} + \dfrac{10}{60} = \dfrac{37}{60} > \dfrac{36}{60} = \dfrac{3}{5}
+		\Rightarrow S > \dfrac{3}{5} \tag{2}
+		\]
+		Từ $(1)$ và $(2)$ suy ra:
+		\[
+		\dfrac{3}{5} < S < \dfrac{4}{5} \quad \text{(đpcm)}
+		\]
+	}
+\end{vd}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1]
+	%\clip (-4.5,-2.5) rectangle (4.5,2.5);
+%	\draw[gray!50,xstep = 1, ystep = 1] (-5,0) grid (5,5);
+	\pic[scale=3,opacity=.2,rotate=0,anchor=south] (A) at (-10,-13.2) {hinhxuyen};
+	%\path (0,0) node{\includegraphics{Image/Baitoan4.5}};
+	\draw[dashed,magenta,thick] 
+	(0,0)--(3.5,0) node[pos=.5,above]{$R$}
+	--++(20:1) node[pos=.5,above left]{$r$}
+	;
+	\draw[thick,magenta] (3.5,0) circle (1);
+	\fill (3.5,0) circle (1.5pt)
+	(0,0) circle (1.5pt)
+	;
+\end{tikzpicture}

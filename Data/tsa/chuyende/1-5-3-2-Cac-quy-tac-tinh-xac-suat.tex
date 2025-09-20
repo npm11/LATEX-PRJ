@@ -1,0 +1,127 @@
+%\section{CÁC QUY TẮC TÍNH XÁC SUẤT}
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{CÁC QUY TẮC TÍNH XÁC SUẤT}
+	{XÁC SUẤT VÀ THỐNG KÊ}
+	{1.5.3.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Biến cố hợp}
+	\immini{
+		\begin{itemize}
+			\item Cho $A$ và $B$ là hai biến cố. Biến cố \lq\lq$A$ hoặc $B$ xảy ra\rq\rq\ được gọi là biến cố hợp của $A$ và $B$, kí hiệu là $A \cup B$.
+			\item Biến cố hợp của $A$ và $B$ là tập con $A \cup B$ của không gian mẫu $\Omega$.
+		\end{itemize}
+	}
+	{
+		\begin{tikzpicture}[scale=.7, font=\footnotesize,line join=round, line cap=round, >=stealth,baseline=-24pt]
+			\def\tapA{
+				(45:3) to[bend right = 90] (0:0) to[bend right = 90] (45:3)
+			}
+			\def\tapB{
+				(45:3) to[bend right = 90] (0:0) to[bend right = 90] (45:3)
+			}
+			\draw[pattern = north east lines] \tapA [shift = {(0:1)}] \tapB;
+			\path (current bounding box.south) node{$A \cup B$};
+		\end{tikzpicture}
+	}
+	\vspace*{-30pt}
+	\subsubsection{Biến cố giao}
+	\immini{
+		\begin{itemize}
+			\item Cho $A$ và $B$ là hai biến cố. Biến cố \lq\lq Cả $A$ và $B$ đều xảy ra\rq\rq\ được gọi là biến cố giao của $A$ và $B$, kí hiệu là $A B$.
+			\item Biến cố giao của $A$ và $B$ là tập con $A \cap B$ của không gian mẫu $\Omega$.
+		\end{itemize}
+	}
+	{
+		\begin{tikzpicture}[scale=.7, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\tapA{
+				(45:3) to[bend right = 90] (0:0) to[bend right = 90] (45:3)
+			}
+			\def\tapB{
+				(45:3) to[bend right = 90] (0:0) to[bend right = 90] (45:3)
+			}
+			\begin{scope}
+				\clip\tapA;
+				\fill[shift = {(0:1)}, pattern = north east lines] \tapB;
+			\end{scope}
+			\draw \tapA [shift = {(0:1)}] \tapB;
+			\path (current bounding box.south) node{$A \cap B$};
+		\end{tikzpicture}
+	}
+	\vspace*{-24pt}
+	\subsubsection{Biến cố độc lập}
+	\begin{itemize}
+		\item Cặp biến cố $A$ và $B$ được gọi là độc lập nếu việc xảy ra hay không xảy ra của biến cố này không ảnh hưởng tới xác suất xảy ra của biến cố kia.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu cặp biến cố $A$ và $B$ độc lập thì các cặp biến cố: $A$ và $\overline{B}$, $\overline{A}$ và $B$, $\overline{A}$ và $\overline{B}$ cũng độc lập.
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Công thức cộng xác suất cho hai biến cố xung khắc}
+	\immini{
+		\begin{listEX}[1]
+			\item Biến cố xung khắc
+			\begin{itemize}
+				\item Biến cố $A$ và biến cố $B$ được gọi là xung khắc nếu $A$ và $B$ không đồng thời xảy ra.
+				\item Hai biến cố $A$ và $B$ xung khắc khi và chỉ khi 
+				\[A \cap B=\varnothing.\]
+			\end{itemize}
+			\item Công thức cộng xác suất cho hai biến cố xung khắc
+			\begin{itemize}
+				\item Nếu $A$ và $B$ là hai biến cố xung khắc thì \[\mathrm{P}(A \cup B)=\mathrm{P}(A)+\mathrm{P}(B).\]
+			\end{itemize}
+		\end{listEX}
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			\def\tapA{
+				(45:3) to[bend right = 90] (0:0) to[bend right = 90] (45:3)
+			}
+			\def\tapB{
+				(45:3) to[bend right = 90] (0:2) to[bend right = 90] (45:3)
+			}
+			\path
+			(1,1) node {$A$}
+			(3,1) node {$B$}
+			(2,-.5) node {$\Omega$}
+			;
+			\begin{scope}
+				\clip\tapA;
+				\fill[shift = {(0:1)}, pattern = north east lines] \tapB;
+			\end{scope}
+			\draw \tapA [shift = {(0:1)}] \tapB;
+			\draw (-1,-1) rectangle ++(5,4);
+		\end{tikzpicture}
+	}
+	\subsubsection{Công thức cộng xác suất}
+	\begin{itemize}
+		\item Cho hai biến cố $A$ và $B$. Khi đó, ta có	
+		\[
+		\mathrm{P}(A \cup B)=\mathrm{P}(A)+\mathrm{P}(B)-\mathrm{P}(A B) .
+		\]	
+		Công thức này được gọi là \emph{công thức cộng xác suất}.
+		\item Nếu hai biến cố $A$ và $B$ độc lập với nhau thì
+		\[
+		\mathrm{P}(A B)=\mathrm{P}(A) \cdot \mathrm{P}(B) .
+		\]
+		Công thức này gọi là \emph{công thức nhân xác suất cho hai biến cố độc lập}.
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Với hai biến cố $A$ và $B$, nếu $\mathrm{P}(A B) \neq \mathrm{P}(A)\cdot \mathrm{P}(B)$ thì $A$ và $B$ không độc lập.
+			
+		\end{itemize}
+	\end{luuy}
+\subsubsection{Quy tắc đếm liên quan tới xác suất}
+\begin{itemize}
+	\item 
+\end{itemize}
+
+\end{tomtat}

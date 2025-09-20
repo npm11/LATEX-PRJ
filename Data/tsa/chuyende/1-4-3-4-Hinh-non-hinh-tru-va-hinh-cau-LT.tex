@@ -1,0 +1,687 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HÌNH NÓN, HÌNH TRỤ VÀ HÌNH CẦU}
+	{\chuyende}
+	{1.4.3.4}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Hình nón}
+\begin{listEX}[1]
+	\item Mặt nón tròn xoay
+	\immini{
+	\begin{itemize}
+		\item Đường thẳng $d,\Delta$ cắt nhau tại $O$ và tạo thành góc $\beta$ với $0^\circ<\beta<90^\circ$. 
+		\item Mặt phẳng $(P)$ chứa $d,\Delta$ và $(P)$ quay quanh trục $\Delta$ với góc $\beta$ không đổi thì tạo thành mặt nón tròn xoay đỉnh $O$. Trong đó:
+		\begin{itemize}
+			\item $\Delta$ gọi là trục.
+			\item $d$ được gọi là đường sinh.
+			\item Góc $2\beta$ được gọi là góc ở đỉnh.
+		\end{itemize}
+	\end{itemize}
+	}
+	{
+	\begin{tikzpicture}[scale=.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\a{2} 
+		\def\b{1}
+		\def\h{4}
+		\pgfmathsetmacro\g{asin(\b/\h)}
+		\pgfmathsetmacro\xo{\a *cos(\g)}
+		\pgfmathsetmacro\yo{\b *sin(\g)}
+		\path
+		(0,0) coordinate (O1)
+		+(180:\a) coordinate (A)
+		+(0:\a) coordinate (B)
+		+(90:\h) coordinate (O) node[right] {$O$}
+		(\xo,\yo) coordinate (M1)
+		(-\xo,\yo) coordinate (M2)
+		($(M2)!1.5!(O)$) coordinate (M2')
+		($(M1)!1.5!(O)$) coordinate (M1')
+		($(O1)!1.5!(O)$) coordinate (O2)
+		
+		
+		;
+		
+		\path (\xo,\yo) arc (360+\g:180-\g+60:{\a} and {\b}) coordinate (C)
+		($(C)!1.5!(O)$) coordinate (C1)
+		($(C)!1.6!(O)$) coordinate (C2)
+		
+		
+		;
+		
+		\draw[mauchuong]($(M2')+(90:2.5mm)$) arc (\g:180-\g:{\a/2} and {\b/2});
+		\draw[mauchuong]($(M2')+(90:2.5mm)$) arc (360+\g:180-\g:{\a/2} and {\b/2});
+		
+		\draw[dashed,mauchuong] (\xo,\yo)  arc (\g:180-\g:{\a} and {\b});
+		\draw[mauchuong](\xo,\yo) arc (360+\g:180-\g:{\a} and {\b});
+		\draw[mauchuong](\xo,\yo)--(90:\h) --(-\xo,\yo);
+		\draw[dashed,mauchuong] (180:\a)--(0:0) --(0:\a);
+		\draw[dashed,mauchuong] (90:\h)--(90:\h/2)--(0:0);
+		\draw[dashed,mauchuong] (O)--(O2)
+		(C)--(O1) node[midway,below] {$r$}
+		(O)--(C1)
+		
+		;
+		\draw[mauchuong](C)--(O) node[midway,left] {$d$}
+		(C1)--(C2)
+		;
+		
+		\draw[mauchuong](O2)--++(90:1cm) node[right] {$\Delta$}
+		pic[draw, thin, angle radius = 6pt]{right angle = O--O1--C}
+		pic[draw, thin, angle radius = 20pt, "$\beta$", angle eccentricity = 1.5]{ angle = C--O--O1}
+		;
+		\draw[mauchuong][shorten >= -0.5cm] (O)--(M2');
+		\draw[mauchuong][shorten >= -0.5cm] (O)--(M1');
+	\end{tikzpicture}
+	}
+	\item Khối nón
+	\immini{
+	\begin{itemize}
+		\item Khối nón là phần không gian được giới hạn bởi một hình nón tròn xoay, kể cả hình nón đó.
+		\item Đỉnh, mặt đáy, đường sinh của một hình nón cũng là đỉnh, mặt đáy, đường sinh của khối nón tương ứng.
+		\item Cho hình nón có chiều cao $h$, đường sinh $l$ và bán kính đáy $r$. Khi đó, ta có các công thức sau:
+		\begin{itemize}
+			\item Diện tích xung quanh của hình nón: $S_\text{xq}=\pi\cdot r\cdot l$.
+			\item Diện tích đáy của hình nón: $S_\text{đáy}=\pi\cdot r^2$.
+			\item Diện tích toàn phần của hình nón: $$S_\text{tp}=S_\text{xq}+S_\text{đáy}=\pi\cdot r\cdot l+\pi\cdot r^2.$$
+			\item Thể tích của khối nón: $V_{\text{nón}}=\dfrac{1}{3}\pi\cdot r^2\cdot h$.
+		\end{itemize}
+	\end{itemize}
+	}
+	{
+	\begin{tikzpicture}[scale=.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\a{3} 
+		\def\b{1}
+		\def\h{5}
+		\pgfmathsetmacro\g{asin(\b/\h)}
+		\pgfmathsetmacro\xo{\a *cos(\g)}
+		\pgfmathsetmacro\yo{\b *sin(\g)}
+		\path   (\xo,\yo) arc (360+\g:180-\g+60:{\a} and {\b}) coordinate (M)
+		(0:0) coordinate (I)
+		;
+		\draw[dashed,mauchuong] (\xo,\yo)  arc (\g:180-\g:{\a} and {\b});
+		\draw[mauchuong]  (\xo,\yo) arc (360+\g:180-\g:{\a} and {\b});
+		
+		
+		
+		\draw[mauchuong](\xo,\yo)--(90:\h) coordinate (O)--(-\xo,\yo);
+		\draw[mauchuong]
+		(M)--(O)
+		
+		;
+		
+		\draw[dashed,mauchuong] (O)--(I)
+		(M)--(I) node[midway,below] {$r$}
+		;
+		\fill[mauchuong,opacity=0.3] (M)--(O)--(I)--cycle;
+		\draw[mauchuong]
+		pic[draw, thin, angle radius = 6pt]{right angle = O--I--M}
+		
+		;
+		\foreach \x/\g in {I/-90,O/90,M/-120}\fill (\x) circle (1pt)+(\g:3mm) node{$\x$};
+		
+	\end{tikzpicture}
+	}
+\end{listEX}
+\subsubsection{Hình trụ}
+\begin{listEX}[1]
+	\item Mặt trụ
+	\begin{itemize}
+		\item Trong mặt phẳng $(P)$ cho hai đường thẳng $\Delta$ và $l$ song song với nhau, cách nhau một khoảng $r$. Khi quay mặt phẳng $(P)$ xung quanh đường thẳng $\Delta$ thì đường thẳng $l$ sinh ra một mặt tròn xoay được gọi là mặt trụ tròn xoay hay gọi tắt là mặt trụ. Trong đó:
+		\begin{itemize}
+			\item Đường thẳng $\Delta$ gọi là trục.
+			\item Đường thẳng $l$ gọi là đường sinh. 
+			\item $r$ là bán kính của mặt trụ đó.
+		\end{itemize}
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.9]
+		\def\a{1.4} % ban truc lon = ban kinh tru
+		\def\b{0.6} % ban truc nho
+		\def\h{2.6} % chieu cao tru
+		
+		\begin{scope}[shift = ({0,-6})]
+			\def\a{1.4} % ban truc lon = ban kinh tru
+			\def\b{0.6} % ban truc nho
+			\def\h{2.6} % chieu cao tru
+			\begin{scope}[shift = ({-3,0})]
+				\path 
+				(\a,\h) coordinate (D) %M -> D
+				(\a,0) coordinate (C) %N -> C
+				(0,\h) coordinate (O')
+				(0,0) coordinate (O)
+				(-\a,\h) coordinate (A) %E -> A 
+				(-\a,0) coordinate (B) %F -> B
+				($(O)!1.3!(O')$) coordinate (x)
+				($(O')!1.3!(O)$) coordinate (y)
+				;
+				\path
+				(O')+(90:1cm) node[right] {$\Delta$}
+				;
+				% ve cac canh ben
+				\draw[mauchuong](A)--(O')--(O)--(B)--cycle (x)--(y);
+				\draw[->] (-0.1,1.3) arc [x radius=0.2, y radius=0.15, start angle=120, end angle=420];
+				\foreach \l/\g in {O/0,O'/0,A/135,B/-135}
+				\draw[fill=black] (\l) circle (1pt) +(\g:.3) node{$\l$};
+			\end{scope}
+			\path 
+			(\a,\h) coordinate (D) %M -> D
+			(\a,0) coordinate (C) %N -> C
+			(0,\h) coordinate (O')
+			(0,0) coordinate (O)
+			(-\a,\h) coordinate (A) %E -> A 
+			(-\a,0) coordinate (B) %F -> B
+			($(O)!1.3!(O')$) coordinate (x)
+			($(O')!1.3!(O)$) coordinate (y)
+			(0.9,-0.45) coordinate (B')
+			(0.9,2.15) coordinate (A')
+			;
+			\fill[color=mauchuong!30] (O')--(A')--(B')--(O)--cycle;
+			% ve day duoi
+			\draw[dashed,mauchuong] (\a,0) arc [x radius=\a, y radius=\b, start angle=0, end angle=180];
+			\draw[mauchuong](-\a,0) arc [x radius=\a, y radius=\b, start angle=180, end angle=360];
+			% ve day tren
+			\draw[mauchuong](0,\h) ellipse (\a cm and \b cm);
+			\draw[dashed,mauchuong] (O')--(O) (O)--(B');
+			% ve cac canh ben
+			\draw[mauchuong](C)--(D) (B)--(A) (O')--(x) (O)--(y) (O')--(A')--(B');
+			%\draw[dashed,mauchuong] (-\a,0)--(\a,0) (-\a,\h)--(\a,\h);
+			\path
+			(O')+(90:1cm) node[right] {$\Delta$}
+			(O)--(B') node[midway,below] {$r$}
+			(A')--(B') node[midway,right] {$l$}
+			;
+			
+			\foreach \l/\g in {O/180,O'/180}
+			\draw[fill=black] (\l) circle (1pt) +(\g:.3) node{$\l$};
+			\draw[fill=black] (A') circle (1pt) +(90:.3) node{$A$};
+			\draw[fill=black] (B') circle (1pt) +(-90:.3) node{$B$};
+		\end{scope}
+	\end{tikzpicture}
+	\end{center}
+	\item Hình trụ tròn xoay và khối trụ tròn xoay
+	\begin{itemize}
+		\item Khối trụ tròn xoay hay khối trụ là phần không gian được giới hạn bởi một hình trụ tròn xoay kể cả hình trụ tròn xoay đó.
+		\item Mặt đáy, đường sinh, chiều cao, bán kính của một hình trụ cũng là mặt đáy, đường sinh, chiều cao, bán kính của khối trụ tương ứng.
+		\item Cho hình trụ có chiều cao $h$, đường sinh $l$, bán kính đáy $r$. Khi đó ta có các công thức sau:
+		\begin{itemize}
+			\item Diện tích xung quanh: $S_\text{x q}=2\pi\cdot r\cdot l$.
+			\item Diện tích toàn phần: $S_\text{t p}=2\pi\cdot r\cdot l+2\pi\cdot r^2$.
+			\item Thể tích của khối trụ: $V=\pi\cdot r^2\cdot h$.
+		\end{itemize}
+	\end{itemize}
+\end{listEX}
+\subsubsection{Hình cầu}
+\begin{listEX}[1]
+	\item Khi quay nửa hình tròn tâm $O$, bán kính $R$ một vòng quanh đường kính $AB$ cố định, ta được \textit{một hình cầu}.
+	\begin{center}
+		\begin{tikzpicture}[scale=1,declare function={r=1.7;}]
+			\def\r{1.7};
+			\path (0,0) coordinate (O)
+			($(O)+(0,\r)$) coordinate (A)
+			($(O)+(0,-\r)$) coordinate (B)
+			($(O)+(10:\r cm and \r cm)$)	;
+			\draw[mauchuong]
+			(A)--(B);
+			\draw[mauchuong][fill=mauchuong!30, xscale=-1] (-90:r) arc (-90:90:r);
+			\foreach \t/\g in {O/0,A/90,B/-90}{
+				\draw[fill=black] (\t) circle (1pt)node[shift={(\g:7pt)},font=\footnotesize]{$ \t $};
+			}
+			\draw[mauchuong][->] (-0.1,0.25) arc (100:360:0.5cm and 0.35cm);
+		\end{tikzpicture}
+		\begin{tikzpicture}[scale=1,>=stealth, font=\footnotesize,line join=round,line cap=round]
+			\def\r{1.7};
+			\path (0,0) coordinate (O)
+			($(O)+(0,\r)$) coordinate (A)
+			($(O)+(0,-\r)$) coordinate (B)
+			($(O)+(20:\r cm and \r cm)$)	;
+			\shade[top color=mauchuong!50,bottom color=mauchuong!10] (O) circle (\r cm);
+			\draw[mauchuong](O) circle (\r cm);
+			%		\draw[mauchuong]($(O)+(0,\r)$) arc (90:270:1.3 cm and \r cm);
+			\shade[left color=mauchuong!50,right color=mauchuong!30] (A)..controls (-1.4,1.2)and(-1.4,-1.2)..(B)--cycle;
+			\draw[mauchuong](A)..controls (-1.4,1.2)and(-1.4,-1.2)..(B);
+			\draw[dashed,mauchuong](A)--(B);
+			
+			\foreach \p/\r in {A/90,B/-90,O/180}
+			\fill (\p) circle (1pt) node[shift={(\r:3mm)}]{$\p$};
+			
+		\end{tikzpicture}
+	\end{center}
+	\item Mặt cầu và các công thức liên quan
+	\immini{
+	\begin{itemize}
+		\item Mặt cầu: Tập hợp tất cả điểm $M$ trong không gian cách điểm $O$ cho trước một khoảng $R$ không đổi $(R>0)$ được gọi là mặt cầu tâm $O$, bán kính $R$.
+		\item Ký hiệu: $S(O;R)$ hay mặt cầu ($S$).
+		\item Từ hình vẽ, ta có mặt cầu $S(O;R)$ với các đường kính $AB=CD=2R$.
+		\item Diện tích mặt cầu: $S=4\pi R^2$.
+		\item Thể tích khối cầu: $V=\dfrac{4\pi R^3}{3}$.
+	\end{itemize}
+	}
+	{
+		\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+			%Gán số liệu.
+			\def\a{2};\def\b{0.6};
+			%Gán tọa độ.
+			\path
+			(0,0) coordinate (O)
+			+(180:\a) coordinate (A)
+			+(0:\a) coordinate (B)
+			+(90:\a) coordinate (C)
+			+(-90:\a) coordinate (D)
+			;
+			%Vẽ khối cầu.
+			\draw[mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+			\draw[mauchuong] (C) arc (90:270:\b cm and \a cm);
+			\draw[dashed,mauchuong] (C) arc (90:-90:\b cm and \a cm);
+			\draw[dashed,mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm);
+			%Gọi tên điểm.
+			\foreach \x/\y in {O/140,A/180,B/0,C/90,D/-90}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+		\end{tikzpicture}
+	}
+	\item Vị trí tương đối của điểm với mặt cầu
+	\begin{itemize}
+		\item Xét mặt cầu $S(O;R)$ hay $(S)$ và điểm $M$
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				%Gán số liệu.
+				\def\a{2};\def\b{0.6};
+				%Gán tọa độ.
+				\path
+				(0,0) coordinate (O)
+				+(180:\a) coordinate (A)
+				+(0:\a) coordinate (B)
+				+(90:\a) coordinate (C)
+				+(-90:\a) coordinate (D)
+				($(O)!.5!(B)$) coordinate (M)
+				(O)--(C) node[midway,right] {$R$}
+				;
+				%Vẽ khối cầu.
+				\draw[mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+				\draw[mauchuong] (C) arc (90:270:\b cm and \a cm);
+				\draw[dashed,mauchuong] (C) arc (90:-90:\b cm and \a cm)
+				(O)--(C)
+				(O)--(M)
+				;
+				\draw[dashed,mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm);
+				%Gọi tên điểm.
+				\foreach \x/\y in {O/140,M/-90}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\path ($(current bounding box.south)+(0,-.5)$) node {$OM<R$};
+				
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				%Gán số liệu.
+				\def\a{2};\def\b{0.6};
+				%Gán tọa độ.
+				\path
+				(0,0) coordinate (O)
+				+(180:\a) coordinate (A)
+				+(0:\a) coordinate (B)
+				+(90:\a) coordinate (C)
+				+(-90:\a) coordinate (D)
+				($(O)!1!(B)$) coordinate (M)
+				(O)--(C) node[midway,right] {$R$}
+				;
+				%Vẽ khối cầu.
+				\draw[mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+				\draw[mauchuong] (C) arc (90:270:\b cm and \a cm);
+				\draw[dashed,mauchuong] (C) arc (90:-90:\b cm and \a cm)
+				(O)--(C)
+				(O)--(M)
+				;
+				\draw[dashed,mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm);
+				%Gọi tên điểm.
+				\foreach \x/\y in {O/140,M/0}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\path ($(current bounding box.south)+(0,-.5)$) node {$OM=R$};
+				
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				%Gán số liệu.
+				\def\a{2};\def\b{0.6};
+				%Gán tọa độ.
+				\path
+				(0,0) coordinate (O)
+				+(180:\a) coordinate (A)
+				+(0:\a) coordinate (B)
+				+(90:\a) coordinate (C)
+				+(-90:\a) coordinate (D)
+				($(O)!1.4!(B)$) coordinate (M)
+				(O)--(C) node[midway,right] {$R$}
+				;
+				%Vẽ khối cầu.
+				\draw[mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+				\draw[mauchuong] (C) arc (90:270:\b cm and \a cm)
+				(M)--(B)
+				;
+				\draw[dashed,mauchuong] (C) arc (90:-90:\b cm and \a cm)
+				(O)--(C)
+				(O)--(B)
+				;
+				\draw[dashed,mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm);
+				%Gọi tên điểm.
+				\foreach \x/\y in {O/140,M/0}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\path ($(current bounding box.south)+(0,-.5)$) node {$OM>R$};
+				
+			\end{tikzpicture}
+		\end{center}
+		\item Ta có
+		\begin{itemize}
+			\item $OM<R\Leftrightarrow M$ nằm bên trong $(S)$.
+			\item $OM=R\Leftrightarrow M\in(S)$.
+			\item $OM>R\Leftrightarrow M$ nằm ngoài $(S)$.
+		\end{itemize}
+	\end{itemize}
+	\item Vị trí tương đối của mặt phẳng và mặt cầu
+	\begin{itemize}
+		\item Xét mặt cầu $S(O;R)$ và mặt phẳng $(\alpha)$.
+		\begin{center}
+			\begin{tikzpicture}[scale=.8, font=\footnotesize,>=stealth]%<DTools>
+				%		\draw[xstep = 1, ystep = 1,mauchuong] (-5,-5) grid (5,5);
+				%Gán số liệu.
+				\def\a{2};\def\b{0.6};
+				%Gán tọa độ.
+				\coordinate (O) at (0,0);
+				\path 
+				(-4,-4) coordinate (D)
+				+(0:5) coordinate (C)
+				+(30:3) coordinate (A)
+				($(A)+(C)-(D)$) coordinate (B)
+				(0,-3) coordinate (H)
+				(0,-2) coordinate (2)
+				(1,-3) coordinate (3)
+				;
+				%Vẽ khối cầu.
+				\draw[color=mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+				\draw[dashed,color=mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm)
+				(O)--(2)
+				;
+				\draw[color=mauchuong]
+				(A)--(B)--(C)--(D)--cycle
+				(2)--(H)
+				;
+				\draw[thin,mauchuong] pic[draw, angle radius = 6pt]{right angle = 3--H--O};
+				\draw[thin,mauchuong] pic[draw, angle radius = 30pt, "$\alpha$", angle eccentricity = 0.7]{ angle = C--D--A};
+				
+				%Gọi tên điểm.
+				\foreach \x/\y in {O/140}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\fill (H) circle (1pt) node[below] {$M$};
+				
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=.8, font=\footnotesize,>=stealth]%<DTools>
+				%		\draw[xstep = 1, ystep = 1,mauchuong] (-5,-5) grid (5,5);
+				%Gán số liệu.
+				\def\a{2};\def\b{0.6};
+				%Gán tọa độ.
+				\coordinate (O) at (0,0);
+				\path 
+				(-4,-3) coordinate (D)
+				+(0:5) coordinate (C)
+				+(30:3) coordinate (A)
+				($(A)+(C)-(D)$) coordinate (B)
+				(0,-2) coordinate (H)
+				(1,-2) coordinate (3)
+				;
+				\path[name path=circ] (O) circle(\a); 
+				\path[name path=AB] (A) --(B); 
+				\path [name intersections = {of = circ and AB}]
+				(intersection-1) coordinate (5)
+				(intersection-2) coordinate (6);
+				
+				%Vẽ khối cầu.
+				\draw[color=mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+				\draw[dashed,color=mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm)
+				(O)--(H)
+				(5)--(6)
+				;
+				\draw[color=mauchuong]
+				(A)--(D)--(C)--(B)
+				(A)--(5)
+				(B)--(6)
+				;
+				\draw[thin,mauchuong] pic[draw, angle radius = 6pt]{right angle = 3--H--I};
+				\draw[thin,mauchuong] pic[draw, angle radius = 30pt, "$\alpha$", angle eccentricity = 0.7]{ angle = C--D--A};
+				
+				%Gọi tên điểm.
+				\foreach \x/\y in {O/140}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\fill (H) circle (1pt) node[below] {$M$};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		\item  Ta có
+		\begin{itemize}
+			\item $\mathrm{d}(O,(P))=R\Leftrightarrow$ Mặt phẳng 
+			$(\alpha)$ tiếp xúc $(S)$; $(\alpha)$ được gọi là tiếp diện của ($(S)$).
+			\item $\mathrm{d}(O,(\alpha))>R\Leftrightarrow$ Mặt phẳng 
+			$(\alpha)$ không cắt mặt cầu $(S)$.
+			\item $\mathrm{d}(O,(\alpha))<R\Leftrightarrow$ Mặt phẳng $(\alpha)$ cắt mặt cầu $(S)$ theo giao tuyến là một đường tròn $(C)$.
+			\begin{center}
+				\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+					%				\draw[xstep = 1, ystep = 1,mauchuong] (-5,-5) grid (5,5);
+					%Gán số liệu.
+					\def\a{2};\def\b{0.6};
+					\def\h{1.5}
+					\pgfmathsetmacro\r{sqrt(\a^2-\h^2)}
+					\pgfmathsetmacro \goc{asin(\r/\a)}
+					%Gán tọa độ.
+					\coordinate (O) at (0,0);
+					\path 
+					(-5,-2.5) coordinate (D)
+					+(0:7) coordinate (C)
+					+(30:3) coordinate (A)
+					($(A)+(C)-(D)$) coordinate (B)
+					(O)+(-90:\h) coordinate (H)
+					(1,-2) coordinate (3)
+					
+					;
+					\path[name path=circ] (O) circle(\a); 
+					\path[name path=AB] (A) --(B); 
+					\path [name intersections = {of = circ and AB}]
+					(intersection-1) coordinate (5)
+					(intersection-2) coordinate (6);
+					%Vẽ mặt cắt
+					\fill[mauchuong,opacity=.3] (\r,-\h) coordinate (M) arc (0:-360:{\r} and {.2});
+					
+					\draw[thick,mauchuong] (\r,-\h) coordinate (M) arc (0:-180:{\r} and {.2});
+					\draw[dashed,mauchuong] (\r,-\h) arc (0:180:{\r} and {.2});
+					
+					%Vẽ khối cầu.
+					\draw[color=mauchuong] ($(I)+(\a,0)$) arc (0:-180:\a cm and \b cm)
+					
+					(2,0) arc (0:180:2)
+					(2,0) arc (0:-\goc-10:2) coordinate (7)
+					(-2,0) arc (180:180+\goc+10:2)
+					
+					;
+					\draw[dashed,color=mauchuong] ($(I)+(\a,0)$) arc (0:180:\a cm and \b cm)
+					(7) arc (-\goc-10:-\goc-90:2)
+					(M)--(I)--(H)--cycle
+					(5)--(6)
+					;
+					\draw[color=mauchuong]
+					(A)--(D)--(C)--(B)
+					(A)--(5)
+					(B)--(6)
+					;
+					\draw[thin,mauchuong] pic[draw, angle radius = 4pt]{right angle = M--H--O};
+					\draw[thin,mauchuong] pic[draw, angle radius = 30pt, "$\alpha$", angle eccentricity = 0.7]{ angle = C--D--A};
+					
+					%Gọi tên điểm.
+					\foreach \x/\y in {O/140}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+					\fill (H) circle (1pt) node[below] {$I$};
+					\fill (M) circle (1pt) node[below right] {$H$};
+				\end{tikzpicture}
+			\end{center}
+			\begin{itemize}
+				\item Đường tròn $(C)$ có tâm $I$ là hình chiếu của $O$ trên $(\alpha)$, có bán kính $r$ thỏa mãn 
+				$$r^2+OI^2=R^2 \text{ với } OI=\mathrm{d}(O,(\alpha))$$
+				\item Đường tròn $(C)$ có bán kính lớn nhất khi mặt phẳng $(\alpha)$ đi qua tâm của mặt càu ($S$), khi đó $r=R$ và $OI=0$ hay $O\equiv I$.
+			\end{itemize}
+		\end{itemize}
+	\end{itemize}
+	\item Vị trí tương đối của đường thẳng và mặt cầu
+	\begin{itemize}
+		\item Xét mặt cầu $S(O;R)$ và đường thẳng $d$
+		\begin{center}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				%Gán số liệu.
+				\def\a{2};\def\b{0.6};
+				%Gán tọa độ.
+				\path
+				(0,0) coordinate (O)
+				+(180:\a) coordinate (A)
+				+(0:\a) coordinate (B)
+				+(90:\a) coordinate (C)
+				+(-90:\a) coordinate (D)
+				($(O)!1.4!(B)$) coordinate (M)
+				(O)--(C) node[midway,right] {$R$}
+				(M)+(90:2.5) coordinate (1) node[right] {$d$} 
+				+(-90:2.5) coordinate (2)
+				;
+				%Vẽ khối cầu.
+				\draw[mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+				\draw[mauchuong] (C) arc (90:270:\b cm and \a cm)
+				(M)--(B)
+				(1)--(2)
+				pic[draw, thin, angle radius = 6pt]{right angle = 1--M--O}
+				
+				;
+				
+				\draw[dashed,mauchuong] (C) arc (90:-90:\b cm and \a cm)
+				(O)--(C)
+				(O)--(B)
+				;
+				\draw[dashed,mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm);
+				%Gọi tên điểm.
+				\foreach \x/\y in {O/140,M/0}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\path ($(current bounding box.south)+(0,-.5)$) node {$\mathrm{d}(O;d)>R$};
+				
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				%Gán số liệu.
+				\def\a{2};\def\b{0.6};
+				%Gán tọa độ.
+				\path
+				(0,0) coordinate (O)
+				+(180:\a) coordinate (A)
+				+(0:\a) coordinate (B)
+				+(90:\a) coordinate (C)
+				+(-90:\a) coordinate (D)
+				($(O)!1!(B)$) coordinate (M)
+				(O)--(C) node[midway,right] {$R$}
+				(M)+(90:2.5) coordinate (1) node[right] {$d$} 
+				+(-90:2.5) coordinate (2)
+				;
+				%Vẽ khối cầu.
+				\draw[mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+				\draw[mauchuong] (C) arc (90:270:\b cm and \a cm)
+				(M)--(B)
+				(1)--(2)
+				pic[draw, thin, angle radius = 6pt]{right angle = 1--M--O}
+				
+				;
+				
+				\draw[dashed,mauchuong] (C) arc (90:-90:\b cm and \a cm)
+				(O)--(C)
+				(O)--(B)
+				;
+				\draw[dashed,mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm);
+				%Gọi tên điểm.
+				\foreach \x/\y in {O/140,M/0}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\path ($(current bounding box.south)+(0,-.5)$) node {$\mathrm{d}(O;d)=R$};
+				
+			\end{tikzpicture}
+			\begin{tikzpicture}[scale=1, font=\footnotesize,>=stealth]%<DTools>
+				%Gán số liệu.
+				\def\a{2};\def\b{0.6};
+				%Gán tọa độ.
+				\path
+				(0,0) coordinate (O)
+				+(180:\a) coordinate (A)
+				+(0:\a) coordinate (B)
+				+(90:\a) coordinate (C)
+				+(-90:\a) coordinate (D)
+				+(60:\a) coordinate (3)
+				+(-60:\a) coordinate (4)
+				($(O)!.5!(B)$) coordinate (M)
+				(O)--(C) node[midway,right] {$R$}
+				(M)+(90:2.5) coordinate (1) node[right] {$d$} 
+				+(-90:2.5) coordinate (2)
+				
+				;
+				%Vẽ khối cầu.
+				\draw[mauchuong] (O) circle(\a) ($(O)+(\a,0)$) arc (0:-180:\a cm and \b cm);
+				\draw[mauchuong] (C) arc (90:270:\b cm and \a cm)
+				(1)--(3)
+				(2)--(4)
+				pic[draw, thin, angle radius = 6pt]{right angle = 1--M--O}
+				
+				;
+				
+				\draw[dashed,mauchuong] (C) arc (90:-90:\b cm and \a cm)
+				(O)--(C)
+				(O)--(M)
+				(3)--(4)
+				;
+				\draw[dashed,mauchuong] ($(O)+(\a,0)$) arc (0:180:\a cm and \b cm);
+				%Gọi tên điểm.
+				\foreach \x/\y in {O/140,M/0}{\fill (\x) circle (1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+				\fill
+				(3) circle (1pt)
+				(4) circle (1pt)
+				;
+				\path ($(current bounding box.south)+(0,-.5)$) node {$\mathrm{d}(O;d)<R$};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		\item Ta có
+		\begin{itemize}
+			\item $\mathrm{d}(O,d)=OK>R\Leftrightarrow d$ không cắt mặt cầu $(S)$.
+			\item $d(O,d)=OH=R\Leftrightarrow d$ tiếp xúc mặt cầu $(S)$.
+			Đường thẳng $d$ còn được gọi là tiếp tuyến của $(S)$; $H$ là tiếp điểm của $d$ và $(S)$.
+			\item $d(O,d)=OI<R\Leftrightarrow d$ cắt mặt cầu $(S)$ tại hai điểm 
+			phân biệt (giả sử là $A$, $B$). Khi đó: $OI^2+\left(\dfrac{AB}{2}\right)^2=R^2$
+			với $OI=d(O,d)$.
+			\begin{itemize}
+				\item Nếu $d$ đi qua tâm $O$ của mặt cầu thì đoạn $AB$ lớn nhất và bằng $2R$ (đường kính mặt cầu).
+			\end{itemize}
+		\end{itemize}
+	\end{itemize}
+	\item Mặt cầu ngoại tiếp hình chóp
+	\begin{itemize}
+		\item Mặt cầu ngoại tiếp khối đa diện là mặt cầu đi qua tất cả các đỉnh của khối đa diện đó.
+		\item Điều kiện cần và đủ để khối chóp có mặt cầu ngoại tiếp: có đáy là một đa giác nội tiếp.
+		\item Cách xác định tâm mặt cầu ngoại tiếp khối đa diện
+		\begin{itemize}
+			\item Bước 1: Xác định trục của đường tròn ngoại tiếp đa giác đáy. Gọi tắt là trục của đáy (là đường thẳng vuông góc với đáy tại tâm đường tròn ngoại tiếp đa giác đáy).
+			\item Bước 2: Xác định mặt phẳng trung trực của một cạnh bên hoặc trục của đường tròn ngoại tiếp một đa giác của mặt bên.
+			\item Bước 3: Giao điểm của trục của đáy và mặt phẳng trung trực của một cạnh bên (hoặc trục của đáy và trục của đường tròn ngoại tiếp một đa giác của mặt bên) là tâm mặt cầu ngoại tiếp khối đa diện đó.
+		\end{itemize}
+		\item Các công thức tính nhanh bán kính mặt cầu ngoại tiếp
+		\begin{itemize}
+			\item Mặt cầu ngoại tiếp khối chóp có cạnh bên vuông góc với đáy:
+			$$R=\sqrt{R_d^2+\left(\dfrac{h}{2}\right)^2}$$
+			Trong đó $R_d$ là bán kính đường tròn ngoại tiếp đáy, $h$ là độ dài cạnh bên vuông góc với đáy.
+			\item Mặt cầu ngoại tiếp hình chóp đều
+			$$R=\dfrac{b^2}{2h}$$
+			Trong đó $h$ là độ dài đường cao của khối chóp, $b$ là độ dài cạnh bên.
+			\item Mặt cầu ngoại tiếp khối chóp có mặt bên vuông góc với đáy
+			$$R=\sqrt{R_d^2+R_b^2-\dfrac{a^2}{4}}$$
+			Trong đó $R_d$ là bán kính đường tròn ngoại tiếp đáy; $R_b$ là bán kính đường tròn ngoại tiếp của mặt bên và $a$ tương ứng là độ dài đoạn giao tuyến của mặt bên và đáy.
+			\item Mặt cầu ngoại tiếp khối tứ diện vuông (có các cạnh đôi một vuông góc)
+			$$
+			R=\frac{\sqrt{O A^2+O B^2+O C^2}}{2}
+			$$
+			\item Mặt cầu nội tiếp hình chóp tam giác đều, tứ giác đều
+			$$
+			R=\dfrac{3V}{S_\text{tp}}.
+			$$
+			trong đó $V$ là thể tích hình chóp, $S_\text{tp}$ là diện tích xung quanh của hình chóp.
+		\end{itemize}
+	\end{itemize}
+\end{listEX}
+\end{tomtat}

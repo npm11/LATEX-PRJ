@@ -1,0 +1,1938 @@
+\begin{name}{BÀI TẬP VÍ DỤ}
+	{XÁC SUẤT CỔ ĐIỂN}
+	{1.3.3.1}
+	{\namhoc}
+\end{name}
+
+
+\setcounter{subsubsection}{0}
+\setcounter{ex}{0}
+\setcounter{bt}{0}
+\begin{dang}{Tính xác suất có điều kiện theo định nghĩa} 
+	\begin{itemize}
+		\item Cho hai biến cố $A$ và $B$. Xác suất của biến cố $B$ khi biến cố $A$ đã xảy ra được gọi là \textbf{xác suất của $B$ với điều kiện $A$}, kí hiệu là $\mathrm{P}(B \mid A)$.
+		\item Sử dụng định nghĩa để tính xác suất có điều kiện (áp dụng với các bài có thể tìm được số phần tử của các biến cố).
+	\end{itemize}
+\end{dang}
+
+%\subsubsection{Ví dụ mẫu}
+\begin{vd}%[CKP, Mức độ 1]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Một hộp có $5$ viên bi cùng kích thước và khối lượng, trong đó có $3$ viên bi màu đỏ và $2$ viên bi màu xanh. Lấy ngẫu nhiên lần lượt $2$ viên bi và không hoàn lại. Tính xác suất để lấy được viên bi thứ hai có màu xanh, biết rằng viên bi thứ nhất có màu đỏ.
+	\loigiai{
+		Gọi
+		\begin{itemize}
+			\item  $A$ là biến cố \lq\lq Lấy được viên bi thứ hai có màu xanh\rq\rq;
+			\item  $B$ là biến cố \lq\lq Lấy được viên bi thứ nhất có màu đỏ\rq\rq.
+		\end{itemize}
+		Khi đó xác suất để lấy được viên bi thứ hai có màu xanh, biết rằng viên bi thứ nhất có màu đỏ chính là xác suất của $A$ với điều kiện $B$.\\
+		Vì một viên bi đỏ đã được lấy ra ở lần thứ nhất nên trong hộp còn lại $4$ viên bi, trong đó có $2$ viên bi xanh.\\
+		Từ đó ta có $\mathrm{P}(A \mid B)=\dfrac{2}{4}=0{,}5$.\\
+		Vậy xác suất để lấy được viên bi thứ hai có màu xanh, biết rằng viên bi thứ nhất có màu đỏ là $0{,}5$.
+	}	
+\end{vd}
+
+\begin{vd}%[CTST, Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Câu lạc bộ cờ của nhà trường gồm $35$ thành viên, mỗi thành viên biết chơi ít nhất một trong hai môn cờ vua hoặc cờ tướng. Biết rằng có $25$ thành viên biết chơi cờ vua và $20$ thành viên biết chơi cờ tướng. Chọn ngẫu nhiên $1$ thành viên của câu lạc bộ. Tính xác suất thành viên được chọn biết chơi cờ vua, biết rằng thành viên đó biết chơi cờ tướng.
+	\choice
+	{$0{,}3$}
+	{$0{,}4$}
+	{\True $0{,}5$}
+	{$0{,}6$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Thành viên được chọn biết chơi cờ tướng\rq\rq \,và $B$ là biến cố \lq\lq Thành viên được chọn biết chơi cờ vua\rq\rq.\\
+		Số thành viên của câu lạc bộ biết chơi cả hai môn cờ là $20+25-35=10$.\\
+		Do đó, trong số $20$ thành viên biết chơi cờ tướng, có đúng $10$ thành viên biết chơi cờ vua.\\ 
+		Vậy nên xác suất thành viên được chọn biết chơi cờ vua, biết rằng thành viên đó biết chơi cờ tướng là $\mathrm{P}(B \mid A)=\dfrac{10}{20}=0{.}5$.
+	}
+\end{vd}
+
+\begin{vd}%[CTST]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một hộp chứa ba tấm thẻ cùng loại được ghi số lần lượt từ $1$ đến $3$. Bạn Hà lấy ra một cách ngẫu nhiên một thẻ từ hộp, bỏ thẻ đó ra ngoài và lại lấy ra một cách ngẫu nhiên thêm một thẻ nữa. Xét các biến cố:\\
+	$A$ : \lq\lq Thẻ lấy ra lần thứ nhất ghi số 1\rq\rq;\\
+	$B$ :  \lq\lq Thẻ lấy ra lần thứ nhất ghi số 2\rq\rq;\\
+	$C$ :  \lq\lq Thẻ lấy ra lần thứ hai ghi số lẻ\rq\rq.
+	\choiceTF[t]
+	{\True Không gian mẫu của phép thử có số kết quả là $6$}
+	{Tập hợp các kết quả thuận lợi cho biến cố $A$, $B$, $C$ lần lượt là $\{(1 ; 2) ;\,(1 ; 3)\}$; $\{(2 ; 1) ;\,(2 ; 3)\}$; $\{(3 ; 1) ;\,(1 ; 3) ;\,(2 ; 3)\}$}
+	{Xác suất để thẻ lấy ra lần thứ hai ghi số lẻ, biết rằng thẻ lấy ra lần thứ nhất ghi số $1$ là $\dfrac{1}{3}$}
+	{\True Xác suất để thẻ lấy ra lần thứ hai ghi số lẻ, biết rằng thẻ lấy ra lần thứ nhất ghi số $2$ là $1$}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Không gian mẫu của phép thử
+			$$
+			\Omega=\{(1 ; 2) ;(1 ; 3) ;(2 ; 1) ;(2 ; 3) ;(3 ; 1) ;(3 ; 2)\},
+			$$
+			trong đó $(i ; j)$ là kết quả lần thứ nhất lấy được thẻ ghi số $i$, lần thứ hai lấy được thẻ ghi số $j$.\\
+			Do đó không gian mẫu của phép thử có số kết quả là $6$.
+			\item Tập hợp các kết quả thuận lợi cho biến cố $C$ là $\{(2 ; 1) ;\,(3 ; 1) ;\,(1 ; 3) ;\,(2 ; 3)\}$.
+			\item Khi biến cố $A$ xảy ra thì kết quả của phép thử là $(1 ; 2)$ hoặc $(1 ; 3)$. Trong hai kết quả đồng khả năng này chỉ có kết quả $(1 ; 3)$ là thuận lợi cho biến cố $C$.\\
+			Vậy xác suất để thẻ lấy ra lần thứ hai ghi số lẻ, biết rằng thẻ lấy ra lần thứ nhất ghi số 1 là $\mathrm{P}(C \mid A)=\dfrac{1}{2}$
+			\item Khi biến cố $B$ xảy ra thì kết quả của phép thử là $(2 ; 1)$ hoặc $(2 ; 3)$. Cả hai kết quả này đều thuận lợi cho biến cố $C$.\\
+			Vậy xác suất để thẻ lấy ra lần thứ hai ghi số lẻ, biết rằng thẻ lấy ra lần thứ nhất ghi số 2 là $\mathrm{P}(C \mid B)=1$.
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{vd}%[KNTT, Mức độ 1]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một hộp có $20$ viên bi trắng và $10$ viên bi đen, các viên bi có cùng kích thước và khối lượng. Bạn Bình lấy ngẫu nhiên một viên bi trong hộp, không trả lại. Sau đó bạn An lấy ngẫu nhiên một viên bi trong hộp đó.\\
+	Gọi $A$ là biến cố: ``An lấy được viên bi trắng''; $B$ là biến cố: ``Bình lấy được viên bi trắng''. Biết rằng $\mathrm{P}(A\mid B)$ sau khi làm tròn đến hàng phần trăm có dạng $0{,}\overline{ab}$. Hãy tính $a+b$.
+	\shortans{$12$}
+	\loigiai{
+		Nếu $B$ xảy ra tức là Bình lấy được viên bi trắng. \\
+		Khi đó, trong hộp còn lại $29$ viên bi với $19$ viên bi trắng và $10$ viên bi đen.\\ 
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{19}{29}\approx 0{,}66$.\\
+		Do đó $a=6$ và $b=6$.\\
+		Vậy $a+b=12$.
+	}
+\end{vd}
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\textit{Thí sinh trình bày lời giải chi tiết.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+
+
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Có hai hộp chứa các thẻ được đánh số. Hộp thứ nhất có các thẻ được đánh số từ $1$ đến $4$, hộp thứ hai có các thẻ được đánh số từ $5$ đến $6$. Các thẻ có cùng kích thước và khối lượng. Bạn Phương lấy ngẫu nhiên một thẻ từ hộp thứ nhất bỏ vào hộp thứ hai. Sau đó bạn lại lấy ngẫu nhiên một thẻ từ hộp thứ hai. Liệt kê các kết quả của phép thử biết lần thứ nhất bạn Phương lấy được một thẻ đánh số chẵn.
+	\loigiai{
+		Vì đã biết lần thứ nhất bạn Phương lấy được một thẻ đánh số chẵn. Nghĩa là lúc đó bạn Phương có thể lấy được thẻ đánh số $2$ hoặc $4$.\\
+		Nếu bạn Phương lấy được thẻ đánh số $2$ và bỏ vào hộp thứ hai, thì lúc này trong hộp thứ hai có các thẻ đánh số từ $5$ đến $6$ và $2$. Do đó ta có các khả năng $(2;5),(2;6),(2;7),(2;2)$.\\
+		Tương tự như vậy nếu bạn Phương lấy được thẻ đánh số $4$, ta có các khả năng $(4;5),(4;6),(4,7),(4,4)$.\\
+		Vậy các kết quả của phép thử biết lần thứ nhất bạn Phương lấy được một thẻ đánh số chẵn là $(2;5),(2;6),(2;7),(2;2),(4;5),(4;6),(4,7),(4,4)$.
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Trong một hộp kín có $7$ chiếc bút bi xanh và $5$ chiếc bút bi đen, các chiếc bút có cùng kích thước và khối lượng. Bạn Sơn lấy ngẫu nhiên một chiếc bút bi trong hộp, không trả lại. Sau đó Tùng lấy ngẫu nhiên một trong $11$ chiếc bút còn lại. Tính xác suất để Tùng lấy được bút bi xanh nếu biết rằng Sơn đã lấy được bút bi đen.
+	\loigiai{
+		Sau khi Sơn lấy được bút bi đen thì trong hộp kín còn lại $7$ chiếc bút bi xanh và $5$ chiếc bút bi đen.\\
+		Vậy xác suất để Tùng lấy được bút bi xanh là $\dfrac{7}{11}$.
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Một hộp có $20$ viên bi trắng và 10 viên bi đen, các viên bi có cùng kích thước và khối lượng. Bạn Bình lấy ngẫu nhiên một viên bi trong hộp, không trả lại. Sau đó bạn An lấy ngẫu nhiên một viên bi trong hộp đó.\\
+	Gọi $A$ là biến cố: \lq\lq An lấy được viên bi trắng\rq\rq; $B$ là biến cố: \lq\lq Bình lấy được viên bi trắng\rq\rq. Tính $P\left(A\mid B\right)$.
+	\loigiai{
+		$B$ xảy ra tức là Bình lấy được viên bi trắng.\\
+		Khi đó trong hộp còn lại $29$ viên bi với $19$ viên bi trắng và $10$ viên bi đen.\\
+		Vậy $\mathrm{P}(A\mid\overline{B})=\dfrac{19}{29}$.
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Một hộp có $20$ viên bi trắng và 10 viên bi đen, các viên bi có cùng kích thước và khối lượng. Bạn Bình lấy ngẫu nhiên một viên bi trong hộp, không trả lại. Sau đó bạn An lấy ngẫu nhiên một viên bi trong hộp đó.\\
+	Gọi $A$ là biến cố: \lq\lq An lấy được viên bi trắng\rq\rq; $B$ là biến cố: \lq\lq Bình lấy được viên bi trắng\rq\rq. Tính $P\left(A\mid\overline{B}\right)$.
+	\loigiai{
+		Nếu $\overline{B}$ xảy ra tức là Bình lấy được viên bi đen.\\
+		Khi đó trong hộp còn lại $29$ viên bi với $20$ viên bi trắng và $9$ viên bi đen.\\
+		Vậy $\mathrm{P}(A\mid\overline{B})=\dfrac{20}{29}$.
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Hộp thứ nhất chứa $4$ viên bi xanh và $3$ viên bi đỏ. Hộp thứ hai chứa $3$ viên bi xanh và $5$ viên bi đỏ. Các viên bi có cùng kích thước và khối lượng. Bạn Thanh lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ vào hộp thứ hai, sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra ở lần thứ hai là viên bi đỏ, biết viên bi lấy ra ở lần thứ nhất là viên bi xanh.
+	\loigiai{
+		$A$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ hai là viên bi đỏ\rq\rq; $B$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ nhất là viên bi xanh\rq\rq.\\
+		Biến cố $B$ xảy ra, nghĩa là lần thứ nhất lấy $1$ viên bi xanh và bỏ vào hộp thứ hai. Khi đó trong hộp thứ hai sẽ có $4$ viên bi xanh và $5$ viên bi đỏ.\\
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{5}{9}$. 
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Hộp thứ nhất chứa $4$ viên bi xanh và $3$ viên bi đỏ. Hộp thứ hai chứa $3$ viên bi xanh và $5$ viên bi đỏ. Các viên bi có cùng kích thước và khối lượng. Bạn Thanh lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ vào hộp thứ hai, sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra ở lần thứ hai là viên bi đỏ, biết viên bi lấy ra ở lần thứ nhất là viên bi đỏ.
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq viên bi lấy ra lần thứ hai là viên bi đỏ\rq\rq; $B$ là biến cố \lq\lq viên bi lấy ra lần thứ hai là viên bi đỏ\rq\rq.\\
+		Biến cố $B$ xảy ra, nghĩa là lần thứ nhất lấy được viên bi đỏ và bỏ vào hộp thứ hai. Khi đó trong hộp thứ hai sẽ có $3$ viên bi xanh và $6$ viên bi đỏ.\\
+		Vậy $\mathrm{P}(A \mid B)= \dfrac{6}{9}=\dfrac{2}{3}$.
+	}
+\end{bt}
+
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+%\subsubsection{Bài tập trắc nghiệm bốn phương án lựa chọn}
+\Opensolutionfile{ans}[ans/ans-Bai1-Dang1-lc]
+
+\begin{ex}[Mức độ 1]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Từ một hộp có 4 tấm thẻ cùng loại được ghi số lần lượt từ $1$ đến $4$. Bạn Tiên lấy ra một cách ngẫu nhiên một thẻ từ hộp, bỏ thẻ đó ra ngoài và lại lấy ra một cách ngẫu nhiên thêm một thẻ nữa. Xét biến cố $A$ là  \lq\lq thẻ lấy ra lần thứ nhất ghi số $1$\rq\rq. Số các kết quả thuận lợi của biến cố $A$ là
+	\choice
+	{$1$}
+	{$4$}
+	{\True $3$}
+	{$2$}
+	\loigiai{
+		Tập hợp các kết quả thuận lợi của biến cố $A$ là $\left\{ (1;2); (1;3); (1;4)\right\}$.\\
+		Vậy $n(A)=3$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 1]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Từ một hộp có 4 viên bi xanh cùng kích thước và khối lượng được đánh số lần lượt từ $1$ đến $4$. Bạn Phúc lấy ra một cách ngẫu nhiên một viên bi từ hộp, bỏ viên bi đó ra ngoài và lại lấy ra một cách ngẫu nhiên thêm một viên bi nữa. Xét biến cố $A$ là  \lq\lq viên bi lấy ra lần thứ hai ghi số lẻ\rq\rq. Số các kết quả thuận lợi của biến cố $A$ là
+	\choice
+	{$8$}
+	{\True $6$}
+	{$4$}
+	{$2$}
+	\loigiai{
+		Tập hợp các kết quả thuận lợi của biến cố $A$ là $\left\{ (1;3); (3;1); (2;1); (2;3); (4;1); (4;3)\right\}$.\\
+		Vậy $n(A)=6$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Hộp thứ nhất chứa $2$ viên bi xanh và $1$ viên bi đỏ. Hộp thứ hai chứa $2$ viên bi xanh và $3$ viên bi đỏ. Các viên bi có cùng kích thước và khối lượng. Bạn Thanh lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ vào hộp thứ hai, sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra ở lần thứ hai là viên bi đỏ, biết viên bi lấy ra ở lần thứ nhất là viên bi xanh.
+	\choice
+	{\True $\dfrac{1}{2}$}
+	{$\dfrac{1}{3}$}
+	{$\dfrac{4}{9}$}
+	{$\dfrac{3}{4}$}
+	\loigiai{
+		Gọi $A$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ hai là viên bi đỏ\rq\rq; $B$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ nhất là viên bi xanh\rq\rq.\\
+		Biến cố $B$ xảy ra, nghĩa là lần thứ nhất lấy $1$ viên bi xanh và bỏ vào hộp thứ hai. Khi đó trong hộp thứ hai sẽ có $3$ viên bi xanh và $3$ viên bi đỏ.\\
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{3}{6}=\dfrac{1}{2}$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Hộp thứ nhất chứa $6$ viên bi đánh số từ $1$ đến $6$. Hộp thứ hai chứa $8$ viên bi đánh số từ $7$ đến $11$. Các viên bi có cùng kích thước và khối lượng. Bạn Phong lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ vào hộp thứ hai, sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra ở lần thứ hai là viên bi đánh số lẻ, biết viên bi lấy ra ở lần thứ nhất là viên bi đánh số chẵn.
+	\choice
+	{\True $1$}
+	{$4$}
+	{$3$}
+	{$2$}
+	\loigiai{
+		Gọi $A$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ hai đánh số lẻ\rq\rq; $B$ là biến cố: \lq\lq viên bi lấy ra ở lần thứ nhất đánh số chẵn\rq\rq.\\
+		Biến cố $B$ xảy ra, nghĩa là lần thứ nhất lấy $1$ viên bi đánh số chẵn và bỏ vào hộp thứ hai. Khi đó trong hộp thứ hai sẽ có $3$ viên bi đánh số chẵn và $3$ viên bi đánh số lẻ.\\
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{3}{6}=\dfrac{1}{2}$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 3]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	Một lớp học có $40$ học sinh, trong đó có $25$ bạn học sinh đạt điểm giỏi môn Toán, $14$ bạn học sinh đạt điểm giỏi môn Lý và $4$ bạn học sinh không đạt điểm giỏi cả hai môn. Chọn ngẫu nhiên một học sinh của lớp học này. Xác suất để học sinh được chọn giỏi môn Toán, biết rằng học sinh đó giỏi môn Lý là
+	\choice
+	{$\dfrac{7}{20}$}
+	{\True $\dfrac{1}{7}$}
+	{$\dfrac{14}{37}$}
+	{$\dfrac{1}{10}$}
+	\loigiai{
+		Gọi $A$ là biến cố: \lq\lq học sinh được chọn giỏi môn Toán\rq\rq; $B$ là biến cố: \lq\lq học sinh được chọn giỏi môn Lý\rq\rq.\\
+		Số học sinh trong lớp giỏi ít nhất một trong hai môn Toán hoặc Lý là $40-3=37$.\\
+		Số học sinh trong lớp giỏi cả hai môn Toán và Lý là $25+14-37=2$.\\
+		Biến cố $B$ xảy ra, nghĩa là học sinh chọn đã giỏi môn Lý, trong $14$ học sinh có thể chọn có $2$ kết quả thuận lợi để chọn được học sinh giỏi môn Toán.
+		Vậy $\mathrm{P}(A\mid B)=\dfrac{2}{14}=\dfrac{1}{7}$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+	\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ansbook}[Ansbook/2111-TF]
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một vòng quay được chia thành $12$ phần bằng nhau và được đánh số từ $1$ đến $12$ như hình vẽ bên dưới.
+	\begin{center}
+		\begin{tikzpicture}
+			\pie[text=inside, hide number]{8.333/1, 8.333/2, 8.333/3, 8.333/4, 8.333/5, 8.333/6, 8.333/7, 8.333/8, 8.333/9, 8.333/10, 8.333/11, 8.333/12}
+			\path 
+			(0,0) coordinate (O)
+			(1.5,1.5) coordinate (A)
+			;
+			\draw [line width=2pt,color=red, ->] (O)--(A);
+			\foreach \x/\g in {O/90} \draw[fill=black] (\x) circle (.05) +(\g:.3) node {}
+			;
+		\end{tikzpicture}
+	\end{center}
+	Xét phép thử An và Bình lần lượt quay vòng quay trên.\\
+	Gọi $A$ là biến cố \lq\lq An quay được số chia hết cho $3$\rq\rq; $B$ là biến cố \lq\lq An quay được số chia hết cho $5$\rq\rq; $C$ là biến cố \lq\lq Bình quay được số chẵn\rq\rq
+	\choiceTF[t]
+	{Không gian mẫu của phép thử có số kết quả là $24$}
+	{\True Số kết quả thuận lợi cho biến cố $A$, $B$, $C$ lần lượt là $48$, $24$, $72$}
+	{Xác suất để Bình quay được số chẵn, biết An quay được số chia hết cho $3$ là $\dfrac{1}{6}$}
+	{Xác suất để An quay được số chia hết cho $5$, biết Bình quay được số lẻ là $\dfrac{1}{12}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Khi An quay thì có $12$ khả năng xảy ra. Khi Bình quay thì có $12$ khả năng xảy ra. Theo quy tắc nhân có $12\cdot 12 =144$ khả năng xảy ra.\\
+			Do đó $n(\Omega) = 144$.
+			\itemch Xét biết cố $A$, An quay được số chia hét cho $3$ thì có $4$ khả năng. Bình quay một số ngẫu nhiên có $12$ khả năng. Theo quy tắc nhân có $4 \cdot 12 = 48$ khả năng. Do đó $n(A)=48$.\\
+			Xét biến cố $B$, An quay được số chia hết cho $5$ có $2$ khả năng. Bình quay một số ngẫu nhiên có $12$ khả năng. Theo quy tắc nhân có $2 \cdot 12 = 24$ khả năng. Do đó $n(B)=24$.\\
+			Xét biến cố $C$, An quay một số ngẫu nhiên có $12$ khả năng. Bình quay một số chẵn có $6$ khả năng. Theo quy tắc nhân có $12 \cdot 6 = 72$ khả năng. Do đó $n(C)=72$.
+			\itemch Khi An quay được số chia hết cho $3$ thì số khả năng Bình quay được số chẵn là $6$ khả năng. Do đó xác suất để Bình quay được số chẵn biết An quay được số chia hết cho $3$ là $\dfrac{6}{12}=\dfrac{1}{2}$.
+			\itemch Khi Bình quay được số lẻ thì số khả năng An quay được số chia hết cho $5$ là $2$ khả năng. Do đó xác suất để An quay được số chia hết cho $5$, biết Bình quay được số lẻ là $\dfrac{2}{12}=\dfrac{1}{6}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	Một lớp có $35$ học sinh trong đó có $20$ học sinh nam và $15$ học sinh nữ. Đầu tiên giáo viên chủ nhiệm chọn một học sinh để phụ giáo viên đem các đề cương cho các bạn học sinh, tuy nhiên vì số lượng đề cương quá nhiều nên giáo viên lại gọi tiếp một bạn học sinh nữa.\\ 
+	Gọi $A$ là biến cố \lq\lq Bạn học sinh thứ nhất được chọn là một học sinh nam\rq\rq; $B$ là biến cố \lq\lq Bạn học sinh thứ hai được chọn là một bạn học sinh nam\rq\rq.
+	\choiceTF[t]
+	{\True Không gian mẫu của phép thử có số kết quả là $1190$}
+	{Số kết quả thuận lợi của biến cố $B$ là $19$}
+	{\True Xác suất để bạn học sinh thứ hai là một học sinh nam, biết bạn học sinh thứ nhất cũng là một học sinh nam là $\dfrac{19}{34}$}
+	{Xác suất để bạn học sinh thứ nhất là một học sinh nữ, biết bạn học sinh thứ hai là một học sinh nam là $\dfrac{1}{2}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Chọn $1$ học sinh trong $35$ học sinh có $35$ cách.\\
+			Chọn $1$ học sinh trong $34$ học sinh còn lại có $34$ cách.\\
+			Theo quy tắc nhân có $34 \cdot 35 = 1190$ cách.
+			\itemch TH1: Chọn $1$ học sinh nam trong $20$ học sinh nam có $20$ cách.\\
+			Chọn $1$ học sinh nam trong $19$ học sinh nam còn lại có $19$ cách.\\
+			Theo quy tắc nhân có $20 \cdot 19= 380$ cách.\\
+			TH2: Chọn $1$ học sinh nữ trong $15$ học sinh nữ có $15$ cách.\\
+			Chọn $1$ học sinh nam trong $20$ học sinh nam có $20$ cách.\\
+			Theo quy tắc nhân có $15\cdot 20 = 300 $ cách.\\
+			Theo quy tắc cộng có $380 + 300 = 680$ cách.\\
+			Vậy $n(B)=680$.
+			\itemch Biến cố $A$ xảy ra, nghĩa là chọn $1$ bạn học sinh nam. Lúc này còn $19$ học sinh nam và $15$ học sinh nữ. Do đó để bạn học sinh thứ hai là một học sinh nam, biết bạn học sinh thứ nhất cũng là một học sinh nam là $\mathrm{P}(B\mid A)=\dfrac{19}{19+15}=\dfrac{19}{34}$
+			\itemch Có tất cả $680$ kết quả thuận lợi của biến cố lần thứ hai chọn học sinh nam và trong các kết quả này, có $300$ kêt quả để học sinh bạn đầu tiên được chọn là học sinh nữ.\\
+			Do đó xác suất để bạn học sinh thứ nhất là một học sinh nữ, biết bạn học sinh thứ hai là một học sinh nam là $\dfrac{15}{34}$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+	\textit{Thí sinh trả lời ngắn.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-Bai1-Dang1-kq]
+
+\begin{ex}[Mức độ 1]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Một hộp chứa $2$ bi xanh và $3$ bi đỏ có cùng cân nặng và kích thước. Xét phép thử bốc 2 lần liên tiếp, lần thứ nhất bốc một viên bi, ghi lại màu sắc sau đó bỏ lại viên bi đã chọn vào hộp và bốc lần thứ hai. Gọi $A$ là biến cố: \lq\lq Lần thứ nhất bốc được viên bi xanh\rq\rq. Tìm số kết quả thuận lợi của biến cố $A$.
+	\shortans{$10$}
+	\loigiai{
+		Chọn 1 viên bi xanh ở lần thứ nhất có $2$ cách.\\
+		Chọn 1 viên bi bất kì trong lần thứ hai có $5$ cách.\\
+		Theo quy tắc nhân có $2 \cdot 5=10$ cách.\\
+		Vậy $n(A)=10$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một hộp chứa $6$ bi xanh và $8$ bi đỏ có cùng cân nặng và kích thước. Xét phép thử bốc 2 lần liên tiếp, lần thứ nhất bốc một viên bi, ghi lại màu sắc sau đó bỏ lại viên bi đã chọn vào hộp và bốc lần thứ hai. Tính theo phần trăm xác suất để lần thứ hai bốc được bi đỏ, biết lần thứ nhất bốc được bi xanh (làm tròn đến hàng đơn vị).
+	\shortans{$57$}
+	\loigiai{
+		Khi lần thứ nhất bốc được bi xanh thì số kết quả thuận lợi của hành động bốc bi đỏ ở lần thứ hai là $8$ khả năng so với tổng kết quả có thể xảy ra là $14$. Vậy xác suất để lần thứ hai bốc được bi đỏ, biết lần thứ nhất bốc được bi xanh là $\dfrac{8}{14}\approx 57 \%$
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một hộp chứa $7$ bi xanh và $5$ bi đỏ có cùng cân nặng và kích thước. Xét phép thử bốc 2 lần liên tiếp không hoàn lại. Tính theo phần trăm xác suất để lần thứ hai bốc được bi xanh, biết lần thứ nhất bốc được bi đỏ (làm tròn đến hàng đơn vị).
+	\shortans{$63$}
+	\loigiai{
+		Khi lần thứ nhất bốc được bi đỏ thì số kết quả thuận lợi của hành động bốc bi xanh ở lần thứ hai là $7$ khả năng so với tổng kết quả có thể xảy ra là $11$. Vậy xác suất để lần thứ hai bốc được bi đỏ, biết lần thứ nhất bốc được bi xanh là $\dfrac{7}{11}\approx 63 \%$
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một hộp chứa $6$ bi xanh và $10$ bi đỏ có cùng cân nặng và kích thước. Xét phép thử bốc 2 lần liên tiếp không hoàn lại. Tính theo phần trăm xác suất để lần thứ hai bốc được bi xanh, biết lần thứ nhất bốc được bi xanh (làm tròn đến hàng đơn vị).
+	\shortans{$33$}
+	\loigiai{
+		Khi lần thứ nhất bốc được bi xanh thì số kết quả thuận lợi của hành động bốc bi xanh ở lần thứ hai là $5$ khả năng so với tổng kết quả có thể xảy ra là $15$. Vậy xác suất để lần thứ hai bốc được bi đỏ, biết lần thứ nhất bốc được bi xanh là $\dfrac{5}{15}\approx 33 \%$
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Lớp $10A$ có $35$ học sinh. Mỗi học sinh đều biết chơi cờ vua hoặc cờ tướng với $25$ em biết chơi cờ vua và $17$ em biết chơi cờ tướng. Chọn một học sinh bất kỳ trong lớp, xác suất để học sinh được chọn biết chơi cờ tướng, biết rằng học sinh đó biết chơi cờ vua bằng $\dfrac{14}{a}$ với $a\in \mathbb{N}$. Hãy tìm $a$.
+	\shortans{$50$}
+	\loigiai{
+		Gọi $A$ là biến cố: \lq\lq học sinh được chọn biết chơi cờ tướng\rq\rq; $B$ là biến cố: \lq\lq học sinh được chọn biết chơi cờ vua\rq\rq.\\
+		Số học sinh trong lớp biết chơi cả cờ vua và cờ tướng là $25+17-35=7$.\\
+		Biến cố $B$ xảy ra, nghĩa là học sinh chọn đã biết chơi cờ vua, trong $25$ học sinh có thể chọn có $7$ kết quả thuận lợi để chọn được học sinh biết chơi cờ tướng.
+		Do đó $\mathrm{P}(A\mid B)=\dfrac{7}{25}=\dfrac{14}{50}$.
+		Vậy $a=50$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+
+\newpage
+\setcounter{subsubsection}{1}
+\setcounter{ex}{0}
+\setcounter{bt}{0}
+\begin{dang}{Tính xác suất có điều kiện theo công thức} 
+	Nếu $\mathrm{P}(B)>0$ thì xác suất của biến cố $A$ với điều kiện $B$ được xác định bởi công thức
+	$$\mathrm{P}(A \mid B)=\dfrac{\mathrm{P}(A B)}{\mathrm{P}(B)}.$$
+\end{dang}
+
+\subsubsection{Ví dụ mẫu}
+\begin{vd}[CD, Mức độ 1]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Cho hai biến cố $A$, $B$ có $\mathrm{P}(A)=0,4$; $\mathrm{P}(B)=0,6$; $\mathrm{P}(AB)=0,2$. Tính các xác suất $\mathrm{P}(A\mid B)$ và $\mathrm{P}(B\mid A)$.
+	\loigiai{
+		Ta có 
+		\begin{itemize}
+			\item $\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{0{,}2}{0{,}6}=\dfrac{1}{3}$.
+			\item $\mathrm{P}(B|A)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(A)}=\dfrac{0{,}2}{0{,}4}=0{,}5$.
+		\end{itemize}
+	}	
+\end{vd}
+
+\begin{vd}[Mức độ 1]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Cho hai biến độc lập $A,B$ với $\mathrm{P}(A)=0{,}8$. Khi đó $\mathrm{P}(A\mid B)$ bằng
+	\choice
+	{$0{,}2$}
+	{\True $0{,}8$}
+	{$0{,}25$}
+	{$0{,}75$}
+	\loigiai{
+		Vì $A$ và $B$ là hai biến cố độc lập, do đó
+		\[\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{\mathrm{P}(A)\cdot \mathrm{P}(B)}{\mathrm{P}(B)}=\mathrm{P}(A)=0{,}8.\]	
+		\begin{nx} Ta có thể dùng công thức $\mathrm{P}\left(A\mid B\right)=\mathrm{P}(A)$ với $A$ và $B$ là hai biến cố độc lập.
+		\end{nx}
+	}	
+\end{vd}
+
+\begin{vd}[CTST, Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Kết quả khảo sát những bệnh nhân bị tai nạn xe máy về mối liên hệ giữa việc đội mũ bảo hiểm và khả năng bị chấn thương vùng đầu cho thấy:\\
+	- Tỉ lệ bệnh nhân bị chấn thương vùng đầu khi gặp tai nạn là $80 \%$;\\
+	- Tỉ lệ bệnh nhân đội mũ bảo hiểm đúng cách khi gặp tai nạn là $90 \%$;\\
+	- Tỉ lệ bệnh nhân đội mũ bảo hiểm đúng cách bị chấn thương vùng đầu là $18 \%$.\\
+	Gọi A là biến cố: \lq\lq Bệnh nhân bị chấn thương vùng đầu khi gặp tai nạn\rq\rq\, và B là biến cố: \lq\lq Bệnh nhân đội mũ bảo hiểm đúng cách khi gặp tai nạn\rq\rq.\\
+	\choiceTF[t]
+	{\True Xác suất để khi gặp tai nạn, bệnh nhân đội mũ bảo hiểm đúng cách và bị chấn thương vùng đầu là $0{,}144$}
+	{Xác suất để khi gặp tai nạn, bệnh nhân không đội mũ bảo hiểm đúng cách và bị chấn thương vùng đầu khi gặp tai nạn là $0{,}65$}
+	{\True Xác suất để khi gặp tai nạn, bệnh nhân không đội mũ bảo hiểm đúng cách biết bệnh nhân bị chấn thương vùng đầu là $0{,}82$}
+	{\True Việc đội mũ bảo hiểm đúng cách sẽ làm giảm khả năng chấn thương vùng đầu xuống khoảng $4{,}6$ lần}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Theo đề bài ta có $\mathrm{P}(A)=0{,}8; \mathrm{P}(B)=0{,}9; \mathrm{P}(B\mid A)=0{,}18$.\\
+			Suy ra $\mathrm{P}(B\mid A)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(A)}\Rightarrow \mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)=0{,}8\cdot 0{,}18=0{,}144$.
+			\itemch Vì $A\overline{B}$ và $AB$ là hai biến cố xung khắc nên $A\overline{B}\cup AB=A$.\\
+			Suy ra $\mathrm{P}\left(\overline{B}A\right)=\mathrm{P}(A)-\mathrm{P}(AB)=0{,}8-0{,}144=0{,}656$.
+			\itemch Ta có  $\mathrm{P}\left(\overline{B}\mid A\right)=\dfrac{\mathrm{P}\left(\overline{B}A\right)}{\mathrm{P}(A)}=\dfrac{0{,}656}{0{,}8}=0{,}82$.
+			\itemch Vì $\dfrac{\mathrm{P}\left(\overline{B}\mid A\right)}{\mathrm{P}(B\mid A)}=\dfrac{0{,}82}{0{,18}}\approx 4{,}6$ nên việc đội mũ bảo hiểm đúng cách sẽ làm giảm khả năng chấn thương vùng đầu xuống khoảng $4{,}6$ lần
+		\end{itemchoice}
+	}
+\end{vd}
+
+\begin{vd}[CTST, Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một lô sản phẩm có $20$ sản phẩm, trong đó có $5$ sản phẩm chất lượng thấp. Lấy liên tiếp $2$ sản phẩm trong lô sản phẩm trên, trong đó sản phẩm lấy ra ở lần thứ nhất không được bỏ lại vào lô sản phẩm. Xác suất để cả hai sản phẩm được lấy ra đều có chất lượng thấp là $\dfrac{a}{b}$  ($a,b \in \mathbb{N}$ và $\dfrac{a}{b}$ là phân số tối giản). Hãy tính $2a+b$.
+	\shortans{$21$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq sản phẩm thứ nhất có chất lượng thấp\rq\rq, và $B$ là biến cố \lq\lq sản phẩm thứ hai có chất lượng thấp\rq\rq.\\
+		Xác suất của $A$ là xác suất để lấy ra một sản phẩm chất lượng thấp trong lần đầu tiên:
+		$$\mathrm{P}(A)=\dfrac{n(A)}{n(\Omega)}=\dfrac{5}{20}=\dfrac{1}{4}.$$
+		Sau khi lấy một sản phẩm chất lượng thấp, số sản phẩm chất lượng thấp giảm còn $4$ trong tổng số $19$ sản phẩm.\\
+		Xác suất của $B$ khi đã xảy ra $A$ là xác suất để lấy ra một sản phẩm chất lượng thấp trong lần thứ hai:
+		$$\mathrm{P}(B \mid A)=\dfrac{4}{19}.$$
+		Áp dụng quy tắc nhân xác suất:
+		$$\mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)=\dfrac{1}{4}\cdot\dfrac{4}{19}=\dfrac{1}{19}.$$
+		Do đó $a=1; b=19$.\\
+		Vậy $2a+b=21$.
+	}
+\end{vd}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\textit{Thí sinh trình bày lời giải chi tiết.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Trong một hộp kín có $7$ chiếc bút bi xanh và $5$ chiếc bút bi đen, các chiếc bút có cùng kích thước và khối lượng. Bạn Sơn lấy ngẫu nhiên một chiếc bút bi trong hộp, không trả lại. Sau đó Tùng lấy ngẫu nhiên một trong $11$ chiếc bút còn lại. Tính xác suất để Tùng lấy được bút bi xanh nếu biết rằng Sơn đã lấy được bút bi đen.
+	\loigiai{
+		Sau khi Sơn lấy được bút bi đen thì trong hộp kín còn lại $7$ chiếc bút bi xanh và $5$ chiếc bút bi đen.\\
+		Vậy xác suất để Tùng lấy được bút bi xanh là $\dfrac{7}{11}$.
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một phòng nghiên cứu dược học cho $500$ người bị bệnh $H$ dùng hai loại thuốc $X, Y$ để điều trị. Một số người được điều trị bằng thuốc $X$ và số người còn lại được điều trị bằng thuốc $Y$. Kết quả nghiên cứu được trình bày ở bảng $6.2$. 
+	\begin{center}
+		\begin{tikzpicture}
+			\begin{scope}[xscale=4.4]
+				\path
+				(0,0) foreach \i[count=\k] in {$X$,$Y$} {++(1,0)node(1\k){\i}}
+				(0,-1) node {Khỏi bệnh} foreach \i[count=\k] in {$180$,$190$} {++(1,0)node(2\k){\i}}
+				(0,-2) node{Không khỏi bệnh} foreach \i[count=\k] in {$60$,$70$} {++(1,0)node(3\k){\i}}
+				%(0,-3) node{tiện} foreach \i[count=\k] in {,$O_1$,,$O_4$,} {++(1,0)node(4\k){\i}}
+				%(0,-4) node{điện} foreach \i[count=\k] in {,$O_1$,,$O_4$,} {++(1,0)node(5\k){\i}}
+				%(0,-5) node{nước} foreach \i[count=\k] in {,$O_1$,,$O_4$,} {++(1,0)node(6\k){\i}}
+				;
+				%\path
+				%(23.south east) node{$\times$}
+				%;
+				\draw[shift={(-0.5,.5)}] (0,0) grid (3.,-3)
+				(0,0)--(1.,-1)
+				(0,-1) node[above right]{Tình trạng}
+				(1,0) node[below left]{Loại thuốc}
+				;
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	Chọn ngẫu nhiên một người trong số này. Gọi $A$ là biến cố \lq\lq Người được chọn khỏi bệnh\rq\rq, $B$ là biến cố \lq\lq Người được chọn điều trị bằng thuốc $X$\rq\rq, $C$ là biến cố \lq\lq Người được chọn điều trị bằng thuốc $Y$\rq\rq.
+	\begin{enumerate}[a)]
+		\item Tính và giải thích ý nghĩa của $\mathrm{P}(A \mid B)$ và $\mathrm{P}(A \mid C)$.
+		\item Có thể nói loại thuốc nào có hiệu quả hơn trong việc điều trị bệnh $H$?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item $\mathrm{P}(A \mid  B)=\dfrac{n\left(AB\right)}{n(B)}=\dfrac{180}{240}=\dfrac{3}{4}$ và $\mathrm{P}(A \mid C)=\dfrac{n\left(A\cap C\right)}{n(C)}=\dfrac{190}{260}=\dfrac{19}{26}$.  \\
+			Theo các kết quả trên, xác suất để một người khỏi bệnh khi được chọn điều trị bằng thuốc $X$ là $\dfrac{3}{4}$ và xác suất để một người khỏi bệnh khi được chọn điều trị bằng thuốc $Y$ là $\dfrac{19}{26}$.
+			\item Do $\dfrac{3}{4}>\dfrac{19}{26}$ nên loại thuốc $X$ có hiệu quả hơn loại thuốc $Y$ trong việc điều trị bệnh $H$.
+		\end{enumerate}
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một xí nghiệp dệt may có những dải của một loại vải đang sản xuất theo một quy trình đặc biệt. Những dải này có thể bị lỗi theo hai hướng: lỗi chiều dài và lỗi kết cấu. Thông qua đợt kiểm tra quy trình sản xuất, người ta thấy rằng có $10\%$ dải không đạt yêu cầu về chiều dài, $5\%$ dải không đạt yêu cầu và kết cấu và chỉ có $0{,}8\%$ dải không đạt yêu cầu về cả chiều dài và kết cấu.
+	\begin{enumerate}[a)]
+		\item Nếu chọn ngẫu nhiên một dải từ quy trình này thì xác suất không đạt yêu cầu về kết cấu là bao nhiêu?
+		\item Nếu một dải được chọn ngẫu nhiên từ quy trình này và phép đo nhanh xác định dải đó không đạt yêu cầu về chiều dài, tính xác suất để dải đó không đạt yêu cầu về kết cấu.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[a)]
+			\item Nếu chọn ngẫu nhiên một dải từ quy trình này thì xác suất không đạt yêu cầu về kết cấu là $\dfrac{5}{100}+\dfrac{0{,}8}{100}=\dfrac{29}{500}$.
+			\item Gọi $A$ là biến cố \lq\lq Dải được chọn từ quy trình không đạt yêu cầu về kết cấu\rq\rq;\\ 
+			$B$ là biến cố \lq\lq Dải được chọn từ quy trình không đạt yêu cầu về chiều dài\rq\rq.\\ 
+			Khi đó $AB$ là biến cố \lq\lq Một dải từ quy trình không đạt yêu cầu về cả kết cấu và chiều dài\rq\rq. Ta có $\mathrm{P}(AB)=0{,}8\%=0{,}008$ và $\mathrm{P}(B)=0{,}1$. \\
+			Do đó $\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}\left(AB\right)}{\mathrm{P}(B)}=\dfrac{0{,}008}{0{,}1}=0{,}08$.
+		\end{enumerate}
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Trong cuộc khảo sát $300$ gia đình ở một khu vực, người ta nhận thấy rằng có $90\%$ gia đình có tivi và $60\%$ gia đình có máy tính bàn. Mỗi gia đình đều có ít nhất một trong hai thiết bị này. Chọn ngẫu nhiên một gia đình. Tính xác suất gia đình có máy tính bàn trong nhóm các gia đình có tivi. 	
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Gia đình được chọn có máy tính bàn\rq\rq; $B$ là biến cố \lq\lq Gia đình được chọn có tivi\rq\rq. Khi đó $AB$ là biến cố \lq\lq Gia đình được chọn có cả máy tính bàn và tivi\rq\rq. \\
+		Ta có $n(B)=0{,}9\cdot300=270$ và $n(AB)=0{,}9\cdot300+0{,}6\cdot300-300=150$. \\
+		Do đó $\mathrm{P}(A\mid B)=\dfrac{n\left(A\cap B\right)}{n(B)}=\dfrac{150}{270}=\dfrac{5}{9}$.
+	}
+\end{bt}
+
+\begin{bt}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Trong một lọ có chứa bi đen và bi trắng cùng kích thước và khối lượng, lấy ngẫu nhiên lần lượt hai viên bi ra ngoài và không bỏ vào lại. Biết rằng xác suất để lần đầu lấy được bi đen là $0{,}47$; xác suất để lần đầu lấy được bi đen và lần thứ hai lấy được bi trắng là $0{,34}$. Tính xác suất để lấy được bi trắng ở lần thứ hai với điều kiện lần đầu lấy được bi đen. 
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Lấy được bi trắng ở lần thứ hai\rq\rq; $B$ là biến cố \lq\lq Lấy được bi đen ở lần đầu\rq\rq. \\
+		Do đó $\mathrm{P}(A \mid B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{0{,34}}{0{,47}}=\dfrac{34}{47}$.
+	}
+\end{bt}
+
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-Bai1-Dang2-lc]
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5N2-1]
+	Cho $A$, $B$ là các biến cố của một phép thử $T$. Biết rằng $\mathrm{P}(B)>0$, xác suất của biến cố $A$ với điều kiện biến cố $B$ đã xảy ra được tính theo công thức nào sau đây?
+	\choice
+	{$\mathrm{P}(A|B)=\dfrac{\mathrm{P}(A)}{\mathrm{P}(B)}$}
+	{$\mathrm{P}(A|B)=\dfrac{\mathrm{P}(A)}{\mathrm{P}(A B)}$}
+	{\True $\mathrm{P}(A| B)=\dfrac{\mathrm{P}(A B)}{\mathrm{P}(B)}$}
+	{$\mathrm{P}(A|B)=\dfrac{\mathrm{P}(A B)}{\mathrm{P}(A) \cdot \mathrm{P}(B)}$}
+	\loigiai{ Dựa theo công thức tính xác suất biến cố $A$ với điều kiện $B$ thì $\mathrm{P}(A| B)=\dfrac{\mathrm{P}(A B)}{\mathrm{P}(B)}$ là đáp án đúng.
+		
+	}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-1]
+	Cho hai biến cố $A$ và $B$ có $\mathrm{P}(A)=0\text{,}8$; $\mathrm{P}(B)=0\text{,}5$ và $\mathrm{P}(A B)=0\text{,}2$. Xác suất của biến cố $A$ với điều kiện $B$ là
+	\choice
+	{\True$0\text{,}4$}
+	{$0\text{,}5$}
+	{$0\text{,}25$}
+	{$0\text{,}625$}
+	\loigiai{Ta có 
+		$\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(A B)}{\mathrm{P}(B)}=\dfrac{0\text{,}2}{0\text{,}5}=0\text{,}4$.}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-1]
+	Cho $\mathrm{P}(A)=\dfrac{2}{5}$; $\mathrm{P}\left( B\mid A\right)=\dfrac{1}{3}$. Giá trị của $\mathrm{P}(AB)$ là 
+	\choice
+	{\True $\dfrac{2}{15} $}
+	{$ \dfrac{3}{16}$}
+	{$ \dfrac{1}{5}$}
+	{$ \dfrac{4}{15}$}
+	\loigiai{
+		$\mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}\left( B\mid A\right)=\dfrac{2}{5}\cdot \dfrac{1}{3}=\dfrac{2}{15}$.
+	}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-1]
+	Cho $\mathrm{P}(A)=\dfrac{2}{5}$; $\mathrm{P}\left(B\mid \overline{A}\right)=\dfrac{1}{4}$. Giá trị của $\mathrm{P}\left(B\overline{A}\right)$ là 
+	\choice
+	{$\dfrac{1}{7} $}
+	{$\dfrac{4}{19}$}
+	{$\dfrac{4}{21}$}
+	{\True $ \dfrac{3}{20}$}
+	\loigiai{
+		$\mathrm{P}\left(B\overline{A}\right)=\mathrm{P}\left( B\mid A\right)\cdot \mathrm{P}\left( \overline{A}\right) =\dfrac{1}{4}\cdot \dfrac{3}{5}=\dfrac{3}{20}$.
+	}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-1]
+	Cho hai biến cố $A$ và $B$ có $\mathrm{P}(A)=0\text{,}8$; $\mathrm{P}(B)=0\text{,}5$ và $\mathrm{P}(A B)=0\text{,}2$. Xác suất biến cố $B$ không xảy ra với điều kiện biến cố $A$ xảy ra là
+	\choice
+	{$0\text{,}6$}
+	{$0\text{,}5$}
+	{\True$0\text{,}75$}
+	{$0\text{,}25$}
+	\loigiai{Ta có $\mathrm{P}(B\mid A)=\dfrac{\mathrm{P}(A B)}{\mathrm{P}(A)}=\dfrac{0\text{,}2}{0\text{,}8}=0\text{,}25$.\\
+		Mặt khác $\mathrm{P}(A)>0\Rightarrow \mathrm{P}(\overline{B}\mid A)=1-\mathrm{P}(B\mid A)=1-0\text{,}25=0\text{,}75$.}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-1]
+	Cho hai biến cố $A$ và $B$ có $\mathrm{P}(A)=0\text{,}8$; $\mathrm{P}(B)=0\text{,}5$ và $\mathrm{P}(A B)=0\text{,}2$. Giá trị của biểu thức $
+	\dfrac{\mathrm{P}(A \mid B)}{\mathrm{P}(A)}-\dfrac{\mathrm{P}(B \mid A)}{\mathrm{P}(B)}$ là
+	\choice
+	{$-0\text{,}5$}
+	{\True$0$}
+	{$0\text{,}5$}
+	{$1$}
+	\loigiai{Ta có $$
+		\dfrac{\mathrm{P}(A \mid B)}{\mathrm{P}(A)}-\dfrac{\mathrm{P}(B \mid A)}{\mathrm{P}(B)}=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(A)\cdot \mathrm{P}(B)}- \dfrac{\mathrm{P}(BA)}{\mathrm{P}(B)\cdot \mathrm{P}(A)}=\dfrac{0\text{,}2}{0\text{,}8\cdot 0\text{,}5}-\dfrac{0\text{,}2}{0\text{,}8\cdot 0\text{,}5}=0.$$}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một nhóm $50$ học sinh có $23$ bạn biết chơi cầu lông mà không biết chơi bóng đá và $21$ bạn biết chơi bóng đá mà không biết chơi cầu lông. Biết rằng mỗi học sinh trong nhóm này biết chơi bóng đá hoặc cầu lông. Chọn ngẫu nhiên một học sinh trong nhóm. Tính xác suất học sinh này biết chơi bóng đá, biết rằng bạn ấy biết chơi cầu lông.
+	\choice
+	{$\dfrac{7}{29}$}
+	{\True $\dfrac{6}{29}$}
+	{$\dfrac{8}{29}$}
+	{$\dfrac{5}{29}$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Học sinh được chọn biết chơi bóng đá\rq\rq; $B$ là biến cố \lq\lq Học sinh được chọn biết chơi cầu lông".\\
+		Ta có $n\left(A\cap B\right)=50-(23+21)=6$ và $n(B)=23+6=29$. \\Do đó 
+		$\mathrm{P}(A\mid B)=\dfrac{n\left(A\cap B\right)}{n(B)}=\dfrac{6}{29}$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 3]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	Trong một khu phố có $100$ nhà, tại đó có $60$ nhà gắn biển số chẵn và $40$ nhà gắn biển số lẻ. Bên cạnh đó, có $50$ nhà gắn biển số chẵn và $20$ nhà gắn biển số lẻ đều có ô tô. Chọn ngẫu nhiên một nhà trong khu phố đó. Tính xác suất nhà được chọn có ô tô, biết rằng nhà đó có gắn biển số chẵn.
+	\choice
+	{$\dfrac{7}{10}$}
+	{$\dfrac{1}{2}$}
+	{$\dfrac{3}{5}$}
+	{\True $\dfrac{5}{6}$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Nhà được chọn có ô tô\rq\rq; $B$ là biến cố \lq\lq Nhà được chọn có gắn biển số chẵn\rq\rq. \\
+		Ta có $n(A \cap B)=50$ và $n(B)=60$.\\
+		Vậy $\mathrm{P}(A \mid B)=\dfrac{n(A\cap B)}{n(B)}=\dfrac{50}{60}=\dfrac{5}{6}$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 3]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	Trong một khu phố có $100$ nhà, tại đó có $60$ nhà gắn biển số chẵn và $40$ nhà gắn biển số lẻ. Bên cạnh đó, có $50$ nhà gắn biển số chẵn và $20$ nhà gắn biển số lẻ đều có ô tô. Chọn ngẫu nhiên một nhà trong khu phố đó. Tính xác suất nhà được chọn gắn biển số lẻ, biết rằng nhà đó có ô tô.
+	\choice
+	{$\dfrac{2}{5}$}
+	{$\dfrac{1}{2}$}
+	{\True $\dfrac{2}{7}$}
+	{$\dfrac{4}{7}$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Nhà được chọn gắn biển số lẻ\rq\rq; $B$ là biến cố \lq\lq Nhà được chọn có ô tô\rq\rq. \\
+		Ta có $n(A \cap B)=20$ và $n(B)=50+20=70$.\\
+		Vậy $\mathrm{P}(A \mid B)=\dfrac{n(A\cap B)}{n(B)}=\dfrac{20}{70}=\dfrac{2}{7}$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 3]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	Một phòng học môn Tin học có $40$ máy tính được đánh số từ $1$ đến $40$, các máy cùng loại và cùng màu, mỗi máy được đánh một số khác nhau. Trong phòng học đó, xác suất chọn được một máy tính đã cài đặt phần mềm lập trình Python được đánh số chẵn và được đánh số lẻ lần lượt là $0{,}375$ và $0{,}45$. Bạn Nam chọn ngẫu nhiên một máy tính trong phòng đó. Tính xác suất bạn Nam chọn được máy tính đã cài đặt phần mềm lập trình Python, biết rằng máy tính đó được đánh số lẻ.
+	\choice
+	{$\dfrac{6}{11}$}
+	{$\dfrac{4}{7}$}
+	{\True $\dfrac{9}{10}$}
+	{$\dfrac{9}{20}$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Máy tính được chọn đã cài đặt phần mềm lập trình Python\rq\rq; $B$ là biến cố \lq\lq Máy tính được chọn đánh số lẻ\rq\rq.\\
+		Suy ra $\overline{A}$ là biến cố \lq\lq Máy tính được chọn chưa cài đặt phần mềm lập trình Python\rq\rq; $\overline{B}$ là biến cố \lq\lq Máy tính được chọn đánh số chẵn\rq\rq.\\
+		Ta có $\mathrm{P}(AB)=0{,}45$ và $\mathrm{P}(B)=\dfrac{20}{40}=\dfrac{1}{2}=0{,}5$.\\ 
+		Do đó $\mathrm{P}(A \mid B) = \dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{0{,}45}{0{,}5}=\dfrac{9}{10}$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 3]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	Một phòng học môn Tin học có $40$ máy tính được đánh số từ $1$ đến $40$, các máy cùng loại và cùng màu, mỗi máy được đánh một số khác nhau. Trong phòng học đó, xác suất chọn được một máy tính đã cài đặt phần mềm lập trình Python được đánh số chẵn và được đánh số lẻ lần lượt là $0{,}375$ và $0{,}45$. Bạn Nam chọn ngẫu nhiên một máy tính trong phòng đó. Tính xác suất bạn Nam chọn được máy tính đánh số chẵn, biết rằng máy tính đó đã cài đặt phần mềm lập trình Python.
+	\choice
+	{$\dfrac{11}{20}$}
+	{\True $\dfrac{5}{11}$}
+	{$\dfrac{3}{4}$}
+	{$\dfrac{3}{8}$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Máy tính được chọn đánh số chẵn\rq\rq; $B$ là biến cố \lq\lq Máy tính được chọn đã cài đặt phần mềm lập trình Python\rq\rq.\\
+		Suy ra $\overline{A}$ là biến cố \lq\lq Máy tính được chọn đánh số lẻ\rq\rq.\\
+		Ta có $B=BA \cup B\overline{A}$ và $BA,B\overline{A}$ là hai biến cố xung khắc nên $$\mathrm{P}(B)=\mathrm{P}\left(BA \cup B\overline{A}\right)=\mathrm{P}(BA)+\mathrm{P}\left(B\overline{A}\right)=0{,}375+0{,}45=0{,}825$$.\\ 
+		Do đó $\mathrm{P}(A \mid B) = \dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{0{,}375}{0{,}825}=\dfrac{5}{11}$.
+	}
+\end{ex}
+
+\begin{ex}%[TeX hóa SGK CTST 12]%[ThinhNgo]%[2D5V2-1]
+	Một nhà máy thực hiện khảo sát toàn bộ công nhân về sự hài lòng của họ về điều kiện làm việc tại phân xưởng. Kết quả khảo sát như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|}
+			\hline
+			\diagbox {Khảo sát công nhân}{Kết quả khảo sát}	& Hài lòng & Không hài lòng \\
+			\hline
+			\textbf{Số công nhân phân xưởng I}	& $37$ & $13$ \\
+			\hline
+			\textbf{Số công nhân phân xưởng II}	& $63$ &  $27$\\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gặp ngẫu nhiên một công nhân của nhà máy. Gọi $A$ là biến cố \lq\lq Công nhân đó làm việc tại phân xưởng I \rq\rq \, và $B$ là biến cố \lq\lq Công nhân đó hài lòng với điều kiện làm việc tại phân xưởng\rq\rq.
+	Xác suất của biến cố $A$ với điều kiện $B$ là
+	\choice
+	{\True $0\text{,}37$}
+	{$0\text{,}5$}
+	{$\dfrac{37}{50}$}
+	{$\dfrac{5}{14}$}
+	\loigiai{
+		\begin{itemize}
+			\item Ta có $n(A\cap B)=37$ và $n(B)=37 + 63=100$.
+			\item $\mathrm{P}(A\mid B)=\dfrac{n(A\cap B)}{n(B)}=\dfrac{37}{100}=0\text{,}37$.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[TeX hóa SGK CTST 12]%[ThinhNgo]%[2D5V2-1]
+	Một nhà máy thực hiện khảo sát toàn bộ công nhân về sự hài lòng của họ về điều kiện làm việc tại phân xưởng. Kết quả khảo sát như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|}
+			\hline
+			\diagbox {Khảo sát công nhân}{Kết quả khảo sát}	& Hài lòng & Không hài lòng \\
+			\hline
+			\textbf{Số công nhân phân xưởng I}	& $37$ & $13$ \\
+			\hline
+			\textbf{Số công nhân phân xưởng II}	& $63$ &  $27$\\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gặp ngẫu nhiên một công nhân của nhà máy. Gọi $A$ là biến cố \lq\lq Công nhân đó làm việc tại phân xưởng I \rq\rq \, và $B$ là biến cố \lq\lq Công nhân đó hài lòng với điều kiện làm việc tại phân xưởng\rq\rq.
+	Xác suất của biến cố $B$ với điều kiện $A$ không xảy ra là
+	\choice
+	{$\dfrac{2}{7}$}
+	{$0\text{,}9$}
+	{\True$0\text{,}7$}
+	{$\dfrac{9}{20}$}
+	\loigiai{
+		\begin{itemize}
+			\item Ta có $n(B\cap \overline{A})=63$ và $n(\overline{A})=63+27=90$.
+			\item $\mathrm{P}(B\mid \overline{A})=\dfrac{n(B\cap \overline{A})}{n(\overline{A})}=\dfrac{63}{90}=0\text{,}7$.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[TeX hóa SGK CTST 12]%[ThinhNgo]%[2D5H2-3]
+	\immini[thm]{Cho sơ đồ hình cây như hình bên. Xác suất của biến cố cả $A$ và $B$ đều không xảy ra là
+		\choice
+		{\True $0\text{,}32$}
+		{$0\text{,}4$}
+		{$0\text{,}8$}
+		{$0\text{,}92$}}
+	{\begin{tikzpicture}[scale=.2,>=stealth]
+			\tikzstyle{block} = [rectangle, draw, fill=blue!10\text{,} rounded corners, text centered, text width = 10em, minimum height = 2em]
+			\node (c1) {};
+			\node (c2)[above right = 1.5cm of c1] {$A$};
+			\node at (0.5,5){\fbox{$0\text{,}2$}};
+			\node at (0.5,-5){\fbox{$0\text{,}8$}};
+			\node (c3) [below right= 1.5cm of c1]{$\overline{A}$};
+			\node at (12,11.5){\fbox{$0\text{,}7$}};
+			\node (c4) at (21.5, 12){$B$};
+			\node (c5) at (21.5, 2){$\overline{B}$};
+			\node at (12,3){\fbox{$0\text{,}3$}};
+			\node (c6) at (21.5, -4){$B$};
+			\node at (12,-4){\fbox{$0\text{,}6$}};
+			\node (c7) at (21.5, -14){$\overline{B}$};
+			\node at (12,-13){\fbox{$0\text{,}4$}};
+			\draw[->] (c1.east) -- (c2.west);
+			\draw[->] (c1.east) -- (c3.west);
+			\draw[->] (c2.east) -- (c4.west);
+			\draw[->] (c2.east) -- (c5.west);
+			\draw[->] (c3.east) -- (c6.west);
+			\draw[->] (c3.east) -- (c7.west);
+	\end{tikzpicture}}
+	\loigiai{
+		Ta có $\mathrm{P}(\overline{A}\,\overline{B})=\mathrm{P}(\overline{A})\mathrm{P}(\overline{B})=0\text{,}8\cdot 0\text{,}4=0\text{,}32$.
+	}
+\end{ex}
+
+\begin{ex}%[TeX hóa SGK CTST 12]%[ThinhNgo]%[2D5H2-3]
+	\immini[thm]{Cho sơ đồ hình cây như hình bên. Xác suất của biến cố $B$ là
+		\choice
+		{$0\text{,}42$}
+		{\True $0\text{,}62$}
+		{$0\text{,}28$}
+		{$0\text{,}48$}}
+	{\begin{tikzpicture}[scale=.2,>=stealth]
+			\tikzstyle{block} = [rectangle, draw, fill=blue!10\text{,} rounded corners, text centered, text width = 10em, minimum height = 2em]
+			\node (c1) {};
+			\node (c2)[above right = 1.5cm of c1] {$A$};
+			\node at (0.5,5){\fbox{$0\text{,}2$}};
+			\node at (0.5,-5){\fbox{$0\text{,}8$}};
+			\node (c3) [below right= 1.5cm of c1]{$\overline{A}$};
+			\node at (12,11.5){\fbox{$0\text{,}7$}};
+			\node (c4) at (21.5, 12){$B$};
+			\node (c5) at (21.5, 2){$\overline{B}$};
+			\node at (12,3){\fbox{$0\text{,}3$}};
+			\node (c6) at (21.5, -4){$B$};
+			\node at (12,-4){\fbox{$0\text{,}6$}};
+			\node (c7) at (21.5, -14){$\overline{B}$};
+			\node at (12,-13){\fbox{$0\text{,}4$}};
+			\draw[->] (c1.east) -- (c2.west);
+			\draw[->] (c1.east) -- (c3.west);
+			\draw[->] (c2.east) -- (c4.west);
+			\draw[->] (c2.east) -- (c5.west);
+			\draw[->] (c3.east) -- (c6.west);
+			\draw[->] (c3.east) -- (c7.west);
+	\end{tikzpicture}}
+	\loigiai{
+		Xác suất của biến cố $B$ là $\mathrm{P}(B)=0\text{,}2\cdot 0\text{,}7+0\text{,}8\cdot 0\text{,}6=0\text{,}62$.	
+	}
+\end{ex}
+
+\begin{ex}%[TeX hóa SGK CTST 12]%[ThinhNgo]%[2D5V2-3]
+	\immini[thm]{Cho sơ đồ hình cây như hình bên. Xác suất điều kiện $\mathrm{P}(A \mid B)$ là
+		\choice
+		{\True $\dfrac{7}{31}$}
+		{$0\text{,}7$}
+		{$\dfrac{7}{50}$}
+		{$0\text{,}48$}}
+	{\begin{tikzpicture}[scale=.2,>=stealth]
+			\tikzstyle{block} = [rectangle, draw, fill=blue!10\text{,} rounded corners, text centered, text width = 10em, minimum height = 2em]
+			\node (c1) {};
+			\node (c2)[above right = 1.5cm of c1] {$A$};
+			\node at (0.5,5){\fbox{$0\text{,}2$}};
+			\node at (0.5,-5){\fbox{$0\text{,}8$}};
+			\node (c3) [below right= 1.5cm of c1]{$\overline{A}$};
+			\node at (12,11.5){\fbox{$0\text{,}7$}};
+			\node (c4) at (21.5, 12){$B$};
+			\node (c5) at (21.5, 2){$\overline{B}$};
+			\node at (12,3){\fbox{$0\text{,}3$}};
+			\node (c6) at (21.5, -4){$B$};
+			\node at (12,-4){\fbox{$0\text{,}6$}};
+			\node (c7) at (21.5, -14){$\overline{B}$};
+			\node at (12,-13){\fbox{$0\text{,}4$}};
+			\draw[->] (c1.east) -- (c2.west);
+			\draw[->] (c1.east) -- (c3.west);
+			\draw[->] (c2.east) -- (c4.west);
+			\draw[->] (c2.east) -- (c5.west);
+			\draw[->] (c3.east) -- (c6.west);
+			\draw[->] (c3.east) -- (c7.west);
+	\end{tikzpicture}}
+	\loigiai{
+		\begin{itemize}
+			\item Ta có $\mathrm{P}(AB)=0\text{,}2\cdot 0\text{,}7=0\text{,}14$.
+			\item Mặt khác $\mathrm{P}(B)=0\text{,}2\cdot 0\text{,}7+0\text{,}8\cdot 0\text{,}6=0\text{,}62$.
+			\item $\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{0\text{,}14}{0\text{,}62}=\dfrac{7}{31}$.
+		\end{itemize}	
+	}
+\end{ex}
+
+
+\Closesolutionfile{ans}
+
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+	\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{ex}{0}
+\Opensolutionfile{ansbook}[Ansbook/Dang-02-TF]
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Để thử nghiệm tác dụng điều trị bệnh mất ngủ của hai loại thuốc $X$ và $Y$, người ta tiến hành thử nghiệm trên 4000 người bệnh tình nguyện. Kết quả được cho trong bảng thống kê sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|}
+			\hline \diagbox{Kết quả}{Dùng thuốc}&$X$ & $Y$\\
+			\hline Khỏi bệnh & $1600$ & $1200$\\
+			\hline Không khỏi bệnh & $800$ & $400$\\
+			\hline 
+		\end{tabular}
+	\end{center}
+	Chọn ngẫu nhiên 1 người bệnh tham gia tình nguyện thử nghiệm thuốc.\\
+	Gọi $A$ là biến cố \lq\lq Người được chọn khỏi bệnh\rq\rq; $B$ là biến cố \lq\lq Người được chọn uống thuốc $X$\rq\rq; $C$ là biến cố \lq\lq Người được chọn uống thuốc $Y$.
+	\choiceTF[t]
+	{\True Xác suất người được chọn khỏi bệnh là $\dfrac{3}{5}$}
+	{\True Xác suất để người được chọn khỏi bệnh biết người đó uống thuốc $X$ là $\dfrac{2}{3}$}
+	{\True Số người uống thuốc $Y$ và khỏi bệnh là $1200$}
+	{\True Xác suất người được chọn uống thuốc $Y$ biết người đó khỏi bệnh là $\dfrac{3}{7}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Không gian mẫu là tập hợp gồm $4000$ người điều trị bệnh nên $n(\Omega)=4000$.\\
+			Ta có số người uống thuốc $X$ là $1600+800=2400$ nên $n(B)=2400$ \\
+			$\Rightarrow \mathrm{P}(B)=\dfrac{2400}{4000}=\dfrac{3}{5}$.\\
+			\itemch Trong những người khỏi bệnh và uống thuốc $X$ có $1600$ người nên $n(AB)=1600$\\
+			$\Rightarrow \mathrm{P}(AB)=\dfrac{1600}{4000}=\dfrac{2}{5}$.\\
+			Ta có $\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{2}{5}:\dfrac{3}{5}=\dfrac{2}{3}$.\\
+			Do đó xác suất để người đó khỏi bệnh nếu biết người đó uống thuốc $X$ là $\dfrac{2}{3}$.
+			\itemch Có $1200$ người uống thuốc $Y$ và khỏi bệnh nên $n(CA)=1200$
+			\itemch Ta có số người khỏi bệnh là $1600+1200=2800$ nên $n(A)=2800$\\
+			$\Rightarrow \mathrm{P}(A)=\dfrac{2800}{4000}=\dfrac{7}{10}.$\\
+			Ta lại có $\mathrm{P}(CA)=\dfrac{1200}{4000}=\dfrac{3}{10}$.\\
+			Từ đó $\mathrm{P}(C\mid A)=\dfrac{\mathrm{P}(CA)}{\mathrm{P}(A)}=\dfrac{3}{10}:\dfrac{7}{10}=\dfrac{3}{7}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	Một nhóm có $25$ học sinh, trong đó $14$ học sinh học khá môn Toán, $16$ học sinh học khá môn Vật lí, $1$ em không học khá cả hai môn Toán và Vật lí. Chọn ngẫu nhiên một học sinh. Xác suất để học sinh đó 
+	\choiceTF[t]
+	{\True học khá môn Toán, đồng thời học khá môn Vật lí là $\dfrac{6}{25}$}
+	{học khá môn Toán, nhưng không học khá môn Vật lí $\dfrac{14}{25}$}
+	{\True học khá môn Toán, biết rằng học sinh đó học khá môn Vật lí là $\dfrac{3}{8}$}
+	{học khá môn Vật lí, biết rằng học sinh đó không học khá môn Toán là $\dfrac{2}{5}$}
+	\loigiai{
+		Chọn bất kì một học sinh trong $25$ học sinh nên số phần tử không gian mẫu là $n(\Omega)=25$.
+		\begin{itemchoice}
+			\itemch Gọi $A$ là biến cố: \lq\lq Học sinh được chọn học khá môn Toán, đồng thời học khá môn Vật lí\rq\rq.\\
+			Ta có số học sinh học khá cả Toán và Vật lí là $14+16-24=6$ nên $n(A)=6$.\\
+			Xác suất để chọn được học sinh học khá môn Toán, đồng thời học khá môn Vật lí là $$\mathrm{P}(A)=\dfrac{n(A)}{n(\Omega)}=\dfrac{6}{25}.$$
+			\itemch 
+			Gọi $B$ là biến cố: \lq\lq Học sinh được chọn học khá môn Toán, nhưng không học khá môn Vật lí\rq\rq.\\
+			Vì số học sinh chỉ học khá môn Toán là $14-6=8$ nên $n(B)=8$.\\
+			Xác suất để chọn được học sinh học khá môn Toán, nhưng không học khá môn Vật lí là $$\mathrm{P}(D)=\dfrac{8}{25}.$$
+			\itemch Gọi $C$ là biến cố: \lq\lq Học sinh được chọn học khá môn Toán\rq\rq\, và $D$ là biến cố: \lq\lq Học sinh được chọn học khá môn Vật lí\rq\rq\.\\
+			Khi đó xác suất để chọn được học sinh học khá môn Toán, biết rằng học sinh đó học khá môn Vật lí là 
+			$$\mathrm{P}(C\mid D)=\dfrac{n(C\cap D)}{n(D)}=\dfrac{6}{16}=\dfrac{3}{8}.$$
+			\itemch Ta có
+			$$\mathrm{P}\left(D\mid \overline{C}\right)=\dfrac{n\left(D \cap \overline{C}\right)}{n\left(\overline{C}\right)}=\dfrac{16-6}{11}=\dfrac{10}{11}$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	Gieo hai con xúc xắc cân đối, đồng chất. Gọi $A$ là biến cố \lq\lq Tổng số chấm xuất hiện trên hai con xúc xắc bằng $7$\rq\rq; $B$ là biến cố: \lq\lq Có ít nhất một con xúc xắc xuất hiện mặt 5 chấm\rq\rq.
+	\choiceTF[t]
+	{Xác suất để biến cố $B$ xảy ra là $\dfrac{1}{3}$}
+	{\True Xác suất để tổng số chấm xuất hiện trên hai con xúc xắc bằng 7 nếu biết rằng ít nhất có một con xúc xắc xuất hiện mặt 5 chấm là $\dfrac{1}{6}$}
+	{\True Số kết quả thuận lợi của biến cố $A$ là $6$}
+	{Xác suất để có ít nhất có một con xúc xắc xuất hiện mặt $5$ chấm nếu biết rằng tổng số chấm xuất hiện trên hai con xúc xắc bằng $7$ là $\dfrac{1}{18}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Không gian mẫu $n(\Omega)=6\cdot 6=36$.\\
+			Ta có $n(B)=5+5+1=11$ ứng với các trường hợp $(5;x)$; $(x;5)$; $(5;5)$ ($x\in \left\{1;2;3;4;6\right\}$).\\
+			Vậy $\mathrm{P}(B)=\dfrac{n(B)}{n(\Omega)}=\dfrac{11}{36}$.\\
+			\itemch Ta có tổng số chấm xuất hiện trên hai con xúc xắc bằng 7 trong đó có ít nhất một con xúc xắc xuất hiện mặt 5 chấm ứng với các trường hợp $(5;2)$ và $(2;5)$. \\
+			Suy ra $n(AB)=2$.\\
+			Vậy $\mathrm{P}(AB)=\dfrac{n(AB)}{n(\Omega)}=\dfrac{2}{36}=\dfrac{1}{18}$.\\
+			Do đó $\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{2}{11}$.
+			\itemch Biến cố tổng hai mặt là $7: A=\{(1;6);(2;5);(3;4);(4;3);(5;2);(6;1)\}$ nên $n(A)=6$.\\
+			\itemch Ta có $\mathrm{P}(A)=\dfrac{n(A)}{n(\Omega)}=\dfrac{6}{36}$.\\
+			Suy ra $\mathrm{P}(BA)=\mathrm{P}(AB)=\dfrac{1}{18}$.\\
+			Do đó $\mathrm{P}(B\mid A)=\dfrac{\mathrm{P}(BA)}{\mathrm{P}(A)}=\dfrac{2}{6}=\dfrac{1}{3}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H3-2]
+	(Bảng dữ liệu thống kê $2\times 2$) Một viện nghiên cứu về an toàn giao thông muốn tìm hiểu về mỗi quan hệ giữa việc thắt dây an toàn khi lái xe và nguy cơ tử vong của người lái xe khi xảy ra tai nạn giao thông. Giả sử viện đã xem xét $577\,006$ vụ tai nạn giao thông ô tô và việc thắt dây an toàn của người lái xe khi xảy ra tai nạn giao thông. Kết quả cho thấy:
+	\begin{enumerate}[$-$]
+		\item Trong số những người lái xe có thắt dây an toàn, có 510 người tử vong và $412\,368$ người sống sót;
+		\item Trong số những người lái xe không thắt dây an toàn, có $1\,601$ người tử vong và $162\,527$ người sống sót.
+	\end{enumerate}
+	Kết quả trên được trình bày dưới dạng bảng gồm 2 dòng và 2 cột như dưới đây, được gọi là bảng dữ liệu thống kê $2\times 2$:
+	\begin{center}
+		\begin{tabular}{|c|c|c|}
+			\hline \backslashbox{Thắt dây an toàn}{Kết quả}&Tử vong&Sống sót\\
+			\hline Không&$1\,601$&$162\,527$\\
+			\hline Có&$510$&$412\,368$\\
+			\hline 
+		\end{tabular}
+	\end{center}
+	Chọn ngẫu nhiên một người lái xe trong số $577\,006$ người bị tai nạn giao thông.
+	Gọi $A$ là biến cố: \lq\lq Người lái xe đó tử vong khi xảy ra tai nạn giao thông\rq\rq;
+	$B$ là biến cố: \lq\lq Người lái xe đó không thắt dây an toàn khi xảy ra tai nạn giao thông\rq\rq.
+	\choiceTF[t]
+	{\True Xác suất để biến cố $B$ xảy ra là $\dfrac{164128}{577006}$}
+	{Xác suất người lái xe đó tử vong khi xảy ra tại nạn giao thông trong trường hợp không thắt dây an toàn là $\dfrac{85}{68728}$}
+	{\True Xác suất người lái xe đó tử vong khi xảy ra tai nạn giao thông trong trường hợp có thắt dây an toàn là $6$}
+	{Không thắt dây an toàn có nguy cơ bị tử vong khi xảy ra tai nạn giao thông cao hơn khoảng $7$ lần so với có thắt dây an toàn.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Không gian mẫu $\Omega$ là tập hợp gồm $577\,006$ người lái xe xảy ra tai nạn giao thông 
+			$$\Rightarrow n(\Omega)=577\,006 \text{. }$$
+			Ta có $162\,527+1\,601=164\,128$ người không thắt dây an toàn $\Rightarrow n(B)=164\,128$.\\
+			Vậy $\mathrm{P}(B)=\dfrac{n(B)}{n(\Omega)}=\dfrac{164\,128}{577\,006}$.\\
+			\itemch Ta có $AB$ là biến cố: \lq\lq Người lái xe đó tử vong và không thắt dây an toàn khi xảy ra tai nạn giao thông\rq\rq.\\
+			Ta cần tính $\mathrm{P}(A\mid B)$.\\
+			Trong số những người không thắt dây an toàn, có $1\,601$ người tử vong khi xảy ra tai nạn giao thông\\ 
+			$\Rightarrow n(AB)=1\,601$. \\
+			Vậy $\mathrm{P}(AB)=\dfrac{n(AB)}{n(\Omega)}=\dfrac{1\,601}{577\,006}$.\\
+			Do đó $\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{1\,601}{164\,128}$.
+			\itemch Ta cần tính $\mathrm{P}\left(A\mid\overline{B}\right)$ với 
+			$\overline{B}$ là biến cố: \lq\lq Người lái xe đó có thắt dây an toàn khi xảy ra tai nạn giao thông\rq\rq.\\
+			$A\overline{B}$ là biến cố: \lq\lq Người lái xe đó tử vong và có thắt dây an toàn khi xảy ra tai nạn giao thông\rq\rq.\\
+			Ta có $412\,368+510=412\,878$ người lái xe có thắt dây an toàn $\Rightarrow n(\overline{B})=412\,878$.\\
+			Trong số những người có thắt dây an toàn, có 510 người tử vong khi xảy ra tai nạn giao thông $\Rightarrow n(A\overline{B})=510$.\\
+			Tương tự như trên, ta có
+			$$\mathrm{P}\left(A \mid\overline{B}\right)=\dfrac{\mathrm{P}\left(A \overline{B}\right)}{\mathrm{P}\left(\overline{B}\right)}=\dfrac{n\left(A \overline{B}\right)}{n\left(\overline{B}\right)}=\dfrac{510}{412878}$$
+			\itemch Ta có
+			$$\dfrac{\mathrm{P}(A \mid B)}{\mathrm{P}\left(A \mid\overline{B}\right)} \approx\dfrac{9{,}755 \cdot 10^{-3}}{1{,}235 \cdot 10^{-3}} \approx 7{,}9 \Rightarrow \mathrm{P}(A \mid B) \approx 7{,}9 \cdot \mathrm{P}\left(A \mid\overline{B}\right).$$
+			Như vậy, xác suất để một người lái xe không thắt dây an toàn bị tử vong khi xảy ra tai nạn giao thông cao gấp khoảng 7{,}9 lần xác suất để một người lái xe thắt dây an toàn bị tử vong khi xảy ra tai nạn giao thông. \\
+			Tức là, không thắt dây an toàn làm tăng nguy cơ bị tử vong khi xảy ra tai nạn giao thông của người lái xe lên gấp khoảng 7{,}9 lần.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+	\textit{Thí sinh trả lời ngắn.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-Bai1-Dang2-kq]
+
+\begin{ex}[Mức độ 1]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H1-2]
+	Cho hai biến cố $A,B$ có $\mathrm{P}(A)=0{,}6;\mathrm{P}(AB)=0{,}4$. Kết quả của $\mathrm{P}(B\mid A)$ có dạng $\dfrac{a}{b}$ ($a,b \in \mathbb{N}$, $\dfrac{a}{b}$ là phân số tối giản). Tính $a-b$.
+	\shortans{$-1$}
+	\loigiai{
+		Ta có $\mathrm{P}(B\mid A)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(A)}=\dfrac{0{,}4}{0{,}6}=\dfrac{2}{3}$.\\
+		Do đó $a=2,b=3$.\\
+		Vậy $a-b=-1$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Cho hai biến cố $A,B$ có $\mathrm{P}(A)=0{,}6;\mathrm{P}(B)=0{,}7;\mathrm{P}(AB)=0{,}4$. Kết quả của $\mathrm{P}\left(A\mid \overline{B}\right)$ có dạng $\dfrac{a}{b}$ ($a,b \in \mathbb{N}$, $\dfrac{a}{b}$ là phân số tối giản). Tính $a^2+2b$.
+	\shortans{$10$}
+	\loigiai{
+		Ta có $A=AB \cup A\overline{B}$ và $AB,A\overline{B}$ là hai biến cố xung khắc.\\
+		Do đó $\mathrm{P}(A)=\mathrm{P}(AB)+\mathrm{P}\left(A\overline{B}\right)$, suy ra $\mathrm{P}\left(A\overline{B}\right)=\mathrm{P}(A)-\mathrm{P}(AB)=0{,}2$.\\
+		Ta có $\mathrm{P}\left(A\mid \overline{B}\right)=\dfrac{\mathrm{P}\left(A\overline{B}\right)}{\mathrm{P}(\overline{B})}=\dfrac{0{,}2}{1-0{,}7}=\dfrac{2}{3}$.\\
+		Từ đó ta có $a=2, b=3$.
+		Vậy $a^2+2b=10$.
+		
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Cho hai biến cố ngẫu nhiên $A$ và $B$. Biết rằng $\mathrm{P} (A \mid B)=2 \mathrm{P}(B \mid A)$ và $\mathrm{P}(A B) \neq 0$.
+	Tính tỉ số $\dfrac{\mathrm{P}(A)}{\mathrm{P}(B)}$.
+	\shortans{$2$}
+	\loigiai{
+		Ta có $$\mathrm{P} (A \mid B)=2 \mathrm{P}(B \mid A)\Leftrightarrow \dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=2\dfrac{\mathrm{P}(AB)}{\mathrm{P}(A)}\Leftrightarrow \dfrac{\mathrm{P} (A)}{\mathrm{P}(B)} =2 .$$
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một công ty bảo hiểm nhận thấy có $48 \%$ số người mua bảo hiểm ô tô là phụ nữ và có $36 \%$ số người mua bảo hiểm ô tô là phụ nữ trên $45$ tuổi. Biết một người mua bảo hiểm ô tô là phụ nữ, tính xác suất người đó trên $45$ tuổi.
+	\shortans{$0{,}75$}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Người mua bảo hiểm ô tô là phụ nữ\rq\rq, $B$ là biến cố \lq\lq Người mua bảo hiểm ô tô trên 45 tuổi\rq\rq. Ta cần tính $\mathrm{P}(B \mid A)$.\\
+		Do có $48 \%$ người mua bảo hiểm ô tô là phụ nữ nên $\mathrm{P}(A)=0{,}48$.\\
+		Do có $36 \%$ số người mua bảo hiểm ô tô là phụ nữ trên $45$ tuổi nên $\mathrm{P}(A B)=0{,}36$.\\
+		Vậy $\mathrm{P}(B \mid A)=\dfrac{\mathrm{P}(A B)}{\mathrm{P}(A)}=\dfrac{0{,}36}{0{,}48}=0{,}75$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Trong cuộc khảo sát $300$ gia đình ở một khu vực, người ta nhận thấy rằng có $90\%$ gia đình có tivi và $60\%$ gia đình có máy tính bàn. Mỗi gia đình đều có ít nhất một trong hai thiết bị này. Chọn ngẫu nhiên một gia đình. Tính dưới dạng phần trăm xác suất gia đình có máy tính bàn trong nhóm các gia đình có tivi (làm tròn đến hàng phần chục).
+	\shortans{$55{,}6$}
+	\loigiai{
+		Gọi $A$ là biến cố "Gia đình được chọn có máy tính bàn"; $B$ là biến cố "Gia đình được chọn có tivi". Khi đó $AB$ là biến cố "Gia đình được chọn có cả máy tính bàn và tivi". \\
+		Ta có $n(B)=0{,}9\cdot300=270$ và $n(AB)=0{,}9\cdot300+0{,}6\cdot300-300=150$. \\
+		Do đó $\mathrm{P}(A|B)=\dfrac{n\left(A\cap B\right)}{n(B)}=\dfrac{150}{270}=\dfrac{5}{9}\approx 55,6 \%$.
+	}
+\end{ex}
+
+\begin{ex}[Mức độ 2]%[BG-12-New-4in1, Quyết Nguyễn]%[2D5H2-2]
+	Một hộp có 20 viên bi trắng và 10 viên bi đen, các viên bi có cùng kích thước và khối lượng. Bạn Bình lấy ngẫu nhiên một viên bi trong hộp, không trả lại. Sau đó bạn An lấy ngẫu nhiên một viên bi trong hộp đó.\\
+	Gọi $A$ là biến cố: \lq\lq An lấy được viên bi trắng\rq\rq; $B$ là biến cố: \lq\lq Bình lấy được viên bi trắng\rq\rq. Tính $\mathrm{P}(A\mid\overline{B})$ ở dạng thập phân và làm tròn đến hàng phần trăm.
+	\shortans{$0{,}69$}
+	\loigiai{
+		Bình có 30 cách chọn, An có 29 cách chọn một viên bi trong hộp. \\
+		Do đó $n(\Omega)=30\cdot 29$.\\
+		Bình có 10 cách chọn một viên bi đen, An có 29 cách chọn từ 29 viên bi còn lại.\\
+		Do đó $n(\overline{B})=10\cdot 29$ và $\mathrm{P}(\overline{B})=\dfrac{n(\overline{B})}{n(\Omega)}$.\\
+		Bình có 10 cách chọn một viên bi đen, An có 20 cách chọn một viên bi trắng trong 20 viên bi trắng còn lại.\\
+		Do đó $n(A\overline{B})=10\cdot 20$ và $\mathrm{P}(A\overline{B})=\dfrac{n(A\overline{B})}{n(\Omega)}$.\\
+		Vậy $\mathrm{P}(A\mid \overline{B})=\dfrac{\mathrm{P}(A\overline{B})}{\mathrm{P}(\overline{B})}=\dfrac{n(A\overline{B})}{n(\overline{B})}=\dfrac{10\cdot 20}{10\cdot 29}=\dfrac{20}{29}\approx 0{,}69$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+
+\begin{dang}{Tính xác suất có điều kiện nhờ sơ đồ hình cây} 
+	Trên sơ đồ hình cây:
+	\begin{itemize}
+		\item Xác suất của các nhánh trong sơ đồ hình cây từ đỉnh thứ hai là xác suất có điều kiện.
+		\item Xác suất xảy ra của mỗi kết quả bằng tích các xác suất trên các nhánh của cây đi đến kết quả đó.
+	\end{itemize}
+	
+\end{dang}
+
+
+\begin{vd}[CD, Mức độ 2]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-3]
+	Một hộp có $8$ bi màu đỏ và $5$ viên bi màu vàng; các viên bi có kích thước và khối lượng như nhau. Có $5$ viên bi trong hộp được đánh số, trong đó có $3$ viên bi màu đỏ và $2$ viên bi màu vàng. Lấy ngẫu nhiên một viên bi trong hộp. Dùng sơ đồ hình cây, tính xác suất để viên bi được lấy ra, có màu đỏ, biết rằng viên bi đó được đánh số.  
+	\loigiai{
+		Xét các biến cố sau:
+		\begin{itemize}
+			\item $A \colon$ \lq\lq Viên bi được lấy ra có đánh số\rq\rq.
+			\item $B \colon$ \lq\lq Viên bi được lấy ra có màu đỏ  \rq\rq.
+		\end{itemize}
+		Khi đó, xác suất để viên bi được lấy ra có màu đỏ, biết ràng viên bi đó được đánh số, chính là xác suất có điều kiện $\mathrm{P}(B\mid A)$.\\
+		Sơ đồ hình cây biểu thị cách tính xác suất có điều kiện $\mathrm{P}(B\mid A)$, được vẽ như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\def\gocm{20}
+				\def\gocn{10}
+				\def\r{4}
+				\tikzset{s/.style={outer sep=0.5 mm,draw=magenta,rectangle,minimum width=2.75cm,rounded corners=1mm}}
+				\path(0,0)node(O){}++(\gocm:\r)node[s](A1){A}++(\gocn:\r)node[s](A2){$B$}++(0:\r)node[s](A3){$AB$};
+				\path(A1)++({-\gocn}:\r)node[s](a2){$\overline{B}$}++(0:\r)node[s](a3){$A\overline{B}$};
+				\path(O)++(-\gocm:\r)node[s](B1){$\overline{A}$}++(\gocn:\r)node[s](B2){$B$}++(0:\r)node[s](B3){$\overline{A}B$};
+				\path(B1)++({-\gocn}:\r)node[s](b2){$\overline{B}$}++(0:\r)node[s](b3){$\overline{A}\overline{B}$};
+				\foreach \x/\y in {
+					O/A1,A1/A2,
+					O/B1,B1/B2,
+					A1/a2,
+					B1/b2}
+				\draw[-stealth](\x.east)--(\y.west);
+				\path(O)--(A1.west)node[pos=0.5,above,sloped]{$\frac{5}{13}$}(O)--(B1.west)node[pos=0.5,below,sloped]{$\frac{8}{13}$}(B1.east)--(B2.west)node[pos=0.5,above,sloped]{$\frac{5}{8}$}(A1.east)--(A2.west)node[pos=0.5,above,sloped]{$\frac{3}{5}$}
+				(A1.east)--(a2.west)node[pos=0.5,below,sloped]{$\frac{2}{5}$}
+				(B1.east)--(b2.west)node[pos=0.5,below,sloped]{$\frac{3}{8}$};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		Vậy xác suất để viên bi được lấy ra có màu đỏ, biết rằng viên bi đó có đánh số, là $ 0{,}6$.
+	}
+\end{vd}
+
+\begin{vd}[CTST, Mức độ 2]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-3]
+	Ở một sân bay, người ta sử dụng một loại máy soi tự động phát hiện hàng cấm trong hành lí kí gửi. Máy phát chuông cảnh báo với $95 \%$ các kiện hành lí có chứa hàng cấm và $2 \%$ các kiện hành lí không chứa hàng cấm. Tỉ lệ các kiện hành lí có chứa hàng cấm là $1 \%$.\\
+	Chọn ngẫu nhiên một kiện hành lí để soi bằng máy trên. Sử dụng sơ đồ hình cây, tính xác suất của các biến cố:\\
+	M: \lq\lq Kiện hành lí có chứa hàng cấm và máy phát chuông cảnh báo \rq\rq;
+	N : \lq\lq Kiện hành lí không chứa hàng cấm và máy phát chuông cảnh báo\rq\rq.
+	\loigiai
+	{
+		Gọi $A$ là biến cố \lq\lq Kiện hành lí có chứa hàng cấm\rq\rq và $B$ là biến cố \lq\lq Máy phát chuông cành báo\rq\rq. Ta có
+		$$
+		\mathrm{P}(B \mid A)=0{,}95 ; \mathrm{P}(B \mid \overline{A})=0{,}02 ; \mathrm{P}(A)=0{,}01.
+		$$
+		Do đó $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=0{,}99 ; \mathrm{P}(\overline{B} \mid A)=1-\mathrm{P}(B \mid A)=0{,}05 ; \mathrm{P}(\overline{B} \mid \overline{A})=1-\mathrm{P}(B \mid \overline{A})=0{,}98$.
+		Ta có sơ đồ hình cây như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\def\gocm{20}
+				\def\gocn{10}
+				\def\r{4}
+				\tikzset{s/.style={outer sep=0.5 mm,draw=magenta,rectangle,minimum width=2.75cm,rounded corners=1mm}}
+				\path(0,0)node(O){}++(\gocm:\r)node[s](A1){A}++(\gocn:\r)node[s](A2){$B$}++(0:\r)node[s](A3){$AB$}++(0:\r)node[s](A4){$0{,}0095$};
+				\path(A1)++({-\gocn}:\r)node[s](a2){$\overline{B}$}++(0:\r)node[s](a3){$A\overline{B}$}++(0:\r)node[s](a4){$0{,}0005$};
+				\path(O)++(-\gocm:\r)node[s](B1){$\overline{A}$}++(\gocn:\r)node[s](B2){$B$}++(0:\r)node[s](B3){$\overline{A}B$}++(0:\r)node[s](B4){$0{,}0198$};
+				\path(B1)++({-\gocn}:\r)node[s](b2){$\overline{B}$}++(0:\r)node[s](b3){$\overline{A}\overline{B}$}++(0:\r)node[s](b4){$0{,}9702$};
+				\foreach \x/\y in {
+					O/A1,A1/A2,
+					O/B1,B1/B2,
+					A1/a2,
+					B1/b2}
+				\draw[-stealth](\x.east)--(\y.west);
+				\path(O)--(A1.west)node[pos=0.5,above,sloped]{$0{,}01$}(O)--(B1.west)node[pos=0.5,below,sloped]{$0{,}99$}(B1.east)--(B2.west)node[pos=0.5,above,sloped]{$0{,}02$}(A1.east)--(A2.west)node[pos=0.5,above,sloped]{$0{,}95$}
+				(A1.east)--(a2.west)node[pos=0.5,below,sloped]{$0{,}05$}
+				(B1.east)--(b2.west)node[pos=0.5,below,sloped]{$0{,}98$};				
+			\end{tikzpicture}			
+		\end{center}
+		Do $M=A B$ nên $\mathrm{P}(M)=\mathrm{P}(A B)=0{,}0095$.\\
+		Do $N=\overline{A} B$ nên $\mathrm{P}(N)=\mathrm{P}(\overline{A} B)=0{,}0198$.
+	}
+\end{vd}
+
+\begin{vd}[CKP]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-3]
+	Theo kết quả từ trạm nghiên cứu khí hậu tại địa phương $T$, xác suất để một ngày có gió là $0{,}6$; nếu ngày có gió thì xác suất có mưa là $0{,}4$; nếu ngày không có gió thì xác suất có mưa là $0{,}2$. Gọi $G$ là biến cố \lq\lq Ngày có gió\rq\rq~ và $M$ là biến cố \la\la Ngày có mưa\rq\rq.
+	\begin{enumerate}
+		\item  Vẽ lại sơ đồ hình cây sau và điền vào ô? các giá trị xác suất tương ứng.
+		\begin{center}
+			\begin{tikzpicture}[node distance=1.5cm, every node/.style={fill=white}, align=center]
+				\definecolor{diagram_bg_green}{HTML}{d5e8d4}
+				\definecolor{diagram_bg_blue}{HTML}{dae8fc}
+				\definecolor{diagram_bg_pink}{HTML}{f8cecc}
+				\definecolor{diagram_bd_green}{HTML}{82b366}
+				\definecolor{diagram_bd_blue}{HTML}{7494c2}
+				\definecolor{diagram_bd_pink}{HTML}{b85450}
+				\tikzset{>={Latex[width=2mm,length=2mm]}, base/.style = {rectangle, rounded corners, draw=black, minimum width=1cm, minimum height=1cm, text centered, drop shadow={shadow xshift=0.6mm, shadow yshift=-0.6mm}},
+					Style1/.style = {base, fill=diagram_bg_blue, draw=diagram_bd_blue},
+					Style2/.style = {base, fill=diagram_bg_pink, draw=diagram_bd_pink},
+					Style3/.style = {base, fill=diagram_bg_green, draw=diagram_bd_green},
+					Style4/.style = {base, minimum width=2.5cm, fill=orange!15, draw=orange},
+				}
+				\node (B0) [Style1, text width=1cm] {Ngày};
+				\node (B1) [Style2, right of=B0, xshift=2cm, yshift=2cm, text width=1.5cm] {Có gió \\ $(G)$};
+				\node (B3) [Style2, right of=B0, xshift=2cm, yshift=-2cm, text width=1.5cm] {Không có gió\\$(\overline{G})$};
+				\node (B11) [Style3, right of=B1, xshift=6cm, yshift=1.2cm, text width=7cm] {Có mưa};
+				\node (B13) [Style3, right of=B1, xshift=6cm, yshift=-1.2cm, text width=7cm] {Không có mưa};
+				\node (B31) [Style3, right of=B3, xshift=6cm, yshift=1.2cm, text width=7cm] {Có mưa};
+				\node (B33) [Style3, right of=B3, xshift=6cm, yshift=-1.2cm, text width=7cm] {Không có mưa};
+				\draw[->] (B0) -- (B1.west)node[sloped,above,pos=0.5]{$\mathrm{P}(G)=?$};
+				\draw[->] (B0) -- (B3.west)node[sloped,below,pos=0.5]{$\mathrm{P}(\overline{G})=?$};
+				\draw[->] (B1) -- (B11.west)node[sloped,above,pos=0.5]{$\mathrm{P}(M\mid G)=?$};
+				\draw[->] (B1) -- (B13.west)node[sloped,below,pos=0.5]{$\mathrm{P}(\overline{M}\mid G)=?$};
+				\draw[->] (B3) -- (B31.west)node[sloped,above,pos=0.5]{$\mathrm{P}(M\mid\overline{G})=?$};
+				\draw[->] (B3) -- (B33.west)node[sloped,below,pos=0.5]{$\mathrm{P}(\overline{M}\mid\overline{G})=?$};
+			\end{tikzpicture}
+		\end{center}
+		\item  Tính xác suất $\mathrm{P}(G M)$ và $\mathrm{P}(G \overline{M})$. Nêu ý nghĩa của các xác suất này.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item Theo đề bài, nếu ngày có gió thì xác suất có mưa là 0{,}4 nên $\mathrm{P}(M \mid G)=0{,}4$.\\ 
+			Suy ra $\mathrm{P}(\overline{M} \mid G)=1-0{,}4=0{,}6$.
+			Ngày không có gió thì xác suất có mưa là $0{,}2$ nên $\mathrm{P}(M \mid \overline{G})=0{,}2$.\\
+			Suy ra $\mathrm{P}(\overline{M} \mid \overline{G})=1-0{,}2=0{,}8$.
+			\begin{center}
+				\begin{tikzpicture}[node distance=1.5cm, every node/.style={fill=white}, align=center]
+					\definecolor{diagram_bg_green}{HTML}{d5e8d4}
+					\definecolor{diagram_bg_blue}{HTML}{dae8fc}
+					\definecolor{diagram_bg_pink}{HTML}{f8cecc}
+					\definecolor{diagram_bd_green}{HTML}{82b366}
+					\definecolor{diagram_bd_blue}{HTML}{7494c2}
+					\definecolor{diagram_bd_pink}{HTML}{b85450}
+					\tikzset{>={Latex[width=2mm,length=2mm]}, base/.style = {rectangle, rounded corners, draw=black, minimum width=1cm, minimum height=1cm, text centered, drop shadow={shadow xshift=0.6mm, shadow yshift=-0.6mm}},
+						Style1/.style = {base, fill=diagram_bg_blue, draw=diagram_bd_blue},
+						Style2/.style = {base, fill=diagram_bg_pink, draw=diagram_bd_pink},
+						Style3/.style = {base, fill=diagram_bg_green, draw=diagram_bd_green},
+						Style4/.style = {base, minimum width=2.5cm, fill=orange!15, draw=orange},
+					}
+					\node (B0) [Style1, text width=1cm] {Ngày};
+					\node (B1) [Style2, right of=B0, xshift=2cm, yshift=2cm, text width=1.5cm] {Có gió \\ $(G)$};
+					\node (B3) [Style2, right of=B0, xshift=2cm, yshift=-2cm, text width=1.5cm] {Không có gió\\$(\overline{G})$};
+					\node (B11) [Style3, right of=B1, xshift=8cm, yshift=1.2cm, text width=7cm] {Có mưa};
+					\node (B13) [Style3, right of=B1, xshift=8cm, yshift=-1.2cm, text width=7cm] {Không có mưa};
+					\node (B31) [Style3, right of=B3, xshift=8cm, yshift=1.2cm, text width=7cm] {Có mưa};
+					\node (B33) [Style3, right of=B3, xshift=8cm, yshift=-1.2cm, text width=7cm] {Không có mưa};
+					\draw[->] (B0) -- (B1.west)node[sloped,above,pos=0.5]{$\mathrm{P}(G)=0{,}6$};
+					\draw[->] (B0) -- (B3.west)node[sloped,below,pos=0.5]{$\mathrm{P}(\overline{G})=0{,}4$};
+					\draw[->] (B1) -- (B11.west)node[sloped,above,pos=0.5]{$\mathrm{P}(M\mid G)=0{,}4$};
+					\draw[->] (B1) -- (B13.west)node[sloped,below,pos=0.5]{$\mathrm{P}(\overline{M}\mid G)=0{,}6$};
+					\draw[->] (B3) -- (B31.west)node[sloped,above,pos=0.5]{$\mathrm{P}(M\mid\overline{G})=0{,}2$};
+					\draw[->] (B3) -- (B33.west)node[sloped,below,pos=0.5]{$\mathrm{P}(\overline{M}\mid\overline{G})=0{,}8$};
+				\end{tikzpicture}
+			\end{center}
+			\item $\mathrm{P}(G M)=\mathrm{P}(G) \cdot \mathrm{P}(M \mid G)=0{,}6 \cdot 0{,}4=0{,}24 $.\\
+			$\mathrm{P}(G \overline{M})=\mathrm{P}(G) \cdot \mathrm{P}(\overline{M} \mid G)=0{,}6 \cdot 0{,}6=0{,}36$.\\
+			Điểu này có nghĩa là tại địa phương $T$, trong một ngày, xác suất để trời vừa có gió và vừa có mưa là $0{,}24$; xác suất để trời có gió nhưng không có mưa là $0{,}36$.
+		\end{enumerate}
+	}
+\end{vd}
+
+\subsubsection{Bài tập tự luận}
+\begin{bt}%[BG12-4in1, Võ Thành Huấn]%[2D5H2-3]
+	Bạn Việt chuẩn bị đi tham quan một hòn đảo trong hai ngày thứ Bảy và Chủ nhật. Ở hòn đảo đó, mỗi ngày chỉ có nắng hoặc mưa, nếu một ngày là nắng thì khả năng xảy ra mưa ở ngày tiếp theo là $20 \%$, còn nếu một ngày là mưa thì khả năng ngày hôm sau vẫn mưa là $30 \%$. Theo dự báo thời tiết, xác suất trời sẽ nắng vào thứ Bảy là $0{,}7$.
+	Hãy tìm các giá trị thích hợp thay vào \mbox{?} ở sơ đồ hình cây sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\def\gocm{20}
+			\def\gocn{10}
+			\def\r{4}
+			\tikzset{s/.style={outer sep=0.5 mm,draw=magenta,rectangle,minimum width=2.75cm,rounded corners=1mm}}
+			\path(0,0)node(O){}++(\gocm:\r)node[s](A1){Nắng}++(\gocn:\r)node[s](A2){Nắng};
+			\path(A1)++({-\gocn}:\r)node[s](a2){Mưa};
+			\path(O)++(-\gocm:\r)node[s](B1){Mưa}++(\gocn:\r)node[s](B2){Nắng};
+			\path(B1)++({-\gocn}:\r)node[s](b2){Mưa};
+			\foreach \x/\y in {
+				O/A1,A1/A2,
+				O/B1,B1/B2,
+				A1/a2,
+				B1/b2}
+			\draw[-stealth](\x.east)--(\y.west);
+			\path(O)--(A1.west)node[pos=0.5,above,sloped]{$\mbox{0{,}7}$}(O)--(B1.west)node[pos=0.5,below]{$\mbox{?}$}(B1.east)--(B2.west)node[pos=0.5,above]{$\mbox{?}$}(A1.east)--(A2.west)node[pos=0.5,above]{$\mbox{?}$}
+			(A1.east)--(a2.west)node[pos=0.5,below,sloped]{$\mbox{0{,}2}$}
+			(B1.east)--(b2.west)node[pos=0.5,below,sloped]{$\mbox{0{,}3}$};
+			%%Node dòng trên
+			\path(A2)++(0,1)node{\textbf{Chủ nhật}}++(180:4)node{\textbf{Thứ bảy}};
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		Gọi $A$ là biến cố \lq\lq Ngày thứ Bảy trời nắng\rq\rq  và $B$ là biến cố \lq\lq Ngày Chủ nhật trời mưa\rq\rq.\\
+		Ta có $\mathrm{P}(A)=0{,}7 ; \mathrm{P}(B \mid A)=0{,}2 ; \mathrm{P}(B \mid \overline{A})=0{,}3$.\\
+		Do đó $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=0{,}3 ;\, \mathrm{P}(\overline{B} \mid A)=1-\mathrm{P}(B \mid A)=0{,}8 ;\, \mathrm{P}(\overline{B} \mid \overline{A})=1-\mathrm{P}(B \mid \overline{A})=0{,}7$.
+		Áp dụng công thức nhân xác suất, ta có xác suất trời nắng vào thứ Bảy và trời mưa vào Chủ nhật là
+		$$
+		\mathrm{P}(A B)=\mathrm{P}(A) \mathrm{P}(B \mid A)=0{,}7\cdot 0{,}2=0{,}14 .
+		$$
+		Tương tự, ta có
+		\allowdisplaybreaks
+		\begin{eqnarray*}
+			&&\mathrm{P}(A \overline{B})=\mathrm{P}(A) \mathrm{P}(\overline{B} \mid A)=0{,}7\cdot 0{,}8=0{,}56 ; \\
+			&&\mathrm{P}(\overline{A} B)=\mathrm{P}(\overline{A}) \mathrm{P}(B \mid \overline{A})=0{,}3\cdot 0{,}3=0{,}09 ; \\
+			&&\mathrm{P}(\overline{A} \overline{B})=\mathrm{P}(\overline{A}) \mathrm{P}(\overline{B} \mid \overline{A})=0{,}3\cdot0{,}7=0{,}21.
+		\end{eqnarray*}
+		Ta có thể biểu diễn các kết quả trên theo sơ đồ hình cây như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\def\gocm{20}
+				\def\gocn{10}
+				\def\r{4}
+				\tikzset{s/.style={outer sep=0.5 mm,draw=magenta,rectangle,minimum width=2.75cm,rounded corners=1mm}}
+				\path(0,0)node(O){}++(\gocm:\r)node[s](A1){A}++(\gocn:\r)node[s](A2){$\overline{B}$}++(0:\r)node[s](A3){$A\overline{B}$}++(0:\r)node[s](A4){$0{,}56$};
+				\path(A1)++({-\gocn}:\r)node[s](a2){B}++(0:\r)node[s](a3){$AB$}++(0:\r)node[s](a4){$0{,}14$};
+				\path(O)++(-\gocm:\r)node[s](B1){$\overline{A}$}++(\gocn:\r)node[s](B2){$\overline{B}$}++(0:\r)node[s](B3){$\overline{A}\overline{B}$}++(0:\r)node[s](B4){$0{,}21$};
+				\path(B1)++({-\gocn}:\r)node[s](b2){$B$}++(0:\r)node[s](b3){$\overline{A}B$}++(0:\r)node[s](b4){$0{,}09$};
+				\foreach \x/\y in {
+					O/A1,A1/A2,
+					O/B1,B1/B2,
+					A1/a2,
+					B1/b2}
+				\draw[-stealth](\x.east)--(\y.west);
+				\path(O)--(A1.west)node[pos=0.5,above,sloped]{$0{,}7$}(O)--(B1.west)node[pos=0.5,below,sloped]{$0{,}3$}(B1.east)--(B2.west)node[pos=0.5,above,sloped]{$0{,}7$}(A1.east)--(A2.west)node[pos=0.5,above,sloped]{$0{,}8$}
+				(A1.east)--(a2.west)node[pos=0.5,below,sloped]{$0{,}2$}
+				(B1.east)--(b2.west)node[pos=0.5,below,sloped]{$0{,}3$};
+				%%Node dòng trên
+				\path(A2)++(0,1)node{\textbf{Chủ nhật}}++(180:4)node{\textbf{Thứ bảy}}(A3)++(0,1)node{\textbf{Kết quả}}(A4)++(0,1)node{\textbf{Xác suất}};
+			\end{tikzpicture}
+	\end{center}}
+\end{bt}
+
+\begin{bt}%[BG12-4in1, Võ Thành Huấn]%[2D5H2-3]
+	Hộp thứ nhất có $4$ viên bi xanh và $6$ viên bi đỏ. Hộp thứ hai có $5$ viên bi xanh và $4$ viên bi đỏ. Các viên bi có cùng kích thước và khối lượng. Lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ nhất chuyển sang hộp thứ hai. Sau đó lại lấy ra ngẫu nhiên $1$ viên bi từ hộp thứ hai.
+	Sử dụng sơ đồ hình cây, tính xác suất của các biến cố:
+	$A$ : \lq\lq Viên bi lấy ra từ hộp thứ nhất có màu xanh và viên bi lấy ra từ hộp thứ hai có màu đỏ\rq\rq ;
+	$B$ : \lq\lq Hai viên bi lấy ra có cùng màu\rq\rq.
+	\loigiai{
+		Gọi $X$ là biến cố: \lq\lq Viên bi lấy ra từ hộp thứ nhất có màu xanh\rq\rq.\\
+		$Y$ là biến cố: \lq\lq Viên bi lấy ra từ hộp thứ hai có màu đỏ\rq\rq.\\
+		Ta có
+		$
+		\mathrm{P}(Y|X)=0{,}4; \mathrm{P}(Y \mid \overline{X})=0{,}5 ; \mathrm{P}(X)=0{,}4
+		$.\\
+		Do đó $\mathrm{P}(\overline{X})=1-\mathrm{P}(X)=0{,}6 ; \mathrm{P}(\overline{Y} |X)=1-\mathrm{P}(Y|X)=0{,}6 ; \\\mathrm{P}(\overline{Y} \mid \overline{X})=1-\mathrm{P}(Y \mid \overline{X})=0{,}5$.\\
+		Ta có sơ đồ hình cây như sau
+		\begin{center}
+			\begin{tikzpicture}
+				\def\gocm{20}
+				\def\gocn{10}
+				\def\r{4}
+				\tikzset{s/.style={outer sep=0.5 mm,draw=magenta,rectangle,minimum width=2.75cm,rounded corners=1mm}}
+				\path(0,0)node(O){}++(\gocm:\r)node[s](A1){X}++(\gocn:\r)node[s](A2){$Y$};
+				\path(A1)++({-\gocn}:\r)node[s](a2){$\overline{Y}$};
+				\path(O)++(-\gocm:\r)node[s](B1){$\overline{X}$}++(\gocn:\r)node[s](B2){$Y$};
+				\path(B1)++({-\gocn}:\r)node[s](b2){$\overline{Y}$};
+				\foreach \x/\y in {
+					O/A1,A1/A2,
+					O/B1,B1/B2,
+					A1/a2,
+					B1/b2}
+				\draw[-stealth](\x.east)--(\y.west);
+				\path(O)--(A1.west)node[pos=0.5,above,sloped]{$0{,}4$}(O)--(B1.west)node[pos=0.5,below,sloped]{$0{,}6$}(B1.east)--(B2.west)node[pos=0.5,above,sloped]{$0{,}5$}(A1.east)--(A2.west)node[pos=0.5,above,sloped]{$0{,}4$}
+				(A1.east)--(a2.west)node[pos=0.5,below,sloped]{$0{,}6$}
+				(B1.east)--(b2.west)node[pos=0.5,below,sloped]{$0{,}5$};
+				
+			\end{tikzpicture}
+			
+		\end{center}
+		Khi đó $\mathrm{P}(A)=\mathrm{P}(XY)=0{,}4\cdot 0{,}4=0{,}16$;\\ $\mathrm{P}(B)=\mathrm{P}(X\overline{Y})+\mathrm{P}(\overline{X}Y)=0{,}4\cdot 0{,}6+0{,}6\cdot 0{,}5=0{,}54$.
+	}
+\end{bt}
+
+\begin{bt}%[BG12-4in1, Võ Thành Huấn]%[2D5V2-3]
+	Một trường đại học tiến hành khảo sát tình trạng việc làm sau khi tốt nghiệp của sinh viên. Kết quả khảo sát cho thấy tỉ lệ người tìm được việc làm đúng chuyên ngành là $85 \%$ đối với sinh viên tốt nghiệp loại giòi và $70 \%$ đối với sinh viên tốt nghiệp loại khác.
+	Tỉ lệ sinh viên tốt nghiệp loại giòi là $30 \%$. Gặp ngẫu nhiên một sinh viên đã tốt nghiệp của trường.
+	Sử dụng sơ đồ hình cây, tính xác suất của các biến cố:
+	C: \lq\lq Sinh viên tốt nghiệp loại giỏi và tìm được việc làm đúng chuyên ngành\rq\rq;
+	$D$ : \lq\lq Sinh viên không tốt nghiệp loại giỏi và tìm được việc làm đúng chuyên ngành\rq\rq.
+	\loigiai{
+		Gọi $X$ là biến cố: \lq\lq Sinh viên tốt nghiệp loại Giỏi\rq\rq.\\
+		$Y$ là biến cố: \lq\lq Sinh viên tìm được việc làm đúng chuyên ngành\rq\rq.\\
+		Ta có
+		$
+		\mathrm{P}(Y|X)=0{,}85; \mathrm{P}(Y \mid \overline{X})=0{,}7 ; \mathrm{P}(X)=0{,}3
+		$.\\
+		Do đó $\mathrm{P}(\overline{X})=1-\mathrm{P}(X)=0{,}7 ; \mathrm{P}(\overline{Y} |X)=1-\mathrm{P}(Y|X)=0{,}15 ; \\\mathrm{P}(\overline{Y} \mid \overline{X})=1-\mathrm{P}(Y \mid \overline{X})=0{,}3$.\\
+		Ta có sơ đồ hình cây như sau
+		\begin{center}
+			\begin{tikzpicture}
+				\def\gocm{20}
+				\def\gocn{10}
+				\def\r{4}
+				\tikzset{s/.style={outer sep=0.5 mm,draw=magenta,rectangle,minimum width=2.75cm,rounded corners=1mm}}
+				\path(0,0)node(O){}++(\gocm:\r)node[s](A1){X}++(\gocn:\r)node[s](A2){$Y$};
+				\path(A1)++({-\gocn}:\r)node[s](a2){$\overline{Y}$};
+				\path(O)++(-\gocm:\r)node[s](B1){$\overline{X}$}++(\gocn:\r)node[s](B2){$Y$};
+				\path(B1)++({-\gocn}:\r)node[s](b2){$\overline{Y}$};
+				\foreach \x/\y in {
+					O/A1,A1/A2,
+					O/B1,B1/B2,
+					A1/a2,
+					B1/b2}
+				\draw[-stealth](\x.east)--(\y.west);
+				\path(O)--(A1.west)node[pos=0.5,above,sloped]{$0{,}3$}(O)--(B1.west)node[pos=0.5,below,sloped]{$0{,}7$}(B1.east)--(B2.west)node[pos=0.5,above,sloped]{$0{,}7$}(A1.east)--(A2.west)node[pos=0.5,above,sloped]{$0{,}85$}
+				(A1.east)--(a2.west)node[pos=0.5,below,sloped]{$0{,}15$}
+				(B1.east)--(b2.west)node[pos=0.5,below,sloped]{$0{,}3$};
+				
+			\end{tikzpicture}
+		\end{center}
+		Khi đó $\mathrm{P}(C)=\mathrm{P}(XY)=0{,}3\cdot 0{,}85=0{,}255$; $\mathrm{P}(B)=\mathrm{P}(\overline{X}Y)=0{,}7\cdot 0{,}7=0{,}49$.
+	}
+\end{bt}
+
+\setcounter{subsubsection}{0}
+\setcounter{ex}{0}
+\setcounter{bt}{0}
+\begin{dang}{Công thức nhân xác suất} 
+	Với hai biến cố $A$ và $B$ bất kì, ta có
+	$$\mathrm{P}(A B)=\mathrm{P}(B) \cdot \mathrm{P}(A \mid B).$$
+\end{dang}
+
+\subsubsection{Ví dụ mẫu}
+\begin{vd}[KNTT]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-4]
+	Trong một hộp kín có 7 chiếc bút bi xanh và 5 chiếc bút bi đen, các chiếc bút có cùng kích thước và khối lượng. Bạn Sơn lấy ngẫu nhiên một chiếc bút bi từ trong hộp, không trả lại. Sau đó bạn Tùng lấy ngẫu nhiên một trong 11 chiếc bút còn lại. Tính xác suất để Sơn lấy được bút bi đen và Tùng lấy được bút bi xanh.
+	\loigiai{
+		Gọi $A$ là biến cố: ``Bạn Sơn lấy được bút bi đen'';\\
+		$B$ là biến cố: ``Bạn Tùng lấy được bút bi xanh''.\\
+		Ta cần tính $\mathrm{P}(AB)$.\\
+		Vì $n(A)=5$ nên $\mathrm{P}(A)=\dfrac{5}{12}$.\\
+		Nếu $A$ xảy ra tức là bạn Sơn lấy được bút bi đen thì trong hộp có 11 bút bi với 7 bút bi xanh.\\
+		Vậy $\mathrm{P}(B\mid A)=\dfrac{7}{11}$.\\
+		Theo công thức nhân xác suất: $\mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}(B\mid A)=\dfrac{5}{12}\cdot\dfrac{7}{11}=\dfrac{35}{132}$.\\}
+\end{vd}
+
+\begin{vd}[CTST]%[BG12-4in1, Võ Thành Huấn]%[ID6]
+	Cho hai biến cố $A$ và $B$ có $\mathrm{P}(A)=0{,}3 ; \mathrm{P}(B)=0{,}5$ và $\mathrm{P}(A \mid B)=0{,}4$. Tính $\mathrm{P}(\overline{A} B)$ và $\mathrm{P}(\overline{A} \mid B)$.
+	\loigiai
+	{
+		\immini
+		{
+			Theo công thức nhân xác suất, ta có $\mathrm{P}(A B)=\mathrm{P}(B) \cdot \mathrm{P}(A \mid B)=0{,}2$.\\
+			Vì $\overline{A} B$ và $A B$ là hai biến cố xung khắc và $\overline{A} B \cup A B=B$ nên theo tính chất của xác suất, ta có $\mathrm{P}(\overline{A} B)=\mathrm{P}(B)-\mathrm{P}(A B)=0{,}3$.\\
+			Theo công thức tính xác suất có điều kiện,
+			$$
+			\mathrm{P}(\overline{A} \mid B)=\dfrac{\mathrm{P}(\overline{A} B)}{\mathrm{P}(B)}=\dfrac{0{,}3}{0{,}5}=0{,}6.$$
+		}
+		{
+			\begin{tikzpicture}[scale=0.54]
+				\def\firstven{(0,0) ellipse (3cm and 2cm)}
+				\def\secondven{(2.5,1) ellipse (2.8cm and 2cm)}
+				\begin{scope}
+					\clip \firstven;
+					\fill[gray!50,opacity=0.85] \secondven;
+				\end{scope}
+				\draw \firstven \secondven;
+				\node at (-2.2,2) {$A$};
+				\node at (5.6,2.2){$B$};
+				\node at (1.3,0.5){$AB$};
+				\node at (4,1){$\overline{A} B$};
+			\end{tikzpicture}    
+		}
+	}
+\end{vd}
+
+\begin{vd}[KNTT]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-4]
+	Ô cửa bí mật (Let's Make a Deal) là một trò chơi trên truyền hình nổi tiếng ở Mỹ, đã được mua bản quyền và phát sóng ở nhiều nước trên thế giới. Nội dung trò chơi như sau:
+	\begin{enumerate}[$\bullet$]
+		\item Người chơi được mời lên sân khấu và đứng trước ba cánh cửa đóng kín. Sau một cánh cửa có chiếc ô tô, sau mỗi cánh cửa còn lại là một con lừa. Người chơi được yêu cầu chọn ngẫu nhiên một cánh cửa, nhưng không được mở ra.
+		\item Tiếp đó người quản trò tuyên bố sẽ mở ngẫu nhiên một trong hai cánh cửa người chơi không chọn mà sau cửa đó là con lừa. Người quản trò hỏi người chơi muốn giữ nguyên sự lựa chọn ban đầu của mình hay muốn chuyển sang cửa chưa mở còn lại.
+	\end{enumerate}
+	Giả sử người chơi chọn cửa số 1 và người quản trò mở cửa số 3. Kí hiệu $E_1$; $E_2$; $E_3$ tương ứng là các biến cố: ``Sau ở cửa số 1 có ô tô''; ``Sau ở cửa số 2 có ô tô''; ``Sau ở cửa số 3 có ô tô'' và $H$ là biến cố: ``Người quản trò mở ở cửa số 3 thấy con lừa''.
+	Sau khi người quản trò mở cánh cửa số 3 thấy con lừa, tức là khi $H$ xảy ra. Để quyết định thay đổi lựa chọn hay không, người chơi cần so sánh hai xác suất có điều kiện: $P\left(E_1\mid H\right)$ và $P\left(E_2\mid H\right)$
+	\begin{enumerate}[a)]
+		\item Chứng minh rằng:
+		\begin{enumerate}[$\bullet$]
+			\item $\mathrm{P}(E_1)=\mathrm{P}(E_2)=\mathrm{P}(E_3)=\dfrac{1}{3}$;
+			\item $P\left(H \mid E_1\right)=\dfrac{1}{2} ~\text{và}~P\left(H \mid E_2\right)=1$.
+		\end{enumerate}
+		\item Sử dụng công thức tính xác suất có điều kiện và công thức nhân xác suất, chứng minh rằng:
+		\begin{enumerate}[$\bullet$]
+			\item $ \mathrm{P}\left(E_1 \mid H\right)=\dfrac{\mathrm{P}(E_1) \cdot P\left(H \mid E_1\right)}{\mathrm{P}(H)}$;
+			%		\item $P\left(E_2 \mid H\right)=\dfrac{\mathrm{P}(E_2) \cdot P\left(H \mid E_2\right)}{\mathrm{P}(H)$.
+			\end{enumerate}
+			\item Từ các kết quả trên hãy suy ra: 
+			$$P\left(E_2 \mid H\right)=2 P\left(E_1 \mid H\right)$$
+			Từ đó hãy đưa ra lời khuyên cho người chơi: Nên giữ nguyên sự lựa chọn ban đầu hay chuyển sang cửa chưa mở còn lại?\\
+		\end{enumerate}
+		\loigiai{
+			\begin{enumerate}[a)]
+				\item Không gian mẫu $\Omega$ là tập hợp gồm 3 phần thưởng (1 ô tô + 2 con lừa) $\Rightarrow n(\Omega)=3$.
+				Ta có $n(E_1)=n(E_2)=n(E_3)=1$.\\
+				Suy ra $\mathrm{P}(E_1)=\mathrm{P}(E_2)=\mathrm{P}(E_3)=\dfrac{1}{3}$.\\
+				Nếu $E_1$ xảy ra, tức là sau cửa số 1 có ô tô. Khi đó, sau cửa số 2 và 3 là con lừa. Người quản trò chọn ngẫu nhiên một trong hai cửa số 2 và 3 để mở ra. Do đó, việc chọn cửa số 2 hay cửa số 3 có khả năng như nhau. \\
+				Vậy $P\left(H\mid E_1\right)=\dfrac{1}{2}$.\\
+				Nếu $E_2$ xảy ra, tức là cửa số 2 có ô tô. Khi đó, người quản trò chắc chắn phải mở cửa số 3.\\
+				Do đó $P\left(H\mid E_2\right)=1$.
+				\item Ta có $$\begin{aligned} &P\left(E_1\mid H\right)=\dfrac{\mathrm{P}(E_1H)}{\mathrm{P}(H)}\\\Leftrightarrow &\mathrm{P}(E_1H)=\mathrm{P}(E_1)\cdot P\left(H\mid E_1\right)\\\Leftrightarrow &P\left(E_1\mid H\right)=\dfrac{\mathrm{P}(E_1)\cdot P\left(H\mid E_1\right)}{\mathrm{P}(H)}.\end{aligned}$$
+				\item Ta có $$P\left(E_2 \mid H\right)=\dfrac{\mathrm{P}(E_2) \cdot P\left(H\mid E_2\right)}{\mathrm{P}(H)}.$$
+				Suy ra 
+				$$\begin{aligned}
+					\dfrac{P\left(E_2 \mid H\right)}{P\left(E_1 \mid H\right)}&=\dfrac{\mathrm{P}(E_2) \cdot P\left(H \mid E_2\right)}{\mathrm{P}(E_1) \cdot P\left(H \mid E_1\right)}\\
+					&=\dfrac{\dfrac{1}{3} \cdot 1}{\dfrac{1}{3} \cdot\dfrac{1}{2}}=2.
+				\end{aligned}$$
+				Suy ra $P\left(E_2\mid H\right)=2\cdot P\left(E_1\mid H\right)$.\\
+				\textbf{\textit{Nhận xét: }}Từ kết quả trên ta thấy người chơi nên chuyển sang cửa chưa mở còn lại để tăng gấp đôi khả năng trúng thưởng chiếc ô tô.
+			\end{enumerate}
+		}
+	\end{vd}
+	
+	
+	
+	\begin{vd}[CTST]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-4]
+		Một nhóm $5$ học sinh nam và $4$ học sinh nữ tham gia lao động trên sân trường. Cô giáo chọn ngẫu nhiên đồng thời $2$ bạn trong nhóm đi tưới cây. Tính xác suất để hai bạn được chọn có cùng giới tính, biết rằng có ít nhất $1$ bạn nam được chọn.
+		\choice
+		{\True $\dfrac{2}{3}$}
+		{$\dfrac{1}{3}$}
+		{$\dfrac{1}{4}$}
+		{$\dfrac{3}{4}$}
+		\loigiai{
+			Số phần tử của không gian mẫu là $n(\Omega)=C^2_9=36$.\\
+			Gọi A là biến cố \lq\lq Hai bạn được chọn có cùng giới tính\rq\rq.\\
+			B là biến cố \lq\lq Có ít nhất một bạn nam được chọn\rq\rq.\\
+			Ta có $n(B)=C^2_5+C^1_5=15$ suy ra $\mathrm{P}(B)=\dfrac{15}{36}$.\\
+			Ta có $n(AB)=C^2_5=10$ suy ra $\mathrm{P}(AB)=\dfrac{10}{36}$.\\
+			Vậy $\mathrm{P}(A|B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{10}{15}=\dfrac{2}{3}$.
+		}	
+	\end{vd}
+	
+	\begin{vd}[CKP]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-4]
+		Công ty nước giải khát $X$ tổ chức một chương trình khuyến mại như sau: Trong mỗi thùng 24 chai nước giải khát đều có hai chai trúng thưởng (giải thưởng được viết ở dưới nắp chai), người tham gia chương trình được mở nắp một cách ngẫu nhiên lần lượt hai chai trong một thùng. Tính xác suất để một người tham gia chương trình mở được cả hai chai đều trúng thưởng.
+		\choice
+		{$\dfrac{1}{12}$}
+		{$\dfrac{1}{276}$}
+		{\True $\dfrac{1}{46}$}
+		{$\dfrac{1}{23}$}
+		\loigiai{
+			Gọi $A$ là biến cố \lq\lq chai thứ nhất có trúng thưởng\rq\rq, và $B$ là biến cố \lq\lq chai thứ hai có trúng thưởng\rq\rq.\\
+			Xác suất của $A$ là xác suất để lấy ra một chai có trúng thưởng lần đầu tiên là $$\mathrm{P}(A)=\dfrac{n(A)}{n(\Omega)}=\dfrac{2}{24}=\dfrac{1}{12}.$$
+			Sau khi lấy một chai trúng thưởng, số chai trúng trưởng còn $1$ trong tổng số $23$ chai nước.
+			Xác suất của $B$ khi đã xảy ra $A$ là xác suất để lấy ra một chai trúng thưởng lần thứ hai là $$\mathrm{P}(B \mid A)=\dfrac{1}{23}.$$
+			Áp dụng quy tắc nhân xác suất, ta có
+			$$\mathrm{P}(A \cap B)=\mathrm{P}(A) \cdot \mathrm{P}(B \mid A)=\dfrac{1}{2} \cdot \dfrac{1}{23}=\dfrac{1}{46}.$$
+			Vậy, xác suất để cả hai chai nước đều trúng thưởng là $\dfrac{1}{46}$.
+		}
+	\end{vd}
+	
+	\begin{vd}[KNTT]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-4]
+		Trong một hộp kín có 7 chiếc bút bi xanh và 5 chiếc bút bi đen, các chiếc bút có cùng kích thước và khối lượng. Bạn Sơn lấy ngẫu nhiên một chiếc bút bi từ trong hộp, không trả lại. Sau đó bạn Tùng lấy ngẫu nhiên một trong 11 chiếc bút còn lại. \\
+		Mỗi phát biểu dưới dưới đây đúng hay sai?
+		\choiceTF[t]
+		{\True Xác suất bạn Sơn lấy được bút bi xanh là $\dfrac{7}{12}$}
+		{Xác suất bạn Tùng lấy được bút bi đen là $\dfrac{5}{12}$}
+		{Xác suất Sơn lấy được bút bi xanh và Tùng lấy được bút bi đen là $\dfrac{35}{144}$}
+		{\True Xác suất lấy được hai bút bi cùng màu là $\dfrac{31}{66}$}
+		\loigiai{
+			Gọi $A$ là biến cố: ``Bạn Sơn lấy được bút bi xanh'';\\
+			$B$ là biến cố: ``Bạn Tùng lấy được bút bi đen''.\\
+			\begin{itemchoice}
+				\itemch Xác suất Sơn lấy được bút bi xanh là $\mathrm{P}(A)= \dfrac{7}{12}$.\\
+				\itemch Xác suất Tùng lấy được bút bi đen sau khi Sơn lấy được bút bi xanh là $\mathrm{P}(B) =\dfrac{5}{11}$.\\
+				\itemch Xác suất Sơn lấy được bút bi xanh và Tùng lấy được bút bi đen là  $\mathrm{P}(AB)=\mathrm{P}(A) \cdot \mathrm{P}(B\mid A) =  \dfrac{7}{12}\cdot \dfrac{5}{11}=\dfrac{35}{132}$.
+				\itemch Xác suất lấy được hai bút bi cùng màu đen là $\mathrm{P}(\overline{A}B) = \mathrm{P}(\overline{A}) \cdot \mathrm{P}(B \mid \overline{A})  = \dfrac{5}{12}\cdot \dfrac{4}{11}=\dfrac{5}{33}$.\\
+				Xác suất lấy được hai bút bi cùng màu xanh là
+				$ \mathrm{P}(A\overline{B}) = \mathrm{P}(A) \cdot \mathrm{P}(\overline{B} \mid A)  =\dfrac{7}{12}\cdot \dfrac{6}{11}=\dfrac{7}{22}$.\\
+				Xác suất lấy được hai bút bi cùng màu là
+				$$
+				\dfrac{5}{33}+\dfrac{7}{22}=\dfrac{31}{66}.
+				$$
+			\end{itemchoice}
+		}
+	\end{vd}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TỰ LUẬN}\\
+	\textit{Thí sinh trình bày lời giải chi tiết.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+	\begin{bt}%[BG12-4in1, Võ Thành Huấn]%[2D5H1-2]
+		Cho hai biến cố $A$ và $B$ có $\mathrm{P}(A)=0{,}4; \mathrm{P}(B)=0{,}8$ và $\mathrm{P}(A|B)=0{,}5$. Tính $\mathrm{P}(A\overline{B})$ và $\mathrm{P}(A|B)$.
+		\loigiai{
+			Ta có $\mathrm{P}(A\overline{B})=\mathrm{P}(A|\overline{B})\cdot \mathrm{P}(\overline{B})=0{,}5\cdot 0{,}2=0{,}1$.\\
+			Vì $AB$ và $A\overline{B}$ là hai biến cố xung khắc và $AB\cup A\overline{B}=A$ nên theo tính chất của xác suất, ta có\\ $\mathrm{P}(AB)=\mathrm{P}(A)-\mathrm{P}(A\overline{B})=0{,}4-0{,}1=0{,}3$.\\
+			Khi đó: $\mathrm{P}(A|B)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(B)}=\dfrac{0{,}3}{0{,}8}=0{,}375$.
+		}
+	\end{bt}
+	
+	\begin{bt}%[BG12-4in1, Võ Thành Huấn]%[2D5H2-3]
+		Máy tính và thiết bị lưu điện (UPS) được kết nối như hình 5. Khi xảy ra sự cố điện, UPS bị hỏng với xác suất $0{,}02$. Nếu UPS bị hỏng khi xảy ra sự cố điện, máy tính sẽ bị hỏng với xác suất $0{,}1$; ngược lại, nếu UPS không bị hỏng, máy tính sẽ không bị bỏng.
+%		{\includegraphics[scale=0.6]{images/12-SGK-CTST-6-1-5}}	
+		\begin{enumerate}
+			\item[a)] Tính xác suất để cả UPS và máy tính đều không bị hỏng khi xảy ra sự cố điện.
+			\item[b)] Tính xác suất để cả UPS và máy tính đều bị hỏng khi xảy ra sự cố điện.
+		\end{enumerate}
+		\loigiai{
+			Gọi $A$ là biến cố \lq\lq UPS bình thường\rq\rq\, và $B$ là biến cố: \lq\lq Máy tính bình thường\rq\rq.\\
+			Ta có
+			$
+			\mathrm{P}(B|A)=1; \mathrm{P}(B\mid \overline{A})=0{,}9 ; \mathrm{P}(A)=0{,}98
+			$.\\
+			Do đó $\mathrm{P}(\overline{A})=1-\mathrm{P}(A)=0{,}02 ; \mathrm{P}(\overline{B} \mid \overline{A})=1-\mathrm{P}(B \mid \overline{A})=0{,}1$.\\
+			Ta có sơ đồ hình cây như sau
+			\begin{center}
+				\begin{tikzpicture}
+					\def\gocm{20}
+					\def\gocn{10}
+					\def\r{4}
+					\tikzset{s/.style={outer sep=0.5 mm,draw=magenta,rectangle,minimum width=2.75cm,rounded corners=1mm}}
+					\path(0,0)node(O){}++(\gocm:\r)node[s](A1){A}++(\gocn:\r)node[s](A2){$B$};
+					\path(O)++(-\gocm:\r)node[s](B1){$\overline{A}$}++(\gocn:\r)node[s](B2){$B$};
+					\path(B1)++({-\gocn}:\r)node[s](b2){$\overline{B}$};
+					\foreach \x/\y in {
+						O/A1,A1/A2,
+						O/B1,B1/B2,
+						B1/b2}
+					\draw[-stealth](\x.east)--(\y.west);
+					\path(O)--(A1.west)node[pos=0.5,above,sloped]{$0{,}98$}(O)--(B1.west)node[pos=0.5,below,sloped]{$0.02$}(B1.east)--(B2.west)node[pos=0.5,above,sloped]{$0{,}9$}(A1.east)--(A2.west)node[pos=0.5,above,sloped]{$1$}
+					
+					(B1.east)--(b2.west)node[pos=0.5,below,sloped]{$0{,}1$};
+					
+				\end{tikzpicture}
+			\end{center}
+			\begin{enumerate}
+				\item[a)] $\mathrm{P}(AB)=0{,}98\cdot 1=0{,}98$
+				\item[b)] $\mathrm{P}(\overline{A}.\overline{B})=0{,}02\cdot 0{,}1=0{,}002$.
+			\end{enumerate}
+		}
+	\end{bt}
+	
+	
+	\begin{bt}[CD]%[BG12-4in1, Võ Thành Huấn]%[2D5H2-4]
+		Một lô sản phẩm có $20$ sản phẩm, trong đó có $5$ sản phẩm chất lượng thấp. Lấy liên tiếp $2$ sản phẩm trong lô sản phẩm trên, trong đó sản phẩm lấy ra ở lần thứ nhất không được bỏ lại vào lô sản phẩm. Tính xác suất để cả hai sản phẩm được lấy ra đều có chất lượng thấp.
+		\loigiai{
+			Gọi $A$ là biến cố \lq\lq sản phẩm thứ nhất có chất lượng thấp\rq\rq, và $B$ là biến cố \lq\lq sản phẩm thứ hai có chất lượng thấp\rq\rq.\\
+			Xác suất của $A$ là xác suất để lấy ra một sản phẩm chất lượng thấp trong lần đầu tiên:
+			$$\mathrm{P}(A)=\dfrac{n(A)}{n(\Omega)}=\dfrac{5}{20}=\dfrac{1}{4}$$
+			Sau khi lấy một sản phẩm chất lượng thấp, số sản phẩm chất lượng thấp giảm còn $4$ trong tổng số $19$ sản phẩm.\\
+			Xác suất của $B$ khi đã xảy ra $A$ là xác suất để lấy ra một sản phẩm chất lượng thấp trong lần thứ hai:
+			$$\mathrm{P}(B \mid A)=\dfrac{4}{19}$$
+			Áp dụng quy tắc nhân xác suất:
+			$$\mathrm{P}(A \cap B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)=\dfrac{1}{4}\cdot\dfrac{4}{19}=\dfrac{1}{19}$$
+			Vậy, xác suất để cả hai sản phẩm được lấy ra đều có chất lượng thấp là $\dfrac{1}{19}$.
+		}
+	\end{bt}
+	
+	\begin{bt}%[BG12-4in1, Võ Thành Huấn]%[2D5H2-4]
+		Có $2$ linh kiện điện tử, xác suất để mỗi linh kiện hỏng trong một thời điểm bất kì lần lượt là: $0{,}01$; $0{,}02$. Hai linh kiện đó được lắp vào một mạch điện theo sơ đồ ở \textit{Hình 1a, 1b}. Trong mỗi trường hợp, hãy tính xác suất để trong mạch điện có dòng điện chạy qua
+%		\begin{center}
+%			\tikzset{noratorW/.style={voosource,
+%					bipoles/oosource/circlesize=0.5,
+%					bipoles/oosource/circleoffset=0.5},
+%				nullatorW/.style={esource, sources/scale=0.8}}
+%			\begin{tikzpicture}
+%				\draw (0,0) to[nullatorW] ++(2,0) to[nullatorW] ++(2, 0)--(4,-2)to[battery1](0,-2)--(0,0);
+%				\draw (2,-3) node[below] {\textit{a)}};
+%			\end{tikzpicture}
+%			\quad
+%			\begin{tikzpicture}
+%				\draw (0,0) to[battery1](4,0)--(4,-2)to[nullatorW](0,-2)--(0,0);
+%				\draw (4,-1) to[nullatorW](0,-1);
+%				\draw (2,-3) node[below] {\textit{b)}};
+%			\end{tikzpicture}\\
+%			\textit{Hình 1}
+%		\end{center}
+		\loigiai{
+			Gọi
+			\begin{itemize}
+				\item	$A$: \lq\lq Linh kiện thứ nhất không hỏng\rq\rq .
+				\item 	$B$: \lq\lq Linh kiện thứ hai không hỏng\rq\rq.
+			\end{itemize}
+			\begin{enumerate}
+				\item \textbf{Hai linh kiện mắc nối tiếp.}\\
+				Xác suất để cả hai linh kiện đều không hỏng là:
+				$$\mathrm{P}(A \cap B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)$$
+				Ta có\\
+				$\mathrm{P}(A)=1-\mathrm{P}(\overline{A})=1-0{,}01=0{,}99$.\\
+				$\mathrm{P}(B \mid A)=1-\mathrm{P}(\overline{B}\mid A)=1-0{,}02=0{,}98$.\\
+				$\Rightarrow \mathrm{P}(A \cap B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)=0{,}99\cdot0{,}98=0{,}9702$.
+				\item \textbf{Hai linh kiện mắc song song.}\\
+				Xác suất để ít nhất một linh kiện không hỏng là:
+				$$\mathrm{P}	(A \cup B)=\mathrm{P}(A)+\mathrm{P}(B)-\mathrm{P}(A \cap B) = 0{,}99+0{,}98-0{,}9702=0{,}9998.$$
+			\end{enumerate}
+		}
+	\end{bt}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}\\
+	\textit{Thí sinh chọn một đáp án đúng trong số 4 đáp án được đưa ra.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+	\Opensolutionfile{ans}[ans/ans-Chuong6-Bai1-Dang4]
+	
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5N1-2]
+		Cho hai biến cố $A$ và $B$ có $ \mathrm{P}(B)=0{,}6$ và $\mathrm{P}(A|B)=0{,}5$. Giá trị của $\mathrm{P}(AB)$ là
+		\choice
+		{\True $0.3$}
+		{$0.4$}
+		{$0.5$}
+		{$0.2$}
+		\loigiai{
+			$\mathrm{P}(AB) = \mathrm{P}(A\mid B) \mathrm{P}(B) = 0.5 \cdot 0.6 = 0.3$
+		}
+	\end{ex}
+	
+	
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5H1-4]
+		Cho hai biến cố $A$ và $B$ có $ \mathrm{P}(B)=0{,}6$ và $\mathrm{P}(A|B)=0{,}5$. Giá trị của $\mathrm{P}(\overline{A}B)$ là
+		\choice
+		{\True $0.3$}
+		{$0.4$}
+		{$0.5$}
+		{$0.2$}
+		\loigiai{
+			$\mathrm{P}(\overline{A}B) = \mathrm{P}(B) - \mathrm{P}(A\mid B) \mathrm{P}(B) = 0.6 - 0.5 \cdot 0.6 = 0.3$
+		}
+	\end{ex}
+	
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5H1-4]
+		Bạn Nam chuẩn bị đi tham quan một hòn đảo trong hai ngày thứ Bảy và Chủ nhật. Ở hòn đảo đó, mỗi ngày chỉ có nắng hoặc mưa, nếu một ngày là nắng thì khả năng xảy ra mưa ở ngày tiếp theo là $10 \%$, còn nếu một ngày là mưa thì khả năng ngày hôm sau vẫn mưa là $40 \%$. Theo dự báo thời tiết, xác suất trời sẽ nắng vào thứ Bảy là $0{,}7$. Xác suất trời mưa cả hai ngày thứ Bảy và Chủ nhật là:
+		\choice
+		{$0.03$}
+		{$0.06$}
+		{\True $0.12$}
+		{$0.18$}
+		\loigiai{
+			Gọi $A$ là biến cố \lq\lq Ngày thứ Bảy trời mưa\rq\rq  và $B$ là biến cố \lq\lq Ngày Chủ nhật trời mưa\rq\rq.\\
+			Ta có $\mathrm{P}(A)=1-0{,}7 = 0{,}3  ; \mathrm{P}(B \mid A)=0{,}4 ; \mathrm{P}(B \mid \overline{A})=0{,}3$.\\
+			Áp dụng công thức nhân xác suất, ta có xác suất trời mưa vào thứ Bảy và trời mưa vào Chủ nhật là
+			$$
+			\mathrm{P}(A B)=\mathrm{P}(A) \mathrm{P}(B \mid A)=0{,}3 \cdot 0{,}4=0{,}12 .
+			$$
+		}
+	\end{ex}
+	
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5H1-4]
+		Một doanh nghiệp trước khi xuất khẩu áo sơ mi phải qua hai lần kiểm tra chất lượng sản phẩm, nếu cả hai lần đều đạt thì chiếc áo đó mới đủ tiêu chuẩn xuất khẩu. Biết rằng bình quân $98\%$ sản phẩm làm ra qua được lần kiểm tra thứ nhất và $95\%$ sản phẩm qua được lần kiểm tra thứ nhất sẽ tiếp tục qua được lần kiểm tra thứ hai. Tính xác suất để một chiếc áo sơ mi đủ tiêu chuẩn xuất khẩu (làm tròn đến hàng phần trăm).
+		\choice
+		{$0{,}98$}
+		{$0{,}95$}
+		{\True $0{,}93$}
+		{$0{,}94$}
+		\loigiai{
+			$A$ là biến cố \lq\lq sản phẩm qua được lần kiểm tra thứ nhất\rq\rq.\\
+			$B$ là biến cố \lq\lq sản phẩm qua được lần kiểm tra thứ hai\rq\rq.\\
+			Bài toán yêu cầu tính xác suất của biến cố $A\cap B$, tức là sản phẩm vừa qua được lần kiểm tra thứ nhất, và sau đó qua được lần kiểm tra thứ hai.\\
+			Xác suất của $A$ là $\mathrm{P}(A)=0{,}98$.\\
+			Xác suất của $B$ khi đã qua được $A$ là $\mathrm{P}(B \mid A)=0{,}95$.\\
+			Áp dụng công thức xác suất có điều kiện, ta có:
+			$$\mathrm{P}(A \cap B)=\mathrm{P}(A)\cdot \mathrm{P}(B \mid A)=0{,}98\cdot 0{,}95=0{,}931.$$
+			Vậy, xác suất để một chiếc áo sơ mi đủ tiêu chuẩn xuất khẩu là $93{,}1\%$
+		}
+	\end{ex}
+	\Closesolutionfile{ans}
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM ĐÚNG SAI}\\
+	\textit{Trong mỗi ý của mỗi câu, thí sinh chọn đúng hoặc sai}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\Opensolutionfile{ansbook}[Ansbook/2111-TF]
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5H1-4]
+		Cho hai biên cố $A$ và $B$ có $\mathrm{P}(A) = 0{,}3$ và $\mathrm{P}(B\mid A = 0{,}7)$. Mỗi phát biểu dưới đây đúng hay sai?
+		\choiceTF[t]
+		{\True $\mathrm{P}(\overline{A}) = 0{,}7$}
+		{$ \mathrm{P}(A\overline{B}) = 1-\mathrm{P}(AB)$}
+		{$\mathrm{P}(BA) = 0{,}12$}
+		{$\mathrm{P}(A\overline{B})) = 0{,}18$}
+		\loigiai{
+			\begin{itemchoice}
+				\itemch $\mathrm{P}(\overline{A}) = 1 - \mathrm{P}(A) = 1 - 0{,}3 = 0{,}7$.
+				\itemch $\mathrm{P}(A\overline{B}) = \mathrm{P}(A)-\mathrm{P}(AB)$
+				\itemch $\mathrm{P}(BA) = \mathrm{P}(B \mid A) \mathrm{P}(A) = 0{,}7 \cdot 0{,}3 = 0{,}21.$
+				\itemch $\mathrm{P}(A \overline{B}) = \mathrm{P}(A)-\mathrm{P}(AB) = 0{,}3 - \cdot 0{,}21 = 0{,}09$
+				
+			\end{itemchoice}
+		}
+	\end{ex}
+	
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5H1-4]
+		Cho hai con xúc xắc cân đối và đồng chất. Gieo lần lượt từng xúc xắc trong hai xúc xắc đó. Mỗi phát biểu dưới đây đúng hay sai?\\
+		\choiceTF[t]
+		{Xác suất xúc sắc thứ nhất xuất hiện mặt 4 chấm là $\dfrac{4}{6}$}
+		{Xác suất tổng số chấm xuất hiện trên hai xúc sắc bằng 6 là $\dfrac{1}{6}$}
+		{\True Xác suất tổng số chấm xuất hiện trên hai xúc xắc bằng $6$, biết rằng xúc xắc thứ nhất  xuất hiện mặt $4$ chấm là $\dfrac{1}{36}$}
+		{\True Xác suất tổng số chấm xuất hiện trên hai xúc xắc là số chẵn, biết rằng xúc xắc thứ nhất xuất hiện mặt 4 chấm là $\dfrac{1}{12}$}
+		\loigiai{
+			Gọi $A$ là biến cố \lq\lq xúc xắc thứ nhất xuất hiện mặt $4$ chấm\rq\rq ~,\\
+			$B$ là biến cố \lq\lq tổng số chấm xuất hiện trên hai xúc xắc bằng $6$\rq\rq \\
+			$C$ là biến cố \lq\lq tổng số chấm xuất hiện trên hai xúc xắc là số chẵn\rq\rq \\
+			\begin{itemchoice}
+				\itemch 	Xác suất của $A$ là $\mathrm{P}(A)$ là xác suất để xúc xắc thứ nhất xuất hiện mặt $4$ chấm. Vì xúc xắc cân đối và đồng chất, nên $\mathrm{P}(A)=\dfrac{1}{6}.$
+				\itemch Xác suất của $B$ là $\mathrm{P}(B)=\dfrac{5}{36}.$
+				\itemch 	Xác suất của $B$ khi biết $A$ đã xảy ra là  $\mathrm{P}(B \mid A)$. Trong trường hợp này, để tổng số chấm là $6$, xúc xắc thứ hai phải xuất hiện mặt $2$ chấm. Do đó, $\mathrm{P}(B \mid A)=\dfrac{1}{6}$.\\
+				Vậy, theo công thức nhân xác suất, ta có: $\mathrm{P}(A  B)=\mathrm{P}(B \mid A)\cdot \mathrm{P}(A)=\dfrac{1}{6}\cdot \dfrac{1}{6}=\dfrac{1}{36}.$
+				\itemch $\mathrm{P}(C A) = \mathrm{P}(C\mid A) \mathrm{P}(A) = \dfrac{3}{6} \cdot \dfrac{1}{6} = \dfrac{1}{12}$
+			\end{itemchoice}	
+		}
+	\end{ex}
+	
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5H1-4]
+		Bạn An phải thực hiện hai thí nghiệm liên tiếp. Thí nghiệm thứ nhất có xác suất thành công là 0,7. Nếu thí nghiệm thứ nhất thành công thì xác suất thành công của thí nghiệm thứ hai là 0,9. Nếu thí nghiệm thứ nhất không thành công thì xác suất thành công của thí nghiệm thứ hai chỉ là 0,4. Mỗi phát biểu dưới đây đúng hay sai?\\
+		\choiceTF[t]
+		{\True Xác suất để cả hai thí nghiệm đều thành công là $0{,}63$}
+		{Xác suất để cả hai thí nghiệm đều không thành công là $0{,}12$}
+		{\True Xác suất để thí nghiệm thứ nhất thành công và thí nghiệm thứ hai không thành công là $0{,}07$}
+		{Xác suất để thí nghiệm thứ nhất không thành công và thí nghiệm thứ hai thành công là $0{,}18$}
+		\loigiai{
+			Ta có sơ đồ hình cây
+			\begin{center}
+				\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+					%		\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+					\path
+					(0,0) coordinate (0) node[above=3mm] {TN}
+					+(-2,-3) coordinate (11) node[left=3mm] {TB1}
+					+(2,-3) coordinate (12) node[right=3mm] {TC1}
+					(11)+(-1,-3) coordinate (21) node[below=3mm] {TB2} node[below=9mm] {TB1-TB2}
+					+(1,-3) coordinate (22) node[below=3mm] {TC2} node[below=9mm] {TB1-TC2}
+					(12)+(-1,-3) coordinate (23) node[below=3mm] {TB2} node[below=9mm] {TC1-TB2}
+					+(1,-3) coordinate (24) node[below=3mm] {TC2} node[below=9mm] {TC1-TC2}
+					(0)--(11) node[midway,left=3mm] {$\dfrac{3}{10}$}
+					(0)--(12) node[midway,right=3mm] {$\dfrac{7}{10}$}
+					(11)--(21) node[midway,left=2mm] {$\dfrac{6}{10}$}
+					(11)--(22) node[midway,right=2mm] {$\dfrac{4}{10}$}
+					(12)--(23) node[midway,left=2mm] {$\dfrac{1}{10}$}
+					(12)--(24) node[midway,right=2mm] {$\dfrac{9}{10}$}
+					;
+					\draw (11)--(0)--(12)
+					(21)--(11)--(22)
+					(23)--(12)--(24)
+					;
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = yellow!60, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (0) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = black, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (11) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = cyan, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (12) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = black, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (21) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = cyan, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (22) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = black, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (23) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = cyan, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (24) {};
+				\end{tikzpicture}
+			\end{center}
+			\begin{enumerate}[a)]
+				\item Xác suất cả hai thí nghiệm đều thành công là $$\dfrac{7}{10}\cdot \dfrac{9}{10}=\dfrac{63}{100}.$$
+				\item Xác suất cả hai thí nghiệm đều không thành công là $$\dfrac{3}{10}\cdot \dfrac{6}{10}=\dfrac{18}{100}.$$
+				\item Xác suất thí nghiệm thứ nhất thành công và thí nghiệm thứ hai không thành công là $$\dfrac{7}{10}\cdot \dfrac{1}{10}=\dfrac{7}{100}.$$
+				
+				\item Xác suất thí nghiệm thứ nhất không thành công và thí nghiệm thứ hai thành công là $$\dfrac{3}{10}\cdot \dfrac{4}{10}=\dfrac{12}{100}.$$
+			\end{enumerate}		
+		}
+	\end{ex}
+	
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5H1-4]
+		Một loại bệnh di truyền có xác suất mắc phải là $0{,}05 \%$. Nếu mẹ mắc bệnh thì xác suất di truyền sang con là $90\%$. Nếu mẹ không mắc bệnh thì xác suất con bị bệnh chỉ là $1 \%$. Mỗi phát biểu dưới đây đúng hay sai?\\
+		\choiceTF[t]
+		{Xác suất để cả hai mẹ con đều mắc bệnh là $45\%$}
+		{Xác suất để cả hai mẹ con đều không mắc bệnh là $99\%$}
+		{\True Xác suất nếu mẹ mắc bệnh nhưng con không mắc bệnh là $0{,}005 \%$}
+		{xác suất nệu mẹ không mắc bệnh nhưng con mắc bệnh là $1 \%$}
+		\loigiai{
+			Gọi A là biến cố "Mẹ bị mắc bệnh" và B là biến cố "Con bị mắc bệnh".\\
+			Ta có sơ đồ hình cây
+			\begin{center}
+				\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+					%		\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+					\path
+					(0,0) coordinate (0) node[above=3mm] {}
+					+(-2,-3) coordinate (11) node[left=3mm] {$A$}
+					+(2,-3) coordinate (12) node[right=3mm] {$\overline{A}$}
+					(11)+(-1,-3) coordinate (21) node[below=3mm] {$B$} node[below=9mm] {$AB$}
+					+(1,-3) coordinate (22) node[below=3mm] {$\overline{B}$} node[below=9mm] {$A\overline{B}$}
+					(12)+(-1,-3) coordinate (23) node[below=3mm] {$B$} node[below=9mm] {$\overline{A}B$}
+					+(1,-3) coordinate (24) node[below=3mm] {$\overline{B}$} node[below=9mm] {$\overline{A}\overline{B}$}
+					(0)--(11) node[midway,left=3mm] {$0,05 \%$}
+					(0)--(12) node[midway,right=3mm] {$99{,}95 \%$}
+					(11)--(21) node[midway,left=2mm] {$90\%$}
+					(11)--(22) node[midway,right=2mm] {$10\%$}
+					(12)--(23) node[midway,left=2mm] {$1\%$}
+					(12)--(24) node[midway,right=2mm] {$99\%$}
+					;
+					\draw (11)--(0)--(12)
+					(21)--(11)--(22)
+					(23)--(12)--(24)
+					;
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = yellow!60, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (0) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = black, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (11) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = cyan, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (12) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = black, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (21) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = cyan, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (22) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = black, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (23) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = cyan, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (24) {};
+				\end{tikzpicture}
+			\end{center}
+			\begin{enumerate}[a)]
+				\item Xác suất cả mẹ con đều mắc bệnh là $$0{,}05\% \cdot 90 \% = 0{,}045\%.$$
+				\item Xác suất cả hai mẹ con đều không mắc bệnh là $$99{,}95 \% \cdot 99\% = 98{,}9505 \%.$$
+				\item Xác suất mẹ mắc bệnh nhưng con không mắc bệnh là $$0{,}05 \% \cdot 10 \% = 0{,}005 \%.$$			
+				\item Xác suất mẹ không mắc bệnh nhưng con mắc bệnh là $$99{,}95 \% \cdot 1\% = 0{,}9995 \%.$$
+			\end{enumerate}		
+		}
+	\end{ex}
+	
+	\Closesolutionfile{ans}
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP TRẮC NGHIỆM TRẢ LỜI NGẮN}\\
+	\textit{Thí sinh trả lời ngắn.}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+	\Opensolutionfile{ans}[ans/ans-SA-Chuong6-Bai1-Dang4]
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5V1-4]
+		Kết quả khảo sát những bệnh nhân bị tai nạn xe máy về mối liên hệ giữa việc đội mũ bảo hiểm và khả năng bị chấn thương vùng đầu cho thấy:\\
+		- Tỉ lệ bệnh nhân bị chấn thương vùng đầu khi gặp tai nạn là $80 \%$;\\
+		- Tỉ lệ bệnh nhân đội mũ bảo hiểm đúng cách khi gặp tai nạn là $90 \%$;\\
+		- Tỉ lệ bệnh nhân đội mũ bảo hiểm đúng cách bị chấn thương vùng đầu là $18 \%$.\\
+		Hỏi theo kết quả điều tra trên, việc đội mũ bảo hiểm đúng cách sẽ làm giảm khả năng bị chấn thương vùng đầu bao nhiêu lần (làm tròn đến hàng phần mười)?\\
+		\shortans{$4{,}6$}
+		\loigiai{
+			Gọi $A$ là biến cố: \lq\lq Bệnh nhân bị chấn thương vùng đầu khi gặp tai nạn\rq\rq\, và B là biến cố: \lq\lq Bệnh nhân đội mũ bảo hiểm đúng cách khi gặp tai nạn\rq\rq.\\
+			Theo đề bài ta có $\mathrm{P}(A)=0{,}8, \mathrm{P}(B)=0{,}9, \mathrm{P}(B|A)=0.18$.\\
+			Suy ra $\mathrm{P}(B|A)=\dfrac{\mathrm{P}(AB)}{\mathrm{P}(A)}\Rightarrow \mathrm{P}(AB)=\mathrm{P}(A)\cdot \mathrm{P}(B|A)=0{,}8\cdot 0{,}18=0{,}144$.\\
+			Vì $A\overline{B}$ và $AB$ là hai biến cố xung khắc nên $A\overline{B}\cup AB=A$.\\
+			Suy ra $\mathrm{P}(\overline{B}A)=\mathrm{P}(A)-\mathrm{P}(AB)=0{,}8-0{,}144=0{,}656$.\\
+			Ta có  $\mathrm{P}(\overline{B}|A)=\dfrac{\mathrm{P}(\overline{B}A)}{\mathrm{P}(A)}=\dfrac{0{,}656}{0{,}8}=0{,}82$.
+			Khi đó  $\dfrac{\mathrm{P}(\overline{B}|A)}{\mathrm{P}(B|A)}=\dfrac{0{,}82}{0{{,}18}} = \dfrac{41}{9} \approx 4{,}6$.\\
+			Như vậy việc đội mũ bảo hiểm đúng cách sẽ làm giảm khả năng chấn thương vùng đầu xuống $4{,}6$ lần.
+		}
+	\end{ex}
+	
+	\begin{ex}%[BG12-4in1, Võ Thành Huấn]%[2D5V1-4]
+		Trong một túi có một số chiếc kẹo cùng loại, chỉ khác màu, trong đó có 6 cái kẹo màu cam, còn lại là kẹo màu vàng. Hà lấy ngẫu nhiên một cái kẹo từ trong túi, không trả lại.
+		Sau đó Hà lại lấy ngẫu nhiên thêm một cái kẹo khác từ trong túi. Biết rằng xác suất Hà lấy được cả hai cái kẹo màu cam là $\dfrac{1}{3}$. Hỏi ban đầu trong túi có bao nhiêu cái kẹo?
+		\shortans{$10$}
+		\loigiai{
+			Gọi số kẹo là $x~(x>6)$.\\
+			Số kẹo màu vàng là $x-6$.\\
+			Khi Hà lấy được chiếc kẹo màu cam thì số kẹo trong túi là $x-1$ và số kẹo cam còn lại trong túi là 5 cái.\\
+			Ta có sơ đồ cây
+			\begin{center}
+				\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+					%			\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+					\path
+					(0,0) coordinate (0) node[above=3mm] {Túi kẹo}
+					+(-2,-3) coordinate (11) node[left=3mm] {C}
+					+(2,-3) coordinate (12) node[right=3mm] {V}
+					(11)+(-1,-3) coordinate (21) node[below=3mm] {C} node[below=9mm] {CC}
+					+(1,-3) coordinate (22) node[below=3mm] {V} node[below=9mm] {CV}
+					(12)+(-1,-3) coordinate (23) node[below=3mm] {C} node[below=9mm] {VC}
+					+(1,-3) coordinate (24) node[below=3mm] {V} node[below=9mm] {VV}
+					(0)--(11) node[midway,left=3mm] {$\dfrac{6}{x}$}
+					(0)--(12) node[midway,right=3mm] {$\dfrac{x-6}{x}$}
+					(11)--(21) node[midway,left=2mm] {$\dfrac{5}{x-1}$}
+					(11)--(22) node[midway,right=2mm] {$\dfrac{x-6}{x-1}$}
+					(12)--(23) node[midway,left=2mm] {$\dfrac{6}{x-1}$}
+					(12)--(24) node[midway,right=2mm] {$\dfrac{x-7}{x-1}$}
+					;
+					\draw (11)--(0)--(12)
+					(21)--(11)--(22)
+					(23)--(12)--(24)
+					;
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = yellow!50!orange, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (0) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill=orange, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (11) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = yellow, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (12) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = orange, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (21) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = yellow, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (22) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = orange, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (23) {};
+					\node[circle, line width = .2 mm, draw = black, text = black, fill = yellow, anchor = center, outer sep = 0pt, minimum size = .2cm] (c) at (24) {};
+				\end{tikzpicture}
+			\end{center}
+			Xác suất để Hà lấy được cả hai cái kẹo màu cam là
+			$$
+			\dfrac{6}{x}\cdot  \dfrac{5}{x-1}=\dfrac{1}{3} \Rightarrow x^2-x-90=0 \Rightarrow \hoac{&x=-9~\text{(loại)}\\&x=10~\text{thỏa mãn}.}
+			$$
+			Vậy ban đầu trong túi có 10 cái kẹo.
+		}
+	\end{ex}
+	\Closesolutionfile{ans}

@@ -1,0 +1,214 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{DẤU CỦA TAM THỨC BẬC HAI \\ BẤT PHƯƠNG TRÌNH BẬC HAI MỘT ẨN}
+	{\chuyende}
+	{1.1.5.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+\subsubsection{Dấu của tam thức bậc hai}
+\begin{kttt}
+	\begin{itemize}
+		\item Tam thức bậc hai (đối với $x$) là biểu thức có dạng $ax^2+bx+c$, trong đó $a$, $b$, $c$ là những số thực cho trước (với $a \ne 0$), được gọi là các hệ số của tam thức bậc hai.
+	\end{itemize}
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Người ta thường viết $f(x)=ax^2+bx+c$.
+		\item Nghiệm của phương trình bậc hai $ax^2+bx+c=0$ cũng được gọi là nghiệm của tam thức bậc hai  $ax^2+bx+c$;  $\Delta=b^2-4ac$ và $\Delta'=b'^2-ac$ tương ứng được gọi là biệt thức và biệt thức thu gọn của tam thức bậc hai. 
+	\end{itemize}
+\end{luuy}
+\begin{kttt}[Định lí về dấu của tam thức bậc hai]
+	\begin{itemize}
+		\item Cho tam thức bậc hai $f(x)=ax^2+bx+c$ ($a \ne 0$).
+		\begin{itemize}
+			\item Nếu $\Delta<0$ thì $f(x)$ cùng dấu với hệ số $a$ với mọi $x \in \mathbb{R}$.
+			\item Nếu $\Delta=0$ thì $f(x)$ cùng dấu với hệ số $a$ với mọi $x\in\mathbb{R}\setminus\left\{\dfrac{-b}{2a}\right\}$, khi đó ta có $f\left( -\dfrac{b}{2a}\right)=0$.
+			\item Nếu $\Delta>0$ thì $f(x)$ có hai nghiệm phân biệt $x_1$ và $x_2$ $(x_1<x_2)$. Khi đó: 
+			\begin{enumerate}
+				\item $f(x)$ cùng dấu với hệ số $a$ với mọi $x\in (-\infty;x_1)\cup (x_2;+\infty)$; 
+				\item $f(x)$ trái dấu với hệ số $a$ với mọi $x \in (x_1;x_2)$.
+			\end{enumerate}
+		\end{itemize}
+	\end{itemize}
+	
+\end{kttt}
+\begin{luuy}
+	\begin{itemize}
+		\item Trong Định lí về dấu của tam thức bậc hai có thể thay  $\Delta$ bởi  $\Delta'$.
+		\item Chúng ta nên nhớ câu sau khi xét dấu tam thức bậc hai: \lq\lq \emph{trong trái, ngoài cùng.}\rq\rq
+		\item Khi gặp tam thức bậc hai, trước khi xét dấu chúng ta nên kiểm tra nhanh những mục sau.
+		\begin{itemize}
+			\item Tích $a\cdot c<0$
+			\item $a+b+c=0 \Rightarrow$ tam thức bậc hai có hai nghiệm $x_1=1$ và $x_2=\dfrac{c}{a}$.
+			\item $a-b+c=0 \Rightarrow$ tam thức bậc hai có hai nghiệm $x_1=-1$ và $x_2=-\dfrac{c}{a}$.
+		\end{itemize}
+	\end{itemize}
+\end{luuy}
+\subsubsection{Mối quan hệ giữa dấu của tam thức bậc hai với dấu của hệ số $a$ trong từng trường hợp  của $\Delta$}
+\begin{center}
+	\emph{\textit{Trường hợp $a>0$}}
+\end{center}
+{\everymath{}\color{black}
+\begin{tabular}{|>{\centering\arraybackslash}m{1.5cm}|>{\centering\arraybackslash}m{4.5cm}|>{\centering\arraybackslash}m{4.5cm}|>{\centering\arraybackslash}m{4.5cm}|}
+	\hline
+	\color{magenta}$\Delta$
+	&	\color{magenta}$\Delta<0$ &	\color{magenta}$\Delta=0$ &	\color{magenta}$\Delta>0$
+	\\
+	\hline
+	Dạng đồ thị
+	& \begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{-1}\def\xmax{3}\def\ymin{-0.5}\def\ymax{4}
+		\draw[->] (\xmin-0.2,0)--(\xmax+0.2,0) node[below,magenta] {\footnotesize $x$};
+		\draw[->] (0,\ymin-0.2)--(0,\ymax+0.2) node[right,magenta] {\footnotesize $y$};
+		\draw (0,0) node [below left,magenta] {\footnotesize $O$};
+		\foreach \x in {}\draw (\x,0.1)--(\x,-0.1) node [below,magenta] {\footnotesize $\x$};
+		\foreach \y in {}\draw (0.1,\y)--(-0.1,\y) node [left,magenta] {\footnotesize $\y$};
+		\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+		\draw[thick,smooth,samples=200,domain=\xmin:\xmax] plot (\x,{1*((\x)^2)+-2*\x+3/2});
+	\end{tikzpicture}&\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{-1}\def\xmax{3}\def\ymin{-0.5}\def\ymax{4}
+		\draw[->] (\xmin-0.2,0)--(\xmax+0.2,0) node[below,magenta] {\footnotesize $x$};
+		\draw[->] (0,\ymin-0.2)--(0,\ymax+0.2) node[right,magenta] {\footnotesize $y$};
+		\draw (0,0) node [below left,magenta] {\footnotesize $O$};
+		\draw (1,0) node [below,magenta] {\footnotesize $-\dfrac{b}{2a}$};
+		\foreach \x in {}\draw (\x,0.1)--(\x,-0.1) node [below] {\footnotesize $\x$};
+		\foreach \y in {}\draw (0.1,\y)--(-0.1,\y) node [left] {\footnotesize $\y$};
+		\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+		\draw[thick,smooth,samples=200,domain=\xmin:\xmax] plot (\x,{1*((\x)^2)+-2*\x+1});
+	\end{tikzpicture} &\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{-0.5}\def\xmax{3.5}\def\ymin{-0.5}\def\ymax{4}
+		\draw[->] (\xmin-0.2,0)--(\xmax+0.2,0) node[below,magenta] {\footnotesize $x$};
+		\draw[->] (0,\ymin-0.2)--(0,\ymax+0.2) node[right,magenta] {\footnotesize $y$};
+		\draw (0,0) node [below left,magenta] {\footnotesize $O$};
+		\draw (1,0) node [below left,magenta] {\footnotesize $x_1$};
+		\draw (2,0) node [below right,magenta] {\footnotesize $x_2$};
+		\foreach \x in {}\draw (\x,0.1)--(\x,-0.1) node [below,magenta] {\footnotesize $\x$};
+		\foreach \y in {}\draw (0.1,\y)--(-0.1,\y) node [left,magenta] {\footnotesize $\y$};
+		\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+		\draw[thick,smooth,samples=200,domain=\xmin:\xmax] plot (\x,{1*((\x)^2)+-3*\x+2});
+	\end{tikzpicture}
+	\\
+	\hline
+	Vị trí của đồ thị so với trục \textcolor{magenta}{$Ox$}
+	&Đồ thị nằm hoàn toàn phía trên trục \textcolor{magenta}{$Ox$} &Đồ thị nằm  phía trên trục \textcolor{magenta}{$Ox$} và tiếp xúc với trục \textcolor{magenta}{$Ox$} tại điểm có hoành độ \textcolor{magenta}{$x=-\dfrac{b}{2a}$} &Đồ thị nằm phía trên trục \textcolor{magenta}{$Ox$} khi \textcolor{magenta}{$x<x_1$} hoặc \textcolor{magenta}{$x>x_2$}.\newline
+	Đồ thị nằm phía dưới trục \textcolor{magenta}{$Ox$} khi \textcolor{magenta}{$x_1<x<x_2$}
+	\\
+	\hline
+\end{tabular}
+}
+\begin{center}
+	\emph{\textit{Trường hợp $a<0$}}
+\end{center}
+{\everymath{}\color{black}
+\begin{tabular}{|>{\centering\arraybackslash}m{1.5cm}|>{\centering\arraybackslash}m{4.5cm}|>{\centering\arraybackslash}m{4.5cm}|>{\centering\arraybackslash}m{4.5cm}|}
+	\hline
+	\color{magenta}$\Delta$
+	&	\color{magenta}$\Delta<0$ &	\color{magenta}$\Delta=0$ &	\color{magenta}$\Delta>0$
+	\\
+	\hline
+	Dạng đồ thị
+	& \begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{-1}\def\xmax{3}\def\ymin{-4}\def\ymax{0.5}
+		\draw[->] (\xmin-0.2,0)--(\xmax+0.2,0) node[below,magenta] {\footnotesize $x$};
+		\draw[->] (0,\ymin-0.2)--(0,\ymax+0.2) node[right,magenta] {\footnotesize $y$};
+		\draw (0,0) node [below left,magenta] {\footnotesize $O$};
+		\foreach \x in {}\draw (\x,0.1)--(\x,-0.1) node [below,magenta] {\footnotesize $\x$};
+		\foreach \y in {}\draw (0.1,\y)--(-0.1,\y) node [left,magenta] {\footnotesize $\y$};
+		\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+		\draw[thick,smooth,samples=200,domain=\xmin:\xmax] plot (\x,{-1*((\x)^2)+2*\x-3/2});
+	\end{tikzpicture}&\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{-1}\def\xmax{3}\def\ymin{-4}\def\ymax{0.5}
+		\draw[->] (\xmin-0.2,0)--(\xmax+0.2,0) node[below,magenta] {\footnotesize $x$};
+		\draw[->] (0,\ymin-0.2)--(0,\ymax+0.2) node[right,magenta] {\footnotesize $y$};
+		\draw (0,0) node [below left,magenta] {\footnotesize $O$};
+		\draw (1,0) node [above,magenta] {\footnotesize $-\dfrac{b}{2a}$};
+		\foreach \x in {}\draw (\x,0.1)--(\x,-0.1) node [below,magenta] {\footnotesize $\x$};
+		\foreach \y in {}\draw (0.1,\y)--(-0.1,\y) node [left,magenta] {\footnotesize $\y$};
+		\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+		\draw[thick,smooth,samples=200,domain=\xmin:\xmax] plot (\x,{-1*((\x)^2)+2*\x-1});
+	\end{tikzpicture} &\begin{tikzpicture}[scale=1, font=\footnotesize, line join=round, line cap=round, >=stealth]
+		\def\xmin{-0.5}\def\xmax{3.5}\def\ymin{-3}\def\ymax{0.5}
+		\draw[->] (\xmin-0.2,0)--(\xmax+0.2,0) node[below,magenta] {\footnotesize $x$};
+		\draw[->] (0,\ymin-0.2)--(0,\ymax+0.2) node[right,magenta] {\footnotesize $y$};
+		\draw (0,0) node [below left,magenta] {\footnotesize $O$};
+		\draw (1,0) node [above left,magenta] {\footnotesize $x_1$};
+		\draw (2,0) node [above right,magenta] {\footnotesize $x_2$};
+		\foreach \x in {}\draw (\x,0.1)--(\x,-0.1) node [below,magenta] {\footnotesize $\x$};
+		\foreach \y in {}\draw (0.1,\y)--(-0.1,\y) node [left,magenta] {\footnotesize $\y$};
+		\clip (\xmin,\ymin) rectangle (\xmax,\ymax);
+		\draw[thick,smooth,samples=200,domain=\xmin:\xmax] plot (\x,{-1*((\x)^2)+3*\x+-2});
+	\end{tikzpicture}
+	\\
+	\hline
+	Vị trí của đồ thị so với trục \textcolor{magenta}{$Ox$}
+	&Đồ thị nằm hoàn toàn phía dưới trục \textcolor{magenta}{$Ox$} &Đồ thị nằm  phía dưới trục \textcolor{magenta}{$Ox$} và tiếp xúc với trục \textcolor{magenta}{$Ox$} tại điểm có hoành độ \textcolor{magenta}{$x=-\dfrac{b}{2a}$} &Đồ thị nằm phía dưới trục \textcolor{magenta}{$Ox$} khi \textcolor{magenta}{$x<x_1$}  hoặc \textcolor{magenta}{$x>x_2$}.\newline
+	Đồ thị nằm phía trên trục \textcolor{magenta}{$Ox$} khi \textcolor{magenta}{$x_1<x<x_2$}
+	\\
+	\hline
+\end{tabular}
+}
+%
+\subsubsection{Bất phương trình bậc hai}
+\begin{kttt}[Định nghĩa]
+	\begin{itemize}
+		\item Bất phương trình bậc hai ẩn $x$ là bất phương trình dạng $ax^2 + bx + c < 0$\\
+		(hoặc $ax^2 + bx + c \leq 0$, $ax^2 + bx + c > 0$, $ax^2 + bx + c \geq 0$),\\
+		trong đó $a$, $b$, $c$ là những số thực đã cho, $a \ne 0$.
+	\end{itemize}
+\end{kttt}
+
+\begin{kttt}[Giải bất phương trình bậc hai một ẩn]
+\begin{listEX}[1]
+	\item $ax^2 + bx + c > 0$ là tìm các khoảng mà trong đó $f(x) = ax^2 + bx + c$ có \emph{dấu không âm} (lớn hơn hoặc bằng $0$).
+	\item $ax^2 + bx + c < 0$ là tìm các khoảng mà trong đó $f(x) = ax^2 + bx + c$ có \emph{dấu âm}.
+	\item $ax^2 + bx + c \leq 0$ là tìm các khoảng mà trong đó $f(x) = ax^2 + bx + c$ có \emph{dấu không dương} (bé hơn hoặc bằng $0$).
+\end{listEX}
+\end{kttt}
+\begin{nx}
+	\begin{itemize}
+		\item Để giải bất phương trình bậc hai một ẩn ta dựa vào việc xét dấu tam thức.
+		\begin{listEX}[1]
+			\item Xét dấu vế trái.
+			\item Từ bảng xét dấu lựa chọn giá trị của $x$ để thỏa mãn bất phương trình.
+		\end{listEX}
+		\item Khi giải bất phương trình bậc hai ta cần chú ý đến dấu của $a$ và dấu của bất phương trình.
+		\item Nếu hệ số $a$ liên quan tới tham số $m$ ta cần chia hai trường hợp
+		\begin{listEX}[2]
+			\item Trường hợp 1: $a=0$.
+			\item Trường hợp 2: $a\ne 0$.
+		\end{listEX}
+	\end{itemize}
+\end{nx}
+\subsubsection{Điều kiện để bất phương trình bậc hai thỏa mãn với mọi giá trị của $x\in \mathbb{R}$}
+\begin{itemize}
+	\item Cho tam thức bậc hai $f(x) = ax^2 + bx + c$ ($a \ne 0$). Đặt $\Delta = b^2 - 4ac$.
+	\begin{listEX}[2]
+		\item $f(x) > 0,\ \forall x \in \mathbb{R} \Leftrightarrow 
+		\heva{&a > 0 \\ &\Delta < 0.}$
+		\item $f(x) < 0,\ \forall x \in \mathbb{R} \Leftrightarrow 
+		\heva{&a < 0 \\ &\Delta < 0.}$
+		\item $f(x) \geq 0,\ \forall x \in \mathbb{R} \Leftrightarrow 
+		\heva{&a > 0 \\ &\Delta \leq 0.}$
+		\item $f(x) \leq 0,\ \forall x \in \mathbb{R} \Leftrightarrow 
+		\heva{&a < 0 \\ &\Delta \leq 0.}$
+	\end{listEX}
+	\item Bất phương trình vô nghiệm
+	\begin{listEX}[1]
+		\item $f(x) > 0$ \emph{vô nghiệm} $\Leftrightarrow f(x) \leq 0,\ \forall x \in \mathbb{R} \Leftrightarrow 
+		\heva{&a < 0 \\ &\Delta \leq 0.}$
+		\item $f(x) \geq 0$ \emph{vô nghiệm} $\Leftrightarrow f(x) < 0,\ \forall x \in \mathbb{R} \Leftrightarrow 
+		\heva{&a < 0 \\ &\Delta < 0.}$
+		\item $f(x) < 0$ \emph{vô nghiệm} $\Leftrightarrow f(x) \geq 0,\ \forall x \in \mathbb{R} \Leftrightarrow 
+		\heva{&a > 0 \\ &\Delta \leq 0.}$
+		\item $f(x) \leq 0$ \emph{vô nghiệm} $\Leftrightarrow f(x) > 0,\ \forall x \in \mathbb{R} \Leftrightarrow 
+		\heva{&a > 0 \\ &\Delta < 0.}$
+	\end{listEX}
+\end{itemize}
+
+
+\end{tomtat}

@@ -1,0 +1,663 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHÉP TRỪ SỐ TỰ NHIÊN}
+	{TOÁN 6 - CẤP ĐỘ A}
+	{\namhoc}
+\end{name}
+
+
+\Opensolutionfile{ansbook}[ans/ansbook]
+\Opensolutionfile{ans}[ans/ansVN]
+\vspace*{.5cm}
+\begin{center}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\subsubsection{Phép trừ số tự nhiên}
+\begin{itemize}
+	\item Phép trừ hai số tự nhiên $a$ và $b$, nếu có số tự nhiên $c$ sao cho $a=b+c$ thì ta có phép trừ $a-b=c$
+	\vspace*{12pt}
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \footnotesize, scale = 1]
+			\def\a{a} %Số hạng thứ nhất
+			\def\b{b} % Số hạng thứ hai
+			\def\c{c} %Tổng
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (1) at (1,2) {$\a$};
+			%Dấu +
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (2) at (3,2) {$-$};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (3) at (5,2) {$\b$};
+			%Dấu bằng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (4) at (7,2) {$=$};
+			%Tổng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 1cm, minimum height = 1cm, rotate = 0] (5) at (9,2) {$\c$};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (6) at (0,0) {Số bị trừ};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (7) at (4,0) {Số trừ};
+			%Số hạng
+			\node[rectangle, line width = .2 mm, rounded corners = 2pt, draw = black, text = black, fill = gray!10, anchor = south west, outer sep = 0pt, minimum width = 3cm, minimum height = 1cm, rotate = 0] (8) at (8,0) {Hiệu};
+			%Mũi tên
+			\draw[-stealth] (6.90)--(1.-90);
+			\draw[-stealth] (7.90)--(3.-90);
+			\draw[-stealth] (8.90)--(5.-90);
+			
+		\end{tikzpicture}
+	\end{center}
+	\item Có thể minh họa phép trừ bằng tia số.
+	\begin{center}
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%		\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+			
+			\def\xmin{0}
+			\def\xmax{10}
+			\draw [->] (\xmin,0)--(\xmax,0) node[below] {$x$};
+			\foreach \x in {0,1,2,3,4,5,6,7,8,9}
+			\draw (\x,0.1)--(\x,-0.1) node [below] {\x};
+			
+			\draw[dashed,orange,|-stealth] (0,1)--++(8,0) node[midway,above] {$8$}; 
+			\draw[dashed,blue,|-stealth] (8,.5)--++(-5,0)node[midway,above] {$5$};
+			\draw[dashed,cyan,|-stealth] (0,-1)--++(3,0) node[midway,below] {$3$};
+		\end{tikzpicture}\\
+		\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+			%		\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+			
+			\def\xmin{0}
+			\def\xmax{10}
+			\draw [->] (\xmin,0)--(\xmax,0) node[below] {$x$};
+			\foreach \x in {0,1,2,3,4,5,6,7,8,9}
+			\draw (\x,0.1)--(\x,-0.1) node [below] {\x};
+			
+			\draw[dashed,orange,|-stealth] (0,1)--++(8,0) node[midway,above] {$8$}; 
+			\draw[dashed,blue,|-stealth] (8,.5)--++(-9,0)node[midway,above] {$9$} node[left] {$\cross$};
+%			\draw[dashed,cyan,|-stealth] (0,-1)--++(3,0) node[midway,below] {$3$};
+		\end{tikzpicture}
+	\end{center}
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Trong tập hợp số tự nhiên, phép trừ $a-b$ chỉ được thực hiện được nếu $a\geq b$, tức là số bị trừ luôn lớn hơn hoặc bằng số trừ.
+	\end{itemize}
+\end{luuy}
+\subsubsection{Tính chất của phép trừ số tự nhiên}
+\begin{itemize}
+	\item Trừ đi $0$: $a-0=a$.
+	\item Hiệu bằng $0$: $a-a=0$.
+	\item Trừ một tổng: Nếu $a\geq b+c$ thì $a-(b+c)=a-b-c$.
+	\item Trừ một hiệu: Nếu $a\geq b-c$ thì  $a-(b-c)=a-b+c$.
+\end{itemize}
+\begin{luuy}
+	\begin{itemize}
+		\item Cho $a$, $b$, $c$ là các số tự nhiên, nếu $a\geq b$ thì $(a+c)-(b+c)=a-b$.
+		\item Cho $a$, $b$, $c$ là các số tự nhiên, nếu $a\geq b$ thì $(a-c)-(b-c)=a-b$.
+	\end{itemize}
+\end{luuy}
+
+\newpage
+\begin{center}
+	{\Huge \fmmfamily BÀI TẬP VÍ DỤ}\\
+	\tikz{\path (0,0)  to [ornament=88] +(0.3\linewidth,0);}
+\end{center}
+\setcounter{dang}{0}
+\begin{dang}{Trừ hai số tự nhiên}
+	\begin{itemize}
+		\item Tính nhẩm.
+		\item Trừ theo cột.
+		\item $\ldots$
+	\end{itemize}
+\end{dang}
+\begin{vd}
+	Đặt tính rồi tính:
+	\begin{listEX}[3]
+		\item $9 - 4$;
+		\item $15 - 8$;
+		\item $53 - 27$;
+		\item $91 - 45$;
+		\item $134 - 52$;
+		\item $428 - 179$;
+		\item $805 - 367$;
+		\item $1\,540 - 635$;
+		\item $6\,218 - 3\,789$;
+		\item $30\,000 - 12\,345$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[3]
+			\item $9 - 4 = 5$;
+			\item $15 - 8 = 7$;
+			\item $53 - 27 = 26$;
+			\item $91 - 45 = 46$;
+			\item $134 - 52 = 82$;
+			\item $428 - 179 = 249$;
+			\item $805 - 367 = 438$;
+			\item $1\,540 - 635 = 905$;
+			\item $6\,218 - 3\,789 = 2\,429$;
+			\item $30\,000 - 12\,345 = 17\,655$.
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{lt}
+	Đặt tính rồi tính:
+	\begin{listEX}[3]
+		\item $8 - 3$;
+		\item $13 - 7$;
+		\item $61 - 25$;
+		\item $74 - 39$;
+		\item $243 - 81$;
+		\item $615 - 382$;
+		\item $903 - 456$;
+		\item $2\,160 - 755$;
+		\item $8\,000 - 4\,321$;
+		\item $41\,234 - 19\,876$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $8 - 3 = 5$;
+			\item $13 - 7 = 6$;
+			\item $61 - 25 = 36$;
+			\item $74 - 39 = 35$;
+			\item $243 - 81 = 162$;
+			\item $615 - 382 = 233$;
+			\item $903 - 456 = 447$;
+			\item $2\,160 - 755 = 1\,405$;
+			\item $8\,000 - 4\,321 = 3\,679$;
+			\item $41\,234 - 19\,876 = 21\,358$.
+		\end{listEX}
+	}
+\end{lt}
+
+\begin{dang}{Minh họa phép trừ hai hay nhiều số tự nhiên bằng tia số}
+	\begin{enumerate}
+		\item Vẽ tia số.
+		\item Minh họa phép trừ bằng tia số 
+	\end{enumerate}
+\end{dang}
+
+\begin{vd}
+	Sử dụng tia số để biểu diễn các phép trừ sau. Hãy mô tả các bước thực hiện và cho biết kết quả.
+	\begin{listEX}[4]
+		\item $8 - 5$;
+		\item $9 - 4$;
+		\item $6 - 6$;
+		\item $10 - (3 + 2)$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item \textbf{Phép tính $8-5$:}
+			\begin{itemize}
+				\item \textbf{Bước 1:} Xác định điểm $8$ trên tia số;
+				\item \textbf{Bước 2:} Từ điểm $8$, vẽ một mũi tên kéo dài sang trái $5$ đơn vị, mũi tên kết thúc tại điểm $3$;
+				\item \textbf{Kết quả:} $8 - 5 = 3$.
+			\end{itemize}
+			\item \textbf{Phép tính $9-4$:}
+			\begin{itemize}
+				\item \textbf{Bước 1:} Xác định điểm $9$ trên tia số;
+				\item \textbf{Bước 2:} Từ điểm $9$, vẽ một mũi tên kéo dài sang trái $4$ đơn vị, mũi tên kết thúc tại điểm $5$;
+				\item \textbf{Kết quả:} $9 - 4 = 5$.
+			\end{itemize}
+			\item \textbf{Phép tính $6-6$:}
+			\begin{itemize}
+				\item \textbf{Bước 1:} Xác định điểm $6$ trên tia số;
+				\item \textbf{Bước 2:} Từ điểm $6$, vẽ một mũi tên kéo dài sang trái $6$ đơn vị, mũi tên kết thúc tại điểm $0$;
+				\item \textbf{Kết quả:} $6 - 6 = 0$.
+			\end{itemize}
+			\item \textbf{Phép tính $10 - (3 + 2)$:}
+			\begin{itemize}
+				\item \textbf{Bước 1:} Thực hiện phép tính trong ngoặc: $3+2 = 5$;
+				\item \textbf{Bước 2:} Thực hiện phép trừ $10-5$. Xác định điểm $10$ trên tia số, sau đó vẽ một mũi tên kéo dài sang trái $5$ đơn vị, mũi tên kết thúc tại điểm $5$;
+				\item \textbf{Kết quả:} $10 - (3 + 2) = 10 - 5 = 5$.
+			\end{itemize}
+		\end{enumerate}
+	}
+\end{vd}
+
+
+\begin{lt}
+	Sử dụng tia số để biểu diễn các phép trừ sau. Hãy mô tả các bước thực hiện và cho biết kết quả.
+	\begin{listEX}[4]
+		\item $7 - 2$;
+		\item $10 - 6$;
+		\item $5 - 0$;
+		\item $(9 - 2) - 3$.
+	\end{listEX}
+	\loigiai{
+		\begin{enumerate}
+			\item \textbf{Phép tính $7-2$:}
+			\begin{itemize}
+				\item \textbf{Bước 1:} Xác định điểm $7$ trên tia số;
+				\item \textbf{Bước 2:} Từ điểm $7$, vẽ một mũi tên kéo dài sang trái $2$ đơn vị, mũi tên kết thúc tại điểm $5$;
+				\item \textbf{Kết quả:} $7 - 2 = 5$.
+			\end{itemize}
+			\item \textbf{Phép tính $10-6$:}
+			\begin{itemize}
+				\item \textbf{Bước 1:} Xác định điểm $10$ trên tia số;
+				\item \textbf{Bước 2:} Từ điểm $10$, vẽ một mũi tên kéo dài sang trái $6$ đơn vị, mũi tên kết thúc tại điểm $4$;
+				\item \textbf{Kết quả:} $10 - 6 = 4$.
+			\end{itemize}
+			\item \textbf{Phép tính $5-0$:}
+			\begin{itemize}
+				\item \textbf{Bước 1:} Xác định điểm $5$ trên tia số;
+				\item \textbf{Bước 2:} Trừ đi $0$ nghĩa là không di chuyển;
+				\item \textbf{Kết quả:} $5 - 0 = 5$.
+			\end{itemize}
+			\item \textbf{Phép tính $(9 - 2) - 3$:}
+			\begin{itemize}
+				\item \textbf{Bước 1:} Thực hiện phép tính trong ngoặc: $9-2=7$. Biểu diễn bằng cách từ điểm $9$ di chuyển sang trái $2$ đơn vị, đến điểm $7$;
+				\item \textbf{Bước 2:} Thực hiện phép trừ tiếp theo: $7-3$. Từ điểm $7$, vẽ một mũi tên kéo dài sang trái $3$ đơn vị, mũi tên kết thúc tại điểm $4$;
+				\item \textbf{Kết quả:} $(9 - 2) - 3 = 7 - 3 = 4$.
+			\end{itemize}
+		\end{enumerate}
+	}
+\end{lt}
+
+\begin{dang}{Trừ nhiều số tự nhiên}
+	\begin{itemize}
+		\item Thay đổi vị trí, nhóm các số để thu được kết quả tròn chục, tròn trăm, $\ldots$
+	\end{itemize}
+\end{dang}
+\begin{vd}
+	Tính bằng cách hợp lý nhất (tính nhanh):
+	\begin{multicols}{2}
+		\begin{enumerate}
+			\item $98 - 35 - 15$;
+			\item $120 - (20 + 58)$;
+			\item $456 - 99$;
+			\item $248 + 165 - 48$;
+			\item $500 - 81 - 19$;
+			\item $1000 - 12 - 28 - 60$.
+		\end{enumerate}
+	\end{multicols}
+	\loigiai{
+		\begin{enumerate}
+			\item 
+			\begin{eqnarray*}
+				98 - 35 - 15 &=& 98 - (35 + 15) \\
+				&=& 98 - 50 = 48.
+			\end{eqnarray*}
+			\item 
+			\begin{eqnarray*}
+				120 - (20 + 58) &=& 120 - 20 - 58 \\
+				&=& 100 - 58 = 42.
+			\end{eqnarray*}
+			\item 
+			\begin{eqnarray*}
+				456 - 99 &=& 456 - (100 - 1) \\
+				&=& 456 - 100 + 1 = 357.
+			\end{eqnarray*}
+			\item
+			\begin{eqnarray*}
+				248 + 165 - 48 &=& (248 - 48) + 165 \\
+				&=& 200 + 165 = 365.
+			\end{eqnarray*}
+			\item
+			\begin{eqnarray*}
+				500 - 81 - 19 &=& 500 - (81 + 19) \\
+				&=& 500 - 100 = 400.
+			\end{eqnarray*}
+			\item 
+			\begin{eqnarray*}
+				1000 - 12 - 28 - 60 &=& 1000 - (12 + 28 + 60) \\
+				&=& 1000 - (40 + 60) = 900.
+			\end{eqnarray*}
+		\end{enumerate}
+	}
+\end{vd}
+
+\begin{lt}
+	Tính bằng cách hợp lý nhất (tính nhanh):
+	\begin{multicols}{2}
+	\begin{enumerate}
+		\item $76 - 28 - 22$;
+		\item $350 - (50 + 125)$;
+		\item $321 - 98$;
+		\item $549 + 288 - 49$;
+		\item $480 - 75 - 25$;
+		\item $2000 - 150 - 50 - 800$.
+	\end{enumerate}
+ 	\end{multicols}
+	\loigiai{
+		\begin{enumerate}
+			\item 
+			\begin{eqnarray*}
+				76 - 28 - 22 &=& 76 - (28 + 22) \\
+				&=& 76 - 50 = 26.
+			\end{eqnarray*}
+			\item
+			\begin{eqnarray*}
+				350 - (50 + 125) &=& 350 - 50 - 125 \\
+				&=& 300 - 125 = 175.
+			\end{eqnarray*}
+			\item
+			\begin{eqnarray*}
+				321 - 98 &=& 321 - (100 - 2) \\
+				&=& 321 - 100 + 2 = 223.
+			\end{eqnarray*}
+			\item
+			\begin{eqnarray*}
+				549 + 288 - 49 &=& (549 - 49) + 288 \\
+				&=& 500 + 288 = 788.
+			\end{eqnarray*}
+			\item
+			\begin{eqnarray*}
+				480 - 75 - 25 &=& 480 - (75 + 25) \\
+				&=& 480 - 100 = 380.
+			\end{eqnarray*}
+			\item
+			\begin{eqnarray*}
+				2000 - 150 - 50 - 800 &=& 2000 - (150 + 50) - 800 \\
+				&=& 2000 - 200 - 800 = 1000.
+			\end{eqnarray*}
+		\end{enumerate}
+	}
+\end{lt}
+\begin{dang}{Tìm $x$}
+\begin{itemize}
+	\item Muốn tìm số hạng chưa biết ta lấy tổng trừ đi số hạng đã biết.
+	\item Muốn tìm số bị trừ ta lấy hiệu số cộng với số trừ.
+	\item Muốn tìm số trừ ta lấy số bị trừ trừ đi hiệu số.
+	\item Bốn dạng cơ bản
+	\begin{enumerate}
+		\item $x+a=b$ thì $x=b-a$ (chú ý $b\geq a$).
+		\item $a+x=b$ thì $x=b-a$ (chú ý $b\geq a$).
+		\item $x-a=b$ thì $x=b+a$.
+		\item $a-x=b$ thì $x=a-b$ (chú ý $a\geq b$). 
+	\end{enumerate}
+\end{itemize}
+\begin{pp}[Vai trò số]
+	\begin{enumerate}
+		\item Xác định phép tính liên quan đến $x$ (phép cộng, phép trù)
+		\item Xác định vai trò của $x$ (số hạng, tổng, số bị trừ, số trừ, hiệu)
+		\item Tìm $x$.
+	\end{enumerate}
+\end{pp}
+\begin{pp}[Gia đình số]
+	\begin{enumerate}
+		\item Xác định số toàn thể, là số lớn nhất trong phép cộng hoặc trừ (tổng hoặc số bị trừ).
+		\item Áp dụng mối quan hệ
+		\[\text{Bộ phận chưa biết}=\text{Toàn thể}-\text{Bộ phận đã biết}\]\vspace*{-1cm}
+		\item Tìm $x$.
+	\end{enumerate}
+\end{pp}
+
+
+
+%\begin{luuy}
+%	\begin{itemize}
+%		\item Hãy tưởng tượng dấu $=$ giống như cái cân, để cái cân cân bằng thì nếu làm gì bên trái thì phải làm y như vậy bên phải để cân không bị lệch.
+%		\begin{itemize}
+%			\item Nếu $x+a=b$ thì có nghĩa là cân bên trái thừa $a$ ta cần bỏ bớt đi mỗi bên cân $a$ số để tìm $x$.
+%			\begin{center}
+%				\includegraphics[width=10cm]{image/toan6/6.1.1.5.01.png}\\
+%				\includegraphics[width=10cm]{image/toan6/6.1.1.5.02.png}
+%			\end{center}
+%			\item Nếu $x-a=b$ thì có nghĩa là cân bên trái thiếu $a$ ta cần bổ sung $a$ cho mỗi bên cân để tìm $x$.
+%			\begin{center}
+%				\includegraphics[width=10cm]{image/toan6/6.1.1.5.03.png}\\
+%				\includegraphics[width=10cm]{image/toan6/6.1.1.5.04.png}
+%			\end{center}
+%			\item Nếu $a-x=b$ thì có nghĩa là cân bên trái đang thiếu $x$ ta cần bổ sung $x$ cho mỗi bên cân để thu được $a=b+x$ hay $x+b=a$.
+%			\begin{center}
+%				\includegraphics[width=10cm]{image/toan6/6.1.1.5.05.png}\\
+%				\includegraphics[width=10cm]{image/toan6/6.1.1.5.06.png}
+%			\end{center}
+%		\end{itemize}
+%		\item Nếu $x$ ở vế phải thì giao hoán vế trái và vế phải để đưa $x$ về vế trái.
+%%		\item Có thể dùng tia số để minh họa tìm $x$.
+%%		\begin{itemize}
+%%			\item Đối với phép cộng ta bắt đầu từ vị trí $x$ bất kì trên tia số.
+%%			\item Đối với phép trừ ta bắt đầu từ vị trí số bị trừ.
+%%			\item $+$ là di chuyển sang phải, $-$ là di chuyển sang trái.
+%%			\item Sử dụng kĩ thuật bumerang để tìm $x$, tức là xuất phát từ một điểm sau đó quay về chính điểm đó.
+%%		\end{itemize}
+%%		\begin{center}
+%%			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%%				%       \draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+%%				
+%%				\def\xmin{0}
+%%				\def\xmax{6}
+%%				\draw [->] (\xmin,0)--(\xmax,0) node[below] {};
+%%				\foreach \x in {0,2,3,4,5}
+%%				\draw (\x,0.1)--(\x,-0.1) node [below] {};
+%%				\path
+%%				(0,0) node[below] {$0$}
+%%				(2,0) node[below left] {$x$}
+%%				(5,0) node[below right] {$9$}
+%%				;
+%%				
+%%				\draw[orange,-{Stealth[length=12pt, width=5pt]},dashed,thin] (2,0) to[bend left = -30] node[midway,below] {$+1$} (3,0)to[bend left = -30] node[midway,below] {$+1$} (4,0) to[bend left = -30] node[midway,below] {$+1$} (5,0) 
+%%				;
+%%				\draw[cyan,-{Stealth[length=12pt, width=5pt]},dashed,thin] (5,0) to[bend left = -30] node[midway,above] {$-1$} (4,0)to[bend left = -30] node[midway,above] {$-1$} (3,0) to[bend left = -30] node[midway,above] {$-1$} (2,0) 
+%%				;
+%%				\path ($(current bounding box.south)+(0,-.5)$) node {$x+3=9$};
+%%				
+%%			\end{tikzpicture}\\
+%%			\textit{Từ vị trí $x$ chạy đi $3$ bước để đến vị trí điểm $9$, sau đó từ điểm $9$ chạy ngược về đúng $3$ bước ta sẽ tìm được $x=6$.}
+%%		\end{center}
+%%		\begin{center}
+%%			\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%%				%\draw[gray!50,xstep = 1, ystep = 1] (-5,-5) grid (5,5);
+%%				\def\xmin{0}
+%%				\def\xmax{11}
+%%				\draw [->] (\xmin,0)--(\xmax,0) node[below] {};
+%%				\foreach \x in {0,2,3,4,5,9,10}
+%%				\draw (\x,0.1)--(\x,-0.1) node [below] {};
+%%				\path
+%%				(0,0) node[below] {$0$}
+%%				(3,0) node[below left] {$3$}
+%%				(10,0) node[below right] {$10$}
+%%				;
+%%				
+%%				\draw[orange,-{Stealth[length=12pt, width=5pt]},dashed,thin](10,0) to[bend left=20] node[midway,below] {$-x$} (3,0);
+%%				\draw[cyan,-{Stealth[length=12pt, width=5pt]},dashed,thin] (3,0) to[bend left = 30] node[midway,above] {$+1$} (4,0)
+%%				to[bend left = 30] node[midway,above] {$+1$} (5,0) to[bend left = 30] node[midway,above] {$+1$} (6,0) to[bend left = 30] node[midway,above] {$+1$} (7,0) to[bend left = 30] node[midway,above] {$+1$} (8,0) to[bend left = 30] node[midway,above] {$+1$} (9,0) to[bend left = 30] node[midway,above] {$+1$} (10,0)
+%%				;
+%%				\path ($(current bounding box.south)+(0,-.5)$) node {$10-x=3$};
+%%				
+%%			\end{tikzpicture}\\
+%%			\textit{Từ vị trí $10$ chạy lùi về bên trái $x$ bước để đến vị trí điểm $3$, sau đó từ điểm $3$ chạy dần về bên phải cho đến điểm $10$. Tổng số bước ($7$ bước) là giá trị của $x$.}
+%%		\end{center}
+%	\end{itemize}
+%\end{luuy}
+\end{dang}
+
+\begin{vd}
+	Tìm số tự nhiên $x$, biết:
+	\begin{listEX}[3]
+		\item $x + 10 = 25$;
+		\item $100 = x + 30$;
+		\item $x + 120 = 500$;
+		\item $101 = x + 99$;
+		\item $x + 250 = 250$;
+		\item $15 + x = 30$;
+		\item $85 = 50 + x$;
+		\item $200 + x = 350$;
+		\item $100 = 95 + x$;
+		\item $123 + x = 456$;
+		\item $x - 5 = 10$;
+		\item $50 = x - 20$;
+		\item $x - 100 = 250$;
+		\item $12 = x - 12$;
+		\item $x - 99 = 1$;
+		\item $20 - x = 15$;
+		\item $30 = 50 - x$;
+		\item $100 - x = 40$;
+		\item $75 = 75 - x$;
+		\item $345 - x = 123$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $x = 25 - 10 \Rightarrow x = 15$;
+			\item $x = 100 - 30 \Rightarrow x = 70$;
+			\item $x = 500 - 120 \Rightarrow x = 380$;
+			\item $x = 101 - 99 \Rightarrow x = 2$;
+			\item $x = 250 - 250 \Rightarrow x = 0$;
+			\item $x = 30 - 15 \Rightarrow x = 15$;
+			\item $x = 85 - 50 \Rightarrow x = 35$;
+			\item $x = 350 - 200 \Rightarrow x = 150$;
+			\item $x = 100 - 95 \Rightarrow x = 5$;
+			\item $x = 456 - 123 \Rightarrow x = 333$;
+			\item $x = 10 + 5 \Rightarrow x = 15$;
+			\item $x = 50 + 20 \Rightarrow x = 70$;
+			\item $x = 250 + 100 \Rightarrow x = 350$;
+			\item $x = 12 + 12 \Rightarrow x = 24$;
+			\item $x = 1 + 99 \Rightarrow x = 100$;
+			\item $x = 20 - 15 \Rightarrow x = 5$;
+			\item $x = 50 - 30 \Rightarrow x = 20$;
+			\item $x = 100 - 40 \Rightarrow x = 60$;
+			\item $x = 75 - 75 \Rightarrow x = 0$;
+			\item $x = 345 - 123 \Rightarrow x = 222$.
+		\end{listEX}
+	}
+\end{vd}
+
+\begin{lt}
+	Tìm số tự nhiên $x$, biết:
+	\begin{listEX}[3]
+		\item $x + 12 = 30$;
+		\item $50 = x + 25$;
+		\item $x + 150 = 400$;
+		\item $110 = x + 90$;
+		\item $x + 300 = 301$;
+		\item $25 + x = 50$;
+		\item $90 = 60 + x$;
+		\item $300 + x = 750$;
+		\item $150 = 99 + x$;
+		\item $246 + x = 579$;
+		\item $x - 8 = 12$;
+		\item $40 = x - 15$;
+		\item $x - 200 = 300$;
+		\item $25 = x - 25$;
+		\item $x - 88 = 2$;
+		\item $30 - x = 20$;
+		\item $45 = 60 - x$;
+		\item $200 - x = 50$;
+		\item $100 = 100 - x$;
+		\item $587 - x = 234$.
+	\end{listEX}
+	\loigiai{
+		\begin{listEX}[2]
+			\item $x = 30 - 12 \Rightarrow x = 18$;
+			\item $x = 50 - 25 \Rightarrow x = 25$;
+			\item $x = 400 - 150 \Rightarrow x = 250$;
+			\item $x = 110 - 90 \Rightarrow x = 20$;
+			\item $x = 301 - 300 \Rightarrow x = 1$;
+			\item $x = 50 - 25 \Rightarrow x = 25$;
+			\item $x = 90 - 60 \Rightarrow x = 30$;
+			\item $x = 750 - 300 \Rightarrow x = 450$;
+			\item $x = 150 - 99 \Rightarrow x = 51$;
+			\item $x = 579 - 246 \Rightarrow x = 333$;
+			\item $x = 12 + 8 \Rightarrow x = 20$;
+			\item $x = 40 + 15 \Rightarrow x = 55$;
+			\item $x = 300 + 200 \Rightarrow x = 500$;
+			\item $x = 25 + 25 \Rightarrow x = 50$;
+			\item $x = 2 + 88 \Rightarrow x = 90$;
+			\item $x = 30 - 20 \Rightarrow x = 10$;
+			\item $x = 60 - 45 \Rightarrow x = 15$;
+			\item $x = 200 - 50 \Rightarrow x = 150$;
+			\item $x = 100 - 100 \Rightarrow x = 0$;
+			\item $x = 587 - 234 \Rightarrow x = 353$.
+		\end{listEX}
+	}
+\end{lt}
+
+
+
+\begin{dang}{Toán có lời văn liên quan đến phép trừ các số tự nhiên}
+	\begin{enumerate}
+		\item Đọc đề bài và gạch chân từ khóa.
+		\begin{itemize}
+			\item Đề bài cho gì? hỏi gì? giá trị bao nhiêu? đơn vị là gì?
+		\end{itemize}
+		\item Tóm tắt bài toán.
+		\begin{itemize}
+			\item Viết tóm tắt bài toán.
+			\item Đổi đơn vị.
+		\end{itemize}
+		\item Tìm cách giải bài toán 
+		\begin{itemize}
+			\item Phân loại bài toán.
+			\item Mối quan hệ giữa các dữ kiện.
+			\item Vẽ sơ đồ, lập bảng (nếu cần).
+		\end{itemize}
+		\item Trình bày bài giải
+		\begin{itemize}
+			\item Trình bày từng bước giải.
+			\item Mỗi bước giải phải có câu lời giải với phép tính.
+			\item Kết quả của phép tính cần có đơn vị (nếu có).
+			\item Viết đáp số cuối cùng bài toán. 
+		\end{itemize}
+		\item Kiểm tra lại
+		\begin{itemize}
+			\item Đọc lại toàn bộ lời giải.
+			\item Kết quả có phù hợp với thực tế không.
+			\item Kiểm tra các phép tính, đơn vị và đáp số.
+		\end{itemize}
+	\end{enumerate}
+\end{dang}
+
+\begin{vd}
+	Thư viện của trường có tổng cộng $250$ quyển truyện cổ tích. Trong tuần đầu tiên của năm học, các bạn học sinh đã mượn $80$ quyển. Hỏi thư viện còn lại bao nhiêu quyển truyện cổ tích?
+	\loigiai{
+		Số quyển truyện cổ tích còn lại trong thư viện là:\\
+		$250 - 80 = 170$\,(quyển).\\
+		Đáp số: $170$ quyển truyện cổ tích.
+	}
+\end{vd}
+
+\begin{lt}
+	Một cửa hàng buổi sáng nhập về $450$\,kg táo. Đến cuối ngày, cửa hàng đã bán được $300$\,kg táo. Hỏi cửa hàng còn lại bao nhiêu kilôgam táo?
+	\loigiai{
+		Số kilôgam táo còn lại trong cửa hàng là:\\
+		$450 - 300 = 150$\,(kg).\\
+		Đáp số: $150$\,kg táo.
+	}
+\end{lt}
+
+\begin{vd}
+	Một người nông dân thu hoạch được $500$\,kg khoai tây. Buổi sáng, ông bán đi $150$\,kg. Buổi chiều, ông bán đi thêm $180$\,kg. Hỏi sau cả ngày bán, người nông dân còn lại bao nhiêu kilôgam khoai tây?
+	\loigiai{
+		Số kilôgam khoai tây còn lại sau khi bán buổi sáng là:\\
+		$500 - 150 = 350$\,(kg).\\
+		Số kilôgam khoai tây còn lại sau khi bán cả ngày là:\\
+		$350 - 180 = 170$\,(kg).\\
+		Đáp số: $170$\,kg khoai tây.
+	}
+\end{vd}
+
+
+\begin{lt}
+	Một quyển sách dày $240$ trang. Ngày đầu tiên, Lan đọc được $60$ trang. Ngày thứ hai, Lan đọc được $80$ trang. Hỏi Lan còn phải đọc bao nhiêu trang nữa thì hết quyển sách?
+	\loigiai{
+		Số trang sách còn lại sau ngày đầu tiên là:\\
+		$240 - 60 = 180$\,(trang).\\
+		Số trang sách Lan còn phải đọc sau ngày thứ hai là:\\
+		$180 - 80 = 100$\,(trang).\\
+		Đáp số: $100$ trang.
+	}
+\end{lt}
+
+
+%\newpage
+%
+%\begin{center}
+%	Ba bán hình bán nguyệt nhỏ có kích thước giống nhau. Diện tích bán nguyệt màu đỏ là $20$ đơn vị diện tích. Hãy tính diện tích hình tô màu.\\
+%	\begin{tikzpicture}[scale=1, font=\footnotesize,line join=round, line cap=round, >=stealth]
+%	%\draw[gray!50,xstep = 1, ystep = 1] (0,0) grid (5,5);
+%	\def\R{1}
+%	\pgfmathsetmacro\r{\R*sqrt(5)}
+%	\pgfmathsetmacro\h{\R*(sqrt(5)-2)}
+%	\fill[cyan,opacity=.5] (0,0) arc (180:0:\R) arc (180:360:\R) arc (180:0:\R) arc (0:-180:3*\R);
+%	\draw (0,0) arc (180:0:\R) arc (180:360:\R) arc (180:0:\R) arc (0:-180:3*\R);
+%	\draw[red,thick] (3,\h) arc (90:0:\r)--++(-2*\r,0) arc (180:90:\r);
+%\end{tikzpicture}
+%\end{center}
+
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{\thedeso}{ans/ansVN-\thedeso}
+
+

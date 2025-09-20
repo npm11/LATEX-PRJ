@@ -1,0 +1,196 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HỆ TRỤC TỌA ĐỘ TRONG MẶT PHẲNG}
+	{\chuyende}
+	{1.4.2.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+
+\subsubsection{Trục tọa độ - Hệ trục tọa độ}
+\immini{
+\begin{itemize}
+	\item \emph{Trục} tọa độ (còn gọi là \emph{trục}, hay \emph{trục số}) là một đường thẳng mà trên đó đã xác định một điểm $O$ và một véctơ $\vec{i}$ có độ dài bằng $1$. 
+\end{itemize}
+}
+{	
+	\begin{tikzpicture}[scale=1,font=\footnotesize,line join = round, line cap = round, >= stealth]
+		\def\a{-1} \def\b{5} \def\c{-1} \def\d{3}
+		\coordinate (O) at (0,0);
+		\coordinate (M) at (3.5,0);
+		\draw[->] (\a,0)--(\b,0)node[below]{$x$};
+		\draw[->,ultra thick](0,0)--(1,0); \draw (0,0)node[below]{$0$} (1,0) node[below]{$1$};
+		\draw(0.5,0.3) node[]{$\vec{i}$}
+		(M)node[below]{$x_0$}
+		;
+		\foreach \p/\g in {O/90,M/90} \draw[fill] (\p) circle(1pt)node [shift={(\g:.3)}] {$\p$};
+	\end{tikzpicture}
+}
+\begin{itemize}
+	\item Điểm $O$ gọi là \emph{gốc tọa độ}, véctơ $\vec{i}$ gọi là \emph{véctơ  đơn vị} của trục. 
+	\item Điểm $M$ trên trục biểu diễn số $x_0$ nếu $\overrightarrow{OM}=x_0\vec{i}$.
+\end{itemize}\vspace*{12pt}
+\immini{
+\begin{itemize}
+	\item Trên mặt phẳng, xét hai trục $Ox$, $Oy$ có chung gốc $O$ và vuông góc với nhau. 
+	\item Véc-tơ đơn vị trên trục $Ox$ là $\vec{i}$, véctơ đơn vị của trục $Oy$ là $\vec{j}$. 
+	\item Hệ gồm hai trục $Ox$, $Oy$ như vậy được gọi là \emph{hệ trục tọa độ $Oxy$}. 
+	\item Điểm $O$ gọi là \emph{gốc tọa độ}, trục $Ox$ gọi là \emph{trục hoành}, trục $Oy$ gọi là \emph{trục tung}. \item Mặt phẳng chứa hệ trục tọa độ $Oxy$ gọi là mặt phẳng tọa độ $Oxy$ hay mặt phẳng $Oxy$.
+\end{itemize}
+		
+}
+{
+	\begin{tikzpicture}[scale=1,font=\footnotesize,line join = round, line cap = round, >= stealth]
+		\def\a{-1} \def\b{3.5} \def\c{-1} \def\d{4}
+		\coordinate (O) at (0,0);
+		\draw[->] (\a,0)--(\b,0)node[below]{$x$};
+		\draw[->] (0,\c)--(0,\d)node[left]{$y$};
+		\draw[->,ultra thick](0,0)--(1,0); 
+		\draw[->,ultra thick](0,0)--(0,1); 
+		\draw(0.5,0.3) node[]{$\vec{i}$};
+		\draw(-0.3,0.5) node[]{$\vec{j}$};
+		\draw (1,0)node[below]{$1$};
+		\draw (0,1) node[left]{$1$};
+		\foreach \p/\g in {O/-135} \draw[fill] (\p) circle(1pt)node [shift={(\g:.3)}] {$\p$};
+	\end{tikzpicture}
+}
+\subsubsection{Tọa độ một điểm}
+\immini{
+\begin{itemize}
+	\item Để xác định tọa độ của một điểm $M$ tuỳ ý trong mặt phẳng tọa độ $Oxy$, ta làm như sau
+	\begin{listEX}[1]
+		\item Từ $M$ kẻ đường thẳng vuông góc với trục hoành và cắt trục hoành tại điểm $H$ ứng với số $a$. Số $a$ là hoành độ của điểm $M$.
+		\item Từ $M$ kẻ đường thẳng vuông góc với trục tung và cắt trục tung tại điểm $K$ ứng với số $b$. Số $b$ là tung độ của điểm $M$.
+	\end{listEX}
+	\item Cặp số $(a;b)$ là tọa độ của điểm $M$ trong mặt phẳng tọa độ $Oxy$.
+\end{itemize}
+}
+{
+	\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \footnotesize, scale = .7]
+		\draw[gray!50,xstep = 1, ystep = 1,thin] (-1,-1) grid (6,6);
+		\path
+		(4.5,4.5) coordinate (M) node[above right] {$M$}
+		;
+		\fill (M) circle (1.5pt);
+		\draw[dashed] (0,4.5) node[left] {$K$} node[above right] {$b$} -| (4.5,0) node[below] {$H$} node[above right] {$a$};
+		\draw[->] (-1.5,0)--(0,0) node[below left]{$O$}--(6,0) node[above right]{$x$};
+		\foreach \x in {-1,1,2,3,4,,5} \draw[thin] (\x,2pt)--(\x,-2pt) node[below]{$\x$};
+		\draw[->] (0,-1.5)--(0,6) node[above right]{$y$};
+		\foreach \y in {-1,1,2,3,4,5} \draw[thin] (2pt,\y)--(-2pt,\y) node[left]{$\y$};
+		
+	\end{tikzpicture}
+}
+\begin{itemize}
+	\item Ta kí hiệu là $M(a;b)$.
+\end{itemize}
+\subsubsection{Tọa độ của một véctơ}
+\immini{
+\begin{itemize}
+	\item Tọa độ của điểm $M$ được gọi là tọa độ của véctơ $\vec{OM}$.
+	\begin{luuy}
+	\begin{itemize}
+		\item Trong mặt phẳng tọa độ $O xy$, ta có
+		\begin{itemize}
+			\item $\vec{OM}=(a;b)\Leftrightarrow M(a;b)$.
+			\item Véc-tơ $\vec{i}$ có điểm gốc là $O$ và có tọa độ $(1;0)$ gọi là véctơ đơn vị trên trục $O x$.
+			\item Véc-tơ $\vec{j}$ có điểm gốc là $O$ và có tọa độ $(0;1)$ gọi là véctơ đơn vị trên trục $O y$.
+		\end{itemize}
+	\end{itemize}
+	\end{luuy}
+\end{itemize}
+}
+{
+	\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \footnotesize, scale = .7]
+		\draw[gray!50,xstep = 1, ystep = 1,thin] (-1,-1) grid (6,6);
+		\path
+		(4.5,4.5) coordinate (M) node[above right] {$M$}
+		;
+		\fill (M) circle (1.5pt);
+		\draw[dashed] (0,4.5) node[left] {$K$} node[above right] {$b$} -| (4.5,0) node[below] {$H$} node[above right] {$a$};
+		\draw[->] (-1.5,0)--(0,0) node[below left]{$O$}--(6,0) node[above right]{$x$};
+		\foreach \x in {-1,1,2,3,4,,5} \draw[thin] (\x,2pt)--(\x,-2pt) node[below]{$\x$};
+		\draw[->] (0,-1.5)--(0,6) node[above right]{$y$};
+		\foreach \y in {-1,1,2,3,4,5} \draw[thin] (2pt,\y)--(-2pt,\y) node[left]{$\y$};
+		\draw[-stealth,thick] (0,0) --(M);	
+		\draw[-stealth,ultra thick] (0,0) --++(1,0) node[above right] {$\vec{i}$};	
+		\draw[-stealth,ultra thick] (0,0) --++(0,1) node[above right] {$\vec{j}$};	
+	\end{tikzpicture}
+}
+\begin{itemize}
+	\item Với mỗi véctơ $\vec{u}$ trong mặt phẳng tọa độ $O x y$, tọa độ của véctơ $\vec{u}$ là tọa độ của điểm $M$ sao cho $\vec{OM}=\vec{u}$.
+	\item Cách xác định tọa độ của một véctơ $\vec{u}$ trong mặt phẳng $Oxy$.
+	\begin{listEX}[1]
+		\item Qua $O$ kẻ đường thẳng $d$ song song với giá của véctơ $\vec{u}$.
+		\item Lấy điểm $M$ trên đường thẳng $d$ sao cho hai véctơ $\vec{OM}$, $\vec{u}$ cùng hướng và độ dài đoạn thẳng $OM$ bằng độ dài véctơ $\vec{u}$.
+	\end{listEX}
+\end{itemize}
+\begin{center}
+	\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+		\draw[gray!50,xstep = 1, ystep = 1] (-1,-1) grid (6,4);
+		\draw[->] (-1,0)--(0,0) coordinate (O) --(6,0) node[above right]{$x$};
+		\draw[->] (0,-1)--(0,4) node[above right]{$y$};
+		\draw[-stealth,ultra thick] (1,2)--(3,3) node[above right]{$\vec{u}$};
+	\end{tikzpicture}
+	\begin{tikzpicture}[line join = round,line cap = round, >=stealth, thick, font = \small, scale = 1]
+		\draw[gray!50,xstep = 1, ystep = 1] (-1,-1) grid (6,4);
+		\draw[->] (-1,0)--(0,0) coordinate (O) node[below right] {$O$} --(6,0) node[above right]{$x$};
+		\draw[->] (0,-1)--(0,4) node[above right]{$y$};
+		\draw[-stealth,ultra thick] (1,2)--(3,3) node[above right]{$\vec{u}$};
+		\draw (-1,-.5)--(6,3) node[above left]{$d$};
+		\draw[-stealth,ultra thick] (0,0)--(2,1) node[above left]{$M$};
+	\end{tikzpicture}
+\end{center}
+\begin{nx}
+	\begin{itemize}
+		\item Với mỗi véctơ $\vec{u}$, ta xác định được duy nhất một điểm $M$ sao cho $\vec{OM}=\vec{u}$.
+		\item Nếu $\vec{u}$ có tọa độ $(a;b)$ thì ta viết $\vec{u}=(a;b)$, trong đó $a$ gọi là hoành độ của véctơ $\vec{u}$ và $b$ gọi là tung độ của véctơ $\vec{u}$.
+	\end{itemize}
+\end{nx}
+\begin{dl*}
+	\begin{itemize}
+		\item Trong mặt phẳng tọa độ $Oxy$, nếu $\vec{u}=(a;b)$ thì $\vec{u}=a\vec{i}+b\vec{j}$. 
+		\item Ngược lại, nếu $\vec{u}=a\vec{i}+b\vec{j}$ thì $\vec{u}=(a;b)$.
+	\end{itemize}
+\end{dl*}
+
+\begin{luuy}
+	\begin{itemize}
+		\item Với $\vec{a}=(x_1;y_1)$ và $\vec{b}=(x_2;y_2)$, ta có $\vec{a}=\vec{b}\Leftrightarrow\heva{&x_1=x_2\\&y_1=y_2\text{.}}$
+	\end{itemize}
+	
+\end{luuy}
+
+\subsubsection{Liên hệ giữa tọa độ điểm và tọa độ véctơ}
+\begin{itemize}
+	\item Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(x_A;y_A)$ và $B(x_B;y_B)$.
+	Ta có 
+	\begin{center}
+		\fbox{$\vec{AB}=(x_B-x_A;y_B-y_A)$}
+	\end{center}
+\end{itemize}
+	
+\subsubsection{Biểu thức tọa độ của các phép toán véctơ}
+\begin{itemize}
+	\item Cho hai vectơ $\vec{u}=(x;y)$ và $\vec{v}=\left(x';y'\right)$. Khi đó:
+	\begin{itemize}
+		\item $\vec{u}+\vec{v}=\left(x+x';y+y'\right)$;
+		\item $\vec{u}-\vec{v}=\left(x-x';y-y'\right)$;
+		\item $k\vec{u}=(k x;k y)$, với $k\in\mathbb{R}$.
+	\end{itemize}
+	\item Nếu điểm $M$ có tọa độ $(x;y)$ thì vectơ $\overrightarrow{OM}$ có tọa độ $(x;y)$ và độ dài $|\overrightarrow{OM}|=\sqrt{x^2+y^2}$.
+	\item Với hai điểm $M(x;y)$ và $N\left(x';y'\right)$ thì $\vec{MN}=\left(x'-x;y'-y\right)$ và khoảng cách giữa hai điểm $M$, $N$ là \fbox{$MN=|\overrightarrow{OM}|=\sqrt{\left(x'-x\right)^2+\left(y'-y\right)^2}$.}
+	\item 
+		Cho $\overrightarrow{a} = (a_1; a_2)$, $\overrightarrow{b} = (b_1; b_2)$. Khi đó tích vô hướng của hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ được tính theo công thức sau \fbox{$\overrightarrow{a} \cdot \overrightarrow{b} = a_1b_1 + a_2b_2$.}
+	\begin{note}
+		\begin{itemize}
+			\item Hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ vuông góc với nhau khi và chỉ khi $a_1b_1 + a_2b_2 = 0$.
+			\item Bình phương vô hướng của $\overrightarrow{a}(a_1;a_2)$ là $\overrightarrow{a}^2 = a_1^2 + a_2^2$.
+			\item Nếu $\overrightarrow{a}\neq \overrightarrow{0}$ và $\overrightarrow{b}\neq \overrightarrow{0}$ thì \fbox{$\cos \left(\overrightarrow{a},\overrightarrow{b}\right)= \dfrac{\overrightarrow{a}\cdot \overrightarrow{b}}{|\overrightarrow{a}|\cdot |\overrightarrow{b}|} = \dfrac{a_1b_1 + a_2b_2}{\sqrt{a_1^2+a_2^2}\cdot \sqrt{b_1^2+b_2^2}}$.} 
+		\end{itemize}	
+	\end{note}
+\end{itemize}
+\end{tomtat}

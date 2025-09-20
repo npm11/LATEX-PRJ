@@ -1,0 +1,371 @@
+%=================================
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{TÌM MỘT TRONG CÁC THÀNH PHẦN BẰNG NHAU CỦA MỘT SỐ}
+	{LỚP 3}
+	%	{}
+	{Năm học: \namhoc}
+\end{name}
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+\subsection{KIẾN THỨC, KĨ NĂNG CẦN CÓ}
+\begin{enumerate}[$\bullet$]
+	\item Thành thạo bảng nhân, chia.
+\end{enumerate}
+
+\subsection{TÓM TẮT LÝ THUYẾT}
+\begin{enumerate}[\color{mautuongphan}$\bullet$]
+	\item Muốn tìm một trong các phần bằng nhau của một số ta lấy số đó chia cho số phần.
+	\item Cho $\dfrac{1}{3}$ của $A$ có nghĩa $A$ được chia làm $3$ phần bằng nhau. 
+	\item Nếu biểu diễn $A$ bằng sơ đồ thì ta chia một đoạn thẳng làm ba đoạn bằng nhau.
+\end{enumerate}
+
+\newpage
+\setcounter{dang}{0}
+\subsection{BÀI TẬP VÍ DỤ}
+\begin{dang}
+	{Tìm một trong các phần bằng nhau của một số}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Xác định số phần bằng nhau.
+			\item Lấy số đã cho chia cho số phần bằng nhau.
+		\end{enumerate}
+	\end{pp}
+\end{dang}
+
+\begin{vd}
+	Nếu chia $12$ quả cam thành $3$ phần bằng nhau thì $\dfrac{1}{3}$ số  cam là bao nhiêu quả?
+	\loigiai{
+		$\dfrac{1}{3}$ số cam có số quả là:
+		\[12:3\SP=4~\text{(quả)}\]
+		\UP\dapso{$4$ quả}
+	}
+\end{vd}
+
+\begin{vd}
+	Tìm $\dfrac{1}{5}$ của $25$ m vải.
+	\loigiai{
+		\begin{phantich}
+			Ta thấy $25$ m vải sẽ được chia thành $5$ phần bằng nhau. Mỗi phần đó là $\dfrac{1}{5}$ m vải. 
+		\end{phantich}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1]
+				%		\draw (0,0) grid (10,10);
+				\foreach \x in {0,2,4,6,8,10}
+				\fill  (\x,0) circle (2pt);
+				\draw[dashed] (0,0) to[bend right = 15] (8,0);
+				\draw[dashed] (0,0) to[bend right = -20] (2,0);
+				\draw[thick] (0,0)--(8,0);
+				\path
+				(0,0)--(8,0) node[midway,below=.8cm] {$25$ m}
+				(0,0)--(2,0) node[midway,above=.2cm] {$?$ m}
+				;
+			\end{tikzpicture}
+		\end{center}
+		Ta có $\dfrac{1}{5}$ của $25$ m vải là:
+		\[25:5\SP=5~\mathrm{(m)}.\]
+		\UP\dapso{$5$ m vải}
+	}
+	
+\end{vd}
+
+
+
+
+\begin{dang}
+	{Xác định một số khi biết giá trị của một trong các phần bằng nhau của số đó}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Xác định số phần bằng nhau.
+			\item Xác định giá trị của một phần bằng nhau.
+			\item Số cần tìm $=$ Giá trị của một phần bằng nhau $\times$ Số phần bằng nhau.
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+\begin{vd}
+	Tìm số $A$, biết $\dfrac{1}{4}$ của $A$ là $6$.
+	\loigiai{
+		\begin{phantich}
+			Ta thấy số $A$ sẽ được chia thành $4$ phần bằng nhau. Mỗi phần có giá trị bằng $6$.
+		\end{phantich}
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1]
+				%		\draw (0,0) grid (10,10);
+				\foreach \x in {0,2,4,6,8}
+				\fill  (\x,0) circle (2pt);
+				\draw[dashed] (0,0) to[bend right = 15] (8,0);
+				\draw[dashed] (0,0) to[bend right = -20] (2,0);
+				\draw[thick] (0,0)--(8,0);
+				\path
+				(0,0)--(8,0) node[midway,below=.8cm] {$?$}
+				(0,0)--(2,0) node[midway,above=.2cm] {$6$}
+				;
+			\end{tikzpicture}
+		\end{center}
+		Giá trị của $A$ là: \[6\times 4=24.\]
+		\UP\dapso{$24$}
+	}
+\end{vd}
+
+
+\begin{dang}
+	{Giải toán bằng cách chia số phần bằng nhau}
+	\begin{pp}
+		\begin{enumerate}[\color{mautuongphan}1)]
+			\item Phân tích bài toán vẽ sơ đồ.
+			\item Từ sơ đồ giải bài toán.
+			\item Đáp số.
+		\end{enumerate}
+	\end{pp}
+	
+\end{dang}
+
+\begin{vd}
+	Hiện nay, mẹ hơn con $21$ tuổi, tuổi con bằng $\dfrac{1}{4}$ tuổi mẹ. Tính tuổi của mỗi người hiện nay.
+	\loigiai{
+		Ta có sơ đồ:
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1]
+				\pgfmathsetmacro\a{2*1} %3 là số đoạn,2 là độ dài đoạn.
+				\pgfmathsetmacro\b{2*4}%4 là số đoạn,2 là độ dài đoạn.
+				\def\tenA{Tuổi con:}
+				\def\tenB{Tuổi mẹ:}
+				\foreach \x in {0,2,...,\a}
+				{
+					\fill  (\x,2) circle (2pt);
+					\draw[thick] (0,2)--++(\a,0);
+					\node[left=2mm] (A) at (0,2) {\tenA};
+				}
+				\foreach \x in {0,2,...,\b}
+				{
+					\fill  (\x,0) circle (2pt);
+					\draw[thick] (0,0)--++(\b,0);
+					\node[left=2mm] (B) at (0,0) {\tenB};
+				}
+				\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {$?$} (\b,0);
+				\draw[dashed] (0,2) to[bend right = -20] node[midway,above=2mm] {$?$} (\a,2);
+				\draw[dashed] (2,0) to[bend right = -20] node[midway,above=2mm] {$21$ tuổi} (\b,0);
+			\end{tikzpicture}
+		\end{center}
+			Hiệu số phần bằng nhau là: 
+			\[4-1=3~\text{(phần)}.\] 
+			Tuổi con hiện nay là: 
+			\[21:3 \times 1=7 ~\text{(tuổi)}.\]
+			Tuổi mẹ hiện nay là: 
+			\[7+21\SP=28 ~\text{(tuổi)}.\]
+			\UP\dapso{Con: $7$ tuổi; Mẹ: $28$ tuổi}
+	}
+\end{vd}
+
+\begin{vd}
+	Nam đọc một quyển truyện dày $120$ trang. Biết $\dfrac{1}{3}$ số trang đã đọc bằng $\dfrac{1}{2}$ số trang chưa đọc. Hỏi Nam đã đọc được bao nhiêu trang? Còn bao nhiêu trang chưa đọc?
+	\loigiai{
+		Ta có sơ đồ:
+		\begin{center}
+			\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\Large,scale=1,use optics,decoration={markings, 
+					mark= at position 0.25 with {\arrow{stealth}}}]
+				%		\draw[very thin,gray] (0,0) grid (10,10);
+				\pgfmathsetmacro\a{2*3} %3 là số đoạn,2 là độ dài đoạn.
+				\pgfmathsetmacro\b{2*2}%4 là số đoạn,2 là độ dài đoạn.
+				\def\tenA{Số trang đã đọc:}
+				\def\tenB{Số trang chưa đọc:}
+				\foreach \x in {0,2,...,\a}
+				{
+					\fill  (\x,2) circle (2pt);
+					\draw[thick] (0,2)--++(\a,0);
+					\node[left=2mm] (A) at (0,2) {\tenA};
+				}
+				
+				\foreach \x in {0,2,...,\b}
+				{
+					\fill  (\x,0) circle (2pt);
+					\draw[thick] (0,0)--++(\b,0);
+					\node[left=2mm] (B) at (0,0) {\tenB};
+				}
+				\draw[dashed] (0,0) to[bend right = 15] node[midway,below] {$?$ trang} (\b,0);
+				\draw[dashed] (0,2) to[bend right = -20] node[midway,above] {$?$ trang} (\a,2);
+				
+				\def\r{10} %dieu chinh do cao cua ngoac do
+				\draw [pen colour={black},
+				decorate, 
+				decoration = {calligraphic brace,
+					raise=\r pt,
+					amplitude=10pt},thick] (\a,2.2) -- ++ (0,-2.4)
+				node[pos=0.5,midway,right=\r+10pt,black]{$120$ trang};
+				
+			\end{tikzpicture}
+		\end{center}
+		Tổng số phần bằng nhau là: \[3+2=5~\text{(phần)}.\]
+		Lan đã đọc được số trang là: \[45:5\times 3=27~\text{(trang)}.\]
+		Còn số trang chưa đọc là: \[45-27\SP=18~\text{(trang)}.\]
+		\UP\dapso{\SP Đã đọc: $27$ trang;\\ \UP Chưa đọc: $18$ trang} 
+	}
+	
+\end{vd}
+
+
+
+
+\newpage
+\subsection{BÀI TẬP LUYỆN TẬP}
+\setcounter{bt}{0}
+
+%%==========Bài 1
+\begin{bt}
+	Tính:
+	\begin{listEX}[2]
+		\item $\dfrac{1}{2}$ của $20$ $=\dotfill$;
+		\item $\dfrac{1}{9}$ của $36$ $=\dotfill$;
+		\item $\dfrac{1}{3}$ của $45$ cm $=\dotfill$;
+		\item $\dfrac{1}{8}$ của $40$ kg $=\dotfill$;
+		\item $\dfrac{1}{3}$ của $18$ cái kẹo $=\dotfill$;
+		\item $\dfrac{1}{2}$ của $1$ giờ $=\dotfill$;
+		\item $\dfrac{1}{4}$ của $16$ \color{black}{$\ell$} $=\dotfill$;
+		\item $\dfrac{1}{6}$ của $12$ dm $=\dotfill$.
+	\end{listEX}
+	
+%\oli{7}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Điền dấu ($>;=;<$) thích hợp vào chỗ chấm:
+	\begin{listEX}[1]
+		\item $9$ cm \ldots\ldots\ldots $\dfrac{1}{4}$ của $32$ cm;
+		\item $\dfrac{1}{6}$ của $60$ phút \ldots\ldots\ldots $11$ phút;
+		\item $\dfrac{1}{5}$ của $15$ kg  \ldots\ldots\ldots $\dfrac{1}{4}$ của $24$ kg;
+		\item $\dfrac{1}{6}$ của $36$ ngày \ldots\ldots\ldots $\dfrac{1}{5}$ của $35$ ngày.
+	\end{listEX}
+	
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Hải gấp được $50$ ngôi sao. Hải tặng bạn $\dfrac{1}{5}$ số  ngôi sao đó. Hỏi Hải tặng bạn bao nhiêu ngôi sao?
+\oli{3}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Năm nay mẹ $30$ tuổi, tuổi con bằng $\dfrac{1}{6}$ tuổi mẹ. Tính tuổi con hiện nay.
+	\oli{3}
+	\loigiai{
+		
+	}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	Lớp $3A$ có $42$ học sinh, cô chủ nhiệm chọn ra $\dfrac{1}{7}$ số  học sinh cả lớp để tham gia đội đồng diễn của trường. Hỏi lớp $3A$ có bao nhiêu học sinh không tham gia đội đồng diễn?
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Lan có $24$ que tính. Hồng có số que tính bằng $\dfrac{1}{4}$ số  que tính của Lan. Hỏi Lan có nhiều hơn Hồng bao nhiêu que tính?
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Ngày Tết, bố và Bình về quê cách nhà $35$km. Đi được một lúc, Bình hỏi bố: \lq\lq Bố ơi! Đã sắp về tới quê chưa?\rq\rq. Bố đáp: \lq\lq Còn $\dfrac{1}{5}$ quãng đường nữa con ạ!\rq\rq. Hỏi hai bố con đã đi được bao nhiêu ki-lô-mét?
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Cô giáo chia đều vở cho $5$ em học sinh. Hỏi mỗi em được bao nhiêu quyển vở? Biết rằng $\dfrac{1}{3}$ số  vở của cô giáo là $10$ quyển.
+\oli{5}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Cửa hàng bán được một số ki-lô-gam lê và táo, biết rằng $\dfrac{1}{6}$ số  lê bán được là $6$ kg và $\dfrac{1}{4}$ số  táo bán được là $8$ kg. Hỏi cửa hàng bán được loại nào nhiều hơn và nhiều hơn bao nhiêu ki-lô-gam?
+\oli{8}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	An lấy $\dfrac{1}{4}$ số  thẻ của hộp màu đỏ thì được $6$ thẻ, lấy $\dfrac{1}{5}$ số  thẻ của hộp màu xanh thì được $4$ thẻ. Hỏi có bao nhiêu thẻ trong cả hai hộp?
+\oli{9}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 11
+\begin{bt}
+	Lọ hoa của mẹ có $24$ bông hoa gồm ba màu: xanh, đỏ, vàng. Hoa màu xanh bằng $\dfrac{1}{4}$ tổng số hoa, hoa màu đỏ bằng $\dfrac{1}{3}$ tổng số hoa, còn lại là hoa màu vàng. Hỏi lọ hoa của mẹ có bao nhiêu bông hoa mỗi loại?
+\oli{9}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Hai bạn An và Hà thi gấp hoa. An hoàn thành xong phần thi của mình trong $\dfrac{1}{2}$ giờ. Hà hoàn thành xong phần thi của mình trong $\dfrac{1}{3}$ giờ. Hỏi bạn nào hoàn thành xong phần thi của mình trước và xong trước bao nhiêu phút?
+\oli{9}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	[\faStar] Một bể cá có $32$ con. Trong đó, cá La Hán bằng $\dfrac{1}{4}$ cá trong bể, số cá Rồng bằng $\dfrac{1}{6}$ số  cá còn lại trong bể. Hỏi trong bể có bao nhiêu con cá Rồng?
+\oli{9}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 14
+\begin{bt}
+	[\faStar] Có hai ngăn sách, ngăn $I$ có $36$ quyển sách, ngăn $II$ sau khi lấy đi $15$ quyển thì số sách còn lại bằng $\dfrac{1}{4}$ số  sách ở ngăn $I$. Hỏi trước khi lấy đi, ngăn $II$ có bao nhiêu quyển sách?
+\oli{10}
+\loigiai{
+
+}
+\end{bt}
+
+%%==========Bài 15
+\begin{bt}
+	[\faStar\faStar] Có ba tủ gấp gấu bông, tủ thứ ba có $48$ con gấu bông, tủ thứ nhất có số gấu bông bằng $\dfrac{1}{2}$ số  gấu bông ở tủ thứ hai. Nếu gấp ra $10$ con gấu bông ở tủ thứ hai thì số gấu bông tủ hai bằng $\dfrac{1}{4}$ số  gấu bông ở tủ thứ ba. Hỏi tủ thứ nhất có bao nhiêu con gấu bông?
+\oli{7}
+\loigiai{
+
+}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

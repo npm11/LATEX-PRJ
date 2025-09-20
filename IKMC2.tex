@@ -1,0 +1,129 @@
+\documentclass[12pt,a4paper,openany,twoside]{book}
+\usepackage[utf8]{vietnam}
+\usepackage{xcolor}
+\usepackage{diagbox}
+\usepackage[shortlabels]{enumitem}
+\usepackage[a4paper,left=2cm, right=1.35cm, top=1.75cm, bottom=1.75cm]{geometry}
+\usepackage{setspace}
+\usepackage{miama}
+\usepackage{fontawesome}
+\setstretch{1.1}
+\def\trentrai{Hệ thống học và luyện thi CodeMath}
+\def\trenphai{0972625630}
+\def\logo{cm.pdf}
+
+%\def\trentrai{Thầy Đức HUST - CLB MST}
+%\def\trenphai{0902468000}
+%\def\logo{mst.pdf}
+
+
+
+\setlength{\parskip}{6pt}
+\input{Khaibao/Zalo}
+\input{Khaibao/KhaibaoToan}
+\input{Khaibao/Khaibao}
+\input{Khaibao/HeaderAndFooter}
+\input{Khaibao/MucLuc}
+\input{Khaibao/CacHop}
+\input{Khaibao/CacHopThem}%Thêm các môi trường từ dự án ngoài
+\input{Khaibao/PackageThem}%Thêm các gói bổ sung
+
+
+\everymath{\color{mauchuong}}
+\everydisplay{\color{mauchuong}}
+
+\usepackage{ex_test}
+
+\def\footerinfo{LaTeX Theme and Related Topics}
+\setlist[enumerate,1]{label*=\circlenum{\arabic*},itemsep=-1pt,topsep=0pt}
+\setlist[enumerate,2]{itemsep=0pt,topsep=0pt,label=\circlenumH{\alph*},wide=0cm,leftmargin=!}
+\setlist[enumerate,3]{itemsep=0pt,topsep=0pt,label=\protect{\textcolor{teal}{\roman*)}},wide=1cm,leftmargin=1cm}
+\setlist[itemize,1]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\rhombusdot}}
+\setlist[itemize,2]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\starletdot},wide=0.35cm,
+leftmargin=0.35cm}
+\setlist[itemize,3]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\faAngellist},wide=0.5cm,leftmargin=.5cm}
+
+\input{Khaibao/PhanTracNghiem}
+
+\usepackage{tkz-euclide,tkz-tab}
+\usetikzlibrary{angles,intersections,shapes.geometric,arrows,decorations.markings,arrows.meta,patterns.meta}
+\usetikzlibrary{shadows.blur,patterns,quotes}
+\raggedbottom
+\tikzset{>=stealth,line join=round,line cap=butt}
+\newcommand{\khungct}[1]{\tcboxmath[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\newcommand{\khung}[1]{\tcbox[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\usetikzlibrary{bending,matrix}%Mũi tên chỗ vòng cung
+\tikzset{line cap=round,line join=round,>=stealth}
+\def\chongbang{\rule[-14pt]{0pt}{33pt}}
+\usepackage{tasks}
+\usepackage{bm}
+\usepackage{paracol}
+\usepackage{casio580x}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{3}
+%\tableofcontents %bậc và tắt mục lục
+%\hienthiloigiai%bậc lời giải
+\newpage
+%\chapter{abc}
+%	\input{Data/Bai1Chuong1}
+%	\input{Data/Bai2Chuong1}
+%	\input{Data/Bai3Chuong1}
+
+%\input{Data/vatli12/dethi/gk1/GK1-LTV-01}
+
+
+%\setcounter{section}{12}\input{Data/toan7/chuyende/Hai-tam-giac-bang-nhau-truong-hop-bang-nhau-thu-nhat-cua-tam-giac}
+%\setcounter{section}{13}\input{Data/toan9/chuyende/Goc-noi-tiep}
+
+
+
+%\setcounter{section}{13}\input{Data/tsa/chuyende/Menh-de}
+%\setcounter{section}{13}\input{Data/tsa/chuyende/Tap-hop}
+%
+%\setcounter{section}{13}\input{Data/tsa/chuyende/Xac-suat-co-dieu-kien}
+
+
+%\setcounter{section}{16}\input{Data/tsa/chuyende/1-1-6-1-Menh-de-LT}
+%\setcounter{section}{17}\input{Data/tsa/chuyende/1-1-6-2-Tap-hop-LT}
+
+%\setcounter{section}{44}\input{Data/tsa/chuyende/1-3-3-1-Tinh-don-dieu-cua-ham-so-LT}
+%\setcounter{section}{45}\input{Data/tsa/chuyende/1-3-3-2-Gia-tri-lon-nhat-gia-tri-nho-nhat-cua-ham-so-LT}
+\setcounter{section}{46}\input{Data/ikmc/ikmc2/dethi/de-01}
+
+\setcounter{section}{46}\input{Data/ikmc/ikmc2/chuyende/logic}
+
+
+
+%\setcounter{section}{48}\input{Data/tsa/chuyende/1-3-4-1-Nguyen-ham-bang-nguyen-ham-cua-mot-so-ham-so-cap-LT}
+%\setcounter{section}{49}\input{Data/tsa/chuyende/1-3-4-2-Tich-phan-va-ung-dung-hinh-hoc-cua-tich-phan-LT}
+%
+%
+
+%\setcounter{section}{65}\input{Data/tsa/chuyende/1-4-4-1-He-truc-toa-do-trong-khong-gian-LT}
+%\setcounter{section}{66}\input{Data/tsa/chuyende/1-4-4-2-Phuong-trinh-mat-phang-LT}
+%\setcounter{section}{67}\input{Data/tsa/chuyende/1-4-4-3-Phuong-trinh-duong-thang-LT}
+%\setcounter{section}{68}\input{Data/tsa/chuyende/1-4-4-4-Mat-cau-trong-he-truc-toa-do-LT}
+
+
+
+
+
+%\setcounter{section}{56}\input{Data/tsa/chuyende/1-4-2-1-He-truc-toa-do-trong-mat-phang-LT}
+%\setcounter{section}{57}\input{Data/tsa/chuyende/1-4-2-2-Duong-thang-trong-mat-phang-toa-do-LT}
+
+%\setcounter{section}{58}\input{Data/tsa/chuyende/1-4-2-3-Duong-tron-trong-mat-phang-toa-do-LT}
+
+
+%\setcounter{section}{59}\input{Data/tsa/chuyende/1-4-2-4-Ba-duong-conic-LT}
+%\newpage\setcounter{section}{59}\input{Data/tsa/chuyende/1-4-2-4-Ba-duong-conic-VD}
+
+%\setcounter{section}{67}\input{Data/tsa/dochieu/Gioi-thieu-phan-thi-doc-hieu}
+
+
+%\setcounter{section}{67}\input{Data/tsa/dochieu/scanning-skimming}
+
+
+
+\end{document}

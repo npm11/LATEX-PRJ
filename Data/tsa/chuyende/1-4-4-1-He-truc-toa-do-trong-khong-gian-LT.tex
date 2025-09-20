@@ -1,0 +1,306 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{HỆ TỌA ĐỘ TRONG KHÔNG GIAN}
+	{TOÁN 12}
+	{1.4.4.1}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+	\subsubsection{Hệ tọa độ trong không gian}
+%	\newcommand{\nhanmanh}[2][darkmidnightmauchuong]{{\large\color{#1}\textit{#2}}}
+	\immini{
+	\begin{itemize}
+		\item Trong không gian, ba trục $O x$, $O y$, $O z$ đôi một vuông góc với nhau tại gốc $O$ của mỗi trục. Gọi $\vec{i}$, $\vec{j}$, $\vec{k}$ lần lượt là các véc-tơ đơn vị trên các trục $O x$, $O y$, $O z$.
+		\begin{itemize}
+			\item  Hệ ba trục như vậy được gọi là hệ trục toạ độ Descartes vuông góc $Oxyz$, hay đơn giản là hệ toạ độ $Oxyz$.
+			\item  Điểm $O$ được gọi là gốc toạ độ.
+			\item  Các mặt phẳng $(O x y)$, $(O y z)$, $(O z x)$ đôi một vuông góc với nhau được gọi là các mặt phẳng toạ độ.
+		\end{itemize}
+		\item Không gian với hệ toạ độ $Oxyz$ còn được gọi là không gian $Oxyz$.
+	\end{itemize}
+	}{
+		\begin{tikzpicture}[>=stealth,line join=round,line cap=round,font=\footnotesize,scale=0.8]
+			\def\a{3.0}
+			\path
+			(0,0) coordinate (A1)
+			(\a,0) coordinate (A2)
+			(\a,\a) coordinate (A3)
+			(0,\a) coordinate (A4);
+			\foreach \i in {1,...,4}
+			\path (A\i)+(45:.75) coordinate (B\i);
+			\draw (B1)--(A1) (B1)--(B2) (B1)--(B4);
+			%	\draw(A4)--(B4)--(B3)--(B2)--(A2) (A3)--(B3)
+			%	(A1)--(A2)--(A3)--(A4)--cycle;
+			\draw[-stealth] (B1)--(B2)node[right]{$y$};
+			\draw[-stealth] (B1)--(B4)node[above]{$z$};
+			\draw[dashed](B1)--+(45:0.85)[dashed](B1)--+(180:0.85)(B1)--+(270:0.85);
+			\draw[-stealth] (A1)--+(-135:.95)node[below]{$x$};
+			\draw[-stealth,mauchuong,thick] (B1)--+(0:.95)node[above]{$\vec{j}$};
+			\draw[-stealth,mauchuong,thick] (B1)--+(90:.85)node[above left]{$\vec{k}$};
+			\draw[-stealth,mauchuong,thick] (B1)--+(-135:0.95)node[right]{$\vec{i}$};
+			\fill(B1)circle(1pt) node[below right]{$O$};
+		\end{tikzpicture}
+	}
+\subsubsection{Tọa độ của điểm trong không gian}
+\begin{center}
+	\begin{tikzpicture}[scale=0.6, font=\footnotesize, line join=round, line cap=round, >=stealth]
+					\def\bc{4} % cạnh BC
+					\def\ba{2} % cạnh BA
+					\def\gocB{35} % góc B của đáy
+					\coordinate (B) at (0,0);
+					\coordinate (C) at (\gocB:\ba);
+					\coordinate(A) at (\bc,0);
+					\coordinate (D) at ($(C)-(B)+(A)$);
+					\coordinate[label=above left:$M$] (A') at ($(A)+(90:\bc)$);
+					\coordinate (B') at ($(B)-(A)+(A')$);
+					\coordinate (C') at ($(C)-(A)+(A')$);
+					\coordinate (D') at ($(D)-(A)+(A')$);
+					\draw (B')--(B)(D)--(D')--(A')--(B')--(C')--(D') (B)--(A)--(D) (A)--(A');
+					\draw[dashed] (C)--(B)(C)--(D) (C)--(C');
+					\foreach \diem in {A,B,C,D,A',B',C',D'}	\fill (\diem)circle(1.0pt);
+					\draw[-stealth] (D)--+(0:1)node[right]{$y$};
+					\draw[-stealth] (C')--+(90:1)node[above]{$z$};
+					\draw[-stealth] (B)--+(-145:.75)node[below]{$x$};
+					\draw[-stealth,mauchuong] (C)--+(0:.8)node[above]{$\vec{j}$};
+					\draw[-stealth,mauchuong] (C)--+(90:.85)node[above left]{$\vec{k}$};
+					\draw[-stealth,mauchuong] (C)--+(-145:.65)node[above]{$\vec{i}$};
+					\fill(C)circle(1pt) node[below right]{$O$};
+			\end{tikzpicture}
+	\begin{tikzpicture}[scale=0.6, font=\footnotesize, line join=round, line cap=round, >=stealth]
+						%Giới hạn các trục tọa độ
+						\def\tl{1.2} %tỉ lệ của trục tung
+						\def\hoanh{5} \def\cao{4} \def\tung{4}
+						\def\goc{-135}
+						%\pgfmathsetmacro\tung{4*\tl}
+						%Vẽ lưới các mặt phẳng tọa độ
+						\foreach \x in {1,2,...,5}
+						{
+								\draw[thin,gray!30] (0:\x)--++(90:\cao);
+								\draw[thin,,gray] (0:\x)--++(\goc:\tung*\tl);
+							}
+						\foreach \y in {1,2,3,4}
+						{
+								\draw[thin,gray!30] (\goc:\y*\tl)--++(0:\hoanh);
+								\draw[thin,gray!30]	(\goc:\y*\tl)--++(90:\cao);
+							}
+						\foreach \z in {1,2,3,4}
+						{
+								\draw[thin,gray!30] (90:\z)--++(0:\hoanh);
+								\draw[thin,gray]	(90:\z)--++(\goc:\tung*\tl);
+							}
+						%Vẽ các trục tọa độ
+						\draw[->,black] (0:0)--++(0:\hoanh+1) node[above]{$y$};
+						\draw[->,black] (0:0)--++(
+						\goc:\tung*\tl+1) node[right]{$x$};
+						\draw[->,black] (0:0)--++(90:\cao+1) node[right]{$z$};
+						%Vẽ các vectơ đơn vị
+						\draw[line width=1.3,->,mauchuong] (0:0)--++(0:1) node[below]{$\overrightarrow{j}$};
+						\draw[line width=1.3,->,mauchuong] (0:0)--++(\goc:\tl) node[left]{$\overrightarrow{i}$};
+						\draw[line width=1.3,->,mauchuong] (0:0)--++(90:1) node[right]{$\overrightarrow{k}$};
+						%Điểm và các hình chiếu lên mặt phẳng tọa độ
+						\draw[line width=1.2,mauchuong] (4,3)node[right]{$C$}--++(\goc:3*\tl) coordinate (N)node[right]{$M$}--++(-90:3)node[right]{$E$}--++(45:3*\tl)node[below]{$D$}--(4,3)--(0,3)node[above right]{$B$}--++(-135:3*\tl);
+						\draw[line width=1.2,mauchuong] (N)--++(180:4)node[left]{$A$}--++(-90:3)node[below]{$F$}--++(0:4);
+			\end{tikzpicture}
+\end{center}
+\begin{itemize}
+	\item Trong không gian $Oxyz$, cho một điểm $M$ tuỳ ý. Bộ ba số $(x ; y, z)$ duy nhất sao cho $\overrightarrow{O M}=x \vec{i}+y \vec{j}+z \vec{k}$ được gọi là toạ độ của điểm $M$ đối với hệ toạ độ $O x y z$. Khi đó, ta viết $M=(x, y, z)$ hoặc $M(x ; y ; z)$, trong đó $x$ là \emph{hoành độ}, $y$ là \emph{tung độ} và $z$ là \emph{cao độ} của $M$.	
+\end{itemize}
+\begin{nx}
+	\begin{itemize}
+		\item Nếu điểm $M$ có toạ độ $(x ; y, z)$ đối với hệ toạ độ $O x y z$ thì
+		\begin{itemize}
+			\item  Hình chiếu vuông góc của $M$ trên các trục $Ox$, $Oy$ và $Oz$ có toạ độ lần lượt là $(x;0;0)$, $(0;y;0)$ và $(0;0;z)$.
+			\item  Hình chiếu vuông góc của $M$ trên các mặt phẳng $(Oxy)$, $(Oyz)$ và $(Ozx)$ có toạ độ lần lượt là $(x;y;0)$, $(0;y;z)$ và $(x;0;z)$.
+		\end{itemize}
+	\end{itemize}
+\end{nx}
+\subsubsection{Tọa độ của véctơ trong không gian}
+\begin{itemize}
+	\item Trong không gian $Oxyz$, cho véc-tơ $\vec{a}$ tuỳ ý. Bộ ba số $(x;y,z)$ duy nhất sao cho $\vec{a}=x\vec{i}+y\vec{j}+z\vec{k}$ được gọi là toạ độ của véc-tơ $\vec{a}$ đối với hệ toạ độ $Oxyz$. Khi đó, ta viết $\vec{a}=(x;y;z)$ hoặc $\vec{a}(x;y;z)$.
+\end{itemize}
+\begin{nx}
+	\begin{itemize}
+			\item  Toạ độ của véc-tơ $\overrightarrow{O M}$ cũng là tọa độ của điểm $M$ sao cho $\overrightarrow{OM}=\vec{a}$.
+			\item  Trong không gian, cho hai véc-tơ $\vec{a}=(x ; y ; z)$ và $\vec{b}=\left(x' ; y' ; z'\right)$.\\ Khi đó, $\vec{a}=\vec{b}$ nếu và chỉ nếu $\heva{&x=x' \\& y=y' \\& z=z'.}$
+		\end{itemize}
+\end{nx}
+\begin{itemize}
+	\item Trong không gian $O x y z$, cho hai điểm $M\left(x_M ; y_{N P} z_N\right)$ và $N\left(x_N ; y_N; z_N\right)$. Khi đó 
+	$$
+	\overrightarrow{M N}=\left(x_N-x_M ; y_N-y_M ; z_N-z_M\right) .
+	$$
+	
+	
+\end{itemize}
+
+
+\subsubsection{Biểu thức tọa độ các phép toán của véctơ}
+\begin{itemize}
+	\item Trong không gian $Oxyz$, cho hai vectơ $\overrightarrow{a}=(x ; y ; z)$ và $\overrightarrow{b}=\left(x';y';z'\right)$. Ta có
+	\begin{itemize}
+		\item $\overrightarrow{a}+\overrightarrow{b}=\left(x+x';y+y';z+z'\right)$;
+		\item $\overrightarrow{a}-\overrightarrow{b}=\left(x-x';y-y';z-z'\right)$;
+		\item $k \overrightarrow{a}=(k x;k y;k z)$ với $k$ là một số thực.
+	\end{itemize}
+\end{itemize}
+\begin{nx}
+	\begin{itemize}
+		\item Vectơ $\overrightarrow{a}=(x;y;z)$ cùng phương với vectơ $\overrightarrow{b}=\left(x';y';z'\right) \neq \overrightarrow{0}$ khi và chỉ khi tồn tại số thực $k$ sao cho $\heva{&x=kx' \\& y=k y' \\& z=kz'.}$
+	\end{itemize}
+\end{nx}
+\subsubsection{Tọa độ các điểm đặc biệt trong tam giác}
+\begin{itemize}
+	\item Trong không gian $Oxyz$, cho ba điểm không thẳng hàng $A\left(x_A;y_A;z_A\right)$, $B\left(x_B;y_B;z_B\right)$ và $C\left(x_C;y_C;z_c\right)$. Khi đó:
+	\begin{listEX}[1]
+		\item Toạ độ trung điểm của đoạn thẳng $AB$ là
+		\begin{center}
+			\fbox{$\left(\dfrac{x_A+x_B}{2};\dfrac{y_A+y_B}{2};\dfrac{z_A+z_B}{2}\right).$}
+		\end{center}
+		\item Toạ độ trọng tâm của tam giác $ABC$ là
+		\begin{center}
+			\fbox{$\left(\dfrac{x_A+x_B+x_C}{3};\dfrac{y_A+y_B+y_C}{3};\dfrac{z_A+z_B+z_C}{3}\right).$}
+		\end{center}
+	\end{listEX}
+\end{itemize}
+\subsubsection{Tích vô hướng của hai véctơ}
+\begin{itemize}
+	\item Trong không gian $Oxyz$, tích vô hướng của hai vectơ $\vec{a}=(x;y;z)$ và $\vec{b}=\left(x';y';z'\right)$ được xác định bởi công thức:
+	\begin{center}
+		\fbox{$\vec{a}\cdot\vec{b}=xx'+yy'+zz'.$}
+	\end{center}
+\end{itemize}
+\begin{nx}
+	\begin{itemize}
+		\item Hai vectơ $\vec{a}$ và $\vec{b}$ vuông góc với nhau nếu và chỉ nếu $xx'+yy'+zz'=0$.
+		\item Nếu $\vec{a}=(x;y;z)$ thì $|\vec{a}|=\sqrt{\vec{a} \cdot \vec{a}}=\sqrt{x^2+y^2+z^2}$.
+		\item Nếu $\vec{a}=(x;y;z)$ và $\vec{b}=\left(x';y';z'\right)$ là hai vectơ khác $\overrightarrow{0}$ thì
+		\begin{center}
+			\fbox{$
+		\cos (\vec{a},\vec{b})=\dfrac{\vec{a} \cdot \vec{b}}{|\vec{a}| \cdot|\vec{b}|}=\dfrac{x x'+y y'+z z'}{\sqrt{x^2+y^2+z^2} \cdot \sqrt{x'^2+y'^2+z'^2}} .
+		$}
+		\end{center}
+		\item Nếu $A\left(x_A ; y_A ; z_A\right)$ và $B\left(x_B ; y_B ; z_B\right)$ thì 
+		\begin{center}
+			\fbox{$A B=|\overrightarrow{A B}|=\sqrt{\left(x_B-x_A\right)^2+\left(y_B-y_A\right)^2+\left(z_B-z_A\right)^2}.$}
+		\end{center}
+		\item Đặc biệt, khi $B$ trùng $O$ ta nhận được công thức $O A=\sqrt{x_A^2+y_A^2+z_A^2}$.
+	\end{itemize}
+\end{nx}
+
+\subsubsection{Tích có hướng của hai véctơ}
+\immini{
+\begin{itemize}
+	\item Trong không gian $Oxyz$, cho hai vectơ $\vec{u}=(a;b;c)$ và $\vec{v}=(a';b';c')$. Khi đó vectơ \begin{center}
+		\fbox{$\vec{n}=(bc'-b'c;ca'-c'a;ab'-a'b)$}
+	\end{center} 
+	vuông góc với cả hai vectơ $\vec{u}$ và $\vec{v}$, được gọi là tích có hướng của $\vec{u}$ và $\vec{v}$, ký hiệu là $[\vec{u},\vec{v}]$.
+\end{itemize}
+}
+{
+\begin{tikzpicture}[>=stealth, line join=round, line cap = round,scale=0.8]
+	\def\d{4}
+	\def\r{3}
+	\path (0:0) coordinate (B)
+	++(0:\d) coordinate (C)
+	++(50:\r) coordinate (D)
+	($(B)+(D)-(C)$) coordinate (A)
+	(2.5,2) coordinate (M)
+	(3.5,2) coordinate (N)
+	(3.,2) coordinate (P)
+	;
+	\draw[->] (M)--($(M)+(-130:1.5)$) node[pos=0.4,left] {$\vec u$};
+	\draw[->] (N)--($(N)+(0:1.8)$) node[pos=0.4,below] {$\vec v$};
+	\draw[->] (P)--($(P)+(90:1.8)$) node[pos=0.9,right] {${[\vec u,\vec v]}$};
+\end{tikzpicture}
+}
+\begin{luuy}
+	\begin{itemize}
+		\item $[\vec u,\vec v]=\vec 0$ khi và chỉ khi $\vec u$, $\vec v$ cùng phương.
+		\item Với bốn số $x,y,x',y'$, ta ký hiệu
+		 $\begin{vmatrix}
+			x&y\\x'&y'
+		\end{vmatrix}=xy'-x'y$. Khi đó, tích có hướng của $\vec u=(a;b;c)$ và $\vec v=(a';b';c')$ là 
+		\begin{center}
+			\fbox{$[\vec{u}, \vec{v}]=\left(\left|\begin{array}{ll}b & c \\ b' & c'\end{array}\right| ;\left|\begin{array}{ll}c & a \\ c' & a'\end{array}\right| ;\left|\begin{array}{ll}a & b \\ a' & b'\end{array}\right|\right)$}
+		\end{center}
+	\end{itemize}
+
+\end{luuy}
+
+\subsubsection{Một số công thức tính nhanh quan trọng}
+\begin{listEX}[1]
+	\item Diện tích tam giác $ABC$
+	\begin{center}
+		\fbox{$S=\dfrac{1}{2}\left|[\overrightarrow{AB}, \overrightarrow{AC}]\right|.$}
+	\end{center}
+	\item Bán kính đường tròn ngoại tiếp tam giác $ABC$
+	\begin{center}
+		\fbox{$R=\dfrac{AB \cdot BC \cdot CA}{2\left|[\overrightarrow{AB},\overrightarrow{AC}]\right|}.$}
+	\end{center}
+	\item Tọa độ hình chiếu lên các trục $Ox$, $Oy$, $Oz$ và lên các mặt phẳng $Oxy$, $Oyz$, $Oxz$$\colon$ \lq\lq \emph{Chiếu đâu giữ đó, còn lại bằng $0$}\rq\rq.
+	\begin{center}
+		\fbox{$\begin{aligned}
+		&M(x_M; y_M; z_M) \xrightarrow{Ox} M_1(x_M;0;0)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oy} M_2(0; y_M;0)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oz} M_3(0;0; z_M)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oxy} M_3(x_M;y_M; 0)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oxz} M_3(x_M;0; z_M)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oyz} M_3(0;y_M; z_M)
+	\end{aligned}$}
+	\end{center}
+	\item Tọa độ điểm đối xứng của $M$ qua các trục $Ox$, $Oy$, $Oz$ và các mặt phẳng $Oxy$, $Oyz$, $Oxz$$\colon$ \lq\lq \emph{Xứng đâu giữ đó, còn lại đảo dấu}\rq\rq.
+	\begin{center}
+		\fbox{$\begin{aligned}
+		&M(x_M; y_M; z_M) \xrightarrow{Ox} M_1(x_M;-y_M;-z_M)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oy} M_2(-x_M; y_M; -z_M)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oz} M_3(-x_M;-y_M; z_M)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oxy} M_3(x_M; y_M; -z_M)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oxz} M_3(x_M;-y_M; z_M)
+		\\&M(x_M; y_M; z_M) \xrightarrow{Oyz} M_3(-x_M; y_M; z_M)
+	\end{aligned}$}
+	\end{center}
+	\item Tọa độ điểm $N$ đối xứng với điểm $M$ qua mặt phẳng $(P)\colon Ax+By+Cz+D=0$
+	\begin{center}
+		\fbox{$\begin{aligned}
+		&\heva{&\dfrac{x_N-x_M}{A}=\dfrac{y_N-y_M}{B}=\dfrac{z_N-z_M}{C}\\&A\left(\dfrac{x_N+x_M}{2}\right)+B\left(\dfrac{y_N+y_M}{2}\right)+C\left(\dfrac{z_N+z_M}{2}\right)+d=0}\\\Rightarrow&\heva{&x_N=x_M-\dfrac{2A(A x_M+B y_M+C z_M+D)}{A^2+B^2+C^2}=x_M-\dfrac{2A\cdot P_M}{\left|\vec{n}\right|^2}\\&y_N=y_M-\dfrac{2B(A x_M+B y_M+Cz_M+D)}{A^2+B^2+C^2}=y_M-\dfrac{2B\cdot P_M}{\left|\vec{n}\right|^2}\\&z_N=z_M-\dfrac{2C(A x_M+B y_M+Cz_M+D)}{A^2+B^2+C^2}=z_M-\dfrac{2C\cdot P_M}{\left|\vec{n}\right|^2}}
+	\end{aligned}$}
+	\end{center}
+	trong đó $P_M=A x_M+B y_M+C z_M+D$.
+	\item Tọa độ tâm đường tròn nội tiếp tam giác $ABC$ là
+	\begin{center}
+		\fbox{$\heva{x_I&=\dfrac{BC \cdot x_A+CA \cdot x_B+A B \cdot x_C}{B C+C A+A B}\\
+				y_I&=\dfrac{BC \cdot y_A+CA \cdot y_B+A B \cdot y_C}{B C+C A+A B}\\
+				z_I&=\dfrac{BC \cdot z_A+CA \cdot z_B+A B \cdot z_C}{B C+C A+A B}
+			}$}
+	\end{center}
+	\item Tọa độ tâm $I$ của đường tròn ngoại tiếp của tam giác $ABC$
+	\begin{center}
+		\fbox{$\heva{&IA=IB\\&IA=IC\\&{[\vec{AB},\vec{AC}]\cdot\vec{IA}=0}.}$}
+	\end{center}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu tam giác $ABC$ vuông tại $A$ thì tâm đường tròn ngoại tiếp chính là trung điểm của cạnh $BC$.
+		\end{itemize}
+	\end{luuy}
+	\item Tọa độ trực tâm $H$ của tam giác $ABC$ 
+	\begin{center}
+		\fbox{$\heva{&\vec{AB}\cdot\vec{HC}=0\\&\vec{AC}\cdot\vec{HB}=0\\&{[\vec{AB},\vec{AC}]\cdot\vec{HA}=0}.}$}
+	\end{center}
+	\item Véctơ chỉ phương của đường phân giác trong và phân giác ngoài của góc $A$ trong tam giác $ABC$
+	\begin{itemize}
+		\item Phân giác trong$\colon$ \fbox{$\vec{u}=\dfrac{1}{AB}\vec{AB}+\dfrac{1}{AC}\vec{AC}.$}
+		\item Phân giác ngoài$\colon$ \fbox{$\vec{u}=\dfrac{1}{AB}\vec{AB}-\dfrac{1}{AC}\vec{AC}.$}
+	\end{itemize}
+	\item Tọa độ điểm $I$ thỏa mãn đẳng thức véctơ $$\alpha_1\vec{IM_1}+\alpha_2\vec{IM_2}+\cdots+\alpha_n\vec{IM_n}=\vec{0}$$
+	trong đó $I$ được gọi là tâm tỉ cự của hệ điểm $M_1$, $M_2$, $\ldots$, $M_n$.
+	\begin{center}
+		\fbox{$\heva{
+		&x_I=\dfrac{\alpha_1x_{M_1}+\alpha_2x_{M_2}+\cdots+\alpha_n x_{M_n}}{\alpha_1+\alpha_2+\cdots+\alpha_n}\\
+		&y_I=\dfrac{\alpha_1y_{M_1}+\alpha_2y_{M_2}+\cdots+\alpha_n y_{M_n}}{\alpha_1+\alpha_2+\cdots+\alpha_n}\\
+		&z_I=\dfrac{\alpha_1z_{M_1}+\alpha_2z_{M_2}+\cdots+\alpha_n z_{M_n}}{\alpha_1+\alpha_2+\cdots+\alpha_n}.
+	}$}
+	\end{center}
+\end{listEX}

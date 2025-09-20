@@ -1,0 +1,304 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{VÉCTƠ TRONG MẶT PHẲNG}
+	{\chuyende}
+	{1.4.1.2}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Khái niệm véctơ}
+	\begin{kttt}
+		\begin{itemize}
+			\item Véctơ là một đoạn thẳng có hướng.
+		\end{itemize}
+	\end{kttt}
+	\begin{itemize}
+		\item Véctơ có điểm đầu là $A$, điểm cuối là $B$ được kí hiệu là $\vec{AB}$, đọc là \lq\lq véctơ $AB$\rq\rq.
+	\end{itemize}
+	\immini{
+		\begin{itemize}
+			\item Để vẽ véctơ $\vec{AB}$ ta vẽ đoạn thẳng $AB$ và đánh dấu mũi tên ở đầu mút $B$.
+			\item Đối với véctơ $AB$, ta gọi
+			\begin{itemize}
+				\item Đường thẳng $d$ đi qua hai điểm $A$ và $B$ là giá của véctơ $AB$.
+				\item Độ dài đoạn thẳng $AB$ là độ dài của véctơ $AB$, kí hiệu là $\left| \vec{AB}\right|$.
+			\end{itemize}
+		\end{itemize}
+	}{
+		\begin{tikzpicture}[scale=1, line join=round, line cap=round,font=\footnotesize,>=stealth]
+			\draw[->,line width= 1pt,mauchuong] (0,0)node[above]{$A$}--(4,0) node[above]{$B$};
+			\draw[->,mauchuong] (0,0)node[below]{Điểm đầu}--(4,0) node[below]{Điểm cuối};
+			\fill[color=black] (0,0) circle(2pt) (4.05,0) circle(2pt);
+			\begin{scope}[shift={(0,-3)}]
+				\draw[mauchuong] (-0.3,0)--(4.8,0)node[above]{$d$};
+				\draw[->,line width= 1pt,mauchuong] (0,0)node[above]{$A$}--(4,0) node[above]{$B$};
+				\fill[color=black] (0,0) circle(2pt) (4.05,0) circle(2pt);
+			\end{scope}
+		\end{tikzpicture}
+	}
+	
+	\subsubsection{Hai véctơ cùng phương, cùng hướng, bằng nhau}
+	\begin{kttt}
+		\begin{itemize}
+			\item Hai véctơ được gọi là cùng phương nếu giá của chúng song song hoặc trùng nhau.
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu hai véctơ cùng phương thì hoặc chúng cùng hướng hoặc chúng ngược hướng.
+		\end{itemize}
+	\end{luuy}
+	
+	\begin{kttt}
+		\begin{itemize}
+			\item Hai véctơ $\vec{AB}$, $\vec{CD}$ bằng nhau nếu chúng cùng hướng và cùng độ dài, kí hiệu: $\vec{AB} = \vec{CD}$.
+		\end{itemize}
+	\end{kttt}
+	\immini{
+		\begin{itemize}
+			\item Khi không cần chỉ rõ điểm đầu và điểm cuối của véctơ, véctơ còn được kí hiệu là $\vec{a}$, $\vec{b}$, $\vec{u}$, $\vec{v}$, $\ldots$. 
+			\item Độ dài của véctơ $\vec{a}$ được kí hiệu là $\left| \vec{a} \right|$.
+		\end{itemize}
+	}{
+		\begin{tikzpicture}[scale=1, line join=round, line cap=round,font=\footnotesize,>=stealth]
+			\draw[->,line width= 1pt,mauchuong] (0,0)--(2.5,1.7);
+			\draw[->,line width= 1pt,mauchuong] (3.2,1.7)--(4.2,0);
+			\draw (1.2,0.9)node[above]{$\vec{a}$} (3.9,0.7)node[above]{$\vec{u}$};
+		\end{tikzpicture}
+	}
+	\begin{luuy}
+		\begin{itemize}
+			\item Hai véctơ $\vec{a}$, $\vec{b}$ bằng nhau nếu chúng cùng hướng và cùng độ dài, kí hiệu là $\vec{a} = \vec{b}$.
+			\item Khi cho trước véctơ $\vec{a}$ và điểm $O$, thì ta luôn tìm được một điểm $A$ duy nhất sao cho $\vec{OA} = \vec{a}$.
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Véctơ không}
+	\begin{kttt}
+		\begin{itemize}
+			\item Véctơ không là véctơ có điểm đầu và điểm cuối trùng nhau, kí hiệu là $\vec{0}$.
+		\end{itemize}
+	\end{kttt}
+	
+	
+	\begin{luuy}
+		\begin{itemize}
+			\item Với các điểm bất kì $A$, $B$, $C$ ta có $\vec{0} = \vec{AA} =\vec{BB} = \vec{CC}$.
+			\item Véctơ $\vec{AA}$ nằm trên mọi đường thẳng đi qua $A$. 
+			\item Ta quy ước $\vec{0}$ (véctơ không) cùng phương và cùng hướng với mọi véctơ; hơn nữa $\left| \vec{0} \right| = 0$.
+			\item Hai điểm $A$, $B$ trùng nhau khi và chỉ khi $\vec{AB} = \vec{0}$.
+		\end{itemize}
+		
+	\end{luuy}
+	
+	\subsubsection{Định nghĩa tổng và hiệu hai véctơ}
+	\begin{kttt}[Phép cộng]
+		\begin{itemize}
+			\item Cho hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$. 
+			Với điểm $A$ bất kỳ, dựng $\overrightarrow{AB}=\overrightarrow{a}$, dựng $\overrightarrow{BC}=\overrightarrow{b}$. Khi đó, véctơ $\overrightarrow{AC}$ được gọi là véctơ tổng của $\overrightarrow{a}$ và $\overrightarrow{b}$. 
+			\item Ta ký hiệu $\overrightarrow{a}+\overrightarrow{b}$, tức là $\overrightarrow{a}+\overrightarrow{b}=\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$.
+			\begin{center}
+				\begin{tikzpicture}[>=stealth,scale=.7]
+					\tkzInit[xmin=-.5,xmax=14,ymin=-2.5,ymax=5]\tkzClip \tkzGrid[color=black!10]
+					\tkzDefPoints{0/0/A1,2/4/A2,2/2/B1,7/-2/B2,6/0/A}%,8/4/B,13/0/C}
+				\tkzDefPointBy[translation=from A1 to A](A2)\tkzGetPoint{B}
+				\tkzDefPointBy[translation=from A1 to A](B2)\tkzGetPoint{C}
+				\tkzDefMidPoint(A1,A2)\tkzGetPoint{a}
+				\tkzDefMidPoint(B1,B2)\tkzGetPoint{b}
+				\tkzDefMidPoint(A,B)\tkzGetPoint{c}
+				\tkzDefMidPoint(B,C)\tkzGetPoint{d}
+				\tkzDefMidPoint(A,C)\tkzGetPoint{e}
+				%\tkzDefShiftPoint[A](\a,\b){B}
+				%\tkzDefShiftPoint[B](\b+2,0){C}
+				\tkzDrawSegments[->,mauchuong](A1,A2 B1,B2 A,B B,C A,C)
+				%	\tkzDrawVectors[>=stealth](A1,A2 B1,B2 A,B B,C A,C)
+				\tkzLabelPoint[left](a){$\vec{a}$}	\tkzLabelPoint[above,rotate=-45](b){$\vec{b}$}
+				\tkzLabelPoint[left](c){$\vec{a}$}	\tkzLabelPoint[above,rotate=-45](d){$\vec{b}$}
+				\tkzLabelPoint[above,rotate=-15](e){$\vec{a}+\vec{b}$}
+				\tkzLabelPoints[above](B)
+				\tkzLabelPoints[left](A)\tkzLabelPoints[right](C)
+			\end{tikzpicture}
+		\end{center}
+		\item Phép toán tìm tổng của hai véctơ còn gọi là \emph{phép cộng véctơ}.
+	\end{itemize}
+\end{kttt}
+\begin{kttt}[Véctơ đối]
+	\begin{itemize}
+		\item Cho véctơ $\vec{a}$, véctơ có cùng độ dài và ngược hướng với  $\vec{a}$
+		được gọi là véctơ đối của $\vec{a}$, ký hiệu là $-\vec{a}$.
+	\end{itemize}
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,scale=.7]
+			\tkzInit[xmin=-.5,xmax=7,ymin=-.5,ymax=3]\tkzClip \tkzGrid[color=black!10]
+			\tkzDefPoints{0/0/A1,5/0/A2,1/2/B1}%,6/2/B2}
+		\tkzDefPointBy[translation=from A1 to B1](A2)\tkzGetPoint{B2}
+		\tkzDefMidPoint(A1,A2)\tkzGetPoint{a}
+		\tkzDefMidPoint(B1,B2)\tkzGetPoint{b}
+		\tkzDrawSegments[->,mauchuong](A1,A2 B2,B1)
+		\tkzLabelPoint[above](a){$\vec{a}$}	\tkzLabelPoint[above](b){$-\vec{a}$}
+	\end{tikzpicture}
+\end{center}
+\end{kttt}
+\begin{kttt}[Phép trừ]
+\begin{itemize}
+	\item Cho hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$. Phép phép trừ của  $\vec{a}$ với $\vec{b}$ được định nghĩa là phép cộng của $\vec{a}$ với $-\vec{b}$.
+	\item Ký hiệu $\vec{a}-\vec{b}=\vec{a}+(-\vec{b})$.
+\end{itemize}
+
+\end{kttt}
+\subsubsection{Quy tắc hình bình hành}
+\immini{
+\begin{itemize}
+	\item Cho hình bình hành $ABCD$, khi đó 
+	\begin{itemize}
+		\item $\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{AD}$ %(cộng hai cạnh bên bằng đường chéo).
+		\item $\overrightarrow{AB}-\overrightarrow{AD}=\overrightarrow{DB}$ %(hiệu cùng gốc bằng cuối trừ đầu).
+	\end{itemize}
+\end{itemize}
+}
+{
+\begin{tikzpicture}[>=stealth,scale=.7]
+	\tkzInit[xmin=-1,xmax=8,ymin=-1,ymax=4]\tkzClip \tkzGrid[color=black!10]
+	\tkzDefPoints{0/0/A,2/3/B,5/0/D}
+	\tkzDefPointBy[translation=from A to D](B)\tkzGetPoint{C}
+	\tkzDrawSegments[->,mauchuong](A,C A,B A,D D,B)
+	\tkzDrawSegments[mauchuong](B,C C,D)
+	\tkzLabelPoints[above](B)
+	\tkzLabelPoints[left](A)\tkzLabelPoints[right](C,D)
+\end{tikzpicture}
+}
+\subsubsection{Các tính chất của phép cộng, trừ hai véctơ}
+\begin{listEX}[1]
+\item Tính chất giao hoán và kết hợp
+\begin{multicols}{2}
+	\begin{itemize}
+		\item $\vec{a}+\vec{b}=\vec{b}+\vec{a}$;
+		\item  $\vec{a}+(\vec{b}+\vec{c})=(\vec{a}+\vec{b})+\vec{c}$.
+	\end{itemize}
+\end{multicols}
+\item Véctơ đối
+\begin{multicols}{3}
+	\begin{itemize}
+		\item  $-\vec{0}=\vec{0}$
+		\item  $\vec{a}-\vec{b}=-(\vec{b}-\vec{a})$,
+		\item $-\vec{AB}=\vec{BA}$.
+	\end{itemize}
+\end{multicols}
+\item Cộng với véctơ $\vec{0}$.
+\begin{itemize}
+	\item $\vec{a}+\vec{0}=\vec{0}+\vec{a}=\vec{a}$.
+\end{itemize}
+\item Cho $3$ điểm $A$, $B$, $C$ ta có
+\begin{itemize}
+	\item $\vec{AB}+\vec{BC}=\vec{AC}$ (quy tắc $3$ điểm); 
+	\item $\vec{AB}-\vec{AC}=\vec{CB}$ (quy tắc trừ).
+	\item \emph{Quy tắc trung điểm:} $ I $ là trung điểm $ AB $ $\Leftrightarrow \overrightarrow{IA}+\overrightarrow{IB}=\overrightarrow{0}$,
+	\item \emph{quy tắc trọng tâm:} $ G $ là trọng tâm $\triangle ABC$ $\Leftrightarrow \overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\overrightarrow{0}$.
+\end{itemize}
+\end{listEX}
+
+
+\subsubsection{Tích của một véctơ với một số}
+
+\begin{kttt}
+\immini{
+	\begin{itemize}
+		\item Tích của một véctơ $\overrightarrow{a}\ne \overrightarrow{0}$ với một số $k>0$ là một véctơ, kí hiệu là $k\overrightarrow{a}$, cùng hướng với véctơ $\overrightarrow{a}$ và có độ dài bằng $k|\overrightarrow{a}|$.
+		\item Tích của một véctơ $\overrightarrow{a}\ne \overrightarrow{0}$ với một số $k<0$ là một véctơ, kí hiệu là $k\overrightarrow{a}$, ngược hướng với véctơ $\overrightarrow{a}$ và có độ dài bằng $(-k)|\overrightarrow{a}|$.
+	\end{itemize}
+}
+{\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round, >=stealth,scale=0
+		.9] 
+		\def\xmin{0} \def\xmax{6}
+		\def\ymin{0} \def\ymax{4} 
+		\draw[color=gray!50] (\xmin,\ymin) grid (\xmax,\ymax); 
+		\draw[->,mauchuong] (2,2)--(4,4) node[pos=.5,above]{$\overrightarrow{a}$};
+		\draw[->,mauchuong] (0,1)--(1,2) node[pos=.5,shift={(-50:.6)}]{$\dfrac{1}{2}\overrightarrow{a}$};
+		\draw[->,mauchuong] (6,3)--(3,0) node[pos=.5,shift={(-45:.5)}]{$-\dfrac{3}{2}\overrightarrow{a}$};
+\end{tikzpicture}}
+\end{kttt}
+\begin{luuy}
+\begin{itemize}
+	\item Ta quy ước $k\overrightarrow{a}=\overrightarrow{0}$ nếu $\overrightarrow{a}=\overrightarrow{0}$ hoặc $k=0$.
+\end{itemize}
+\end{luuy}
+\subsubsection{Các tính chất của phép nhân véctơ với một số}
+\begin{itemize}
+\item Với hai véctơ $\overrightarrow{a}$, $\overrightarrow{b}$ và hai số thực $k$, $t$, ta luôn có
+\begin{multicols}{2}
+	\begin{itemize}
+		\item $k(t \overrightarrow{a})=(k t) \overrightarrow{a}$;
+		\item $(k+t) \overrightarrow{a}=k \overrightarrow{a}+t \overrightarrow{a}$;
+		\item $k(\overrightarrow{a}\pm\overrightarrow{b})=k \overrightarrow{a}\pm k \overrightarrow{b}$; 
+		\item $1\overrightarrow{a}=\overrightarrow{a}$; $(-1) \overrightarrow{a}=-\overrightarrow{a}$.
+	\end{itemize}
+\end{multicols}
+\end{itemize}
+\begin{nx}
+\begin{itemize}
+	\item Điểm $I$ là trung điểm của đoạn thẳng $AB$ khi và chỉ khi $\overrightarrow{IA}+\overrightarrow{IB}=\overrightarrow{0}$.
+	\item Cho $\triangle ABC$, điểm $G$ là trọng tâm của $\triangle ABC$ khi và chỉ khi $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\overrightarrow{0}$.
+\end{itemize}
+\end{nx}
+\vspace*{9pt}
+\immini{
+\begin{itemize}
+	\item Cho hai véctơ không cùng phương $\overrightarrow{a}$ và $\overrightarrow{b}$. Khi đó, mọi véctơ $\overrightarrow{u}$ đều biểu thị (phân tích) được một các duy nhất theo hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$, nghĩa là có duy nhất cặp số $(x,y)$ sao cho $\overrightarrow{u}=x\overrightarrow{a}+y\overrightarrow{b}$.
+\end{itemize}
+}
+{\begin{tikzpicture}[font=\footnotesize,line join=round, line cap=round, >=stealth,scale=0.8] 
+	\tkzDefPoints{0/0/O, -1/2/x, 3/0/y};
+	\path ($(x)+(y)$) coordinate (u)
+	($(O)!0.5!(x)$) coordinate (A)
+	($(O)!0.4!(y)$) coordinate (B);
+	\draw[->,mauchuong,thick] (O)--(A) node[pos=.5,left]{$\overrightarrow{a}$};
+	\draw[->,mauchuong,thick] (O)--(B) node[pos=.5,below]{$\overrightarrow{b}$};
+	\draw[->,mauchuong,thick] (O)--(u) node[pos=.5,above]{$\overrightarrow{u}$};
+	\draw[dashed, mauchuong!50] (A)--(x)--(u)--(y)--(B);
+	\end{tikzpicture}}
+	\subsubsection{Góc giữa hai véctơ}
+	\begin{itemize}
+\item Cho $\overrightarrow{a}, \overrightarrow{b} \neq \overrightarrow{0}$. Từ một điểm $O$ bất kì vẽ $\overrightarrow{OA} = \overrightarrow{a}, \overrightarrow{OB} = \overrightarrow{b}$.
+Khi đó số đo của góc $\widehat{AOB}$ được gọi là số đo góc giữa hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ hay đơn giản là góc giữa hai véctơ $\overrightarrow{a}$, $\overrightarrow{b}$. 
+\item Kí hiệu $\left(\overrightarrow{a}, \overrightarrow{b}\right) = \widehat{AOB}$.
+\end{itemize}
+\begin{luuy}
+\begin{itemize}
+	\item Quy ước rằng góc giữa hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ có thể nhận một giá trị tùy ý từ $0^\circ$ đến $180^\circ$.
+	\item $\left(\overrightarrow{a}, \overrightarrow{b}\right) = 0^\circ \Leftrightarrow \overrightarrow{a}, \overrightarrow{b}$ cùng hướng.
+	\item $\left(\overrightarrow{a}, \overrightarrow{b}\right) = 180^\circ \Leftrightarrow \overrightarrow{a}, \overrightarrow{b}$ ngược hướng.
+	\item Nếu $\left(\overrightarrow{a},\overrightarrow{b}\right) = 90^\circ$ thì ta nói rằng $\overrightarrow{a}$ và $\overrightarrow{b}$ vuông góc với nhau, kí hiệu $\overrightarrow{a}\perp \overrightarrow{b}$ hoặc $\overrightarrow{b}\perp \overrightarrow{a}$.
+	\item Đặc biệt $\overrightarrow{0}$ được coi là vuông góc với mọi véctơ.
+\end{itemize}
+\end{luuy}
+\subsubsection{Tích vô hướng của hai véctơ}
+\begin{kttt}
+\begin{itemize}
+	\item Tích vô hướng của hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ là một số, kí hiệu $\overrightarrow{a}\cdot \overrightarrow{b}$, được xác định bởi công thức sau
+	\[\overrightarrow{a} \cdot \overrightarrow{b} = \Big|\overrightarrow{a}\Big|\cdot \Big|\overrightarrow{b}\Big|\cdot \cos \left(\overrightarrow{a}, \overrightarrow{b}\right).\]
+\end{itemize}
+\end{kttt}
+\begin{luuy} 
+\begin{itemize}
+	\item Ta có $\overrightarrow{a} \perp \overrightarrow{b} \Leftrightarrow \overrightarrow{a} \cdot \overrightarrow{b} = 0$.
+	\item $\overrightarrow{a}\cdot \overrightarrow{a}$ còn được viết là $\overrightarrow{a}^2$ được gọi là bình phương vô hướng của véctơ $\overrightarrow{a}$. 
+	\item Ta có $\overrightarrow{a}^2 = |\overrightarrow{a}|\cdot |\overrightarrow{a}|\cdot \cos 0^\circ = |\overrightarrow{a}|^2$.
+\end{itemize}
+\end{luuy}
+%\subsubsection{Biểu thức tọa độ của tích vô hướng}
+%\begin{kttt}
+%	Cho $\overrightarrow{a} = (a_1; a_2)$, $\overrightarrow{b} = (b_1; b_2)$. Khi đó tích vô hướng của hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ được tính theo công thức sau $\overrightarrow{a} \cdot \overrightarrow{b} = a_1b_1 + a_2b_2$.
+%\end{kttt}
+%\begin{luuy}
+%	\begin{itemize}
+%		\item Hai véctơ $\overrightarrow{a}$ và $\overrightarrow{b}$ vuông góc với nhau khi và chỉ khi $a_1b_1 + a_2b_2 = 0$.
+%		\item Bình phương vô hướng của $\overrightarrow{a}(a_1;a_2)$ là $\overrightarrow{a}^2 = a_1^2 + a_2^2$.
+%		\item Nếu $\overrightarrow{a}\neq \overrightarrow{0}$ và $\overrightarrow{b}\neq \overrightarrow{0}$ thì $\cos \left(\overrightarrow{a},\overrightarrow{b}\right)= \dfrac{\overrightarrow{a}\cdot \overrightarrow{b}}{|\overrightarrow{a}|\cdot \overrightarrow{b}} = \dfrac{a_1b_1 + a_2b_2}{\sqrt{a_1^2+a_2^2}\cdot \sqrt{b_1^2+b_2^2}}$. 
+%	\end{itemize}	
+%\end{luuy}
+
+\end{tomtat}

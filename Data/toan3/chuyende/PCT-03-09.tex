@@ -1,0 +1,257 @@
+%=================================
+\begin{name}
+	{PHIẾU CUỐI TUẦN}
+	{CLB TOÁN TUỔI THƠ}
+	{TOÁN 3 (2023$-$2024)}
+	{Tuần \thedeso}
+\end{name}
+
+\Opensolutionfile{ansbook}[ans/ansbook\thedeso]
+\Opensolutionfile{ans}[ans/ansVN-\thedeso]	
+
+\subsection{PHẦN I: TRẮC NGHIỆM ĐIỀN ĐÁP SỐ}
+\begin{center}
+	\huge\fmmfamily{Học sinh chỉ ghi đáp số, không cần giải thích}
+\end{center}
+\setcounter{bt}{0}
+%%==========Bài 1
+\begin{bt}
+	Số lẻ có ba chữ số khác nhau lớn hơn 356 và nhỏ hơn 361 là 
+\vooli{1}
+\loigiai{
+\dapso{357 và 359}
+}
+\end{bt}
+
+%%==========Bài 2
+\begin{bt}
+	Điền dấu ($>; =; <$) thích hợp vào ô trống:
+	$$\dfrac{1}{5} \mathrm{~dm} ~\fbox{$\phantom{5}$}~\dfrac{1}{2} \mathrm{~dm} $$
+\vooli{1}
+\loigiai{
+\dapso{$<$}
+}
+\end{bt}
+
+%%==========Bài 3
+\begin{bt}
+	Trong một phép chia, số bị chia gấp 6 lần thương. Hỏi số chia của phép chia đó là bao nhiêu?
+\vooli{1}
+\loigiai{
+\dapso{6}
+}
+\end{bt}
+
+%%==========Bài 4
+\begin{bt}
+	Hình vē dưới đây có bao nhiêu khối lập phương?
+	\begin{center}
+		\begin{tikzpicture}[line join = round,line cap = round, thick, font = \small, scale = .6]
+			\newcommand{\olapphuong}[2]{
+				\begin{scope}
+					\path 
+					(#1,#2) coordinate (D')
+					+(90:\canh) coordinate (D)
+					+(0:\canh) coordinate (C')
+					+(\goc:\tiso*\canh) coordinate (A')
+					($(C')+(D)-(D')$) coordinate (C)
+					($(D)+(A')-(D')$) coordinate (A)
+					($(C')+(A')-(D')$) coordinate (B')
+					($(C)+(A)-(D)$) coordinate (B)
+					;
+					\fill[white]
+					(A)--(D)--(C)--(B)--cycle
+					(D)--(D')--(C')--(C)--cycle
+					(B)--(C)--(C')--(B')--cycle
+					;
+					
+					\draw 
+					(A)--(B)--(B')--(C')--(D')--(D)--cycle
+					(C)--(B) (C)--(D) (C)--(C')
+					;
+				\end{scope}
+			}
+			%			\draw[gray!10] (0,0) grid (10,5);
+			\def \canh{1}
+			\def\goc{50}
+			\def\tiso{.6}
+			\pgfmathsetmacro\x{\tiso*\canh*cos(\goc)}
+			\pgfmathsetmacro\y{\tiso*\canh*sin(\goc)}
+			
+			\foreach \i in {3,2,1}
+			{
+				\olapphuong{\i*\x}{3+\i*\y}
+				\olapphuong{1+\i*\x}{2+\i*\y}
+				\olapphuong{2+\i*\x}{1+\i*\y}
+				\olapphuong{3+\i*\x}{\i*\y}
+				\olapphuong{4+\i*\x}{\i*\y}
+			}
+			
+			
+			
+			
+			
+			\foreach \x in {0,1,2,3,4}
+			{
+				\olapphuong{\x}{0}
+			}
+			\foreach \x in {1,2,3}
+			{
+				\olapphuong{0}{\x}
+			}
+			\foreach \x in {1,2}
+			{
+				\olapphuong{\x}{1}
+			}
+			\foreach \x in {1}
+			{
+				\olapphuong{\x}{2}
+			}
+		\end{tikzpicture}
+	\end{center}
+\vooli{1}
+\loigiai{
+\dapso{44 khối lập phương}
+}
+\end{bt}
+
+%%==========Bài 5
+\begin{bt}
+	Tính chu vi hình tứ giác có độ dài các cạnh lần lượt là $2\mathrm{~dm}$; $12~\mathrm{cm}$; $1\mathrm{~dm}$; $5\mathrm{~cm}$.
+\vooli{1}
+\loigiai{
+\dapso{47 cm}
+}
+\end{bt}
+
+%%==========Bài 6
+\begin{bt}
+	Liệt kê các cạnh trong khối hộp chữ nhật dưới đây có độ dài bằng cạnh $AB$.
+	\begin{center}
+		\begin{tikzpicture}[scale=.6, font=\footnotesize,>=stealth]%<DTools>
+			%Gán số liệu.
+			\def\canhEF{8};\def\canhHE{2};\def\gocHEF{-130};\def\h{4};\def\xdinhA{0};
+			%Gán tọa độ.
+			\coordinate (E) at (0,0);
+			\coordinate (H) at ($(E)+(\gocHEF:\canhHE)$);
+			\coordinate (G) at ($(H)+(0:\canhEF)$);
+			\coordinate (F) at ($(E)+(0:\canhEF)$);
+			\coordinate (A) at ($(E)+(\xdinhA,\h)$);
+			\coordinate (D) at ($(H)+(\xdinhA,\h)$);
+			\coordinate (C) at ($(G)+(\xdinhA,\h)$);
+			\coordinate (B) at ($(F)+(\xdinhA,\h)$);
+			%Vẽ khối lẳng trụ EHGF.ADCB.
+			\draw (A)--(D)--(H)--(G)--(C)--(B)--cycle (D)--(C) (B)--(F)--(G);
+			\draw[dashed] (E)--(F) (A)--(E)--(H);
+			%Gán nhãn.
+			\foreach \x/\y in {E/180, H/180, G/0, F/0, A/180, D/180, C/0, B/0}{\fill (\x) circle(1pt) ($(\x)+(\y:0.3cm)$) node{$\x$};}
+		\end{tikzpicture}
+	\end{center}
+\vooli{1}
+\loigiai{
+\dapso{$CD$; $HG$; $EF$}
+}
+\end{bt}
+
+%%==========Bài 7
+\begin{bt}
+	Tiệm bánh ngọt nhập về 72 kg bột mì. Tiệm đã sử dụng $\dfrac{1}{9}$ khối lượng bột mì. Hỏi tiệm còn lại bao nhiêu ki-lô-gam bột mì chưa sử dụng?
+\vooli{1}
+\loigiai{
+\dapso{64 kg bột mì}
+}
+\end{bt}
+
+%%==========Bài 8
+\begin{bt}
+	Một đàn trâu và bò có 45 con bò. Số con bò bằng một nửa số con trâu. Hỏi có tất cả bao nhiêu con trâu và con bò?
+\vooli{1}
+\loigiai{
+\dapso{135 con trâu và con bò}
+}
+\end{bt}
+
+%%==========Bài 9
+\begin{bt}
+	Anh Nam câu được 30 con cá. Anh Nam bảo: ``$\dfrac{1}{5}~\text{số}$ cá của anh câu được nhiều hơn một nửa số cá em câu được là 2 con.'' Hỏi Nam câu được bao nhiêu con cá?
+\vooli{1}
+\loigiai{
+\dapso{8 con cá}
+}
+\end{bt}
+
+%%==========Bài 10
+\begin{bt}
+	Tùng có một số thẻ. Nếu lấy ra $\dfrac{1}{2}~\text{số}$ thẻ và 5 cái thì Tùng còn lại 3 cái thẻ. Hỏi ban đầu Tùng có bao nhiêu cái thẻ?
+\vooli{1}
+\loigiai{
+\dapso{16 cái thẻ}
+}
+\end{bt}
+
+
+
+
+\newpage\subsection{PHẦN II: TỰ LUẬN}
+\begin{center}
+	\huge\fmmfamily{Học sinh trình bày lời giải}
+\end{center}
+\setcounter{bt}{0}
+%%==========Bài 11
+\begin{bt}
+	Tính:
+\begin{enumEXV}[\color{mautuongphan}a)]{2} %Số cột
+	\item $\dfrac{1}{3}~\text{của}~ 21\mathrm{~dm}=\ldots\ldots\ldots\ldots$;
+	\item $\dfrac{1}{2}~\text{của}~40 ~\mathrm{cm}=\ldots\ldots\ldots\ldots$;
+	\item $\dfrac{1}{4}~\text{của}~32~ \text{que tính}=\ldots\ldots\ldots\ldots$;
+	\item $\dfrac{1}{6}~\text{của}~48 ~\mathrm{m}=\ldots\ldots\ldots\ldots$;
+	\item $\dfrac{1}{8}~\text{của}~64 ~\mathrm{kg}=\ldots\ldots\ldots\ldots$;
+	\item $\dfrac{1}{3}~\text{của}~1~ \text{giờ}=\ldots\ldots\ldots\ldots$.
+\end{enumEXV}
+\loigiai{
+	\begin{enumEX}[\color{mautuongphan}a)]{1} %Số cột
+		\item $\dfrac{1}{3}~\text{của}~ 21\mathrm{~dm}=21:3=7~\mathrm{dm}$;
+		\item $\dfrac{1}{2}~\text{của}~40 ~\mathrm{cm}=40:2=20~~\mathrm{cm}$;
+		\item $\dfrac{1}{4}~\text{của}~32~ \text{que tính}=32:4=8~\text{que tính}$;
+		\item $\dfrac{1}{6}~\text{của}~48 ~\mathrm{m}=48:6=8~\mathrm{m}$;
+		\item $\dfrac{1}{8}~\text{của}~64 ~\mathrm{kg}=64:8=8~\mathrm{kg}$;
+		\item $\dfrac{1}{3}~\text{của}~1~ \text{giờ}=\dfrac{1}{3}~\text{của}~60~ \text{phút}=60:3=20~\text{phút}$.
+	\end{enumEX}
+\dapso{a) 7 dm; b) 20 cm; c) 8 que tính; d) 8 m; e) 8 kg; f) 20 phút}
+}
+\end{bt}
+
+%%==========Bài 12
+\begin{bt}
+	Vào Chủ nhật cuối tuần, mẹ đưa Lan đi công viên chợ cách nhà 27 km. Đi được một đoạn, Lan hỏi mẹ: ``Mẹ ơi, mình sắp tới nơi chưa?''. Mẹ đáp: ``Mình mới đi được $\dfrac{1}{3}$ quãng đường con ạ!''. Hỏi hai mẹ con còn cách công viên bao nhiêu ki-lô-mét nữa?
+\vooli{5}
+\loigiai{
+	Quãng đường hai mẹ con đã đi được là 
+	$$27:3=9~\text{(km)}$$
+	Hai mẹ con còn cách công viên số ki-lô-mét là
+	$$
+	27-9=18~\text{(km)}
+	$$
+\dapso{18 km}
+}
+\end{bt}
+
+%%==========Bài 13
+\begin{bt}
+	Trang có một số ngôi sao. Nếu Trang cho Mai $\dfrac{1}{5}$ số ngôi sao thì Mai có thêm 6 ngôi sao. Hỏi nếu Trang cho Mai $\dfrac{1}{3}~\text{số}$ ngôi sao thì Mai có thêm bao nhiêu ngôi sao?
+\vooli{5}
+\loigiai{
+	Trang có số ngôi sao là 
+	$$
+	6\times 5 = 30 ~\text{(ngôi sao)}
+	$$
+	Nếu Trang cho Mai $\dfrac{1}{3}$ số ngôi sao thì Mai có thêm số ngôi sao là:
+	$$30:3=10~\text{(ngôi sao)}$$
+\dapso{10 ngôi sao}
+}
+\end{bt}
+
+
+\Closesolutionfile{ans}
+\Closesolutionfile{ansbook}
+%\newpage\indapan{10}{ans/ansVN-\thedeso}

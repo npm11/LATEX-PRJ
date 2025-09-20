@@ -1,0 +1,52 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tkz-euclide,tkz-tab,pgfplots}
+\pgfplotsset{compat=newest}
+\usetikzlibrary{math,through,calc,fadings,intersections,shadings,angles,quotes,shapes,shapes.geometric,arrows,patterns,snakes,decorations.text,matrix,chains}
+%\usetkzobj{all}
+\begin{document}
+\begin{tikzpicture}[opacity=1]%Lam mờ hình vẽ
+\newcommand{\mystar}{{\fontfamily{lmr}\selectfont$\bigstar$}}
+%------------------------
+%	\draw (0,0) node[opacity=1] {\includegraphics[width=12.3cm]{logo.png}};
+\definecolor{maunen}{RGB}{15,34,71}
+\definecolor{mauchu}{RGB}{223,153,59}
+\def\R{5}
+\def\r{2.25}
+\def\maunen{maunen}
+\def\mauchu{mauchu}
+%----------------------- tròn to và nhỏ	
+\draw[\mauchu,line width=5pt,fill=\maunen] (0,0) circle(\R cm);
+%	\draw[\maunen, fill=none, opacity=0.7] (0,0) circle(\r cm);
+%-------------------------hình giữa
+%	\draw[thin,gray!20,step=1cm] (-5,-5) grid (5,5);
+%	\fill circle (2pt);
+
+\fill[\mauchu] (-1.08,1.08) to[bend left=5pt] (1.08,1.08) to[bend left=5pt] (1.08,-1.08) to[bend left=5pt] (1.08,-1.08) to[bend left=5pt] (-1.08,-1.08) to[bend left=5pt]cycle;
+\fill[\maunen] (-0.68,0.68) to[bend left=5pt] (0.68,0.68)  to[bend left=5pt] (0.68,-0.68)  to[bend left=5pt] (-0.68,-0.68) to[bend left=5pt] cycle;
+%--trên (d)
+\foreach \ii in {0,...,3}
+{
+\fill[rotate=-\ii*90,\mauchu] (-1.03,1.45) to[bend left=5pt] (1.03,1.45) to[bend right=14pt] (71:\r) arc(71:109:\r) to[bend right=14pt]cycle;
+%--trên (nhỏ)
+\fill[rotate=-\ii*90,\maunen] (-0.58,1.8) to[bend left=5pt] (0.58,1.8) to[bend right=14pt] (79:\r) arc(79:101:\r) to[bend right=14pt]cycle;
+%--góc nhỏ
+\fill[rotate=-\ii*90,\mauchu] 
+(-1.38,1.38) to[bend left=7pt] (118:\r) to[bend right=15pt] (135:0.965*\r) to[bend right=15pt] (152:\r) to[bend left=7pt]cycle;
+}
+%---
+\draw[\maunen] (0,0) circle(\r cm);
+%-------------------------chữ trên
+\font\damEX=ugqb8v at 27pt
+\pgfmathsetmacro{\d}{0.56*\R} 
+\draw[decorate,decoration={text along path,text={|\bf\color{\mauchu}\damEX|MAY ACADEMY||{}},text align=center,raise=9mm}] (-\d,0)arc(180:0:\d cm);
+%-------------------------sao 2 bên
+\pgfmathsetmacro{\ds}{0.81*\R}
+\node[\mauchu,scale=2,rotate=12] at (9:\ds){\mystar};
+\node[\mauchu,scale=2,rotate=-12] at (171:\ds){\mystar};
+%-------------------------chữ dưới
+\pgfmathsetmacro{\dd}{0.6*\R} 
+\draw[decorate,decoration={text along path,text={|\bf\color{\mauchu}\fontsize{25}{0}\fontfamily{qag}\bfseries\selectfont|TH - THCS - THPT MAY||{}},text align=center,raise=-13mm}] (-\dd,0)arc(180:360:\dd cm);
+\end{tikzpicture}
+\end{document}

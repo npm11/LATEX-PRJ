@@ -1,0 +1,76 @@
+\usepackage{yhmath}%gói kí hiệu wideparen
+\usepackage[version=4]{mhchem} %Gói kí hiệu hóa học \ce{H2O}
+%\usepackage{musicography}%Gói kí hiệu music
+\usepackage[inline]{asymptote}
+\usepackage{OutilsGeomTikz}%vẽ thước đo độ,
+%\usepackage{tabularray}
+\usepackage{cancel}%gói lệnh gạch chéo rút gọn phân số
+\usepackage{pgf-pie}%gói vẽ đồ thị pie
+\usepackage{miama} 
+\usepackage{ifthen} %cấu trúc ifthen
+\usepackage{pifont} %checkmark và xmark
+\usepackage{physics}
+\usepackage{svg}
+\usepackage{circuitikz}
+\usepackage[table]{xcolor}
+\usetikzlibrary{optics}
+\usepackage{tikz-3dplot}
+\usepackage[outline]{contour} % glow around text
+%\usepackage{amsthm} %Cáu truc theorem
+\usepackage{kbcalculator}
+\usepackage{etoolbox}
+\usepackage{xlop}%gói cộng trừ nhân chia theo cột
+\newcommand\hole[1]{$\ast$}
+\usepackage{ntheorem}%dùng theorem
+\usetikzlibrary{decorations.pathreplacing,calligraphy,optics}%ngoac nhon
+%CĂN DÒNG THEO VỊ TRÍ Ở TRÊN \SP - SETPOI
+\usepackage{zref-savepos}
+\makeatletter
+% \zsaveposx is defined since 2011/12/05 v2.23 of zref-savepos
+\@ifundefined{zsaveposx}{\let\zsaveposx\zsavepos}{}
+\makeatother
+\newcounter{hposcnt}
+\renewcommand*{\thehposcnt}{hpos\number\value{hposcnt}}
+\newcommand*{\SP}{% set position
+	\stepcounter{hposcnt}%
+	\zsaveposx{\thehposcnt s}%
+}
+\makeatletter
+\newcommand*{\UP}{% use previous position
+	\zsaveposx{\thehposcnt u}%
+	\zref@refused{\thehposcnt s}%
+	\zref@refused{\thehposcnt u}%
+	\kern\zposx{\thehposcnt s}sp\relax
+	\kern-\zposx{\thehposcnt u}sp\relax
+}
+\makeatother
+
+%Lệnh kiểm tra \[ \]
+
+\makeatletter
+% Tạo một macro để kiểm tra token tiếp theo
+\newcommand{\@checkforitem}{%
+	% \ifx so sánh xem token tiếp theo (\reserved@a) có phải là \@item không
+	% \@item là lệnh nội bộ của \item
+	\ifx\reserved@a\@item
+	\vspace*{-18pt} % Nếu đúng, thêm khoảng trống âm
+	\else
+	\vspace*{0pt} % Nếu không, không làm gì cả (hoặc thêm space 0)
+	\fi
+}
+
+% Tạo một macro trung gian để "nhìn" về phía trước
+% \aftergroup đảm bảo việc kiểm tra được thực hiện sau khi môi trường toán kết thúc
+\newcommand{\condvspace}{%
+	\aftergroup\futurelet\aftergroup\reserved@a\aftergroup\@checkforitem
+}
+
+% Vá lệnh \enddisplaymath (lệnh nội bộ của \])
+% \apptocmd appends (thêm vào cuối) lệnh \condvspace vào cuối lệnh \enddisplaymath
+\apptocmd{\enddisplaymath}{\condvspace}{}{\errmessage{Patching failed}}
+\makeatother
+
+%
+%\newcommand*\circled[1]{\tikz[baseline=(char.base)]{
+%		\node[shape=circle,draw,inner sep=2pt] (char) {#1};}}
+

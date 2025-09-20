@@ -1,0 +1,327 @@
+\begin{name}
+	{CHUYÊN ĐỀ}
+	{PHƯƠNG TRÌNH LƯỢNG GIÁC}
+	{\chuyende}
+	{1.1.8.3}
+\end{name}
+\begin{center}
+	\vspace*{18pt}
+	{\Huge \fmmfamily KIẾN THỨC CẦN NHỚ}\\[6pt]
+	\tikz{\path (0,0)  to [ornament=84] +(0.2\linewidth,0);}
+\end{center}
+\begin{tomtat}
+	\subsubsection{Khái niệm phương trình tương đương}
+	\begin{kttt}
+		\begin{itemize}
+			\item Hai phương trình được gọi là tương đương khi chúng có cùng tập nghiệm.
+			\item Nếu phương trình $f(x)=0$ tương đương với phương trình $g(x)=0$ thì ta viết 
+			\begin{center}
+				$f(x) = 0 \Leftrightarrow g(x) = 0$.
+			\end{center}
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Hai phương trình vô nghiệm là tương đương.
+			\item Để giải phương trình, thông thường ta biến đổi phương trình đó thành một phương trình tương đương đơn giản hơn. Các phép biến đổi như vậy gọi là các phép biến đổi tương đương.
+			\item Nếu thực hiện các phép biến đổi sau đây trên một phương trình mà không làm thay đổi điều kiện của nó thì ta được một phương trình mới tương đương với phương trình đã cho
+			\begin{enumerate}
+				\item Cộng hay trừ hai vế với cùng một số hoặc một biểu thức
+				\[f(x)=g(x) \Leftrightarrow f(x)+h(x)=g(x)+h(x).\]
+				\item Nhân hoặc chia hai vế với cùng một số khác $0$ hoặc với cùng một biểu thức luôn có giá trị khác $0$
+				\[f(x)=g(x) \Leftrightarrow f(x) \cdot h(x) = g(x) \cdot h(x), \,\, (h(x) \neq 0).\]
+			\end{enumerate}
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Phương trình $\sin x = m$}
+	\begin{kttt}
+		\begin{itemize}
+			\item Phương trình $\sin x = m$ có nghiệm khi và chỉ khi $|m| \leq 1$.
+			\item Khi $|m| \leq 1$, sẽ tồn tại duy nhất $\alpha \in \left[ -\dfrac{\pi}{2}; \dfrac{\pi}{2} \right]$ thỏa mãn $\sin \alpha = m$. \\Khi đó $\sin x = m \Leftrightarrow \sin x = \sin \alpha \Leftrightarrow \hoac{& x = \alpha + k2\pi \\ & x = \pi - \alpha + k2\pi} \,\, (k \in \mathbb{Z})$. 
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu số đo của góc $\alpha$ được cho bằng đơn vị độ thì 
+			\[\sin x = \sin \alpha^{\circ} \Leftrightarrow \hoac{& x = \alpha^{\circ} + k 360^{\circ} \\ & x = 180^{\circ} - \alpha^{\circ} + k360^{\circ}}\,\, (k \in \mathbb{Z}).\]
+			\item Một số trường hợp đặt biệt:
+			\begin{listEX}[1]
+				\item $\sin x = 0 \Leftrightarrow x = k\pi, k \in \mathbb{Z}$.
+				\item $\sin x = 1 \Leftrightarrow x = \dfrac{\pi}{2} + k2\pi, k \in \mathbb{Z}$.
+				\item $\sin x = -1 \Leftrightarrow x = -\dfrac{\pi}{2} + k2\pi, k \in \mathbb{Z}$.
+			\end{listEX}
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Phương trình $\cos x = m$}
+	\begin{kttt}
+		\begin{itemize}
+			\item Phương trình $\cos x = m$ có nghiệm khi và chỉ khi $|m| \leq 1$.
+			\item Khi $|m| \leq 1$, sẽ tồn tại duy nhất $\alpha \in \left[ 0; \pi \right]$ thỏa mãn $\cos \alpha = m$.
+			Khi đó
+			\[\cos x = m \Leftrightarrow \cos x = \cos \alpha \Leftrightarrow \hoac{& x = \alpha + k2\pi \\ & x = -\alpha + k2\pi} \,\, (k \in \mathbb{Z}).\]
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{enumerate}
+			\item Nếu số đo của góc $\alpha$ được cho bằng đơn vị độ thì 
+			\[\cos x = \cos \alpha^{\circ} \Leftrightarrow \hoac{& x = \alpha^{\circ} + k 360^{\circ} \\ & x = 180^{\circ} - \alpha^{\circ} + k360^{\circ}}\,\, (k \in \mathbb{Z}).\]
+			\item Một số trường hợp đặt biệt:
+			\begin{itemize}
+				\item $\cos x = 0 \Leftrightarrow x = \dfrac{\pi}{2} + k\pi, k \in \mathbb{Z}$.
+				\item $\cos x = 1 \Leftrightarrow x = k2\pi, k \in \mathbb{Z}$.
+				\item $\cos x = -1 \Leftrightarrow x = \pi + k2\pi, k \in \mathbb{Z}$.
+			\end{itemize}
+		\end{enumerate}
+	\end{luuy}
+	
+	\subsubsection{Phương trình $\tan x = m$}
+	\begin{kttt}
+		\begin{itemize}
+			\item Phương trình $\tan x = m$ có nghiệm với mọi $m$.
+			\item Với mọi $m \in \mathbb{R}$, tồn tại duy nhất $\alpha \in \left( -\dfrac{\pi}{2}; \dfrac{\pi}{2} \right)$ thỏa mãn $\tan \alpha = m$. Khi đó
+			\[\tan x = m \Leftrightarrow \tan x = \tan \alpha \Leftrightarrow x = \alpha + k\pi \,\, (k \in \mathbb{Z}).\]
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu số đo của góc $\alpha$ được cho bằng đơn vị độ thì
+			\[\tan x = \tan \alpha^{\circ} \Leftrightarrow x = \alpha^{\circ} + k180^{\circ} \,\, (k \in \mathbb{Z}).\]
+		\end{itemize}
+		
+	\end{luuy}
+	\subsubsection{Phương trình $\cot x = m$}
+	\begin{kttt}
+		\begin{itemize}
+			\item Phương trình $\cot x = m$ có nghiệm với mọi $m$.
+			\item Với mọi $m \in \mathbb{R}$, tồn tại duy nhất $\alpha \in \left( 0; \pi \right)$ thỏa mãn $\cot \alpha = m$. Khi đó
+			\[\cot x = m \Leftrightarrow \cot x = \cot \alpha \Leftrightarrow x = \alpha + k\pi \,\, (k \in \mathbb{Z}).\]
+		\end{itemize}
+	\end{kttt}
+	\begin{luuy}
+		\begin{itemize}
+			\item Nếu số đo của góc $\alpha$ được cho bằng đơn vị độ thì
+			\[\cot x = \cot
+			\alpha^{\circ} \Leftrightarrow x = \alpha^{\circ} + k180^{\circ} \,\, (k \in \mathbb{Z}).\]
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Sử dụng máy tính cầm tay tìm một góc khi biết giá trị lượng giác của nó}
+	Các phím $(\sin^{-1}), (\cos^{-1})$ và $(\tan^{-1})$ của máy tính cầm tay được dùng để tìm số đo (độ hoặc raddian) của một góc khi biết một trong các giá trị lượng giác của nó.
+	\begin{luuy}
+		\begin{itemize}
+			\item Khi ở chế độ rađian, các phím $(\sin^{-1}), (\tan^{-1})$, cho kết quả là một số thuộc khoảng $\left( -\dfrac{\pi}{2}; \dfrac{\pi}{2} \right)$, phím $(\cos^{-1})$ cho kết quả là một số thuộc khoảng $(0; \pi)$, tất nhiên với $(\sin^{-1})$ và $(\cos^{-1})$ thì $|m| \leq 1$.\\
+			\item Khi ở chế độ số đo độ, các phím $(\sin^{-1}), (\tan^{-1})$ cho kết quả là số đo góc $\alpha$ từ $-90^{\circ}$ tới $90^{\circ}$, phím $(\cos^{-1})$ cho kết quả là số đo góc $\alpha$ từ $0^{\circ}$ đến $180^{\circ}$, với $(\sin^{-1})$ và $(\cos^{-1})$ thì $|m| \leq 1$.
+			\item Khi có kết quả (trường hợp chọn đơn vị đo độ), có thể đưa kết quả về dạng độ - phút - giây.
+		\end{itemize}
+	\end{luuy}
+	
+	\subsubsection{Phương trình bậc hai đối với hàm lượng giác}
+	\begin{listEX}[1]
+		\item $a\sin^2 x + b\sin x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \sin x$, $|t| \leq 1$.
+			\item Phương trình trở thành $at^2 + bt + c = 0$.
+		\end{itemize}
+		\item $a\cos^2 x + b\cos x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \cos x$, $|t| < 1$.
+			\item Phương trình trở thành $at^2 + bt + c = 0$.
+		\end{itemize}
+		\item $a\tan^2 x + b\tan x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \tan x$.
+			\item Phương trình trở thành $at^2 + bt + c = 0$.
+		\end{itemize}
+		\item $a\cot^2 x + b\cot x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \cot x$.
+			\item Phương trình trở thành $at^2 + bt + c = 0$.
+		\end{itemize}
+		
+	\end{listEX}
+	\subsubsection{Phương trình bậc nhất theo $\sin x$ và $\cos x$}
+	\begin{itemize}
+		\item Dạng cơ bản $a\sin x+b\cos x = c$.
+		\item Điều kiện có nghiệm $a^2+b^2\geq c$.
+		\item Cách giải
+		\begin{listEX}[1]
+			\item Chia hai vế phương trình cho $\sqrt{a^2 + b^2} \ne 0$ ta được
+			\[
+			\dfrac{a}{\sqrt{a^2 + b^2}} \sin x + \dfrac{b}{\sqrt{a^2 + b^2}} \cos x = \dfrac{c}{\sqrt{a^2 + b^2}}.
+			\]
+			\item Bấm máy (nếu góc có giá trị đẹp), trong trường hợp không đẹp ta đặt
+			\[
+			\cos \alpha = \dfrac{a}{\sqrt{a^2 + b^2}}; \quad \sin \alpha = \dfrac{b}{\sqrt{a^2 + b^2}}.
+			\]
+			\item Phương trình trở thành
+			\[
+			\sin x \cdot \cos \alpha + \sin \alpha \cdot \cos x = \dfrac{c}{\sqrt{a^2 + b^2}} \Leftrightarrow \sin (x + \alpha) = \dfrac{c}{\sqrt{a^2 + b^2}}.
+			\]
+		\end{listEX}
+	\end{itemize}
+	\subsubsection{Phương trình đẳng cấp đối với $\sin x$ và $\cos x$}
+	\begin{itemize}
+		\item Dạng
+		\begin{listEX}[1]
+			\item $a\sin^2 x + b\sin x\cos x + c\cos^2 x = d\quad (1)$;
+			\item $a\sin^3 x + b\sin^2 x\cos x + c\sin x\cos^2 x + d\cos^3 x = 0$;
+			\item $a\sin^4 x + b\sin^3 x\cos x + c\sin^2 x\cos^2 x + d\sin x\cos^3 x + e\cos^4 x = 0$.
+		\end{listEX}
+		\item Cách giải
+		\begin{listEX}[1]
+			\item Kiểm tra $\cos x = 0$ phải là nghiệm của phương trình này không? Nếu phải thì nhận nghiệm này.\\
+			\item Xét $\cos x \ne 0$. Chia cả hai vế của phương trình $(1)$ cho $\cos^2 x$, ta được
+			\[\begin{aligned}
+				&\dfrac{\sin^2 x}{\cos^2 x} + b\dfrac{\sin x \cos x}{\cos^2 x} + c + a=\dfrac{d}{\cos^2 x} \\
+				\Leftrightarrow\, & a\tan^2 x + b\tan x + c = d(1 + \tan^2 x) \\
+				\Leftrightarrow\,&(a - d)\tan^2 x + b\tan x + c - d=0.
+			\end{aligned}\]
+			\item Giải phương trình bậc hai.
+		\end{listEX}
+	\end{itemize}
+	\begin{luuy}
+		\begin{itemize}
+			\item Dạng $2$ hoặc $3$ cũng giải bằng phương pháp tương tự. 
+		\end{itemize}
+	\end{luuy}
+	\subsubsection{Phương trình dạng đối xứng}
+	\begin{listEX}[1]
+		\item $a(\sin x + \cos x) + b\sin x\cos x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \sin x + \cos x$, $|t| \leq \sqrt{2}$.
+			\item Suy ra $t^2 = (\sin x + \cos x)^2 \Rightarrow \sin x \cos x = \dfrac{t^2 - 1}{2}$.
+		\end{itemize}
+		\item $a(\sin x - \cos x) + b\sin x\cos x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \sin x - \cos x$, $|t| \leq \sqrt{2}$.
+			\item Suy ra $t^2 = (\sin x - \cos x)^2 \Rightarrow \sin x \cos x = \dfrac{1 - t^2}{2}$.
+		\end{itemize}
+		\item $a\left(\tan^2 x + \cot^2 x\right) + b\left(\tan x + \cot x\right) + c = 0$.
+		\begin{itemize}
+			\item Điều kiện: $\sin 2x \ne 0$.
+			\item Đặt $t = \tan x + \cot x$, $|t| \geq 2$
+			\item Suy ra $t^2 = (\tan x + \cot x)^2 \Rightarrow \tan^2 x + \cot^2 x = t^2 - 2$.
+		\end{itemize}
+		\item $a\left(\tan^2 x + \cot^2 x\right) + b\left(\tan x - \cot x\right) + c = 0$.
+		\begin{itemize}
+			\item Điều kiện: $\sin 2x \ne 0$.
+			\item Đặt $t = \tan x - \cot x$.
+			\item Suy ra $t^2 = (\tan x - \cot x)^2 \Rightarrow \tan^2 x + \cot^2 x = t^2 + 2$.
+		\end{itemize}
+		\item $a\left(\sin^4 x + \cos^4 x\right) + b\sin 2x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \sin 2x$, $|t| \leq 1$.
+			\item Suy ra $\sin^4 x + \cos^4 x = 1 - \dfrac{1}{2}\sin^2 2x = 1 - \dfrac{1}{2}t^2$.
+		\end{itemize}
+		\item $a\left(\sin^4 x + \cos^4 x\right) + b\cos 2x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \cos 2x$, $|t| \leq 1$.
+			\item $\sin^4 x + \cos^4 x = 1 - \dfrac{1}{2}\sin^2 2x = 1 - \dfrac{1}{2}(1 - \cos^2 2x) = \dfrac{1}{2} + \dfrac{1}{2}t^2$.
+		\end{itemize}
+		\item $a\left(\sin^6 x + \cos^6 x\right) + b\sin 2x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \sin 2x$, $|t| \leq 1$.
+			\item $\sin^6 x + \cos^6 x = 1 - \dfrac{3}{4}\sin^2 2x = 1 - \dfrac{3}{4}t^2$.
+		\end{itemize}
+		\item $a\left(\sin^6 x + \cos^6 x\right) + b\cos 2x + c = 0$.
+		\begin{itemize}
+			\item Đặt $t = \cos 2x$, $|t| \leq 1$.
+			\item $\sin^6 x + \cos^6 x = 1 - \dfrac{3}{4}\sin^2 2x = 1 - \dfrac{3}{4}(1 - \cos^2 2x) = \dfrac{1}{4} + \dfrac{3}{4}t^2$.
+		\end{itemize}
+		\item $a\sin^4 x + b\cos^4 x + c\cos 2x + d = 0$.
+		\begin{itemize}
+			\item Đặt $t = \cos 2x$, $|t| \leq 1$.
+			\item Ta có
+			\[
+			\begin{aligned}
+				\sin^2 x &= \dfrac{1 - \cos 2x}{2} = \dfrac{1 - t}{2} \Rightarrow \sin^4 x = \left(\dfrac{1 - t}{2}\right)^2 = \dfrac{(1 - t)^2}{4}; \\
+				\cos^2 x &= \dfrac{1 + \cos 2x}{2} = \dfrac{1 + t}{2} \Rightarrow \cos^4 x = \left(\dfrac{1 + t}{2}\right)^2 = \dfrac{(1 + t)^2}{4}.
+			\end{aligned}
+			\]
+		\end{itemize}
+	\end{listEX}
+	\subsubsection{Phương trình lượng giác không mẫu mực}
+	\begin{listEX}[1]
+		\item Phương pháp đưa về dạng phương trình tích
+		\begin{itemize}
+			\item Dạng phương trình tích 
+			\[A\cdot B=0 \Leftrightarrow \hoac{&A=0\\&B=0.}\]
+			\item Phép biến đổi thường sử dụng: thấy bậc cao hạ bậc, thấy tích biến đổi thành tổng, thấy tổng biến đổi thành tích.
+		\end{itemize}
+		\item Phương pháp tổng hai số không âm
+		\begin{itemize}
+			\item Dạng tổng hai số không âm
+			\[
+			\heva{
+				&A \geq 0;\ B \geq 0 \\
+				&A + B = 0
+			}
+			\Leftrightarrow
+			\heva{
+				&A = 0 \\
+				&B = 0.
+			}
+			\]
+			\item Một số trường hợp đặc biệt
+			\begin{listEX}[1]
+				\item $A^2 + B^2 = 0 \Leftrightarrow \heva{&A = 0\\&B = 0.}$
+				\item $\heva{&\left|A\right| \leq 1,\ \left|B\right| \leq 1\\& A + B = 2} \Leftrightarrow 
+				\heva{&\left|A\right| \leq 1,\ \left|B\right| \leq 1\\&(1 - A) + (1 - B) = 0} 
+				\Leftrightarrow 
+				\heva{&A = 1\\&B = 1.}$
+			\end{listEX}
+		\end{itemize}
+		\item Phương pháp đối lập
+		\begin{itemize}
+			\item Dạng đối lập
+			\[
+			\heva{
+				&A \geq M \\
+				&B \leq M \\
+				&A = B
+			}
+			\Leftrightarrow
+			\heva{
+				&A = M \\
+				&B = M
+			}
+			\]
+			\item Ta cần chứng minh hai bất đẳng thức $A \geq M$ và $B \leq M$.
+			\item Các bất đẳng thức thường dùng
+			\begin{listEX}[1]
+				\item \emph{Bất đẳng thức lượng giác cơ bản:} $-1 \leq \sin x$; $\cos x \leq 1$; $0 \leq \sin^2 x$; $\cos^2 x \leq 1$.
+				\item \emph{Bất đẳng thức Cauchy:} Với mọi $a, b \geq 0$, ta có: $a + b \geq 2\sqrt{ab}$.
+				\item \emph{Bất đẳng thức Bunhiacopxki:} Với $2$ cặp số $(a;b)$ và $(x;y)$, ta có:
+				\[
+				(ax + by)^2 \leq (a^2 + b^2)(x^2 + y^2).
+				\]
+				\item \emph{Đặc biệt:} $(a + b)^2 \leq 2(a^2 + b^2)$
+			\end{listEX}
+		\end{itemize}
+		\item Phương pháp phản chứng
+		\begin{itemize} 
+			\item Dạng
+			\[
+			\heva{
+				&A \leq M,\ B \leq N \\
+				&A + B = M + N
+			}
+			\Leftrightarrow
+			\heva{
+				&A = M \\
+				&B = N.
+			}
+			\]
+		\end{itemize}
+		\item Phương pháp hàm số
+		\begin{itemize}
+			\item Dự đoán nghiệm và sử dụng tính đơn điệu của hàm số để chứng minh phương trình có nghiệm duy nhất.
+			\item Cho hàm số $y = f(x)$ đồng biến (hoặc nghịch biến) trên khoảng $(\alpha;\ \beta)$. Khi đó, với mọi $a,\ b \in (\alpha;\ \beta)$ ta có:
+			\[
+			f(a) = f(b) \Leftrightarrow a = b.
+			\]
+			\item Trong một số trường hợp, ta cần phải dựa vào bảng biến thiên để nhận xét.
+		\end{itemize}
+	\end{listEX}
+\end{tomtat}

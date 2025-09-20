@@ -1,0 +1,116 @@
+\documentclass[12pt,a4paper,openany,twoside]{book}
+\usepackage[utf8]{vietnam}
+\usepackage{xcolor}
+\usepackage{diagbox}
+\usepackage[shortlabels]{enumitem}
+\usepackage[a4paper,left=2cm, right=1.35cm, top=1.75cm, bottom=1.75cm]{geometry}
+\usepackage{setspace}
+\usepackage{miama}
+\usepackage{fontawesome}
+\setstretch{1.1}
+\def\trentrai{Hệ thống học và luyện thi CodeMath}
+\def\trentrai{\huge \fmmfamily Lớp toán cô Hạnh Dung}
+\def\trentrai{\Large \fmmfamily TH \& THCS MAY}
+%\def\trenphai{\faGlobe~ mst.edu.vn}
+%\def\trenphai{\fmmfamily \Large Hoàng Đức Nam - Trần Thiên Đức}
+
+\def\trenphai{\Large \fmmfamily Trần Thiên Đức - 0902468000}
+%\def\trentrai{Thầy Nam - CLB MST}
+%\def\trenphai{0902468000}
+%\def\trenphai{0988624083}
+\def\chantrang{\includegraphics[width=3cm]{image/Logo_DGNL.pdf}}
+\def\chantrang{\fmmfamily \large Hotline: 0975912207 - 0902468000}
+%\def\chantrang{\fmmfamily \large 20H1 Tôn Thất Tùng, phường Tam thắng thành phố Hồ Chí Minh}
+%\def\chantrang{\faGlobe~\fmmfamily\Huge mst.edu.vn - \Large B5 Lô 19 Khu Đô Thị Định Công, Hoàng Mai, Hà Nội}
+\def\chantrang{\faGlobe~\fmmfamily\Huge may.edu.vn - \Large Lô TH, phường Phương Liệt, TP. Hà Nội}
+
+\def\logo{mst_b.pdf}
+%\def\logo{cm-facon.png}
+\def\namhoc{$2024-2025$}
+\everymath{\color{magenta}}
+%\everydisplay{\color{magenta}}
+
+%
+%
+%\def\logo{cm.pdf}
+%\def\namhoc{$2024-2025$}
+
+
+%\def\trentrai{Thầy Đức HUST - CLB MST}
+%\def\trenphai{0902468000}
+%\def\logo{mst.pdf}
+
+
+
+\setlength{\parskip}{6pt}
+\input{Khaibao/Zalo}
+\input{Khaibao/KhaibaoToan}
+\input{Khaibao/Khaibao}
+\input{Khaibao/HeaderAndFooter}
+\input{Khaibao/MucLuc}
+\input{Khaibao/CacHop}
+\input{Khaibao/CacHopThem}%Thêm các môi trường từ dự án ngoài
+\input{Khaibao/PackageThem}%Thêm các gói bổ sung
+
+
+%\input{Khaibao/background}
+\input{Khaibao/nhanxet}
+\input{Khaibao/phuongphapchung}
+\input{Khaibao/khungdang}
+
+%\input{Khaibao/tikz-collection}
+
+\usepackage{ex_test}
+\newcommand{\smartspacing}{\ifnum\prevgraf>0 \vspace*{0pt} \else \vspace*{-12pt} \fi}
+\renewcommand{\[}{\begin{equation*}\color{magenta}}%really really not recommended
+	%	%%	\renewcommand{\]}{\end{equation*}}
+\renewcommand{\]}{\end{equation*}\smartspacing}
+
+\def\footerinfo{LaTeX Theme and Related Topics}
+\setlist[enumerate,1]{label*=\circlenum{\arabic*},itemsep=-1pt,topsep=0pt}
+\setlist[enumerate,2]{itemsep=0pt,topsep=0pt,label=\circlenumH{\alph*},wide=0cm,leftmargin=!}
+\setlist[enumerate,3]{itemsep=0pt,topsep=0pt,label=\protect{\textcolor{teal}{\roman*)}},wide=1cm,leftmargin=1cm}
+\setlist[itemize,1]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\rhombusdot}}
+\setlist[itemize,2]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\starletdot},wide=0.35cm,
+leftmargin=0.35cm}
+\setlist[itemize,3]{itemsep=0pt,topsep=0pt,label=\protect{\small\color{teal}\faAngellist},wide=0.5cm,leftmargin=.5cm}
+
+\input{Khaibao/PhanTracNghiem}
+
+\usepackage{tkz-euclide,tkz-tab}
+\usetikzlibrary{angles,intersections,shapes.geometric,arrows,decorations.markings,arrows.meta,patterns.meta}
+\usetikzlibrary{shadows.blur,patterns,quotes}
+\raggedbottom
+\tikzset{>=stealth,line join=round,line cap=butt}
+\newcommand{\khungct}[1]{\tcboxmath[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\newcommand{\khung}[1]{\tcbox[colback=mausection!5,colframe=mausection,boxsep=1pt,boxrule=1pt,arc is angular]{#1}}
+\usetikzlibrary{bending,matrix}%Mũi tên chỗ vòng cung
+\tikzset{line cap=round,line join=round,>=stealth}
+\def\chongbang{\rule[-14pt]{0pt}{33pt}}
+\usepackage{tasks}
+\usepackage{bm}
+\usepackage{paracol}
+\usepackage{casio580x}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{3}
+%\tableofcontents %bậc và tắt mục lục
+\hienthiloigiai%bậc lời giải
+\anloigiai
+\newpage
+%\chapter{abc}
+%	\input{Data/Bai1Chuong1}
+%	\input{Data/Bai2Chuong1}
+%	\input{Data/Bai3Chuong1}
+
+%\input{Data/vatli12/dethi/gk1/GK1-LTV-01}
+
+
+\fontsize{14}{20}\selectfont
+%\setcounter{section}{13}\input{Data/kntn5/phieubai/PB-KH5-K-01}
+\setcounter{section}{13}\input{Data/kntn5/phieubai/PB-KH5-W1-01}
+
+
+
+\end{document}
